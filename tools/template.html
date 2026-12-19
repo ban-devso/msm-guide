@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>Гайд по монстрам My Singing Monsters</title>
+<style>
+:root{
+  --bg:#fff7e6; --card:#ffffff; --ink:#2b2340; --muted:#6b6380; --line:#eadfcb;
+  --green:#2e9d4f; --yellow:#e8a10c; --blue:#2f7fd6; --purple:#8e44c9; --pink:#e0457b;
+  --radius:18px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);
+  font:18px/1.4 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}
+img{display:block}
+
+/* шапка */
+header{position:sticky;top:0;z-index:20;background:linear-gradient(180deg,#ffcf5c,#ffb648);
+  padding:10px 12px 8px;box-shadow:0 2px 10px #0002}
+.top{display:flex;gap:10px;align-items:center}
+.logo{font-weight:800;font-size:22px;white-space:nowrap}
+.logo small{display:block;font-weight:600;font-size:13px;opacity:.75}
+.search{flex:1;display:flex;align-items:center;background:#fff;border-radius:999px;
+  padding:0 14px;min-height:50px;box-shadow:inset 0 0 0 2px #0001}
+.search input{flex:1;border:0;outline:0;font:inherit;font-size:20px;background:transparent;
+  min-width:0;padding:10px 6px}
+.search .x{border:0;background:#eee;border-radius:50%;width:34px;height:34px;font-size:18px}
+nav.tabs{display:flex;gap:8px;margin-top:8px;overflow-x:auto;scrollbar-width:none}
+nav.tabs::-webkit-scrollbar{display:none}
+.tab{border:0;border-radius:999px;padding:9px 16px;background:#fff8;font-weight:700;
+  white-space:nowrap;min-height:44px}
+.tab.on{background:#fff;box-shadow:0 2px 0 #0002}
+
+/* фильтры */
+.filters{padding:10px 12px 0;display:flex;flex-direction:column;gap:8px}
+.row{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.row::-webkit-scrollbar{display:none}
+.chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;
+  white-space:nowrap;font-weight:600;min-height:44px;display:flex;align-items:center;gap:6px}
+.chip.on{border-color:var(--ink);background:var(--ink);color:#fff}
+.chip img{width:26px;height:26px;object-fit:contain}
+.count{color:var(--muted);font-size:15px;padding:2px 14px 0}
+
+/* сетка */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:12px;padding:12px}
+.m{position:relative;background:var(--card);border-radius:var(--radius);border:0;padding:10px 6px 8px;
+  display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 3px 0 var(--line);
+  text-align:center;min-height:170px}
+.m:active{transform:scale(.97)}
+.m .pic{width:88px;height:88px;object-fit:contain}
+.m .n{font-weight:800;font-size:16px;line-height:1.15;word-break:break-word}
+.m .r{font-size:13px;color:var(--muted);line-height:1.1}
+.m .badge{position:absolute;top:6px;left:6px;font-size:18px;line-height:1}
+.m .star{position:absolute;top:6px;right:6px;font-size:18px}
+.m .vars{display:flex;gap:3px;margin-top:2px}
+.dot{font-size:11px;font-weight:800;border-radius:6px;padding:1px 5px;color:#fff}
+.dot.rare{background:#d4a017}.dot.epic{background:#8e44c9}.dot.adult{background:#5c6bc0}
+.empty{padding:40px 20px;text-align:center;font-size:22px}
+
+/* карточка */
+.ov{position:fixed;inset:0;background:#0007;z-index:50;display:none;align-items:flex-end;justify-content:center}
+.ov.on{display:flex}
+.sheet{background:var(--bg);width:min(900px,100%);max-height:96vh;overflow:auto;
+  border-radius:26px 26px 0 0;padding:0 0 40px;overscroll-behavior:contain}
+@media(min-width:700px){.ov{align-items:center}.sheet{border-radius:26px;max-height:92vh}}
+.close{position:sticky;top:10px;float:right;margin:10px 10px 0 0;width:52px;height:52px;border-radius:50%;
+  border:0;background:#fff;font-size:26px;box-shadow:0 2px 8px #0003;z-index:2}
+.hero{display:flex;gap:16px;align-items:center;padding:18px 18px 8px;flex-wrap:wrap}
+.hero .big{width:180px;height:180px;object-fit:contain;background:#fff;border-radius:24px;padding:8px}
+.hero h1{margin:0;font-size:32px;line-height:1.1}
+.hero .ru{font-size:22px;color:var(--muted);font-weight:700}
+.pill{display:inline-block;color:#fff;border-radius:999px;padding:4px 12px;font-weight:700;font-size:15px;margin:6px 6px 0 0}
+.vtabs{display:flex;gap:8px;padding:6px 18px 0;flex-wrap:wrap}
+.vtab{border:2px solid var(--line);background:#fff;border-radius:14px;padding:6px 12px;font-weight:700;
+  display:flex;align-items:center;gap:6px;min-height:48px}
+.vtab img{width:34px;height:34px;object-fit:contain}
+.vtab.on{border-color:var(--ink);box-shadow:0 2px 0 var(--ink)}
+.box{background:#fff;border-radius:20px;margin:14px 14px 0;padding:14px 16px;box-shadow:0 3px 0 var(--line)}
+.box h2{margin:0 0 8px;font-size:22px}
+.box p{margin:6px 0}
+.how{border-left:8px solid var(--green)}
+.how.zap{border-color:var(--yellow)}.how.gems{border-color:var(--purple)}
+.how.free{border-color:var(--blue)}.how.lim{border-color:var(--pink)}.how.other{border-color:#999}
+.combo{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 0;border-top:1px dashed var(--line)}
+.combo:first-of-type{border-top:0}
+.combo .op{font-size:28px;font-weight:800;color:var(--muted)}
+.mon{border:0;background:#fff7e6;border-radius:14px;padding:6px;display:flex;flex-direction:column;
+  align-items:center;width:96px;font-size:13px;font-weight:700;line-height:1.1;text-align:center;gap:3px}
+.mon img{width:62px;height:62px;object-fit:contain}
+.mon small{font-size:12px;font-weight:600;color:var(--muted)}
+.mon.any{background:#eef3ff;justify-content:center;min-height:96px;font-weight:600}
+.mon .q{font-size:34px}
+.isl{display:flex;align-items:center;gap:6px;background:#fff7e6;border-radius:12px;padding:4px 10px 4px 4px;
+  font-weight:700;font-size:15px}
+.isl img{width:44px;height:34px;object-fit:contain}
+.isls{display:flex;flex-wrap:wrap;gap:8px}
+.isl.soon{opacity:.6}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.fact{background:#fff7e6;border-radius:14px;padding:8px 12px}
+.fact b{display:block;font-size:22px}
+.fact span{font-size:14px;color:var(--muted)}
+.els{display:flex;gap:8px;flex-wrap:wrap}
+.el{display:flex;align-items:center;gap:6px;background:#fff7e6;border-radius:999px;padding:4px 12px 4px 4px;font-weight:700}
+.el img{width:32px;height:32px;object-fit:contain}
+.price{display:inline-flex;align-items:center;gap:6px;background:#fff7e6;border-radius:12px;padding:6px 12px;
+  margin:4px 6px 0 0;font-weight:700}
+.price img{width:28px;height:28px;object-fit:contain}
+.price small{font-weight:600;color:var(--muted)}
+.eggs{display:flex;flex-wrap:wrap;gap:8px}
+.eggs .mon{position:relative}
+.eggs .cnt{position:absolute;top:2px;right:4px;background:var(--ink);color:#fff;border-radius:10px;padding:0 6px;font-size:14px}
+.note{background:#fff3cd;border-radius:12px;padding:8px 12px;margin-top:8px;font-size:16px}
+.starbtn{border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-weight:800;margin-top:8px;min-height:48px}
+.starbtn.on{background:#ffe27a;border-color:#e8a10c}
+.bio{font-style:italic;color:var(--muted)}
+
+/* острова и справка */
+.page{padding:12px}
+.igroup h2{margin:14px 4px 8px}
+.icards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.icard{border:0;background:#fff;border-radius:var(--radius);padding:12px;display:flex;gap:12px;align-items:center;
+  box-shadow:0 3px 0 var(--line);text-align:left}
+.icard img{width:72px;height:56px;object-fit:contain}
+.icard b{display:block;font-size:18px}
+.icard span{font-size:14px;color:var(--muted)}
+.help .box{margin:12px 0 0}
+.legend{display:flex;flex-direction:column;gap:6px}
+.legend div{display:flex;gap:10px;align-items:center}
+.legend .e{font-size:26px;width:36px;text-align:center}
+.cls{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px dashed var(--line)}
+.cls .pill{flex:none;margin:0}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="logo">🎵 Мои монстры<small>гайд по My Singing Monsters</small></div>
+    <label class="search">🔍<input id="q" type="search" placeholder="Найти монстра…" autocomplete="off">
+      <button class="x" id="qx" aria-label="Очистить">✕</button></label>
+  </div>
+  <nav class="tabs">
+    <button class="tab on" data-view="grid">👾 Монстры</button>
+    <button class="tab" data-view="islands">🏝 Острова</button>
+    <button class="tab" data-view="help">❓ Что это значит?</button>
+  </nav>
+</header>
+
+<main id="view-grid">
+  <div class="filters">
+    <div class="row" id="f-how"></div>
+    <div class="row" id="f-class"></div>
+    <div class="row" id="f-extra"></div>
+  </div>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+</main>
+<main id="view-islands" class="page" hidden></main>
+<main id="view-help" class="page help" hidden></main>
+
+<div class="ov" id="ov"><div class="sheet" id="sheet"></div></div>
+<footer>Данные: вики My Singing Monsters (Fandom), декабрь 2026. Сделано для любимого игрока 💛</footer>
+
+<script>
+const DB = /*__DATA__*/null;
+const CDN = "https://static.wikia.nocookie.net/mysingingmonsters/images/";
+const url = (p, w) => CDN + p + "/revision/latest" + (w ? "/scale-to-width-down/" + w : "");
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const byId = {}; DB.recs.forEach(r => byId[r.id] = r);
+const groups = {};
+DB.recs.forEach(r => (groups[r.b] = groups[r.b] || []).push(r));
+const bases = DB.recs.filter(r => r.v === "common" || !byId[r.b]);
+const fmt = n => n.toLocaleString("ru-RU");
+const CUR = {coins:"монет", gems:"алмазов", relics:"реликвий", keys:"ключей", shards:"осколков", starpower:"звёздной силы"};
+const HOW = {
+  breed: ["🧬", "Скрестить", "var(--green)"],
+  zap: ["🥚", "Разбудить яйцами", "var(--yellow)"],
+  free: ["🪙", "Купить за монеты, ключи, реликвии", "var(--blue)"],
+  gems: ["💎", "Только за алмазы", "var(--purple)"],
+  lim: ["⏳", "Только в особые дни", "var(--pink)"],
+};
+
+/* --- имена и картинки --- */
+function vname(r) {
+  const b = byId[r.b], ru = (b && b.ru) || r.ru || "";
+  if (r.v === "rare") return ["Редкий", ru];
+  if (r.v === "epic") {
+    const isl = r.id.includes("/") ? " (" + islandRu(r.id.split("/")[1]) + ")" : "";
+    return ["Эпический" + isl, ru];
+  }
+  if (r.v === "adult") return ["Взрослый", ru];
+  return ["", ru];
+}
+function title(r) { return r.id.replace("/", " · "); }
+function ruTitle(r) { const [p, ru] = vname(r); return (p ? p + " " : "") + ru; }
+function img(path, w, cls, alt, fallback) {
+  const fb = fallback ? ` data-fb="${fallback}"` : "";
+  return `<img class="${cls||""}" loading="lazy" referrerpolicy="no-referrer" alt="" src="${url(path, w)}"${fb} onerror="imgErr(this)">`;
+}
+function imgErr(el) {
+  if (el.dataset.fb) { const f = el.dataset.fb; el.dataset.fb = ""; el.src = f; return; }
+  el.onerror = null;
+  el.src = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><text x="5" y="7.5" font-size="7" text-anchor="middle">🥚</text></svg>');
+}
+function portraitOf(name, w) {
+  const r = byId[name];
+  const fb = r ? url(r.img, 120) : "";
+  const p = DB.por[name] || (r && r.por);
+  return p ? img(p, w || 0, "", "", fb) : img(r ? r.img : "", 120, "", "");
+}
+function islandRu(id) { return (DB.islands[id] || [id])[0]; }
+function islandIcon(id) { return DB.icons[id] ? img(DB.icons[id], 80, "", id) : ""; }
+function timeRu(s) {
+  if (!s) return "";
+  const d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
+  return [d && d + " д", h && h + " ч", m && m + " мин", sec && sec + " сек"].filter(Boolean).join(" ");
+}
+function monBtn(name, extra) {
+  const r = byId[name];
+  const label = r ? (r.ru ? ruTitle(r) : title(r)) : name;
+  const ru = r ? ruTitle(r) : "";
+  return `<button class="mon" data-open="${esc(name)}">${portraitOf(name, 0)}<span>${esc(name)}</span>${ru ? `<small>${esc(ru)}</small>` : ""}${extra||""}</button>`;
+}
+
+/* --- состояние --- */
+const S = { q: "", how: "", cls: "", island: "", mine: false, variants: false };
+const mine = new Set(JSON.parse(localStorage.getItem("msm-mine") || "[]"));
+const saveMine = () => localStorage.setItem("msm-mine", JSON.stringify([...mine]));
+const normq = s => s.toLowerCase().replace(/ё/g, "е").replace(/[^a-zа-я0-9$]/g, "");
+
+function chip(label, on, data) {
+  return `<button class="chip${on ? " on" : ""}" ${data}>${label}</button>`;
+}
+function renderFilters() {
+  $("#f-how").innerHTML = chip("Все способы", !S.how, 'data-how=""') +
+    Object.entries(HOW).map(([k, v]) => chip(v[0] + " " + v[1], S.how === k, `data-how="${k}"`)).join("");
+  $("#f-class").innerHTML = chip("Все классы", !S.cls, 'data-cls=""') +
+    DB.corder.map(c => chip(`<span style="color:${S.cls===c?"#fff":DB.classes[c][1]}">●</span> ${DB.classes[c][0]}`, S.cls === c, `data-cls="${c}"`)).join("");
+  const isl = S.island ? `${islandIcon(S.island)} ${esc(islandRu(S.island))} ✕` : "🏝 Выбрать остров";
+  $("#f-extra").innerHTML = `<button class="chip${S.island ? " on" : ""}" data-island-pick>${isl}</button>` +
+    chip("⭐ Мои монстры (" + mine.size + ")", S.mine, "data-mine") +
+    chip("✨ Показать редких и эпических отдельно", S.variants, "data-variants");
+}
+function matches(r) {
+  const fam = groups[r.b] || [r];
+  if (S.q) {
+    const q = normq(S.q);
+    const hay = fam.map(x => normq(x.id) + "|" + normq(ruTitle(x)) + "|" + normq(x.ru)).join("|");
+    if (!hay.includes(q)) return false;
+  }
+  const pool = S.variants ? [r] : fam;
+  if (S.how && !pool.some(x => x.how.includes(S.how))) return false;
+  if (S.cls && r.c !== S.cls) return false;
+  if (S.island && !pool.some(x => x.is.includes(S.island))) return false;
+  if (S.mine && !pool.some(x => mine.has(x.id))) return false;
+  return true;
+}
+function renderGrid() {
+  renderFilters();
+  const list = (S.variants ? DB.recs : bases).filter(matches);
+  $("#count").textContent = "Найдено монстров: " + list.length;
+  if (!list.length) { $("#grid").innerHTML = `<div class="empty">😕 Никого не нашли.<br>Попробуй другое имя или сбрось фильтры.</div>`; return; }
+  $("#grid").innerHTML = list.map(r => {
+    const fam = groups[r.b] || [r];
+    const main = r.how.find(h => h !== "lim") || "other";
+    const badge = HOW[main] ? HOW[main][0] : "❔";
+    const lim = r.how.includes("lim") ? "⏳" : "";
+    const vars = S.variants ? "" : ["rare", "epic", "adult"].filter(v => fam.some(x => x.v === v))
+      .map(v => `<span class="dot ${v}">${{rare:"Р",epic:"Э",adult:"В"}[v]}</span>`).join("");
+    const star = fam.some(x => mine.has(x.id)) ? `<span class="star">⭐</span>` : "";
+    const [p] = vname(r);
+    return `<button class="m" data-open="${esc(r.id)}"><span class="badge">${badge}${lim}</span>${star}
+      ${img(r.por, 0, "pic", r.id, url(r.img, 120))}
+      <span class="n">${esc(title(r))}</span><span class="r">${esc((p ? p + " " : "") + (byId[r.b]||r).ru)}</span>
+      <span class="vars">${vars}</span></button>`;
+  }).join("");
+}
+
+/* --- как получить --- */
+function flexRu(name) {
+  const m = name.match(/^(Rare|Epic)? ?(\w+) (Double|Triple|Quad) Flex$/);
+  if (!m) return name;
+  const rar = {Rare:"редкий ", Epic:"эпический "}[m[1]] || "";
+  const cnt = {Double:"двухстихийный", Triple:"трёхстихийный", Quad:"четырёхстихийный"}[m[3]];
+  return `любой ${rar}${cnt} монстр со стихией «${DB.elRu[m[2]] || m[2]}»`;
+}
+function slot(name, text) {
+  if (name === "Prize" || text) return `<span class="mon any"><span class="q">❓</span>${esc(text || "любой монстр")}</span>`;
+  return monBtn(name);
+}
+function howTo(r) {
+  const out = [];
+  const base = byId[r.b] || r, nm = title(r);
+  const kind = r.how.find(h => h !== "lim") || "other";
+
+  if (r.co.length) {
+    let h = `<h2>🧬 Можно вывести скрещиванием!</h2>
+      <p>Поставь этих двух монстров в <b>Гнездо скрещивания</b>:</p>`;
+    let lastIsl = null;
+    r.co.forEach(([isl, a, b, at, bt]) => {
+      const il = isl && isl !== lastIsl ? `<div class="isl" style="width:100%;background:none;padding:6px 0 0">${islandIcon(isl)} ${esc(islandRu(isl))}:</div>` : "";
+      lastIsl = isl;
+      h += `<div class="combo">${il}${slot(a, at)}<span class="op">+</span>${slot(b, bt)}<span class="op">=</span>${portraitOf(r.id, 0).replace("<img", '<img style="width:62px;height:62px"')}</div>`;
+    });
+    if (r.bt) h += `<p>⏱ Ждать яйцо: <b>${timeRu(r.bt)}</b></p>`;
+    h += `<div class="note">🍀 Скрещивание получается не всегда — иногда выходит другой монстр. Не сдавайся, пробуй ещё!</div>`;
+    if (r.v === "rare") h += `<div class="note">⏳ Редкий выводится теми же монстрами, но только когда он «в продаже» — в особые дни.</div>`;
+    if (r.v === "epic") h += `<div class="note">⏳ Эпический бывает только в особые дни, и на каждом острове своя пара. Сам эпический монстр скрещиваться не умеет.</div>`;
+    out.push(["breed", h]);
+  }
+  if (r.syn) {
+    const ms = r.syn.map(m => `<span class="mon">${DB.meebs[m] ? img(DB.meebs[m], 0, "", m) : ""}<span>Миб ${esc(DB.elRu[m] || m)}</span></span>`).join('<span class="op">+</span>');
+    out.push(["breed", `<h2>🧪 Собирается в Эфирной мастерской</h2>
+      <p>Его делают <b>синтезом</b> из маленьких монстриков-Мибов:</p><div class="combo">${ms}</div>
+      ${r.bt ? `<p>⏱ Ждать: <b>${timeRu(r.bt)}</b></p>` : ""}`]);
+  }
+  if (r.tune) {
+    const els = r.tune.slice(1).map(e => `<span class="el">${DB.els[e] ? img(DB.els[e], 0, "", e) : ""}${esc(DB.elRu[e] || e)}</span>`).join("");
+    out.push(["breed", `<h2>🎛 Настройка в Эфирной мастерской</h2>
+      <p>Его получают <b>настройкой</b> обычного монстра, добавляя Мибы стихий:</p><div class="els">${els}</div>`]);
+  }
+  if (r.zap) {
+    const s = r.zap.s;
+    let intro = "Загрузи в него эти яйца — их выводят на других островах:";
+    let head = "🥚 Нужно разбудить яйцами!";
+    if (/Wublin/.test(s)) intro = `Купи <b>статую</b> на Острове Вублинов и разбуди её. Загрузи эти яйца${r.zd ? ` <b>за ${r.zd} дн.</b>` : ""} — если не успеешь, придётся начинать сначала:`;
+    else if (/Young Celestial/.test(s)) intro = "Купи <b>статую</b> на Небесном острове за ключи и разбуди её этими яйцами:";
+    else if (/Adult|Elder/.test(s)) { head = "🌟 Вырасти из молодого!"; intro = "Взрослым он становится, когда молодой Небесный монстр подрастёт. Для этого ему нужны яйца:"; }
+    else if (/Vessel|Seasonal/.test(s)) intro = `На <b>Янтарном острове</b> купи <b>сосуд</b> этого монстра и заряди его яйцами. Из сосуда вылупится монстр:`;
+    const eggs = r.zap.e.map(([e, n]) => e.includes("Flex")
+      ? `<span class="mon any"><span class="q">❓</span>${esc(flexRu(e))}<span class="cnt">×${n}</span></span>`
+      : monBtn(e, `<span class="cnt">×${n}</span>`)).join("");
+    out.push(["zap", `<h2>${head}</h2><p>${intro}</p><div class="eggs">${eggs}</div>
+      ${r.zap.e.length && /Vessel|Seasonal/.test(s) && r.co.length ? "" : ""}`]);
+  }
+  if (r.evo) out.push(["breed", `<h2>🔥 Эволюция на Янтарном острове</h2>
+    <p>На Янтарном острове его получают в <b>Тигле</b>: туда кладут более простую версию этого монстра (4 уровня или выше), и она превращается в эту.</p>`]);
+
+  if (r.c === "Supernatural" && !r.s) {
+    const who = {rare:"редких ", epic:"эпических "}[r.v] || "";
+    out.push(["free", `<h2>📦 Как включить Уаббокса</h2><p>Сначала Уаббокс стоит закрытой коробкой. Положи в неё по одному ${who}монстру каждого вида с этого острова — и он проснётся и запоёт!</p>`]);
+  }
+  if (r.c === "Titansoul") out.push(["free", `<h2>🗿 Как разбудить Титана</h2><p>${DB.classes.Titansoul[2]}</p>`]);
+  if (r.c === "Primordial") out.push(["free", `<h2>🌱 Как получить Первородного</h2><p>Он появляется, когда на островке собраны <b>все эфирные монстры</b> и по 3 Миба каждой стихии. Иногда он получается вместо четырёхстихийного монстра при гармонизации. Ещё его можно купить.</p>`]);
+  if (r.c === "Dipster") out.push(["free", `<h2>🎲 Мини-игра</h2><p>Дипстеров можно выиграть в мини-игре <b>«Раскопки Дипстеров»</b> или купить за ключи. На одном острове их может быть не больше ${r.lim || 10}.</p>`]);
+  if (r.c === "Paironormal") out.push(["breed", `<h2>🌗 День и ночь</h2><p>${DB.classes.Paironormal[2]}</p>`]);
+  if (r.id === "T-Pirainha") out.push(["other", `<h2>🎁 Награда в Клуббоксе</h2><p>Т-Пиранью можно получить наградой в <b>Клуббоксе</b> или купить в Магазине.</p>`]);
+  if (r.s === "Werdo") out.push(["free", `<h2>🎤 Вердо</h2><p>Вердо поют настоящие слова! Их нельзя вывести — только купить за <b>реликвии</b>.</p>`]);
+
+  if (r.buy.length) {
+    const ps = r.buy.map(([c, n, note]) => `<span class="price">${DB.cur[c] ? img(DB.cur[c], 0, "", c) : ""}${fmt(n)} ${CUR[c] || c}${note ? ` <small>(${esc(note)})</small>` : ""}</span>`).join("");
+    const gemsOnly = kind === "gems";
+    let h = `<h2>🛒 Можно купить в Магазине</h2><div>${ps}</div>`;
+    if (gemsOnly) h = `<h2>💎 Только за алмазы</h2><p>Этого монстра нельзя вывести скрещиванием — его можно только купить за <b>алмазы</b>:</p><div>${ps}</div>
+      <div class="note">💎 Алмазы дают за задания и достижения в игре. Ещё их можно купить за настоящие деньги — спроси взрослых!</div>`;
+    else if (r.buy.some(b => b[0] === "gems") && r.how.includes("breed")) h += `<div class="note">💡 Покупать за алмазы дорого. Лучше вывести скрещиванием — это бесплатно!</div>`;
+    out.push([gemsOnly ? "gems" : "free", h]);
+  }
+  if (r.how.includes("lim")) {
+    let h = `<h2>⏳ Бывает не всегда</h2>`;
+    if (base.sea) h += `<p>Это сезонный монстр праздника <b>«${esc(DB.seasons[base.sea] || base.sea)}»</b>. На обычных островах он бывает только в этот праздник, а на Сезонной Хижине — весь год.</p>`;
+    else h += `<p>${r.v === "epic" ? "Эпических" : "Редких"} монстров можно получить только в <b>особые дни</b> (события). Следи за новостями и таймером в игре!</p>`;
+    out.push(["lim", h]);
+  }
+  if (!out.length) out.push(["other", `<h2>❔ Как получить</h2><p>Особый монстр. Его получают особым способом — подробнее смотри в игре.</p>`]);
+  return out.map(([k, h]) => `<section class="box how ${k}">${h}</section>`).join("");
+}
+
+/* --- карточка --- */
+function openMonster(id) {
+  let r = byId[id];
+  if (!r) return;
+  const fam = (groups[r.b] || [r]).slice().sort((a, b) => ({common:0,rare:1,epic:2,adult:3}[a.v] - {common:0,rare:1,epic:2,adult:3}[b.v]));
+  const cls = DB.classes[r.c] || [r.c, "#888", ""];
+  const [pref, ru] = vname(r);
+  const vt = fam.length > 1 ? `<div class="vtabs">${fam.map(x => {
+    const [p] = vname(x);
+    return `<button class="vtab${x.id === r.id ? " on" : ""}" data-open="${esc(x.id)}">${img(x.por, 0, "", x.id, url(x.img, 80))}${esc(p || "Обычный")}</button>`;
+  }).join("")}</div>` : "";
+  const els = r.el.map(e => `<span class="el">${DB.els[e] ? img(DB.els[e], 0, "", e) : ""}${esc(DB.elRu[e] || e)}</span>`).join("");
+  const isl = r.is.map(i => `<button class="isl" data-goisland="${esc(i)}">${islandIcon(i)}${esc(islandRu(i))}</button>`).join("")
+    + r.soon.map(i => `<span class="isl soon">${islandIcon(i)}${esc(islandRu(i))} (скоро)</span>`).join("");
+  const facts = [
+    r.lv && [r.lv, "уровень, с которого можно получить"],
+    r.bt && !r.co.length && !r.syn ? [timeRu(r.bt), "ждать яйцо"] : null,
+    r.beds && r.beds !== "—" && [r.beds.split("\n")[0].replace(/\D+$/, ""), "кроватей нужно в Замке"],
+    r.sz && [r.sz.replace("x", "×"), "размер на острове"],
+  ].filter(Boolean).map(([b, s]) => `<div class="fact"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+  const likes = r.lk.length ? `<section class="box"><h2>💛 Любит</h2><p>Если поставить рядом — он будет счастливее:</p><div class="eggs">${
+    r.lk.map(([n, isMon, p, ru]) => isMon ? monBtn(n) : `<span class="mon">${img(p, 120, "", "")}<span>${esc(ru || n)}</span><small>украшение</small></span>`).join("")}</div></section>` : "";
+  const isMine = mine.has(r.id);
+  $("#sheet").innerHTML = `<button class="close" data-close aria-label="Закрыть">✕</button>
+    <div class="hero">${img(r.img, 260, "big", r.id)}
+      <div><h1>${esc(title(r))}</h1><div class="ru">${esc((pref ? pref + " " : "") + ru)}</div>
+      <span class="pill" style="background:${cls[1]}">${esc(cls[0])}</span>${r.v !== "common" ? `<span class="pill" style="background:${{rare:"#d4a017",epic:"#8e44c9",adult:"#5c6bc0"}[r.v]}">${esc(pref.split(" ")[0])}</span>` : ""}
+      <br><button class="starbtn${isMine ? " on" : ""}" data-star="${esc(r.id)}">${isMine ? "⭐ Он у меня есть!" : "☆ У меня он есть"}</button></div>
+    </div>
+    ${vt}
+    ${howTo(r)}
+    <section class="box"><h2>🏝 Где живёт</h2><div class="isls">${isl || "—"}</div></section>
+    <section class="box"><h2>📋 Коротко</h2>${els ? `<p>Стихии:</p><div class="els">${els}</div>` : ""}<div class="facts" style="margin-top:10px">${facts}</div>
+      ${cls[2] ? `<div class="note">ℹ️ <b>${esc(cls[0])}:</b> ${esc(cls[2])}</div>` : ""}</section>
+    ${likes}`;
+  const wasOpen = $("#ov").classList.contains("on");
+  $("#ov").classList.add("on");
+  $("#sheet").scrollTop = 0;
+  const h = "#m=" + encodeURIComponent(r.id);
+  if (location.hash !== h) wasOpen ? history.replaceState({m: r.id}, "", h) : history.pushState({m: r.id}, "", h);
+}
+function closeMonster(fromPop) {
+  $("#ov").classList.remove("on");
+  if (!fromPop && location.hash.startsWith("#m=")) history.back();
+}
+
+/* --- острова --- */
+function renderIslands() {
+  const cnt = {};
+  bases.forEach(r => new Set((groups[r.b] || [r]).flatMap(x => x.is)).forEach(i => cnt[i] = (cnt[i] || 0) + 1));
+  $("#view-islands").innerHTML = `<p style="margin:4px">Нажми на остров — и увидишь всех монстров, которые там живут.</p>` +
+    DB.igroups.map(([g, gname]) => {
+      const list = Object.entries(DB.islands).filter(([, v]) => v[1] === g);
+      return `<div class="igroup"><h2>${esc(gname)}</h2><div class="icards">${list.map(([id, v]) =>
+        `<button class="icard" data-goisland="${esc(id)}">${islandIcon(id)}<div><b>${esc(v[0])}</b><span>${esc(v[2])}<br>Монстров: ${cnt[id] || 0}</span></div></button>`).join("")}</div></div>`;
+    }).join("");
+}
+
+/* --- справка --- */
+function renderHelp() {
+  const legend = Object.values(HOW).map(([e, t]) => `<div><span class="e">${e}</span><span>${t}</span></div>`).join("");
+  const cls = DB.corder.map(c => `<div class="cls"><span class="pill" style="background:${DB.classes[c][1]}">${DB.classes[c][0]}</span><span>${esc(DB.classes[c][2])}</span></div>`).join("");
+  const cur = (k, t) => `<div><span class="e">${img(DB.cur[k], 0, "", k).replace("<img", '<img style="width:32px;height:32px"')}</span><span>${t}</span></div>`;
+  $("#view-help").innerHTML = `
+  <section class="box"><h2>👀 Значки на карточках</h2><div class="legend">${legend}
+    <div><span class="e"><span class="dot rare">Р</span></span><span>у монстра есть Редкая версия</span></div>
+    <div><span class="e"><span class="dot epic">Э</span></span><span>у монстра есть Эпическая версия</span></div>
+    <div><span class="e"><span class="dot adult">В</span></span><span>есть Взрослая версия (у Небесных)</span></div>
+    <div><span class="e">⭐</span><span>этот монстр у тебя уже есть</span></div></div></section>
+  <section class="box"><h2>🧬 Что такое скрещивание?</h2><p>Поставь двух монстров в <b>Гнездо скрещивания</b>. Через некоторое время появится яйцо. Положи его в <b>Питомник</b> — и из яйца вылупится новый монстр!</p>
+    <p>Стихии мам и пап складываются: например, монстр Растения + монстр Холода = Фуркорн 🌿❄️.</p>
+    <p>Скрещивание получается не всегда — иногда выходит другой монстр. Это нормально, пробуй ещё!</p></section>
+  <section class="box"><h2>🥚 Что значит «разбудить яйцами»?</h2><p>Некоторые монстры (Вублины, Небесные, монстры Янтарного острова) сначала стоят статуей. Чтобы оживить статую, надо «загрузить» в неё яйца других монстров — их выводят на других островах. Нужные яйца написаны в карточке монстра.</p></section>
+  <section class="box"><h2>💰 Деньги в игре</h2><div class="legend">
+    ${cur("coins", "<b>Монеты</b> — главные деньги. Их дают монстры, когда поют.")}
+    ${cur("gems", "<b>Алмазы</b> — редкие и ценные. Дают за задания и достижения. Ещё их покупают за настоящие деньги («донат») — это решают взрослые.")}
+    ${cur("relics", "<b>Реликвии</b> — для огненных и волшебных островов.")}
+    ${cur("shards", "<b>Осколки</b> — деньги Эфирного острова.")}
+    ${cur("keys", "<b>Ключи</b> — за них покупают Дипстеров, Небесных и другое.")}
+    ${cur("starpower", "<b>Звёздная сила</b> — за неё в Звёздном магазине покупают редких монстров.")}
+  </div></section>
+  <section class="box"><h2>✨ Редкие и эпические</h2><p><b>Редкий</b> монстр — тот же монстр, но другого цвета. Выводится той же парой, но только в особые дни.</p>
+    <p><b>Эпический</b> — особенный монстр с новым видом. Бывает тоже только в особые дни, и на каждом острове у него своя пара для скрещивания.</p></section>
+  <section class="box"><h2>📚 Классы монстров</h2>${cls}</section>`;
+}
+
+/* --- переключение экранов и события --- */
+function show(view) {
+  ["grid", "islands", "help"].forEach(v => $("#view-" + v).hidden = v !== view);
+  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("on", t.dataset.view === view));
+  if (view === "islands") renderIslands();
+  if (view === "help") renderHelp();
+  if (view === "grid") renderGrid();
+  window.scrollTo(0, 0);
+}
+let pickIsland = false;
+document.addEventListener("click", e => {
+  const t = e.target.closest("button,[data-goisland]");
+  if (!t) { if (e.target.id === "ov") closeMonster(); return; }
+  const d = t.dataset;
+  if (d.view) return show(d.view);
+  if (d.open !== undefined) return openMonster(d.open);
+  if (d.close !== undefined) return closeMonster();
+  if (d.goisland) { S.island = d.goisland; S.cls = ""; S.how = ""; S.q = ""; $("#q").value = ""; closeMonster(); return show("grid"); }
+  if (d.how !== undefined) { S.how = d.how; return renderGrid(); }
+  if (d.cls !== undefined) { S.cls = d.cls; return renderGrid(); }
+  if (d.islandPick !== undefined) { if (S.island) { S.island = ""; return renderGrid(); } return show("islands"); }
+  if (d.mine !== undefined) { S.mine = !S.mine; return renderGrid(); }
+  if (d.variants !== undefined) { S.variants = !S.variants; return renderGrid(); }
+  if (d.star) {
+    mine.has(d.star) ? mine.delete(d.star) : mine.add(d.star); saveMine();
+    openMonster(d.star); renderGrid(); return;
+  }
+});
+$("#q").addEventListener("input", e => { S.q = e.target.value; renderGrid(); });
+$("#qx").addEventListener("click", e => { e.preventDefault(); S.q = ""; $("#q").value = ""; renderGrid(); });
+window.addEventListener("popstate", () => {
+  if (location.hash.startsWith("#m=")) openMonster(decodeURIComponent(location.hash.slice(3)));
+  else closeMonster(true);
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeMonster(); });
+renderGrid();
+if (location.hash.startsWith("#m=")) openMonster(decodeURIComponent(location.hash.slice(3)));
+</script>
+</body>
+</html>
