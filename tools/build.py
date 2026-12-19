@@ -102,12 +102,12 @@ for i in ISLANDS:
     icons[i] = path(i + " Icon.png")
 icons["Paironormal Carnival"] = path("Paironormal Carnival Icon (Major).png")
 els = {e: path(e + " Element.png") for e in ELEMENTS}
-for e in {e for r in recs for e in r["el"]}:
+for e in sorted({e for r in recs for e in r["el"]}):
     els.setdefault(e, path(e + " Element.png"))
 cur = {k: path(v) for k, v in {"coins": "Coins.png", "gems": "Diamonds.png", "relics": "Relics.png",
        "keys": "Keys.png", "shards": "Shards.png", "starpower": "Starpower.png"}.items()}
 meebs = {m: path(m + " Meeb Portrait.png") for m in ["Plasma", "Mech", "Crystal", "Poison", "Shadow"]}
-for m in {x for r in recs for x in (r["syn"] or [])}:
+for m in sorted({x for r in recs for x in (r["syn"] or [])}):
     meebs.setdefault(m, path(m + " Meeb Portrait.png"))
 
 bundle = {
