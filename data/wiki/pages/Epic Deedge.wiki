@@ -1,0 +1,123 @@
+{{Infobox_Monster
+|title             = Epic Deedge
+|image             = Epic Deedge.png
+|element1          = Air
+|element2          = Plant
+|element3          = Water
+|element4          = Cold
+|class             = Epic
+|subclass          = Natural
+|egg               = {{Egg|Epic Deedge}}
+|msm portrait      = Epic Deedge
+|release date      = 2019-01-15
+|release versio    = 2.2.5
+|island(s)         = {{IslandsList|Cold Island|Shugabush Island|Gold Island|Mirror Cold Island}}
+|available         = Level 9
+|beds required     = 4
+|size              = 3 x 3
+|breeding          = {{BreedingCombosInfobox}}
+|likes             = {{LikesList|Quibble|Innertuba|Boss Monument|Barbloo Statue}}
+|breeding time     = {{BreedingTime}}
+|enhanced time     = {{EnhancedBreedingTime}}
+|buying price gem  = 750
+|buying price gem 2= '''Shugabush:''' 1,000
+|selling price coin= 562,500
+|placement xp      = 110,000
+|monster names     = {{List|infobox=True|Bespin|Cydrop|EyeTee|Gumflop|Gloocoze|JoobJoob|Kookooburra|Lo|Lobott|Mitty}}
+|first discovered  = Stinky
+|regular version   = {{Imagelink|Deedge}}
+|rare version      = {{Imagelink|Rare Deedge}}
+}}
+{{Quote|Epic Deedges are born with their head in the clouds, but cranial implants help their intellect reach new heights! These computer-savvy cyclopes make a handy sidekick to any Monster seeking to spruce up a hunk o' junk. Epic Deedge's true passion lies in upgrading its sweet sound equipment with state-of-the-art Shuga Crystal technology, harvested from the sap of [[Shugabush Island]] [[Obstacles|Trees]]. Gritty Shuga Crystals amplify [[Barbloo Statue|Barbloo]]-tooth connectivity at the cost of a few scuffed paws.|Monster Bio}}
+
+==Description==
+'''Epic Deedge''' is a Quad-Element [[Epic Monsters|Epic Monster]] found on [[Cold Island]]. It was added on January 15th, 2019, during [[version 2.2.5]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Bowgart]] and [[Pango]]. By default, its breeding time is 1 day and 17 hours long. Epic Deedge has a great Coin production on Cold Island and is the best Coin producer on [[Shugabush Island]]. On Cold Island, it is only beaten by Monsters with [[Cold Island#Strategy|higher Coin production]] like [[Werdos]], [[Rare Wubbox]], or [[Epic Yool]] depending on your Coin collecting schedule. Also note that unlike Common and [[Rare Monsters|Rare]] Monsters, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Deedge''' is only available for breeding (or buying) during limited time events.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Deedge.
+{{BreedingCombo|header=True|island=Cold Island|Bowgart|Pango|Top}}
+{{BreedingCombo/Entry|island=Shugabush Island|Shugabush|Potbelly|note=May result in a [[Shugabass]]|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|Epic Deedge|Quibble|7||Innertuba|20||Boss Monument|18||Barbloo Statue|13|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 15| 18| 22| 26| 30| 25,920
+| 24| 30| 36| 42| 48| 41,472
+| 36| 45| 54| 63| 72| 62,208
+| 48| 60| 72| 84| 96| 82,944
+| 60| 75| 90|105|120|103,680
+| 72| 90|108|126|144|124,416
+| 84|105|126|147|168|145,152
+| 96|120|144|168|192|165,888
+|108|135|162|189|216|186,624
+|120|150|180|210|240|207,360
+|132|165|198|231|264|228,096
+|144|180|216|252|288|248,832
+|156|195|234|273|312|269,568
+|168|210|252|294|336|294,804
+|180|225|270|315|360|311,040
+|189|236|283|330|378|326,592
+|197|246|295|344|394|339,656
+|201|251|301|351|402|349,845
+|206|257|309|360|412|356,841
+|209|261|313|365|418|360,410
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Thwok|1|Epic Dwumrohl|1|Epic Zuuker|1|Epic Blipsqueak|1|Epic Monculus|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicDeedgeIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicDeedge.gif|[[Mute]]d Epic Deedge
+Epic Deedge Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Deedge Release Promo.png|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Epic Deedge Without Legs.jpg|Image showing Epic Deedge with no feet
+Candy Day.png|Candy Day
+</gallery>
+
+==Notes==
+*Epic Deedge was the first [[Epic Monsters|Epic Monster]] to be released in 2019.
+*Just like its Common and Rare variants, Epic Deedge is confirmed to have no legs or feet.
+*Several features of an original Deedge drawing concept have been incorporated into the Epic Deedge. Initially, the Deedge appeared to have heavy Water Element references as well as Cold Element references.
+*The word "Barbloo-tooth" on the line of its description "Gritty Shuga Crystals amplify Barbloo-tooth connectivity at the cost of a few scuffed paws" is a reference to the real-life wireless technology Bluetooth.
+*Epic Deedge's mechanical head implants may be based on Lobot from Star Wars.
+*Despite Epic Deedge's bio stating it harvests sap from Shugabush Island's trees, it was NOT on Shugabush Island upon its initial release.
+**It was, however, added there on August 4th, 2021, in version 3.2.2, along with the other Epic Naturals.
+
+{{Navbox Monsters|Natural|Quad|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Plant Element]]
+[[Category:Air Element]]
+[[Category:Cold Island]]
+[[Category:Gold Island]]
+[[Category:Natural Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Shugabush Island]]
+[[Category:Instrumental Monsters]]
+[[Category:4 Beds]]
+[[ru:Дидж#Эпический]]

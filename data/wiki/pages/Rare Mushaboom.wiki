@@ -1,0 +1,116 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png 
+|element1           = Bone
+|element2           = Light
+|element3           = Faerie
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2025-04-30
+|release version    = 4.8.1
+|island(s)          = {{IslandsList|Magical Sanctum}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2 
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Mushaboom|Givutawai Tree|Floofy Nest|Cave Crystal Teleporter}}
+|liked by           = {{LikesList|Cahoot}}
+|buying price gem   = 600
+|selling price shard= 400
+|placement xp       = 100,000
+|monster names      = {{List|infobox=True|Brooshia|Embruwza|Fwuutee|Kawfeitti|Marllow|Mownark|S'murshe|Smucky|Wokkiiwoad|Wurttur|Zeeroh}}
+|first discovered   = arjeania79
+|regular version    = {{Imagelink|Mushaboom}}
+}}
+{{Quote|1, 2, 3, 4... tell me that you love a spore! Rare Mushabooms love to classify and categorize the world around them, especially by color and shape. For that reason, they are especially enamored of sugary breakfast cereals, which present the greatest diversity of color and shapes in the Monster World!... or at least in the copse of the [[Monster World#Pocket Dimension|pocket dimension]]. Once the [[Rare Monsters|Rare]] [[Magical Monsters|Magicals]] are done cataloguing and admiring the foodstuffs, they use a highly-developed rostronasus (combination nose and beak) to gorge themselves on their collections. This habit gives rise to its colorful, marshmallow-y appearance. It is a Rare Mushaboom's fondest wish to discover all known cereals, a sentiment captured in the species's special lullaby called "My Moon, My Mon."|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Rare Plinkajou]] on April 30th, 2025 during [[version 4.8.1]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 13 hours, and 30 minutes long. As a Rare Monster, {{PAGENAME}} has a rather good Shard production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Mushaboom]]. The following combinations are:
+{{BreedingCombo|Roarick|Floot Fly|Top}}
+{{BreedingCombo/Entry|Knucklehead|Clackula}}
+{{BreedingCombo/Entry|Osstax|Fluoress|End}}
+Any kind of breeding attempt which includes a Common Mushaboom may fail, and give a {{PAGENAME}}  as a result instead of the Common Mushaboom. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Enchantling|Mushaboom}}
+''(Best choice, 100% chance of a Mushaboom)''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Mushaboom|9||Givutawai Tree|9||Floofy Nest|24||Cave Crystal Teleporter|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|4|5|6|7|8|39
+|6|7|9|10|12|61
+|10|12|15|17|20|95
+|13|16|19|22|26|125
+|16|20|24|28|32|156
+|19|23|28|33|38|187
+|22|27|33|38|44|217
+|26|32|39|45|52|251
+|29|36|43|50|58|281
+|32|40|48|56|64|312
+|35|43|52|61|70|343
+|38|47|57|66|76|373
+|42|52|63|73|84|407
+|45|56|67|78|90|437
+|48|60|72|84|96|468
+|50|62|75|87|100|492
+|52|65|78|91|104|511
+|54|67|81|94|108|526
+|55|68|82|96|110|537
+|56|70|84|98|112|543
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareMushaboomIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareMushaboom.gif|[[Mute]]d Rare Mushaboom
+Rare Mushaboom Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Mushaboom Release Promo.png|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Rare Mushaboom App Store Promo.png|Promotion in the App Store/Google Play Store
+</gallery>
+
+==Notes==
+*The first sentence of {{PAGENAME}}'s bio is a reference to the song ''[[wikipedia:1234 (Feist song)|1234]]'' by [[wikipedia:Feist (singer)|Feist]], who also wrote the song ''[[wikipedia:Mushaboom (song)|Mushaboom]]''.
+**"My Moon, My Mon" in {{PAGENAME}}'s bio is a reference to the song ''[[wikipedia:My Moon My Man|My Moon My Man]]'' also by Feist.
+*{{PAGENAME}} and [[Rare Plinkajou]] were the first Rare Magicals to release on the same day.
+
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Light Element]]
+[[Category:Faerie Element]]
+[[Category:Bone Element]]
+[[Category:Magical Sanctum]]
+[[Category:Endemic Monsters]]
+[[Category:3 Beds]]
+[[ru:Мушабум#Редкий]]

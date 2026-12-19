@@ -1,0 +1,170 @@
+{{Infobox Monster
+|title               = Uuduk
+|image               = Uuduk.png
+|element1            = Earth
+|element2            = Fire
+|element3            = Bone
+|class               = Magical
+|egg                 = {{Egg|Uuduk}}
+|msm portrait        = Uuduk
+|release date        = 2020-04-08
+|release version     = 2.3.9
+|available           = Level 9
+|island(s)           = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|beds required       = 3
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Toe Jammer|Pipes of Cicado|Wubbox Stockpile|Babayag Tower}}
+|liked by            = {{LikesList|Toe Jammer|Clavavera|Rare Uuduk}}
+|orb incubation time = {{TransposeTime}}
+|transpose price coin= 4,000,000
+|buying price gem    = 300
+|selling price coin  = 168,750
+|selling price shard = '''Nexus:'''<br>4,000
+|costumes            = {{CostumesList|Sugar Skull}}
+|placement xp        = 18,000
+|monster names       = {{List|infobox=True|Arundo|Balaban|Cayn|Donax|Kordata|Mey|Reid|Tsiran|Tsirana|Verrt}}
+|first discovered    = Lorenz 4734
+|rare version        = {{Imagelink|Rare Uuduk}}
+}}
+{{Quote|For each year of life, the Uuduk gains an extra vertebra in its slinky spine. The full height of an Uuduk, however, is hidden from view deep beneath the soil: an Uuduk never reveals its age! Wear-and-tear on its impressive blowhorns may hint at the number of birthdays this coy Monster has seen, but it just as easily could indicate how itchy it was that day.|Monster Bio}} 
+
+==Description==
+'''Uuduk''' (/ˈudʊk/ ''OO-dook'') is a Triple-Element [[Magical Monsters|Magical Monster]] that is found on [[Bone Island]] and [[Magical Nexus]]. It was added on April 8th, 2020, during [[version 2.3.9]]. It is best obtained by breeding [[Hawlo]] and [[Noggin]]. By default, its breeding time is 16 hours long. As a Triple-Elemental, Uuduk has a somewhat decent Coin production. The [[Goals|Goal]] for placing your first Uuduk rewards the player with 50,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Uuduk is obtained by Transposing by spending 4,000,000 {{coins}} once fed to level 18. Its Transposing time is 1 day, 10 hours long. Unlike Bone Island, Uuduk does not produce currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Uuduk Memory Sample.mp3]]
+
+Instrument: Bulgarian Duduk 
+
+Uuduk plays a low and deep duduk. 
+
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest RA<br>
+Path: Mid East > Wind > B Duduk > Elements<br>
+Preset: B Duduk Leg
+
+==Breeding==
+'''Uuduk''' requires the elements of [[Earth]] ({{Earth}}), [[Fire]] ({{Fire}}), and [[Bone]] ({{Bone}}). Breeding combinations are as follows:
+{{BreedingCombo|Hawlo|Noggin|Top}}
+{{BreedingCombo/Entry|Peckidna|Kayna}}
+{{BreedingCombo/Entry|Stogg|Clackula|End}}
+:''Of these, [[Hawlo]]+[[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly.''
+
+Uuduk can also be bred in a breeding failures. Some combinations that result in a Uuduk in a breeding failure include:
+{{BreedingCombo|Uuduk|Rare Uuduk}}
+(Best choice, 100% chance of a Uuduk if [[Rare Uuduk]] is unavailable)
+{{BreedingCombo|Uuduk|Plinkajou}}
+(Good choice, very small chance of getting Plinkajou, can also result in an [[Arcorina]] if available)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Toe Jammer|Plinkajou}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Plinkajou}}
+{{UsedInBreeding/Entry|Plinkajou|Arcorina}}
+{{UsedInBreeding/Entry|Thrumble|Rare Kayna}}{{UsedInBreeding/Entry|Thrumble|Rare Noggin}}
+{{UsedInBreeding/Entry|Withur|Rare Noggin}}
+{{UsedInBreeding/Entry|Withur|Rare Clackula}}
+{{UsedInBreeding/Entry|Banjaw|Rare Kayna}}{{UsedInBreeding/Entry|Banjaw|Rare Clackula}}
+{{UsedInBreeding/Entry|Denchuhs|Epic Thrumble}}
+{{UsedInBreeding/Entry|Fwog|Epic Peckidna}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Uuduk|Toe Jammer|4||Pipes of Cicado|10||Wubbox Stockpile|20||Babayag Tower|15|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Uuduk|Toe Jammer||Clavavera||Rare Uuduk}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Uuduk|Sugar Skull|Beat Hereafter}}||25 {{Diamonds}}||45,875 {{Coins}}<br>5 {{Shards}}||November 1st, 2023<br>{{Version|4.1.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins 
+|12|15|18|21|24|6,838
+|19|23|28|33|38|10,745
+|29|36|43|50|58|16,606
+|38|47|57|66|76|21,979
+|47|58|70|82|94|27,352
+|56|70|84|98|112|32,725
+|65|81|97|113|130|38,098
+|75|93|112|131|150|43,959
+|84|105|126|147|168|49,332
+|93|116|139|162|186|54,705
+|102|127|153|178|204|60,078
+|111|138|166|194|222|65,451
+|121|151|181|211|242|71,312
+|130|162|195|227|260|76,685
+|139|173|208|243|278|82,130
+|146|182|219|255|292|86,237
+|152|190|228|266|304|89,652
+|156|195|234|273|312|92,216
+|159|198|238|278|318|94,097
+|161|201|241|281|322|95,132
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Syncopite|2}}
+{{ZappingEggs|Vessels|end=True|Floogull|1|Woolabee|1|Candelavra|1|Drummidary|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+UudukIdle.gif|[[Idle Animations|Idle animation]]
+MutedUuduk.gif|[[Mute]]d Uuduk
+Uuduk Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 84 (Sticker Symphony).png|Sticker 84 (Sticker Symphony)
+Sticker 114 (Stick(l)er for Detail).png|Sticker 114 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Uuduk Concept Art.png
+</gallery>
+
+=== Other ===
+<gallery>
+MSM Discord uuduk.png|The :uuduk: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Uuduk's name is from "[[wikipedia:Duduk|duduk]]," an instrument.
+*An Uuduk can uproot itself with its hands to move, although this is uncommon.<ref>https://youtu.be/6bcg-esbKL4?si=AvT_NkCaj4Y-9Qub</ref>
+*Uuduk and [[Plinkajou]] are the first Magical Monsters to receive costumes.
+*Uuduk was the last Triple-Element Monster on [[Bone Island]] to have a Rare variant.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Magical|Triple}}
+[[Category:Bone Island]]
+[[Category:Earth Element]]
+[[Category:Fire Element]]
+[[Category:Bone Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Common Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Nexus]]
+[[Category:3 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Удудук]]

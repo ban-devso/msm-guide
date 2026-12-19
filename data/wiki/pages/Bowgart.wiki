@@ -1,0 +1,324 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Bowgart
+|image               = <gallery>
+Bowgart.png|Normal
+Bowgart (Mouth Open).png|Open Mouth
+</gallery>
+|element1            = Plant
+|element2            = Water
+|element3            = Cold
+|class               = Natural
+|egg                 = {{Egg|Bowgart}}
+|msm portrait        = Bowgart
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Plant Island|Cold Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Plant Island|Mirror Cold Island}}
+|available           = Level 9
+|beds required       = 3
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Shrubb|Tweedle|Travelers' Sign|Toob|Eerie Remains}}
+|liked by            = {{LikesList|Shrubb|Tweedle|G'joob|Rare Bowgart|Epic Quibble}}
+|buying price gem    = 50
+|buying price gem 2  = '''Colossingum:'''<br>60
+|buying price coin 4 = '''Composer:'''<br>8,000
+|selling price coin  = 16,000
+|selling price coin 2= '''Composer:'''<br>6,000
+|costumes            = {{CostumesList|Ushanka Very Much|Jack Eloper|Oh Ossy!|Bowzo the Clown|Wintergreen Vesture|Wood You Mind}}
+|placement xp        = 8,000
+|monster names       = {{List|infobox=True|Boolu|Chellby|Deveral|Elvin|Fiddles|Jónsi|Julian|Nodon|Ooops|Quadd|Rossiter|Selló|Stringle|Stwings|Yacoub|Zoë}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Bowgart}}
+|epic version        = {{Imagelink|Epic Bowgart}}
+|dawn of fire version= {{Imagelink/DoF|Bowgart|Young}}
+|composer version    = {{Imagelink|Bowgart|Composer}}
+}}
+{{Quote|The Bowgart loves to stand in puddles. It sucks a muddy mixture of [[Earth Element|Earth]] and [[Water Element|Water]] through its feet to feed rapid horn growth. When shed, a horn will be strung and tuned, then replace the Bowgart's old instrument.|Monster Bio}}
+
+==Description==
+'''Bowgart''' is a Triple-Element Monster that is first unlocked on [[Plant Island]]. It is best obtained by breeding two Monsters that have the combined Elements of [[Plant Element|Plant]], [[Water Element|Water]], and [[Cold Element|Cold]]. By default, its breeding time is 12 hours long. As a Triple-Elemental, Bowgart does not have a high Coin production. The [[Goals|Goal]] for placing your first Bowgart rewards the player with 5,000 Coins ({{Coins}}) and 50 Treats ({{Treats}}). Additionally, placing a Bowgart on [[Gold Island]] for the first time rewards the player with 2,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio samples:
+
+Staccato (Memory Game; Plant Island): [[File:Bowgart Memory Sample.mp3]]
+
+Legato (Tribal Island): [[File:Bowgart Legato.mp3]]
+
+Instrument: Cello, Double bass (Plant Island, low notes)
+
+Bowgart's contribution to an Island's song is the equivalent of the upper and lower bowed strings, but it evidently plays its cello primarily and loudly. Bowgart plays its instrument with a spice attack, to give it a somewhat staccato sound. Its top two arms are responsible for the bowing and fingering of the upper string part, and its bottom two arms are responsible for the lower part. On Tribal Island, it slowly moves its bow across the instrument, making the sound longer, playing ''arco'', or with the bow.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Plant_Island|size=80px}}<br>[[Plant Island]]
+|
+*'''Track 1:'''
+**Treble: C D# G C, D# G A#, C D# G G# G D# D
+**Bass: C, D D#, G#, G, D# D C
+*'''Track 2:''' C C C C G# G# G# G# D# D# D# D# G G G G
+*'''Track 3:'''
+**Treble: G G G# G# G G G# G# G G G# G# G G G# G# G G G# G# A# A# G# G# G G F F F F F F, G G G# G# G G G# G# G G G# G# G G G# G# G G G# G# A# A# G# G# G G F F F F F
+***Higher Treble [only plays for the second half of Track 3]: D# D# D# D# D# D# D# D# D# D# D# D# D# D# D# D# D# D# D# D# D# D# D#
+**Bass: C C C C G# G# G# G# D# D# D# D# G G G G C C C C G# G# G# G# D# D# D# D# G G G G
+|-
+|{{Cold_Island|size=80px}}<br>[[Cold Island]]
+|
+*'''Track 1:''' F# F# F, F# F# G#
+*'''Track 2:''' E E D# D# C# C# D#
+*'''Track 3:''' E E E F# E F# E F# E, B B B C# B C# B C# B, E E E F# E F# E F# E, C C C C# C C# C C# C
+|-
+|{{Tribal Island|size=80px}}<br>[[Tribal Island]]
+|
+*'''Track 1:'''
+**Treble: Ab G F Ab G F
+**Bass: Ab C Bb Ab C Bb
+*'''Track 2:''' C B C D Eb D Eb F G F G Eb F Eb F D  C B C D Eb D Eb F G F G Bb F Eb F D.
+|-
+|{{Gold_Island|size=80px}}<br>[[Gold Island]]
+|
+*'''Track 1:''' B E G# B G# E B E B D# G# B G# D# B D# C# E G# C# G# E C# E B E G# B G# E B E A C# E A E C# A C# B E G# B G# E B E B E G# B G# E B E B D# G# B G# D# B D#
+*'''Track 2:''' F# C# F# C# F# C# F# C# F# D F# D F# D F# D F# D F# D F# D F# D G# E G# E G# E G# E F# C# F# C# F# C# F# C# F# D F# D F# D F# D F# D F# D F# D F# D E B E B E B E B F# C# F# C# F# C# F# C# F# D F# D F# D F# D F# D F# D F# D F# D G# E G# E G# E G# E F# C# F# C# F# C# F# C# F# D F# D F# D F# D F# D F# D F# D F# D E B E B E B E B
+*'''Track 3:'''
+**Treble: F# F# F# F# F# F# F# G# G# G# G# G# G# G# G# G# A A A A A A A B B B B B B B B B F# F# F# F# F# F# F# G# G# G# G# G# G# G# G# G# A A A A A A A B B B B B B B B B
+**Bass: F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F# F#
+|}
+Commas indicate when a Monster stops singing in the middle of their track.
+
+{{VSTHeader}}
+;Plant (High Notes), Cold, and Gold Islands
+VST: Kontakt<br>
+CD-Rom/Sample library: Best Service - Peter Siedlaczek's Advanced Orchestra<br>
+'''Complete Orchestral Collection Version:'''<br>
+Path: Complete Classical Collection > Advanced Orchestra > AO Strings<br>
+Preset: 03 AO Cellos
+
+;Plant Island (Low Notes)
+Sound library: Peter Siedlaczek's Advanced Orchestra<br>
+'''Complete Orchestral Collection Version:'''<br>
+Path: Complete Classical Collection > Advanced Orchestra > AO Strings<br>
+Preset: 04 AO Doublebasses
+
+;Tribal Island
+VST: HALion<br>
+Sound library: HALion Symphonic Orchestra<br>
+Preset: Violincelli Legato 10-20 Players
+
+==Breeding==
+'''Bowgart''' can be bred using Monsters that combine to give the Elements [[Plant Element|Plant]], [[Water Element|Water]] and [[Cold Element|Cold]]. Possible combinations:
+{{BreedingCombo|Maw|Potbelly|Top}}
+{{BreedingCombo/Entry|Oaktopus|Mammott}}
+{{BreedingCombo/Entry|Furcorn|Toe Jammer|End}}
+:''Of these, [[Furcorn]] + [[Toe Jammer]] is the best combination, as failing and breeding a Toe Jammer lets you retry the combo almost instantly. [[Maw]] + [[Potbelly]] is a close second, because it has low average times in case of failure.''
+
+Bowgart can also be bred in breeding failures. Some combinations that result in a Bowgart in a breeding failure include:
+{{BreedingCombo|Bowgart|Rare Bowgart}}
+(Best choice, 100% chance of a Bowgart if Rare Bowgart is unavailable)
+{{BreedingCombo|Bowgart|Entbrat|Top}}
+{{BreedingCombo/Entry|Bowgart|Deedge|End}}
+(Good choice, 1% chance of a [[Ghazt]]/[[Grumpyre]])
+{{BreedingCombo|Bowgart|Toe Jammer}}
+(Good choice, slight chance of Bowgart, good if Toe Jammer eggs can be deposited)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Noggin|Entbrat}}
+{{UsedInBreeding/Entry|Noggin|Rare Entbrat}}
+{{UsedInBreeding/Entry|Tweedle|Deedge}}
+{{UsedInBreeding/Entry|Tweedle|Rare Deedge}}
+<!-- Ethereals -->
+{{UsedInBreeding/Entry|Entbrat|Ghazt}}
+{{UsedInBreeding/Entry|Entbrat|Rare Ghazt}}
+{{UsedInBreeding/Entry|Deedge|Grumpyre}}
+{{UsedInBreeding/Entry|Deedge|Rare Grumpyre}}
+<!-- Rare Singles -->
+{{UsedInBreeding/Entry|Pummel|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Pummel|Rare Potbelly}}
+{{UsedInBreeding/Entry|T-Rox|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|T-Rox|Rare Mammott}}
+{{UsedInBreeding/Entry|Clamble|Rare Mammott}}
+{{UsedInBreeding/Entry|Clamble|Rare Potbelly}}
+{{UsedInBreeding/Entry|Spunge|Rare Potbelly}}
+{{UsedInBreeding/Entry|Spunge|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Thumpies|Rare Potbelly}}
+{{UsedInBreeding/Entry|Thumpies|Rare Mammott}}
+{{UsedInBreeding/Entry|Congle|Rare Mammott}}
+{{UsedInBreeding/Entry|Congle|Rare Toe Jammer}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Drumpler|Epic Maw}}
+{{UsedInBreeding/Entry|Shrubb|Epic Oaktopus}}
+{{UsedInBreeding/Entry|Quibble|Epic Dandidoo}}
+{{UsedInBreeding/Entry|Fwog|Epic Pummel}}
+{{UsedInBreeding/Entry|Pango|Epic Deedge}}
+{{UsedInBreeding/Entry|Dandidoo|Epic Grumpyre}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Spunge|Strombonin}}
+{{UsedInBreeding/Entry|Spunge|Rare Strombonin}}
+{{UsedInBreeding/Entry|T-Rox|Punkleton}}
+{{UsedInBreeding/Entry|T-Rox|Rare Punkleton}}
+{{UsedInBreeding/Entry|Clamble|Shugabush}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Bowgart|Shrubb|9|{{LikesIslands|Plant Island}}|Tweedle|4|{{LikesIslands|Cold Island}}|Travelers' Sign|7||Toob|10||Eerie Remains|14|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Bowgart|Shrubb|{{LikesIslands|Plant Island}}|Tweedle|{{LikesIslands|Cold Island}}|G'joob|{{LikesIslands|Plant Island}}|Rare Bowgart||Epic Quibble|{{LikesIslands|Cold Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Bowgart|Ushanka Very Much}}||'''Full'''<br>56,250 {{Coins}}<br>75 {{Medals}}<br>'''Discounted'''<br>37,500 {{Coins}}||28,125 {{Coins}}||September 3rd, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Bowgart|Jack Eloper}}||'''Full'''<br>37 {{Diamonds}}<br>125 {{medals}}<br>'''Discounted'''<br>25 {{Diamonds}}||45,875 {{Coins}}||September 3rd, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Bowgart|Oh Ossy!}}||'''Full'''<br>37 {{Diamonds}}<br>'''Discounted'''<br>25 {{Diamonds}}||45,875 {{Coins}}||September 18th, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Bowgart|Bowzo the Clown|Spooktacle}}||25 {{Diamonds}}||45,875 {{Coins}}||October 16th, 2024<br>{{Version|4.5.0}}
+|-
+|{{Imagelink|Bowgart|Wintergreen Vesture|Festival of Yay}}||25 {{Diamonds}}||45,875 {{Coins}}||December 8th, 2021<br>{{version|3.3.3}}
+|-
+|{{Imagelink|Bowgart|Wood You Mind|SummerSong}}||25 {{Diamonds}}||45,875 {{Coins}}||July 12th, 2023<br>{{Version|3.9.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|7|8|10|12|14|1,890
+|11|13|16|19|22|3,024
+|17|21|25|29|34|4,536
+|22|27|33|38|44|6,048
+|28|35|42|49|56|7,560
+|34|42|51|59|68|9,072
+|39|48|58|68|78|10,584
+|45|56|67|78|90|12,096
+|50|62|75|87|100|13,608
+|56|70|84|98|112|15,120
+|62|77|93|108|124|16,632
+|67|83|100|117|134|18,144
+|73|91|109|127|146|19,656
+|78|97|117|136|156|21,168
+|84|105|126|147|168|22,680
+|88|110|132|154|176|23,814
+|91|113|136|159|182|24,766
+|94|117|141|164|188|25,509
+|96|120|144|168|192|26,019
+|97|121|145|169|194|26,279
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Bona-Petite|6|Dwumrohl|4|Thwok|4|Zuuker|4}}
+{{ZappingEggs|Celestials|Loodvigg|5|Hornacle|4|Blasoom|3|Galvana|3|Glaishur|3|Plixie|3}}
+{{ZappingEggs|Adult Celestials|Adult Hornacle|2|Adult Glaishur|2|Adult Blasoom|2|Adult Galvana|2|Adult Loodvigg|2|Adult Plixie|2}}
+{{ZappingEggs|Vessels|end=True|Kayna|6|Boskus|2|Flowah|1|Whaddle|5|Wynq|4|Rootitoot|2|Tiawa|5|Incisaur|3|Bowhead|1|Tuskski|1|Gnarls|1|Viveine|1}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+BowgartIdle.gif|[[Idle Animations|Idle animation]]
+MutedBowgart.gif|[[Mute]]d Bowgart
+Bowgart Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 32 (Sticker Symphony).png|Sticker 32 (Sticker Symphony)
+Sticker 79 (Stick(l)er for Detail).png|Sticker 79 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Bowgart Concept Art.png|Concept arts
+</gallery>
+===Merchandise===
+<gallery>
+Commonwealth Bowgart Plush.jpg|Commonwealth plush
+Bowgart T-Shirt.jpg|T-shirt
+Bowgart Pendant.jpg|Pendant
+PlayMonster Bowgart Figure.png|Unreleased PlayMonster figure
+</gallery>
+===Parodies===
+<gallery>
+Luigi's Mansion 3 Video Game Parody.png|A ''[[wikipedia:Luigi's Mansion 3|Luigi's Mansion 3]]'' parody: Bowgart's Mansion
+Cuphead Video Game Parody (August 2018).jpg|A ''[[wikipedia:Cuphead|Cuphead]]'' parody: Bowgart
+Kaufmo Meme Parody.png|A parody of the "[https://knowyourmeme.com/memes/jax-look-i-know-we-dont-get-along-but Jax, Look, I Know We Don't Get Along, But...]" meme
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Bowgart.jpg|[[Meet the Monsters]]
+Bowgart Board Game Promo Card (Playing).png|Promo Card
+Bowgart Board Game Concept Art Promo Card.png|Promo Card with concept arts
+Bowgart Comic.jpg|Bowgart stringing its horns
+St. Patrick's Day 2014 Promo.png|Bowgart wearing a green outfit to celebrate St. Patrick's Day
+Bowgart Lab Coat.png|Bowgart wearing a lab coat in maintenance notices
+Bowgart (Furcorn's Jelly Dreams).png|Bowgart in Furcorn's Jelly Dreams
+Epic Bowgart Teaser.gif|A Bowgart turning into its Epic variant via standing in melted ice cream
+Bowgart iOS sticker.gif|iOS sticker
+International Mud Day.png|International Mud Day
+Opposite Day.png|Opposite Day
+Sheetmusic Bowgart Plant1.png|Plant Island sheet music 1
+Sheetmusic, Bowgart, Plant, Track 2.PNG|Plant Island sheet music 2
+Sheetmusic, Bowgart, Plant, Track 3.PNG|Plant Island sheet music 3
+Sheetmusic Bowgart Cold 1.png|Cold Island sheet music 1
+Sheetmusic Bowgart Cold 2.png|Cold Island sheet sheet 2
+Sheetmusic Bowgart Cold 3.png|Cold Island sheet sheet 3
+</gallery>
+
+==Notes==
+*Bowgart's name may be a combination of the monster [[wikipedia:Boggart|Boggart]] and a bow, a tool used on string instruments, such as the one it plays.
+**It could also be named in homage to [[wikipedia:Humphrey_Bogart|Humphrey '''Bogart''']], an American actor.
+**The Russian translation for Bowgart is "Смычорог." It is a combination of the word "смычок," meaning "bow," and "рог," meaning "horn."
+*Bowgart was originally called "Toedello."<ref>https://mysingingmonsters.fandom.com/wiki/Bowgart?diff=prev&oldid=4988</ref>
+**The name would've likely been a combination of "toe" and "cello".
+*In promotional images on the [https://www.facebook.com/MySingingMonsters My Singing Monsters Facebook page,] Bowgart can be seen with its mouth open.
+*Bowgart is drawn with a pronounced overbite, presumably in homage to [[wikipedia:Humphrey_Bogart|Humphrey Bogart]], who shared this facial feature.
+*Although Bowgart's egg is spotted, the fully grown Bowgart is not.
+**It's unknown if this is an error or not.
+*Despite its bio, which describes taking up earth to grow its horns, Bowgart does not contain the [[Earth Element]].
+*Placing a Bowgart on [[Gold Island]] can count toward the "Hatch and place 3 new Bowgarts" [[goal]].
+*In proportion to humans, Bowgart's cello is actually the size of a double bass.
+*Bowgart is the only Triple-Elemental Monster on [[Plant Island]] to not be a percussionist.
+**It is also the only Triple-Element Natural Monster to play a stringed instrument.
+*According to [[Bowhead]]'s bio, Bowgart is related evolutionarily to Bowhead in a family named [[The Bowidae]]. Additionally, Bowgart and Bowhead share plenty of similarities with each other:
+**They both have the word "bow" in their names.
+**They both have the Water, Plant and Cold Element, and lack the Earth element.
+**They both play the cello.
+**They both have four arms.
+*Bowgart's "Wintergreen Vesture" Costume still has the old [[Cold Element]] {{Cold|Old}} sigil on their instrument.
+*Bowgart's fan kit image used to have an error where its legs and lower arm was layered above its body.
+**This was later fixed, with the new image seemingly being taken from the wiki as it is upscaled very large.
+*The product description for one of Bowgart's shirts on Amazon<ref>https://www.amazon.com/My-Singing-Monsters-Bowgart-Premium/dp/B07RW8BP11?th=1&customId=B07536XX75&customizationToken=MC_Assembly_1%23B07536XX75&psc=1</ref> contains what seems to be an extended alternate variant of its Bio. It reads as follows:  ''"A Bowgart's sound is multi-layered and moving. The songs they play are unique; like the instruments they craft for themselves. The Bowgart loves to stand in puddles, absorbing a muddy mixture of earth and wather{{Sic}} up through it's feet to feed the rapid growth of it's horns. Which when shed, will be strung and tuned to become it's awesome new instrument."''
+
+== References ==
+<references />{{Navbox Monsters|Natural|Triple}}
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Cold Element]]
+[[Category:Cold Island]]
+[[Category:Composer Island]]
+[[Category:Gold Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Natural Monsters]]
+[[Category:Plant Element]]
+[[Category:Plant Island]]
+[[Category:Common Monsters]]
+[[Category:Tribal Island]]
+[[Category:Triple Element Monsters]]
+[[Category:Water Element]]
+[[ru:Смычорог]]

@@ -1,0 +1,244 @@
+{{Infobox Monster
+|title                = Theremind 
+|image                = <gallery>
+Theremind.png|Normal
+FloatingTheremind.png|Floating
+</gallery>
+|element1             = Psychic 
+|class                = Magical
+|egg                  = {{Egg|Theremind}}
+|msm portrait         = Theremind
+|release date         = 2019-09-25
+|release version      = 2.3.2
+|island(s)            = {{IslandsList|Psychic Island|Magical Sanctum|Magical Nexus|Mirror Psychic Island}}
+|available            = Level 9 
+|beds required        = 1 
+|size                 = 2 x 2
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Rooba|Fluoress|Flappy Flag|Wubbox Stockpile|Fossil-osaurus}}
+|liked by             = {{LikesList|Tapricorn|Frondley|Hairionette|Hairionette (Minor)|Rare Theremind|Rare Potbelly|Rare Toe Jammer|Rare Kayna}}
+|orb incubation time  = {{TransposeTime}}
+|transpose price coin = 1,000,000
+|buying price coin    = '''Psychic:''' 25,000 
+|buying price gem     = '''Sanctum:''' 325
+|buying price gem 2   = '''Nexus:''' 1,800
+|discount price gem   = '''18% Off<br>(Nexus):'''<br>1,476
+|selling price coin   = '''Psychic:''' 18,750 
+|selling price shard  = '''Sanctum:''' 10
+|selling price shard 2= '''Nexus:''' 1,000
+|costumes             = {{CostumesList|Rhymes with Orange?|Believe in Magic}}
+|placement xp         = 1,000 
+|monster names        = {{List|infobox=True|Amygdahlia|Awblongata|Bellum|Braynid|Kortex|Lohb|Medulla|Nerron|Nurv|Seenapps}}
+|rare version         = {{Imagelink|Rare Theremind}}
+|epic version         = {{Imagelink|Epic Theremind}}
+}}
+{{Quote|The cerebral Theremind hears the inner voices of all Monsters, all the time! While this incessant cross-chatter can be a little confusion for even the most gargantuan of brains, Thereminds benefit from a bottomless well of knowledge and surprisingly intuitive emotional intelligence. But please, if it feels like this [[Psychic Element|Psychic Elemental]] isn't listening to you, have some patience - it may be wrapped up in a conversation miles away!|Monster Bio}}
+
+==Description==
+'''Theremind''' is the Single-Element of Psychic and is found on [[Psychic Island]], [[Magical Sanctum]], and [[Magical Nexus]]. This [[Magical Monsters|Magical Monster]] was added on September 25th, 2019, during [[version 2.3.2]]. It is best obtained by purchasing from the Market for 25,000 Coins ({{Coins}}). By default, its incubation time is 3 hours long. As a Single-Elemental on Psychic Island, Theremind does not have a high Coin production. The [[Goals|Goal]] for placing your first Theremind rewards the player with 5,000 {{Coins}} and 1,000 Treats ({{Treats}}).
+
+On [[Magical Sanctum]], Theremind is best obtained by teleporting when reaching level 15. It is one of the best Shard producers, only being outmatched by the Single-Elemental [[Rare Monsters]].
+
+On [[Magical Nexus]], Theremind is obtained by Transposing from Psychic Island by spending 1,000,000 {{Coins}} once fed to level 18. Its Transposing time is 21 hours long. Unlike Psychic Island and Magical Sanctum, Theremind does not produce currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Theremind Memory Sample.mp3]]
+
+Voice actor: ''Matthew J. Stewart''
+
+On Psychic Island, Theremind sings "Whoa whoa whoa whoa, whoa whoa whoa whooooooa, whoa whoa whoa whoa" in a rapidly fluctuating voice. It sings with  [[Potbelly]] and [[Flowah]]. 
+
+On Magical Sanctum, it goes "Whoa whoa whoa whoa whoa whoa whoa whoa whoa whoa".
+
+On Magical Nexus, it goes "Whoa whoa whoa whoa who whoa whoooooooa".
+
+Although the instrument it's named after, the theremin, is not a vocal instrument, Theremind's voice sounds very much like a vocal representation of a theremin.
+
+{{VSTHeader}}
+
+'''Effects (Psychic Island & Magical Sanctum)'''
+
+VST: Waves Audio SoundShifter
+
+==Breeding==
+Being a Single-Elemental, Theremind has no specific breeding combination. Instead, it is purchasable in the [[Market]] at Level 9. After a Theremind is owned, another Theremind may be bred as a result of breeding failure while trying to breed a Theremind with another monster. Although any other Monster may be used, combinations using a Quad-Elemental will result in a Theremind almost every time. However, unlike with Natural Singles, these combinations still have a chance to result in a Quad Elemental. Examples of this include: 
+{{BreedingCombo|Gloptic|Theremind|Top}}
+{{BreedingCombo/Entry|Enchantling|Theremind|End}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant; and much like most Rares, a Theremind can breed with its Rare counterpart, which will always result in another Theremind. Also note that any combination with Theremind will never result in a Rare Theremind.
+{{BreedingCombo|Theremind|Rare Theremind}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Potbelly|Bonkers}}
+{{UsedInBreeding/Entry|Potbelly|Rare Bonkers}}
+{{UsedInBreeding/Entry|Toe Jammer|Poppette}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Poppette}}
+{{UsedInBreeding/Entry|Kayna|Yuggler}}
+{{UsedInBreeding/Entry|Kayna|Rare Yuggler}}
+{{UsedInBreeding/Entry|Clackula|Xyster}}
+{{UsedInBreeding/Entry|Clackula|Rare Xyster}}
+{{UsedInBreeding/Entry|Fluoress|Cahoot}}
+{{UsedInBreeding/Entry|Fluoress|Rare Cahoot}}
+{{UsedInBreeding/Entry|Floot Fly|Déjà-Jin}}
+{{UsedInBreeding/Entry|Floot Fly|Rare Déjà-Jin}}
+{{UsedInBreeding/Entry|Flowah|Rooba}}
+{{UsedInBreeding/Entry|Flowah|Rare Rooba}}
+{{UsedInBreeding/Entry|Phangler|Periscorp}}
+{{UsedInBreeding/Entry|Phangler|Rare Periscorp}}
+{{UsedInBreeding/Entry|Oaktopus|Tapricorn}}
+{{UsedInBreeding/Entry|Oaktopus|Rare Tapricorn}}
+{{UsedInBreeding/Entry|Roarick|G'day}}
+{{UsedInBreeding/Entry|Roarick|Rare G'day}}
+{{UsedInBreeding/Entry|Osstax|Larvaluss}}
+{{UsedInBreeding/Entry|Osstax|Rare Larvaluss}}
+{{UsedInBreeding/Entry|Knucklehead|Frondley}}
+{{UsedInBreeding/Entry|Knucklehead|Rare Frondley}}
+{{UsedInBreeding/Entry|Rootitoot|Gloptic}}
+{{UsedInBreeding/Entry|Rootitoot|Rare Gloptic}}
+{{UsedInBreeding/Entry|Mushaboom|Enchantling}}
+{{UsedInBreeding/Entry|Mushaboom|Rare Enchantling}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Theremind|Rooba|9|{{LikesIslands|Psychic Island}}|Fluoress|9|{{LikesIslands|Magical Sanctum}}|Flappy Flag|9||Wubbox Stockpile|20||Fossil-osaurus|17|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Theremind|Tapricorn|{{LikesIslands|Psychic Island}}|Frondley|{{LikesIslands|Magical Sanctum}}|Hairionette|{{LikesIslands|Psychic Island}}|Rare Theremind||Rare Toe Jammer|{{LikesIslands|Psychic Island}}|Rare Potbelly|{{LikesIslands|Psychic Island}}|Rare Kayna|{{LikesIslands|Psychic Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Theremind|Rhymes with Orange?|Crescendo Moon}}||20 {{Diamonds}}||37,500 {{Coins}}<br>4 {{Shards}}||January 22nd, 2025<br>{{Version|4.6.2}}
+|-
+|{{Imagelink|Theremind|Believe in Magic|MindBoggle}}||20 {{Diamonds}}||37,500 {{Coins}}<br>4 {{Shards}}||August 6th, 2025<br>{{Version|4.8.6}}
+|}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Psychic Island====
+{{IncomeTable|Coins 
+|4|5|6|7|8|51 
+|6|7|9|10|12|80 
+|9|11|13|15|18|124 
+|12|15|18|21|24|164 
+|15|18|22|26|30|204 
+|18|22|27|31|36|244 
+|21|26|31|36|42|284 
+|24|30|36|42|48|328 
+|27|33|40|47|54|368 
+|30|37|45|52|60|408 
+|33|41|49|57|66|448 
+|36|45|54|63|72|488 
+|39|48|58|68|78|532 
+|42|52|63|73|84|572 
+|45|56|67|78|90|613 
+|47|58|70|82|94|644 
+|49|61|73|85|98|670 
+|50|62|75|87|100|689 
+|51|63|76|89|102|703 
+|52|65|78|91|104|711
+}}
+====Magical Sanctum====
+{{IncomeTable|Shards
+|2|2|3|3|4|20
+|3|3|4|5|6|31
+|4|5|6|7|8|48
+|5|6|7|8|10|64
+|7|8|10|12|14|80
+|9|11|13|15|18|96
+|10|12|15|17|20|112
+|12|15|18|21|24|129
+|13|16|19|22|26|145
+|14|17|21|24|28|161
+|15|18|22|26|30|177
+|16|20|24|28|32|193
+|17|21|25|29|34|210
+|18|22|27|31|36|226
+|19|23|28|33|38|242
+|20|25|30|35|40|254
+|21|26|31|36|42|264
+|22|27|33|38|44|272
+|22|27|33|38|44|278
+|22|27|33|38|44|281
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Plixie|5}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+TheremindIdle.gif|[[Idle Animations|Idle animation]]
+MutedTheremind.gif|[[Mute]]d Theremind
+Theremind Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Stickers===
+<gallery>
+Sticker 74 (Sticker Symphony).png|Sticker 74 (Sticker Symphony)
+Sticker 153 (Summery Stickers).png|Sticker 153 (Summery Stickers)
+Sticker 31 (Winter Stickerland).png|Sticker 31 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Theremind Concept Art.png|Concept art
+</gallery>
+===Merchandise===
+<gallery>
+Theremind T-Shirt.jpg|T-shirt
+Theremind Phone Case.jpg|Phone case
+</gallery>
+===Parodies===
+<gallery>
+Megamind Film Parody.jpg|A ''[[wikipedia:Megamind|Megamind]]'' parody: Theramind
+Courage the Cowardly Dog TV Show Parody.jpg|A ''[[wikipedia:Courage the Cowardly Dog|Courage the Cowardly Dog]]'' parody: Reedling the Musical Dog
+</gallery>
+===Other===
+<gallery>
+Strong.png|Theremind demonstrating its physical strength
+Theremind With Different Eyes.png|Theremind from the Magical Sanctum Trailer
+TheremindWithOrb.png|Theremind holding an orb from [[Magical Nexus]]
+Twitter Wallpaper 5.jpg|Theremind wallpaper
+WinkTheremind.png|The :WinkTheremind: emoji from the My Singing Monsters Official Discord Server
+National Puzzle Day.jpg|National Puzzle Day
+</gallery>
+
+==Notes==
+*Theremind's name comes from the instrument [[wikipedia:Theremin|Theremin]], mind, and possibly remind.
+*As revealed in [https://youtu.be/IgTB6k8SDbQ Episode 57 of My Singing Monsters Live], a group of Thereminds is called a brainstorm.
+*Theremind is currently the only Monster to float/fly while muted, but ''not'' while idle.
+*As [https://www.instagram.com/p/B3kpygJn7KR/ shown] on Instagram, Theremind is capable of lifting at least one ton.
+*A theremin is played without any physical contact from the performer. It has two antennae that the performer merely holds their hands close to control volume and pitch. This may be why Theremind has two mouths that it does not actually touch to make noise. 
+*Theremind is the only Magical Single-Elemental to '''not''' play an instrument. 
+*Theremind is the only [[Psychic Element|Psychic-Elemental Monster]] on Psychic Island to be a vocalist.
+*When listening to Theremind's Magical Sanctum song in the [[Recording Studio]], you can hear a quiet flute noise in the background, which is most likely [[Floot Fly]].
+*Theremind was the first Magical Monster to get a [[Rare Theremind|Rare variant]].
+*For some odd reason, Theremind on [[Psychic Island]] sings in E minor instead of A minor.
+** This seems to make Theremind sound out of tune with the Psychic Island song compared to most of the ''other'' monsters on that Island.
+*Theremind is the first (and currently only) magical to get more than one costume.
+*Theremind's "Believe in Magic" costume appears to be based off of Matilda from the 1988 novel ''[[wikipedia:Matilda (novel)|Matilda]]''.
+
+{{Navbox Monsters|Magical|Single}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Magical Sanctum]]
+[[Category:Monsters with Costumes]]
+[[Category:Common Monsters]]
+[[Category:Psychic Element]]
+[[Category:Psychic Island]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Терменум]]

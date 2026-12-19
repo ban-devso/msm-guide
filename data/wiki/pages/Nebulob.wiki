@@ -1,0 +1,194 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title               = Nebulob
+|image               = Nebulob.png
+|element1            = Plasma
+|element2            = Mech
+|class               = Ethereal
+|egg                 = {{Egg|Nebulob}}
+|msm portrait        = Nebulob
+|release date        = 2013-09-04
+|release version     = 1.2.0
+|island(s)           = {{IslandsList|Ethereal Island|The Colossingum|Plasma Islet|Mech Islet}}
+|available           = Level 9
+|beds required       = 10
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = '''Ethereal:'''<br>{{BreedingTime}}<br>'''Islets:'''<br>{{BreedingTime|Nebulob (Islets)}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Grumpyre|Whaill|Yooreek|Gaddzooks|Vhenshun|Lowb|Auglur|Fossil-osaurus|Tree Forte Tower|Toob}}
+|liked by            = {{LikesList|Reebro|Yooreek|Gaddzooks|Auglur|Rare Nebulob}}
+|buying price gem    = '''Ethereal:'''<br>1,250
+|buying price gem 2  = '''Islets:'''<br>2,000
+|buying price gem 3  = '''Colossingum:'''<br>1,350
+|discount price gem  = '''50% Off<br>(Ethereal):'''<br>625
+|discount price gem 2= '''50% Off<br>(Colossingum):'''<br>675
+|dish-harmonization price shard = 4,000
+|selling price shard = '''Ethereal:'''<br>600
+|selling price shard 2= '''Islets:'''<br>250
+|selling price coin 4= '''Colossingum:'''<br>937,500
+|costumes            = {{CostumesList|Sticky Handed|Air Purifier|Mega Mon|1derland Shocker|Shake 'n' Flake}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Astrog|Breethurb|Cosmo|Herbie|Krouse|Orbuson|Oxygon|Phog|Sven|Tanka|Thuloo|Wilhelm|Yo-hann|Yuri|Zib}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Nebulob}}
+|epic version        = {{Imagelink|Epic Nebulob}}
+|composer version    = {{Imagelink|Nebulob|Composer}}
+}}
+{{Quote|The little-understood Nebulob is one of the few Monsters born without a predisposition to music. Instead, it is something that the Nebulob works on all its life, constantly researching new and exciting genres to learn from and experiment with. The elaborate exo-suit it dons aids in the creation of its own special style, a dulcet mix of machine and spirit. If pressed, the Nebulob will confess its favorite musical genre as 'Rhythm & Ooze.'|Monster Bio}}
+
+==Description==
+'''Nebulob''' is a Double-Element [[Ethereal Monsters|Ethereal Monster]] that is found on [[Ethereal Island]], [[Plasma Islet]] and [[Mech Islet]]. It was added alongside [[Whisp]] and [[Arackulele]] on September 4th, 2013, during [[version 1.2.0]]. It is best obtained by breeding [[Ghazt]] and [[Reebro]]. By default, its breeding time is 1 day and 18 hours long. As a Double-Element Ethereal, Nebulob does not have a high Shard production. The [[Goals|Goal]] for placing your first Nebulob rewards the player with 100,000 Coins ({{Coins}}).
+
+On [[Plasma Islet]] and [[Mech Islet]], Nebulob can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 20 hours long. As a Double-Element Ethereal Monster, Nebulob does not have a high Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Audio sample: [[File:Nebulob Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]] ([[Ethereal Island]]), [[Celestyn]] ([[Plasma Islet]], [[Mech Islet]])
+
+On Ethereal Island, Nebulob sings "Shaba daba daba dep a adep-dawm , shaba deba daba dep a adep-dawm". 
+
+On Plasma Islet, Nebulob sings " Shaba-daba yada dada DAH, dah. Shada-dadep adep da YAA-aa. Shaba-daba yapa-papa PAH, Shana-naya, Shana-daba dada adep, adep pip-pow. Its next track then sings "Shaba daba" with varying volume. 
+
+On Mech Islet, Nebulob sings “Shabada-dabada, shabada dow” in varying pitches. 
+
+Nebulob sings gibberishly with a futuristic-sounding tone, similarly to [[Cybop]], but with a more clear and much faster singing voice, with a singing timbre similar to [[Phangler]]. It might sound like it is whispering at one point.
+
+{{VSTHeader}}
+; '''Effects (Mech Islet)'''
+
+VST: kHs Phaser
+
+==Breeding==
+'''Nebulob''' can be bred using a combination of two Single-Element [[Ethereal Monsters]]. The combination is:
+{{BreedingCombo|Ghazt|Reebro}}
+
+Nebulob can also be bred in breeding failures. Some combinations that result in a Nebulob in a breeding failure include:
+{{BreedingCombo|Nebulob|Rare Nebulob}}
+(Best choice, 100% chance of a Nebulob if [[Rare Nebulob]] is unavailable)
+
+Nebulob can also be bred with a Single-Element Ethereal Monster if you already own it.
+{{BreedingCombo|Nebulob|Ghazt|Top}}
+{{BreedingCombo/Entry|Nebulob|Grumpyre}}
+{{BreedingCombo/Entry|Nebulob|Reebro}}
+{{BreedingCombo/Entry|Nebulob|Jeeode|note=Can also result in a [[Monculus]] or a [[Rare Monculus]] if either are available.}}
+{{BreedingCombo/Entry|Nebulob|Humbug|End}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Fung Pray|Epic Grumpyre|island=Ethereal Island}}
+{{UsedInBreeding/Entry|Kazilleon|Epic Whisp}}
+{{UsedInBreeding/Entry|Boodoo|Epic Fung Pray}}
+{{UsedInBreeding/Entry|Jeeode|Monculus}}
+{{UsedInBreeding/Entry|Jeeode|Rare Monculus}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Nebulob|Grumpyre|9|{{LikesIslands|Ethereal Island}}|Whaill|19|{{LikesIslands|Plasma Islet}}|Yooreek|19|{{LikesIslands|Plasma Islet|Mech Islet}}|Gaddzooks|19|{{LikesIslands|Plasma Islet|Mech Islet}}|Vhenshun|19|{{LikesIslands|Mech Islet}}|Lowb|19|{{LikesIslands|Plasma Islet|mystery=true}}|Auglur|19|{{LikesIslands|Mech Islet|mystery=true}}|Fossil-osaurus|17|{{LikesIslands|Ethereal Island}}|Tree Forte Tower|17|{{LikesIslands|Ethereal Island}}|Toob|10|{{LikesIslands|Ethereal Island|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Nebulob|Reebro|{{LikesIslands|Ethereal Island|Mech Islet}}|Yooreek|{{LikesIslands|Plasma Islet|Mech Islet}}|Gaddzooks|{{LikesIslands|Plasma Islet|Mech Islet}}|Auglur|{{LikesIslands|Plasma Islet|Mech Islet}}|Rare Nebulob|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Nebulob|Sticky Handed}}||'''Full'''<br>75 {{Shards}}<br>200 {{medals}}<br>'''Discounted'''<br>50 {{Shards}}||75,000 {{coins}}<br>8 {{Shards}}||October 11th, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|Nebulob|Air Purifier}}||'''Full'''<br>45 {{diamonds}}<br>'''Discounted'''<br>30 {{diamonds}}||56,250 {{Coins}}<br>6 {{shards}}||October 12th, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|Nebulob|Mega Mon}}||'''Full'''<br>52 {{diamonds}}<br>'''Discounted'''<br>35 {{diamonds}}||65,625 {{Coins}}<br>7 {{shards}}||November 16th, 2023<br>{{Version|4.1.1}}
+|-
+|{{Imagelink|Nebulob|1derland Shocker}}||N/A||183,500 {{coins}}<br>16 {{Shards}}||TBD
+|-
+|{{Imagelink|Nebulob|Shake 'n' Flake|Festival of Yay}}||40 {{Diamonds}}||75,000 {{coins}}<br>8 {{Shards}}||December 11th, 2024<br>{{Version|4.6.0}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|32
+|5|6|7|8|10|51
+|7|8|10|12|14|77
+|10|12|15|17|20|102
+|12|15|18|21|24|128
+|14|17|21|24|28|154
+|17|21|25|29|34|179
+|19|23|28|33|38|205
+|22|27|33|38|44|230
+|24|30|36|42|48|256
+|26|32|39|45|52|282
+|29|36|43|50|58|307
+|31|38|46|54|62|333
+|34|42|51|59|68|358
+|36|45|54|63|72|384
+|37|46|55|64|74|403
+|39|48|58|68|78|419
+|40|50|60|70|80|431
+|41|51|61|71|82|440
+|41|51|61|71|82|444
+}}
+
+===Feeding Monsters===
+{{Feeding|40|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+NebulobIdle.gif|[[Idle Animations|Idle animation]]
+MutedNebulob.gif|[[Mute]]d Nebulob
+Nebulob Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Concept Art===
+<gallery>
+Nebulob Concept Art.png|Concept art
+Ethereal Monsters Concept Art 2.png|More Concept art
+</gallery>
+
+===Parodies===
+<gallery>
+Lightyear Film Parody (January 2023).jpg|A ''[[wikipedia:Lightyear (film)|Lightyear]]'' parody: Nebulob
+The Hitchhiker's Guide to the Galaxy Film Parody.jpg|A ''[[wikipedia:The Hitchhiker's Guide to the Galaxy|The Hitchhiker's Guide to the Galaxy]]'' parody: Nebulob's Guide to the Galaxy
+The Karate Kid Film Parody.jpg|A ''[[wikipedia:The Karate Kid|The Karate Kid]]'' parody.
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Nebulob.jpg|[[Meet the Monsters]]
+Nebulob Out of the suit.png|Nebulob not wearing its suit
+Nebulob sunbathing with Tyson.jpg|Nebulob not wearing its suit and sunbathing with Monster-Handler Tyson
+Pop Quiz - Nebulob (5.11.24).jpg|Nebulob presenting the Monsterple Choice.
+Ethereal Group Photo.png|All pre-Workshop Ethereals together
+Nebulob (Jammer Splash).png|Jammer Splash
+Inventors Month.png|Inventors Month
+</gallery>
+
+==Notes==
+*Nebulob's name is likely a portmanteau of "nebula", a cloud of dust in outer space, which is similar to what is inside its head and arms, and "blob", referencing the Monster's blob-like head.
+*There is a glitch when using the [[Buyback]] feature that will make repurchased Nebulobs disappear after leaving [[Ethereal Island]].
+*Nebulob's eyes are completely two-dimensional; when it closes them, they appear to be gone.
+*Nebulob's bio states that its favorite music genre is "Rhythm and Ooze", which is a reference to the music genre rhythm and blues.
+*In the [[Life-Formula]] 2023 trailer, Nebulob was seen without the torso part of its suit. Its body underneath the mech suit appears to be identical to one of its eyes. This mistake was made canon in the June 2023 My Singing Monsters Live episode.
+**This also occurred in the Life-Formula 2024 Handler Short.
+*In a video posted by the My Singing Monsters Youtube channel called [https://youtu.be/3rU8KBFMhIQ Department of Monstrous Anomalies - "Beached Thing"], Nebulob's voice synthesizer and body shell are found ditched at a beach, buried in sand. One major point made during that video is that Nebulob weighs approximately 285 pounds or 129 kilograms.
+*Nebulob is the first Double-Element Ethereal to appear on multiple [[Ethereal Islets]].
+*In it's Plasma Islet sound, you can hear faint warbling sounds in the background, This is likely not intentional.
+
+{{Navbox Monsters|Ethereal|Double}}
+[[ru:Небулоб]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Island]]
+[[Category:Mech Element]]
+[[Category:Plasma Element]]
+[[Category:Common Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:6 or More Beds]]
+[[Category:Plasma Islet]]
+[[Category:Mech Islet]]

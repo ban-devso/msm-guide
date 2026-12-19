@@ -1,0 +1,129 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Plant
+|element2           = Earth
+|element3           = Cold
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2020-01-15
+|release version    = 2.3.5
+|island(s)          = {{IslandsList|Plant Island|Earth Island|Gold Island|Mirror Plant Island|Mirror Earth Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 1 x 1
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Do|Ockulo Tree|Travelers' Sign|Cold Globe}}
+|buying price gem   = 500
+|selling price coin = 375,000
+|costumes           = {{CostumesList|D.I.Y.-zard}}
+|placement xp       = 10,000
+|monster names      = {{List|infobox=True|ArrPeeJee|Blistrrr|Dunjun|Equitez|Hippeis|Homarus|Lawbsterio|Phoerge|Spyke|Vullcan}}
+|first discovered   = Sir Raymond
+|regular version    = {{Imagelink|Clamble}}
+|rare version       = {{Imagelink|Rare Clamble}}
+}}
+{{Quote|Epic Clambles have the sinister countenance of a fearsome villain, all spikes and wrought iron, locked in a perpetual battle with a virtuous knight. In truth, this feudal roleplaying is just that: a play! When not engaged in theatrical LARP-ing, Epic Clambles enjoy quiet time in the garden - though pruning the withering foliage on the scorching [[Earth Island]] has cursed this [[Epic Monsters|Epic]] with a blistering bouquet of claw boils.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Epic Monsters|Epic Monster]]. It was added on January 15th, 2020, during [[version 2.3.5]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 21 hours long. Although an Epic Monster, {{PAGENAME}} still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Plant Island|Pummel|Maw|Top}}
+{{BreedingCombo/Entry|island=Earth Island|PomPom|Furcorn|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Do|10||Ockulo Tree|13||Travelers' Sign|7||Cold Globe|16|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|D.I.Y.-zard|SummerSong}}||35 {{Diamonds}}||65,625 {{Coins}}||July 17th, 2024<br>{{Version|4.3.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 14| 17| 21| 24| 28| 3,744
+| 21| 26| 31| 36| 42| 5,990
+| 33| 41| 49| 57| 66| 8,986
+| 44| 55| 66| 77| 88|11,980
+| 54| 67| 81| 94|108|14,976
+| 65| 81| 97|113|130|17,972
+| 75| 93|112|131|150|20,966
+| 87|108|130|152|174|23,962
+| 98|122|147|171|196|26,956
+|108|135|162|189|216|29,952
+|119|148|178|208|238|32,948
+|129|161|193|225|258|35,942
+|141|176|211|246|282|38,938
+|152|190|228|266|304|41,932
+|162|202|243|283|324|44,928
+|170|212|255|297|340|47,174
+|176|220|264|308|352|49,060
+|182|227|273|318|364|50,532
+|185|231|277|323|370|51,542
+|188|235|282|329|376|52,058
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Tympa|2|Epic Poewk|1|Epic Maulch|1|Epic Monculus|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicClambleIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicClamble.gif|[[Mute]]d Epic Clamble
+Epic Clamble Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Clamble Release Promo.jpg|Release Promo
+Sticker 123 (Summery Stickers).png|Sticker 123 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Epic Clamble Teaser.gif|Teaser
+Epic Clamble Gardening.jpg|Epic Clamble gardening
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the first Monster to be released in 2020, as well as the 2020s.
+*{{PAGENAME}} was the last [[Epic Monsters|Epic]] Triple-Element [[Natural Monsters|Natural Monster]] to be released in game.
+
+{{Navbox Monsters|Natural|Triple|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Cold Element]]
+[[Category:Plant Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Natural Monsters]]
+[[Category:1x1 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Раковица#Эпическая]]

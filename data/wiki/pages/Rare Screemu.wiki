@@ -1,0 +1,98 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Electricity
+|class                 = Rare
+|subclass              = Supernatural Monsters{{!}}Supernatural
+|msm portrait          = {{PAGENAME}}
+|release date          = 2024-02-28
+|release version       = 4.1.3
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|negative polarity from= Rare Pixolotl
+|positive polarity from= Rare Creepuscule
+|negative polarity to  = Rare Zuuker
+|positive polarity to  = Rare Blipsqueak
+|wublin inventory      = {{EggInventoryInfobox}}
+|unlock price key      = 5
+|fill price gem        = 1,000
+|fill price wildcard   = 25
+|limit                 = 3
+|selling price coin    = 930,000
+|monster names         = See [[Screemu]]
+|first discovered      = Karlos/YOUTUBE
+|regular version       = {{Imagelink|Screemu}}
+}}
+{{Quote|It's not often that a full-grown [[Gigacheep Nest|Gigacheep]] soars overhead... but when it happens, it's an experience not easily forgotten. That must've been what happened to inspire the design of the Rare Screemu; the Monster would like to think that it was a spitting image of the fledgling form of the avian Titan... but in truth, it's a bird-brained notion that it could ever pass for anything other than a Rare Wublin.|Monster Bio}}
+
+==Description==
+{{PAGENAME}} is a [[Rare Monsters|Rare]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Adult Glaishur]] on February 28th, 2024, during [[version 4.1.3]]. As a Rare Wublin, it is obtained by evolving an awakened Common [[Screemu]] by spending 5 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Rare Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+{{PAGENAME}} is obtained by evolving its Common variant using 5 Keys ({{Keys}}). Then, you will be able to fill up the Wublin again, using eggs of the Rare variants of the Common Monster. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Rare Shellbeat|1|Rare Spunge|3|Rare Quibble|3|Rare Shrubb|3}}
+{{DiamondFilling|Rare Wublin|1,000|25}}
+
+==Income==
+{{IncomeHeader/Wublin|rare|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for {{PAGENAME}} is randomly selected from the 4 Currencies it can produce. The chances to get each Currency are detailed below. Datapoints are the number of recorded collections; the higher the number of datapoints, the more accurate the data is.
+{|class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+style="text-align:center"|{{PAGENAME}}'s Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds
+!Datapoints
+|-
+|TBA%
+|TBA%
+|TBA%
+|TBA%
+|TBA
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Rare Pixolotl|Rare Creepuscule|Rare Zuuker|Rare Blipsqueak}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareScreemuIdle.gif|[[Idle Animations|Idle animation]]
+RareScreemuEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedRareScreemu.gif|[[Mute]]d Rare Screemu
+Rare Screemu Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Screemu Release Promo.png|Release Promo
+State of Shock 2024 Sale Promo (Rare Screemu).png|"State of Shock" promotion
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Rare Screemu (3.2.24).jpg|Rare Screemu presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Each Rare Wublin's design ties into a current event in the Monster World. {{PAGENAME}}'s design and bio references [[Gigacheep Nest]], as it released right after [[Season of Love]] 2024.
+**Technically, {{PAGENAME}} is based on the Gigacheep itself rather than Season of Love or the island skin, making it the first Rare Wublin to be based on something other than an Element or a seasonal event.
+*When {{PAGENAME}} first released, its Book of Monsters icon mistakenly used an early version of its design with a red mouth and pink tongue. This was fixed shortly after.
+
+{{Navbox Monsters|Supernatural|Rare}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Electricity Element]]
+[[Category:Endemic Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Wublin Island]]
+[[ru:Визгэму#Редкий]]

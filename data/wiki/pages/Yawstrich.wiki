@@ -1,0 +1,183 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Yawstrich
+|image                 = Yawstrich.png
+|egg                   = {{Egg|Yawstrich}}
+|msm portrait          = Yawstrich
+|release date          = 2014-08-12 (PS Vita)
+2019-09-04 (Mobile)
+|release version       = 2.3.2
+|available             = Level 9
+|island(s)             = {{IslandsList|Air Island|Mythical Island|Mirror Air Island}}
+|beds required         = 3
+|element1              = Mythical
+|class                 = Mythical
+|size                  = 1 x 1
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Scups|G'joob|Mountain Morsel|Wubbox Stockpile|Jarhead}}
+|liked by              = {{LikesList|G'joob|Sporerow|Rare Yawstrich|Epic Wubbox (Air Island)}}
+|buying price gem      = '''Air:'''<br>225
+|buying price gem 2    = '''Mythical:'''<br>500
+|discount price gem    = '''50% Off<br>(Air):'''<br>112
+|discount price gem 2  = '''50% Off<br>(Mythical):'''<br>250
+|selling price coin    = 168,750
+|costumes              = {{CostumesList|First Date}}
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Britt|Emoodle|Eulalia|Jodel|Knek|Looloo|Nidz|Odelay|Puckett|Raytitte|Setto|Strootheo|Thethoor|Throwdle}}
+|first discovered      = twiixo
+|rare version          = {{Imagelink|Rare Yawstrich}}
+|epic version          = {{Imagelink|Epic Yawstrich}}
+|dawn of fire version  = {{Imagelink/DoF|Yawstrich|Young}}
+}}
+{{Quote|The Yawstrich is a highly specialized Monster that can only inhabit the lofty perches of [[Air Island]]. Sporting four wings and one solitary leg, it has an innate mastery of balance. Despite these unique traits, the Yawstrich is most easily recognized by the shrill and unmistakable call it makes to announce its presence and communicate with other Monsters.|Monster Bio}}
+
+==Description==
+'''Yawstrich''' is a [[Mythical Monsters|Mythical Monster]] that is first found on [[Air Island]] and can be [[Teleporting|teleported]] to [[Mythical Island]] once fed to level 15. It was added to the PS Vita version of the game on August 12th, 2014 and to the mobile version of the game on September 4th, 2019, along with [[G'joob]], during [[version 2.3.2]]. Yawstrich is obtained by breeding [[T-Rox]] and [[Scups]]. By default, its incubation time is 1 day and 4 hours long. Despite being an elusive Mythical Monster, Yawstrich does not have a high Coin production. The [[Goals|Goal]] for placing your first Yawstrich rewards the player with 5 {{Diamonds}}.
+
+==Song==
+Audio: [[File:Yawstrich Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]] ([[Air Island|Air]]), [[Tom Meikle]] ([[Mythical Island|Mythical]])
+
+Yawstrich contributes an emphatic, resonant alto-falsetto voice with high vibrato. Its Mythical Island tracks are significantly more controlled, almost to an operatic degree.
+
+Contrary to the popular belief that Yawstrich constitutes yodeling, the technique in question is usually defined as a loud or repeated fluctuation between two different vocal registers, usually chest voice and falsetto. Yawstrich, rather, remains in the same register throughout each of its tracks.
+
+On Air Island, Yawstrich goes "lee, lo-del-lo-del-lai, lo-del-lo-del-leeee".
+
+On Mythical Island, it goes "yo-del-lee, yo-del-lai, yo-del-lee-heeee~" and "yo-de-le-ee".
+
+
+==Breeding==
+On [[Air Island]], Yawstrich can be obtained by breeding Scups and T-Rox. Note that it's not a 100% success rate, but the chances can be increased with [[Wishing Torch|Wishing Torches]].
+{{BreedingCombo|Scups|T-Rox}}
+''(Note that this combo can result in [[Rare Scups]], [[Rare T-Rox]], [[Rare Noggin]], or [[Rare Toe Jammer]] if they’re available.)''
+
+On [[Mythical Island]], a duplicate Yawstrich can be obtained via unsuccessful breeding for a [[Sporerow]], which has only one combination:
+{{BreedingCombo|Cataliszt|Yawstrich}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Cataliszt|Sporerow}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Sporerow}}
+{{UsedInBreeding/Entry|Cataliszt|Epic G'joob}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Wheezel}}
+<!--New combos should be placed above this line-->
+{{UsedInBreeding/Entry|Cataliszt|Yawstrich}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Yawstrich}}
+{{UsedInBreeding/Entry|Cataliszt|Cataliszt}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Cataliszt}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Cataliszt}}
+|-
+|}
+
+==Likes==
+{{MonsterLikes|Yawstrich|Scups|7|{{LikesIslands|Air Island}}|G'joob|9|{{LikesIslands|Mythical Island}}|Mountain Morsel|10||Wubbox Stockpile|20||Jarhead|21|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Yawstrich|G'joob|{{LikesIslands|Mythical Island}}|Sporerow|{{LikesIslands|Mythical Island}}|Rare Yawstrich||Epic Wubbox (Air Island)|{{LikesIslands|Air Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Yawstrich|First Date|Season of Love}}||40 {{Diamonds}}||75,000 {{Coins}}||January 26th, 2022<br>{{Version|3.3.4}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|7|8|10|12|14|2,856
+|11|13|16|19|22|4,570
+|17|21|25|29|34|6,854
+|22|27|33|38|44|9,139
+|28|35|42|49|56|11,424
+|34|42|51|59|68|13,709
+|39|48|58|68|78|15,994
+|45|56|67|78|90|18,278
+|50|62|75|87|100|20,563
+|56|70|84|98|112|22,848
+|62|77|93|108|124|25,133
+|67|83|100|117|134|27,418
+|73|91|109|127|146|29,702
+|78|97|117|136|156|31,987
+|84|105|126|147|168|34,272
+|88|110|132|154|176|35,986
+|91|113|136|159|182|37,411
+|94|117|141|164|188|38,481
+|96|120|144|168|192|39,266
+|97|121|145|169|194|39,698
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Vhamp|3}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Yawstrich is not required for the Celestial to ascend. Also note that [[Mythical Monsters]], like Yawstrich, cannot be zapped from [[Mythical Island]].
+
+==Gallery==
+===In-Game===
+<gallery>
+YawstrichIdle.gif|[[Idle Animations|Idle animation]]
+MutedYawstrich.gif|[[Mute]]d Yawstrich
+Yawstrich Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+PS Vita Content Release Promo.jpg|Release Promo
+PS Vita Content Release Mailbox Message.png|Release Mailbox message.
+</gallery>
+===Stickers===
+<gallery>
+Sticker 60 (Summery Stickers).png|Sticker 60 (Summery Stickers)
+Sticker 91 (Stick(l)er for Detail).png|Sticker 91 (Stick(l)er for Detail)
+Sticker 69 (Winter Stickerland).png|Sticker 69 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Yawstrich Card.png|Yawstrich Card 1
+Yawstrich Board Game Promo Card (Crowing).png|Yawstrich Card 2
+Yawstrich Board Game Promo Card (Lovestruck).png|Yawstrich Card 3
+Yawstrich Board Game Concept Art Promo Card.png|Yawstrich Concept Card
+Pop Quiz - Yawstrich (10.1.22).jpg|Yawstrich presenting the Monsterple Choice pop quiz
+International Wig Day.png|International Wig Day
+Twitter Wallpaper 7.jpg|[[Month of the Mythical]] wallpaper
+Weird Al Yawstrich.jpg|Weird Al Yawstrich, as a backup for Weird Al Yankovic in the [[Fyre Oasys Festyval]].
+Yawstare.png|The :yawstare: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes== 
+*Yawstrich's name is a portmanteau of "yawp" (a harsh cry) and "ostrich," a large, flightless bird.
+*Big Blue Bubble signed a contract with Sony permitting Yawstrich and [[G'joob]] to be only on the PlayStation®Vita version of the game.<ref>PS Vita exclusives to remain exclusive, [https://www.twitch.tv/videos/335885448?t=03h53m00s Big Blue Bubble - Extra Life 2018 - Part 1 video @ 3h53m]</ref> However, as of the 2.3.2 anniversary update, it became available across all devices.
+**Despite being available on [[Mythical Island]] as of [[version 3.7.1]], its bio still references it as being only able to inhabit [[Air Island]].
+*Yawstrich is very similar in sound, name, and appearance to [[Screemu]], since both are based on ratites.
+**Yawstrich's voice also sounds very similar to that of [[Plixie/DoF|Plixie]], specifically the version from [[Dawn of Fire]].
+*Yawstrich was the first Monster to have only one foot.
+*Yawstrich is the only Monster besides the [[Dipsters]] on Air Island to have a 1 x 1 space.
+*Yawstrich, alongside [[G'joob]] (the only other Mythical Monster at the time), was made significantly louder in [[version 3.2.0]], however, the second half of its song was cut off. This was fixed on June 25th, 2021.
+*Yawstrich is the only monster on the [[Natural Islands]] to not play with [[Epic Wubbox]].
+*Yawstrich is the only non-Dream Mythical Monster to not have a Monster family.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Mythical|Single}}
+[[Category:Air Island]]
+[[Category:Mythical Monsters]]
+[[Category:PS Vita]]
+[[Category:Common Monsters]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:3 Beds]]
+[[ru:Стравок]]

@@ -1,0 +1,150 @@
+{{Infobox Monster
+|title                 = Gaddzooks
+|image                 = Gaddzooks.png
+|element1              = Plasma
+|element2              = Mech
+|element3              = Crystal
+|class                 = Ethereal
+|egg                   = {{Egg|Gaddzooks}}
+|msm portrait          = Gaddzooks
+|release date          = 2023-10-11
+|release version       = 4.1.0
+|island(s)             = {{IslandsList|Ethereal Workshop|Plasma Islet|Mech Islet|Crystal Islet}}
+|available             = Level 19
+|beds required         = 15
+|size                  = 2 x 2
+|synthesis             = {{SimpleSynthesisCombo|Plasma|Mech|Crystal}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|breeding time         = {{BreedingTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|Meebkin|Ghazt|Nebulob|Sox|Bellowfish|Reebro|Bogle|Jeeode|Jarhead|Leafy Sea Dragon|Bottomless Pit}}
+|liked by              = {{LikesList|Yooreek|Nebulob|Sox|Bogle|Jeeode|Fung Pray|Rare Gaddzooks}} 
+|buying price gem      = '''Workshop:'''<br>1,800
+|buying price gem 2    = '''Islets:'''<br>3,000
+|selling price shard   = '''Workshop:'''<br>275
+|selling price shard 2 = '''Islets:'''<br>500
+|synthesis price shard = 2,500
+|dish-harmonization price shard = 6,000
+|placement xp          = 275,000
+|monster names         = {{List|infobox=True|Ahamay|Dequoit|Ficvirth|Fooey|Jildzan|Pshaw|Rhemoh|Steve|Waerthek|Zounds}}
+|first discovered      = Monv
+|rare version          = {{Imagelink|Rare Gaddzooks}}
+}}
+{{Quote|The instability present in all Triple-Element [[Ethereal Monsters|Ethereals]] is no better represented than in the Gaddzooks. Every snap of their jaws and tap of their feet threatens to shatter its very form, and yet this Monster is able to keep it together and perform. An outlier in the Monster World as far as double-headedness goes, both of the Gaddzook brainstems get along famously and are always totally in sync with one another (we suppose you'd have to be in order to attain that level of percussive prowess). This cheerfulness and amicability extends to friendships with its fellow Ethereals as well, particularly the closely-related [[Yooreek]].|Monster Bio}}
+
+==Description==
+'''Gaddzooks''' is a Triple-Element Ethereal Monster that is found on [[Ethereal Workshop]], [[Plasma Islet]], [[Mech Islet]], and [[Crystal Islet]]. It was added alongside [[Blarret]], [[Auglur]], [[Yooreek]] and [[Meebkin]] on October 11th, 2023 during [[version 4.1.0]]. As a Triple-Element Ethereal on Ethereal Workshop, it is obtained by successfully extracting the energies of a [[Plasma Element|Plasma]] [[Meebs|Meeb]], a [[Mech Element|Mech]] Meeb, and a [[Crystal Element|Crystal]] Meeb, using the [[Synthesizer]] by spending 2,500 {{Shards}}. Its successful Synthesis time is 1 day and 6 hours long. As a Triple-Element Ethereal, Gaddzooks does not have a high Shard production. The [[Goals|Goal]] for placing your first Gaddzooks rewards the player with 100 {{Shards}}.
+
+On [[Plasma Islet]], [[Mech Islet]], and [[Crystal Islet]], Gaddzooks can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 1 day and 6 hours long. As a Triple-Element Ethereal Monster, Gaddzooks has a decent Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Audio: [[File:Gaddzooks Memory Sample.mp3]]
+
+Instrument: Electric drum kit
+
+Gaddzooks makes a sound similar to an electric drum kit. Its upper mouths make a synth residue to accent the drum sounds.
+
+{{VSTHeader}}
+;Tom Drums (Ethereal Workshop, Plasma, and Mech Islets only)
+Sample pack: Vengeance Essential House Vol. 2<br>
+Path: VEH2 Percussion<br>
+Sample: VEH2 Percussion - 126
+
+The rest of samples used for Gaddzooks have not yet been found.
+
+==Synthesizing==
+Gaddzooks is only available for purchase or synthesizing on [[Ethereal Workshop]]. This requires using three [[Meebs]] in the [[Synthesizer]] attuned to the Elements of [[Plasma]], [[Mech Element|Mech]] and [[Crystal Element|Crystal]], with each Meeb carrying one Element.
+{{SynthesisCombo|Plasma|Mech|Crystal}}
+
+===Used in Synthesis===
+{{UsedInSynthesis}}
+{{UsedInSynthesis/Entry|Shadow|Whaill}}
+{{UsedInSynthesis/Entry|Poison|Rhysmuth|End}}
+
+==Likes==
+{{MonsterLikes|Gaddzooks|Meebkin|19|{{LikesIslands|Ethereal Workshop|Plasma Islet|Crystal Islet}}|Ghazt|19|{{LikesIslands|Plasma Islet}}|Nebulob|19|{{LikesIslands|Plasma Islet|Mech Islet}}|Sox|19|{{LikesIslands|Plasma Islet|Crystal Islet}}|Bellowfish|19|{{LikesIslands|Mech Islet|Crystal Islet}}|Reebro|19|{{LikesIslands|Mech Islet}}|Bogle|19|{{LikesIslands|Mech Islet|mystery=true}}|Jeeode|19|{{LikesIslands|Crystal Islet|mystery=true}}|Jarhead|21|{{LikesIslands|Ethereal Workshop}}|Leafy Sea Dragon|20|{{LikesIslands|Ethereal Workshop}}|Bottomless Pit|18|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+Mystery Like ({{Mystery Like}}) of '''Gaddzooks''' varies by Island:
+*[[Bottomless Pit]] on {{Ethereal Workshop}}
+*[[Sox]] on {{Plasma Islet}}
+*[[Bogle]] on {{Mech Islet}}
+*[[Jeeode]] on {{Crystal Islet}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Gaddzooks|Yooreek|{{LikesIslands|Ethereal Workshop|Plasma Islet|Mech Islet}}|Nebulob|{{LikesIslands|Plasma Islet|Mech Islet}}|Sox|{{LikesIslands|Plasma Islet|Crystal Islet}}|Bogle|{{LikesIslands|Mech Islet}}|Jeeode|{{LikesIslands|Crystal Islet}}|Fung Pray|{{LikesIslands|Crystal Islet}}|Rare Gaddzooks|}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|38
+|8|10|12|14|16|64
+|11|13|16|19|22|90
+|14|17|21|24|28|116
+|17|21|25|29|34|142
+|20|25|30|35|40|168
+|23|28|34|40|46|194
+|26|32|39|45|52|220
+|29|36|43|50|58|246
+|32|40|48|56|64|272
+|35|43|52|61|70|298
+|38|47|57|66|76|324
+|41|51|61|71|82|350
+|44|55|66|77|88|376
+|47|58|70|82|94|402
+|50|62|75|87|100|428
+|53|66|79|92|106|454
+|56|70|84|98|112|480
+|59|73|88|103|118|506
+|62|77|93|108|124|532
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+GaddzooksIdle.gif|[[Idle Animations|Idle animation]]
+MutedGaddzooks.gif|[[Mute]]d Gaddzooks
+Gaddzooks Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 13 (Sticker Symphony).png|Sticker 13 (Sticker Symphony)
+</gallery>
+
+===Other===
+<gallery>
+Gaddzooks Josh Harmon Teaser.png|Teaser in a Josh Harmon video
+Sheetmusic Gaddzooks Workshop1.jpg|Gaddzooks' music sheet
+</gallery>
+
+==Notes==
+*Gaddzooks' name is a misspelling of "'''gadzooks'''," an exclamation of surprise or annoyance, and could come from the famous American drummer [[wikipedia:Steve_Gadd|Steve '''Gadd''']].
+*Gaddzooks was teased by Josh Harmon in a video where he made recreations of Monster sounds using real instruments.<ref>https://m.youtube.com/watch?t=25&v=lFHAK6P3puM&feature=youtu.be</ref>
+**The sound teased in that video was only added with the first Ethereal Workshop update, specifically in [[Version 4.1.2]].
+**However, the sound that was teased sounds different than the sound in-game. This may be because Josh Harmon's video was only meant to imitate Monsters' sounds, and not recreate them exactly.
+**Josh Harmon also teased [[Clackula]] and the [[Rare Bonkers]]' sounds for [[Magical Nexus]].
+*Gaddzooks and [[Yooreek]] are related. This is because the two share similar naming conventions, with both "Gadzooks" and "Eureka" being expressions used when one is surprised (although Gadzooks is a more negative expression than Eureka).
+**This could be reflected in their opposite color palettes and how they have secondary mouths with no eyes that they use to make their sound.
+*The fact that Gaddzooks is an outlier among double-headed Monsters for its cooperation is a reference to how the two heads of [[Quibble]] frequently argue.
+*When Plasma Islet was initially released, Gaddzooks' sound and animation for its sixth track didn’t play correctly, instead replaying its fifth track. This was fixed in [[Version History|Version 4.8]].
+
+==References==
+<references/>
+
+{{Navbox Monsters|Ethereal|Triple}}
+[[Category:Instrumental Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Common Monsters]]
+[[Category:Plasma Islet]]
+[[Category:Mech Islet]]
+[[Category:Plasma Element]]
+[[Category:Mech Element]]
+[[Category:Crystal Element]]
+[[Category:Triple Element Monsters]]
+[[Category:6 or More Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Unbreedable]]
+[[ru:Гадзуки]]
+[[Category:Crystal Islet]]

@@ -1,0 +1,128 @@
+{{Infobox Monster
+|title               = Epic Wubbox
+|subtitle            = Plant Island
+|image               = <gallery>
+Epic Wubbox (Plant Island).png|Active
+Epic Wubbox Inactive (Plant Island).png|Inactive
+</gallery>
+|egg                  = {{Egg|Epic Wubbox|Plant Island}}
+|msm portrait         = Epic Wubbox (Plant Island)
+|release date         = 2021-09-22
+|release version      = 3.3.0 (256)
+|available            = Level 20
+|island(s)            = {{IslandsList|Plant Island|Mirror Plant Island}}
+|beds required        = 10
+|element1             = Electricity
+|class                = Epic
+|subclass             = Supernatural
+|size                 = 4 x 4
+|breeding time        = N/A
+|enhanced time        = N/A
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|G'joob|Star Rocks (Plant Island)|Tree Forte Tower|Ockulo Tree}}
+|selling price coin   = '''Inactive:''' 2,500
+|placement xp         = 375
+|buying price gem     = 1
+|selling price coin 2 = '''Active:''' 3,490,000
+|monster names        = {{List|infobox=True|Anito|Drasil|Druansha|Hawthor|Kurozome|Lauma|Melia|Menju|Nareephon|Rakapila|Salab|Sylvio|Tapio|Tayne}}
+|first discovered     = DimlitBeverage
+|next                 = {{Imagelink|Epic Wubbox|Cold Island|island=Cold Island}}
+}}
+{{Quote|Could it be? It is! It's the Epic Wubbox! This is what happens when select cubic specimens are allowed to 'ripen' in the underground vault where this species was first discovered. While still preserving its connection with the [[Electricity Element]] and acting like a neuron for its slumbering [[Colossals|Colossal]], the powered down form of this Monster has been affected by extended exposure to the ambient environment of its Island home. We're anxious to discover what it looks and sounds like, but a significant consequence of its elemental transformation is the selection of Monsters required to power it up...
+
+This Monster is the pickiest of them all! Neither Commons nor Rares will suffice - only [[Natural Monsters|Natural]] [[Epic Monsters|Epics]] can be boxed within it.|Inactive Bio on the [[Natural Islands]]}}
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show Active Bio" data-collapsetext="Hide Active Bio">
+<br>
+{{Quote|The Epic Wubbox is the antithesis of the [[Rare Wubbox|Rare]] variant, who traveled abroad and became more in step with the technologies and forms of communication of the human world. Instead, it communes more deeply with its host [[Colossals|Colossal's]] Elemental affiliation than any of its cousins, which is reflected both in its appearance and in its musical performance. The [[Epic Monsters|Epics]] who shrunk down and are now living inside it attest that the virtual world of [[the Playground]] has never been more enjoyable, with a slew of endlessly entertaining Monster games to choose from. Wouldn't it be neat if we could somehow experience the fun and friendly competition of a [[My Singing Monsters Playground|Wubbox's Playground]] ourselves? We wonder...|Active Bio on the [[Natural Islands]]}}
+</div>
+
+==Description==
+The '''Plant Island Epic Wubbox''' is a variant of Epic Wubbox obtained on [[Plant Island]]. It was added on September 22nd, 2021, during [[version 3.3.0 (256)|version 3.3.0]]. It is purchased in the Market for 1 Diamond ({{Diamonds}}). When placed, it is placed as its Box form, which is activated by boxing all required [[Epic Monsters]].
+
+Epic Wubbox has a decent Coin production, comparable to a [[Ethereal Monsters|Rarethereal]] when collecting once per day, or to a Common Ethereal Monster when collecting twice per day. Its maximum income is the highest of any Monster, taking more than a day to reach at 100% happiness. Due to its large size and increased bed count, it is less efficient compared to its [[Wubbox|Common]] and especially its [[Rare Wubbox|Rare]] counterparts, it is not recommended for farming Coins.
+
+At level 15, the Plant Island Epic Wubbox can be placed on [[Gold Island]], where it becomes a [[Epic Wubbox/Gold Island|Gold Island Epic Wubbox]].
+
+==Song==
+Audio Sample: [[File:Epic Wubbox (Plant) Memory Sample.mp3]]
+
+Instrument: Wooden percussion, bass drum, distorted baritone saxophone
+
+Epic Wubbox's sound is made up of rhythmic wooden-sounding percussive noises. It also produces a louder wooden clacking noise. It also produces a metallic synth growling noise, relatively similar to the start of its Common counterpart's [[Plant Island]] track.
+
+{{VSTHeader}}
+;Synth Growl
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library<br>
+Path: Band > Horns<br>
+Preset: Baritone Sax
+
+;Rattle
+VST: PLAY/Opus<br>
+Sound library: EastWest Stormdrum 2<br>
+Path: Woods and Shakers<br>
+Preset: Aboriginal Percussion ''(A3 note)''
+
+;Clap (partial)
+VST: PLAY/Opus<br>
+Sound library: EastWest Stormdrum 2<br>
+Path: Woods and Shakers<br>
+Preset: Clacks
+
+;Bass Drum
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Drums<br>
+Preset: 32in Gretsch Bass Drum
+
+;Effects (Synth Growl)
+VST: kHs Ring Mod
+
+The samples used for the rest of Plant Island Epic Wubbox's sounds have not yet been found.
+
+==Activation==
+:''See [[Epic Wubbox#Activation]].''
+
+==Likes==
+{{MonsterLikes|Epic Wubbox|G'joob|9||Star Rocks|12||Tree Forte Tower|17||Ockulo Tree|13|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+:''See [[Epic Wubbox#Statistics]].''
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicWubboxIdle (Plant Island).gif|[[Idle Animations|Idle animation]]
+MutedEpicWubbox (Plant Island).gif|[[Mute]]d Epic Wubbox
+EpicWubboxPoweringUp (Plant Island).gif|[[Activating|Powering Up]]
+Epic Wubbox Discovery Screen (Plant Island).png|[[Discovery Screens|Discovery Screen]]
+Plant Island Epic Wubbox Release Promo.jpg|Release Promo
+Sticker 144 (Sticker Symphony).png|Sticker 144 (Sticker Symphony)
+Sticker 123 (Stick(l)er for Detail).png|Sticker 123 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Epic Wubbox Wordmark (Plant Island).png|Wordmark
+</gallery>
+
+==Notes==
+*Plant Island Epic Wubbox shares its Memory Game sound with Cold Island Epic Wubbox.
+*If its branches are included, a level 15-20 Biggified Epic Wubbox on Plant Island is the largest obtainable Monster in the game.
+*Plant Island Epic Wubbox began as a Common Wubbox concept before it was scrapped because they wanted a unified design that would work on all Islands. It was later reused when the first Epic Wubbox was released.<ref>https://www.youtube.com/watch?v=J6PFRIZtNrg</ref>
+*Plant Island Epic Wubbox's mouth texture is reused for the Ethereal Island Epic Wubbox.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Supernatural|Epic|Wubbox}}
+[[Category:Electricity Element]]
+[[Category:Epic Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Plant Island]]
+[[Category:4x4 Sized Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Instrumental Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Коробас#Эпический]]

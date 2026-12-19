@@ -1,0 +1,164 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Air
+|element2                 = Earth
+|element3                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2019-07-04
+|release version          = 2.3.0
+|island(s)                = {{IslandsList|Fire Haven|Amber Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Floogull|Ziggurab|Rootitoot|Flum Ox|Trumplite|Zuffle Tree|Pipes of Cicado}}
+|liked by                 = {{LikesList|Kayna|Rootitoot|Incisaur|Rare Wynq|Rare Whaddle|Rare Krillby|Epic Stogg|Epic Rootitoot|Epic Woolabee|Epic PongPing}}
+|buying price gem         = 500
+|buying price starpower   = 5,000
+|discount price starpower = '''50% Off:'''<br>2,500
+|unlock price key         = 3
+|unlock price relic       = 2-12
+|selling price coin       = 375,000
+|selling price relic      = '''Amber:'''<br>15
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Burgull|Kassidee|Klepta|Loopin|Mewch|Myne|Pilpher|Skrownj|Skuttle|Swype}}
+|first discovered         = NoNameNeeded
+|regular version          = {{Imagelink|Floogull}}
+|epic version             = {{Imagelink|Epic Floogull}}
+}}
+{{Quote|Rare Floogull posits that the most mouthwatering meal is one that belongs to someone else! This renegade Rare quietly hovers in the vicinity of feasts, brunches, and midnight snackings in order to swipe a stray morsel. When scolded, the beaked bandit is quick to make amends with an apologetic honk.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Fire Haven]] and [[Amber Island]]. It was added on July 4th, 2019 during [[Version 2.3.0]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Glowl]] and [[Noggin]]. By default, its breeding time is 1 day, 2 hours, and 30 minutes long. As a Fire Triple-Elemental, {{PAGENAME}} has decent Coin production, though [[Tring]] is recommended.
+
+On [[Amber Island]], {{PAGENAME}} can only be obtained by successfully evolving a Common [[Floogull]] that is at least level 4 via the [[Crucible]]. Its successful evolution time is 1 day, 2 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Floogull]]. The combinations are:
+{{BreedingCombo|Cybop|Kayna|Top}}
+{{BreedingCombo/Entry|Stogg|Tweedle}}
+{{BreedingCombo/Entry|Glowl|Noggin|End}}
+Any kind of breeding attempt which includes a Common Floogull may fail, and give a {{PAGENAME}} as a result instead of the Common Floogull. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Floogull|Tring}}
+''(Best choice, 100% chance of a Floogull)''
+{{BreedingCombo|Floogull|Noggin}}
+''(Good choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]] Or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Fire}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Floogull|9||Ziggurab|9|{{LikesIslands|Amber Island}}|Flum Ox|9|{{LikesIslands|Amber Island}}|Rootitoot|9|{{LikesIslands|Amber Island|mystery=true}}|Trumplite|11|{{LikesIslands|Fire Haven}}|Zuffle Tree|20|{{LikesIslands|Fire Haven}}|Pipes of Cicado|10|{{LikesIslands|Fire Haven|mystery=true}}}}
+
+''Note: On Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Fire Haven====
+{{IncomeTable|Coins
+| 17| 21| 25| 29| 34|  7,794
+| 27| 33| 40| 47| 54| 12,248
+| 42| 52| 63| 73| 84| 18,929
+| 56| 70| 84| 98|112| 25,053
+| 70| 87|105|122|140| 31,177
+| 84|105|126|147|168| 37,301
+| 98|122|147|171|196| 43,425
+|113|141|169|197|226| 50,106
+|127|158|190|222|254| 56,230
+|141|176|211|246|282| 62,354
+|155|193|232|271|310| 68,478
+|169|211|253|295|338| 74,602
+|184|230|276|322|368| 81,283
+|198|247|297|346|396| 87,407
+|212|265|318|371|424| 93,613
+|223|278|334|390|446| 98,294
+|232|290|348|406|464|102,186
+|239|298|358|418|478|105,109
+|244|305|366|427|488|107,253
+|247|308|370|432|494|108,433
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.05|2.56|3.08|3.59|4.10|2
+|2.20|2.75|3.30|3.85|4.40|2
+|2.27|2.84|3.41|3.97|4.54|2
+|2.35|2.94|3.53|4.11|4.70|3
+|2.43|3.04|3.65|4.25|4.86|3
+|2.52|3.15|3.78|4.41|5.04|3
+|2.61|3.26|3.92|4.57|5.22|3
+|2.70|3.38|4.05|4.73|5.40|3
+|2.80|3.50|4.20|4.90|5.60|3
+|2.89|3.61|4.34|5.06|5.78|3
+|3.00|3.75|4.50|5.25|6.00|4
+|3.10|3.88|4.65|5.43|6.20|4
+|3.21|4.01|4.82|5.62|6.42|4
+|3.32|4.15|4.98|5.81|6.64|4
+|3.43|4.29|5.15|6.00|6.86|4
+|3.55|4.44|5.33|6.21|7.10|4
+|3.68|4.60|5.52|6.44|7.36|4
+|3.81|4.76|5.72|6.67|7.62|5
+|3.94|4.93|5.91|6.90|7.88|5
+|4.08|5.10|6.12|7.14|8.16|5
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|1|Adult Syncopite|1|Adult Scaratar|1|Adult Torrt|1|Adult Plixie|1|Adult Attmoz|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareFloogullIdle.gif|[[Idle Animations|Idle animation]]
+RareFloogullEvolution.gif|[[Evolution]] animation
+MutedRareFloogull.gif|[[Mute]]d Rare Floogull
+Rare Floogull Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 158 (Stick(l)er for Detail).png|Sticker 158 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Rare Floogull Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*Most other Rare Monsters are released on a Friday or Wednesday, however in order to coincide with American Independence day, {{PAGENAME}} was released on Thursday instead.
+*{{PAGENAME}} was the first Rare Triple-Elemental with the Fire Element to be released.
+*{{PAGENAME}} shares some similarities with [[wikipedia:Harpy|Harpies]] from Greek Mythology, like its dark plumage and habit of stealing food.
+*Just like its Common variant, {{PAGENAME}}'s beak during idle animation and playing animation on Fire Haven is improperly aligned.
+
+{{Navbox Monsters|Fire|Triple|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Fire Haven]]
+[[Category:Fire Element]]
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Fire Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Amber Island]]
+[[Category:3 Beds]]
+[[Category:StarShop]]
+[[ru:Трубачайка#Редкая]]

@@ -1,0 +1,147 @@
+{{Infobox Monster 
+|title              = {{PAGENAME}}
+|image              = <gallery>
+Epic Punkleton.png|Normal
+Epic Punkleton Contest Template.png|Contest Template
+</gallery>
+|element1           = Spooktacle
+|class              = Epic
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2019-10-30
+|release version    = 2.3.3
+|available          = Level 9
+|island(s)          = {{IslandsList|Plant Island|Gold Island|Seasonal Shanty|Mirror Plant Island}}
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Inverdigus Cemetery|Creepy Cauldron|Smunk-o-Lantern Patch|Frightful Fripperies}}
+|buying price gem   = '''Plant:'''<br>1,000
+|buying price gem 2 = '''Seasonal:'''<br>1,225
+|selling price coin = 750,000
+|placement xp       = 220,000
+|monster names      = {{List|infobox=True|Balephul|Braindo|DeFarro|Gillgud|Leyo|Niteloowis|Pachillno|Playfright|Shakeyspeare|Woahlivier}}
+|first discovered   = Brandon H. Earth
+|regular version    = {{Imagelink|Punkleton}}
+|rare version       = {{Imagelink|Rare Punkleton}}
+}}
+{{Quote|It may be the most [[Epic Monsters|Epic]] branch in a spidery family tree of scare-masters, but Epic Punkleton just wants to be loved by the masses! This Monster thespian longs to give a performance that elicits a standing ovation from its adoring audience - not screams of terror. It is no stranger to [[Plant Island|Plant Island's]] wardrobe department, where it tests out various costume pieces and facial carvings in an effort to appear more relatable to its fellow Monsters.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] Seasonal Monster that celebrates the [[Spooktacle]] season and is found on [[Plant Island]], [[Seasonal Shanty]], and [[Gold Island]]. It was initially revealed on October 16th through [https://www.bigbluebubble.com/home/games/my-singing-monsters-series/my-singing-monsters/spooktacle-contest-2019/ a special contest] where players predicted what its face would look like. It was added to the game on October 30th, 2019, during [[version 2.3.3]].
+
+As an Epic Seasonal Monster, it is only available at certain times across all islands. It is best obtained by breeding [[Entbrat]] and [[Drumpler]]. By default, its breeding time is 1 day, 7 hours, and 10 minutes long. Although {{PAGENAME}} does not have good coin production when collecting once per day, when collecting multiple times it can rival [[Plant Island#Strategy|other Monsters]] such as Ethereals or Quad-elements.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Schmoochle]] and [[Blabbit]]. {{PAGENAME}} has a decent coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Plant Island|Entbrat|Drumpler|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Schmoochle|Blabbit|End|note=May result in a [[Ffidyll]]. Can also result in a [[Rare Ffidyll]] if available}}
+Note that unlike most Quad + Double combinations on the Natural Islands, Epic Seasonal combinations also have a chance of resulting in a Quad.
+
+===Availability===
+{{Availability|Epic Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Inverdigus Cemetery|9||Creepy Cauldron|9||Smunk-o-Lantern Patch|9||Frightful Fripperies|9|{{LikesIslands|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes are only obtainable for a limited time.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|- 
+|{{Imagelink|Epic Punkleton|Cucurbit Carver|Spooktacle}}||Purchase the Gold Pack or All Packs<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||October 28th, 2026<br>{{Version|5.7.4}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|12|15|18|21|24|2,808
+|19|23|28|33|38|4,413
+|29|36|43|50|58|6,820
+|38|47|57|66|76|9,026
+|47|58|70|82|94|11,232
+|56|70|84|98|112|13,438
+|65|81|97|113|130|15,644
+|75|93|112|131|150|18,051
+|84|105|126|147|168|20,257
+|93|116|139|162|186|22,463
+|102|127|153|178|204|24,669
+|111|138|166|194|222|26,875
+|121|151|181|211|242|29,282
+|130|162|195|227|260|31,488
+|139|173|208|243|278|33,724
+|146|182|219|255|292|35,410
+|152|190|228|266|304|36,812
+|156|195|234|273|312|37,865
+|159|198|238|278|318|38,637
+|161|201|241|281|322|39,062
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicPunkletonIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicPunkleton.gif|[[Mute]]d Epic Punkleton
+Epic Punkleton Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Punkleton Release Promo.png|Release Promo
+Spooktacle 2019 Login Screen.png|[[Login Screen]] Teaser (Behind Logo)
+Spooktacle Out of Season 2024 Sale Promo.png|Out Of Season Promotion
+Epic Punkleton’s Stem.png|Epic Punkleton's stem
+Sticker 80 (Stick(l)er for Detail).png|Sticker 80 (Stick(l)er for Detail)
+Spooktacle_2026_Gruesome_Twosome_Sale_Promo.jpg|Seasonal Sale 2026
+</gallery>
+
+===Parodies===
+<gallery>
+Goosebumps Book Parody (October 2023).webp|A ''[[wikipedia:Goosebumps|Goosebumps]]'' parody: Monsters
+It Film Parody (October 2022).jpg|An ''[[wikipedia:It (2017 film)|It]] parody: Ti
+</gallery>
+===Other===
+<gallery>
+Epic Punkleton Reveal.png|Epic Punkleton's reveal
+Epic Punkleton (Alternate Pose).png|Alternate pose
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was revealed in the [https://www.youtube.com/watch?v=iabzoAanDuA Official Trailer] for [[Spooktacle]] 2019.
+*{{PAGENAME}} stands behind the logo in the Spooktacle 2019 Loading Screen. Only its feet and hat are visible.
+*From October 16th to October 28th, [[Big Blue Bubble]] held [https://www.bigbluebubble.com/home/games/my-singing-monsters-series/my-singing-monsters/spooktacle-contest-2019/ a contest for fans to predict what {{PAGENAME}}'s face would look like], as it wasn't revealed yet. The winners won BBB's [[Spooktacle]] toys from [https://www.playmonster.com/brands/my-singing-monsters/ PlayMonster].
+*{{PAGENAME}} was the last Epic Core Seasonal to be added to the game.
+**Ironically, [[Punkleton|Common Punkleton]] was the first Core Seasonal (and the very first seasonal in general) to be added.
+**However, it was the first Epic Monster on [[Seasonal Shanty]].
+*When {{PAGENAME}} released on Seasonal Shanty, its animation shows the stem on its head under its hat.
+*During the idle animation, its hands make a similar position to the one seen in the iconic thriller dance.
+*{{PAGENAME}} has the longest breeding time of any Epic Core Seasonal, at 31 hours and 10 minutes, likely because Halloween is celebrated on the 31st day of the 10th month.
+
+{{Navbox Monsters|Seasonal|Core|Epic}}
+[[ru:Скелетыква#Эпическая]]
+[[Category:Epic Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Plant Island]]
+[[Category:Gold Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:1 Bed]]
+[[Category:Monsters with Costumes]]

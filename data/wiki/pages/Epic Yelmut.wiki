@@ -1,0 +1,157 @@
+{{Infobox Monster
+|title                     = Epic Yelmut
+|image                = <gallery>
+Epic Yelmut.png|Idle
+Epic Yelmut (Yelling).png|Playing
+</gallery>
+|element1                  = Air
+|element2                  = Plant
+|element3                  = Cold
+|element4                  = Fire
+|class                     = Epic
+|subclass                  = Fire Monsters{{!}}Fire
+|egg                       = {{Egg|Epic Yelmut}}
+|msm portrait              = Epic Yelmut
+|release date              = 2025-01-08
+|release version           = 4.6.1
+|available                 = Level 9
+|island(s)                 = {{IslandsList|Light Island|Amber Island|Mirror Light Island}}
+|beds required             = 4
+|size                      = 2 x 2
+|breeding time             = {{BreedingTime}}
+|enhanced time             = {{EnhancedBreedingTime}}
+|evolution time            = {{BreedingTime}}
+|evolution fail time 1     = {{EvolutionFailTime}}
+|evolution fail time 2     = {{RareEvolutionFailTime}}
+|boosted evolution success = {{BreedingTime|Epic Yelmut|boosted}}
+|boosted evolution fail 1  = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2  = {{RareEvolutionFailTime|boosted}}
+|breeding                  = {{BreedingCombosInfobox}}
+|likes                     = {{LikesList|Fiddlement|Candelavra|Sneyser|Wynq|Ziggurab|Cave Crystal Teleporter|Kab's Wax|Sweetstreamz Tree}}
+|buying price gem          = 1,250
+|unlock price key          = 8
+|unlock price relic        = 24
+|selling price coin        = 937,500
+|selling price relic       = '''Amber:'''<br>25
+|placement xp              = 180,000
+|monster names             = {{List|infobox=True|Astoora|Hammon|Imakoniih|Jimmis|Lughh|Pocklesun|Pockol'o'sun|Yapallo|Yel-Ra|Zihrya}}
+|first discovered          = Mamoot
+|regular version           = {{Imagelink|Yelmut}}
+|rare version              = {{Imagelink|Rare Yelmut}}
+}}
+{{Quote|Epic Yelmuts and their [[Rare Yelmut|Rare cousins]] may not look like they may have much in common, yet they share one persistent delusion: that their minds are being probed by nosy [[Colossals]]! While Rare Yelmuts cower at the thought of this less-than-likely prospect, Epic Yelmuts revel in it, wholly convinced they have been chosen by the Colossals for their superior intellect, strong leadership skills, and dashing good looks. Delusions of grandeur have led the [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] to sport ostentatious headgear befitting a being of great importance, which it wears in exaltation of its mindreading masters.|Monster Bio}}
+
+==Description==
+'''Epic Yelmut''' is a Quad-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] found on [[Light Island]] and [[Amber Island]]. It was added alongside [[Rare Poppette]] on January 8th, 2025, during [[version 4.6.1]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Blow't]] and [[Kayna]]. By default, its breeding time is 1 day and 15 hours long. Epic Yelmut has one of the best Coin productions on Light Island, with a rate comparable to [[Rare Drummidary]] (though Rare Drummidary takes up more Beds). Also note that Epic Monsters cannot breed.
+
+On Amber Island, Epic Yelmut can only be obtained by successfully evolving a [[Yelmut]] or a [[Rare Yelmut]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 15 hours long. Epic Yelmut has a high Relic production compared to other Monsters on Amber Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Yelmut''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an Epic Yelmut.
+{{BreedingCombo|Blow't|Kayna}}
+
+===Availability===
+{{Availability|Fire Expansion}}
+
+==Likes==
+{{MonsterLikes|Epic Yelmut|Fiddlement|9|{{LikesIslands|Light Island}}|Cave Crystal Teleporter|10|{{LikesIslands|Light Island}}|Kab's Wax|16|{{LikesIslands|Light Island}}|Sweetstreamz Tree|23|{{LikesIslands|Light Island|mystery=true}}|Candelavra|9|{{LikesIslands|Amber Island}}|Sneyser|9|{{LikesIslands|Amber Island}}|Wynq|9|{{LikesIslands|Amber Island}}|Ziggurab|9|{{LikesIslands|Amber Island|mystery=true}}}}
+
+''Note: On [[Amber Island]], all of Epic Yelmut's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Epic Yelmut's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Light Island====
+{{IncomeTable|Coins
+|24|30|36|42|48|33,429
+|38|47|57|66|76|52,531
+|58|72|87|101|116|81,185
+|77|96|115|134|154|107,450
+|96|120|144|168|192|133,716
+|115|143|172|201|230|159,982
+|134|167|201|234|268|186,247
+|154|192|231|269|308|214,901
+|173|216|259|302|346|241,166
+|192|240|288|336|384|267,432
+|211|263|316|369|422|293,698
+|230|287|345|402|460|319,963
+|250|312|375|437|500|348,617
+|269|336|403|470|538|374,882
+|288|360|432|504|576|401,499
+|303|378|454|530|606|421,574
+|315|393|472|551|630|438,268
+|324|405|486|567|648|450,803
+|330|412|495|577|660|459,999
+|334|417|501|584|668|465,059
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.94|3.68|4.41|5.15|5.88|4
+|3.15|3.95|4.73|5.52|6.30|4
+|3.26|4.07|4.89|5.70|6.51|4
+|3.38|4.22|5.07|5.91|6.75|4
+|3.50|4.37|5.25|6.12|6.99|4
+|3.62|4.52|5.43|6.33|7.23|4
+|3.74|4.67|5.61|6.54|7.47|4
+|3.87|4.85|5.81|6.78|7.74|5
+|4.01|5.01|6.02|7.01|8.01|5
+|4.14|5.18|6.21|7.25|8.28|5
+|4.29|5.37|6.44|7.52|8.58|5
+|4.44|5.55|6.66|7.77|8.88|5
+|4.61|5.76|6.91|8.06|9.21|5
+|4.76|5.94|7.14|8.32|9.51|5
+|4.92|6.15|7.38|8.61|9.84|5
+|5.10|6.38|7.65|8.93|10.20|5
+|5.28|6.60|7.92|9.24|10.56|6
+|5.46|6.83|8.19|9.56|10.92|6
+|5.66|7.07|8.49|9.90|11.32|6
+|5.85|7.32|8.78|10.25|11.70|6
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicYelmutIdle.gif|[[Idle Animations|Idle animation]]
+EpicYelmutEvolution.gif|[[Evolution]] animation
+MutedEpicYelmut.gif|[[Mute]]d Epic Yelmut
+Epic Yelmut Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Yelmut Release Promo.png|Release Promo
+Festival of Yay 2024 Song in Your Heart Sale Promo.png|2024 "Song in Your Heart" promotion teasing Epic Yelmut
+Epicyelmuteyes.png|Epic Yelmut's eyes
+</gallery>
+
+===Other===
+<gallery>
+Rare Poppette and Epic Yelmut Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*Epic Yelmut was the first Epic Fire Expansion Monster to be released.
+**This also makes it the first Fire Expansion Monster to be able to be bred, as all the Common and Rare Fire Expansion Monsters can only be bought.
+*Epic Yelmut was first teased at the bottom left corner of the 2024 "Song in Your Heart" promotion.
+*Epic Yelmut was the first Epic Monster to be released in 2025.
+*Epic Yelmut was the first breedable Epic Monster where neither its Common nor Rare variants are obtained from breeding.
+*Epic Yelmut broke the theme of all Epic Quads having the [[Boss Monument]] in its Likes.
+
+{{Navbox Monsters|Fire|Quad|Epic}}
+[[Category:Fire Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Light Island]]
+[[Category:Air Element]]
+[[Category:Plant Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Amber Island]]
+[[Category:4 Beds]]
+[[ru:Кричашлем#Эпический]]

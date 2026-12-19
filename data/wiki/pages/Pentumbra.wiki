@@ -1,0 +1,206 @@
+{{Infobox Monster
+|title                 = Pentumbra
+|image                 = <gallery>
+Pentumbra.png|Idle
+Pentumbra (Playing).png|Playing
+</gallery>
+|element1              = Plasma
+|element2              = Shadow
+|element3              = Crystal
+|element4              = Poison
+|class                 = Ethereal
+|egg                   = {{Egg|Pentumbra}}
+|msm portrait          = Pentumbra
+|release date          = 2024-04-17
+|release version       = 4.2.1
+|island(s)             = {{IslandsList|Ethereal Workshop|Shadow Islet}}
+|available             = Level 19
+|beds required         = 20
+|size                  = 3 x 3
+|synthesis             = {{SimpleSynthesisCombo|Plasma|Shadow|Crystal|Poison}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|breeding time         = {{BreedingTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|X'rt|Grumpyre|Boodoo|Fandhul|Cave Crystal Teleporter|Eerie Remains|Harmonorb Holder}}
+|liked by              = {{LikesList|X'rt|Whisp|Arackulele|Boodoo|Kazilleon}}
+|buying price gem      = '''Workshop:'''<br>3,200
+|buying price gem 2    = '''Shadow:'''<br>4,000
+|selling price shard   = 800
+|synthesis price shard = 5,000
+|placement xp          = 800,000
+|monster names         = {{List|infobox=True|Akhuhoth|Aupilienes|Eerbyss|Fahlrouuk|Fushi|Geechko|Lamont|Makuta'ah|Marschaall|T'eych|Ted}}
+|first discovered      = Lorenz 4734
+|rare version={{Imagelink|Rare Pentumbra}}}}
+{{Quote|Even though its official species name is recognized to be 'Pentumbra' (because of its five limbs and the shadow it casts), everyone just wants to call this Monster a 'Shady Long-Legs'. The Ethereal Quad's affinity for the [[Shadow Element]] causes an unusual sticky pink residue to form on its legs - something to do with the fact that they're so often bathed in darkness. Apparently this phenomenon has been known to happen at [[Mirror Islands|large scale]], when the dark matter of [[The Rift|the Rift]] between dimensions seeps out from interdimensional fractures. It could be a trick of light, but the gloom that dwells beneath a Pentumbra almost seems to take a life of its own... but because it's nothing more than a shadow of a shade, it tends to imitate other beings' sounds rather than create its own.|Monster Bio}}
+
+==Description==
+Pentumbra is a Quad-Element Ethereal Monster that is found on [[Ethereal Workshop]] and [[Shadow Islet]]. It was added alongside [[X'rt]], [[Rare Pluckbill]], and [[Epic Viveine]] on April 17th, 2024 during [[version 4.2.1]]. As a Quad-Element Ethereal on [[Ethereal Workshop]], it is obtained by successfully extracting the energies of a [[Plasma Element|Plasma]] [[Meebs|Meeb]], a [[Shadow Element|Shadow]] Meeb, a [[Crystal Element|Crystal]] Meeb, and a [[Poison Element|Poison]] Meeb, using the Super Hyper-Refined [[Synthesizer]] by spending 5,000 {{Shards}}. Its successful Synthesis time is 1 day and 18 hours long. As a Quad-Element Ethereal, Pentumbra has a decent Shard production. The [[Goals|Goal]] for placing your first Pentumbra rewards the player with 200 {{Shards}}.
+
+Pentumbra can be teleported to [[Shadow Islet]] once fed to level 14 or obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 1 day and 16 hours long. As a Quad-Element Ethereal Monster, Pentumbra has a great Shard production compared to other Monsters on Shadow Islet.
+
+==Song==
+Old Sound (Memory; Ethereal Workshop): [[File:Pentumbra Memory Sample.mp3]]
+
+Current Sound (Ethereal Workshop): [[File:Pentumbra Memory Sample Fixed.mp3]]
+
+Filter (Shadow Islet): [[File:Pentumbra Filter.mp3]]
+
+Voice actor: [[Dylan Cole]]<ref>https://youtu.be/NqaDQvzqKoE?si=K8xeHC7JWur0GwaR</ref>
+
+Instruments: Filtered Vocal with samples of other Monsters
+
+On [[Ethereal Workshop]], Pentumbra's contribution to the song is a low, somewhat raspy “laa,” similar to [[Tweedle]]. Multiple of these voices can be heard on top of each other, and they’re usually short laa's that make some sort of melody. For Pentumbra's first track, [[Jeeode]]'s sound can be heard singing in the same rhythm as [[Vhenshun]]'s clanging. For Pentumbra's second track, the end of [[Yooreek]]'s first track can be heard towards the end of it. For its third track, [[Jeeode]]'s [[Ethereal Island]] sound is heard alongside the laa's, as it mimics the melody a bit.  
+
+The first track mimics and plays with [[Vhenshun]], the second track overlaps and mimics and harmonizes with [[Yooreek]], and the third track plays in the [[Auglur]] verse, then again in the last verse.
+
+The filter is noticeable in its third track on [[Ethereal Workshop]] and its third track on [[Shadow Islet]], sounding like an ominous drone.
+
+On Shadow Islet, Pentumbra takes the melody, with various instances of "Loh-lah, lah-loh-lah-lah-lah-loh-lah!". It sounds similar to [[Blarret]].
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Islands
+!Notes
+|-
+|{{IslandLink|Ethereal Workshop}}
+|
+*Track 1: B3 B4, B3 B4, B3 B4, B3 B4.
+*Track 2: F♯3, D3 E3 F♯3, D3 E3 F♯3 E3 D3, F♯3, D3 E3 F♯3, G3, D3 B2 C♯2, F♯1.
+*Track 3: B3 B4 B3 F♯4, B3 B4 B3 F♯4, D4... C♯4.
+|-
+|{{IslandLink|Shadow Islet}}
+|
+*Track 1: E3 F♯3, F♯3 E3 F♯3 G3 F♯3 E3 F♯3, E3 F♯3, F♯3 E3 F♯3 G3 E3 F♯3 E3, D3 E3 D3 D3 C♯3 E3 D3 E3 D3 C♯3 B2, G♯3 A♯3 B3 C♯4 B3 A♯3 B3 C♯4 B3 A♯3 B3 D4.
+*Track 2: E3 F♯3, F♯3 E3 F♯3 G3 F♯3 E3 F♯3, F♯3 A4 G4 G4 F♯4 A4 G4 G4 E4 F♯4 E4, F♯4 E4 D4 C♯4 D4 E4 D4 E4 D4 C♯4 B3, G♯3 A♯3 B3-.
+*Track 3: E3 D3 C♯3 D3 F♯3 D3 C♯3 D3 F♯3.
+*Track 4: E3 D3 C♯3 D3 E3 D3 C♯3 D3 F♯3.
+|}
+'''-''' - When Pentumbra stops playing Track 2 and starts playing the continuation in Track 3 or Track 4.
+
+{{VSTHeader}}
+===Main===
+;Synth
+VST: Sugar Bytes - Aparillo<br>
+Path: Lead<br>
+Preset: Jazz PLGRND
+;Choir
+VST: Kontakt 6/7<br>
+Sound library: Kontakt Factory Library<br>
+Path: Choir > 3 - Choir<br>
+Preset: Choir [a]
+===Sample layer (Jeeode)===
+VST: Padshop<br>
+Path: Factory > Chromatic Perc<br>
+Preset: Elementary Bells
+===Sample layer (Yooreek)===
+;Main
+VST: Sugar Bytes - Aparillo<br>
+Path: Vocal<br>
+Preset: Present SB ''(modified)''
+;Effect
+Effect: kHs Pitch Shifter
+
+The effects used for Pentumbra's vocals have not yet been found.
+
+==Synthesizing==
+Pentumbra is only available for purchase or synthesizing on [[Ethereal Workshop]]. As a Quad-Element Ethereal, it requires a pre-existing Triple-Element Ethereal to "build upon". Pentumbra, being a Quad-Element Ethereal, requires two [[Meebs]] attuned to each of the Triple-Element Ethereal's Elements, and three Meebs attuned to the fourth Element in the Super-Hyper-Refined [[Synthesizer]]. The following Triple-Elementals can be used to synthesize Pentumbra:
+{{SynthesisCombo|Monster=Meebkin|Poison|Top}}
+{{SynthesisCombo|Monster=Blarret|Crystal|Entry}}
+{{SynthesisCombo|Monster=Flasque|Shadow|Entry}}
+{{SynthesisCombo|Monster=X'rt|Plasma|End}}
+:''There is no indication that Synthesis chances are affected by what combination is used. Of the four Triple-Element Monsters you can use, [[Meebkin]] is the easiest to obtain, as it is the most stable out of the four combinations.''
+'''Note that the successful synthesis of Pentumbra will result in the Triple-Element Ethereal Monster being lost in the process.'''
+
+===Used in Synthesis===
+{{UsedInSynthesis}}
+{{UsedInSynthesis/Entry|Mech|BeMeebEth|End}}
+
+==Likes==
+{{MonsterLikes|Pentumbra|X'rt|19||Grumpyre|19|{{LikesIslands|Shadow Islet}}|Boodoo|19|{{LikesIslands|Shadow Islet}}|Fandhul|19|{{LikesIslands|Shadow Islet|mystery=True}}|Cave Crystal Teleporter|10|{{LikesIslands|Ethereal Workshop}}|Eerie Remains|14|{{LikesIslands|Ethereal Workshop}}|Harmonorb Holder|18|{{LikesIslands|mystery=true|Ethereal Workshop}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Pentumbra|X'rt||Whisp|{{LikesIslands|Shadow Islet}}|Arackulele|{{LikesIslands|Shadow Islet}}|Boodoo|{{LikesIslands|Shadow Islet}}|Kazilleon|{{LikesIslands|Shadow Islet}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|7|8|10|12|14|70
+|11|13|16|19|22|100
+|15|18|22|26|30|130
+|19|23|28|33|38|160
+|23|28|34|40|46|190
+|27|33|40|47|54|220
+|31|38|46|54|62|250
+|35|43|52|61|70|280
+|39|48|58|68|78|310
+|43|53|64|75|86|340
+|47|58|70|82|94|370
+|51|63|76|89|102|400
+|55|68|82|96|110|430
+|59|73|88|103|118|460
+|63|78|94|110|126|490
+|67|83|100|117|134|520
+|71|88|106|124|142|550
+|75|93|112|131|150|580
+|79|98|118|138|158|610
+|83|103|124|145|166|640
+}}
+
+===Feeding Monsters===
+{{Feeding|80|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+PentumbraIdle.gif|[[Idle Animations|Idle animation]]
+MutedPentumbra.gif|[[Mute]]d Pentumbra
+Pentumbra Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Ethereal Workshop Wave 4 Release Promo.png|Release Promo
+Sticker 137 (Summery Stickers).png|Sticker 137 (Summery Stickers)
+Sticker 172 (Stick(l)er for Detail).png|Sticker 172 (Stick(l)er for Detail)
+</gallery>
+===Parodies===
+<gallery>
+World of Warcraft The War Within Video Game Parody.jpg|A ''[[wikipedia:World of Warcraft: The War Within|World of Warcraft: The War Within]]'' parody: My Singing Monsters: The Song Within
+</gallery>
+===Other===
+<gallery>
+Weekly Monster Puzzle - 5.15.24.jpg|Image posted in X (Note the Shadow's appearance)
+Pentumbraidea.png|The :pentumbraidea: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Pentumbra's name is a portmanteau of "penta" (meaning 5, referring to its 5 limbs) and “umbra” (a part of a shadow).
+**It could also be a reference to “penumbra”, another part of a shadow; however while it sounds more similar to the monster’s name, it’s more than likely the umbra is the one that contributes to its name, as an umbra is the darkest part of a shadow (which is what sings beneath Pentumbra) whilst a penumbra is the partially shaded outer region of a shadow.
+*Pentumbra may be based off of an [[wikipedia:Eclipse|eclipse]], due to it utilizing a light, blocked by its body, to create its singing shadow. 
+**Notably, Pentumbra was released around the same time that a total solar eclipse passed through the United States and Canada.
+*[[Yooreek]] and [[Jeeode]] can both be heard overlayed onto Pentumbra's second, first, and third tracks respectively.
+**Pentumbra's third track sings a melody very similar to [[Jeeode]]'s Ethereal Island track.
+**Pentumbra's first track mimics the beat of [[Vhenshun]], but the sound made is the same as [[Jeeode]].
+*Pentumbra is one of the first Monsters to reference a community-made meme. One of its nicknames, "[https://twitter.com/Watermelon1Sir/status/1726037843653325296/photo/1 Akhuhoth]", is a reference to a fan-made Monster of the same name that became a meme in the community.
+*The phrase "Shady Long-Legs" likely references the order of arachnids whose members are often known as [[wikipedia:Opiliones|daddy long-legs (harvestmen)]]. 
+**This phrase was also used by [[Monster-Handlers#Jenn_Iannessa|Monster-Handler Jenn]] in the [https://youtu.be/if1z5cw-b4c?si=9c5AZC3z0x_g9St- Echoes of Eco 2024 trailer].
+*Pentumbra's sounds were changed after its release to make its voice sound more noticeable, but its memory game sound still uses the old one.
+*Pentumbra can use the shadows of objects to teleport, as confirmed in the bio of [[Rare Pentumbra|its Rare variant]]. 
+
+{{Navbox Monsters|Ethereal|Quad}}
+
+[[Category:3x3 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Crystal Element]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Shadow Islet]]
+[[Category:Common Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Plasma Element]]
+[[Category:Poison Element]]
+[[Category:Quad Element Monsters]]
+[[Category:Shadow Element]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Пентумбра]]

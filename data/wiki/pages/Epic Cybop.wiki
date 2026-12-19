@@ -1,0 +1,136 @@
+{{Infobox Monster
+|title              = Epic Cybop
+|image              = Epic Cybop.png
+|element1           = Air
+|element2           = Earth
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|Epic Cybop}}
+|msm portrait       = Epic Cybop
+|release date       = 2019-03-20
+|release version    = 2.2.6
+|island(s)          = {{IslandsList|Air Island|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Air Island|Mirror Water Island|Mirror Earth Island}}
+|available          = Level 7
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Wubbox|Glowl|Digger|Smunkit|The Thunker}}
+|buying price gem   = 150
+|selling price coin = 112,500
+|costumes           = {{CostumesList|Thruster Thorns}}
+|placement xp       = 4,000
+|monster names      = {{List|infobox=True|Cybog|Eternia|He-Mon|Hewk|LoopDeeLoop|Spade|Swayskull|Trappjaw|Underbight|Ziplyne}}
+|first discovered   = Chris (#4)
+|regular version    = {{Imagelink|Cybop}}
+|rare version       = {{Imagelink|Rare Cybop}}
+}}
+{{Quote|Epic Cybops are the lords of laziness, the sovereigns of sloth, and the masters of the uni-... uh, the masters of immobility. This idle [[Epic Monsters|Epic]] is exhausted by the mere thought of powering a propeller, and instead favors ziplining place to place. By simply threading steel wire through the loop of its helmet, it can let its body go limp while gravity does the work.|Monster Bio}}
+
+==Description==
+'''Epic Cybop''' is a Double-Element [[Epic Monsters|Epic Monster]]. It was added on March 20th, 2019, during [[Version 2.2.6]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 23 hours long. Although an Epic Monster, Epic Cybop does not have a high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Cybop''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Cybop is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Cybop.
+{{BreedingCombo|header=True|island=Air Island|Congle|Drumpler|Top}}
+{{BreedingCombo/Entry|island=Water Island|Scups|Dandidoo}}
+{{BreedingCombo/Entry|island=Earth Island|PomPom|Shrubb}}
+{{BreedingCombo/Entry|island=Fire Haven|Reedling|Stogg|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|Epic Cybop|Wubbox|20|{{LikesIslands|Air Island|Water Island|Earth Island}}|Glowl|9|{{LikesIslands|Fire Haven}}|Digger|15||Smunkit|11||The Thunker|30|{{LikesIslands|mystery=true}}}}
+
+''Note: Epic Cybop only likes [[Wubbox]] on Air, Water, and Earth Island, and not on Fire Haven. Also, a [[Wubbox]] must be powered up before it counts towards Epic Cybop's happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic Cybop|Thruster Thorns|Season of Love}}||30 {{Diamonds}}||56,250 {{Coins}}||February 1st, 2023<br>{{version|3.8.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|  8| 10| 12| 14| 16| 1,200
+| 12| 15| 18| 21| 24| 1,920
+| 18| 22| 27| 31| 36| 2,880
+| 24| 30| 36| 42| 48| 3,840
+| 30| 37| 45| 52| 60| 4,800
+| 36| 45| 54| 63| 72| 5,760
+| 42| 52| 63| 73| 84| 6,720
+| 48| 60| 72| 84| 96| 7,680
+| 54| 67| 81| 94|108| 8,640
+| 60| 75| 90|105|120| 9,600
+| 66| 82| 99|115|132|10,560
+| 72| 90|108|126|144|11,520
+| 78| 97|117|136|156|12,480
+| 84|105|126|147|168|13,440
+| 90|112|135|157|180|14,400
+| 95|118|142|166|190|15,120
+| 98|122|147|171|196|15,724
+|101|126|151|176|202|16,196
+|102|127|153|178|204|16,520
+|104|130|156|182|208|16,684
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Gheegur|1|Epic Blipsqueak|1|Epic Pixolotl|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicCybopIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicCybop.gif|[[Mute]]d Epic Cybop
+Epic Cybop Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Cybop Release Promo.png|Release Promo
+Headless Epic Cybop.png|A glitched Epic Cybop without a head
+</gallery>
+===Other===
+<gallery>
+Epic Cybop Teaser.gif|Epic Cybop teaser
+</gallery>
+
+==Notes==
+*Epic Cybop was teased in a video on March 19th, 2019.
+*Epic Cybop has a slightly different playing animation on [[Air Island]] where they look at their spheres flying in the air.
+*Its Monster Bio is likely a reference to the franchise 'Masters of the Universe.'
+*Before the addition of [[Wubbox]] on [[Fire Haven]] during version 3.7.2, Epic Cybop had [[Glowl]] as one of its likes on Fire Haven. On version 3.9.2, Glowl was re-added as one of Epic Cybop's likes, and it no longer likes Wubbox on that Island.
+*When version 3.8.2 first released, there was a bug that made Epic Cybop's head disappear when it played its [[Fire Haven]] singing animation with its Costume on.
+
+{{Navbox Monsters|Natural|Double|Epic}}
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Double Element Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Natural Monsters]]
+[[Category:Fire Haven]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:2 Beds]]
+[[ru:Пропеборг#Эпический]]

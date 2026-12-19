@@ -1,0 +1,229 @@
+{{Infobox Monster
+|title                 = Owlesque
+|subtitle              = The Hoax Paironormal
+|image                 = <gallery>
+Owlesque (Major).png|Major
+Owlesque (Minor).png|Minor
+</gallery>
+|element1              = Hoax
+|class                 = Paironormal
+|egg                   = {{Egg|Owlesque}}
+|msm portrait          = Owlesque (Major)
+|msm portrait 2        = Owlesque (Minor)
+|release date          = 2025-03-12
+|release version       = 4.7.1
+|available             = Level 9 (Major)<br>Level 22 (Minor)
+|island(s)             = {{IslandsList|Faerie Island|Mirror Faerie Island|Paironormal Carnival}}
+|beds required         = 2 <small>(Unpaired)</small><br>4 <br><small>(Paired)</small>
+|size                  = 2x2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|fuguing time          = {{BreedingTime}}
+|fuguing fail time     = 22h
+|likes                 = {{LikesList|Squot|Odd-o-Mobile|Optiglowbe|Star Rocks (Faerie Island)}}
+|transpose price coin  = 100,000
+|buying price gem      = '''Faerie:'''<br>900
+|buying price gem 2    = '''Paironormal:'''<br>3,500
+|fuguing price starpower= 100
+|selling price coin    = '''Faerie:'''<br>675,000
+|selling price coin 2  = '''Paironormal:'''<br>2,625,000 (Unpaired)<br>5,250,000 (Paired)
+|costumes              = {{CostumesList|Great Pretender}}
+|placement xp          = 220,000
+|monster names         = {{List|infobox=True|Atyoogl|Bubooh|Chiikaab|Dorithirr|Eldeewt|Erypmurg|Haebora|Kuku|Lorekfol|Maepora|Morpheau|O'otes|Olkadon|Sikaw|Urawl}}
+|first discovered      = '''Major:''' Ethan<br>'''Minor:''' Aicil
+}}
+{{Quote|The [[Hoax Element|Hoax]] [[Paironormal Monsters|Paironormal]] lives by the four D's: deceive, dissemble, dissimulate and distract! Owlesque's Major and Minor forms symbolize the false projection of ourselves that we present to others, and the true self that we keep concealed. Yet, neither form is any less lovely than the other: with a simple flip, both aspects of Owlesque are equally striking, offering an unsettlingly strigine elegance and eye-catching markings (if you know which eye to catch). For all its supposed trickery, this Paironormal's existence encourages radical acceptance of all aspects of ourselves, and its piercing eyes (both camouflaged and corporeal) dare you to believe that beauty is simply a matter of perspective.|Monster Bio}}
+
+==Description==
+'''Owlesque''' is the Single-Element [[Paironormal Monsters|Paironormal]] Monster of the [[Hoax Element]], with its Major form found on [[Faerie Island]] and [[Paironormal Carnival]] (Major) and its Minor form found on [[Mirror Faerie Island]] and [[Paironormal Carnival]] (Minor). It was added alongside [[Rare Pladdie]] on March 12th, 2025 during [[version 4.7.1]]. As a Paironormal Monster, its forms are available during different times of the day. When available, it is best obtained by breeding [[Pladdie]] and any Triple-Element Monsters. By default, its breeding time is 1 day and 10 hours long. Owlesque has a high coin production, with an especially high income rate per Bed compared to other Monsters. The [[Goals|Goal]] for placing your first Owlesque rewards the player with 10 Diamonds ({{Diamonds}}).
+
+On [[Paironormal Carnival]], Owlesque is obtained by Transposing it for 100,000 Coins ({{Coins}}) when fed to level 18. As a Single-Element Paironormal, Owlesque has a low [[Starpower]] production. Owlesque can also be Fugued in the [[Centri-Fugue]] for 100 Starpower ({{Starpower}}) to fill its opposite form. Its successful Fuguing time is 1 day and 10 hours.
+
+==Song==
+Audio Sample (Major): [[File:Owlesque (Major) Memory Sample.mp3]]
+
+Clarinet Roar (Minor; Memory Sound; Mirror Faerie Island): [[File:Owlesque (Minor) Memory Sample.mp3]]
+
+Percussion (Minor; Paironormal Carnival): [[File:Owlesque Percusion.mp3]]
+
+Instrument: Bass Clarinet 
+
+Owlesque makes the sound of a distorted bass clarinet, playing along with [[HippityHop]] and nearly copying its melody. The Minor form additionally makes various percussion noises with bass clarinet key clicks and a roaring-like sound that is a very distorted bass clarinet note.
+
+{{VSTHeader}}
+
+VST: Opus<br>
+Sound library: EastWest Hollywood Orchestral Woodwinds<br>
+;Major
+Path: Bass Clarinet > 02 Short<br>
+Preset: BC StacSs DblTng RRx5
+;Minor 
+Path: Bass Clarinet > 03 Effects<br>
+Preset: BC FX Lng ''(pitched up by 2 semitones)''
+;Key Clicks in Minor track
+Path: Bass Clarinet > 03 Effects<br>
+Preset: BC Key Clicks ''(pitched up by 1 semitone)''
+;Effects (Clicks)
+VST: kHs Gain
+;Effects (Bass Clarinet)
+VST: kHs Phase Distortion and kHs Pitch Shifter
+
+==Breeding==
+Owlesque's forms are available during different times of the day, with its Major form being available from 6:00 AM to 8:00 PM (local time), while its Minor form is available from 6:00 PM to 8:00 AM (local time).
+
+When available, Owlesque can be bred using [[Pladdie]] and any Triple-Elemental Monster on Faerie Island.
+
+Note that these breeding possibilities are not guaranteed to produce a Owlesque.
+{{BreedingCombo|Pladdie|Ziggurab|Top}}
+{{BreedingCombo/Entry|Pladdie|Cantorell}}
+{{BreedingCombo/Entry|Pladdie|Bridg-it}}
+{{BreedingCombo/Entry|Pladdie|Clavi Gnat|End}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+:''Of these, Pladdie + [[Bridg-it]] and Pladdie + [[Ziggurab]] are two of the best choices. While Bridg-it has a shorter breeding time than Ziggurab, Pladdie + Bridg-it may result in a Pladdie, whereas Pladdie + Ziggurab would only result with a Ziggurab as failure. Bridg-it's egg, however can be disposed to [[Boskus#Revitalizing|Boskus' Vessel]], which is the cheapest Vessel, compared to Ziggurab's and other Triple-Element combinations.''
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Hairionette|Scallyrags}}
+{{UsedInBreeding/Entry|Arcorina|Dakktyl}}
+{{UsedInBreeding/Entry|Shhimmer|The Inflatterer}}
+{{UsedInBreeding/Entry|Raqsoun|Jerm}}
+{{UsedInBreeding/Entry|eRmA gUrDy|Galymph}}
+{{UsedInBreeding/Entry|Vawk|Illoost}}
+{{UsedInBreeding/Entry|Unklaw|STRingmaster}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Owlesque|Squot|9||Odd-o-Mobile|15||Optiglowbe|10||Star Rocks|12|{{LikesIslands|mystery=true}}|starrocks=Faerie Island}}
+
+''Note: on [[Paironormal Carnival]], Owlesque does not have any likes. Placing these Decorations near Owlesque will not affect the Currency it generates.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Owlesque|Great Pretender|Cloverspell}}<br>{{Paironormal|Major}}||40 {{Diamonds}}||75,000 {{Coins}}||March 11th, 2026<br>{{Version|5.3.1}}
+|}
+
+==Statistics==
+{{IncomeHeader|CoinsAndStarpower}}
+====Faerie Island====
+{{IncomeTable|Coins
+|16|20|24|28|32|6,920
+|25|31|37|43|50|10,874
+|39|48|58|68|78|16,805
+|52|65|78|91|104|22,242
+|65|81|97|113|130|27,679
+|78|97|117|136|156|33,116
+|91|113|136|159|182|38,553
+|105|131|157|183|210|44,484
+|118|147|177|206|236|49,921
+|131|163|196|229|262|55,358
+|144|180|216|252|288|60,795
+|157|196|235|274|314|66,232
+|171|213|256|299|342|72,163
+|184|230|276|322|368|77,600
+|197|246|295|344|394|83,110
+|207|258|310|362|414|87,266
+|215|268|322|376|430|90,722
+|221|276|331|386|442|93,317
+|226|282|339|395|452|95,221
+|228|285|342|399|456|96,268
+}}
+====Major Paironormal Carnival====
+{{IncomeTable/Starpower
+|1|3|2
+|1.05|3.15|2
+|1.1|3.3|2
+|1.15|3.45|2
+|1.2|3.6|2
+|1.25|3.75|2
+|1.3|3.9|2
+|1.35|4.05|2
+|1.4|4.2|2
+|1.45|4.35|3
+|1.5|4.5|3
+|1.55|4.65|3
+|1.6|4.8|3
+|1.65|4.95|3
+|1.7|5.1|3
+|1.75|5.25|3
+|1.8|5.4|3
+|1.85|5.55|3
+|1.9|5.7|3
+|2|6|4
+}}
+====Minor Paironormal Carnival====
+Minor Owlesque, like all other minor Paironormals on [[Paironormal Carnival]] Minor Mode, will produce [[Wildcards]] ({{Wildcards}}), with the chances of producing a Wildcard per day increasing by adding more Single-Element Monsters to the group.
+{{IncomeTable/Wildcard|1.8|2.7|3.3|3.7|4|4.3|4.5|4.7|4.9|5.1|5.3|5.4|5.5|5.6|5.8|5.9|6|6|6|6}}
+
+===Feeding Monsters===
+{{Feeding|22}}
+
+==Gallery==
+===In-Game===
+====Major====
+<gallery>
+OwlesqueIdle (Major).gif|[[Idle Animations|Idle animation]]
+MutedOwlesque (Major).gif|[[Mute]]d Owlesque
+Owlesque Discovery Screen (Major).png|[[Discovery Screens|Discovery Screen]]
+Sticker 87 (Sticker Symphony).png|Sticker 87 (Sticker Symphony)
+</gallery>
+====Minor====
+<gallery>
+OwlesqueIdle (Minor).gif|[[Idle Animations|Idle animation]]
+MutedOwlesque (Minor).gif|[[Mute]]d Owlesque
+Owlesque Discovery Screen (Minor).png|[[Discovery Screens|Discovery Screen]]
+Sticker 90 (Sticker Symphony).png|Sticker 90 (Sticker Symphony)
+Sticker 23 (Winter Stickerland).png|Sticker 23 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Owlesque Concept Art.png|Concept art
+Owlesque Concept Art 2.png|Ditto.
+</gallery>
+===Other===
+<gallery>
+Owlesque Release Promo.png|Release Promo
+Cloverspell 2025 Currency Sale Promo.png|Currency promotion, featuring Owlesque's Major form
+Owlesque Concept Art.jpg|Owlesque as a [[Tweedle]] [[Concept Art|concept]] 
+Owlesque (Major & Minor).png|Both forms of Owlesque together.
+</gallery>
+
+==Notes==
+*Owlesque was first teased in [[The Exploratory Compendium of Monstrology#Season of Love 2025|The Exploratory Compendium of Monstrology for Season of Love 2025]] video, where its Major Form's sound could be heard. Its Minor Form sound was heard in the [[Department of Monstrous Anomalies#Department of Monstrous Anomalies: "Forest Threshold" (Presentation 01.5)|Department of Monstrous Anomalies: "Forest Threshold"]] report. This also hinted to its appearance through the transcript and a morse code provided at the 3:26 minute mark, which would redirect the viewer to a road in Houston, Texas given by the location's directions (29 39 58.0 N 95 23 04.0 W), featuring animal sculptures, such as an owl.
+**The teaser in the Exploratory Compendium Of Monstrology video was confirmed to be an accident during MPG's Trip To BBB.<ref name=":0">https://www.youtube.com/watch?v=c1rfwma-NEk&t=427s</ref>
+*Owlesque's name is derived from "owlet", which is the name for a baby owl or owl hatchling, and the French suffix "-esque", which means "resembling" or "in the style of." 
+**Its name is taken from the concept art for [[Tweedle]]. As stated in the March 2025 MSM Live, its design and sound were already completed before the name was chosen, so any resemblances to the original concept are coincidental.<ref>https://www.youtube.com/live/F8kC0MedoxM (around 10:15)</ref>
+*Owlesque was the first new Monster species to make its series debut on [[Mirror Faerie Island]].
+*Owlesque is the only Single Paironormal Monster:
+**alongside the rest of the [[Paironormal Monsters]] and [[BeMeebEth]] that do not consume [[Treats]] in multiples of 5 when fed. At Level 1, it consumes 22 Treats per Feeding, and this is multiplied accordingly as it levels up.
+**who was announced in a Monster-Handler short.
+**hinted in a DOMA video with its Minor form sound.
+*The butterfly wings around its eyes are a reference to [[Wikipedia:Eyespot (mimicry)|eyespots]], a form of mimicry via an eye-shaped marking. They are used by certain animals to deceive other species.
+*Owlesque's bio was written by Monster-Handler Sydney.<ref>https://www.youtube.com/watch?v=wH-C9W3h8kQ</ref>
+*In contrast to Minor [[Arcorina]] being the only Minor single-element Paironormal not to receive any new tracks in the release of [[Galymph]], Major Owlesque is the only Major single-element Paironormal to receive a new track.
+
+== References ==
+<references/>
+
+{{Navbox Monsters|Paironormal|Single}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:Faerie Island]]
+[[Category:Hoax Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Paironormal Carnival]]
+[[Category:Paironormal Monsters]]
+[[Category:2 Beds]]
+[[Category:4 Beds]]
+[[Category:Single Element Monsters]]
+[[ru:Совоподобие]]
+[[Category:Concepts]]
+[[Category:Common Monsters]]

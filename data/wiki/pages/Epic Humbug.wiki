@@ -1,0 +1,137 @@
+{{Infobox Monster
+|title                = Epic Humbug
+|image                = Epic Humbug.png
+|element1             = Poison
+|class                = Epic
+|subclass             = Ethereal
+|egg                  = {{Egg|Epic Humbug}}
+|msm portrait         = Epic Humbug
+|release date         = 2023-02-15
+|release version      = 3.8.2
+|island(s)            = {{IslandsList|Earth Island|Ethereal Island|Mirror Earth Island}}{{IslandsList|upcoming=true|Poison Islet}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = '''Earth:'''<br>{{BreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Humbug|ethereal}}
+|enhanced time        = '''Earth:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Humbug|ethereal+enhanced}}
+|boosted time         = '''Earth:'''<br>{{BreedingTime|Epic Humbug|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Humbug|ethereal+boosted}}
+|enhanced+boosted time= '''Earth:'''<br>{{BreedingTime|Epic Humbug|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Humbug|ethereal+enhanced+boosted}}
+|likes                = {{LikesList|Re|Striking Bulbs|Dragoon Statue|Bloofi Tree}}
+|buying price gem     = '''Earth:'''<br>2,250
+|buying price gem 2   ='''Ethereal:'''<br>2,550
+|selling price coin   = '''Earth:'''<br>1,687,500
+|selling price shard  = '''Ethereal:'''<br>400
+|placement xp         = '''Earth:'''<br>375,000
+|placement xp 2       = '''Ethereal:'''<br>10,125
+|monster names        = {{List|infobox=True|Aedeo|Armigen|Ayurak|Eret|Haemish|Kimia|Opifex|Playgg|Sabeth|Toxorh|Umanjij}}
+|first discovered     = LoganPeters756
+|regular version      = {{Imagelink|Humbug}}
+|rare version         = {{Imagelink|Rare Humbug}}
+}}
+{{Quote|If [[Rare Humbug]]s are givers (roguishly delivering their venom into [[Obstacles|Torchle Trees]]), then Epic Humbugs are most certainly takers! Their elongated mouthparts are used to drain tropical fruits of their nectar… wait, what did you think they were for? In the [[Humbug]] family, the Epics are the most adept at navigating the supersonic dimensional highways their wings can open, thanks to special organs on their bodies called halteres. Much more than simply providing information about the Monsters' position in real space, they can detect weaknesses in the fabric of reality and form wormholes to even the most inaccessible dimensions.|Monster Bio}}
+
+==Description==
+'''Epic Humbug''' is a Single-Element [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal Monster]]. It was added alongside [[Hyehehe]] and [[Wheezel]] on February 15th, 2023, during [[version 3.8.2]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Cybop]] and [[Clamble]]. By default, its breeding time is 1 day and 8 hours long. Epic Humbug has a great Coin production on Earth Island that is bested by [[Earth Island#Strategy|very few Monsters]]. It has a Coin rate comparable to [[Epic Quarrister]].
+
+Epic Humbug can either be teleported to [[Ethereal Island]] when fed to level 15, or bred with [[Whisp]] and [[Bellowfish]]. Its breeding time is 8 hours, 53 minutes, and 20 seconds long. Like all Epic Single-Element Ethereals, Epic Humbug has the one of the best Shard productions on [[Ethereal Island]], though [[Epic Monculus]] is recommended. Also note, that unlike their Common and Rare variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Humbug''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Humbug is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Humbug.
+{{BreedingCombo|header=True|island=Earth Island|Clamble|Cybop|Top}}
+{{BreedingCombo/Entry|island=Ethereal Island|Whisp|Bellowfish|End}}
+
+===Availability===
+{{Availability|Epic Ethereal}}
+
+==Likes==
+{{MonsterLikes|Epic Humbug|Re|10||Striking Bulbs|25||Dragoon Statue|16||Bloofi Tree|12|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Earth Island====
+{{IncomeTable|Coins
+|21|26|31|36|42|37,500
+|33|41|49|57|66|58,929
+|51|63|76|89|102|91,072
+|67|83|100|117|134|120,536
+|83|103|124|145|166|150,000
+|99|123|148|173|198|179,464
+|115|143|172|201|230|208,928
+|133|166|199|232|266|241,071
+|149|186|223|260|298|270,535
+|165|206|247|288|330|299,999
+|181|226|271|316|362|329,463
+|197|246|295|344|394|358,927
+|215|268|322|376|430|391,070
+|231|288|346|404|462|420,534
+|247|308|370|432|494|450,392
+|259|323|388|453|518|472,912
+|269|336|403|470|538|491,639
+|277|346|415|484|554|505,700
+|283|353|424|495|566|516,016
+|286|357|429|500|572|521,692
+}}
+
+====Ethereal Island====
+{{IncomeTable|Shards
+|4|5|6|7|8|38
+|6|7|9|10|12|60
+|9|11|13|15|18|93 
+|12|15|18|21|24|123
+|15|18|22|26|30|153
+|18|22|27|31|36|183
+|21|26|31|36|42|213
+|24|30|36|42|48|246
+|27|33|40|47|54|276
+|30|37|45|52|60|306
+|33|41|49|57|66|336
+|36|45|54|63|72|366
+|39|48|58|68|78|399
+|42|52|63|73|84|429
+|45|56|67|78|90|459
+|47|58|70|82|94|482
+|49|61|73|85|98|501
+|50|62|75|87|100|515
+|51|63|76|89|102|526
+|52|65|78|91|104|532
+}}
+
+===Feeding Monsters===
+{{Feeding|20|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicHumbugIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicHumbug.gif|[[Mute]]d Epic Humbug
+Epic Humbug Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Humbug Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Epic Humbug's wings are stylized after stained glass.
+*Epic Humbug is possibly inspired by a mosquito or butterfly. It could also possibly be inspired by a Blue Calamintha bee.
+*Epic Humbug is the second Monster to reference the infamous plague doctor in its design, with the first being [[Poewk]]. This is further acknowledged in its bio, where it states "''Their elongated mouthparts are used to drain tropical fruits of their nectar… wait, what did you think they'' ''were for?''". In reality, plague doctor masks had the supposition of being able to protect their wearers from patients with the bubonic plague.
+*Epic Humbug was the last Epic Single-Element Ethereal to release.
+
+{{Navbox Monsters|Ethereal|Single|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Poison Element]]
+[[Category:Ethereal Island]]
+[[Category:Earth Island]]
+[[Category:Single Element Monsters]]
+[[Category:Epic Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:5 Beds]]
+[[Category:Monsters with Families]]
+[[ru:Жужжук#Эпический]]

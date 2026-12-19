@@ -1,0 +1,353 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = <gallery>
+Phosphoran Phlox.png|Full
+Phosphoran Phlox (Monster).png|Monster
+Phosphoran Phlox (Inactive).png|Inactive Flower
+Phosphoran Phlox (Flower).png|Flower Bloomed
+</gallery>
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|element1              = Titansoul
+|release date          = 2024-10-09
+|release version       = 4.5.0
+|available             = Level 9
+|island(s)             = {{IslandsList|Light Island|Mirror Light Island}}
+|beds required         = 10
+|class                 = Titansoul
+|size                  = 4x4
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|buying price coin     = 10,000,000
+|placement xp          = 50,000
+|limit                 = 1
+|monster names         = {{List|infobox=True|Aermyria|Ataluciina|Atropureuh|Bryghtayes|Droomundii|Dyvaaricata|Martrum|Phloraphyx|Shrubulata|Sparklossom}}
+}}
+{{Quote|Stirred by the Monster denizens of [[Light Island]], the Phosphoran Phlox has arisen! Is this entity the flower or the Monster? In short, it's both... and it's neither. The true nature of the Titansoul is complex: it's a physical manifestation of the 'soul' of the [[Phosphora]] [[Titans|Titan]], but it also appears to have a life-force distinct from its Titanic host. Light Island [[Monsters]] play a vital role in its inspiriting, conferring Soul'er Power by 'Linking' to the Titansoul and progressively raising its power level. The Phosphoran Phlox is silent, but as its Soul'er Power grows, it is able to exercise astounding musical control over its environment: manipulating the Aurora Monstralis overhead, conjuring dazzling light effects along the Titan's brow, and transforming nodules into musical lamps! 
+Phosphora's desire to join in the song is no doubt inspired by [[Stair Shaper|its mentor's]] admiration of the [[Colossals]]' musical gifts, and the Phosphoran Phlox helps to cement the Titan's place in the Monster World.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Titansouls|Titansoul]] that is found on [[Light Island]]. It was added on October 9th, 2024 during [[version 4.5.0]]. As a Titansoul, it is obtained by purchasing it in the Market for 10,000,000 Coins ({{Coins}}) as an inactive flower, which then can be activated by linking Monsters to it via Soul'er Power. By default, its incubation time is 12 hours long. As a Titansoul, its currency generation is dependent on the amount of Monsters that are linked to it. The [[Goals|Goal]] for placing a {{PAGENAME}} rewards the player with 1,000 Shards ({{Shards}}) and the Goal for linking a Monster to a {{PAGENAME}} rewards the player with 500 Shards ({{Shards}}).
+
+==Song==
+Audio samples:
+
+Unlocking (Memory Game): [[File:{{PAGENAME}} Memory Sample.wav]]
+
+Choir-like: [[File:Phosphoran Phlox Aurora.mp3]]
+
+Glockenspiel: [[File:{{PAGENAME}} Glockenspeil.wav]]
+
+Synth: [[File:{{PAGENAME}} Synth.mp3]]
+
+Instrument: Glockenspiel, synth
+
+The {{PAGENAME}} has a complex collection of musical parts in the island's song broken down in four stages.
+* Stage 1 has the Phlox emitting a breathy choir-like sound while it controls the Aurora Monstralis from overhead.
+* Stage 2 has it creating a sound similar to a metallic percussion instrument akin to that of a nail tree or a glockenspiel, as it conjures some light effects across the Titan's brow.
+* Stage 3 has it manipulating the nodules lining the back of the Titan’s head to make sounds similar to a synth lead.
+* Stage 4 has it playing all previous sounds from previous stages.
+
+{{VSTHeader}}
+;Aurora Monstralis (Chimes)
+VST: Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Metals<br>
+Preset: Spectrasound Mark Tree 1 Dbl Lngth
+;Glockenspiel Lights
+VST: PLAY/Opus<br>
+Sound library: EastWest Goliath<br>
+Path: Orchestra<br>
+Preset: Glock
+;Lamps
+VST: Opus<br>
+Sound library: EastWest Forbidden Planet<br>
+Path: Leads > Rap<br>
+Preset: Inglewood
+;Effects (Track 2 only)
+VSTs: kHs Chorus and kHs Delay
+
+The preset used for a part of Phosphoran Phlox's Aurora Monstralis track has yet to be discovered.
+
+==Obtaining==
+{{Infobar Update|Filling in 4 Monsters of each rarity does not guarantee a new track}}
+The {{PAGENAME}} becomes available in the Market after completing the [[Earth Island]] [[Colossal Conundrum]]. To fully activate the {{PAGENAME}} Titansoul, you will need to Link four unique Monsters of each rarity to the Titansoul. For every four Monsters of each rarity you successfully fill (e.g. four Common Monsters), it will unlock the next group (so if you fill out all four common Monsters, it unlocks the ability to link Rare Monsters). Linking four Monsters of a rarity does not guarantee a new track because their currency production may not match the Titansoul's Soul'er Power needs. If you have linked all 12 monsters and are still missing a track or two, you should feed your monsters and increase their happiness, or just link Monsters with a higher currency production. Once all 12 required Monsters have been Linked to the Titansoul, you will be able to fully activate the Titansoul, also activating the Light Island Titan, [[Phosphora]].
+
+==Statistics==
+===Currency Distribution===
+The {{PAGENAME}}  has a unique way of distributing currencies; the Goal to collect all Titansoul Reward types on Light Island insinuates that there are 6 different reward types (it is currently unknown exactly how many different currencies it'll produce). Instead of the monster producing currencies on its own, whatever Monsters you link to the {{PAGENAME}} will produce other currencies. The difficulty of the Monster linked will impact the type of currency and the amount of it.
+{| class="mw-collapsible fandom-table"
+|+
+!Reward
+!Amount/Duration
+|-
+|Shards {{Shards}}
+|A percentage of Soul'er Power. At full Soul'er Power (2,800 and above), the range appears to be 30% to 50%, while lower Soul'er Power progress may have lower ranges.<sup>*</sup>
+|-
+|Coins {{Coins}}
+|Half of Soul'er Power (rounded down)
+|-
+|[[Costumes|Costume]] breeding chance boost
+|50%, 12 hours
+|-
+|Reduced [[Bakery]] time boost
+|10%, 12 hours
+|-
+|Reduced Breeding time boost
+|25%, 12 hours
+|-
+|Reduced Incubation time boost
+|25%, 12 hours
+|}
+<sup>* These numbers are the subject of ongoing research</sup>
+
+===Soul'er Power===
+[[File:Titansoul Soul'er Power Menu.png|none|thumb|220x220px|Titansoul Soul'er Power Menu]]
+
+When you fill the inventory of the {{PAGENAME}} you must link Monsters to it. You will only be able to link one Monster a day for free, with any extra linkings costing [[Coins]] (first 10,000 then 100,000 Coins ({{Coins}})) and then [[Diamonds]] (starting at 5 Diamonds and increasing by 5 Diamonds after every purchase); the cost will reset at 3:00pm UTC. The cost to unlink is the same. Once linked to the {{PAGENAME}}, a Monster will contribute a certain amount of Soul'er Power. The amount contributed is dependent on the Monster's Coin production, with higher production rate giving more Soul'er Power. There are four nodes seen inside the Titansoul menu, These are filled by getting a certain amount of Soul'er Power, with each one being filled unlocking a new sound to be produced by the {{PAGENAME}}. Once all four nodes have been filled, you are able to wake up the [[Titans|Titan]] in the same manner as the [[Colossal Conundra]].
+
+Note that [[Dipsters]] '''cannot''' be linked to the {{PAGENAME}}.
+
+===Strategy===
+Filling up a Titansoul's Soul'er Power is directly related to the Currency rate of the Monsters linked to it, The Soul'er Power progress is completed at 2,800 Soul'er Power. To fill the Soul'er Power progress, you need to Link Monsters that combine to a total of 2,800 Coins per minute or more as their Currency rate.
+
+As there doesn't appear to be any advantage to Linking Monsters with more Soul'er Power than is strictly needed (the Coin reward type is far below what the Monsters would produce on their own, and the Shard reward type is a fraction of that of Shard income from other sources), while there is a known ''disadvantage'' due to Linked Monsters no longer generating [[Bonus Items]], one strategy is to Link only the bare minimum required in the form of low Currency rate Monsters.
+
+The following production rates are based on level 15 Monsters at 100% happiness. For a more detailed view, see each Monster's statistics section on their respective pages, the [[Monster Resource Generation Tables]] page, or the [[Light Island#Strategy|Light Island]] page's strategy section.
+
+{| class="article-table sortable col-5-right" cellpadding="1" border="0" style="width:600px; white-space:nowrap; text-align:center;"
+|-
+! scope="col" class="unsortable"|Common
+!class="unsortable" |Rare
+!class="unsortable" |Epic
+! scope="col" data-sort-type="number" |Rate
+|-
+|{{Portrait|Potbelly}}{{Portrait|Mammott}}
+|
+|
+|72 {{Coins}}
+|-
+|{{Portrait|Fluoress}}
+|
+|
+|88 {{Coins}}
+|-
+|{{Portrait|Bulbo}}
+|{{Portrait|Rare Potbelly}}{{Portrait|Rare Mammott}}{{Portrait|Rare Fluoress}}
+|
+|90 {{Coins}}
+|-
+|
+|
+|{{Portrait|Epic Potbelly}}{{Portrait|Epic Mammott}}
+|108 {{Coins}} 
+|-
+|{{Portrait|Kayna}}{{Portrait|Furcorn}}
+|{{Portrait|Rare Kayna}}{{Portrait|Rare Bulbo}}
+|{{Portrait|Epic Fluoress}}
+|120 {{Coins}} 
+|-
+|{{Portrait|Flowah}}{{Portrait|Gob}}
+|
+|
+|148 {{Coins}}
+|-
+|
+|{{Portrait|Rare Furcorn}}
+|
+|150 {{Coins}}
+|-
+|{{Portrait|Boskus}}
+|
+|
+|158 {{Coins}}
+|-
+|
+|
+|{{Portrait|Epic Furcorn}}
+|180 {{Coins}}
+|-
+|{{Portrait|Pluckbill}}{{Portrait|TooToo}}
+|{{Portrait|Rare Flowah}}{{Portrait|Rare Boskus}}{{Portrait|Rare Gob}}
+|{{Portrait|Epic Kayna}}
+|188 {{Coins}}
+|-
+|{{Portrait|Spytrap}}{{Portrait|Whiz-bang}}
+|
+|{{Portrait|Epic Flowah}}{{Portrait|Epic Gob}}
+|216 {{Coins}} 
+|-
+|
+|{{Portrait|Rare Pluckbill}}
+|
+|240  {{Coins}}
+|-
+|{{Portrait|Fiddlement}}
+|{{Portrait|Rare TooToo}}
+|{{Portrait|Epic Boskus}}
+|246 {{Coins}}
+|-
+|
+|{{Portrait|Rare Whiz-bang}}
+|
+|248 {{Coins}}
+|-
+|{{Portrait|Sooza}}
+|
+|
+|249 {{Coins}}
+|-
+|
+|{{Portrait|Rare Spytrap}}
+|
+|264 {{Coins}}
+|-
+|{{Portrait|Blow't}}
+|
+|
+|280 {{Coins}}
+|-
+|
+|
+|{{Portrait|Epic TooToo}}
+|288 {{Coins}}
+|-
+|
+|{{Portrait|Rare Fiddlement}}
+|
+|312 {{Coins}}
+|-
+|
+|{{Portrait|Rare Sooza}}
+|{{Portrait|Epic Whiz-bang}}
+|336 {{Coins}}
+|-
+|
+|{{Portrait|Rare Blow't}}
+|
+|360 {{Coins}}
+|-
+|{{Portrait|Yelmut}}
+|
+|
+|394 {{Coins}}
+|-
+|
+|
+|{{Portrait|Epic Sooza}}
+|408 {{Coins}}
+|-
+|{{Portrait|Tiawa}}{{Portrait|Shhimmer (Major)}}{{Portrait|Shhimmer (Minor)}}
+|
+|
+|424 {{Coins}} 
+|-
+|
+|{{Portrait|Rare Yelmut}}
+|
+|484 {{Coins}}
+|-
+|
+|{{Portrait|Rare Tiawa}}
+|
+|492 {{Coins}}
+|-
+|{{Portrait|Drummidary}}
+|
+|
+|552 {{Coins}}
+|-
+|
+|
+|{{Portrait|Epic Yelmut}}
+|576 {{Coins}}
+|-
+|
+|
+|{{Portrait|Epic Tiawa}}
+|624 {{Coins}}
+|-
+|
+|{{Portrait|Rare Drummidary}}
+|
+|696 {{Coins}}
+|-
+|
+|
+|{{Portrait|Epic Drummidary}}
+|840 {{Coins}}
+|}
+
+As an example, based on this table alone (at the time of writing), one might choose [[Pluckbill]] or [[TooToo]] (188 Coins/minute), [[Spytrap]] (216), [[Fiddlement]] (246), [[Sooza]] (249), [[Rare Gob]] (188),  [[Rare Pluckbill]] (240), [[Rare Fiddlement]] (312), [[Rare Sooza]] (336), [[Epic Furcorn]] (180), [[Epic Kayna]] (188), [[Epic Flowah]] or [[Epic Gob]] (216), and [[Epic Boskus]] (246), giving a total of 2,806 Soul'er Power.
+
+However, individual Monsters, Island compositions, other Strategies, and future (variant) Monsters may lead to different choices.
+
+For example, if the Monsters can be leveled up to Level 20 (at the expense of many [[Treats]]), with an eye on Bed use, and prioritizing Monsters that would reach their Currency cap quickly to minimize unrealized gains, you might instead choose to use [[Whiz-bang]] (246), [[Kayna]] (138), [[Boskus]] (182), [[Flowah]] (172), [[Rare Whiz-bang]] (288), [[Rare Kayna]] (138), [[Rare Pluckbill]] (278), [[Rare Flowah]] (218), [[Epic Whiz-bang]] (390), [[Epic Kayna]] (218), [[Epic Boskus]] (286), and [[Epic Flowah]] (250), giving a total of 2,804 Soul'er Power with Monsters that would be less likely to produce [[Bonus Items]] and taking up fewer Beds.
+
+==Gallery==
+===In-Game===
+<gallery>
+PhosphoranPhloxIdle.gif|[[Idle Animations|Idle animation]]
+PhosphoranPhloxBlooming.gif|Blooming/awakening
+MutedPhosphoranPhlox.gif|[[Mute]]d Phosphoran Phlox
+Phosphoran Phlox Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Light Island Titan Awakening (SkyPainting).gif|[[SkyPainting (Island Skin)|SkyPainting]] Phosphora's eyes opening after all 12 [[Monsters]] have been linked.
+Phosphoran Phlox Release Promo.png|Release Promo in the game
+Phosphoran Phlox App Store Promo.jpg|Promotion on the Google Play Store and the App Store
+</gallery>
+===Stickers===
+<gallery>
+Sticker 162 (Summery Stickers).png|Sticker 162 (Summery Stickers)
+Sticker 165 (Summery Stickers).png|Sticker 165 (Summery Stickers)
+Sticker 168 (Summery Stickers).png|Sticker 168 (Summery Stickers)
+Sticker 161 (Stick(l)er for Detail).png|Sticker 161 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Phosphoran Phlox Concept Art.jpg|Concept art (the 6th concept was chosen as the final design)
+Phosphoran Phlox Concept Art 2.png|Concept art 2
+Phosphoran Phlox Concept Art 3.png|Concept art 3 (alongside [[Cruv'laaphtian Crocus]])
+</gallery>
+
+=== Other ===
+<gallery>
+Phloxsurprise.png|The :phloxsurprise: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Its name comes from both an adjectivization of the [[Light Island]] Titan's name, Phosphora, as well as the name of a flower, "phlox".
+*The {{PAGENAME}} was the first: 
+**Titansoul Monster to be introduced, releasing on October 9th, 2024.
+**to directly influence the appearance of an Island when playing its part.
+**Monster species to make its series debut on Mirror Light Island, as every other Light Island Monster species had been released before Mirror Light Island came out.
+**Monster to play more than one track at a time.
+*Upon its initial release, the {{PAGENAME}} had a few game issues:
+**It was able to be viewed in the [[Recording Studio]]. However, when selecting it, it would crash the game. This bug has since been fixed and no longer appears in the Recording Studio menu.
+**It was impossible to obtain on [[Mirror Light Island]], as no Rares had been made available on the Island to link to and the [[Colossal Conundra]] only provided 3 unique Rares available on Light Island instead of the necessary 4. This was then made possible once [[Rare Fiddlement]] was added.
+*Several miniature {{PAGENAME}} flowers can be seen among the background Decorations on [[Seasonal Shanty]]. You can also find two other miniature Phlox flowers near the Titan's eyes on the [[SkyPainting (Island Skin)|SkyPainting Island Skin]]. These were added all the way back in [[SkyPainting]] 2023.
+*Before [[Cruv'laaphtian Crocus]] released, The {{PAGENAME}} had the longest name out of all Common Monsters, beating Teeter-Tauter just at 16 characters.
+*The [[Book of Monsters]] shows the {{PAGENAME}} within the [[Monsters|Common]], [[Rare Monsters|Rare]], and [[Epic Monsters|Epic]] pages within the monster book. This is likely to confirm that the {{PAGENAME}} and other Titansouls will not be getting rarities in the future.
+*The player has to wait 160 days to get the {{PAGENAME}}, which is the longest required wait time for a non limited-time monster to be required to be obtained.
+*The colors of the light and aurora change depending on the island / [[Island Skins|Island Skin]].
+**On [[Light Island]], the light and aurora are a normal yellow orange.
+**On the [[SkyPainting (Island Skin)|SkyPainting Island Skin]], the Aurora changes to a bright pink whilst the light is rainbow colored. Additionally some of the animations for the Nodules change slightly due to the fact they were replaced with the [[SkyPainting]] decor.
+**On [[Mirror Light Island]], the Aurora changes to a bright blue whilst the light changes to light green both on the left side of the island, which shifts back to the standard color on the right.
+*{{PAGENAME}} is the only Titansoul to be released in 2024.
+*{{PAGENAME}}'s name was first found out with an App Store post. Other Monsters, such as [[Blarret]] and [[Auglur]], also had their names revealed this way.
+*Before [[version 4.8.2]], you could only sell the {{PAGENAME}} from the [[Nursery]] for 7,500,000 [[Coins]] ({{Coins}}). After version 4.8.2, you can't sell [[Titansouls]], including {{PAGENAME}}, at all.
+*Phosphoran Phlox is the third Monster to take up a 4x4 grid space, after [[Wubbox]] and [[BeMeebEth]].
+
+{{Navbox Monsters|Titansoul}}
+
+[[Category:6 or More Beds]]
+[[Category:4x4 Sized Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Common Monsters]]
+[[Category:Light Island]]
+[[category:Single Element Monsters]]
+[[Category:Titansouls]]
+[[Category:Unbreedable]]
+[[ru:Фосфорный Флокс]]

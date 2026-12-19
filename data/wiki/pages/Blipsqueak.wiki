@@ -1,0 +1,248 @@
+{{Infobox Monster
+|title                 = Blipsqueak
+|image                 = <gallery>
+Blipsqueak.png|Active
+Blipsqueak (Inactive).png|Inactive
+</gallery>
+|release date          = 2016-11-24
+|release version       = 2.0.3
+|msm portrait          = Blipsqueak
+|available             = Level 13
+|island(s)             = {{IslandsList|Wublin Island}}
+|beds required         = N/A
+|element1              = Electricity
+|class                 = Supernatural
+|subclass              = Wublin
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=5}}
+|negative polarity from= Tympa
+|positive polarity from= Screemu
+|negative polarity to  = Brump
+|positive polarity to  = Scargo
+|buying price coin     = 5,000
+|fill price gem        = 720
+|fill price wildcard   = 24
+|selling sleeping      = 3,750
+|selling awake         = 681,001
+|placement xp          = 1
+|monster names         = {{List|infobox=True|Allie|Columel|Cooklear|Distul|Dorsumm|Eustace|Eyeris|Falanj|Kornia|Mag-Gee|Pewpill|Pinna|Procks}}
+|first discovered      = Avik123480
+|rare version          = {{Imagelink|Rare Blipsqueak}}
+|epic version          = {{Imagelink|Epic Blipsqueak}}
+}}
+{{Quote|Before settling into its finalized form, this impassioned [[Wublins|Wublin]] decided that its musical contribution would be to recite several words it had heard on faint radio frequencies from the human universe, in a kingdom known only as the Mait-Land. [[Wubbox|Its maker]] acquiesced to these linguistic leanings, making sure to fashion a robotic body that featured all the parts mentioned - well, in one form or another, or rather in a way that only a Monster could truly do.|Monster Bio}}
+
+==Description==
+'''Blipsqueak''' is a [[Supernatural Monsters|Supernatural Monster]] exclusive to [[Wublin Island]]. It was added on November 24th, 2016, during [[version 2.0.3]]. Blipsqueak is obtained by being purchased in the [[Market]] for 5,000 Coins ({{Coins}}) as an inactive statue, which can be woken up by zapping all required Monster eggs into it. It has a low Currency production compared to other Wublins. The [[Goals|Goal]] for placing your first Blipsqueak rewards the player with 5,000 Experience ({{XP}}).
+
+==Song==
+[[File:Blipsqueak Memory Sample.mp3]]
+
+Voice actress: [[Maggie Park]]
+
+Blipsqueak says "Eyes... ears... nose... toes" in a robotic voice. It also echoes the last sound of each English word, an "S" sound that reverberates quickly 3-4 times.
+
+==Powering Up==
+The allotted time to fill a Blipsqueak in order to activate is 5 days. If the inventory is not completed in the time the Blipsqueak resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Deedge|4|PomPom|4|T-Rox|6|Cybop|6|Toe Jammer|4}}
+{{DiamondFilling|Wublin|720|24}}
+
+==Income==
+{{IncomeHeader/Wublin|wublin|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The Currency for Blipsqueak is randomly selected from the 4 Currencies it can produce. The chances to get each Currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{|class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+style="text-align:center"|Blipsqueak's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds
+!Datapoints
+|-
+|30.96%
+|31.65%
+|32.39%
+|5.00%
+|1,880
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Tympa|Screemu|Brump|Scargo}}
+
+==Strategy==
+:''The following section details strategy for powering up Blipsqueak, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+Blipsqueak can be powered up with up to Air Island unlocked. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s. The following strategies require zapping eggs twice per day, once in the morning and once at night.
+
+Note that the tables below don't include the required 4 [[Toe Jammer]]s needed to power up Blipsqueak. Since Toe Jammer has a very low Breeding time, they can be easily obtained during or after you zap all of the other Monsters. A good method is to cycle through 3 to 4 Islands it is available on, so you don't have to wait around for a minute.
+
+If you have all Islands up to Air Island, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="6"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|
+|
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|PomPom|2|size=50px}}
+|{{EggLink|PomPom|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|}
+
+If you also have Water Island unlocked, you can complete Blipsqueak faster by using this strategy:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|PomPom|2|size=50px}}
+|{{EggLink|PomPom|2|size=50px}}
+|{{EggLink|Cybop|size=50px}}
+|
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|size=50px}}
+|
+|}
+
+===Advanced Strategy===
+If you have all Islands and all Mirror Islands up to [[Mirror Water Island]] unlocked, and Bonus Breeding Structures on every Island, you can complete Blipsqueak with only prebreeding using this strategy:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="2"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|T-Rox|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|2|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|T-Rox|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Cybop|2|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|PomPom|2|size=50px}}
+|-
+|{{IslandLink|Fire Haven}}
+|{{EggLink|Cybop|2|size=50px}}
+|-
+|{{IslandLink|Mirror Plant Island}}
+|{{EggLink|T-Rox|2|size=50px}}
+|-
+|{{IslandLink|Mirror Cold Island}}*
+|{{EggLink|Deedge|2|size=50px}}
+|-
+|{{IslandLink|Mirror Air Island}}*
+|{{EggLink|PomPom|2|size=50px}}
+|-
+|{{IslandLink|Mirror Water Island}}
+|{{EggLink|Cybop|2|size=50px}}
+|}
+<nowiki>*</nowiki>Do note that [[Shugabush Island]] can be used in place of [[Mirror Cold Island]] or [[Mirror Air Island]] for [[Deedge]] and [[PomPom]] respectively to save Diamonds.
+
+==Gallery==
+===In-Game===
+<gallery>
+Blipsqueak Release Promo.jpg|Release Promo
+BlipsqueakIdle.gif|[[Idle Animations|Idle animation]]
+BlipsqueakWakingUp.gif|[[Waking Up]]
+MutedBlipsqueak.gif|[[Mute]]d Blipsqueak
+Blipsqueak Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 87 (Winter Stickerland).png|Sticker 87 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Blipsqueak Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+Blipsqueak Puzzle Teaser Part 1.png|Blipsqueak's name teaser. Each body part of a Monster spelled out its name. (Posted November 22nd, 2016)
+Blipsqueak Puzzle Teaser Part 2.png|Part 2
+Blipsqueak Puzzle Teaser Part 3.png|Part 3
+Blipsqueak Puzzle Teaser Part 4.png|Part 4
+Blipsqueak Puzzle Teaser Part 5.png|Part 5
+Blipsqueak Puzzle Teaser Part 6.png|Part 6
+Blipsqueak Puzzle Teaser Part 7.png|Part 7
+Blipsqueak Puzzle Teaser Part 8.png|Part 8
+Blipsqueak Puzzle Teaser Part 9.png|Part 9
+Blipsqueak Puzzle Teaser Part 10.png|Part 10
+Blipsune Miku.png|A Blipsqueak figurine in a Hatsune Miku cosplay in the 4.8 trailer
+</gallery>
+
+==Notes==
+*Blipsqueak's name is a portmanteau of "blip," a short high-pitched sound that comes from electronic devices sometimes accompanied with a light, and "pipsqueak," someone considered unimportant due to their small size.
+*Akin to [[Creepuscule]], the Monsters in the [https://x.com/SingingMonsters/status/801138314166280192 teaser] are the Monsters Blipsqueak requires.
+*Blipsqueak and [[Maulch]] were released on a Thursday, unlike most Wublins, which have been released on Fridays.
+*Blipsqueak appears in the avatar selector ''before'' [[Creepuscule]], despite it being released ''after''. This also occurs with [[Pixolotl]] and [[Bona-Petite]], which both appear before [[Astropod]]. It also occurs with [[Stoowarb]] and [[Maggpi]].
+**Strangely, Blipsqueak also appeared before Creepuscule in the Wublin Island [[Market]] prior to the price change of all Wublins.
+*The Monster-Handlers have implied that Blipsqueak is a cyborg, an organic creature with robotic parts.
+*Blipsqueak could be heard in the MSM soundtrack before it was officially in the game. It could even faintly be heard in the original trailer for Wublin Island.
+*On February 26th, 2017, BBB posted an animated GIF with some [https://www.facebook.com/MySingingMonsters/posts/988433237924682 "more research on the Wublins"], consisting of some trivia about the third set of five Wublins. The facts for Blipsqueak are:
+**Yearns to intern at Mait-Land and learn new words.
+**A major advocate for cyborg monster representation.
+**Contact with pink fluffy bits results in electric shock.
+*Maitland, mentioned in the name of the description, is a city in Florida. More importantly, it is also the name of a band. Some of the names of their tracks mention senses, and one mentions eyes outright. (Their Bandcamp is [https://maitland.bandcamp.com/ https://maitland.bandcamp.com].)
+*According to Dave Kerr in [https://www.youtube.com/watch?v=RnKwuUn00Kw&t=2355s this video], Monster-Handler Maggie (the voice actress of Blipsqueak) created its lyrics.
+*Its song is possibly a reference (or even based on) the children's song "Head, Shoulders, Knees and Toes," as Blipsqueak says, and points to, the different parts of its body.
+*Blipsqueak, along with [[Monculus]], are the only vocal Wublin Island Monsters to not be voiced by Dave Kerr.
+*Out of the three Wublins that require at least Air Island, Blipsqueak is the only one to not require [[Riff]]s.
+
+{{Navbox Monsters|Supernatural}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Electricity Element]]
+[[Category:Endemic Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Wublin Island]]
+[[Category:Common Monsters]]
+[[ru:Импульспрыг]]

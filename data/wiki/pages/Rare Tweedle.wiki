@@ -1,0 +1,158 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Air
+|class                    = Rare
+|subclass                 = Natural
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2015-07-27
+|release version          = 1.3.4
+|island(s)                = {{IslandsList|Cold Island|Air Island|Water Island|Earth Island|Gold Island|Fire Haven|Fire Oasis|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island}}{{IslandsList|upcoming=True|bbli$zard Island}}
+|available                = Level 4
+|beds required            = 1
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|likes                    = {{LikesList|Tweedle|Potbelly|Noggin|Toe Jammer|Mammott|Kayna}}
+|liked by                 = {{LikesList|Bowgart|Cybop|Wynq|Jeeode|Hoola|Rare Noggin|Rare Mammott|Rare Toe Jammer|Rare Potbelly|Rare Kayna}}
+|buying price gem         = 75
+|buying price starpower   = 1,000
+|discount price starpower = '''50% Off:'''<br>500
+|selling price coin       = 56,250
+|placement xp             = 150
+|monster names            = {{List|infobox=True|Biirk|Dharff|Dilly|Fruggalo|Gange|Greeblez|Hweeze|Jawsh|Roobun|Soopett|Thepp|Thoot|Tynn|Whingding|Yeeg}}
+|first discovered         = cool boy
+|regular version          = {{Imagelink|Tweedle}}
+|epic version             = {{Imagelink|Epic Tweedle}}
+|karaoke version          = {{Imagelink|Rare Tweedle|Karaoke}}
+}}
+{{Quote|Like their [[Tweedle|Common cousins]], Rare Tweedles circulate gossip and rumors with much gusto. As they flit from tree to tree, sap, leaves and other debris become wound around their antlers and coalesce. Never ones to miss an opportunity, they then harvest the malleable material and use it for craft-making (macrame is a popular medium). It's still up in the [[Air Element|Air]] whether these artworks actually carry secret messages that only a fellow Rare Tweedle can understand.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Rare Monsters|Rare Monster]]. It was added on July 27th, 2015, during the {{Version|1.2.4}} Rare Single-Elemental update. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding two Triple-Element Monsters that have the [[Air Element]], or by purchasing from the [[StarShop]]. By default, its breeding time is 6 hours long. Although a Rare Monster, {{PAGENAME}} does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' may result from a combination of any two Triple-Element Monsters who both share the [[Air Element]]. Monsters that may be used include:
+{{BreedingCombo/RareSingle|header=True|island=Cold Island|Spunge|Thumpies|Congle|Top}}
+{{BreedingCombo/RareSingle/Entry|island=Air Island|Scups|PomPom|Congle}}
+{{BreedingCombo/RareSingle/Entry|island=Water Island|Reedling|Spunge|Scups}}
+{{BreedingCombo/RareSingle/Entry|island=Earth Island|Reedling|Thumpies|PomPom}}
+{{BreedingCombo/RareSingle/Entry|island=Fire Haven|Reedling|Floogull|Barrb}}
+{{BreedingCombo/RareSingle/Entry|island=Fire Oasis|Congle|Whaddle|Woolabee|End}}
+Like all other Rare Single-Element Monsters, it cannot be bred through breeding failure.
+
+It should be noted that Rare Tweedle's combinations share two Elements, thus having the potential to result in the corresponding Rare Single-Elemental if they happen to be available to breed.
+
+The following combinations may be less efficient for breeding Rare Tweedle, as they can result in other special Monsters:
+{{BreedingCombo|header=True|collapsible=True|island=Cold Island|Thumpies|Congle|result=Yool|no_time=True|Top}}
+{{BreedingCombo/Entry|island=Cold Island|Thumpies|Congle|result=bbli$zard|no_time=True}}
+{{BreedingCombo/Entry|island=Air Island|Scups|PomPom|result=Alcordion|no_time=True}}
+{{BreedingCombo/Entry|island=Water Island|Spunge|Scups|result=Blabbit|no_time=True}}
+{{BreedingCombo/Entry|island=Earth Island|Thumpies|PomPom|result=Hyehehe|no_time=True}}
+{{BreedingCombo/Entry|island=Fire Haven|Reedling|Barrb|result=Buzzinga|no_time=True}}
+{{BreedingCombo/Entry|island=Fire Oasis|Congle|Woolabee|result=Cherubble|no_time=True|End}}
+
+It is advised to use these breeding combos to breed Rare Tweedle:
+{{BreedingCombo|header=True|island=Fire Haven|Reedling|Floogull|Top}}
+{{BreedingCombo/Entry|island=Fire Oasis|Congle|Whaddle|End}}
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a regular Tweedle together. The outcome will always be a Tweedle.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Tweedle|4||Potbelly|9|{{LikesIslands|Cold Island|Water Island|Earth Island|Fire Haven}}|Noggin|1|{{LikesIslands|Air Island|Water Island|Earth Island|Fire Haven}}|Toe Jammer|4|{{LikesIslands|Cold Island|Air Island|Water Island|Fire Oasis}}|Mammott|2|{{LikesIslands|Cold Island|Air Island|Earth Island|Fire Oasis|mystery=true}}|Kayna|9|{{LikesIslands|Fire Haven|Fire Oasis}}}}
+Mystery Like ({{Mystery Like}}) of '''{{PAGENAME}}''' varies by Island:
+*[[Mammott]] on {{Cold Island}}, {{Air Island}}, {{Earth Island}}, {{Fire Oasis}}
+*[[Toe Jammer]] on {{Water Island}}
+*[[Tweedle]] on {{Fire Haven}}
+Unlike most Monsters, {{PAGENAME}} does not like any Decorations, only Monsters.
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|2|2|3|3|4|240
+|3|3|4|5|6|384
+|6|7|9|10|12|576
+|7|8|10|12|14|768
+|10|12|15|17|20|960
+|12|15|18|21|24|1,152
+|13|16|19|22|26|1,344
+|16|20|24|28|32|1,536
+|17|21|25|29|34|1,728
+|20|25|30|35|40|1,920
+|22|27|33|38|44|2,112
+|23|28|34|40|46|2,304
+|26|32|39|45|52|2,496
+|27|33|40|47|54|2,688
+|30|37|45|52|60|2,880
+|31|38|46|54|62|3,024
+|32|40|48|56|64|3,144
+|33|41|49|57|66|3,239
+|34|42|51|59|68|3,304
+|34|42|51|59|68|3,337
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|end=True|Rare Whajje|3|Rare Dwumrohl|2}}
+[[Rare Monsters|Rare]] [[Wublins]] have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareTweedleIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareTweedle.gif|[[Mute]]d Rare Tweedle
+Rare Tweedle Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Tweedle Release Promo.png|Release Promo
+Rare Solo Rare Tweedle 2020 Sale Promo.png|Rare Tweedle StarShop promo (2020)
+Rare Trio Rare Tweedle, Entbrat, Thrumble 2024.png|Rare Trio featuring Rare Tweedle, Rare Entbrat, and Rare Thrumble
+</gallery>
+
+===Other===
+<gallery>
+Meet the Monsters Rare Tweedle.jpg|[[Meet the Monsters]]
+Rare Tweedle Teaser.png|Teaser
+Rare Tweedle Portrait (Alternate).png|Alternate portrait
+Tweedle Sprite Sheet.png|[[Tweedle]] and Rare Tweedle's sprite sheet. This is one of the few sprite sheets officially shared by Big Blue Bubble<ref>https://youtu.be/8EUWrPMGzTU?si=M0VbHDkWhkzCEEcN</ref>
+</gallery>
+
+==Notes==
+*The horns on Rare Tweedle are inspired from one of Tweedle's concept designs, "[[Owlesque]]."
+**The horns also resemble the [[Wild Bagpipe]].
+***This can be seen represented above in the teaser for Rare Tweedle.
+**In [[My Singing Monsters Karaoke]], their fingers are red unlike in the main game where they are yellow.
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Single|Rare}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Air Element]]
+[[Category:Air Island]]
+[[Category:Cold Island]]
+[[Category:Earth Island]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Gold Island]]
+[[Category:Monsters with Families]]
+[[Category:Natural Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:StarShop]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Легптица#Редкая]]

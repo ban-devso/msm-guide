@@ -1,0 +1,104 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = <gallery>
+Epic Knurv.png|Idle
+Epic Knurv (Playing).png|Playing
+</gallery>
+|element1              = Dream
+|element2              = Mythical
+|class                 = Epic
+|subclass              = Mythical
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2025-11-19<br>2025-11-26 (first availability)
+|release version       = 5.1.1
+|island(s)             = {{IslandsList|Mythical Island}}
+|available             = Level 12
+|beds required         = 4
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Cranchee|Tree Hut|Puffle Tree|Boss Monument}}
+|buying price gem      = 1,600
+|selling price coin    = 1,200,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Anatalp|Ao'lan|Bulaahz|Karstey|Knovach|Knumnuv|Luhoota|Muzymin|Oshuulur|Rokkume|Ykyli}}
+|first discovered      = Low
+|regular version       = {{Imagelink|Knurv}}
+|rare version          = {{Imagelink|Rare Knurv}}
+}}
+{{Quote|It doesn't take a dreamlike state or cross-dimensional manipulation to imagine this [[Epic Monsters|Epic]] [[Mythical Monsters|Dreamythical]] at home beneath the waves in a garden under the sea, with its chromatophoric coloration and tentacled extremities. But Epic Knurv knows where you've been, so make sure you let the right one in. With its entrancing song, its "bogeyMon" inspiration lulls guests into a blissfully disarmed state, leaving them feeling happy, and safe, secreting them away to rest on the "seabed." For Epic Knurv, this simply means it has become [[Mythical Island]]'s premiere party planner. When a Monster is looking to surprise a friend with a secluded getaway, the Dreamythical seems almost predisposed to emancipating the pair from their concerns and obligations. Though Epic Knurv's solos seem peaceful and serene, upon returning, pairs of Monsters often seem a bit ornery, and are typically very resistant to anyone telling them what to do.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Mythical Monsters|Dreamythical Monster]] that is found on [[Mythical Island]]. It was added alongside [[Epic Candelavra]] and [[Rare Nitebear]] on November 19th, 2025, during [[version 5.1.1]], though it was first made available on November 26th, 2025. As an Epic Dreamythical Monster, it is only available during select times. When available, it is best obtained by breeding [[Cataliszt]] and [[G'joob]]. By default, its breeding time is 2 days, 8 hours, and 10 minutes long. As an Epic Dreamythical Monster, {{PAGENAME}} has a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Cataliszt|G'joob|note=May result in a [[Bleatnik]]. Can also result in a [[Rare Bleatnik]] or [[Epic Strombonin]] if any are available}}
+===Availability===
+{{Availability|Epic Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Cranchee|12||Tree Hut|17||Puffle Tree|14||Boss Monument|18|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|15|18|22|26|30|16,359
+|24|30|36|42|48|25,707
+|36|45|54|63|72|39,729
+|48|60|72|84|96|52,582
+|60|75|90|105|120|65,436
+|72|90|108|126|144|78,289
+|84|105|126|147|168|91,143
+|96|120|144|168|192|105,165
+|108|135|162|189|216|118,018
+|120|150|180|210|240|130,872
+|132|165|198|231|264|143,725
+|144|180|216|252|288|156,579
+|156|195|234|273|312|170,601
+|168|210|252|294|336|183,454
+|180|225|270|315|360|196,480
+|189|236|283|330|378|206,304
+|197|246|295|344|394|214,473
+|202|252|303|353|404|220,607
+|206|257|309|360|412|225,108
+|209|261|313|365|418|227,584
+}}
+===Feeding Monsters===
+{{Feeding|30}}
+
+==Gallery==
+<gallery>
+EpicKnurvIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicKnurv.gif|[[Mute]]d Epic Knurv
+Epic Knurv Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Knurv Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Epic Knurv's bio references [[wikipedia:The Beatles|the Beatles]] song [[wikipedia:Octopus's Garden|Octopus's Garden]].
+**This makes it the third Epic Mythical to reference the Beatles behind [[Epic G'joob]] and [[Epic Bleatnik]].
+*Epic Knurv was the second to have the most Monsters that share the only breeding combination as it. The first being [[Epic Bleatnik]].
+*Epic Knurv was first seen in the Feast-Ember 2025 Field Notes video, alongside [[Epic Candelavra]] and [[Rare Nitebear]].
+
+{{Navbox Monsters|Mythical|Double|Epic}}
+[[Category:2x2 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Double Element Monsters]]
+[[Category:Dream Element]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Mythical Element]]
+[[Category:Mythical Island]]
+[[Category:Mythical Monsters]]
+[[ru:Нервидение#Эпическое]]

@@ -1,0 +1,287 @@
+{{Infobox Monster
+|title                 = Dermit
+|image                 = <gallery>
+Dermit.png|Active
+Dermit (Inactive).png|Inactive
+</gallery>
+|release date          = 2016-07-29
+|release version       = 1.4.3
+|msm portrait          = Dermit
+|clubbox portrait      = Dermit
+|available             = Level 13
+|island(s)             = {{IslandsList|Wublin Island}}
+|act(s)                = *[[Waveform]]
+|beds required         = N/A
+|element1              = Electricity
+|class                 = Supernatural
+|subclass              = Wublin
+|size                  = 3 x 3
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=3}}
+|negative polarity from= Scargo
+|positive polarity from= Zynth
+|negative polarity to  = Gheegur
+|positive polarity to  = Thwok
+|buying price coin     = 17,000
+|fill price gem        = 780
+|fill price wildcard   = 26
+|selling sleeping      = 12,750
+|selling awake         = 851,254
+|placement xp          = 1
+|monster names         = {{List|infobox=True|Aquoog|Boggs|Bombadas|Boone|Froom|Orotund|Shroola|Sloog|Stuwort|Swampi|Swwomp|Webbster|Yoosh}}
+|first discovered      = bud1730102
+|costumes              = {{CostumesList|Splashy Puffer|Flashy Shock Jock|Steamy Bosun}}
+|rare version          = {{Imagelink|Rare Dermit}}
+|epic version          = {{Imagelink|Epic Dermit}}
+}}
+{{Quote|The shy and unsightly Dermit harbors clusters of itchy warts all over its skin, but what is an occasional nuisance for the [[Wublins|Wublin]] is the great boon for mushrooms of all varieties. As quickly as the Monster can scratch away new growths with its long nails, there's more where that came from. Oh well, spontaneous singing is as good a salve as any!|Monster Bio}}
+
+==Description==
+'''Dermit''' is a [[Supernatural Monsters|Supernatural Monster]] exclusive to [[Wublin Island]]. It was added on July 29th, 2016, during [[version 1.4.3]]. Dermit is obtained by being purchased in the [[Market]] for 17,000 Coins ({{Coins}}) as an inactive statue, which can be woken up by zapping all required Monster Eggs into it. It has a decent currency production compared to other Wublins. The [[Goals|Goal]] for placing your first Dermit rewards the player with 17,000 Experience ({{XP}}).
+
+Dermit can also be found in the [[Clubbox]], being one of the performers of the [[Waveform]] Act. It is the fourth performer unlocked, obtained after completing the Hype bar on Level 6.
+
+==Song==
+Memory Sample: [[File:Dermit Memory Sample.mp3]]
+
+Waveform Sample (Splashy): [[File:Dermit Waveform Sample (Splashy Puffer).mp3]]
+
+Waveform Sample (Flashy): [[File:Dermit Waveform Sample (Flashy Shock Jock).mp3]]
+
+Waveform Sample (Steamy): [[File:Dermit Waveform Sample (Steamy Bosun).mp3]]
+
+Voice actor: [[Dave Kerr]] (Wublin Island), [[Dylan Cole]]<ref>https://bsky.app/profile/celestynwav.bsky.social/post/3mptxlkjvcs2m</ref> ([[Waveform]])
+
+On Wublin Island, Dermit sings "Baum baum baum badum bom baum baum bom badum baum badum!” in a low, raspy voice at a very fast pace. Dermit starts playing in [[Brump|Brump's]] second verse, stops for [[Poewk]] to play, and starts playing again in Brump's third verse.
+
+On [[Waveform]], Dermit adlibs [[T-Pirainha]] with "Raum boom boom, raum boom raum boom ra raum boom boom" at a slower pace.
+
+==Powering Up==
+The allotted time to fill a Dermit in order to activate is 3 days. If the inventory is not completed in the time the Dermit resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Quarrister|3|Entbrat|3|Thumpies|4|Scups|4|Fwog|12}}
+{{DiamondFilling|Wublin|780|26}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Dermit|Splashy Puffer}}
+|Reach Hype level 6 in [[Waveform]]
+|183,500 {{Coins}}
+|April 30th, 2026<br>{{Version|5.4.0}}
+|-
+|{{Imagelink|Dermit|Flashy Shock Jock}}
+|Reach Hype level 13 in [[Waveform]]
+|183,500 {{Coins}}
+|April 30th, 2026<br>{{Version|5.4.0}}
+|-
+|{{Imagelink|Dermit|Steamy Bosun}}
+|Reach Hype level 27 in [[Waveform]]
+|183,500 {{Coins}}
+|April 30th, 2026<br>{{Version|5.4.0}}
+|}
+
+==Income==
+{{IncomeHeader/Wublin|wublin|3x3}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Dermit is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Dermit's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|30.73%
+|33.08%
+|31.26%
+|4.91%
+|3,195
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Scargo|Zynth|Gheegur|Thwok}}
+
+==Strategy==
+:''The following section details strategy for powering up Dwumrohl, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+Dermit can be powered up with up to Earth Island unlocked. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s.
+
+The following strategies require zapping Eggs twice per day, once in the morning and once at night. More than two Monsters may be included in a day if it has a lower breeding time. For Fwog, you will need to return to the game to zap it after 30 minutes. However the more dedicated player could zap more per day (or in a matter of few minutes for mobile users due to the ability to watch ads). Note that Fwogs, should not be zapped into Dermit FIRST until the evening of the first day, and don't zap any triple required here first, because of the little time you got since quads need 24 hours to be bred.
+
+Pro tip, have the rare quads to breed them with their common counter part (just please avoid breeding them when the rare is available in the shop)
+
+If you have all Islands up to Earth Island, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Thumpies|2|size=50px}}
+|{{EggLink|Thumpies|2|size=50px}}
+|
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Fwog|4|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Fwog|2|size=50px}}<br>(zap in evening)
+|{{EggLink|Fwog|3|size=50px}}
+|{{EggLink|Fwog|3|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Quarrister|size=50px}}
+|}
+
+If you also have Bone Island unlocked, you can complete Dermit more efficiently by using this strategy:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Thumpies|2|size=50px}}
+|{{EggLink|Thumpies|2|size=50px}}
+|
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Fwog|2|size=50px}}<br>(zap in evening)
+|{{EggLink|Fwog|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Quarrister|size=50px}}
+|-
+|{{IslandLink|Bone Island}}
+|{{EggLink|Fwog|2|size=50px}}<br>(zap in evening)
+|{{EggLink|Fwog|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}
+|}
+
+===Advanced Strategy===
+If you have all Islands and some Mirror Islands, and Bonus Breeding Structures on some Islands, you can complete Dermit with only prebreeding (except for the [[Fwog|Fwogs]]) using this strategy:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="3"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Thumpies|2|size=50px}}
+|
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Quarrister|2|size=50px}}
+|
+|-
+|{{IslandLink|Bone Island}}
+|{{EggLink|Fwog|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}
+|-
+|{{IslandLink|Mirror Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}
+|-
+|{{IslandLink|Mirror Cold Island}}
+|{{EggLink|Thumpies|2|size=50px}}
+|
+|-
+|{{IslandLink|Mirror Earth Island}}
+|{{EggLink|Quarrister|size=50px}}
+|
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+Dermit Release Promo.jpg|Release Promo
+DermitIdle.gif|[[Idle Animations|Idle animation]]
+DermitWakingUp.gif|[[Waking Up]]
+MutedDermit.gif|[[Mute]]d Dermit
+Dermit Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Dermit Discovery Screen (Clubbox).png|Discovery Screen ([[Clubbox]])
+Sticker 174 (Summery Stickers).png|Sticker 174 (Summery Stickers)
+Sticker 176 (Summery Stickers).png|Sticker 176 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Dermit Puzzle Teaser.png|Solved crossword teaser for Dermit
+National Mushroom Day.png|National Mushroom Day
+</gallery>
+
+==Notes==
+*Dermit's name could be a play on derm-, a prefix that means skin, and hermit, a person who lives in seclusion, and [[wikipedia:Kermit the Frog|Kermit the Frog]] from ''The Muppets.''
+*Dermit's name was discovered through a crossword. Colored squares correlated to a certain letter of the once upcoming Wublin name. [https://www.facebook.com/MySingingMonsters/photos/a.282855425149137.49453.277649252336421/820095221425152/?type=3&theater Puzzle link].
+*Like all Wublins, there is a shadow teaser of Dermit, shown [https://www.facebook.com/MySingingMonsters/videos/820587764709231/ here].
+*Dermit's song has been foreshadowed twice before its reveal, and it can be heard in the Wublin Island tutorial.
+*Dermit's sleeping animation used to be seemingly broken. It did rest on its muted position, though it did not animate snoring more than once after being muted. This bug was fixed with the introduction of [[Gheegur]].
+*For some reason, Dermit's introduction suddenly caused the last verse of the song to removed, but it returned with the introduction of [[Creepuscule]].
+*On August 28th, 2016, BBB posted an animated GIF with some [https://x.com/SingingMonsters/status/769957864936988673 "more research on the Wublins"], consisting of some trivia about the second set of five Wublins. The facts for Dermit are:
+**Secretly practices nail art.
+**Has perfect 40/40 vision.
+**Makes a mean mushroom risotto.
+*None of the Monsters required for Dermit are on the [[Fire Islands]], [[Light Island]], [[Psychic Island]], or [[Faerie Island]].
+*Unlike all the other Wublins, Dermit goes into its inactive pose instead of its sleeping animation when evolving it into [[Rare Dermit|its Rare counterpart]].
+
+{{Navbox Monsters|Supernatural}}
+[[Category:Supernatural Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Common Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[ru:Дермит]]
+[[Category:Clubbox]]
+[[Category:Monsters with Costumes]]

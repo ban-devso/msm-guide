@@ -1,0 +1,160 @@
+{{Infobox_Monster
+|title               = Frondley
+|image               = <gallery>
+Frondley.png|Idle
+Frondley (Playing).png|Playing
+</gallery>
+|element1            = Psychic
+|element2            = Light
+|element3            = Faerie
+|class               = Magical
+|egg                 = {{Egg|Frondley}}
+|msm portrait        = Frondley
+|release date        = 2021-04-07
+|release version     = 3.1.0
+|island(s)           = {{IslandsList|Magical Sanctum}}
+|available           = Level 9
+|beds required       = 3
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Theremind|Beeyoot Tree|Mountain Morsel|Saggle Tree}}
+|liked by            = {{LikesList|Fluoress|Rare Frondley}}
+|buying price gem    = 400
+|selling price shard = 200
+|costumes            = {{CostumesList|Hot Pot Hum}}
+|placement xp        = 100,000
+|monster names       = {{List|infobox=True|Areckal|Ayrrol|Brendel|Ghould|Jarrut|Kentia|Mazari|Pindo|Polleni|Sago}}
+|first discovered    = AimeePlaysMSM
+|rare version        = {{Imagelink|Rare Frondley}}
+}}
+{{Quote|When traipsing through a grove of trees in the [[Pocket Dimension|pocket dimension]], take care where you're stepping - you wouldn't want to tread on any of the root-toes of the Frondley! Its long strands of 'hair' dangle down from the top of its wasp-waisted body, making it difficult to recognize quickly. There's no mistaking it when it begins to hum, though - a glowing eye, psycho-static energy coursing through its hair and an {{sic}} surreal aura of warmth and friendship are enough to get anyone's attention!|Monster Bio}}
+
+==Description==
+'''Frondley''' is a Triple-Element [[Magical Monsters|Magical Monster]] exclusive to [[Magical Sanctum]]. It was added alongside [[Xyster]] and [[Knucklehead]] on April 7th, 2021, during [[version 3.1.0]]. It is best obtained by breeding [[Déjà-Jin]] and [[Fluoress]]. By default, its breeding time is 1 day and 6 hours hours long. As a Triple-Elemental, Frondley does not have a high Shard production. The [[Goals|Goal]] for placing your first Frondley rewards the player with 5 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample: [[File:Frondley Memory Sample.mp3]]
+
+Voice Actor: [[Sam Clark]]
+
+Frondley makes a humming sound, which is similar to the Condor Bass Flute, a variant of the Native Flute. 
+
+==Breeding==
+Frondley can be bred using a combination of the [[Psychic Element|Psychic]] ({{Psychic}}), [[Light Element|Light]] ({{Light}}), and [[Faerie Element|Faerie]] ({{Faerie}}) Elements. Possible combination(s):
+{{BreedingCombo|Knucklehead|Theremind|Top}}
+{{BreedingCombo/Entry|Cahoot|Floot Fly}}
+{{BreedingCombo/Entry|Déjà-Jin|Fluoress|End}}
+:''Of these, [[Déjà-Jin]]+[[Fluoress]] is the best combination, as it has the shortest wait time per failed attempt.''
+
+Frondley can also be bred in a breeding failures. Some combinations that result in a Frondley in a breeding failure include:
+{{BreedingCombo|Frondley|Enchantling|Top}}
+{{BreedingCombo/Entry|Frondley|Rare Frondley|End}}
+(Best choices, 100% chance of a Frondley if [[Rare Frondley]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Clackula|Enchantling}}
+{{UsedInBreeding/Entry|Clackula|Rare Enchantling}}
+{{UsedInBreeding/Entry|G'day|Rare Fluoress}}
+{{UsedInBreeding/Entry|Mushaboom|Rare Fluoress}}
+{{UsedInBreeding/Entry|G'day|Rare Theremind}}
+{{UsedInBreeding/Entry|Larvaluss|Rare Theremind}}
+{{UsedInBreeding/Entry|Larvaluss|Rare Floot Fly}}
+{{UsedInBreeding/Entry|Mushaboom|Rare Floot Fly}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Frondley|Theremind|9||Beeyoot Tree|8||Mountain Morsel|10||Saggle Tree|8|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Frondley|Fluoress||Rare Frondley|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Frondley|Hot Pot Hum|Crescendo Moon}}||25 {{Diamonds}}||5 {{Shards}}||January 22nd, 2025<br>{{Version|4.6.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|32
+|4|5|6|7|8|50
+|6|7|9|10|12|77
+|8|10|12|14|16|102
+|10|12|15|17|20|127
+|13|16|19|22|26|152
+|15|18|22|26|30|177
+|17|21|25|29|34|204
+|19|23|28|33|38|229
+|21|26|31|36|42|254
+|23|28|34|40|46|279
+|25|31|37|43|50|304
+|27|33|40|47|54|331
+|29|36|43|50|58|356
+|31|38|46|54|62|381
+|33|41|49|57|66|400
+|34|42|51|59|68|416
+|35|43|52|61|70|428
+|36|45|54|63|72|437
+|36|45|54|63|72|442
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+===In-Game===
+<gallery>
+FrondleyIdle.gif|[[Idle Animations|Idle animation]]
+MutedFrondley.gif|[[Mute]]d Frondley
+Frondley Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 37 (Winter Stickerland).png|Sticker 37 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Frondley Concept Art.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Willy's Chocolate Experience Meme Parody.jpg|A parody of the infamous Willy's Chocolate Experience with Frondley as the "depressed Oompa Loompa"
+</gallery>
+===Other===
+<gallery>
+Frondley self-grooming.png|Frondley self-grooming itself
+Monsters Getting Awards (Yelmut Teaser).jpg|Frondley won the "best Monster hair" award!
+</gallery>
+
+==Notes==
+*Frondley's name is possibly a portmanteau of "frond," a large, divided leaf, "ley", a grassland or pasture, and "friendly".
+*Frondley was the first Triple Element Pure Magical Hybrid to be added to the game.
+**Ironically, it was the last Triple-Element Pure Magical to recieve a [[Rare Frondley|Rare variant]].
+***This contrasts G'day, who was the last Triple-Element Pure Magical Hybrid to release but was the first one to receive a Rare variant.
+*Frondley was the second Triple-Element Magical Monster that didn't have all of its breeding combinations at its initial release. The first was [[Spytrap]].
+**On the day of Frondley's release, the only breeding combination that could be used for it was [[Theremind]] and [[Knucklehead]], until the release of [[Déjà-Jin]] and [[Cahoot]].
+*Frondley was the first Triple-Element [[Magical Monsters|Magical Hybrid]] to contain only Magical elements.
+*According to a [https://x.com/SingingMonsters/status/1464286628223098886 tweet by the Monster-Handlers], Frondley's hair grows so fast that it needs to be trimmed twice per year. The self-grooming process is typically during the spring/autumnal equinox.
+*It was confirmed on the February 2023 livestream that Frondley and [[Toe Jammer]] are unrelated to each other, despite their similar appearances.
+*There is a typo in Frondley's bio. It should say "And a surreal aura of..." but it says "And '''an''' surreal aura of..."
+
+{{Navbox Monsters|Magical|Triple}}
+[[ru:Пальмуг]]
+[[Category:Magical Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Triple Element Monsters]]
+[[Category:Psychic Element]]
+[[Category:Faerie Element]]
+[[Category:Light Element]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Common Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Costumes]]

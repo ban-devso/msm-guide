@@ -1,0 +1,331 @@
+{{Infobox_Monster
+|title                 = Pixolotl
+|image                 = <gallery>
+Pixolotl.png|Active
+Pixolotl (Inactive).png|Inactive
+</gallery>
+|release date          = 2017-03-24
+|release version       = 2.0.4
+|msm portrait          = Pixolotl
+|teleporting cost      = 
+|buying price coin     = 34,000
+|fill price gem        = 1,860
+|fill price wildcard   = 62
+|selling sleeping      = 25,500
+|selling awake         = 1,928,011
+|placement xp          = 1
+|available             = Level 13
+|beds required         = N/A
+|element1              = Electricity
+|class                 = Supernatural
+|subclass              = Wublin
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|island(s)             = {{IslandsList|Wublin Island}}
+|wublin inventory      = {{EggInventoryInfobox|time=14}}
+|negative polarity from= Whajje
+|positive polarity from= Scargo
+|negative polarity to  = Screemu
+|positive polarity to  = Fleechwurm
+|size                  = 2 x 2
+|monster names         = {{List|infobox=True|Conky|Contra|Curbee|Eyeskliim|Gaiden|Gettlemear|Kidic|Megga|Metroyd|Phantazee|Skaytrdi|Vasselcania|Zalde}}
+|first discovered      = whateverGFJ
+|rare version          = {{Imagelink|Rare Pixolotl}}
+|epic version          = {{Imagelink|Epic Pixolotl}}
+}}
+{{Quote|The Pixolotl is a [[Supernatural Monsters|Supernatural]] born rascal, through and through. Its gymnastic ability and insatiable appetite for computer chips (and dip) can cause mayhem: the Monster has been observed using its tail as a paddle, climbing ice floes, getting trapped in plumbing, and more. Some [[Wublins]] believed if the Pixolotl only had a [[Castle]] to roam around in, it would settle down... but alas, no such [[Castle]] exists on [[Wublin Island]].|Monster Bio}}
+
+==Description==
+'''Pixolotl''' is a [[Supernatural Monsters|Supernatural Monster]] exclusive to [[Wublin Island]]. It was added on March 24th, 2017, during [[version 2.0.4]]. Pixolotl is obtained by being purchased in the [[Market]] for 34,000 Coins ({{Coins}}) as an inactive statue, which can be woken up by zapping all required Monster Eggs into it. It has a high currency production compared to other Wublins. The [[Goals|Goal]] for placing your first Pixolotl rewards the player with 34,000 Experience ({{XP}}).
+
+==Song==
+Sample: [[File:Pixolotl Memory Sample.mp3]]
+
+Instrument: 8-bit synthesizer
+
+Pixolotl plays an 8-bit synthesizer. Its sound also resembles a laser harp. It plays in the first verse with [[Whajje]], the verse with [[Scargo]], and the part at the very end with Whajje and [[Poewk]].
+
+{{VSTHeader}}
+VST: HALion<br>
+Sound library: HS Factory<br>
+Preset: Elektrochip Dance 3
+
+;Effects
+DAW: Cubase<br>
+Stock plugin: Phaser
+
+==Powering Up==
+The allotted time to fill a Pixolotl in order to activate is 14 days. If the inventory is not completed in the time the Pixolotl resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Riff|6|Entbrat|6|Scups|10|Pummel|8|T-Rox|8|Cybop|14|Fwog|10}}
+{{DiamondFilling|Wublin|1,860|62}}
+
+==Income==
+{{IncomeHeader/Wublin|wublin|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Pixolotl is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Pixolotl's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|30.18%
+|32.14%
+|30.59% 
+|7.08%
+|3,419
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Whajje|Scargo|Screemu|Fleechwurm}}
+
+==Strategy==
+:''The following section details strategy for powering up Pixolotl, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+It is recommended to have at least Water Island unlocked, but Pixolotl can be powered up with up to Air Island. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s.
+
+The following strategies require zapping Eggs twice per day, once in the morning and once at night. More than two Monsters may be included in a day if it has a lower breeding time. For Fwog, you will need to return to the game to zap it after 30 minutes. However the more dedicated player could zap more per day.
+
+If you have all Islands up to Water Island, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="12"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+!style="text-align:center"|Day 6
+!style="text-align:center"|Day 7
+!style="text-align:center"|Day 8
+!style="text-align:center"|Day 9
+!style="text-align:center"|Day 10
+!style="text-align:center"|Day 11
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Fwog|4|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|Cybop|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|Cybop|2|size=50px}}
+|}
+
+If you also have Earth Island unlocked, you can complete Pixolotl faster with the strategy below. If you also have Bone Island, disregard the Fwogs needed in the Natural Islands, and instead fill them on Bone Island, marked as 'optional' below.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="10"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+!style="text-align:center"|Day 6
+!style="text-align:center"|Day 7
+!style="text-align:center"|Day 8
+!style="text-align:center"|Day 9
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|Pummel|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|Pummel|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|
+|
+|-
+! colspan="10" |Optional (see details above)
+|-
+|{{IslandLink|Bone Island}}
+|{{EggLink|Fwog|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}
+|
+|
+|
+|
+|}
+===Advanced Strategy===
+If you want to start making a [[Wublin Island Grid Planning|Pixolotl farm]], utilizing Mirror Islands, Fire Haven, and Bone Island is a good strategy. The following Strategy makes a Pixolotl every 4 days, or every 2 days with Bonus Breeding Structures. Enhanced Breeding Structures on Plant and Air Islands are recommended to keep Pixolotl's time under 4 days. For the days that have 3 T-Roxes, you'll need to come back to the game 6 hours after the morning, so you can get the third one. For example, you can start breeding the first T-Rox at 8am, start a second between 2 and 3pm, and then start the third between 8 and 10pm. You can change this to meet your schedule.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|T-Rox|3|size=50px}}
+|-
+|{{IslandLink|Mirror Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|T-Rox|3|size=50px}}
+|-
+|{{IslandLink|Mirror Air Island}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|T-Rox|3|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Scups|2|size=50px}}
+|-
+|{{IslandLink|Mirror Water Island}}
+|{{EggLink|Scups|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|size=50px}}
+|-
+|{{IslandLink|Fire Haven}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|size=50px}}
+|-
+|{{IslandLink|Bone Island}}
+|{{EggLink|Fwog|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}
+|{{EggLink|Fwog|3|size=50px}}
+|{{EggLink|Fwog|3|size=50px}}
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+Pixolotl Release Promo.jpg|Release Promo
+PixolotlIdle.gif|[[Idle Animations|Idle animation]]
+PixolotlWakingUp.gif|[[Waking Up]]
+MutedPixolotl.gif|[[Mute]]d Pixolotl
+Pixolotl Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Concept Art===
+<gallery>
+Pixolotl Concept Art.jpg|Concept Art
+</gallery>
+===Other===
+<gallery>
+Pixolotl Puzzle Teaser.gif|Pixolotl's name teaser
+Pixolotl Practicing Gymnastics.png|Pixolotl practicing gymnastics
+</gallery>
+
+==Notes==
+*Pixolotl's name is a portmanteau of "pixel" and "axolotl."
+*Pixolotl's description references three old school video games: [[wikipedia:Pong|Pong]], [[wikipedia:Ice Climber|Ice Climber]], and [[Wikipedia:Super Mario Bros.|Super Mario Bros.]]
+*In Pixolotl's Fan Kit render and in promotional material, Pixolotl's tail glows different than in-game.
+*Pixolotl was teased on the MSM [https://www.facebook.com/MySingingMonsters/posts/1011008049000534 Facebook] and Twitter pages with a crossword puzzle. The puzzle's clues are in the form of gymnastics moves drawn in the spaces around the area. Colored letters from the puzzle spell out the monster's name. The answers were as follows:
+#Cartwhee'''L'''
+#Elb'''O'''wstand
+#S'''P'''lits
+#E'''X'''tension
+#Backf'''L'''ip
+#Br'''I'''dge
+#S'''O'''mersalt
+#Hands'''T'''and
+
+{{Navbox Monsters|Supernatural}}
+[[Category:Supernatural Monsters]]
+[[Category:Electricity Element]]
+[[Category:Common Monsters]]
+[[Category:Wublin Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[ru:Пиксолотль]]

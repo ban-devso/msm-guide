@@ -1,0 +1,164 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Legendary
+|class                 = Legendary
+|subclass              = Werdo
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2026-10-07
+|clubbox portrait      = {{PAGENAME}}
+|release version       = 5.7.2
+|island(s)             = {{IslandsList|Psychic Island|Mirror Psychic Island}}
+|act(s)                = *[[Rapture in Ruins]]
+|available             = Level 9
+|beds required         = 1
+|size                  = 2 x 2
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Odd-o-Mobile|Miniature Island Complex|Inverdigus Fern}}
+|buying price relics   = 100
+|selling price coin    = 1,000,000
+|costumes              = {{CostumesList|Fantasy Majesty|Gothic Antihero}}
+|placement xp          = 500,000
+|monster names         = {{List|infobox=True|AmagoLee|Amajestica|Amalillon|Amalody|Amanarch|Aphema-Lee|Celeebrum|Faetalliica|Lee-rical|Leepidopt|Leeullaby|Mesmeralda|Morphree|Psykhe|Schmetterlee}}
+}}
+{{Quote|Wielding the title of the Multiverse Monarch, the AnomaLee seems to be the progeny of multiple worlds rather than the conjunction of a mere two. The ability to take flight with butterfly-like wings is a talent not often observed in [[Werdos]]; the [[Legendary Monsters|Legendary Monster]] will assert that it's because it's actually a clone of an extratorustial entity, waiting for fate to play out as designed. Relishing any chance to perform, the AnomaLee is drawn to crafting lyrics about intense subject matter at the cosmic scale, unafraid to tackle topics that range from [[MindBoggle|mind-boggling]] to macabre. It enjoys the devotion of a group of followers called Scufflings, who admire the Werdo's creativity, sense of humor and profoundly emotive performance style.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Werdo available on [[Psychic Island]]. It was initially called the "Mysterious Werdo" when it first released and a naming contest was held on its YouTube trailer. It was added alongside [[Epic Pixolotl]], [[bbjunior$]], and [[Epic Larvaluss]] on October 7th, 2026 during [[Version 5.7.2]]. {{PAGENAME}} was created in collaboration with American singer, voice actress, YouTuber, and VTuber [[wikipedia:AmaLee|AmaLee]].
+
+{{PAGENAME}} is obtained by purchasing in the Market for 100 {{Relics}}. By default, its incubation time is 8 hours long. The [[Goals|Goal]] for placing your first {{PAGENAME}} rewards the player with 100,000 {{Coins}} and 3 {{Relics}} each. The Werdos are one of the best Coin producers on all Islands they inhabit.
+
+{{PAGENAME}} can also be found in the [[Clubbox]], being one of the performers of the [[Rapture in Ruins]] Act. It will already be present on the stage when first starting the Act.
+
+==Song==
+Memory Sample: [[File:{{PAGENAME}} Memory Sample.mp3]]
+
+Rapture in Ruins Sample (Fantasy): [[File:AnomaLee Rapture in Ruins Sample (Fantasy Majesty).mp3]]
+
+Rapture in Ruins Sample (Gothic): [[File:AnomaLee Rapture in Ruins Sample (Gothic Antihero).mp3]]
+
+Voice actor: [https://en.wikipedia.org/wiki/AmaLee Amanda “AmaLee” Lee (A.K.A. Monarch)]
+
+{{PAGENAME}}'s lyrics go as such:
+
+(Psychic Island)
+:"My mind is racing to the end...
+:I'm lost in thought, I'm on the edge.
+:As I rack my brain,
+:For ways to keep me sane."
+(Rapture in Ruins)
+
+:"Forever lost, lost in the monster world"
+:"Here from the dawn of time,
+:[[Celestials|Celestial]] beings rise,
+:after the [[Timeline of the Monster World#Primordial Cosmic Hush|Hush]] subsides,
+:bring the [[Colossals]] life!"
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Odd-o-Mobile|15||Miniature Island Complex|15||Inverdigus Fern|25|{{LikesIslands|mystery=True}}}}
+
+''Note: {{PAGENAME}} has an [[Unreleased Likes|Unreleased Like]], which means it can't reach 100% happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Fantasy Majesty}}
+|Reach Hype level 2 in [[Rapture in Ruins]]
+|183,500 {{Coins}}
+|October 7th, 2026 (Fantasy Chrysalis)<br>{{Version|5.7.2}}<br>October 28th, 2026 (Fantasy Majesty)<br>{{Version|5.7.4}}
+|-
+|{{Imagelink|{{PAGENAME}}|Gothic Antihero}}
+|Reach Hype level 19 in [[Rapture in Ruins]]
+|183,500 {{Coins}}
+|October 7th, 2026<br>{{Version|5.7.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 16| 20| 24| 28| 32| 29,400
+| 26| 32| 39| 45| 52| 47,040
+| 39| 48| 58| 68| 78| 70,560
+| 52| 65| 78| 91|104| 94,080
+| 65| 81| 97|113|130|117,600
+| 78| 97|117|136|156|141,120
+| 91|113|136|159|182|164,640
+|104|130|156|182|208|188,160
+|117|146|175|204|234|211,680
+|130|162|195|227|260|235,200
+|143|178|214|250|286|258,720
+|156|195|234|273|312|282,240
+|169|211|253|295|338|305,760
+|182|227|273|318|364|329,280
+|196|245|294|343|392|352,800
+|205|256|307|358|410|370,440
+|214|267|321|374|428|385,257
+|220|275|330|385|440|396,815
+|224|280|336|392|448|404,751
+|227|283|340|397|454|408,799
+}}
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+AnomaLeeIdle.gif|[[Idle Animations|Idle animation]]
+MutedAnomaLee.gif|[[Mute|Muted]] AnomaLee
+AnomaLee Discovery Screen.png|Discovery Screen
+AnomaLee ("Mysterious Werdo") Discovery Screen.png|Discovery Screen ("Mysterious Werdo")
+AnomaLee Release Promo.png|Release Promo
+AnomaLee Name Reveal Promo.jpg|Name reveal and Fantasy Costume change promo.
+Sticker 131 (Winter Stickerland).png|Sticker 131 (Winter Stickerland)
+Sticker 137 (Winter Stickerland).png|Sticker 137 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+AnomaLee (Fantasy Chrysalis).png|{{PAGENAME}}'s older version of their Fantasy Majesty costume, named "Fantasy Chrysalis"
+Anniversary Month 2026 Kickoff Unknown Hand.png|Teaser where AnomaLee's hand gives a tissue to Monster-Handler Matt
+AmaLee Legendary Teaser.png|Social Media teaser featuring the butterfly
+</gallery>
+
+==Notes==
+*AnomaLee’s name is a portmanteau of ''anomaly'', and the voice actor’s name, AmaLee.
+*{{PAGENAME}} is the first Werdo to:
+**be on a Magical Island.
+**be capable of flight.
+**be on a [[Mirror Islands|Mirror Island]] since [[Stoowarb]] on [[Mirror Earth Island]].
+**be on a Clubbox Act.
+***In general, it is the second [[Legendary Monster]] on the [[Clubbox]]. The first was [[T-Pirainha]].
+***This is the second Monster to debut in the [[Clubbox]] on the same day of its release. The first was [[The Inflatterer]].
+****T-Pirainha would not count since they were released as a tutorial guide and NPC before being officially released.
+**be voiced by a VTuber.
+**technically have the same exact name as another Monster, which was [[Charrkoll]].
+**release on an Island along with its Mirror counterpart.
+**be based on a woman since [[Maggpi]], and in general as a Legendary Monster.
+**have an updated Costume design since [[Tawkerr]], and in general as a Legendary Monster.
+*Like [[Charrkoll]], {{PAGENAME}} only has 3 likes. Considering that all the other [[Werdos]] like the other Werdo or [[Verchuosos|Verchuoso]] on their Island, it’s possible that another Werdo or a Verchuoso will be added to [[Psychic Island]] to continue that trend.
+*The "Multiverse Monarch" title mentioned in the bio is the name of AmaLee's VTuber persona.
+*{{PAGENAME}}'s claims of being a clone of another being references AmaLee's "Multiverse Monarch" lore, in which the Multiverse Monarch can create various clones of herself to send into different universes.
+*The "Scufflings" mentioned in {{PAGENAME}}'s bio are a reference to AmaLee's fan base name.
+*Currently, it is the first case where a Werdo does not explicitly mention the elemental affiliation of the Island it's on by name in its lyrics.
+*Its butterfly wings are a reference to AmaLee’s Oshi Mark, being a butterfly.
+
+{{Navbox Monsters|Legendary|Werdo}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Clubbox]]
+[[Category:Collaborations]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Psychic Island]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:АномаЛи]]
+[[Category:Monsters with Costumes]]

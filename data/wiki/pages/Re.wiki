@@ -1,0 +1,211 @@
+{{Infobox Monster
+|title               = Re
+|image               = <gallery>
+Re.png|Normal
+Re (Hole).png|Hole
+</gallery>
+|element1             = Dipster
+|class                = Dipster
+|subclass             = Tonal
+|door                 = Re
+|msm portrait         = Re
+|release date         = 2016-06-30
+|release version      = 1.4.2
+|island(s)            = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Ethereal Island|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Magical Sanctum|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|available            = Level 10
+|beds required        = Zero
+|size                 = 1 x 1
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Crumpler Tree|Dragoon Statue|Meldablend|Cozee Cabin}}
+|liked by              = {{LikesList|Epic Oaktopus|Epic Humbug|Epic Barrb|Epic Strombonin|Epic Larvaluss}}
+|buying price keys    = {{DipsterPrice}}
+|discount price keys  = 1
+|selling price coin   = 7,500
+|selling price shard  = 225
+|costumes             = {{CostumesList|Abnormal Skull Topper|Pull Bow Topper|Choktruff Topper|Ranunculus Topper|Volcano Topper}}
+|placement xp         = 1,500
+|limit                = 10
+|monster names        = See [[Dipsters]]
+|elemental version    = <!-- placeholder -->
+|royal version        = {{Imagelink|Queen Re}}
+|astral version       = <!-- placeholder -->
+|previous dipster     = {{Imagelink|Do}}
+|next dipster         = {{Imagelink|Mi}}
+}}
+{{Quote|Timid in the light, Dipsters make their homes underground. The muffled monster music from above gives Dipsters the courage to rise and join the harmonious melody! ... although it may only be one note at a time. Dipsters are resourceful creatures, and collect natural materials to disguise the entrances to their tunnels. No one knows how far down a Dipster hole goes.|Monster Bio}}
+
+==Description==
+'''Re''' is the second of the seven [[Dipsters]] that can be unlocked. It was released with the other Dipsters on June 30th, 2016, in [[Version 1.4.2]].
+
+Each Dipster makes one sound in a particular pitch, and together form a melody. They are obtained by purchasing them from the [[Market]] with [[Keys]], the amount of which varies from Island to Island. Unlike other Monsters, the Dipsters take up no [[Castle|Beds]], but you are limited to 10 of each type per island. The [[Goals|Goal]] for placing Re rewards the player with 2 {{Diamonds}}.
+
+==Song==
+[[File:Re Memory Sample.mp3]]
+
+(This sample of Re is that from Plant Island.)
+
+Re will typically sing "dip" in the pitch re, the supertonic, also known as the second degree of the scale. It sings the following note on each of the following Islands:
+
+*[[Plant Island]] - D4
+*[[Cold Island]] - D#4 and D#5
+*[[Air Island]] - A3 and A4
+*[[Water Island]] - C#3 and C#4
+*[[Earth Island]] - D3 and D4
+*[[Ethereal Island]] - C#4 and C#5
+*[[Fire Haven]] - C4
+*[[Fire Oasis]] - F3 and F4
+*[[Light Island]] - E♭3 and E♭4
+*[[Psychic Island]] - D4
+*[[Faerie Island]] - D3 and D4
+*[[Bone Island]] - A3 and A4
+*[[Magical Sanctum]] - F#3 and F#4
+
+Re's contribution to an Island's song is a single note, sung as "dip," that it sings as it pops out from the ground.
+
+==Obtaining==
+Like all Dipsters, Re's cannot be bred. Instead, they are bought with [[Keys]] in the [[Market]] for:
+*1 {{Keys}} on Plant Island
+*2 {{Keys}} on Cold Island
+*3 {{Keys}} on Air Island, Fire Haven, and Fire Oasis
+*4 {{Keys}} on Water Island
+*5 {{Keys}} on Earth Island
+*6 {{Keys}} on Light Island, Psychic Island, Faerie Island, and Bone Island
+*7 {{Keys}} on Ethereal Island and Magical Sanctum
+The [[Mirror Islands|Mirror Island]] prices correspond with their main island prices. For example, purchasing Re on Mirror Plant Island will cost 1 {{Keys}}.
+
+==Likes==
+{{MonsterLikes|Re|Crumpler Tree|19||Dragoon Statue|16||Meldablend|5||Cozee Cabin|19|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Re|Epic Oaktopus|{{LikesIslands|Plant Island|Cold Island|Water Island}}|Epic Humbug|{{LikesIslands|Earth Island|Ethereal Island}}|Epic Barrb|{{LikesIslands|Fire Haven}}|Epic Strombonin|{{LikesIslands|Cold Island}}|Epic Larvaluss|{{LikesIslands|Magical Sanctum}}}}
+
+==Costumes==
+{{Main|Costumes}}
+Since Re cannot be bred, the only way of obtaining its costumes is by buying them. You must buy these costumes for an already placed Re, as it is impossible to buy a new Re with the costume on it.
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Re|Abnormal Skull Topper|Spooktacle}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|October 13th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|Re|Pull Bow Topper|Festival of Yay}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|December 8th, 2021<br>{{Version|3.3.3}}
+|-
+|{{Imagelink|Re|Choktruff Topper|Season of Love}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|January 26th, 2022<br>{{Version|3.3.4}}
+|-
+|{{Imagelink|Re|Ranunculus Topper|Eggs-Travaganza}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|March 30th, 2022<br>{{Version|3.4.1}}
+|-
+|{{Imagelink|Re|Volcano Topper|SummerSong}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|July 21st, 2021<br>{{Version|3.2.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 5| 6|  7|  8| 10| 1,350
+| 8|10| 12| 14| 16| 2,160
+|12|15| 18| 21| 24| 3,240
+|16|20| 24| 28| 32| 4,320
+|20|25| 30| 35| 40| 5,400
+|24|30| 36| 42| 48| 6,480
+|28|35| 42| 49| 56| 7,560
+|32|40| 48| 56| 64| 8,640
+|36|45| 54| 63| 72| 9,720
+|40|50| 60| 70| 80|10,800
+|44|55| 66| 77| 88|11,880
+|48|60| 72| 84| 96|12,960
+|52|65| 78| 91|104|14,040
+|56|70| 84| 98|112|15,120
+|60|75| 90|105|120|16,200
+|63|78| 94|110|126|17,010
+|65|81| 97|113|130|17,690
+|67|83|100|117|134|18,221
+|68|85|102|119|136|18,585
+|69|86|103|120|138|18,771
+}}
+===Shards===
+{{IncomeTable|Shards
+|1|1|1|1|2|12
+|1|1|1|1|2|14
+|1|1|1|1|2|17
+|1|1|1|1|2|19
+|1|1|1|1|2|22
+|2|2|3|3|4|24
+|2|2|3|3|4|26
+|2|2|3|3|4|29
+|2|2|3|3|4|31
+|2|2|3|3|4|34
+|3|3|4|5|6|36
+|3|3|4|5|6|38
+|3|3|4|5|6|41
+|3|3|4|5|6|43
+|3|3|4|5|6|46
+|4|5|6|7|8|48
+|4|5|6|7|8|50
+|4|5|6|7|8|53
+|4|5|6|7|8|55
+|4|5|6|7|8|58
+}}
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+<gallery>
+ReIdle.gif|[[Idle Animations|Idle animation]]
+Dipster Hole.png|[[Mute]]
+Re Discovery Screen.png|[[Discovery Screen]]
+Sticker 140 (Summery Stickers).png|Sticker 140 (Summery Stickers)
+Sticker 180 (Stick(l)er for Detail).png|Sticker 180 (Stick(l)er for Detail)
+</gallery>
+
+==Notes==
+*"Re" refers to the second note of a scale, which Re typically sings at.
+*Re physically resembles a carrot. After all, they're both orange.
+*Re may resemble a carrot from above, but on Instagram, My Singing Monsters announced that Re is actually a '''tiger''', which is ''also'' orange and striped.
+*Re has the biggest hole of all the Dipsters.
+*In the promotional image of the first Hole in One sale, Re is the only Dipster not depicted on one of the Islands the Dipsters inhabit, instead being in the center.
+[[File:Hole in One Sale Promo (January 2019).png|thumb|Hole in One promotional image featuring Re in center]]
+*There used to be a bug on [[Fire Oasis]] where Re simultaneously plays F3 and G3. This has been patched.
+*Re on [[Cold Island]] and [[Mi]] on [[Ethereal Island]] are tied for playing the highest note among Dipsters, being D#5.
+**[[Fa]] also once played D#5 on Ethereal Island, but it had been patched out.
+
+{{Navbox Monsters|Dipster|Tonal}}
+
+[[Category:1x1 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Bone Island]]
+[[Category:Cold Island]]
+[[Category:Dipsters]]
+[[Category:Earth Island]]
+[[Category:Ethereal Island]]
+[[Category:Faerie Island]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Light Island]]
+[[Category:Magical Sanctum]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Plant Island]]
+[[Category:Psychic Island]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Ре]]
+[[Category:Common Monsters]]

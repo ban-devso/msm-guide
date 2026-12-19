@@ -1,0 +1,348 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Attmoz
+|image                 = <gallery>
+Attmoz.png|Reborn
+Attmoz (Dormant).png|Dormant
+</gallery>
+|msm portrait          = Attmoz
+|clubbox portrait      = Attmoz
+|release date          = 2018-06-27
+|release version       = 2.2.1
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|act(s)                = *[[BlitherPhish]]
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=12}}
+|buying price keys      = 12
+|discount price keys    = '''60% Off:'''<br>5
+|selling sleeping      = 30,000
+|selling awake         = 924,375
+|fill price gem        = 2,600
+|fill price wildcard   = 65
+|placement xp          = 1
+|limit                 = 5<br>(Shared with Adults)
+|monster names         = {{List|infobox=True|Cornelius|Jeff|Kordon|Korok|Pizza|Pongo|S'moref|Twang|Waverly}}
+|first discovered      = !Reedu -Jade45
+|costumes              = {{CostumesList|Punk Leather|Mecha Trooper}}
+|dawn of fire version  = {{Imagelink/DoF|Attmoz}}
+|adult version         = {{Imagelink|Adult Attmoz}}
+}}
+{{Quote|The Attmoz has long dreamt of strumming the strings of a physical instrument like its [[Celestials|Celestial]] cousin [[Scaratar]]. Unfortunately this virtuoso suffers from a lack of binocular depth perception, making fine motor skills a challenge. Remaining as flexible and fluid air, this one-eyed wonder has risen above its limitations and adapted an instrument that harnesses the very essence of the element it reigns over. The [[Air Element|Air]] Celestial's strength in the face of adversity has made it a symbol of perseverance for all [[Air Element]]als.|Monster Bio}}
+
+==Description==
+'''Attmoz''' is a [[Celestial Monsters|Celestial Monster]] representing the [[Air Element]] and the month of December. It was added alongside [[Hornacle]], [[Glaishur]], [[Blasoom]], and [[Torrt]] on June 27th, 2018, during [[version 2.2.1]]. Attmoz is obtained by being purchased in the [[Market]] for 12 Keys ({{Keys}}) as an inactive statue, which can be revived by zapping all required Monster eggs into it. It has the same Currency production rate as the other young Celestial Monsters. The [[Goals|Goal]] for placing your first Attmoz rewards the player with 12 Diamonds ({{Diamonds}}).
+
+Attmoz can also be found in the [[Clubbox]], being one of the performers of the [[BlitherPhish]] Act. It is the third performer unlocked, obtained after completing the Hype bar on Level 3.
+
+==Song==
+Memory Sample: [[File:Attmoz Memory Sample.mp3]]
+
+BlitherPhish Sample (Punk): [[File:Attmoz BlitherPhish Sample (Punk Leather).mp3]]
+
+BlitherPhish Sample (Mecha): [[File:Attmoz BlitherPhish Sample (Mecha Trooper).mp3]]
+
+Voice actor: [[Dave Kerr]] (Celestial Island), [[Dylan Cole]]<ref>https://bsky.app/profile/celestynwav.bsky.social/post/3mptxlkjvcs2m</ref> ([[BlitherPhish]])<br>Instrument: Electric guitar<br>Performer: Dave Kerr (Celestial Island), Dylan Cole (BlitherPhish)
+
+Attmoz's contribution to the song is an electric guitar. When playing, it also sings "Bum, shabadum bum, shabadum bum, shabadum bum!"
+
+{{VSTHeader}}
+
+'''Effects'''
+
+VST: Cubase Distortion, Cubase Flanger (Celestial Island), Soundtoys Tremolator (Fourth Track Both Themes), kHs Filter (Mecha Trooper)
+
+==Reviving==
+The allotted time to fill a Attmoz in order to activate is 12 days. If the inventory is not completed in the time the Attmoz resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Riff|3|Reedling|1|Spunge|2|Thumpies|2|Scups|2|PomPom|3|Congle|2|Dandidoo|5|Cybop|8|Quibble|6|Pango|6|Tweedle|25}}
+{{DiamondFilling|Celestial|2,600|65}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Attmoz|Punk Leather}}
+|Reach Hype level 3 in [[BlitherPhish]]
+|183,500 {{Coins}}
+|March 29th, 2026<br>{{Version|5.3.2}}
+|-
+|{{Imagelink|Attmoz|Mecha Trooper}}
+|Reach Hype level 10 in [[BlitherPhish]]
+|183,500 {{Coins}}
+|March 29th, 2026<br>{{Version|5.3.2}}
+|}
+
+==Income==
+Attmoz, like all other Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), and Shards ({{Shards}}), but at no specified rate, although always less than a day. Multiple Attmoz may produce any of these Currencies independently from each other.
+
+==Strategy==
+:''The following section details strategy for powering up Attmoz, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+Attmoz should be powered up with at least Water Island unlocked. It can be powered up faster with more Islands unlocked, with [[Breeding Structure|Bonus Breeding Structures]], or [[Breeding Structure|Enhanced Breeding Structures]]. The first strategy requires zapping eggs twice per day, once in the morning and once at night. On the last two days, you need to check in 5 times for all of the [[Tweedle]] eggs (this may take more time if you don't have Enhanced Breeding Structures). Before zapping your first egg, make sure you already have bred your first batch of eggs to zap. Since [[Plant Island]] and the [[Magical Islands]] lack a breedable Air Element, they cannot be used to zap eggs.
+
+If you have all Islands up to [[Earth Island]], breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="8"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+!style="text-align:center"|Day 6
+|-
+|{{IslandLink|Cold Island}}
+|{{Egg|Thumpies}}<br>[[Thumpies]]
+|{{Egg|Thumpies}}<br>Thumpies<br>{{Egg|Congle}}<br>[[Congle]]
+|{{Egg|Congle}}<br>Congle<br>{{Egg|Dandidoo}}<br>[[Dandidoo]]
+|{{Egg|Dandidoo}}{{Egg|Dandidoo}}<br>Dandidoo x2
+|{{Egg|Dandidoo}}{{Egg|Dandidoo}}<br>Dandidoo x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>[[Tweedle]] x5
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x5
+|-
+|{{IslandLink|Air Island}}
+|{{Egg|Riff}}<br>[[Riff]]
+|{{Egg|Riff}}<br>Riff
+|{{Egg|Riff}}<br>Riff
+|{{Egg|Pango}}{{Egg|Pango}}<br>[[Pango]] x2
+|{{Egg|Pango}}{{Egg|Pango}}<br>Pango x2
+|{{Egg|Pango}}{{Egg|Pango}}<br>Pango x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x5
+|-
+|{{IslandLink|Water Island}}
+|{{Egg|Reedling}}<br>[[Reedling]]
+|{{Egg|Scups}}{{Egg|Scups}}<br>[[Scups]] x2
+|{{Egg|Spunge}}{{Egg|Spunge}}<br>[[Spunge]] x2
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>[[Quibble]] x2
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>Quibble x2
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>Quibble x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x5
+|-
+|{{IslandLink|Earth Island}}
+|{{Egg|PomPom}}<br>[[PomPom]]
+|{{Egg|PomPom}}{{Egg|PomPom}}<br>PomPom x2
+|{{Egg|Cybop}}{{Egg|Cybop}}<br>[[Cybop]] x2
+|{{Egg|Cybop}}{{Egg|Cybop}}<br>Cybop x2
+|{{Egg|Cybop}}{{Egg|Cybop}}<br>Cybop x2
+|{{Egg|Cybop}}{{Egg|Cybop}}<br>Cybop x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x5
+|}
+
+If you have all Islands up to [[Fire Oasis]] unlocked, you can complete Attmoz faster by using this strategy:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="6"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+|-
+|{{IslandLink|Cold Island}}
+|{{Egg|Spunge}}<br>[[Spunge]]
+|{{Egg|Thumpies}}{{Egg|Thumpies}}<br>[[Thumpies]] x2
+|{{Egg|Dandidoo}}{{Egg|Dandidoo}}<br>[[Dandidoo]] x2
+|{{Egg|Dandidoo}}{{Egg|Dandidoo}}<br>Dandidoo x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>[[Tweedle]] x5
+|-
+|{{IslandLink|Air Island}}
+|{{Egg|Riff}}<br>[[Riff]]
+|{{Egg|Riff}}<br>Riff
+|{{Egg|Riff}}<br>Riff
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>[[Quibble]] x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x4
+|-
+|{{IslandLink|Water Island}}
+|{{Egg|Spunge}}<br>Spunge
+|{{Egg|Scups}}{{Egg|Scups}}<br>[[Scups]] x2
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>[[Quibble]] x2
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>Quibble x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x4
+|-
+|{{IslandLink|Earth Island}}
+|{{Egg|PomPom}}<br>[[PomPom]]
+|{{Egg|PomPom}}{{Egg|PomPom}}<br>PomPom x2
+|{{Egg|Cybop}}{{Egg|Cybop}}<br>[[Cybop]] x2
+|{{Egg|Dandidoo}}<br>Dandidoo<br>{{Egg|Pango}}<br>Pango
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x4
+|-
+|{{IslandLink|Fire Haven}}
+|{{Egg|Reedling}}<br>[[Reedling]]
+|{{Egg|Cybop}}{{Egg|Cybop}}<br>[[Cybop]] x2
+|{{Egg|Cybop}}{{Egg|Cybop}}<br>Cybop x2
+|{{Egg|Cybop}}{{Egg|Cybop}}<br>Cybop x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x4
+|-
+|{{IslandLink|Fire Oasis}}
+|{{Egg|Congle}}<br>[[Congle]]
+|{{Egg|Congle}}<br>Congle<br>{{Egg|Pango}}<br>[[Pango]]
+|{{Egg|Pango}}{{Egg|Pango}}<br>Pango x2
+|{{Egg|Pango}}{{Egg|Pango}}<br>Pango x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x4
+|}
+
+===Advanced Strategy===
+If you have all [[Mirror Islands|Mirror Natural Islands]] unlocked, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+|-
+|{{IslandLink|Cold Island}}
+|{{Egg|Spunge}}<br>[[Spunge]]
+|{{Egg|Thumpies}}{{Egg|Thumpies}}<br>[[Thumpies]] x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>[[Tweedle]] x5
+|-
+|{{IslandLink|Air Island}}
+|{{Egg|Riff}}<br>[[Riff]]
+|{{Egg|Riff}}<br>Riff
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x5
+|-
+|{{IslandLink|Water Island}}
+|{{Egg|Spunge}}<br>Spunge
+|{{Egg|Scups}}{{Egg|Scups}}<br>[[Scups]] x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x4
+|-
+|{{IslandLink|Earth Island}}
+|{{Egg|PomPom}}<br>[[PomPom]]
+|{{Egg|PomPom}}{{Egg|PomPom}}<br>PomPom x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x4
+|-
+|{{IslandLink|Fire Haven}}
+|{{Egg|Reedling}}<br>[[Reedling]]
+|{{Egg|Cybop}}{{Egg|Cybop}}<br>Cybop x2
+|{{Egg|Cybop}}{{Egg|Cybop}}<br>Cybop x2<br>{{Egg|Tweedle}}<br>Tweedle
+|-
+|{{IslandLink|Fire Oasis}}
+|{{Egg|Congle}}<br>[[Congle]]
+|{{Egg|Pango}}{{Egg|Pango}}<br>[[Pango]] x2
+|{{Egg|Pango}}{{Egg|Pango}}<br>Pango x2<br>{{Egg|Tweedle}}<br>Tweedle
+|-
+|{{IslandLink|Mirror Cold Island}}
+|{{Egg|Congle}}<br>Congle
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>[[Quibble]] x2
+|{{Egg|Pango}}{{Egg|Pango}}<br>Pango x2<br>{{Egg|Tweedle}}<br>Tweedle
+|-
+|{{IslandLink|Mirror Air Island}}
+|{{Egg|Riff}}<br>Riff
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>Quibble x2
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>Quibble x2<br>{{Egg|Tweedle}}<br>Tweedle
+|-
+|{{IslandLink|Mirror Water Island}}
+|{{Egg|Dandidoo}}<br>[[Dandidoo]]
+|{{Egg|Dandidoo}}{{Egg|Dandidoo}}<br>Dandidoo x2
+|{{Egg|Dandidoo}}{{Egg|Dandidoo}}<br>Dandidoo x2<br>{{Egg|Tweedle}}<br>Tweedle
+|-
+|{{IslandLink|Mirror Earth Island}}
+|{{Egg|Cybop}}<br>[[Cybop]]
+|{{Egg|Cybop}}{{Egg|Cybop}}<br>Cybop x2
+|{{Egg|Cybop}}<br>Cybop<br>{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x2
+|}
+
+Finally, the fastest way to complete Attmoz is by using Bonus Breeding Structures:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="3"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+|-
+|{{IslandLink|Cold Island}}
+|{{Egg|Thumpies}}{{Egg|Thumpies}}<br>[[Thumpies]] x2
+|{{Egg|Spunge}}{{Egg|Spunge}}<br>[[Spunge]] x2<br>{{Egg|Tweedle}}{{Egg|Tweedle}}<br>[[Tweedle]] x2
+|-
+|{{IslandLink|Air Island}}
+|{{Egg|Riff}}{{Egg|Riff}}<br>[[Riff]] x2
+|{{Egg|Scups}}{{Egg|Scups}}<br>[[Scups]] x2<br>{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x2
+|-
+|{{IslandLink|Water Island}}
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>[[Quibble]] x2
+|{{Egg|Quibble}}{{Egg|Quibble}}{{Egg|Quibble}}{{Egg|Quibble}}<br>Quibble x4
+|-
+|{{IslandLink|Earth Island}}
+|{{Egg|Cybop}}{{Egg|Cybop}}<br>[[Cybop]] x2
+|{{Egg|Cybop}}{{Egg|Cybop}}{{Egg|Cybop}}{{Egg|Cybop}}<br>Cybop x4
+|-
+|{{IslandLink|Fire Haven}}
+|{{Egg|Reedling}}<br>[[Reedling]]<br>{{Egg|Dandidoo}}<br>[[Dandidoo]]
+|{{Egg|Dandidoo}}{{Egg|Dandidoo}}{{Egg|Dandidoo}}{{Egg|Dandidoo}}<br>Dandidoo x4
+|-
+|{{IslandLink|Fire Oasis}}
+|{{Egg|Congle}}{{Egg|Congle}}<br>[[Congle]] x2
+|{{Egg|Pango}}{{Egg|Pango}}{{Egg|Pango}}{{Egg|Pango}}<br>[[Pango]] x4
+|-
+|{{IslandLink|Mirror Cold Island}}
+|{{Egg|Pango}}{{Egg|Pango}}<br>[[Pango]] x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x6
+|-
+|{{IslandLink|Mirror Air Island}}
+|{{Egg|Riff}}<br>Riff<br>{{Egg|PomPom}}<br>[[PomPom]]
+|{{Egg|PomPom}}{{Egg|PomPom}}<br>PomPom x2<br>{{Egg|Tweedle}}<br>Tweedle
+|-
+|{{IslandLink|Mirror Water Island}}
+|{{Egg|Tweedle}}{{Egg|Tweedle}}<br>[[Tweedle]] x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x6
+|-
+|{{IslandLink|Mirror Earth Island}}
+|{{Egg|Cybop}}{{Egg|Cybop}}<br>Cybop x2
+|{{Egg|Tweedle}}{{Egg|Tweedle}}{{Egg|Tweedle}}<br>Tweedle x6
+|}
+
+==Gallery==
+<gallery>
+AttmozIdle.gif|[[Idle Animations|Idle animation]]
+AttmozRevival.gif|Revive animation
+MutedAttmoz.gif|[[Mute]]d Attmoz
+Attmoz Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Attmoz Discovery Screen (Clubbox).png|Discovery Screen ([[Clubbox]])
+Celestial Island Release Promo.png|Release Promo, alongside [[Celestial Island]] and 4 other Celestials
+Attmoz Last Chance Sale Promo (December 2021).jpg|Last Chance 2021 Promotion
+Sticker 35 (Sticker Symphony).png|Sticker 35 (Sticker Symphony)
+Sticker 112 (Sticker Symphony).png|Sticker 112 (Sticker Symphony)
+Sticker 115 (Sticker Symphony).png|Sticker 115 (Sticker Symphony)
+Sticker 119 (Sticker Symphony).png|Sticker 119 (Sticker Symphony)
+Sticker 138 (Sticker Symphony).png|Sticker 138 (Sticker Symphony)
+</gallery>
+
+==Notes==
+*Attmoz's name derives from the word "Atmosphere," including the first syllable ("Atmos-"), but lacking the last (-sphere). The 'z' at the end of its name is likely a reference to the onomatopoeia for vibration ("zzzz" or "bzzz"), referring to the vibration of its air guitar.
+*Attmoz was one of the first five Celestials, and it was released alongside [[Celestial Island]].
+*"Attmoz was the Monster who discovered [[Vhamp]] amidst the wreckage!" - In-game Mailbox post.
+*Attmoz and [[Glaishur]] are the only two Celestials to both play an instrument ''and'' sing.
+*Prior to [[Version History#Version 5.0.0|version 5.0.0]], all Celestials cost Diamonds in the Market. Attmoz's price was 75 Diamonds ({{Diamonds}}).
+**The goal reward for placing your first of each Celestial was also a different amount of Diamonds, Attmoz's being 20 Diamonds ({{Diamonds}}).
+***This also made it the cheapest Celestial prior to the price restructuring.
+*Attmoz was the first [[Celestials|Celestial]] to receive a [[Costumes|Costume]]. The costume applies to the Young; however, it will lose access if ascended into its [[Adult Attmoz|Adult form]].
+*Despite Attmoz specifically refusing to wear any robotic accessories according to the [[Air Island]] [[Coloss-Eye]]'s bio, it can still dress like a robot with the Mecha Trooper Costume.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Celestial|Young}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Air Element]]
+[[Category:Clubbox]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Атмоз]]
+[[Category:Monsters with Costumes]]
+[[Category:Common Monsters]]

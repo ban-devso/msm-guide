@@ -1,0 +1,261 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Clamble
+|image               = Clamble.png
+|element1            = Plant
+|element2            = Earth
+|element3            = Cold
+|class               = Natural
+|egg                 = {{Egg|Clamble}}
+|msm portrait        = Clamble
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Plant Island|Earth Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Plant Island|Mirror Earth Island}}
+|available           = Level 9
+|beds required       = 3
+|size                = 1 x 1
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Oaktopus|Pango|Digger|Toob|Barbloo Statue}}
+|liked by            = {{LikesList|Oaktopus|Pango|Rare Clamble}}
+|buying price gem    = 50
+|buying price gem 2  = '''Colossingum:'''<br>60
+|buying price coin 4 = '''Composer:'''<br>8,000
+|selling price coin  = 16,000
+|selling price coin 2= '''Composer:'''<br>6,000
+|placement xp        = 10,000
+|monster names       = {{List|infobox=True|Bluto|Clamp|Clang|Cymba|Duster|Hatter|Kane|Klink|Lurch|Marmion|Miles|Nevish|Plates|Smashy|Talerze|Tink}}
+|first discovered    = The Handler-Helper Community
+|costumes            = {{CostumesList|Bough Down|Veggie Burger|You've Got Mail|Nevernoot|1derland Archer|Working in the Lab|Merch Mogul|Tasteful Noods}}
+|rare version        = {{Imagelink|Rare Clamble}}
+|epic version        = {{Imagelink|Epic Clamble}}
+|dawn of fire version= {{Imagelink/DoF|Clamble|Young}}
+|composer version    = {{Imagelink|Clamble|Composer}}
+}}
+{{Quote|The vine-like Clamble protects its tender [[Plant Element|Plant]] head with flat metallic shells. As it grows, it saves the cast-off plates. While the element of [[Cold Element|Cold]] is in its family tree, the Clamble's green parts do not tolerate freezing.|Monster Bio}}
+
+==Description==
+'''Clamble''' is a Triple-Element Monster that is first unlocked on [[Plant Island]]. It is best obtained by breeding two Monsters that have the combined Elements of [[Earth Element|Earth]], [[Cold Element|Cold]], and [[Plant Element|Plant]]. By default, its breeding time is 12 hours long. As a Triple-Elemental, Clamble does not have a high Coin production. The [[Goals|Goal]] for placing your first Clamble rewards the player with 5,000 Coins ({{Coins}}) and 50 Treats ({{Treats}}). Additionally, placing a Clamble on [[Gold Island]] for the first time rewards the player with 2,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio samples:
+
+Choked concert crash cymbals (Memory Game; Plant Island): [[File:Clamble Memory Sample.mp3]]
+
+Open hi-hat (Tribal Island): [[File:Clamble Open Hi-Hat.mp3]]
+
+Kit crash cymbal (Earth Island): [[File:Clamble Crash Earth.mp3]]
+
+Suspend cymbal (Plant Island): [[File:Clamble Suspend.mp3]]
+
+Instrument: Cymbal
+
+Clamble's contribution to an Island's song is a variety of cymbals. Its metal cymbal head produces the sound of a hi hat, crash cymbals (both kit and concert), or splash cymbals, depending on the Island. Clamble may also create notes on what looks like a tam-tam, which actually sounds more of a ride cymbal, suspended cymbal, or crash cymbal, depending on the Island.
+
+On [[Plant Island]], Clamble comes in with [[Drumpler]] and [[Noggin]], and plays choked cymbals for the first portion of the song. In the second [[Maw]] verse, it adds a suspended cymbal sound. It drops out for the [[Rare Wubbox]] verse, and then plays for the rest of the song.
+
+On [[Earth Island]], Clamble plays a crash cymbal in the first measure of the song. It plays a hi-hat sizzle in the [[Dandidoo]] verse, and then switches to ride/crash cymbals for the rest of the song.
+
+On [[Gold Island]], Clamble plays ride and crash cymbals for the whole song, and adds a suspended cymbal at the end.
+
+On [[Tribal Island]], Clamble plays a combination of hi-hat, ride, and crash cymbals throughout the song, until the [[Cybop]] verse.
+
+On [[Mirror Plant Island]], Clamble starts playing in [[Wubbox]]'s verse and uses its suspended cymbal to transition into [[Furcorn]]'s part. It continues playing until Noggin and Drumpler drop out, and then comes back in with Maw. It stops playing shortly before the end, when Noggin and Drumpler drop out again.
+
+On [[Mirror Earth Island]], Clamble plays its crash cymbal when [[Tweedle]] comes in, then switches between its tracks in quick succession for the following verses. It cuts out when [[Hoola]] starts playing, and then plays its crash cymbal a few more times when Wubbox comes in. It does one final crash in the last verse.
+
+{{VSTHeader}}
+;Plant Island and orchestral cymbal on Gold Island
+CD-Rom/Sample library: Best Service - Peter Siedlaczek's Advanced Orchestra<br>
+'''Complete Orchestral Collection Version:'''<br>
+Path: Complete Classical Collection > Advanced Orchestra > AO Percussion<br>
+Preset: Cymbals Complete Set
+
+;Earth and Gold Islands
+VST: HALion<br>
+Sound library: HALion Sonic Factory<br>
+Preset: Standard Dry Kit
+
+;Tribal Island
+VST: HALion<br>
+Sound library: HALion Sonic Factory<br>
+Preset: Independent Rock Kit
+
+==Breeding==
+'''Clamble''' can be bred using Monsters that combine to provide the Elements of [[Plant Element|Plant]], [[Earth Element|Earth]] and [[Cold Element|Cold]]. Possible combinations:
+{{BreedingCombo|Drumpler|Potbelly|Top}}
+{{BreedingCombo/Entry|Furcorn|Noggin}}
+{{BreedingCombo/Entry|Shrubb|Mammott|End}}
+:''Of these, [[Furcorn]] + [[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly. [[Drumpler]] + [[Potbelly]] is a close second, because it has low average times in case of failure.''
+
+The [[Rare Monsters|Rare]] version of any breeding Monster can be used instead of the Common version.
+
+Clamble can also be bred in breeding failures. Some combinations that result in a Clamble in a breeding failure include:
+{{BreedingCombo|Clamble|Rare Clamble}}
+(Best choice, 100% chance of a Clamble if Rare Clamble is unavailable)
+{{BreedingCombo|Clamble|Entbrat|Top}}
+{{BreedingCombo/Entry|Clamble|Quarrister|End}}
+(Good choice, 1% chance of a [[Ghazt]] / [[Humbug]])
+{{BreedingCombo|Clamble|Noggin}}
+(Good choice, slight chance of Clamble but Noggin takes 5 seconds)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Toe Jammer|Entbrat}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Entbrat}}
+{{UsedInBreeding/Entry|Tweedle|Quarrister}}
+{{UsedInBreeding/Entry|Tweedle|Rare Quarrister}}
+<!-- Ethereals -->
+{{UsedInBreeding/Entry|Entbrat|Ghazt}}
+{{UsedInBreeding/Entry|Entbrat|Rare Ghazt}}
+{{UsedInBreeding/Entry|Quarrister|Humbug}}
+{{UsedInBreeding/Entry|Quarrister|Rare Humbug}}
+<!-- Rare Singles -->
+{{UsedInBreeding/Entry|Pummel|Rare Noggin}}
+{{UsedInBreeding/Entry|Pummel|Rare Potbelly}}
+{{UsedInBreeding/Entry|T-Rox|Rare Noggin}}
+{{UsedInBreeding/Entry|T-Rox|Rare Mammott}}
+{{UsedInBreeding/Entry|Bowgart|Rare Mammott}}
+{{UsedInBreeding/Entry|Bowgart|Rare Potbelly}}
+{{UsedInBreeding/Entry|PomPom|Rare Mammott}}
+{{UsedInBreeding/Entry|PomPom|Rare Noggin}}
+{{UsedInBreeding/Entry|Thumpies|Rare Potbelly}}
+{{UsedInBreeding/Entry|Thumpies|Rare Mammott}}
+{{UsedInBreeding/Entry|Reedling|Rare Noggin}}
+{{UsedInBreeding/Entry|Reedling|Rare Potbelly}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Fwog|Epic Furcorn}}
+{{UsedInBreeding/Entry|Pango|Epic Dandidoo}}
+{{UsedInBreeding/Entry|Maw|Epic Drumpler}}
+{{UsedInBreeding/Entry|Oaktopus|Epic Bowgart}}
+{{UsedInBreeding/Entry|Dandidoo|Epic Quarrister}}
+{{UsedInBreeding/Entry|Cybop|Epic Humbug}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Bowgart|Shugabush}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Clamble|Oaktopus|9|{{LikesIslands|Plant Island}}|Pango|7|{{LikesIslands|Earth Island}}|Digger|15||Toob|10||Barbloo Statue|13|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Clamble|Oaktopus|{{LikesIslands|Plant Island}}|Pango|{{LikesIslands|Earth Island}}|Rare Clamble|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Clamble|Bough Down}}||'''Full'''<br>56,250 {{Coins}}<br>75 {{Medals}}<br>'''Discounted'''<br>37,500 {{Coins}}||28,125 {{Coins}}||September 3rd, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Clamble|You've Got Mail}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||November 9th, 2020<br>{{version|3.0.2}}
+|-
+|{{Imagelink|Clamble|Veggie Burger}}||'''Full'''<br>30 {{Diamonds}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||September 11th, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Clamble|Nevernoot}}||'''Full'''<br>37 {{Diamonds}}<br>'''Discounted'''<br>25 {{Diamonds}}||18,750 {{Coins}}||July 10th, 2025<br>{{version|4.8.4}}
+|-
+|{{Imagelink|Clamble|1derland Archer}}||Complete "World Of..." in [[Sticker Album|Summery Stickers]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||May 28th, 2026<br>{{version|5.4.2}}
+|-
+|{{Imagelink|Clamble|Working in the Lab|Spooktacle}}||25 {{Diamonds}}||45,875 {{Coins}}||October 16th, 2024<br>{{version|4.5.0}}
+|-
+|{{Imagelink|Clamble|Merch Mogul|SummerSong}}||25 {{Diamonds}}||45,875 {{Coins}}||July 12th, 2023<br>{{version|3.9.3}}
+|-
+|{{Imagelink|Clamble|Tasteful Noods|Crescendo Moon}}||25 {{Diamonds}}||45,875 {{Coins}}||February 11th, 2026<br>{{version|5.2.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|1,872
+|14|17|21|24|28|2,995
+|22|27|33|38|44|4,493
+|29|36|43|50|58|5,990
+|36|45|54|63|72|7,488
+|43|53|64|75|86|8,986
+|50|62|75|87|100|10,483
+|58|72|87|101|116|11,981
+|65|81|97|113|130|13,478
+|72|90|108|126|144|14,976
+|79|98|118|138|158|16,474
+|86|107|129|150|172|17,971
+|94|117|141|164|188|19,469
+|101|126|151|176|202|20,966
+|108|135|162|189|216|22,464
+|113|141|169|197|226|23,587
+|117|146|175|204|234|24,530
+|121|151|181|211|242|25,266
+|123|153|184|215|246|25,771
+|125|156|187|218|250|26,029
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Tympa|12|Maulch|4|Scargo|3|Poewk|2|Monculus|1}}
+{{ZappingEggs|Celestials|Blasoom|5|Galvana|3|Scaratar|3|Plixie|2|Torrt|2|Glaishur|1}}
+{{ZappingEggs|Adult Celestials|Adult Glaishur|2|Adult Blasoom|2|Adult Galvana|2|Adult Scaratar|2|Adult Torrt|2|Adult Plixie|2}}
+{{ZappingEggs|Vessels|end=True|Kayna|6|Barrb|3|Edamimi|4|PongPing|4|Yelmut|2|Drummidary|1|Tuskski|1|Gnarls|1}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+ClambleIdle.gif|[[Idle Animations|Idle animation]]
+MutedClamble.gif|[[Mute]]d Clamble
+Clamble Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Stickers===
+<gallery>
+Sticker 28 (Summery Stickers).png|Sticker 28 (Summery Stickers)
+Sticker 137 (Summery Stickers).png|Sticker 137 (Summery Stickers)
+Sticker 33 (Winter Stickerland).png|Sticker 33 (Winter Stickerland)
+Sticker 46 (Winter Stickerland).png|Sticker 46 (Winter Stickerland)
+Sticker 81 (Winter Stickerland).png|Sticker 81 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Clamble.jpg|[[Meet the Monsters]]
+Clamble Board Game Promo Card (Bough Down).png|Promo Card
+Clamble Board Game Concept Art Promo Card.png|Concept Art Promo Card
+Clamble iOS sticker.gif|iOS Sticker
+Clamble (Golf Club).png|Clamble with a golf club
+Card Game (In the Surely You Jest trailer).png|Clamble, [[Quarrister]], and [[Rare Dandidoo]] playing a card game
+Monster Mythos S1E4 - Tweedle Returning Clamble's Cymbal.jpg|Clamble given its cymbal back by [[Tweedle]] in [[Monster Mythos]]
+Marching Band Day.png|Marching Band Day
+Congle, Pummel, and Clamble Concept Art.png|Concepts of [[Congle]], [[Pummel]] and Clamble.
+</gallery>
+
+==Notes==
+*Clamble's name is most likely is a portmanteau of "clam" and "cymbal."
+**Alternatively, it could be a portmanteau of "clash" and "bramble," which is a prickly shrub. Although most likely coincidental, Clamble also happens to have both of [[Shrubb]]'s elements.
+*In the Earth Island remix during the Furcorn and Dandidoo part, Clamble's part was extended.
+*Clamble can be heard playing in the [[Air Island]] soundtrack, despite not being able to be on [[Air Island]] due to the lack of the [[Plant Element]] there.
+*Clamble has multiple ways to eat food:
+**Like some species of frogs in [[Monster World#The_Seam|real life]], Clamble can use muscles around its eyes to push traditional foods (like [[Treats]]) down its throat.
+**It can also absorb energy from the [[Monster World]] sun. Its top cymbal acts as an organic solar panel and can absorb 20% more energy than regular plants.
+*In [[version 3.8.4]], a previously unused track for Clamble was added on [[Earth Island]].
+*Clamble is the only Triple-Element Natural Monster that is not used to breed a [[Mythical Monsters|Mythical Monster]].
+
+{{Navbox Monsters|Natural|Triple}}
+[[Category:1x1 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Cold Element]]
+[[Category:Composer Island]]
+[[Category:Earth Element]]
+[[Category:Earth Island]]
+[[Category:Common Monsters]]
+[[Category:Gold Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Natural Monsters]]
+[[Category:Plant Element]]
+[[Category:Plant Island]]
+[[Category:Tribal Island]]
+[[Category:Triple Element Monsters]]
+[[ru:Раковица]]

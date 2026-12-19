@@ -1,0 +1,248 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Flowah
+|image                 = <gallery>
+Flowah.png|Normal
+Flowah (Vessel).png|Vessel
+</gallery>
+|element1              = Plant
+|element2              = Fire
+|class                 = Fire Monsters{{!}}Fire
+|egg                   = {{Egg|Flowah}}
+|msm portrait          = Flowah
+|release date          = 2018-11-21
+|release version       = 2.2.4
+|island(s)             = {{IslandsList|Fire Haven|Light Island|Psychic Island|Amber Island|Mirror Light Island|Mirror Psychic Island}}
+|available             = Level 9
+|beds required         = 2
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Barrb|Toe Jammer|Fluoress|Yelmut|PongPing|Bowhead|Tub Fountain|Bass String Bridge|Bottomless Pit}}
+|liked by              = {{LikesList|Barrb|Toe Jammer|Fluoress|Yelmut|Tiawa|Tuskski|Viveine|Buzzinga|Rare Flowah|Rare Ziggurab|Rare Sneyser|Rare Edamimi|Epic Rootitoot|Epic Thrumble|Epic Krillby|Epic Edamimi}}
+|wublin inventory      = {{EggInventoryInfobox}}
+|buying price relics   = 50
+|buying price relics 2 = '''Amber:'''<br>10
+|fill price gem        = 1,120
+|fill price wildcard   = 36
+|selling price coin    = 112,500
+|selling price relic   = '''Amber:'''<br>5
+|costumes              = {{CostumesList|Secondhand Sunnies|Gobbley Mascot}}
+|placement xp          = 5,000
+|monster names         = {{List|infobox=True|Brambul|Broot|Brossom|Haru|Hinata|Marisol|Mossle|Samson|Sunja|Surya}}
+|first discovered      = Ninjamichael
+|rare version          = {{Imagelink|Rare Flowah}}
+|epic version          = {{Imagelink|Epic Flowah}}
+|dawn of fire version  = {{Imagelink/DoF|Flowah|Young}}
+}}
+{{Quote|Every rose has its thorns, but you'll find that the Flowah tends to be a little more 'thorn' than 'rose.' This burly beast may seem like a curmudgeon, but beneath its prickly exterior lies a soul that's sweeter than honeysuckle.|Monster Bio}}
+
+==Description==
+'''Flowah''' is a Double-Element [[Fire Monsters|Fire Monster]] that is first unlocked on [[Fire Haven]]. It was added on November 21st, 2018, during the {{Version|2.2.4}} Fire Haven update. It is best obtained by breeding [[Potbelly]] and [[Kayna]]. By default, its breeding time is 10 hours long. As a Double-Elemental, Flowah does not have a high Coin production. The [[Goals|Goal]] for placing your first Flowah rewards the player with 25,000 Coins ({{Coins}}) and 2 Relics ({{Relics}}).
+
+On [[Amber Island]], Flowah is only available at select times. When available, it is obtained by purchasing in the Market for 10 Relics ({{Relics}}) as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Double-Elemental, Flowah does not have a high Relic production.
+
+==Song==
+Audio Samples:
+
+Chanting (Memory Game; Fire Haven): [[File:Flowah Memory Sample.mp3]]
+
+Singing (Light Island): [[File:Flowah Singing.mp3]]
+
+Voice actor: Tigh Tiefenbach
+
+Flowah sings by grunting variations of "Hoo!", "Gah!", and "Choo!". On Amber Island, Flowah chants similarly to [[Barrb]] on Fire Haven.
+
+==Breeding==
+'''Flowah''' is bred with the Elements [[Plant]] and [[Fire]].
+{{BreedingCombo|Potbelly|Kayna}}
+Note that unlike [[My Singing Monsters: Dawn of Fire|Dawn of Fire]], breeding Double Element Fire Monsters is not a guaranteed success.
+
+If you already have a Flowah, these breeding combinations are more efficient.
+{{BreedingCombo|Flowah|Tring|Top}}
+{{BreedingCombo/Entry|Flowah|Blow't}}
+{{BreedingCombo/Entry|Flowah|Gloptic}}
+{{BreedingCombo/Entry|Flowah|Rare Flowah|End}}
+(Best choices, 100% chance of a Flowah if [[Rare Flowah]], [[Epic Toe Jammer]], [[Epic Mammott]] and [[Epic Gobbleygourd]] are unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Noggin|Repatillo}}
+{{UsedInBreeding/Entry|Noggin|Rare Repatillo}}
+{{UsedInBreeding/Entry|Tweedle|Barrb}}
+{{UsedInBreeding/Entry|Tweedle|Rare Barrb}}
+{{UsedInBreeding/Entry|Toe Jammer|Rootitoot}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Rootitoot}}
+{{UsedInBreeding/Entry|Mammott|Sooza}}
+{{UsedInBreeding/Entry|Mammott|Rare Sooza}}
+{{UsedInBreeding/Entry|Fluoress|TooToo}}
+{{UsedInBreeding/Entry|Fluoress|Rare TooToo}}
+{{UsedInBreeding/Entry|Theremind|Rooba}}
+{{UsedInBreeding/Entry|Theremind|Rare Rooba}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Cybop|Tring}}
+{{UsedInBreeding/Entry|Cybop|Rare Tring}}
+{{UsedInBreeding/Entry|Bulbo|Blow't}}
+{{UsedInBreeding/Entry|Bulbo|Rare Blow't}}
+{{UsedInBreeding/Entry|Poppette|Gloptic}}
+{{UsedInBreeding/Entry|Poppette|Rare Gloptic}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Blow't|Epic Mammott}}
+{{UsedInBreeding/Entry|Gloptic|Epic Toe Jammer}}
+{{UsedInBreeding/Entry|Reedling|Epic Dandidoo}}
+{{UsedInBreeding/Entry|Floogull|Epic Repatillo}}
+{{UsedInBreeding/Entry|Periscorp|Epic Rooba}}
+{{UsedInBreeding/Entry|Spytrap|Epic TooToo}}
+{{UsedInBreeding/Entry|Tring|Epic Gobbleygourd}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Flowah|Barrb|9|{{LikesIslands|Fire Haven|Amber Island}}|Fluoress|9|{{LikesIslands|Light Island}}|Toe Jammer|4|{{LikesIslands|Psychic Island}}|Yelmut|9|{{LikesIslands|Amber Island}}|PongPing|9|{{LikesIslands|Amber Island}}|Bowhead|9|{{LikesIslands|Amber Island|mystery=true}}|Tub Fountain|26|{{LikesIslands|Fire Haven|Light Island|Psychic Island}}|Bass String Bridge|19|{{LikesIslands|Fire Haven|Light Island|Psychic Island}}|Bottomless Pit|18|{{LikesIslands|Fire Haven|Light Island|Psychic Island|mystery=true}}}}
+
+''Note: Flowah only likes [[Yelmut]] and [[Bowhead]] on Amber Island, and not on Light Island and Psychic Island respectively. Also, on Amber Island, all of Flowah's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Flowah's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Flowah|Barrb|{{LikesIslands|Fire Haven|Amber Island}}|Fluoress|{{LikesIslands|Light Island}}|Toe Jammer|{{LikesIslands|Psychic Island}}|Yelmut|{{LikesIslands|Light Island|Amber Island}}|Tiawa|{{LikesIslands|Light Island|Amber Island}}|Tuskski|{{LikesIslands|Amber Island}}|Viveine|{{LikesIslands|Amber Island}}|Buzzinga|{{LikesIslands|Fire Haven}}|Rare Flowah||Rare Ziggurab|{{LikesIslands|Amber Island}}|Rare Sneyser|{{LikesIslands|Amber Island}}|Rare Edamimi|{{LikesIslands|Amber Island}}|Epic Rootitoot|{{LikesIslands|Amber Island}}|Epic Thrumble|{{LikesIslands|Amber Island}}|Epic Krillby|{{LikesIslands|Amber Island}}|Epic Edamimi|{{LikesIslands|Psychic Island|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Flowah|Secondhand Sunnies|SummerSong}}||20 {{Diamonds}}||37,500 {{Coins}}<br>1 {{Relics}}||July 17th, 2024<br>{{Version|4.3.3}}
+|-
+|{{Imagelink|Flowah|Gobbley Mascot|Feast-Ember}}||20 {{Diamonds}}||37,500 {{Coins}}<br>1 {{Relics}}||November 10th, 2021<br>{{Version|3.3.2}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Entbrat|1|Reedling|2|Spunge|2|Bowgart|1|Barrb|1|Rooba|1|Shrubb|4|Oaktopus|5|Furcorn|5|Phangler|2|Boskus|2|Kayna|2}}
+{{DiamondFilling|Amber|1,120|36}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire/Magical Islands====
+{{IncomeTable|Coins
+|6|7|9|10|12|440
+|9|11|13|15|18|691
+|14|17|21|24|28|1,068
+|19|23|28|33|38|1,414
+|24|30|36|42|48|1,760
+|29|36|43|50|58|2,106
+|34|42|51|59|68|2,452
+|39|48|58|68|78|2,829
+|44|55|66|77|88|3,175
+|49|61|73|85|98|3,521
+|54|67|81|94|108|3,867
+|59|73|88|103|118|4,213
+|64|80|96|112|128|4,590
+|69|86|103|120|138|4,936
+|74|92|111|129|148|5,286
+|78|97|117|136|156|5,550
+|81|101|121|141|162|5,770
+|83|103|124|145|166|5,935
+|85|106|127|148|170|6,056
+|86|107|129|150|172|6,123
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.32|1.65|1.98|2.31|2.64|2
+|1.41|1.76|2.12|2.47|2.82|2
+|1.46|1.83|2.19|2.56|2.92|2
+|1.51|1.89|2.27|2.64|3.02|2
+|1.57|1.96|2.36|2.75|3.14|2
+|1.62|2.03|2.43|2.84|3.24|2
+|1.68|2.10|2.52|2.94|3.36|2
+|1.74|2.18|2.61|3.05|3.48|2
+|1.80|2.25|2.70|3.15|3.60|2
+|1.86|2.33|2.79|3.26|3.72|2
+|1.93|2.41|2.90|3.38|3.86|2
+|1.99|2.49|2.99|3.48|3.98|2
+|2.06|2.58|3.09|3.61|4.12|2
+|2.14|2.68|3.21|3.75|4.28|3
+|2.21|2.76|3.32|3.87|4.42|3
+|2.29|2.86|3.44|4.01|4.58|3
+|2.37|2.96|3.56|4.15|4.74|3
+|2.45|3.06|3.68|4.29|4.90|3
+|2.54|3.18|3.81|4.45|5.08|3
+|2.63|3.29|3.95|4.60|5.26|3
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Celestials|Furnoss|5|Galvana|3}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|2}}
+{{ZappingEggs|Vessels|end=True|Stogg|3|Glowl|2|Sooza|4|Barrb|4|Rootitoot|4|Krillby|6|Edamimi|5|PongPing|4|Yelmut|3|Tring|3|Candelavra|3|Gnarls|3}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+FlowahIdle.gif|[[Idle Animations|Idle animation]]
+MutedFlowah.gif|[[Mute]]d Flowah
+Flowah Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 153 (Stick(l)er for Detail).png|Sticker 153 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Flowah Concept Art.png|Concept art
+</gallery>
+===Merchandise===
+<gallery>
+Commonwealth Flowah Plush Prototype.webp|Unreleased Commonwealth plush
+</gallery>
+===Parodies===
+<gallery>
+Arthur's Fist Meme Parody.jpeg|A parody of the "[https://knowyourmeme.com/memes/arthurs-fist Arthur's Fist]" meme.
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Flowah (5.14.22).jpg|Flowah presenting the Monsterple Choice pop quiz
+Flowah with Sunflower Parody.jpg|Flowah with a Sunflower from ''[[wikipedia:Plants vs. Zombies|Plants vs. Zombies]]''.
+Image 2024-05-02 144531497.png|A disappointed Flowah
+Unicorn Day.png|Unicorn Day
+Twitter Wallpaper 4.jpg|[[Amber Island]] wallpaper
+</gallery>
+
+==Notes==
+*Flowah's name is a corruption of the word "flower."
+*Flowah is the last Double-Element Monster to be released on [[Amber Island]].
+*In [[version 2.3.5]], Flowah's animation on [[Fire Haven]] was changed (it shrinks while jumping), as well as being centered into its grid. This was most likely accidental, since the animation was reverted back in [[version 2.3.9]].
+**[[Stogg]], the [[Wimmzies]], and [[HippityHop]] would later be centered into their grids in [[version 2.3.6]], with [[Repatillo]], [[Barrb]], and [[Gobbleygourd]] following suit in the aforementioned Bone Island update.
+*Flowah's second track animation from the [[Recording Studio]] was not used on [[Light Island]]. Instead, the sound was played with its first animation. This was fixed in 3.0.3, but was initially reverted back when the first [[SkyPainting]] started,<ref>https://www.youtube.com/watch?v=HiWL2mNYjgw</ref> and then fixed again with the release of [[Epic Flowah]] during Eggs-Travaganza 2024.
+*In the May 2023 edition of [[My Singing Monsters Live]], it was explained that Flowah's scar came from accidentally scratching itself with one of its thorns.
+*Flowah was most likely one of the first Fire Monsters drawn up from a concept art stand point.<ref>https://www.youtube.com/watch?v=WKV4lwGvSlk</ref> 
+*Flowah was designed to contrast how sunflowers are seen in the public as soft and gentle.{{cite}}
+*Flowah's "Secondhand Sunnies" Costume resembles its [[SummerSong Junior]] Costume form [[My Singing Monsters: Dawn of Fire|Dawn of Fire]].
+*As revealed during the January 2025 MSM Live, a Flowah at absolute peak performance can lift a [[Tring]] in each arm.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Fire|Double}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Amber Island]]
+[[Category:Double Element Monsters]]
+[[Category:Fire Element]]
+[[Category:Fire Haven]]
+[[Category:Fire Monsters]]
+[[Category:Light Island]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Plant Element]]
+[[Category:Psychic Island]]
+[[Category:Vocalist Monsters]]
+[[ru:Цветак]]

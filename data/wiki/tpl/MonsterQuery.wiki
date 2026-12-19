@@ -1,0 +1,613 @@
+<includeonly><onlyinclude>{{#switch: {{{1|}}}
+|Alcordion
+|Anglow
+|AnomaLee
+|Arackulele
+|Arcorina
+|Astropod
+|Attmoz
+|Auglur
+|Banjaw
+|Barrb
+|bb$enior
+|bb$ervo
+|bb$kinbash
+|bb$inistr
+|bb$ynth
+|bbdek$tr
+|bbjunior$
+|bbli$zard
+|Bellowfish
+|BeMeebEth
+|Bisonorus
+|Blabbit
+|Blarret
+|Blasoom
+|Bleatnik
+|Blipsqueak
+|Blow't
+|Bogle
+|Bona-Petite
+|Bonkers
+|Boodoo
+|Boo'qwurm
+|Boskus
+|Bowgart
+|Bowhead
+|Bridg-it
+|Brump
+|Bulbo
+|Buzzinga
+|Cahoot
+|Candelavra
+|Cantorell
+|Carillong
+|Cataliszt
+|Charrkoll
+|Cherubble
+|Clackula
+|Clamble
+|Clavavera
+|Clavi Gnat
+|Congle
+|Cranchee
+|Creepuscule
+|Cruv'laaphtian Crocus
+|Cybop
+|Dakktyl
+|Dandidoo
+|Deedge
+|Déjà-Jin
+|Denchuhs
+|Dermit
+|Dragong
+|Droah
+|Drummidary
+|Drumpler
+|Dwumrohl
+|Edamimi
+|Enchantling
+|Entbrat
+|eRmA gUrDy
+|Faesoddoid Fungus
+|Fandhul
+|Ffidyll
+|Fiddlement
+|Flasque
+|Fleechwurm
+|Floogull
+|Floot Fly
+|Flowah
+|Flum Ox
+|Fluoress
+|Frondley
+|Fung Pray
+|Furcorn
+|Furnoss
+|Fwog
+|Gaddzooks
+|Galvana
+|Galymph
+|G'day
+|Ghazt
+|Gheegur
+|G'joob
+|Glaishur
+|Gloptic
+|Glowl
+|Gnarls
+|Gob
+|Gobbleygourd
+|Grumpyre
+|Hairionette
+|Hawlo
+|HippityHop
+|Hoola
+|Hornacle
+|Humbug
+|Hyehehe
+|Illoost
+|Incisaur
+|Jam Boree
+|Jeeode
+|Jellbilly
+|Jerm
+|Kayna
+|Kazilleon
+|Knucklehead
+|Knurv
+|Krillby
+|Larvaluss
+|Loodvigg
+|Lowb
+|Maggpi
+|Mammott
+|Maulch
+|Maw
+|Meebkin
+|Mimic
+|Monculus
+|Mushaboom
+|Nebulob
+|Nitebear
+|Noggin
+|Oaktopus
+|Oogiddy
+|Osstax
+|Owlesque
+|Pango
+|Parlsona
+|Peckidna
+|Pentumbra
+|Periscorp
+|Phangler
+|Phosphoran Phlox
+|Pinghound
+|Piplash
+|Pixolotl
+|Pladdie
+|Plinkajou
+|Plixie
+|Pluckbill
+|Poewk
+|PomPom
+|PongPing
+|Poppette
+|Potbelly
+|Pummel
+|Punkleton
+|Quarrister
+|Quibble
+|Raqsoun
+|Reebro
+|Reedling
+|Repatillo
+|Rhysmuth
+|Riff
+|Roarick
+|Rooba
+|Rootitoot
+|Scallyrags
+|Scaratar
+|Scargo
+|Schmoochle
+|Screemu
+|Scups
+|Shellbeat
+|Shhimmer
+|shLep
+|Shrubb
+|Shugabass
+|Shugabeats
+|Shugabush
+|Shugabuzz
+|Shugajo
+|Shugarock
+|Shugavox
+|Shugitar
+|Sneyser
+|Sooza
+|Sox
+|Sporerow
+|Spunge
+|Spurrit
+|Spytrap
+|Squot
+|Stogg
+|Stoowarb
+|STRingmaster
+|Syncopite
+|Strombonin
+|Tapricorn
+|Tawkerr
+|Teeter-Tauter
+|The Inflatterer
+|Theremind
+|Thrashendo
+|Thrumble
+|Thumpies
+|Thwok
+|Tiawa
+|Toe Jammer
+|TooToo
+|Torrt
+|Tring
+|T-Pirainha
+|T-Rox
+|Tuskski
+|Tweedle
+|Tympa
+|Unklaw
+|Uuduk
+|Vawk
+|Vhamp
+|Vhenshun
+|Viveine
+|Whaddle
+|Whaill
+|Whajje
+|Wheezel
+|Whisp
+|Whiz-bang
+|Wimmzies
+|Withur
+|Woolabee
+|Wubbox
+|Wynq
+|X'rt
+|Xyster
+|Yawstrich
+|Yelmut
+|Yool
+|Yooreek
+|Yuggler
+|Ziggurab
+|Zuuker
+|Zynth
+|Rare Anglow
+|Rare Arackulele
+|Rare Astropod
+|Rare Auglur
+|Rare Banjaw
+|Rare Barrb
+|Rare Bellowfish
+|Rare Bisonorus
+|Rare Blabbit
+|Rare Blarret
+|Rare Bleatnik
+|Rare Blipsqueak
+|Rare Blow't
+|Rare Bona-Petite
+|Rare Bonkers
+|Rare Boo'qwurm
+|Rare Boodoo
+|Rare Boskus
+|Rare Bowgart
+|Rare Bowhead
+|Rare Bridg-it
+|Rare Brump
+|Rare Bulbo
+|Rare Buzzinga
+|Rare Cahoot
+|Rare Candelavra
+|Rare Cantorell
+|Rare Carillong
+|Rare Cataliszt
+|Rare Cherubble
+|Rare Clackula
+|Rare Clamble
+|Rare Clavavera
+|Rare Clavi Gnat
+|Rare Congle
+|Rare Cranchee
+|Rare Creepuscule
+|Rare Cybop
+|Rare Dandidoo
+|Rare Deedge
+|Rare Déjà-Jin
+|Rare Denchuhs
+|Rare Dermit
+|Rare Dragong
+|Rare Drummidary
+|Rare Drumpler
+|Rare Dwumrohl
+|Rare Edamimi
+|Rare Enchantling
+|Rare Entbrat
+|Rare Ffidyll
+|Rare Fiddlement
+|Rare Fleechwurm
+|Rare Flasque
+|Rare Floogull
+|Rare Floot Fly
+|Rare Flowah
+|Rare Flum Ox
+|Rare Fluoress
+|Rare Frondley
+|Rare Fung Pray
+|Rare Furcorn
+|Rare Fwog
+|Rare G'day
+|Rare Gaddzooks
+|Rare Ghazt
+|Rare G'joob
+|Rare Gheegur
+|Rare Gloptic
+|Rare Glowl
+|Rare Gnarls
+|Rare Gob
+|Rare Gobbleygourd
+|Rare Grumpyre
+|Rare Hawlo
+|Rare HippityHop
+|Rare Hoola
+|Rare Humbug
+|Rare Hyehehe
+|Rare Incisaur
+|Rare Jam Boree
+|Rare Jeeode
+|Rare Jellbilly
+|Rare Kayna
+|Rare Kazilleon
+|Rare Knucklehead
+|Rare Knurv
+|Rare Krillby
+|Rare Larvaluss
+|Rare Mammott
+|Rare Maulch
+|Rare Maw
+|Rare Meebkin
+|Rare Mimic
+|Rare Monculus
+|Rare Mushaboom
+|Rare Nebulob
+|Rare Nitebear
+|Rare Noggin
+|Rare Oaktopus
+|Rare Osstax
+|Rare Pango
+|Rare Peckidna
+|Rare Pentumbra
+|Rare Periscorp
+|Rare Phangler
+|Rare Pinghound
+|Rare Piplash
+|Rare Pixolotl
+|Rare Pladdie
+|Rare Plinkajou
+|Rare Pluckbill
+|Rare Poewk
+|Rare PomPom
+|Rare PongPing
+|Rare Poppette
+|Rare Potbelly
+|Rare Pummel
+|Rare Punkleton
+|Rare Quarrister
+|Rare Quibble
+|Rare Reebro
+|Rare Reedling
+|Rare Repatillo
+|Rare Riff
+|Rare Roarick
+|Rare Rooba
+|Rare Rootitoot
+|Rare Scargo
+|Rare Schmoochle
+|Rare Screemu
+|Rare Scups
+|Rare Shellbeat
+|Rare shLep
+|Rare Shrubb
+|Rare Sneyser
+|Rare Sooza
+|Rare Sox
+|Rare Sporerow
+|Rare Spunge
+|Rare Spurrit
+|Rare Spytrap
+|Rare Squot
+|Rare Stogg
+|Rare Strombonin
+|Rare Tapricorn
+|Rare Teeter-Tauter
+|Rare Theremind
+|Rare Thrumble
+|Rare Thumpies
+|Rare Thwok
+|Rare Tiawa
+|Rare Toe Jammer
+|Rare TooToo
+|Rare Tring
+|Rare Tuskski
+|Rare T-Rox
+|Rare Tweedle
+|Rare Tympa
+|Rare Uuduk
+|Rare Vhenshun
+|Rare Viveine
+|Rare Whaddle
+|Rare Whaill
+|Rare Whajje
+|Rare Wheezel
+|Rare Whisp
+|Rare Whiz-bang
+|Rare Wimmzies
+|Rare Withur
+|Rare Woolabee
+|Rare Wubbox
+|Rare Wynq
+|Rare X'rt
+|Rare Xyster
+|Rare Yawstrich
+|Rare Yelmut
+|Rare Yool
+|Rare Yooreek
+|Rare Yuggler
+|Rare Ziggurab
+|Rare Zuuker
+|Rare Zynth
+|Epic Anglow
+|Epic Arackulele
+|Epic Astropod
+|Epic Barrb
+|Epic Bellowfish
+|Epic Bisonorus
+|Epic Blabbit
+|Epic Bleatnik
+|Epic Blipsqueak
+|Epic Bona-Petite
+|Epic Boo'qwurm
+|Epic Boodoo
+|Epic Boskus
+|Epic Bowgart
+|Epic Bowhead
+|Epic Brump
+|Epic Buzzinga
+|Epic Candelavra
+|Epic Cantorell
+|Epic Carillong
+|Epic Cataliszt
+|Epic Cherubble
+|Epic Clackula
+|Epic Clamble
+|Epic Clavavera
+|Epic Congle
+|Epic Cranchee
+|Epic Cybop
+|Epic Dandidoo
+|Epic Deedge
+|Epic Dermit
+|Epic Dragong
+|Epic Drummidary
+|Epic Drumpler
+|Epic Dwumrohl
+|Epic Edamimi
+|Epic Entbrat
+|Epic Ffidyll
+|Epic Fleechwurm
+|Epic Floogull
+|Epic Floot Fly
+|Epic Flowah
+|Epic Flum Ox
+|Epic Fluoress
+|Epic Fung Pray
+|Epic Furcorn
+|Epic Fwog
+|Epic Ghazt
+|Epic G'joob
+|Epic Gheegur
+|Epic Glowl
+|Epic Gnarl
+|Epic Gob
+|Epic Gobbleygourd
+|Epic Grumpyre
+|Epic Hoola
+|Epic Humbug
+|Epic Hyehehe
+|Epic Incisaur
+|Epic Jam Boree
+|Epic Jeeode
+|Epic Jellbilly
+|Epic Kayna
+|Epic Kazilleon
+|Epic Knucklehead
+|Epic Knurv
+|Epic Krillby
+|Epic Larvaluss
+|Epic Mammott
+|Epic Maulch
+|Epic Maw
+|Epic Mimic
+|Epic Monculus
+|Epic Nebulob
+|Epic Noggin
+|Epic Oaktopus
+|Epic Pango
+|Epic Peckidna
+|Epic Phangler
+|Epic Pinghound
+|Epic Pixolotl
+|Epic Poewk
+|Epic PomPom
+|Epic PongPing
+|Epic Potbelly
+|Epic Pummel
+|Epic Punkleton
+|Epic Quarrister
+|Epic Quibble
+|Epic Reebro
+|Epic Reedling
+|Epic Repatillo
+|Epic Riff
+|Epic Rooba
+|Epic Rootitoot
+|Epic Schmoochle
+|Epic Scups
+|Epic Shellbeat
+|Epic shLep
+|Epic Shrubb
+|Epic Sneyser
+|Epic Sooza
+|Epic Sox
+|Epic Sporerow
+|Epic Spunge
+|Epic Spurrit
+|Epic Stogg
+|Epic Strombonin
+|Epic Theremind
+|Epic Thrumble
+|Epic Thumpies
+|Epic Thwok
+|Epic Tiawa
+|Epic Toe Jammer
+|Epic TooToo
+|Epic Tring
+|Epic T-Rox
+|Epic Tuskski
+|Epic Tweedle
+|Epic Tympa
+|Epic Viveine
+|Epic Whaddle
+|Epic Wheezel
+|Epic Whisp
+|Epic Whiz-bang
+|Epic Wimmzies
+|Epic Withur
+|Epic Woolabee
+|Epic Wubbox
+|Epic Wynq
+|Epic Yawstrich
+|Epic Yelmut
+|Epic Yool
+|Epic Ziggurab
+|Epic Zuuker
+|Epic Zynth
+|Do
+|Re
+|Mi
+|Fa
+|Sol
+|La
+|Ti
+|Aquatic Fa
+|Terrene Sol
+|Waxen La
+|Vitreous Ti
+|King Do
+|Queen Re
+|Bishop Mi
+|Knight Fa
+|Superno-Fa
+|Sol-stice
+|Adult Attmoz
+|Adult Blasoom
+|Adult Furnoss
+|Adult Galvana
+|Adult Glaishur
+|Adult Hornacle
+|Adult Loodvigg
+|Adult Plixie
+|Adult Scaratar
+|Adult Syncopite
+|Adult Torrt
+|Adult Vhamp = True
+|Flex = {{#switch:{{{2|}}}|Rare Air Double Flex|Rare Air Triple Flex|Rare Air Quad Flex|Rare Plant Double Flex|Rare Plant Triple Flex|Rare Plant Quad Flex|Rare Earth Double Flex|Rare Earth Triple Flex|Rare Earth Quad Flex|Rare Water Double Flex|Rare Water Triple Flex|Rare Water Quad Flex|Rare Cold Double Flex|Rare Cold Triple Flex|Rare Cold Quad Flex|Rare Light Double Flex|Rare Psychic Double Flex|Rare Faerie Double Flex|Rare Bone Double Flex|Rare Fire Triple Flex|Rare Fire Quad Flex|Mythical Flex=True|}}
+|NaturalFireMagical = {{#switch:{{{2|}}}|Tweedle|Potbelly|Noggin|Toe Jammer|Mammott|Kayna|Dandidoo|Cybop|Quibble|Pango|Shrubb|Oaktopus|Furcorn|Fwog|Drumpler|Maw|Glowl|Flowah|Stogg|Phangler|Boskus|Reedling|Spunge|Thumpies|Scups|PomPom|Congle|Pummel|Clamble|Bowgart|T-Rox|Barrb|Floogull|Whaddle|Woolabee|Repatillo|Rootitoot|Sooza|Thrumble|Ziggurab|Wynq|Shellbeat|Quarrister|Deedge|Riff|Entbrat|Tring|Bisonorus|Yelmut|Flum Ox|Krillby|Sneyser|Edamimi|PongPing|Incisaur|Tiawa|Mimic|Candelavra|Drummidary|Bowhead|Tuskski|Gnarls|Theremind|Clackula|Fluoress|Floot Fly|Bonkers|Gob|Peckidna|HippityHop|Poppette|Denchuhs|Bulbo|Squot|Yuggler|Hawlo|Pluckbill|Wimmzies|Xyster|Cahoot|Déjà-Jin|Roarick|Osstax|Knucklehead|Tapricorn|Spytrap|Rooba|TooToo|Withur|Cantorell|Uuduk|Bridg-it|Periscorp|Banjaw|Fiddlement|Clavi Gnat|G'day|Larvaluss|Frondley|Mushaboom|Gloptic|Blow't|Plinkajou|Pladdie|Enchantling|Rare Tweedle|Rare Potbelly|Rare Noggin|Rare Toe Jammer|Rare Mammott|Rare Kayna|Rare Dandidoo|Rare Cybop|Rare Quibble|Rare Pango|Rare Shrubb|Rare Oaktopus|Rare Furcorn|Rare Fwog|Rare Drumpler|Rare Maw|Rare Glowl|Rare Flowah|Rare Stogg|Rare Phangler|Rare Boskus|Rare Reedling|Rare Spunge|Rare Thumpies|Rare Scups|Rare PomPom|Rare Congle|Rare Pummel|Rare Clamble|Rare Bowgart|Rare T-Rox|Rare Barrb|Rare Floogull|Rare Whaddle|Rare Woolabee|Rare Repatillo|Rare Rootitoot|Rare Sooza|Rare Thrumble|Rare Ziggurab|Rare Wynq|Rare Shellbeat|Rare Quarrister|Rare Deedge|Rare Riff|Rare Entbrat|Rare Tring|Rare Bisonorus|Rare Yelmut|Rare Flum Ox|Rare Krillby|Rare Sneyser|Rare Edamimi|Rare PongPing|Rare Incisaur|Rare Tiawa|Rare Mimic|Rare Candelavra|Rare Drummidary|Rare Bowhead|Rare Tuskski|Rare Gnarls|Rare Theremind|Rare Clackula|Rare Fluoress|Rare Floot Fly|Rare Bonkers|Rare Gob|Rare Peckidna|Rare HippityHop|Rare Poppette|Rare Denchuhs|Rare Bulbo|Rare Squot|Rare Yuggler|Rare Hawlo|Rare Pluckbill|Rare Wimmzies|Rare Xyster|Rare Cahoot|Rare Déjà-Jin|Rare Roarick|Rare Osstax|Rare Knucklehead|Rare Tapricorn|Rare Spytrap|Rare Rooba|Rare TooToo|Rare Withur|Rare Cantorell|Rare Uuduk|Rare Bridg-it|Rare Periscorp|Rare Banjaw|Rare Fiddlement|Rare Clavi Gnat|Rare G'day|Rare Larvaluss|Rare Frondley|Rare Mushaboom|Rare Gloptic|Rare Blow't|Rare Plinkajou|Rare Pladdie|Rare Enchantling|Epic Tweedle|Epic Potbelly|Epic Noggin|Epic Toe Jammer|Epic Mammott|Epic Kayna|Epic Dandidoo|Epic Cybop|Epic Quibble|Epic Pango|Epic Shrubb|Epic Oaktopus|Epic Furcorn|Epic Fwog|Epic Drumpler|Epic Maw|Epic Glowl|Epic Flowah|Epic Stogg|Epic Phangler|Epic Boskus|Epic Reedling|Epic Spunge|Epic Thumpies|Epic Scups|Epic PomPom|Epic Congle|Epic Pummel|Epic Clamble|Epic Bowgart|Epic T-Rox|Epic Barrb|Epic Floogull|Epic Whaddle|Epic Woolabee|Epic Repatillo|Epic Rootitoot|Epic Sooza|Epic Thrumble|Epic Ziggurab|Epic Wynq|Epic Shellbeat|Epic Quarrister|Epic Deedge|Epic Riff|Epic Entbrat|Epic Tring|Epic Bisonorus|Epic Yelmut|Epic Flum Ox|Epic Krillby|Epic Sneyser|Epic Edamimi|Epic PongPing|Epic Incisaur|Epic Tiawa|Epic Candelavra|Epic Drummidary|Epic Bowhead|Epic Tuskski|Epic Gnarl|Epic Clackula|Epic Flouress|Epic Floot Fly|Epic Gob|Epic Wimmzies|Epic Peckidna|Epic Knucklehead|Epic Rooba|Epic TooToo|Epic Larvaluss|Epic Withur = True}}
+|Single = {{#switch:{{{2|}}}|Tweedle|Potbelly|Noggin|Toe Jammer|Mammott|Kayna|Rare Tweedle|Rare Potbelly|Rare Noggin|Rare Toe Jammer|Rare Mammott|Rare Kayna|Epic Tweedle|Epic Potbelly|Epic Noggin|Epic Toe Jammer|Epic Mammott|Epic Kayna|Theremind|Clackula|Fluoress|Floot Fly|Rare Theremind|Rare Clackula|Rare Fluoress|Rare Floot Fly|Epic Clackula|Epic Flouress|Epic Floot Fly = True|Ghazt|Grumpyre|Reebro|Jeeode|Humbug|Rare Ghazt|Rare Grumpyre|Rare Reebro|Rare Jeeode|Rare Humbug|Epic Ghazt|Epic Grumpyre|Epic Reebro|Epic Jeeode|Epic Humbug = {{#if:{{{exclude_ethereal|}}}||True}}|Hairionette|Owlesque|Arcorina|Shhimmer = {{#if:{{{exclude_paironormal|}}}||True}}|Lowb|Fandhul|Bogle|Droah = {{#if: {{{exclude_primordial|}}}||True}}}}
+|Natural Single = {{#switch: {{{2|}}}|Tweedle|Potbelly|Noggin|Toe Jammer|Mammott|Rare Tweedle|Rare Potbelly|Rare Noggin|Rare Toe Jammer|Rare Mammott|Epic Tweedle|Epic Potbelly|Epic Noggin|Epic Toe Jammer|Epic Mammott = True}}
+|Triple = {{#switch:{{{2|}}}|Reedling|Spunge|Thumpies|Scups|PomPom|Congle|Pummel|Clamble|Bowgart|T-Rox|Barrb|Floogull|Whaddle|Woolabee|Repatillo|Rootitoot|Sooza|Thrumble|Ziggurab|Wynq|Tapricorn|Spytrap|Rooba|TooToo|Withur|Cantorell|Uuduk|Bridg-it|Periscorp|Banjaw|Fiddlement|Clavi Gnat|G'day|Larvaluss|Frondley|Mushaboom|Rare Reedling|Rare Spunge|Rare Thumpies|Rare Scups|Rare PomPom|Rare Congle|Rare Pummel|Rare Clamble|Rare Bowgart|Rare T-Rox|Rare Barrb|Rare Floogull|Rare Whaddle|Rare Woolabee|Rare Repatillo|Rare Rootitoot|Rare Sooza|Rare Thrumble|Rare Ziggurab|Rare Wynq|Rare Tapricorn|Rare Spytrap|Rare Rooba|Rare TooToo|Rare Withur|Rare Cantorell|Rare Uuduk|Rare Bridg-it|Rare Periscorp|Rare Banjaw|Rare Fiddlement|Rare Clavi Gnat|Rare G'day|Rare Larvaluss|Rare Frondley|Rare Mushaboom|Epic Reedling|Epic Spunge|Epic Thumpies|Epic Scups|Epic PomPom|Epic Congle|Epic Pummel|Epic Clamble|Epic Bowgart|Epic T-Rox|Epic Barrb|Epic Floogull|Epic Whaddle|Epic Woolabee|Epic Repatillo|Epic Rootitoot|Epic Sooza|Epic Thrumble|Epic Ziggurab|Epic Wynq|Epic Rooba|Epic TooToo|Epic Larvaluss|Epic Withur = True|Yooreek|Meebkin|Blarret|Gaddzooks|Auglur|Flasque|Nitebear|Piplash|X'rt|Teeter-Tauter|Rare Yooreek|Rare Meebkin|Rare Blarret|Rare Gaddzooks|Rare Auglur|Rare Flasque|Rare Nitebear|Rare Piplash|Rare X'rt|Rare Teeter-Tauter = {{#if: {{{exclude_ethereal|}}}||True}}|Jerm|Galymph|Unklaw|Illoost = {{#if: {{{exclude_paironormal|}}}||True}}}}
+|Natural Triple = {{#switch:{{{2|}}}|T-Rox|Bowgart|Clamble|Pummel|Congle|Spunge|Thumpies|Scups|PomPom|Reedling|Rare T-Rox|Rare Bowgart|Rare Clamble|Rare Pummel|Rare Congle|Rare Spunge|Rare Thumpies|Rare Scups|Rare PomPom|Rare Reedling|Epic T-Rox|Epic Bowgart|Epic Clamble|Epic Pummel|Epic Congle|Epic Spunge|Epic Thumpies|Epic Scups|Epic PomPom|Epic Reedling = True}}
+|Quad = {{#switch:{{{2|}}}|Shellbeat|Quarrister|Tring|Deedge|Bisonorus|Yelmut|Riff|Flum Ox|Krillby|Sneyser|Entbrat|Edamimi|PongPing|Incisaur|Tiawa|Rare Shellbeat|Rare Quarrister|Rare Tring|Rare Deedge|Rare Bisonorus|Rare Yelmut|Rare Riff|Rare Flum Ox|Rare Krillby|Rare Sneyser|Rare Entbrat|Rare Edamimi|Rare PongPing|Rare Incisaur|Rare Tiawa|Epic Shellbeat|Epic Quarrister|Epic Tring|Epic Deedge|Epic Bisonorus|Epic Yelmut|Epic Riff|Epic Krillby|Epic Sneyser|Epic Entbrat|Epic Edamimi|Epic PongPing|Epic Incisaur|Epic Tiawa|Whaill|Vhenshun|Pentumbra|Rhysmuth|Oogiddy|Rare Whaill|Rare Vhenshun|Rare Pentumbra|Gloptic|Blow't|Plinkajou|Pladdie|Enchantling|STRingmaster|Rare Gloptic|Rare Blow't|Rare Plinkajou|Rare Pladdie|Rare Enchantling = True}}
+|Natural Quad = {{#switch:{{{2|}}}|Shellbeat|Quarrister|Deedge|Riff|Entbrat|Rare Shellbeat|Rare Quarrister|Rare Deedge|Rare Riff|Rare Entbrat|Epic Shellbeat|Epic Quarrister|Epic Deedge|Epic Riff|Epic Entbrat = True}}
+|Hybrid Quad = {{#switch:{{{2|}}}|Tring|Bisonorus|Yelmut|Flum Ox|Krillby|Sneyser|Edamimi|PongPing|Incisaur|Tiawa|Rare Tring|Rare Bisonorus|Rare Yelmut|Rare Flum Ox|Rare Krillby|Rare Sneyser|Rare Edamimi|Rare PongPing|Rare Incisaur|Rare Tiawa|Epic Tring|Epic Bisonorus|Epic Yelmut|Epic Flum Ox|Epic Krillby|Epic Sneyser|Epic Edamimi|Epic PongPing|Epic Incisaur|Epic Tiawa|Gloptic|Blow't|Plinkajou|Pladdie|Rare Gloptic|Rare Blow't|Rare Plinkajou|Rare Pladdie = True}}
+|Magical Quad = {{#switch:{{{2|}}}|Gloptic|Blow't|Plinkajou|Pladdie|Enchantling|Rare Gloptic|Rare Blow't|Rare Plinkajou|Rare Pladdie|Rare Enchantling = True}}
+|Ethereal = {{#switch:{{{2|}}}|Ghazt|Grumpyre|Reebro|Jeeode|Humbug|Whisp|Nebulob|Sox|Jellbilly|Arackulele|Boodoo|Kazilleon|Bellowfish|Dragong|Fung Pray|Yooreek|Meebkin|Blarret|Gaddzooks|Auglur|Flasque|Nitebear|Piplash|X'rt|Teeter-Tauter|Whaill|Vhenshun|Pentumbra|Rhysmuth|Oogiddy|BeMeebEth|Rare Ghazt|Rare Grumpyre|Rare Reebro|Rare Jeeode|Rare Humbug|Rare Whisp|Rare Nebulob|Rare Sox|Rare Jellbilly|Rare Arackulele|Rare Boodoo|Rare Kazilleon|Rare Bellowfish|Rare Dragong|Rare Fung Pray|Rare Yooreek|Rare Meebkin|Rare Blarret|Rare Gaddzooks|Rare Auglur|Rare Flasque|Rare Nitebear|Rare Piplash|Rare X'rt|Rare Teeter-Tauter|Rare Whaill|Rare Vhenshun|Rare Pentumbra|Epic Ghazt|Epic Grumpyre|Epic Reebro|Epic Jeeode|Epic Humbug|Epic Whisp|Epic Nebulob|Epic Sox|Epic Arackulele|Epic Jellbilly|Epic Boodoo|Epic Kazilleon|Epic Bellowfish|Epic Dragong|Epic Fung Pray = True}}
+|Legendary = {{#switch:{{{2|}}}|Shugabush|Shugabass|Shugarock|Shugajo|Shugabeats|Shugabuzz|Shugitar|Shugavox|bbli$zard|bb$inistr|bb$enior|bb$kinbash|bb$inistr|bbdek$tr|bbjunior$|bb$ynth|bb$ervo|Bbli$zard|Bb$enior|Bb$kinbash|Bb$inistr|Bbdek$tr|Bbjunior$|Bb$ynth|Bb$ervo|Tawkerr|Parlsona|Maggpi|Stoowarb|Charrkoll|AnomaLee|Thrashendo|Alcordion|T-Pirainha = True}}
+|Epic = {{#ifeq:{{#sub:{{{2|}}}|0|5}}|Epic|True|}}
+|Limited = {{#switch:{{#sub:{{{2|}}}|0|5}}|Epic|Rare|Adult|Elder=True|#default = {{#switch:{{{2|}}}|Punkleton|Yool|Schmoochle|Blabbit|Hoola|Gobbleygourd|Clavavera|Viveine|Carillong|Whiz-bang|Monculus|Ffidyll|Boo'qwurm|Spurrit|Bisonorus|Yelmut|Flum Ox|Krillby|Edamimi|PongPing|Incisaur|Tiawa|Mimic|Candelavra|Drummidary|Bowhead|Tuskski|Gnarls = True}}}}
+|#default =
+}}</onlyinclude></includeonly>
+<noinclude>
+{{Documentation}}[[Category:Data Recall Templates]]
+</noinclude>

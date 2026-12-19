@@ -1,0 +1,137 @@
+{{Infobox Monster
+|title              = Epic Spunge
+|image              = Epic Spunge.png
+|element1           = Air
+|element2           = Plant
+|element3           = Water
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|Epic Spunge}}
+|msm portrait       = Epic Spunge
+|release date       = 2019-05-29
+|release version    = 2.2.9
+|island(s)          = {{IslandsList|Cold Island|Water Island|Gold Island|Mirror Cold Island|Mirror Water Island}}{{IslandsList|upcoming=true|bbli$zard Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Sol|PU System|Dragoon Statue|Cold Globe}}
+|buying price gem   = 500
+|selling price coin = 375,000
+|costumes           = {{CostumesList|O Spungy Tree}}
+|placement xp       = 11,000
+|monster names      = {{List|infobox=True|Ananas|Colada|Comosus|Coralyne|Holothur|Phyte|Pineapi|Reeph|Splortle|Thelenota}}
+|first discovered   = Chris (#3)
+|regular version    = {{Imagelink|Spunge}}
+|rare version       = {{Imagelink|Rare Spunge}}
+}}
+{{Quote|Sweeter (and more stylish) than your run-of-the-mill sea cucumber is the sea spineapple, an aquatic plant emulated by the Epic Spunge. This clever Monster's camouflage extends beyond its dual spineapple stems to its gelatinous body itself, which can morph into a translucent state. The effectiveness of the survival tactic is debatable at best, as Epic Spunge's stout skeleton remains visible within.|Monster Bio}}
+
+==Description==
+'''Epic Spunge''' is a Triple-Element [[Epic Monsters|Epic Monster]]. It was added on May 29th, 2019, during [[version 2.2.9]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 1 day and 1 hour long. Although an Epic Monster, Epic Spunge still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Spunge''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Spunge is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Spunge.
+{{BreedingCombo|header=True|island=Cold Island|Thumpies|Quibble|Top}}
+{{BreedingCombo/Entry|island=Water Island|Scups|Oaktopus|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|Epic Spunge|Sol|10||PU System|26||Dragoon Statue|16||Cold Globe|16|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic Spunge|O Spungy Tree|Festival of Yay}}||35 {{Diamonds}}||65,625 {{Coins}}||December 14th, 2022<br>{{Version|3.8.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|  9| 11| 13| 15| 18| 5,760
+| 15| 18| 22| 26| 30| 9,216
+| 21| 26| 31| 36| 42|13,824
+| 29| 36| 43| 50| 58|18,432
+| 36| 45| 54| 63| 72|23,040
+| 44| 55| 66| 77| 88|27,648
+| 51| 63| 76| 89|102|32,256
+| 57| 71| 85| 99|114|36,864
+| 65| 81| 97|113|130|41,472
+| 72| 90|108|126|144|46,080
+| 80|100|120|140|160|50,688
+| 87|108|130|152|174|55,296
+| 93|116|139|162|186|59,904
+|101|126|151|176|202|64,512
+|108|135|162|189|216|69,120
+|113|141|169|197|226|72,576
+|117|146|175|204|234|75,478
+|120|150|180|210|240|77,742
+|123|153|184|215|246|79,298
+|125|156|187|218|250|80,090
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Thwok|1|Epic Astropod|1|Epic Maulch|1|Epic Fleechwurm|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicSpungeIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicSpunge.gif|[[Mute]]d Epic Spunge
+Epic Spunge Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Spunge Release Promo.png|Release Promo
+</gallery>
+===Parodies===
+<gallery>
+SpongeBob SquarePants TV Show Parody (May 2019).jpg|A ''[[wikipedia:SpongeBob SquarePants|SpongeBob SquarePants]]'' parody: Epic Spunge SquarePants
+</gallery>
+===Other===
+<gallery>
+Epic Spunge Teaser.gif|Teaser
+Monster Mythos S1E3 - DJ Epic Spunge.jpg|Epic Spunge as a DJ in [[Monster Mythos]]
+Epic Spunge Camouflaged.png|Epic Spunge camouflaged
+</gallery>
+
+==Notes==
+*Epic Spunge was teased on the 28th of May, 2019, featuring [[Rare Spunge]] (being available for purchase at the time from the [[StarShop]]) sneezing and being handed a tissue by a large purple, pink polka-dotted tentacle.
+*Epic Spunge is the first and one of only three Epic Monsters to have its skeleton visible through its translucent body, the others being [[Epic Ghazt]] and [[Epic Tuskski]].
+*When paired with its Common and Rare variants, they all complete a "-clops" trio, being a cyclops, [[Spunge|biclops]], and [[Rare Spunge|triclops]]. It is currently unknown if this was intentional.
+**[[Jellbilly]] and its variants also do this.
+*Epic Spunge's spineapples are a reference to the show [[wikipedia:SpongeBob_Squarepants|SpongeBob SquarePants]].
+
+{{Navbox Monsters|Natural|Triple|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Air Element]]
+[[Category:Plant Element]]
+[[Category:Water Element]]
+[[Category:Cold Island]]
+[[Category:Water Island]]
+[[Category:Gold Island]]
+[[Category:Natural Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:3 Beds]]
+[[ru:Гупка#Эпическая]]

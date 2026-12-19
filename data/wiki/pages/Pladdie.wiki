@@ -1,0 +1,202 @@
+{{Infobox Monster
+|title               = Pladdie
+|image               = <gallery>
+Pladdie.png|Idle
+Pladdie (Playing).png|Playing
+</gallery>
+|element1            = Earth
+|element2            = Cold
+|element3            = Fire
+|element4            = Faerie
+|class               = Magical
+|egg                 = {{Egg|Pladdie}}
+|msm portrait        = Pladdie
+|release date        = 2019-12-11
+|release version     = 2.3.5
+|island(s)           = {{IslandsList|Faerie Island|Magical Nexus|Mirror Faerie Island}}
+|available           = Level 9 
+|beds required       = 4
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Wimmzies|Wild Bagpipe|Wubbox Stockpile|Pipes of Cicado}}
+|liked by            = {{LikesList|Kayna|Ffidyll|Rare Pladdie}}
+|orb incubation time = {{TransposeTime}}
+|transpose price coin= 8,000,000
+|buying price gem    = 600
+|selling price coin  = 337,500
+|selling price shard = '''Nexus:'''<br>8,000
+|costumes            = {{CostumesList|Bullate Bloomer}}
+|placement xp        = 180,000
+|monster names       = {{List|infobox=True|Ghillie|Gness|Haggus|Highlandrew|Kilter|Oboeron|Pleet|Skirl|Swagpipe|Tartanjelo}}
+|first discovered    = Lorenz 4734
+|rare version        = {{imagelink|Rare Pladdie}}
+}}
+{{Quote|Gather 'round, wee laddies and lassies, and hear the distinct bellow of Pladdie: lord of the [[Faerie Element|Faeries]]! A spinner of yarns and teller of tales, this tartan talent provides its own dramatic mood music to every storytelling experience. Whether they be legends of [[Air Island#Titan Skin|mysterious winged Monsters flapping in the night]], or [[Water Island#Titan Skin|a titanic sea creature patrolling the deep]], Pladdie is a pro at captivating its audience through song and speech.|Monster Bio}} 
+
+==Description==
+'''Pladdie''' is a Quad-Element [[Magical Monsters|Magical Monster]] that is found on [[Faerie Island]] and [[Magical Nexus]]. It was added on December 11th, 2019, during [[version 2.3.5]]. It is best obtained by breeding [[Clavi Gnat]] and [[Noggin]]. By default, its breeding time is 1 day and 8 hours long. Pladdie has a high Coin production on Faerie Island, comparable to [[PongPing]] and [[Krillby]]. The [[Goals|Goal]] for placing your first Pladdie rewards the player with 100,000 Coins ({{Coins}}) and 2 Diamonds ({{Diamonds}}).
+
+On [[Magical Nexus]], Pladdie is obtained by Transposing by spending 8,000,000 {{Coins}} once fed to level 18. Its Transposing time is 2 days, 2 hours long. Unlike Faerie Island, Pladdie does not produce currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Pladdie Memory Sample.mp3]]
+
+Instrument: Bagpipes
+
+Pladdie makes the sound of bagpipes.
+
+{{VSTHeader}}
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library 1/2<br>
+Path: World (Factory 1)/Acoustic (Factory 2) > 4 - Bagpipes (Factory 1)/2 - Reed Instruments (Factory 2)<br>
+Preset: Highland Pipes (Factory 1)/Pipes (Highland) (Factory 2)
+
+==Breeding==
+'''Pladdie''' can be bred using Monsters that combine to provide the following elements, [[Earth]] ({{Earth}}), [[Cold]] ({{Cold}}), [[Fire]] ({{Fire}}), and [[Faerie]] ({{Faerie}}) without repeating any.
+
+The following pairs of Double-Element Monsters can be used to breed a Pladdie:
+{{BreedingCombo|Drumpler|Wimmzies|Top}}
+{{BreedingCombo/Entry|Stogg|Squot}}
+{{BreedingCombo/Entry|Boskus|HippityHop|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success for getting a Pladdie instead of one of the parents as the outcome:
+{{BreedingCombo|Clavi Gnat|Noggin|Top}}
+{{BreedingCombo/Entry|Bridg-it|Mammott}}
+{{BreedingCombo/Entry|Cantorell|Kayna}}
+{{BreedingCombo/Entry|Ziggurab|Floot Fly|End}}
+:''Of these, [[Clavi Gnat]]+[[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly.''
+{{BreedingCombo|Pladdie|Drumpler}}
+Breeding a Pladdie with a Drumpler has an increased chance of getting a Pladdie, due to this also being the breeding combination for [[Epic Kayna]]. In order to make it harder to get Epic Kayna, the breeding combination has a higher chance to give Pladdies as breeding failures. This still happens whether Epic Kayna is available or not.
+{{BreedingCombo|Pladdie|Rare Pladdie}}
+(Best choice, 100% chance of a Pladdie if [[Rare Pladdie]] is unavailable)
+
+There is also a small chance of producing a Pladdie from a failed breeding attempt, using Pladdie and any other Magical Monster.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Singles -->
+{{UsedInBreeding/Entry|Floot Fly|Ffidyll}}
+{{UsedInBreeding/Entry|Floot Fly|Rare Ffidyll}}
+{{UsedInBreeding/Entry|Ziggurab|Owlesque}}
+{{UsedInBreeding/Entry|Cantorell|Owlesque}}
+{{UsedInBreeding/Entry|Bridg-it|Owlesque}}
+{{UsedInBreeding/Entry|Clavi Gnat|Owlesque}}
+{{UsedInBreeding/Entry|Stogg|Epic Mammott}}
+{{UsedInBreeding/Entry|Boskus|Epic Noggin}}
+{{UsedInBreeding/Entry|Drumpler|Epic Kayna}}
+{{UsedInBreeding/Entry|Squot|Epic Floot Fly}}
+{{UsedInBreeding/Entry|HippityHop|Epic Ffidyll}}
+{{UsedInBreeding/Entry|Kayna|Epic Krillby}}
+{{UsedInBreeding/Entry|Floot Fly|Epic PongPing}}
+{{UsedInBreeding/Entry|Wimmzies|Epic Tuskski}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Pladdie|Wimmzies|9||Wild Bagpipe|7||Wubbox Stockpile|20||Pipes of Cicado|10|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Pladdie|Kayna||Ffidyll||Rare Pladdie}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Pladdie|Bullate Bloomer|Cloverspell}}||30 {{Diamonds}}||56,250 {{Coins}}<br>6 {{Shards}}||March 12th, 2025<br>{{Version|4.7.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins 
+|14|17|21|24|28|24,156
+|22|27|33|38|44|37,959
+|34|42|51|59|68|58,664
+|45|56|67|78|90|77,644
+|56|70|84|98|112|96,624
+|67|83|100|117|134|115,604
+|78|97|117|136|156|134,584
+|90|112|135|157|180|155,289
+|101|126|151|176|202|174,269
+|112|140|168|196|224|193,249
+|123|153|184|215|246|212,229
+|134|167|201|234|268|231,209
+|146|182|219|255|292|251,914
+|157|196|235|274|314|270,894
+|168|210|252|294|336|290,127
+|176|220|264|308|352|304,633
+|183|228|274|320|366|316,696
+|188|235|282|329|376|325,754
+|192|240|288|336|384|332,399
+|194|242|291|339|388|336,055
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Scaratar|1|Adult Loodvigg|1}}
+{{ZappingEggs|Vessels|end=True|Tiawa|1|Incisaur|1|Candelavra|1|Drummidary|1|Tuskski|1}}
+
+==Gallery==
+===In-Game===
+<gallery>
+PladdieIdle.gif|[[Idle Animations|Idle animation]]
+MutedPladdie.gif|[[Mute]]d Pladdie
+Pladdie Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 25 (Sticker Symphony).png|Sticker 25 (Sticker Symphony)
+Sticker 85 (Sticker Symphony).png|Sticker 85 (Sticker Symphony)
+Sticker 148 (Stick(l)er for Detail).png|Sticker 148 (Stick(l)er for Detail)
+Pladdie without its mouth.png|The frame where Pladdie's mouth disappears
+Pladdie (Bullate Bloomer) (Playing).png|Pladdie playing (Bullate Bloomer)
+</gallery>
+
+===Merchandise===
+<gallery>
+Red Plaid Pladdie Phone Case.jpg|Phone case
+</gallery>
+
+===Other===
+<gallery>
+Stairway To Heaven - Pladdie Vs. Banjaw.jpg|Pladdie and [[Banjaw]] encountering each other in the Magical Nexus [[Trailers|trailer]]
+</gallery>
+
+== Notes ==
+*Pladdie's name is likely a portmanteau of the words Plaid (Plaidie), and laddie. Both words have close connections to Scotland, which is where the bagpipes are from. The former refers to a garment worn over the shoulder and one who ''wears'' said garment being known as a plaidie.
+*Pladdie has somewhat of a Scottish theme.
+**It is based on a bagpipe.
+**Pladdie's description is written in a way that resembles a stereotypical Scottish accent.
+**One of the possible names for Pladdie is Highlandrew, in reference to The Highlands, an area in the north of Scotland.
+**Another possible name is "Haggus", which is a misspelling of haggis, a type of Scottish pudding made from sheep liver.
+*Pladdie was the first Quad-Element Monster in the original game to take up a 2 x 2 grid, instead of the standard 3 x 3.
+**Counting [[My Singing Monsters: Dawn of Fire|Dawn of Fire]], there were four Quads that were 2 x 2 before Pladdie: [[Edamimi/DoF|Edamimi]], [[Krillby/DoF|Krillby]], [[Yelmut/DoF|Yelmut]], and [[Incisaur/DoF|Incisaur]]. This does not include Dawn of Fire Monsters that take up a 2 x 2 grid as young Monsters.
+*Pladdie is the only Quad-Element Magical to be based off the instrument it plays.
+*Its bio may be referencing real life mythical creatures, like [[wikipedia:Mothman|Mothman]] and the [[wikipedia:Kraken|Kraken]].
+*Faerie Island was going to have the Air Element before the Faerie Element, therefore Pladdie would have been Krillby instead.
+**This also explains why Pladdie sounds similar to Krillby on [[Cloud Island]].
+**However, as of the Fire Expansion, Krillby is now on Faerie Island ''with'' Pladdie.
+*At the very beginning of Pladdie's playing animation, its mouth disappears for a single frame.
+*Pladdie's bodily structure looks similar to the Bone Element Monster, [[Banjaw]]. However, them being related was confirmed false in the "Magical Nexus Behind the Trailers video." 
+**As seen in the trailer for [[Magical Nexus]], it and Banjaw seem to have some sort of rivalry. This was a reference to the popular fan theory that they were related.
+*Pladdie is the only Monster on [[Magical Nexus]] to ''not'' play with [[Peckidna]].
+
+{{Navbox Monsters|Magical|Quad}}
+[[Category:Faerie Element]]
+[[Category:Faerie Island]]
+[[Category:Magical Nexus]]
+[[Category:Common Monsters]]
+[[Category:Fire Element]]
+[[Category:Earth Element]]
+[[Category:Cold Element]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:4 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Пледень]]

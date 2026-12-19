@@ -1,0 +1,621 @@
+{{Infobox Monster
+|title                 = Rare Wubbox
+|image                 = <gallery>
+Rare Wubbox.png|Active
+Rare Wubbox (Inactive).png|Inactive
+</gallery>
+|element1              = Electricity
+|class                 = Rare
+|subclass              = Supernatural
+|alt. class            = <br>{{Class|Rare Superethereal}} ({{Ethereal Island}})
+|egg                   = {{Egg|Rare Wubbox}}
+|msm portrait          = Rare Wubbox
+|release date          = 2015-12-10
+|release version       = 1.3.7
+|island(s)             = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Gold Island|Ethereal Island|Fire Haven|Fire Oasis|Wublin Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island}}
+|available             = Level 20
+|beds required         = 1
+|size                  = 4 x 4
+|breeding time         = '''Natural/Fire Islands:'''<br>{{BreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Wubbox|ethereal}}
+|enhanced time         = '''Natural/Fire Islands:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Wubbox|ethereal+enhanced}}
+|boosted time          = '''Natural/Fire Islands:'''<br>{{BreedingTime|Rare Wubbox|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Wubbox|ethereal+boosted}}
+|enhanced+boosted time = '''Natural/Fire Islands:'''<br>{{BreedingTime|Rare Wubbox|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Wubbox|ethereal+enhanced+boosted}}
+|likes                 = {{LikesList|Thumpies Totem, Too|Mount Knottshurr|Freed Thing|Boss Monument}}
+|liked by              = {{LikesList|Epic Noggin|Epic Mammott|Epic Pango|Epic Cybop}}
+|buying price starpower= 1
+|fill price gem         = '''Natural:''' 570 {{Diamonds}}<br>'''Fire:''' 750 {{Diamonds}}<br>'''Gold:''' 11,250 {{Diamonds}}<br>'''Ethereal:''' 18,000 {{Diamonds}}<br>'''Wublin:''' 20,000
+|fill price wildcard    = '''Natural:''' 32 {{Wildcards}}<br>'''Fire:''' 52 {{Wildcards}}<br>'''Gold:''' 75 {{Wildcards}}<br>'''Ethereal:''' 150 {{Wildcards}}<br>'''Wublin:''' 400
+|selling price coin    = '''Inactive price'''<br>0 {{Coins}}<br>'''Active price'''<br>varies by Island: 724,250 {{Coins}} - 750,000
+|first discovered      = '''Cold Island:''' twistedbunny
+|placement xp          = 1
+|monster names         = See [[Wubbox]]
+|regular version       = {{Imagelink|Wubbox}}
+|epic version          = [[File:Epic_Wubbox_Slideshow.gif|75px|link=Epic Wubbox]]<br>[[Epic Wubbox]]
+}}
+
+<tabber>
+|-|Inactive Bios =
+{{Quote|Unlike the Common [[Wubbox]], the Rare can be bought for a song - as long as you're singing the right tune. In this inactive state, it's hard to tell what physically differentiates the two Monsters, but the most striking contrast is the Rare Wubbox's modest bed count - it's only one! We're hoping to learn more once this cryptic creature is powered up with Monsters and awakens to share its song.
+
+Get going with the boxing! Your Common [[Natural Monsters]] just won't do - this picky customer only accepts [[Rare Monster|Rares]].|Inactive Bio on the [[Natural Islands]]}}
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show All Bios" data-collapsetext="Hide Other Bios">
+<br>
+{{Quote|Well, well, well… looks like it's time to officialize the previously speculative Monster class of '[[Superethereal Monsters|Superethereal]]' - now it has two members! Just like its [[Supernatural Monsters|Supernatural]] cousins, this [[Electricity|Electric Elemental]] isn't just a [[Monster World]] traveler, but a dimension traveler as well, having made stops in the human world before finally settling in the pocket dimension. Despite the Rare Wubbox's distinct appearance, all [[Wubbox]] exteriors have the same versatile chemical composition that allows for Monsters of various Elements to be 'boxed' inside. It's believed that this unique material shared many properties with [[Bubblerite]], a mineral native to the [[Monster World]] with creative potential housed inside every molecule.
+
+Get going with the boxing! Your Common [[Ethereal Monsters]] just won't do - this picky customer only accepts Rarethereals.|Inactive Bio on [[Ethereal Island]]|Inactive Bio on [[Ethereal Island]]}}
+<br>
+{{Quote|Howsoever the Common form of the [[Wubbox]] came to be found on the Fire Islands, specimens of the [[Rare Monsters|Rare]] variety seem to have followed it there as well, raising questions as to how the Monster's life cycle actually operates in the first place. If, as it's been confirmed was the case for other Rare Wubbox, it journeyed to the human world to derive inspiration for its robotic lyrics, how does it revert to egg form upon re-entering the [[Monster World]]? Is it a byproduct of being able to shift its consciousness through materials powered by [[Electricity]]? Or perhaps a feature  built into its design by [[Galvana|its creator]]?
+
+In any event, get going with the boxing! Your Common [[Natural Monsters|Natural]] and [[Fire Monsters]] wont do - this picky customer only accepts [[Rare Monsters|Rares]].|Inactive Bio on [[Fire Islands]]}}
+<br>
+{{Quote|The completed line-up of Rare Wublins can only mean one thing: the proverbial red carpet has been rolled out for Rare Wubbox to be powered up on the Electrical Element's home turf! It won't be an easy task to awaken this Supernatural being, but think how touching the Rare reunion will be when all are reunited on Wublin Island. You can even thank Common Wubbox for a small mercy: only 10 unique Rare Wublins are required to power Rare Wubbox up, not the full family of 19!
+
+Get going with the boxing! And remember, your Common Wublins just won't do - this picky customer only accepts Rares.|Inactive bio on [[Wublin Island]]}}
+</div>
+|-|Active Bios =
+{{Quote|The story goes that this Monster yearned to learn more about the human world, and embarked on a journey through the multiverse. It's now obvious that the [[Wubbox]] hurtled not only through space, but also time, towards its destination. Upon its return, it extolled the virtues of revolutionary music tech like turntables, keytars and vocoders. Thanks to its talent for self-customization, the [[Wubbox]] integrated pieces of its discoveries into its very being, forever altering its shape, song, and completing its transformation into the sensational Rare Wubbox.|Active Bio on the [[Natural Islands]]}}
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show All Bios" data-collapsetext="Hide Other Bios">
+<br>
+{{Quote|It was a long time coming but Rare Wubbox has finally joined the chorus of [[Ethereal Island]], complete with its unique musical offerings synthesized from computer error messages it overheard during its travels in the human world! The increased presence of the [[Wubbox]] and its variant subspecies strengthens the theory postulated by some that the pocket dimension served as a sort of experimental sandbox for [[Colossals|ancient beings]] endowed with the [[Spirit of Creation|spirit of creation]], before formalizing their handiwork in the main dimension. Obviously, we are not finished learning about the mysterious early days of the [[Monster World]]. Rare Wubbox seems to gravitate towards a particular meadow on [[Ethereal Island]], where the fabric of reality has frayed and allowed pieces of different dimensions of the multiverse to cross over.|Active Bio on [[Ethereal Island]]}}
+<br>
+{{Quote|The parallels of [[Natural Monsters|Natural]] and [[Fire Monsters]] reuniting on the [[Fire Islands]], compared with its own return to the Monster World to reacquaint itself with its [[Wubbox|Common cousin]], are not lost on the Rare Wubbox. Despite styling itself as more of an adventurer than an inventor, the well-traveled [[Electricity|Electric Elemental]] still relishes any opportunity to hobnob (Wubnob?) with the [[Wubbox]], with whom it gets along famously. Regaling its cousin with tales of its experiences in the human world, it even took the time recently to confide secrets related to their very own nature, revealed during the Electric journey between dimensions. It seems that the path towards self-actualization, as the Rare Wubbox puts it, is aided by entering a state of hibernation or dormancy, something that all [[Wublins|Electric Elementals]] have the potential to achieve. And with the ability to tap into a network of inter-connected minds and spirits, who knows for which [[Wubbox]] in the [[Monster World]] this information may have proved pertinent?|Active Bio on the [[Fire Islands]]}}
+<br>
+{{Quote|Always on the lookout for a new chance to Wubnob with its [[Wubbox|Common cousin]], Rare Wubbox tapped into the World Wide Wub network to seek it out. Even the static of the storm surrounding [[Wublin Island]] was not enough to block the Monster's Electrical signal, though it did make for a shocking journey for this seasoned [[Monster World]] traveler! Now happily powered up after mooching a little energy from its [[Wublins#Rare_Wublins|Rare Wublin]] relatives, Rare Wubbox is ready to party. But much like your fun uncle who shows up uninvited, don't expect Rare Wubbox to bring a dish to the Electric family potluck.|Active bio on [[Wublin Island]]}}
+</div>
+</tabber>
+
+==Description==
+'''Rare Wubbox''' is a [[Supernatural Monsters|Supernatural Monster]] available on all [[Natural Islands]], [[Fire Islands]], [[Gold Island]], [[Ethereal Island]] and [[Wublin Island]]. It was added on December 10th, 2015, during [[version 1.3.7]], although it has been added to each Island on [[Rare Wubbox#Version History|separate dates]]. Rare Wubbox is obtained in a way unlike other Monsters. It is purchased in the [[StarShop]] for 1 Starpower ({{Starpower}}), and then needs to incubate for 14 hours, or 3 hours, 53 minutes, and 20 seconds on Ethereal Island. Note that this Monster only becomes available once the player has reached level 20. When hatched, it is placed as its Box form, which is activated by boxing all required Monsters. Unlike the [[Wubbox]], Rare Wubbox requires [[Rare Monsters]].
+
+Rare Wubbox has the best Coin and Shard production out of any Monster (except for [[Epic Monculus]] on [[Ethereal Island]]), with its only downside being the large physical space it takes up.
+
+==Song==
+Audio sample: [[File:Rare Wubbox Memory Sample.mp3]]
+
+Unlike other Rares, who have songs identical to their Common variants, Rare Wubbox's sound is a medley of synthesized garbling and vocalized words, with a voice similar to that of someone speaking through a talkbox on a keyboard or [[Wikipedia:Vocoder|vocoder]]. Its voice is so distorted that it is difficult to make out what it's saying.
+
+It uses technical words such as "error," "loading," "volume," and "overflow," like when a computer receives an error, or when the loading bar is low, medium, or high. The [[Monster-Handlers]] initially kept the lyrics of Rare Wubbox up to interpretation, but they were confirmed in the [https://www.youtube.com/watch?v=mwL3KTB8vHU Anniversary Celebration 2021 trailer]. Before this, some members of the community had interpreted the lyrics as malicious in nature or being lyrics sung in fear by the boxed Rare Monsters.
+{|class="fandom-table"
+|+
+!Island
+!Lyrics
+!Voice actor
+|-
+|Plant
+|Wubbabunga! Wubba- Wubba-Wubba- Wub- Wub- Wubba-Wubba-Path not found, pa-pa-pa-pa-path not found!
+|Dave Kerr & Matthew Stewart
+|-
+|Cold
+|Buffer overflow! ow-ow-ow-ow-ow-ow. Buff- Buffer over-over-Buffer overflow! ow-ow-ow-ow-ow-ow- er-er-Buff- Buff- er-er- Buff- er-er
+|Sarah Parsons or Maggie Park
+|-
+|Air
+|Wub- Wub- Wubadubadup dup- du-dup du-dup du-dup du-dup, failing! Error! E-E-E- Error! B-B-Buffer overflow!
+|Dave Kerr & Sarah Parsons
+|-
+|Water
+|... Wubtastic! ... Wub ta-ta-ta-ta-tastic! ... Wubtastic. ... Error.
+|Matthew Stewart
+|-
+|Earth
+|Wub up the volume, wub up the volume, wub- wub- wub-wub-wub-wub-wub up the volume! Bad request. Ba-Ba-Ba-Ba-Ba-Ba-Ba-Ba-Ba-Ba- Bad request. Error! E-E-Error! E-E-E-E-E- E-E-Error! Bad request. Ba-Ba-Ba-Ba-Ba-Ba-Ba-Ba- Bad request.
+|Dave Kerr
+|-
+|Gold
+|Error! Error! E- E- E-E-File not found! Wub-Wub-Wubbox failed to launch! L- L- Loading, loading!
+|Sarah Parsons & Dave Kerr
+|-
+|Haven
+|Error! E-E-E-Error! B-B-Buffer overflow! B-B-B-B- Error! E-E-E-Error! B-B-Buffer overflow.
+|Sarah Parsons
+|-
+|Oasis
+|E-E-E-Error! C-C-Can not compute! E-E-E Error! C-C-Can not compute! E-E-E-Error! C-C-Can not compute! E-E-E Error! C-C-Can not compute!<br>Er-Er-E-E-Error, error! C-C-Can not compute! E-E-E Error-or! C-C-Can not compute! E-E-E-Error! C-C-Can not compute-ute! E-E-E-Error! Can not compute!
+|Likely Tom Meikle & Dylan Cole
+|-
+|Ethereal
+|File.. Not.. Found… Fi-Fi-Fi-Fi-Fi-Fi-File no-no-no-not.. Found.. Fo-Fo-Fo-Fo-... Found.
+|Sarah Parsons
+|-
+|Wublin
+|S-System is corrupt-t-t, e-e-error, e-e-e-error, system f-failing<br>S-System is corrupt, e-e-e-....-s-system f-failing!<br>S-System is corrupt-co-ru-ru-error-e-e-e-e-e-error, system f-failing!<br>Rebooting! R-R-R Re—booting R-R-Rebooting! Re—All systems go!<br>Re—booting R-R-R Re—booting. All! Systems! Go! (Go, Go, Go...)
+|Unknown
+|}
+
+'''The Lyrics on Wublin Island have been discussed by the majority of the community. If you want to change it, please use the talk page first by adding a new topic before changing it.'''
+
+In the first soundtrack version of Earth Island, Rare Wubbox has a different sound, which says "Loading, L-Loading F-F-F-F-File not- Loading, F-File not F-F-F-File not F-F-Found Loading, L-L-Loading... F-F-F-F-File not F-F-Fou-F-Found, Loading, L-L-Loading... File not F-F-F-Found."
+
+Audio sample: [[File:Unused Rare Wubbox.mp3]]
+
+See also the Wikipedia articles on [[Wikipedia:Mondegreen|Mondegreen]], [[Wikipedia:apophenia|apophenia]], and [[Wikipedia:pareidolia|pareidolia]].
+
+{{VSTHeader}}
+VST: TAL Vocoder
+Effect (Wublin Island Fifth Track)
+VST: kHs Bitcrush
+
+==Activation==
+{{Main|Wubbox#Activation}}
+Rare Wubbox is activated the same way as the Common Wubbox is. The only difference is that it only accepts Rare Monsters. On the Natural Islands, it requires all 15 [[Rare Monsters|Natural Rares]] and all 30 Natural Rares on Gold Island. On Ethereal Island, all 15 [[Rarethereal]]s are required. On the Fire Islands, all 7 [[Rare Monsters|Natural Rares]] and all 8 [[Rare Monsters|Fire Rares]] are required. Also like Wubbox, Rare Wubbox will need to be activated again if removed from Gold Island. On Wublin Island, only 10 unique [[Rare Monsters|Rare Wublins]] need to be boxed into Rare Wubbox to power it up due to the increased difficulty of waking up Rare Wublins.
+
+===Using Diamonds / Wildcards===
+Just like [[Wubbox]], Rare Wubbox can use [[Diamonds]] or [[Wildcards]] instead of boxing Monsters. These can be used while having no Monsters boxed, or while already having some. Each Monster boxed reduces the price. Each Monster equals the same amount of Diamonds, despite some being harder to obtain. For example, the full price to box 15 Monsters on Plant Island is 570 Diamonds ({{Diamonds}}), and the price to box only 7 Monsters is 266 Diamonds ({{Diamonds}}). Due to Rare Wubbox's high Diamond cost, it's recommended to use this method sparingly.
+{|class="article-table"
+|-
+!scope="col"|'''Island'''
+!scope="col"|'''Total Cost'''
+!scope="col"|'''Cost per Monster'''
+|-
+|[[Natural Islands]]
+|570 {{Diamonds}}<br>or<br>32{{Wildcards}}
+|38 {{Diamonds}} each<br>or<br>1{{Wildcards}} per Element
+|-
+|[[Fire Islands]]
+|750 {{Diamonds}}<br>or<br>52{{Wildcards}}
+|50 {{Diamonds}} each<br>or<br>1{{Wildcards}} per Element (Natural)<br>2{{Wildcards}} per Element (Fire)
+|-
+|[[Ethereal Island]]
+|18,000 {{Diamonds}}<br>or<br>150{{Wildcards}}
+|1,200 {{Diamonds}} each<br>or<br>6{{Wildcards}} per Element
+|-
+|[[Gold Island]]
+|11,250 {{Diamonds}}<br>or<br>75{{Wildcards}}
+|375 {{Diamonds}} each<br>or<br>1{{Wildcards}} per Element
+|-
+|[[Wublin Island]]
+|20,000 {{Diamonds}}<br>or<br>400{{Wildcards}}
+|2,000 {{Diamonds}} each<br>or<br>40{{Wildcards}} each
+|}
+
+===Strategy===
+Rares can also be obtained with Starpower ({{Starpower}}) through the StarShop or be sped up after breeding. Sometimes during [[Seasonal Events]], multiple Monsters will be available in the StarShop, making powering up a Rare Wubbox significantly faster.
+
+====Natural/Fire Islands====
+{|class="article-table"
+!rowspan="2"|'''Filling Rare Wubbox'''
+!rowspan="2"|Diamonds
+!colspan="2 "rowspan="2"|Starpower
+!rowspan="2"|Notes
+!colspan="2"|Speedups (Enhanced)
+|-
+!{{Plant Island}}{{Air Island}}
+!{{Cold Island}}{{Water Island}}{{Earth Island}}
+|-
+|Inactive Rare Wubbox
+|0 {{Diamonds}}
+|colspan="2"|1 {{Starpower}}
+|No Diamonds
+1 Starpower only
+|45 {{Diamonds}}
+|45 {{Diamonds}}
+|-
+|Starpower only
+|0 {{Diamonds}}
+|28,000 {{Starpower}}
+|14,000 {{Starpower}}
+|No Diamonds
+|114 {{Diamonds}}
+|132 {{Diamonds}}
+|-
+|Mixed (Favor {{Starpower}})
+|38 {{Diamonds}}
+|23,000 {{Starpower}}
+|11,500 {{Starpower}}
+|Singles, Doubles, Triples with {{Starpower}},<br>Quad with Buy All {{Diamonds}}
+|91 {{Diamonds}}
+|109 {{Diamonds}}
+|-
+|Mixed (Balanced)
+|190 {{Diamonds}}
+|13,000 {{Starpower}}
+|6,500 {{Starpower}}
+|Singles, Doubles with {{Starpower}},<br>Triples and Quad with Buy All {{Diamonds}}
+|47 {{Diamonds}}
+|61 {{Diamonds}}
+|-
+|Mixed (Favor {{Diamonds}})
+|418 {{Diamonds}}
+|4,000 {{Starpower}}
+|2,000 {{Starpower}}
+|Singles with {{Starpower}},<br>Doubles, Triples and Quad Buy All {{Diamonds}}
+|20 {{Diamonds}}
+|20 {{Diamonds}}
+|-
+|Diamonds only
+|570 {{Diamonds}}
+|colspan="2"|1 {{Starpower}}
+|Buy All {{Diamonds}} 1 Starpower only
+|45 {{Diamonds}}
+|45 {{Diamonds}}
+|}
+
+====Gold Island====
+{|class="article-table"
+!Filling Rare Wubbox
+!Diamonds
+!colspan="2"|Starpower
+!Notes
+|-
+|Inactive Rare Wubbox
+|0{{Diamonds}}
+|colspan="2"|1 {{Starpower}}
+|No Diamonds
+1 Starpower only
+|-
+|Starpower only
+|0 {{Diamonds}}
+|70,000 {{Starpower}}
+|35,000 {{Starpower}}
+|No Diamonds
+|-
+|Mixed (Favor {{Starpower}})
+|1,875 {{Diamonds}}
+|45,000 {{Starpower}}
+|22,500 {{Starpower}}
+|Singles, Doubles, Triples with {{Starpower}},<br>Quad with Buy All {{Diamonds}}
+|-
+|Mixed (Balanced)
+|5,625 {{Diamonds}}
+|20,000 {{Starpower}}
+|10,000 {{Starpower}}
+|Singles, Doubles with {{Starpower}},<br>Triples and Quad with Buy All {{Diamonds}}
+|-
+|Mixed (Favor {{Diamonds}})
+|9,375 {{Diamonds}}
+|5,000 {{Starpower}}
+|2,500 {{Starpower}}
+|Singles with {{Starpower}},<br>Doubles, Triples and Quad Buy All {{Diamonds}}
+|-
+|Diamonds only
+|11,250 {{Diamonds}}
+|colspan="2"|1 {{Starpower}}
+|Buy All {{Diamonds}} 1 Starpower only
+|}
+''Speedups cost is calculated assuming an Enhanced [[Nursery]]. Upgrading the Nursery (25 {{Diamonds}}) is usually worth it if speeding up many Monster eggs in the Nursery.''
+
+====Wublin Island====
+Because only 10 unique Rare [[Wublins]] need to be boxed into Rare Wubbox on [[Wublin Island]] instead of all 19, it pays to choose which ones to box carefully. After all, some Rare Wublins are inherently easier or harder than others. There's no point in zapping a really hard Rare Wublin, such as [[Rare Dwumrohl]], where a much easier one, such as [[Rare Brump]], will do. The following set of 10 Rare Wublins is recommended due to requiring the fewest possible Eggs to be zapped and [[Keys]] to be spent, needing only 95 Rare Eggs and 45 Keys in total:
+{|class="fandom-table" style="text-align:center; white-space:nowrap"
+|+
+! style="text-align:center" |Rare Wublin
+! style="text-align:center" |Required Inventory
+! style="text-align:center" |Evolution Cost
+! style="text-align:center" |Eggs/Wildcards Needed
+|-
+|{{Imagelink|Rare Brump}}
+|{{ZappingLookup|Rare Brump|break_rate=5}}
+|2 {{Keys}}
+|4 Eggs<br>8 Wildcards
+|-
+|{{Imagelink|Rare Zynth}}
+|{{ZappingLookup|Rare Zynth|break_rate=5}}
+|3 {{Keys}}
+|6 Eggs<br>14 Wildcards
+|-
+|{{Imagelink|Rare Poewk}}
+|{{ZappingLookup|Rare Poewk|break_rate=5}}
+|5 {{Keys}}
+|9 Eggs<br>24 Wildcards
+|-
+|{{Imagelink|Rare Thwok}}
+|{{ZappingLookup|Rare Thwok|break_rate=5}}
+|7 {{Keys}}
+|15 Eggs<br>46 Wildcards
+|-
+|{{Imagelink|Rare Screemu}}
+|{{ZappingLookup|Rare Screemu|break_rate=5}}
+|5 {{Keys}}
+|10 Eggs<br>25 Wildcards
+|-
+|{{Imagelink|Rare Dermit}}
+|{{ZappingLookup|Rare Dermit|break_rate=5}}
+|3 {{Keys}}
+|10 Eggs<br>28 Wildcards
+|-
+|{{Imagelink|Rare Gheegur}}
+|{{ZappingLookup|Rare Gheegur|break_rate=5}}
+|7 {{Keys}}
+|13 Eggs<br>39 Wildcards
+|-
+|{{Imagelink|Rare Blipsqueak}}
+|{{ZappingLookup|Rare Blipsqueak|break_rate=5}}
+|5 {{Keys}}
+|12 Eggs<br>31 Wildcards
+|-
+|{{Imagelink|Rare Scargo}}
+|{{ZappingLookup|Rare Scargo|break_rate=5}}
+|3 {{Keys}}
+|6 Eggs<br>17 Wildcards
+|-
+|{{Imagelink|Rare Fleechwurm}}
+|{{ZappingLookup|Rare Fleechwurm|break_rate=5}}
+|5 {{Keys}}
+|10 Eggs<br>28 Wildcards
+|-
+|Total:
+|{{EggList|break_rate=5|Rare Entbrat|2|Rare Deedge|3|Rare Riff|4|Rare Shellbeat|5|Rare Quarrister|3|Rare Reedling|5|Rare Spunge|7|Rare Thumpies|2|Rare Scups|5|Rare PomPom|7|Rare Congle|1|Rare Pummel|3|Rare Clamble|2|Rare Bowgart|2|Rare T-Rox|4|Rare Dandidoo|4|Rare Cybop|6|Rare Quibble|5|Rare Pango|2|Rare Shrubb|5|Rare Oaktopus|2|Rare Furcorn|7|Rare Fwog|5|Rare Drumpler|1|Rare Maw|1|Rare Toe Jammer|2}}
+|45 {{Keys}}
+|95 Eggs<br>or<br>260 Wildcards
+|}
+
+Note: If {{Keys}} Keys are less of a concern than filling the Rare Wublins to begin with (due to Breeding availability of the Rare Monsters), the following set of 10 Rare Wublins has the lowest {{Wildcards}} Wildcard requirement cost at {{Wildcards}} 253. Both this and the {{Keys}} Key optimized table above at {{Wildcards}} 260 are significantly lower than the {{Wildcards}} 400 that {{PAGENAME}} requires when no Rare Wublins are boxed: [[Brump]], [[Zynth]], [[Scargo]], [[Poewk]], [[Screemu]], [[Dermit]], [[Fleechwurm]], [[Blipsqueak]], [[Zuuker]], and [[Gheegur]].  
+
+In practice, you will likely have ''some'' Rare Monsters Zapped toward Rare Wublin progress, and possibly some Rare Wublins already boxed. Which 10 would have the lowest cost (in time, Keys, Wildcards, or Diamonds spent) will depend more on that progress and which Rare Wublins you are willing to Box, than strategic ideals.
+
+==Likes==
+{{MonsterLikes|Rare Wubbox|Thumpies Totem, Too|10||Mount Knottshurr|16||Freed Thing|14||Boss Monument|18|{{LikesIslands|mystery=true}}}}
+
+''Note: On [[Wublin Island]], Rare Wubbox does not have any likes. Placing these Decorations near Rare Wubbox will not affect the Currency it generates.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare Wubbox|Epic Noggin|{{LikesIslands|Plant Island|Air Island|Water Island|Earth Island}}}}
+
+==Statistics==
+{{IncomeHeader}}
+====Coins====
+{{IncomeTable|Coins
+|19|23|28|33|38|54,000
+|30|37|45|52|60|86,400
+|45|56|67|78|90|129,600
+|60|75|90|105|120|172,800
+|75|93|112|131|150|216,000
+|90|112|135|157|180|259,200
+|105|131|157|183|210|302,400
+|120|150|180|210|240|345,600
+|135|168|202|236|270|388,800
+|150|187|225|262|300|432,000
+|165|206|247|288|330|475,200
+|180|225|270|315|360|518,400
+|195|243|292|341|390|561,600
+|210|262|315|367|420|604,800
+|225|281|337|393|450|648,000
+|236|295|354|413|472|680,400
+|245|306|367|428|490|707,616
+|253|316|379|442|506|728,844
+|258|322|387|451|516|743,421
+|260|325|390|455|520|750,855
+}}
+
+====Shards====
+{{IncomeTable|Shards
+|5|6|7|8|10|54
+|7|8|10|12|14|85
+|10|12|15|17|20|131
+|13|16|19|22|26|173
+|17|21|25|29|34|215
+|21|26|31|36|42|257
+|24|30|36|42|48|299
+|28|35|42|49|56|345
+|31|38|46|54|62|387
+|34|42|51|59|68|429
+|37|46|55|64|74|471
+|40|50|60|70|80|513
+|44|55|66|77|88|559
+|47|58|70|82|94|601
+|50|62|75|87|100|644
+|53|66|79|92|106|676
+|55|68|82|96|110|703
+|57|71|85|99|114|723
+|58|72|87|101|116|738
+|59|73|88|103|118|746
+}}
+===Wublin Island===
+{{IncomeHeader/Wublin|rare wubbox}}
+
+====Currency Distribution====
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Rare Wubbox is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Rare Wubbox's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds
+!Datapoints
+|-
+|27.6%
+|28.8%
+|31%
+|12.6%
+|1,000
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency_Type_Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Selling===
+An empty Rare Wubbox is worth 0 Coins ({{Coins}}). This makes it not at all a useful strategy to gain Coins by spending 1 Starpower. The selling price will always only be worth approximately the total selling cost of each of the Monsters within if they had been sold separately. Rare Wubbox was the only Rare Monster to have a different selling price from its Common variant prior to version 3.3.0 that released at the start of Anniversary Month 2021, which changed the sell prices of basically every Monster in the game.
+
+The selling price of a full and activated Rare Wubbox thus depends on the Island it is on:
+
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Island
+!style="text-align:center"|Selling price
+!style="text-align:center"|Contained Monsters' worth
+|-
+|Inactive (Any Island)
+|0 {{Coins}}/{{Shards}}
+|0 {{Coins}}/{{Shards}}
+|-
+|{{IslandLink|Plant Island}}
+|750,000 {{Coins}}
+|750,000 {{Coins}}
+|-
+|{{IslandLink|Cold Island}}
+|750,000 {{Coins}}
+|750,000 {{Coins}}
+|-
+|{{IslandLink|Air Island}}
+|750,000 {{Coins}}
+|750,000 {{Coins}}
+|-
+|{{IslandLink|Water Island}}
+|750,000 {{Coins}}
+|750,000 {{Coins}}
+|-
+|{{IslandLink|Earth Island}}
+|750,000 {{Coins}}
+|750,000 {{Coins}}
+|-
+|{{IslandLink|Gold Island}}
+|Cannot be sold
+|1,818,750 {{Coins}}
+|-
+|{{IslandLink|Ethereal Island}}
+|2,900 {{Shards}}
+|2,900 {{Shards}}
+|-
+|{{IslandLink|Fire Haven}}
+|2,670,000 {{Coins}}
+|2,670,000 {{Coins}}
+|-
+|{{IslandLink|Fire Oasis}}
+|2,670,000 {{Coins}}
+|2,670,000 {{Coins}}
+|-
+|{{IslandLink|Wublin Island}}
+|36,818,612 {{Coins}}
+|Varies
+|}
+
+''On all Islands, Rare Wubbox sells for the total of the Monsters within; since [[Fire Monsters|Rare Fire Monsters]] have a higher selling price than [[Natural Monsters|Rare Naturals]], Rare Wubbox on the Fire Islands sells for more than the Natural Island Rare Wubbox.''
+
+==Version History==
+Rare Wubbox was originally exclusive to Plant Island and Gold Island, but it has since been made available on 9 more Islands.
+{|class="article-table"
+|-
+!Date
+!Islands Released to
+!Version
+|-
+|December 15th, 2015
+|{{Plant Island}} [[Plant Island]]<br>{{Gold Island}} [[Gold Island]]
+|{{Version|1.3.7}}
+|-
+|July 22nd, 2016
+|{{Cold Island}} [[Cold Island]]
+|{{Version|1.4.3}}
+|-
+|September 23rd, 2016
+|{{Air Island}} [[Air Island]]
+|{{Version|2.0.0}}
+|-
+|January 4th, 2017
+|{{Water Island}} [[Water Island]]<br>{{Earth Island}} [[Earth Island]]
+|{{Version|2.0.3}}
+|-
+|September 1st, 2021
+|{{Ethereal Island}} [[Ethereal Island]]
+|{{Version|3.3.0 (254)}}
+|-
+|May 17th, 2023
+|{{Fire Haven}} [[Fire Haven]]
+|{{Version|3.9.2}}
+|-
+|September 4th, 2024
+|{{Wublin Island}} [[Wublin Island]]
+|{{Version|4.4.0}}
+|-
+|November 27th, 2024
+|{{Fire Oasis}} [[Fire Oasis]]
+|{{Version|4.5.2}}
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareWubboxIdle.gif|[[Idle Animations|Idle animation]]
+RareWubboxPoweringUp.gif|[[Activating|Powering Up]]
+MutedRareWubbox.gif|[[Mute]]d Rare Wubbox
+Rare Wubbox Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Wubbox Discovery Screen (Ethereal Island).png|Discovery Screen (Ethereal Island)
+Rare Wubbox Wublin Island Inventory.png|Rare Wubbox's inventory on Wublin Island
+Rare Wubbox Pausing.png|Rare Wubbox pausing on Wublin Island
+RareWubboxIdle (Pre-3.3.1).gif|Rare Wubbox idle animation pre-version 3.3.1
+RareWubboxIdle (Pre-3.9.3).gif|Rare Wubbox idle animation pre-version 3.9.3
+Rare Wubbox Release Promo.jpg|Introductory Release Promo
+Cold Island Rare Wubbox Release Promo.png|Cold Island Release Promo
+Air Island Rare Wubbox Release Promo.png|Air Island Release Promo
+Water and Earth Island Rare Wubbox Release Promo.png|Water and Earth Island Release Promo
+Ethereal Island Rare Wubbox Release Promo.jpg|Ethereal Island Release Promo
+Fire Haven Rare Wubbox Release Promo.png|Fire Haven Release Promo
+Wublin Island Rare Wubbox Release Promo.jpeg|Wublin Island Release Promo
+Fire Oasis Rare Wubbox Release Promo.png|Fire Oasis Release Promo
+Feast-Ember 2024 Electric Feel Sale Promo.png|Rare Wubbox as a screen
+Sticker 38 (Stick(l)er for Detail).png|Sticker 38 (Stick(l)er for Detail)
+Sticker 43 (Stick(l)er for Detail).png|Sticker 43 (Stick(l)er for Detail)
+Sticker 58 (Stick(l)er for Detail).png|Sticker 58 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Rare Wubbox Wordmark.png|Rare Wubbox's Wordmark
+Rare Wubbox Teaser.png|Teaser
+Initial Plant Island Rare Wubbox Release Promo.png|Alternate Release Promo on Plant Island
+Air Island Rare Wubbox Teaser.png|Air Island release teaser
+Rare Wubbox (Alternate).png|Alternate Rare Wubbox Pose
+Twitter Wallpaper 14.jpg|Wubbox variant wallpaper
+</gallery>
+
+==Notes==
+*Before September 2, 2026, the time for Rare Wubbox to incubate took 2 days and 12 hours on the Natural Islands and 16 hours and 40 minutes on Ethereal Island.
+**As of September 2, 2026, the time for incubation was now reduced to 14 hours.
+*Using [[Diamonds]] or [[Wildcards]] to fill the inventory of a Rare Wubbox can be a better option if you do not want to wait to get it, since [[Rare Monsters]] are only available during certain special events, meaning it can take several weeks or even months to successfully breed every Rare Monster needed.
+**Doing this will not unlock the Rare Monsters in the [[Book of Monsters]].
+*If you Check in a Rare Wubbox into a [[Hotel]], you keep the boxed Rare Monsters, as it stays in its activated state.
+*On [[Ethereal Island]], Rare Wubbox produces less [[Shards]] per hour than the Common Wubbox, however it has a larger maximum Shard capacity than the Common Wubbox.
+*Rare Wubbox, along with all Rare Monsters, used to be available in the [[StarShop]] at all times. On September 1st, 2016, this was changed to only apply to Rare Wubbox, with Rare Monsters becoming available in the StarShop only during certain promotions.
+*Prior to [[Version 3.3.1]], Rare Wubbox would not move its mouth during its idle animation, resulting in a permanent smile throughout the entirety of it. It would also not blink, and its eyes were gray instead of green.
+*In [[Version 3.9.3]], Rare Wubbox's animations were updated to make improvements and fix several inconsistencies across all its Islands, like having them better match the Common Wubbox's idle animations, adding more eye movement, and fixing its disc not moving on Water Island and Earth Island.
+*While it is not possible to have multiple inactive Wubboxes of the same rarity on a single Island at the same time, it is possible to have an inactive Common Wubbox, Rare Wubbox and [[Epic Wubbox]] on the same Island at the same time. This is because they do not conflict with each other, as their inventories do not require the same rarity of Monsters.
+*In the [[My Singing Monsters Soundtrack|Original Soundtrack]], Rare Wubbox could be heard in the [[Water Island]] and [[Earth Island]] songs before its official release on the Islands in-game. This is also the case for several other Monsters, such as Common Wubbox in the [[Wublin Island]] soundtrack. Curiously, on the Soundtrack version of Earth Island, Rare Wubbox has different lyrics from the ones used in-game.
+**On The Soundtrack version of Earth Island, it says "Loading... Lo-Loading... F-F-File not loading! Loading... L-L-Loading Lo- Lo- Loading... F-F-File n-not f-f-found! Loading... Lo-Lo-Loading F-F-File not lo-lo-loading! F-File n-not f-f-found!"
+*Originally, only a single Rare Wubbox could be placed per Island. However, there existed a bug that allowed players to get more than one Rare Wubbox on a single Island. Some time after Rare Wubbox released, the restriction was removed, which would also render the bug useless.
+*For a period in December, 2016, starting Friday the 23rd, Rare Wubbox was free in the [[Market]] on all its Islands. It was also accidentally included in the Markets of both Water Island and Earth Island, despite not having been released for those Islands yet. If bought and activated on either Island, Rare Wubbox would be missing animations and play the sounds of the Common Wubbox.
+**On January 3rd, 2017, Rare Wubbox was officially added to Water Island and Earth Island, fixing it for anyone who had gotten it in December, 2016.
+[[File:Rare_Wubbox_LP_close-up.png|frame|Rare Wubbox disc close-up]]
+*Rare Wubbox's disc, when examined closely, reads [[wikipedia:Skinny Puppy|"skinny puppy"]], which was a Canadian industrial music group.
+*Rare Wubbox is the only Rare Monster to have a different number of beds compared to its Common and Epic counterparts, taking up only a single bed instead of Common Wubbox's six beds and Epic Wubbox's ten beds.
+*Unlike its Common or Epic counterparts, Rare Wubbox takes up the same amount of beds on Ethereal Island as it does on the rest of its Islands. This also makes it tied with [[Monculus]] for the Monster with the lowest bed count on Ethereal Island, outside of the [[Dipsters]].
+*On Wublin Island, like its Common counterpart, its idle animation is slightly out of time with the other Wublins' idle animations. This is because Wublin Island does not play at 70 or 140 BPM.
+*On Wublin Island, due to Rare Wubbox not needing a complete set of Rare Wublins to activate it, it is implied that it is not fully powered. This appears to be supported by Rare Wubbox's animations, where it constantly acts like it is shutting down, prods the disc on its body, and at one point has a brief pause with a blank stare.
+*Rare Wubbox's introduction to Wublin Island also added the StarShop Decorations (minus the [[Star Rocks]]) to the Island, much like how its Common counterpart introduced regular Decorations to the Island upon its release.
+*Rare Wubbox is, ironically, the only Monster to not play with the [[Wubbox|Common Wubbox]] on [[Plant Island]].
+**The Island's [[Colossals|Colossal]] also does not play with the Common Wubbox.
+*Wublin Island is the first Island where Rare Wubbox would have more than 1 track, having 5 tracks.
+**It used to be the only Island where it had more than one track until it was added on Fire Oasis on November 27th, 2024, where it has 2 tracks.
+*The audio sample that plays for Rare Wubbox in the Book of Monsters, the [[Discovery Screens|Discovery Screen]], and the [[Memory Game]] is a snippet of its [[Gold Island]] track.
+*In the main game, the Rare Wubbox is the only Rare Monster to have a different song than its Common counterpart.
+*Before the addition of the [[Epic Monsters]], Rare Wubbox was the only Monster to like Decorations from the StarShop.
+*Rare Wubbox was the only Rare Monster to not like its Common counterpart, until [[Vitreous Ti]] was added in version [[Version 5.6.0]].
+*Rare Wubbox uses the same powering up sound as its Common and Epic counterparts.
+*Rare Wubbox costs the the least amount of Starpower out of anything in the StarShop.
+*Rare Wubbox is the second Monster on [[Fire Haven]] to never play with [[Potbelly]]. The first was [[Reedling]].
+*In some promotions, Rare Wubbox can be seen using its mouth as a screen to display something.
+*Rare Wubbox is the only Monster on Wublin Island that costs [[Starpower]].
+*This may be a bug, but Rare Wubbox was once classified as "UNDEFINED" on [[Ethereal Island]]. This has since been fixed.
+*Before October 14, 2026, filling a Rare Wubbox on Ethereal Island cost 75 Wildcards. 
+**As of October 14, 2026, it now costs 150 Wildcards to fill a Rare Wubbox on Ethereal Island, doubling the amount it used to require.
+
+{{Navbox Monsters|Supernatural|Rare}}
+[[Category:Supernatural Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Earth Island]]
+[[Category:Electricity Element]]
+[[Category:Gold Island]]
+[[ru:Редкий Коробас]]
+[[Category:4x4 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Unbreedable]]
+[[Category:Ethereal Island]]
+[[Category:Single Element Monsters]]
+[[Category:StarShop]]
+[[Category:1 Bed]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Wublin Island]]

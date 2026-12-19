@@ -1,0 +1,120 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Mythical
+|class                 = Epic
+|subclass              = Mythical
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2025-07-09
+|release version       = 4.8.4
+|island(s)             = {{IslandsList|Earth Island|Mythical Island|Mirror Earth Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 2x2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Sol|Knurv|Wubbox Stockpile|Ambered Thing|Odd-o-Mobile}}
+|buying price gem      = '''Earth:'''<br>1,000
+|buying price gem 2    = '''Mythical:'''<br>1,225
+|selling price coin    = 750,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Baba|Barriert|Boogieman Sam|Borzoy|Circhaos|Clementime|FRIEND|Hanchoopz|Luka|Qatzo|Qurrte|Sillya|Ventri|Zalooqi}}
+|first discovered      = G1I7CH3D
+|regular version       = {{Imagelink|Hyehehe}}
+|rare version          = {{Imagelink|Rare Hyehehe}}
+}}
+{{Quote|[[Hyehehe|Hyehehes]] of all rarities are known for their mischief and mayhem, but the Epic Hyehehe has a novel approach to pulling pranks and subverting expectations. The Monster retains the [[Mythical Monsters|Mythical]] species's ability to flex strong inner ear muscles and pump air directly up from its lungs to produce its sound. And there's that trademark cackle… or… wait - where's that sound coming from? Vigilant observation reveals that the Monster's jaws never open wider than a subtle smirk. So just what the [[Starhenge|'henge]] is going on?! The answer is revealed in a special talent unique to the Epic Hyehehe - it's a master ventriloquist! Without barely opening its mouth at all, the Epic Hyehehe is able to 'throw' its voice so that it appears to be coming from its puppet partner-in-mime, nicknamed Qwerty. This arrangement serves the duo well, and together they get up to all sorts of shenanigans misdirecting and bamboozling their fellow Monsters. But… is Qwerty a living thing in its own right? Both of them are plush-based organisms, so is it actually Qwerty's voice that we hear? It's mind-bending questions like these that lead to an unintended consequence: the physical reality that surrounds the pair can sometimes be… well, glitchy. At times, it's almost as if the Epic Hyehehe is confined within an invisible box, breaking free of gravity, or flickering between disparate states. How does the Monster feel about this fate? We may never know, but some might call it unspeakable.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Mythical Monsters|Mythical Monster]] found on [[Earth Island]] and [[Mythical Island]].  It was added alongside [[Epic Incisaur]] on July 9th, 2025, during [[version 4.8.4]]. As an Epic Mythical Monster, it is only available at certain times across all Islands. It is best obtained by breeding [[Quarrister]] and [[Shrubb]]. By default, its breeding time is 1 day, 9 hours, and 28 minutes long. {{PAGENAME}} has a high Coin production compared to [[Earth Island#Strategy|other Monsters]] on Earth Island.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Mythical Island]] once fed to level 15, or bred with [[Cataliszt]] and [[Buzzinga]]. {{PAGENAME}} has a high Coin production compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Earth Island|Quarrister|Shrubb|Top}}
+{{BreedingCombo/Entry|island=Mythical Island|Cataliszt|Buzzinga|End|note=May result in a [[Knurv]]. Can also result in a [[Rare Knurv]] or [[Epic shLep]] if any of them are available}}
+
+===Availability===
+{{Availability|Epic Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Sol|10|{{LikesIslands|Earth Island}}|Knurv|12|{{LikesIslands|Mythical Island}}|Wubbox Stockpile|20||Ambered Thing|22||Odd-o-Mobile|15|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|6|7|9|10|12|10,641
+|9|11|13|15|18|16,722
+|15|18|22|26|30|25,842
+|19|23|28|33|38|34,203
+|24|30|36|42|48|42,564
+|29|36|43|50|58|50,925
+|33|41|49|57|66|59,286
+|39|48|58|68|78|68,406
+|43|53|64|75|86|76,767
+|48|60|72|84|96|85,128
+|53|66|79|92|106|93,489
+|57|71|85|99|114|101,850
+|63|78|94|110|126|110,970
+|67|83|100|117|134|119,331
+|72|90|108|126|144|127,804
+|76|95|114|133|152|134,194
+|79|98|118|138|158|139,508
+|81|101|121|141|162|143,498
+|83|103|124|145|166|146,425
+|83|103|124|145|166|148,036
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicHyeheheIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicHyehehe.gif|[[Mute]]d Epic Hyehehe
+Epic Hyehehe Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Hyehehe Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+Epic Hyehehe App Store Promo.png|Promotion in the App Store/Google Play Store
+Epic Hyehehe Concept Art.png|Concept drawing provided by QuinnQwerty
+</gallery>
+
+==Notes==
+*Epic Hyehehe was the last Epic Core Mythical Monster to be released in game.
+**It was also the last [[Epic Monsters|Epic]] Ultimate Creator [[Mythical Monsters|Mythical]] to be released.
+*Epic Hyehehe’s puppet, Qwerty, is named after its creator, QuinnQwerty.
+*Epic Hyehehe is based on mimes. This is evident in its black and white color scheme, it acting as if it trapped in an invisible box, and how the puff of fur on its head resembles a beret.
+*Epic Hyehehe is currently the only Epic Monster to have a completely unique muted animation.
+*Epic Hyehehe's design seems to be based on the [[wikipedia:borzoi|borzoi]], which is referenced in one of its [[Monster Names|default names]].
+*Epic Hyehehe's tail appears differently in-game than it does in promotional images. In-game it is smoother and more flatly shaded, whereas in promotional material it is fluffier. This may be a mistake.
+**This also appears on its [[Fan Kit]] render.
+*About 2 months before Epic Hyehehe's release, QuinnQwerty revealed in a social media post that it wouldn't be green.<ref>https://x.com/QuinnQwerty/status/1917334630979563598</ref>
+
+==References==
+<references />
+
+{{Navbox Monsters|Mythical|Single|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Mythical Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Earth Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Instrumental Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Гиехехе#Эпический]]

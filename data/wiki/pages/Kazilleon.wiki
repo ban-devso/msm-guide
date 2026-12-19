@@ -1,0 +1,174 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title               = Kazilleon
+|image               = Kazilleon.png
+|element1            = Shadow
+|element2            = Poison
+|class               = Ethereal
+|egg                 = {{Egg|Kazilleon}}
+|msm portrait        = Kazilleon
+|release date        = 2014-02-19
+|release version     = 1.2.5
+|island(s)           = {{IslandsList|Ethereal Island|The Colossingum|Shadow Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available           = Level 9
+|beds required       = 10
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = '''Ethereal:'''<br>{{BreedingTime}}<br>'''Islets:'''<br>{{BreedingTime|Kazilleon (Islets)}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Humbug|Blarret|X'rt|Pentumbra|Fandhul|Yum Yum Tree|Leafy Sea Dragon|Eerie Remains}}
+|liked by            = {{LikesList|Humbug|Meebkin|Blarret|Piplash|X'rt|Rare Kazilleon}}
+|buying price gem    = 1,250
+|buying price gem 2  = '''Colossingum:'''<br>1,350
+|discount price gem  = '''50% Off<br>(Ethereal):'''<br>625
+|discount price gem 2= '''50% Off<br>(Colossingum):'''<br>675
+|selling price shard = 600
+|selling price coin 3= '''Colossingum:'''<br>937,500
+|costumes            = {{CostumesList|Lobster Role|Paleo Diet|Ivy League|1derland Bright|Scale Model}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Archy|Brady|Calum|Chamella|Dactyl|Doood|Fhorn|Furcifer|Gizard|Kamoh|Kinyong|Nadzik|Shyawn|Skoomi|Slythe|Thwip|Thwitch|Zygo}}
+|first discovered    = DianeDelsig
+|rare version        = {{Imagelink|Rare Kazilleon}}
+|epic version        = {{Imagelink|Epic Kazilleon}}
+|composer version    = {{Imagelink|Kazilleon|Composer}}
+}}
+{{Quote|Kazilleons aren't the greatest-smelling Monsters. For one, the toxic gas they spew when they're singing has been known to singe fur and upset appetites. To boot, the noxious fumes emanating from their color-shifting skin is sometimes harvested to help strip paint off of old buildings. The thing is, they're so friendly, everyone wants them around anyhow.|Monster Bio}}
+
+==Description==
+'''Kazilleon''' is a Double-Element [[Ethereal Monsters|Ethereal Monster]] exclusive to [[Ethereal Island]] and [[Shadow Islet]]. It was added alongside [[Humbug]] on February 19th, 2014, during [[version 1.2.5]]. It is best obtained by breeding [[Grumpyre]] and [[Humbug]]. By default, its breeding time is 1 day and 18 hours long. As a Double-Element Ethereal, Kazilleon does not have a high Shard production. The [[Goals|Goal]] for placing your first Kazilleon rewards the player with 5 Diamonds ({{Diamonds}}).
+
+On [[Shadow Islet]], Kazilleon can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 20 hours long. As a Double-Element Ethereal Monster, Kazilleon does not have a high Shard production compared to other Monsters on Shadow Islet.
+
+==Song==
+Audio sample: [[File:Kazilleon Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]] ([[Ethereal Island]]), [[Dylan Cole]]? ([[Shadow Islet]])
+
+Kazilleon's sound is somewhat similar to [[Toe Jammer|Toe Jammer's]], but its voice is deeper and less clear with an added vibrative tone. It has an in-game vocal range of F#1-C#2 (up to B2 when composing), making it a low bass voice.
+
+On Ethereal Island, Kazilleon sings, "Doo-wop, da-doo-wop" repeatedly.
+
+On Shadow Islet, Kazilleon's vocals are much more elongated than on Ethereal Island, as it sings, "Dooooo-WAAAAaaaaaap, doooooo-waaaaAAP."
+
+{{VSTHeader}}
+; '''Effects (Ethereal Island)''' 
+
+VST: Cubase Pitch Shift
+
+==Breeding==
+'''Kazilleon''' can be bred using a combination of two Single-Element [[Ethereal Monsters]]. The combination is:
+{{BreedingCombo|Grumpyre|Humbug}}
+
+Kazilleon can also be bred in breeding failures. Some combinations that result in a Kazilleon in a breeding failure include:
+{{BreedingCombo|Kazilleon|Rare Kazilleon}}
+(Best choice, 100% chance of a Kazilleon if [[Rare Kazilleon]] is unavailable)
+
+Kazilleon can also be bred with a Single-Element Ethereal Monster if you already own it.
+{{BreedingCombo|Kazilleon|Ghazt|Top}}
+{{BreedingCombo/Entry|Kazilleon|Grumpyre}}
+{{BreedingCombo/Entry|Kazilleon|Reebro}}
+{{BreedingCombo/Entry|Kazilleon|Jeeode}}
+{{BreedingCombo/Entry|Kazilleon|Humbug|End}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Sox|Epic Reebro|island=Ethereal Island}}
+{{UsedInBreeding/Entry|Nebulob|Epic Whisp}}
+{{UsedInBreeding/Entry|Bellowfish|Epic Boodoo}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Kazilleon|Humbug|9|{{LikesIslands|Ethereal Island}}|Blarret|19|{{LikesIslands|Shadow Islet}}|X'rt|19|{{LikesIslands|Shadow Islet}}|Pentumbra|19|{{LikesIslands|Shadow Islet}}|Fandhul|19|{{LikesIslands|mystery=true|Shadow Islet}}|Yum Yum Tree|18|{{LikesIslands|Ethereal Island}}|Leafy Sea Dragon|20|{{LikesIslands|Ethereal Island}}|Eerie Remains|14|{{LikesIslands|mystery=true|Ethereal Island}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Kazilleon|Humbug|{{LikesIslands|Ethereal Island}}|Meebkin|{{LikesIslands|Shadow Islet}}|Blarret|{{LikesIslands|Shadow Islet}}|Piplash|{{LikesIslands|Shadow Islet}}|X'rt|{{LikesIslands|Shadow Islet}}|Rare Kazilleon|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Kazilleon|Lobster Role}}||'''Full'''<br>75 {{Shards}}<br>200 {{medals}}<br>'''Discounted'''<br>50 {{Shards}}||75,000 {{coins}}<br>8 {{Shards}}||October 11th, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|Kazilleon|Paleo Diet}}||'''Full'''<br>30 {{diamonds}}<br>'''Discounted'''<br>20 {{diamonds}}||37,500 {{Coins}}<br>4 {{shards}}||October 12th, 2023<br>{{version|4.1.0}}
+|-
+|{{Imagelink|Kazilleon|Ivy League}}||'''Full'''<br>52 {{diamonds}}<br>'''Discounted'''<br>35 {{diamonds}}||65,625 {{Coins}}<br>7 {{shards}}||October 19th, 2023<br>{{version|4.1.0}}
+|-
+|{{Imagelink|Kazilleon|1derland Bright}}||N/A<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}<br>16 {{shards}}||TBD
+|-
+|{{Imagelink|Kazilleon|Scale Model|Life-Formula}}||40 {{Diamonds}}||75,000 {{coins}}<br>8 {{Shards}}||June 4th, 2025<br>{{version|4.8.3}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|31
+|5|6|7|8|10|50
+|7|8|10|12|14|74
+|10|12|15|17|20|99
+|12|15|18|21|24|124
+|14|17|21|24|28|149
+|17|21|25|29|34|174
+|19|23|28|33|38|198
+|22|27|33|38|44|223
+|24|30|36|42|48|248
+|26|32|39|45|52|273
+|29|36|43|50|58|298
+|31|38|46|54|62|322
+|34|42|51|59|68|347
+|36|45|54|63|72|372
+|37|46|55|64|74|390
+|39|48|58|68|78|406
+|40|50|60|70|80|418
+|41|51|61|71|82|426
+|41|51|61|71|82|431
+}}
+
+===Feeding Monsters===
+{{Feeding|40|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+KazilleonIdle.gif|[[Idle Animations|Idle animation]]
+MutedKazilleon.gif|[[Mute]]d Kazilleon
+Kazilleon Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 87 (Summery Stickers).png|Sticker 87 (Summery Stickers)
+Sticker 132 (Summery Stickers).png|Sticker 132 (Summery Stickers)
+</gallery>
+===Parodies===
+<gallery>
+But That's None of My Business Meme Parody.jpg|A parody of the "[https://knowyourmeme.com/memes/but-thats-none-of-my-business But That's None of My Business]" meme.
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Kazilleon.jpg|[[Meet the Monsters]]
+Humbug & Kazilleon Big Fish Games Banner Promo.jpg|Promotional image from the now-discontinued Big Fish Games version's website
+Humbug and Kazilleon Release Promo.png|Release Promo
+Ethereal Group Photo.png|All pre-Workshop Ethereals together
+Kazilleon (Jammer Splash).png|Kazilleon in [[Jammer Splash]]
+Kazilleoncolorchange.jpg|Different colors that are being cycled through Kazilleon
+</gallery>
+
+==Notes==
+*Kazilleon's name is derived from the word "chameleon", which Kazilleon resembles. It may also be from "gazillion", a colloquial and informal term for a very large number. (There are other similar [[wikipedia:Indefinite and fictitious numbers#-illion|"-illion"]] large-number words.)
+*As Kazilleon sings, the spots on its back, tail, and legs change colors. The colors are fuchsia, blue, and purple. Its ability to change color is similar to [[Rare Toe Jammer]] and many [[Light Element]] Monsters.
+*Kazilleon's appearance is based off of a [https://en.wikipedia.org/wiki/Jackson%27s_chameleon Jackson's Chameleon], as they both have horns on their heads, and typically have green skin.
+*[[Bbli$zard|bbli$zard's]] lyrics say "Kazilleon", a nod to the monster.
+
+{{Navbox Monsters|Ethereal|Double}}
+[[ru:Хамиллеон]]
+[[Category:Ethereal Monsters]]
+[[Category:Shadow Element]]
+[[Category:Poison Element]]
+[[Category:Ethereal Island]]
+[[Category:Shadow Islet]]
+[[Category:Common Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:6 or More Beds]]

@@ -1,0 +1,165 @@
+{{Infobox Monster
+|title                 = Scallyrags
+|subtitle              = The Rascal Paironormal
+|image                 = <gallery>
+Scallyrags (Major).png|Major
+Scallyrags (Minor).png|Minor
+</gallery>
+|element1              = Control
+|element2              = Hoax
+|class                 = Paironormal
+|egg                   = {{Egg|Scallyrags}}
+|msm portrait          = Scallyrags (Major)
+|msm portrait 2        = Scallyrags (Minor)
+|release date          = 2025-10-01 (Major)<br>2025-10-29 (Minor)
+|release version       = 5.0.0
+|island(s)             = {{IslandsList|Paironormal Carnival}}
+|available             = Level 22
+|beds required         = 4 <small>(Unpaired)</small><br>8 <br><small>(Paired)</small>
+|size                  = 2x2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|fuguing time          = {{BreedingTime}}
+|fuguing fail time     = 22h
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|buying price gem      = 3,000
+|fuguing price starpower= 250
+|selling price coin    = 2,250,000 (Unpaired)<br>4,500,000 (Paired)
+|placement xp          = 440,000
+|monster names         = {{List|infobox=True|$akkott|$keemz|$wunndi|Atzuhirr|Bwokboi|Draum$|Ganouhli|Goomoo|Lay'atune|Moochen|Mulalah|To'Laff|Ya'damam|Zefelli|Zondd}}
+|first discovered      = '''Major:''' AimeePlaysMSM<br>'''Minor:''' StarCam
+}}
+{{Quote|Scallywag? Rapscallion? No... Mon $caggs? Oh, Scallyrags you rascal, why is your name so hard to get right? The Rascal Paironormal is an enigma wrapped in a riddle, wrapped in a vest... or a trenchcoat. Actually, it seems to be three distinct creatures stacked on top of each other? What's important is that this Big Top-hatted Monster can be big time trouble for its fellow Paironormals. A Mon of many faces, Scallyrags is a masterful manipulator able to influence  precisely what kind of impression it makes on those around it. Some describe themselves curiously drawn to the dapper Monster upon first encountering it, bemused and delighted by its dainty movements. Others meanwhile experience an immediate and almost primal aversion to the Monster, wary of its eerily unsettling nature. Of course, in its Minor form, it becomes far clearer that the youthful creatures (who lack distinct names of their own) are motivated to deceive and manipulate borne of a complaint that they don't have a big enough allowance. Indeed, they could be said to be "babies with no money." How exactly the rest of the Monsters on Paironormal Carnival haven't yet gotten wise to their schemes is anyone's guess. One thing is certain, you will only see the Scallyrags that Scallyrags wants you to see.|Current Monster Bio}}<div class="mw-collapsible mw-collapsed" data-expandtext="Show Other Bio" data-collapsetext="Hide Other Bio">
+<br />
+{{Quote|Scallywag? Rapscallion? No… Mon $caggs? Oh, Scallyrags you rascal, why is your name so hard to get right? The Rascal Paironormal is an enigma wrapped in a riddle, wrapped in a vest… or a trenchcoat. Actually, it seems to be █████ ████████ █████████ ███████ ██ ███ ██ ████ █████? [redacted] What's important is that this Big Top-hatted Monster can be big time trouble for its fellow Paironormals. A Mon of many faces, Scallyrags is a masterful manipulator able to influence precisely what kind of impression it makes on those around it. Some describe themselves curiously drawn to the dapper Monster upon first encountering it, bemused and delighted by its dainty movements. Others meanwhile experience an immediate and almost primal aversion to the Monster, wary of its eerily unsettling nature. Of course, ██ ███ █████ ████, it becomes far clearer that ███ ████████ █████████ (███ ████ ████████ █████ ██ █████ ███) ███ █████████ ██ ███████ ███ ██████████ █████ ██ █ █████████ ████ ████ █████ ████ █ ███ ██████ █████████. ██████, ████ █████ ██ ████ ██ ██ "██████ ████ ██ █████." [redacted] How exactly ███ ████ ██ ███ ████████ ██ ███████████ ████████ ███████ ███ ██████ ████ ██ █████ ███████ is anyone's guess. [redacted] One thing is certain, you will only see the Scallyrags that Scallyrags wants you to see.|Original Bio (prior to {{Version|5.1.0}})}}
+</div>
+
+==Description==
+'''Scallyrags''' is a Double-Element [[Paironormal Monsters|Paironormal]] Monster found on [[Paironormal Carnival]]. It was added alongside [[Shhimmer]], [[Dakktyl]], and [[Jerm]] on October 1st, 2025, during [[version 5.0.0]]. It is best obtained by breeding [[Hairionette]] and [[Owlesque]]. By default, its breeding time is 1 day and 21 hours long. As a Double-Element Paironormal, Scallyrags has a low [[Starpower]] production. The [[Goals|Goal]] for placing your first Scallyrags rewards the player with 15 Diamonds ({{Diamonds}}). Scallyrags can also be Fugued in the [[Centri-Fugue]] for 250 Starpower ({{Starpower}}) to fill its opposite form. Its successful Fuguing time is 1 day and 21 hours.
+
+==Song==
+Audio Sample (Major): [[File:Scallyrags (Major) Memory Sample.mp3]]
+
+Audio Sample (Minor): [[File:Scallyrags (Minor) Memory Sample.mp3]]
+
+Voice Actor: [https://en.wikipedia.org/wiki/Bbno$ Alex "bbno$" Gumuchian]  
+
+It performs a "woah woah woooah, woah wooooahh" vocal similar to [[Theremind]].
+
+==Breeding==
+To breed Scallyrags, you need to breed [[Hairionette]] and [[Owlesque]]. Note that breeding for Paironormal hybrids is not a 100% success.
+{{BreedingCombo|Hairionette|Owlesque}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Arcorina|Jerm}}
+{{UsedInBreeding/Entry|Shhimmer|Galymph}}
+{{UsedInBreeding/Entry|Vawk|STRingmaster}}
+{{UsedInBreeding/End}}
+
+==Statistics==
+{{IncomeHeader|Starpower}}
+====Major Paironormal Carnival====
+{{IncomeTable/Starpower
+|1|3|2
+|1.08|3.24|2
+|1.15|3.45|2
+|1.23|3.69|2
+|1.3|3.9|2
+|1.38|4.14|2
+|1.45|4.35|2
+|1.52|4.56|3
+|1.6|4.8|3
+|1.67|5.01|3
+|1.75|5.25|3
+|1.83|5.49|3
+|1.9|5.7|3
+|1.98|5.94|3
+|2.05|6.15|4
+|2.12|6.36|4
+|2.2|6.6|4
+|2.28|6.84|4
+|2.35|7.05|4
+|2.5|7.5|5}}
+====Minor Paironormal Carnival====
+Minor Scallyrags, like all other minor Paironormals on [[Paironormal Carnival]] Minor Mode, will produce [[Wildcards]] ({{Wildcards}}), with the chances of producing a Wildcard per day increasing by adding more Double-Element Monsters to the group.
+{{IncomeTable/Wildcard|2|2.9|3.5|4|4.3|4.6|3.9|5.1|5.3|5.5|5.6|5.8|5.9|6.1|6.2}}
+
+===Feeding Monsters===
+{{Feeding|44}}
+
+==Gallery==
+===In-Game===
+====Major====
+<gallery>
+ScallyragsIdle (Major).gif|[[Idle Animations|Idle animation]]
+MutedScallyrags (Major).gif|[[Mute]]d Scallyrags
+Scallyrags Discovery Screen (Major).png|Discovery Screen
+Sticker 80 (Sticker Symphony).png|Sticker 80 (Sticker Symphony)
+Sticker 171 (Stick(l)er for Detail).png|Sticker 171 (Stick(l)er for Detail)
+Sticker 89 (Winter Stickerland).png|Sticker 89 (Winter Stickerland)
+Scallyrags Release Promo.png|Release Promo
+</gallery>
+====Minor====
+<gallery>
+ScallyragsIdle (Minor).gif|[[Idle Animations|Idle animation]]
+MutedScallyrags (Minor).gif|[[Mute]]d Scallyrags
+Scallyrags Discovery Screen (Minor).png|[[Discovery Screens|Discovery screen]]
+Minor Paironormal Hybrid Monsters Release Promo.png|Release Promo
+Sticker 23 (Winter Stickerland).png|Sticker 23 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Scallyrags Concept Art.png|Concept art
+Scallyrags Concept Art 2.png|Concept art 2
+Scallyrags Concept Art 3.png|Concept art 3
+</gallery>
+
+===Parodies===
+<gallery>
+Bbno$ Music Parody.jpg|A ''[[wikipedia:bbno$ (album)|bbno$]]'' parody.
+</gallery>
+===Other===
+<gallery>
+Scallyrags Costume.jpg|Costume
+Scallyrags (Major & Minor).png|Both forms of Scallyrags together.
+</gallery>
+
+==Notes==
+*Scallyrags' name is a portmanteau of "scallywag" which is a term for pirates and "rags" the old, tattered clothes.
+*Scallyrags is the fourth Monster to be voiced by a guest, that being Canadian artist [[wikipedia:Bbno$|bbno$]]. The other three are [[Shugabush]], [[Shugavox]], and [[BeMeebEth]].
+**The line in the bio "''they could be said to be "babies with no money."''" is a reference to the artist's name.
+**[[wikipedia:Bbno$|bbno$]] later voiced another monster, being [[bbli$zard]] (and later, would go on to voice much of the [[Bb$quad|bb$squad]]); this is the second time a guest star has voiced multiple monsters.
+*The first section of Scallyrags' bio plays into an ongoing joke between bbno$ and his fans, where his name is commonly misread as "bibinoss" or other variations.
+**"Mon $caggs" is likely a reference to [[wikipedia:Boz Scaggs|Boz Scaggs]].
+*Despite its bio stating otherwise, the names of the three Monsters from top to bottom are '''Hatsy''', '''Batsy,''' and '''Bootsy'''. This was confirmed in the MSM Live Update 5.1.0 Showcase stream.
+*In its Major form, Hatsy's eye does not close when muted.
+*Minor Scallyrags' design is a nod to the "3 kids in a trench coat" trope.
+*Minor Scallyrags has a different portrait in the profile avatar menu compared to that of its memory game portrait.
+*In the My Singing Monsters x bbno$ (Behind The Scenes) video, a MIDI pattern can be seen in the "Violin Reference" audio track that, when transcribed, appears to be an extended version of Scallyrags' second track. (It was later revealed to be its third track)<ref>https://youtu.be/bWg1gNi4Zxk?si=s9Zs8N8vpXCik_Bh&t=123</ref>  A transcription of this track can be heard below. [[File:Scallyrags_Unreleased_Track_Transcription.ogg]]
+**bbno$ can be heard singing this in one of his TikTok videos.<ref>https://www.tiktok.com/@babynobread/video/7549992969730821384</ref>
+**That same video explains how Scallyrags was made: bbno$ was on Big Blue Bubble's list to include in the game, due to his enthusiastic, encouraging spirit and “monstrous flair”. When Big Blue Bubble reached out to his team in early 2025, they got an immediate response as fans of My Singing Monsters. Partnering up with them, Scallyrags was inspired by bbno$’s magnetic traits and flair for cosplaying.
+*In [[Galymph]]'s [https://www.youtube.com/shorts/O1IoRHPGrsU welcome short], Minor Scallyrags uses a beta track instead of its usual track. This appears to be a mistake on [[Big Blue Bubble Inc.|Big Blue Bubble]]'s part.
+**It can also be heard in the Epic Bona Petite and Raqsoun Field Notes video.
+*Scallyrags was first teased through the "Shrill Fairgrounds" DOMA report, where bbno$ was featured to act as Agent Money, who behaved quite irresponsibly. This hinted to the Paironormal's behavior and bbno$ eventually voicing it.<ref>https://m.youtube.com/watch?v=djwbcLDJgYM</ref> Coincidentally, Paironormal Carnival's trailer revealed that Agent Money caused a power outage which led to the Carnival's creation, and his transformation into Scallyrags upon entering the Monster World.<ref>https://m.youtube.com/watch?v=fw45VPSByd4</ref>
+*Major Scallyrags used to sing in the final verse of [[Paironormal Carnival]], but was removed during [[version 5.7.4]].
+
+==References==
+<references/>
+
+{{Navbox Monsters|Paironormal|Double}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Collaborations]]
+[[Category:Control Element]]
+[[Category:Double Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Hoax Element]]
+[[Category:Paironormal Carnival]]
+[[Category:Paironormal Monsters]]
+[[Category:4 Beds]]
+[[Category:6 or More Beds]]
+[[Category:Vocalist Monsters]]
+[[ru:Прохвосток]]
+[[Category:Common Monsters]]

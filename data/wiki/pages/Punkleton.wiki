@@ -1,0 +1,214 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Punkleton
+|image               = Punkleton.png
+|element1            = Spooktacle
+|class               = Core Seasonal
+|subclass            = Spooktacle
+|egg                 = {{Egg|Punkleton}}
+|msm portrait        = Punkleton
+|release date        = 2012-10-23
+|release version     = 1.0.4
+|available           = Level 9
+|island(s)           = {{IslandsList|Plant Island|The Colossingum|Gold Island|Seasonal Shanty|Mirror Plant Island}}
+|beds required       = 1
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Shrubb|Hoola|Tree Forte Tower|Smunkin Patch|Beeyoot Tree}}
+|liked by            = {{LikesList|Hoola|Rare Punkleton|Epic T-Rox}}
+|buying price gem    = '''Plant:'''<br>225
+|buying price gem 2  = '''Colossingum:'''<br>250
+|buying price gem 3  = '''Seasonal:'''<br>500
+|discount price gem  = '''50% Off<br>(Seasonal):'''<br>250
+|selling price coin  = 168,750
+|costumes            = {{CostumesList|Mouth Waterer}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Bonesy|Creepsworth|Durdles|Edgar|Figaro|Jackle|Osric|Ozzie|Skulley|Sneakles|Specto|Spookster|Treaters|Tricksy|Vinnie}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Punkleton}}
+|epic version        = {{Imagelink|Epic Punkleton}}
+|dawn of fire version= {{Imagelink/DoF|Punkleton|Young}}
+|composer version    = {{Imagelink|Punkleton|Composer}}
+}}
+{{Quote|A close relative of [[Smunkin Patch|Smunkins]], the Punkleton lays low for most of the year, with only its head poking above the soil. It is rumored to be the offspring of two [[:Category:Triple Element Monsters|Triple-Element Monsters]]. For a limited time, it will wrench itself out of the ground, and attempt to spook other Monsters with its boisterous song! It apparently works, and easily-startled neighbors would do well to give it a wide berth.|Monster Bio}}
+
+==Description==
+'''Punkleton''' is a Core Seasonal Monster that celebrates the [[Spooktacle]] season and is found on [[Plant Island]], [[Seasonal Shanty]], [[The Colossingum]], and [[Gold Island]]. It was added on October 23rd, 2012, during [[version 1.0.4]]. As it is a Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[Bowgart]] and [[T-Rox]]. By default, its breeding time is 18 hours long. Although Punkleton does not have good Coin production when collecting once per day, when collecting multiple times it can rival [[Plant Island#Strategy|other Monsters]] such as [[Ethereal Monsters|Ethereals]] or Quad-Elements.
+
+Punkleton can be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15. It has a low Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty. The [[Goals|Goal]] for placing a Punkleton on Seasonal Shanty rewards the player with 3 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio samples:
+
+Fuller vocal ([[Memory Game]]; Plant Island): [[File:Punkleton Memory Sample.mp3]]
+
+Whispy vocal (Seasonal Shanty): [[File:Punkleton Whispy Shanty.mp3]]
+
+Voice actor: [[Dave Kerr]] ([[Plant Island|Plant]], [[Gold Island|Gold]]), [[Tom Meikle]] ([[Seasonal Shanty]])
+
+On Plant Island, Punkleton chants "Hooga, booga, hooga-booga" along with [[Shrubb]] in the first few verses of the song (also at the end of the song with Shrubb). It does not join in with Shrubb and other Monsters for the Island's big chorus. On Gold Island, Punkleton chants the same song as on Plant Island, but with a bit less reverb. It joins near the end of the song along with [[Cybop]] and [[Rare Wubbox]]. 
+
+On Seasonal Shanty, it has a quieter, whispy voice to fit the theme of Seasonal Shanty, and due to having a different voice actor. It joins in during a large majority of the middle part of the song and chants "Hooga booga, hooga boo ga ga."
+
+==Breeding==
+On [[Plant Island]], '''Punkleton''' can only be bred for a limited time on Plant Island during the [[Spooktacle]] season or during an Out of Season event. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|Bowgart|T-Rox|note=Can result in a [[Rare Toe Jammer]] or [[Rare Mammott]] if any are available}}
+
+On [[Seasonal Shanty]], the only way to get a Punkleton without already having another Punkleton on the island is through [[Teleporting|teleporting]] or buying it.
+
+Any breeding combinations containing a Punkleton may fail, and give one of the parents as a result. However, breeding a Punkleton with an Aux. Seasonal is preferable, as it has a higher chance of getting another Punkleton than that of getting an Aux.:
+{{BreedingCombo|Punkleton|Gobbleygourd|Top}}
+{{BreedingCombo/Entry|Punkleton|Clavavera}}
+{{BreedingCombo/Entry|Punkleton|Viveine}}
+{{BreedingCombo/Entry|Punkleton|Jam Boree}}
+{{BreedingCombo/Entry|Punkleton|Carillong}}
+{{BreedingCombo/Entry|Punkleton|Whiz-bang}}
+{{BreedingCombo/Entry|Punkleton|Monculus}}
+{{BreedingCombo/Entry|Punkleton|Ffidyll}}
+{{BreedingCombo/Entry|Punkleton|Boo'qwurm}}
+{{BreedingCombo/Entry|Punkleton|Spurrit|End}}
+Out of these, Punkleton + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in another Punkleton. Punkleton + [[Spurrit]] and Punkleton + [[Gobbleygourd]] are also good choices.
+
+The Rare variant of any breeding Monster can be used instead of the Common variant.
+
+However, on Seasonal Shanty, the best way of getting a duplicate Punkleton is by breeding a Common Punkleton with its Rare variant, with 100% chance of getting it if the Rare variant is not available:
+{{BreedingCombo|Punkleton|Rare Punkleton}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Yool|Gobbleygourd}}
+{{UsedInBreeding/Entry|Yool|Rare Gobbleygourd}}
+{{UsedInBreeding/Entry|Yool|Epic Blabbit}}
+{{UsedInBreeding/Entry|Schmoochle|Clavavera}}
+{{UsedInBreeding/Entry|Schmoochle|Rare Clavavera}}
+{{UsedInBreeding/Entry|Blabbit|Viveine}}
+{{UsedInBreeding/Entry|Blabbit|Rare Viveine}}
+{{UsedInBreeding/Entry|Hoola|Jam Boree}}
+{{UsedInBreeding/Entry|Hoola|Rare Jam Boree}}
+{{UsedInBreeding/Entry|Hoola|Epic Schmoochle}}
+{{UsedInBreeding/End}}
+
+===Availability===
+{{Availability|Seasonal}}
+
+'''NOTE''': ''Punkleton can only be bred or purchased during the available dates. Any Punkletons on Plant Island or The Colossingum that are obtained during that time will stay unless they are sold. However, as stated before, Punkleton can be bought or bred on Seasonal Shanty at any time, though it is discounted when it is available on other islands. Punkleton is also obtainable via weekly [[Scratch Ticket|Scratch Tickets]] on Plant Island or its Mirror Island. Additionally, Punkleton can be placed on Gold Island at any time once it is level 15 on Plant Island or its Mirror Island.''
+
+==Likes==
+{{MonsterLikes|Punkleton|Shrubb|9|{{LikesIslands|Plant Island}}|Hoola|9|{{LikesIslands|Seasonal Shanty}}|Tree Forte Tower|17||Smunkin Patch|11||Beeyoot Tree|8|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Punkleton|Hoola|{{LikesIslands|Seasonal Shanty}}|Rare Punkleton||Epic T-Rox|{{LikesIslands|Plant Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Punkleton|Mouth Waterer}}||'''Full'''<br>75 {{Diamonds}}<br>'''Discounted'''<br>50 {{Diamonds}}||93,750 {{Coins}}||October 15th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|Punkleton|Squashetor|Spooktacle}}||Purchase the Bronze Pack or All Packs<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||October 28th, 2026<br>{{Version|5.7.4}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|8|10|12|14|16|1,872
+|13|16|19|22|26|2,995
+|19|23|28|33|38|4,493
+|26|32|39|45|52|6,990
+|32|40|48|56|64|7,488
+|38|47|57|66|76|8,986
+|45|56|67|78|90|10,483
+|51|63|76|89|102|11,981
+|58|72|87|101|116|13,478
+|64|80|96|112|128|14,976
+|70|87|105|122|140|16,474
+|77|96|115|134|154|17,971
+|83|103|124|145|166|19,469
+|90|112|135|157|180|20,966
+|96|120|144|168|192|22,464
+|100|125|150|175|200|23,587
+|104|130|156|182|208|24,530
+|107|133|160|187|214|25,266
+|110|137|165|192|220|25,771
+|111|138|166|194|222|26,029
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Torrt|1}}
+Also note that [[Seasonal Monsters]], like Punkleton, cannot be zapped from [[Seasonal Shanty]].
+
+==Gallery==
+===In-Game===
+<gallery>
+PunkletonIdle.gif|[[Idle Animations|Idle animation]]
+MutedPunkleton.gif|[[Mute]]d Punkleton
+Punkleton Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Stickers===
+<gallery>
+Sticker 1 (Stick(l)er for Detail).png|Sticker 1 (Stick(l)er for Detail)
+Sticker 4 (Stick(l)er for Detail).png|Sticker 4 (Stick(l)er for Detail)
+Sticker 76 (Stick(l)er for Detail).png|Sticker 76 (Stick(l)er for Detail)
+</gallery>
+
+=== Promotional Images ===
+<gallery>
+Spooktacle 2021 Promo.jpg|Promotional image
+Punkleton Return 2014.jpg|Old promotional image
+Punkleton Teaser Promo 2016.png|Punkleton's return teaser 2016
+Spooktacle Out of Season 2024 Sale Promo.png|2024 Out of Season Promotion
+Spooktacle 2018 Offer Wall Promo.jpg|Spooktacle 2018 [[Reward Offer Wall|Offer Wall]] Promotion
+Spooktacle 2019 Offer Wall Promo.jpeg|Spooktacle 2019 Offer Wall Promotion
+Spooktacle 2023 Offer Wall Promo.jpeg|Spooktacle 2023 Offer Wall Promotion
+</gallery>
+
+===Concept Art===
+<gallery>
+Punkleton Concept Art.png|Varying early designs of Punkleton.
+</gallery>
+===Parodies===
+<gallery>
+Goosebumps Book Parody (October 2023).webp|A ''[[wikipedia:Goosebumps|Goosebumps]]'' parody: Monsters
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Punkleton.jpg|[[Meet the Monsters]]
+Punkleton Teaser.png|Teaser
+Pop Quiz - Punkleton (10.28.23).jpg|Punkleton presenting the Monsterple Choice pop quiz
+Pumpkin Day.png|Pumpkin Day
+</gallery>
+
+==Notes==
+*Punkleton's name is a portmanteau of "punkin" (which is a colloquialism for "pumpkin") and "skeleton". However, the correct pronunciation of "Punkleton" is Punk-'''ul'''-ton, rather than Punk-'''leh'''-ton.
+*Punkleton was the first Seasonal Monster:
+**to be introduced to the game, not as a [[Natural Monsters|Natural]]. 
+**to be available out of season.
+**to be added in ''[[Dawn of Fire]]''.
+*Despite being themed around fall, Punkleton actually dislikes cold air.<ref>"The cold air has started to bother the Punkletons and they're already packing their bags, get yours this weekend!" - [https://x.com/SingingMonsters/status/926524551789465600 Tweet] by @SingingMonsters; November 3, 2017.</ref>
+*Punkleton has the lowest breeding time of any Seasonal Monster.
+*The last line of Punkleton's bio used to be "It apparently works, since it is impossible to breed it with any other Monster." With the release of [[Seasonal Shanty]], in which Punkleton can breed with other Monsters, the line was changed to its current revision, along with the addition of "This Monster, like all Seasonal Monsters, can only be bred on the Seasonal Shanty."
+
+==References==
+<references/>
+{{Navbox Monsters|Seasonal|Core}}
+[[ru:Скелетыква]]
+[[Category:Plant Island]]
+[[Category:Seasonal Monsters]]
+[[Category:Gold Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:1 Bed]]

@@ -1,0 +1,130 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Galvana
+|image                 = <gallery>
+Galvana.png|Reborn
+Galvana (Dormant).png|Dormant
+</gallery>
+|msm portrait          = Galvana
+|release date          = 2019-02-28
+|release version       = 2.2.6
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=28}}
+|buying price keys     = 28
+|discount price keys   = '''60% Off:'''<br>11
+|fill price gem        = 6,000
+|fill price wildcard   = 189
+|selling sleeping      = 220,000
+|selling awake         = 4,453,260
+|placement xp          = 1
+|limit                 = 5<br>(Shared with Adults)
+|monster names         = {{List|infobox=True|Ampool|Choc|Electrox|Franken|Ivolta|Joltro|Napsy|Thundorb|Tronic|Xobbuw}}
+|first discovered      = @ahmedmsm0
+|adult version         = {{Imagelink|Adult Galvana}}
+|dawn of fire version  = {{Imagelink/DoF|Galvana}}
+}}
+{{Quote|Even the mightiest of [[Celestials]] has to start somewhere! The revived Galvana enjoys its new found freedom from age-old responsibilities, blissfully unaware that its [[Wubbox|very own creations]] roam the Monster World. Unshackled from the burdens of guardianship, Galvana instead releases its raw Electrical energy through play, even toying with the very orb that contains its power. 
+|Monster Bio}}
+
+==Description==
+'''Galvana''' is a [[Celestial Monsters|Celestial Monster]] representing the [[Electricity Element]] and the month of July. It was added on February 28th, 2019, during [[version 2.2.6]]. Galvana is obtained by being purchased in the [[Market]] for 28 Keys ({{Keys}}) as an inactive statue, which can be revived by zapping all required Monster eggs into it. It has the same Currency production rate as the other young Celestial Monsters. The [[Goals|Goal]] for placing your first Galvana rewards the player with 28 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample:
+[[File:Galvana Memory Sample.mp3]]
+
+Voice actress: [[Sarah Parsons]]
+
+Instrument: Synthesized flute
+
+Galvana sings with Vhamp, and it makes a high-pitched flute sound, as well as a faintly heard "ohh" vocal track. It sounds much like the flute sound heard at the end of the Celestial Island trailer, but without the additional vocal track.
+
+{{VSTHeader}}
+
+The VST for Galvana has not yet been found.
+
+==Reviving==
+The allotted time to fill a Galvana in order to activate is 28 days. If the inventory is not completed in the time the Galvana resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Tweedle|10|Potbelly|10|Noggin|10|Toe Jammer|10|Mammott|10|Kayna|6|Dandidoo|4|Cybop|4|Quibble|4|Pango|4|Shrubb|4|Oaktopus|4|Furcorn|4|Fwog|5|Drumpler|5|Maw|5|Glowl|3|Flowah|3|Stogg|3|Reedling|3|Spunge|3|Thumpies|3|Scups|3|PomPom|3|Congle|3|Pummel|3|Clamble|3|Bowgart|3|T-Rox|3|Barrb|2|Floogull|2|Repatillo|2|Shellbeat|1|Quarrister|1|Deedge|1|Riff|1|Entbrat|1|Tring|1}}
+{{DiamondFilling|Celestial|6,000|189}}
+
+==Income==
+Galvana, like all other Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), and Shards ({{Shards}}), but at no specified rate, although always less than a day. Multiple Galvanas may produce any of these Currencies independently from each other.
+
+==Strategy==
+:''The following section details strategy for powering up Galvana, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+
+This strategy requires all [[Natural Islands|Natural]], [[Natural Islands#Mirror Islands|Mirror Natural]], [[Fire Islands|Fire]] and [[Magical Islands]], as well as [[Breeding Structure#Bonus Breeding Structure|Bonus Breeding Structures]] on all islands.
+
+Since at least half of the [[Encore Events]] that happen during a [[Clubbox]] Event require you to Breed or Incubate to gain Encore, this strategy assumes you would only want to do the breeding process during [[Encore Events#Baking Blast|Baking Blast]] and finish it before the next Encore Event.
+
+Start off by breeding the Quads, as they have the longest breeding times, then breed the Doubles, then the Triples, because the breeding would happen during your sleep, it is recommended to breed [[Shrubb]], [[T-Rox]] and [[Clamble]] on the [[Plant Island|Plant Islands]], [[Pango]], [[Spunge]] and [[Bowgart]] on the [[Cold Island|Cold Islands]], [[Cybop]], [[Congle]] and [[Scups]] on the [[Air Island|Air Islands]], [[Quibble]], [[Reedling]] and [[Pummel]] on the [[Water Island|Water Islands]], [[Dandidoo]], [[PomPom]] and [[Thumpies]] on the [[Earth Island|Earth Islands]], [[Maw]] and [[Glowl]] on [[Fire Oasis]], [[Furcorn]] and [[Flowah]] on [[Light Island]], [[Oaktopus]] on [[Psychic Island]], [[Drumpler]] and [[Stogg]] on [[Faerie Island]] and [[Fwog]] on [[Bone Island]], as to leave Fire Haven open for the Fire Triples.
+
+After all of the Natural Doubles and Triples are zapped, start breeding [[Tweedle]], [[Potbelly]] and [[Kayna]] on any Island that they're on (except for Fire Haven), and finally, zip through all of the [[Noggin]], [[Toe Jammer]] and [[Mammott]] eggs.
+
+==Gallery==
+===In-Game===
+<gallery>
+GalvanaIdle.gif|[[Idle Animations|Idle animation]]
+GalvanaRevival.gif|Revive animation
+MutedGalvana.gif|[[Mute]]d Galvana
+Galvana Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 88 (Sticker Symphony).png|Sticker 88 (Sticker Symphony)
+Sticker 140 (Sticker Symphony).png|Sticker 140 (Sticker Symphony)
+</gallery>
+====Promotions====
+<gallery>
+Galvana Lucky Star Sale Promo (July 2022).jpg|Lucky Star 2022 Promotion (Updated Celestial Sigil)
+Galvana Lucky Star Sale Promo (July 2024).jpg|Lucky Star 2024 Promotion (Sales from this point on are 60% off instead of 20% off)
+Galvana Last Chance Sale Promo (July 2021).jpg|Last Chance 2021 Promotion
+Galvana Last Chance Sale Promo (July 2024).jpg|Last Chance 2024 Promotion (Sales from this point on are 60% off instead of 20% off and Celestial cost while on sale is excluded)
+</gallery>
+===Concept Art===
+<gallery>
+Young Galvana Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+Lady and the Tramp Film Parody (March 2019).jpg|A ''[[Wikipedia:Lady and the Tramp|Lady and the Tramp]]'' parody.
+Galvana (Book of Monsters).png|Book of Monsters Pose
+</gallery>
+
+==Notes==
+*Galvana's name refers to "galvanic," which calls back to Luigi Galvani, one of the earliest researchers in electrical current. Galvani, in parallel with Alessandro Volta, invented the first electrical batteries, which are sometimes described as "galvanic cells" or "voltaic cells." The word "galvanize" has come to mean "shock into moving" (among other things).
+*Galvana was the last Celestial to be released on Celestial Island.
+**Coincidentally, it was also the last Celestial to be released on [[Starhenge]] in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]].
+**It is also the last Celestial in the base game to ascend to its adult form.
+*The flute part of Galvana's sound was teased in the [https://youtu.be/QIjfBrv_-ts Celestial Island trailer].
+*Despite more Fire Monsters being released, Galvana doesn't require the rest of the Fire Elementals. The same applies to [[Furnoss]]. This is because Galvana needs all breedable Natural and Fire Monsters that were currently in the game when it was released, much like how Furnoss needs all breedable Fire Monsters that were currently in the game when ''it'' was released.
+*Galvana requires the most eggs out of any Celestial on Celestial Island.
+*Galvana requires the most unique Monster species' eggs out of any Celestial, and out of any zapping or boxing inventory in the entire game, requiring eggs from 38 unique species of Monsters.
+*Galvana's sound was changed to a vocal and a flute on [[Celestial Island]] instead of only vocal, like on [[Starhenge]].
+*Galvana's arms resemble [[Wubbox]]'s, and the blue orb it stands upon greatly resembles [[Wubbox]]'s power source.
+**In the September 2021 [[Handler Hangout]], it was fully confirmed that Galvana created Wubbox. This was also fully confirmed in MSM Live Episode #017.
+**In MSM Live episode #017, it was ''also'' confirmed that Galvana's orb has involvement with its synthesized flute sound.
+**Galvana also has the possible Monster name "Xobbuw," which is Wubbox's default name, but in reverse.
+**The December 2026 Episode of My Singing Monsters Live reveals that Galvana and Wubbox's blue orb are not the same. Instead, Wubbox's blue orb is a synthetic version of Galvana's orb with the same properties.
+*Galvana and [[Furnoss]] are the only young Celestials to require [[Fire Monsters]].
+*Prior to [[Version History#Version 5.0.0|version 5.0.0]], all Celestials cost Diamonds in the Market. Galvana's price was 150 Diamonds ({{Diamonds}}).
+**The goal reward for placing your first of each Celestial was also a different amount of Diamonds, Galvana's being 50 Diamonds ({{Diamonds}}).
+*The base and powered up prices were previously 88,000 and 4,585,260 ({{Coins}}), but by January 13th, 2026, the price had updated to 22,000 and 4,453,260 Coins ({{Coins}}) respectively.
+
+{{Navbox Monsters|Celestial|Young}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Electricity Element]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Гальвана]]
+[[Category:Common Monsters]]

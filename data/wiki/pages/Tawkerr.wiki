@@ -1,0 +1,226 @@
+{{Infobox Monster
+|title                 = Tawkerr
+|image                 = Tawkerr.png
+|element1              = Legendary
+|class                 = Legendary
+|subclass              = Werdo
+|egg                   = {{Egg|Tawkerr}}
+|msm portrait          = Tawkerr
+|release date          = 2017-03-14
+|release version       = 2.0.4
+|island(s)             = {{IslandsList|Plant Island|Cold Island|Earth Island|Mirror Plant Island|Mirror Cold Island|Mirror Earth Island}}
+|available             = Level 8
+|beds required         = 1
+|size                  = 2 x 2
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Parlsona|Maggpi|Stoowarb|Cryosanthemum|Dragon Tower|Ambered Thing|Leafy Sea Dragon}}
+|liked by              = {{LikesList|Parlsona|Maggpi|Stoowarb}}
+|buying price relics   = 100
+|discount price relics = '''50% Off:'''<br>50
+|selling price coin    = 1,000,000<br>'''50% Off:'''<br>500,000
+|costumes              = {{CostumesList|I Want My Mummy|Detective SherTawk|Stark Raving}}
+|placement xp          = 500,000
+|monster names         = {{List|infobox=True|Anthemy|Ballod|Meastro|Olu|Ovoz|Tonor|Voco}}
+}}
+{{Quote|Unusual among [[Monsters]] for its ability to form actual words and sing them in a way that tells a story, it is with wonder and the love of collaboration that the Tawkerr sings its Monster anthem. Constantly dreaming up new compositions, the Tawkerr enjoys supporting friends in times of need. Leaning too heavily upon its shoulders is not recommended, however, lest its shoulder spikes leave unattractive dents in one's fuzzy pelt, satin jacket, or delicate epidermis.|Monster Bio}}
+
+==Description==
+'''Tawkerr''' is a Werdo available on [[Plant Island|Plant]], [[Cold Island|Cold]], and [[Earth Island]]. It was added alongside [[Parlsona]] on March 14th, 2017 during [[version 2.0.4]]. Tawkerr is obtained by purchasing in the Market for 100 Relics ({{Relics}}). By default, its incubation time is 8 hours long. The [[Goals]] for placing your first Tawkerr on each Island it is on reward the player with 100,000 Coins ({{Coins}}) and 3 Relics ({{Relics}}) each.
+
+The Werdos are one of the best Coin producers on all Islands they inhabit, only being surpassed by [[Rare Wubbox]] (though the Werdos have the advantage of taking up significantly less space).
+
+==Song==
+Audio sample: [[File:Tawkerr Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]]
+
+Like the other Werdos, Tawkerr's contribution to its Island song is it singing in cohesive sentences.
+
+===Plant Island===
+On [[Plant Island]], Tawkerr sings alongside [[Parlsona]] about the lifecycle of plants.
+<blockquote><poem>''[Parlsona sings Verse 1]''
+
+''[Chorus (with Parlsona)]''
+Everything here is alive!
+Everything here is alive!
+
+''[Verse 2]''
+They sleep when it gets cold... and the leaves turn
+They turn red and they turn gold
+They need sunlight, and water, and earth, and the air, to keep them alive!
+That's how plants grow...
+That's how plants grow...
+
+''[Chorus (x2)]''
+
+''[Parlsona sings Bridge]''
+
+''[Chorus]''
+
+''[Verse 3 (with Parlsona)]''
+You plant a seed, it settles in... and then it bursts
+And then it splits, and makes a twin
+Then, there were more
+Look, across the landscape, and you'll find...
+It's just a bunch of plants! (a bunch of plants, a bunch of plants...)</poem></blockquote>
+
+===Cold Island===
+On [[Cold Island]], Tawkerr sings alongside [[Maggpi]] about feeling lonely and being cold.
+<blockquote><poem>''[Maggpi sings Verse 1]''
+
+''[Verse 2]''
+This... is what I live for
+This... is a wondrous chill
+And yes, it can be lonely
+But hey, do what you will
+
+''[Chorus (with Maggpi)]''
+Nobody likes me, everyone's afraid of me
+It's because I am... weird
+Nobody likes me, everyone's afraid of me
+It's because I'm so... cold
+
+''[Verse 3 (with Maggpi) (x2)]''
+Is it cold outside?
+Is it cold outside?
+
+''[Chorus]''</poem></blockquote>
+
+===Earth Island===
+On [[Earth Island]], Tawkerr sings alongside [[Stoowarb]] about being mighty, "building the foundation," and performing "the earthquake."
+
+<blockquote><poem>''[Verse 1 (with Stoowarb)]''
+...Do the earthquake!
+
+''[Verse 2 (with Stoowarb)]''
+Do the earthquake!
+Do the earthquake!
+
+''[Verse 3]''
+I... am a mountain
+You... are my stones
+We come... from the ashes, of where I arose...
+
+''[Verse 4 (with Stoowarb)]''
+And I can be mighty... and you can be strong!
+We build the foundation of where it all comes from!
+Do the earthquake!</poem></blockquote>
+
+==Likes==
+{{MonsterLikes|Tawkerr|Parlsona|8|{{LikesIslands|Plant Island}}|Maggpi|8|{{LikesIslands|Cold Island}}|Stoowarb|8|{{LikesIslands|Earth Island}}|Dragon Tower|20||Ambered Thing|22||Leafy Sea Dragon|20|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Tawkerr|Parlsona|{{LikesIslands|Plant Island}}|Maggpi|{{LikesIslands|Cold Island}}|Stoowarb|{{LikesIslands|Earth Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Tawkerr|I Want My Mummy|Spooktacle}}||25 {{Diamonds}}||45,875 {{Coins}}||October 13th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|Tawkerr|Detective SherTawk|Eggs-Travaganza}}||25 {{Diamonds}}||45,875 {{Coins}}||March 29th, 2023<br>{{Version|3.8.4}}
+|-
+|{{Imagelink|Tawkerr|Stark Raving|SummerSong}}||25 {{Diamonds}}||45,875 {{Coins}}||July 21st, 2021<br>{{Version|3.2.2}}
+|}
+
+Since Tawkerr cannot be bred, the only way of obtaining its permanent Costumes is by buying them. 
+
+It cannot be teleported to [[The Colossingum]], so its Costumes are purely cosmetic.
+
+===Costume Giveaways===
+The Stark Raving Costume has been given away once as part of the [[Monster Summer Camp]] Contest. It could be claimed in the [[Mailbox]] along with a free Tawkerr from August 12th, 2025, to August 19th, 2025.
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|16|20|24|28|32|29,400
+|26|32|39|45|52|47,040
+|39|48|58|68|78|70,560
+|52|65|78|91|104|94,080
+|65|81|97|113|130|117,600
+|78|97|117|136|156|141,120
+|91|113|136|159|182|164,640
+|104|130|156|182|208|188,160
+|117|146|175|204|234|211,680
+|130|162|195|227|260|235,200
+|143|178|214|250|286|258,720
+|156|195|234|273|312|282,240
+|169|211|253|295|338|305,760
+|182|227|273|318|364|329,280
+|196|245|294|343|392|352,800
+|205|256|307|358|410|370,440
+|214|267|321|374|428|385,257
+|220|275|330|385|440|396,815
+|224|280|336|392|448|404,751
+|227|283|340|397|454|408,799
+}}
+=== Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+TawkerrIdle.gif|[[Idle Animations|Idle animation]]
+MutedTawkerr.gif|[[Mute]]d Tawkerr
+Tawkerr Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Plant Island Werdos Release Promo.png|Release promo
+Tawkerr Glitch.png|Glitched Tawkerr with a hand for a mouth
+Tawkerr (Stark Raving) (Old).png|Tawkerr's Stark Raving Costume (pre-4.8.4)
+</gallery>
+
+===Stickers===
+<gallery>
+Sticker 67 (Sticker Symphony).png|Sticker 67 (Sticker Symphony)
+Sticker 57 (Stick(l)er for Detail).png|Sticker 57 (Stick(l)er for Detail)
+Sticker 62 (Stick(l)er for Detail).png|Sticker 62 (Stick(l)er for Detail)
+Sticker 100 (Stick(l)er for Detail).png|Sticker 100 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Legendary Monsters Concept Art.png|Concepts of the Legendary Monsters, Tawkerr, Parlsona and Shugabush
+</gallery>
+===Other===
+<gallery>
+Monster Mythos S1E4 - Detective Tawkerr is on the Case.jpg|Detective Tawkerr in [[Monster Mythos]]
+Tawkerr holding a Relic.png|Tawkerr holding a Relic
+PlayMonster Tawkerr Figure.png|Unreleased PlayMonster figure
+</gallery>
+
+==Notes==
+*Tawkerr's name is presumably a play on the word "talker." It is a nod to the game's original composer, and voice actor for this Monster, [[Dave Kerr]], as well.
+*Tawkerr's song makes Plant Island's song longer.
+**When Tawkerr was released on Cold Island, it did not extend the song. Instead, it changed the last verse.
+*Tawkerr's second verse on Plant Island is identical to Parlsona's third verse.
+**The Plant Island verse where Parlsona and [[Tawkerr]] talk about a twin plant alludes to [[Potbelly]], which is a plant that has two heads.
+*On Plant Island, Tawkerr's song mentions all the Natural Elements (excluding Fire, although sunlight is mentioned, which could refer to it) - Air, Plant, Earth, Water, and Cold, stated in these lines below; (The words in question are '''bolded.''')
+**"They sleep when it gets '''cold'''. And the leaves turn; they turn red and they turn gold. They need sunlight and '''water''' and '''earth''' and the '''air''' to keep them alive. That's how '''plants''' grow! That's how '''''plants''''' grow!"
+**Tawkerr also mentions "Cold" on Cold Island.
+**Tawkerr mentions "Earth" on Earth Island; however, this is through the word "Earthquake."
+*In version 2.0.5, Tawkerr's song on [[Plant Island]] got modified a bit, so Parlsona could be heard more.
+*On November 1st, 2017, Tawkerr was made available on [[Cold Island]].
+*Tawkerr was one of the only Monsters to have a path item in its likes, until all Paths were removed from lists of Monster likes on August 29, 2024.
+*Tawkerr has two [[Fabled Book of Monsters|Book of Monsters]]/[[Memory Game]] [[Memory Game Sounds|sounds]], one for each Island it goes to. Plant Island Tawkerr says "Plants," and Cold Island Tawkerr says "Cold." It does not have this trait on [[Earth Island]], reusing the Cold Island Memory Game sound.
+**It and [[Parlsona]] are the only two monsters with this trait.
+*There was a glitch that when Tawkerr pronounces the "F" sound on Earth Island, its mouth would suddenly turn into one of its hands. This was fixed shortly after.
+*There's a glitch where Tawkerr's arm will disappear while in its [[Spooktacle]] Costume.{{Cite}}
+*On June 25th, 2025, Tawkerr's Stark Raving Costume was given an updated design as part of [[Version History#Version 4.8.4|version 4.8.4]].
+
+{{Navbox Monsters|Legendary|Werdo}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Cold Island]]
+[[Category:Common Monsters]]
+[[Category:Earth Island]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Plant Island]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Тавкер]]

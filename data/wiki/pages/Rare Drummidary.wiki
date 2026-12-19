@@ -1,0 +1,153 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Air
+|element2                 = Plant
+|element3                 = Earth
+|element4                 = Cold
+|element5                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2024-12-11
+|release version          = 4.6.0
+|island(s)                = {{IslandsList|Light Island|Amber Island|Mirror Light Island}}
+|available                = Level 9
+|beds required            = 5
+|size                     = 3 x 3
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|boosted time             = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|enhanced+boosted time    = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{AutoBreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Drummidary|Wynq|Barrb|Incisaur|Piney Tree|Digger|Miniature Island Complex}}
+|liked by                 = {{LikesList|Stogg|Boskus|Glowl|Tring|Bowhead|Rare Phangler|Rare Wynq|Rare Bisonorus|Epic Stogg|Epic Woolabee|Epic Flum Ox|Epic Sneyser}}
+|buying price starpower   = 15,000
+|discount price starpower = '''50% Off:'''<br />7,500
+|unlock price key         = 5
+|unlock price relic       = 2-12
+|selling price coin       = 1,406,250
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 180,000
+|monster names            = {{List|infobox=True|Awdekooza|Daihawche|Druzlar|Eisuh|Klawhbul|Nawgoota|Oguuchi|Schimie|T'ychko|Woodaiko}}
+|first discovered         = Terry Williams
+|regular version          = {{Imagelink|Drummidary}}
+|epic version             = {{imagelink|Epic Drummidary}}
+}}
+{{Quote|Spend enough time with your BFF, and their hobbies are bound to rub off on you. That's just what happened between the rocky Rare forms of the [[Earth]] Top Boss and its [[Rare Noggin|Single-Element pal]]! The Rare Earth Elemental's architectural aspirations led to the construction of a castle-like armor encasing mighty Rare Drummidary, complete with impressive parapets, sturdy brickwork, and even a drawbridge (if you know where to look.) This friendly fortified fortress would make an ideal defence in the event of a siege, but given that Monsters live in times of peace, Rare Drummidary's drums simply act as premium hide-and-go-seek spots for young Monsterlings instead.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quint-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Light Island]] and [[Amber Island]]. It was added alongside [[Hairionette]], [[Epic Strombonin]], [[Rare Bulbo]], and [[Rare Cranchee]] on December 11th, 2024 during [[version 4.6.0]]. As a Rare Quint-Element Fire Monster, it is only available at select times. On Light Island, it is obtained by purchasing from the [[StarShop]] using 15,000 {{Starpower}}. By default, its incubation time is 3 days, 23 hours, and 30 minutes long. As a Rare Quint-Element Monster, {{PAGENAME}} is one of the best Coin producers on Light Island.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a Common [[Drummidary]] that is at least level 4, via the [[Crucible]]. Its successful evolution time is 3 days, 23 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Drummidary|9||Wynq|9|{{LikesIslands|Amber Island}}|Barrb|9|{{LikesIslands|Amber Island}}|Incisaur|9|{{LikesIslands|Amber Island|mystery=true}}|Piney Tree|13|{{LikesIslands|Light Island}}|Digger|15|{{LikesIslands|Light Island}}|Miniature Island Complex|15|{{LikesIslands|Light Island|mystery=true}}}}
+
+''Note: On [[Amber Island]], all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Light Island====
+{{IncomeTable|Coins
+|29|36|43|50|58|29,320
+|46|57|69|80|92|46,074
+|70|87|105|122|140|71,206
+|93|116|139|162|186|94,243
+|116|145|174|203|232|117,280
+|139|173|208|243|278|140,317
+|162|202|243|283|324|163,354
+|186|232|279|325|372|188,486
+|209|261|313|365|418|211,523
+|232|290|348|406|464|234,560
+|255|318|382|446|510|257,597
+|278|347|417|486|556|280,634
+|302|377|453|528|604|305,766
+|325|406|487|568|650|328,803
+|348|435|522|609|696|352,148
+|366|457|549|640|732|369,755
+|380|475|570|665|760|384,398
+|391|488|586|684|782|395,391
+|399|498|598|698|798|403,457
+|403|503|604|705|806|407,895
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|2.70|3.38|4.05|4.73|5.40|3
+|2.89|3.61|4.34|5.05|5.78|3
+|2.99|3.74|4.49|5.23|5.97|3
+|3.10|3.88|4.65|5.43|6.20|4
+|3.20|4.00|4.80|5.60|6.40|4
+|3.31|4.14|4.98|5.80|6.63|4
+|3.43|4.29|5.14|6.00|6.85|4
+|3.55|4.44|5.33|6.21|7.10|4
+|3.68|4.60|5.51|6.44|7.35|4
+|3.80|4.75|5.70|6.65|7.60|4
+|3.94|4.93|5.91|6.89|7.88|5
+|4.08|5.10|6.11|7.14|8.15|5
+|4.23|5.29|6.34|7.40|8.45|5
+|4.36|5.45|6.55|7.64|8.73|5
+|4.51|5.64|6.78|7.90|9.03|5
+|4.68|5.85|7.01|8.19|9.35|5
+|4.84|6.05|7.26|8.47|9.68|5
+|5.00|6.25|7.50|8.75|10.00|6
+|5.19|6.49|7.79|8.98|10.38|6
+|5.36|6.70|8.05|9.39|10.73|6
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareDrummidaryIdle.gif|[[Idle Animations|Idle animation]]
+RareDrummidaryEvolution.gif|[[Evolution]] animation
+MutedRareDrummidary.gif|[[Mute]]d Rare Drummidary
+Rare Drummidary Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Drummidary Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Rare Drummidary Concept Art.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+Rare Drummidary and Noggin Photo.png|A photo of Rare Drummidary and Rare Noggin
+Paironormal Activity - Extravagant Castle Interior.jpeg|Teaser in the Paironormal Activity [[Trailers|trailer]].
+</gallery>
+
+==Notes==
+*{{PAGENAME}}, like all Rare Fire Quints, has the longest incubating and evolution time out of any Monster in the game, at 3 days, 23 hours, and 30 minutes.
+*{{PAGENAME}} was the last Rare Fire Monster to be added to the game.
+*{{PAGENAME}}'s bio mentions its friendship with [[Rare Noggin]]. They also both have architectural theming, with {{PAGENAME}} being based on a castle and Rare Noggin having aspirations to be a building block of a greater structure.
+**It's also the only Rare Fire Quint whose connection with its Rare Single-Element counterpart includes a direct mention of the latter via description.
+**Rare Drummidary and Rare Noggin's bios both include a joke about their butts. Rare Drummidary's bio mentions a "drawbridge," while Rare Noggin's bio in [[My Singing Monsters Composer]] implies that it has a hole.
+
+{{Navbox Monsters|Fire|Quint|Rare}}
+[[Category:Amber Island]]
+[[Category:Fire Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Fire Element]]
+[[Category:Cold Element]]
+[[Category:Plant Element]]
+[[Category:Quint Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Light Island]]
+[[Category:5 Beds]]
+[[Category:StarShop]]
+[[ru:Друммидан#Редкий]]

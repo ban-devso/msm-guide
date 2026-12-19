@@ -1,0 +1,139 @@
+{{Infobox Monster
+|title                = {{PAGENAME}} 
+|image                = {{PAGENAME}}.png
+|element1             = Bone 
+|class                = Epic
+|subclass             = Magical
+|egg                  = {{Egg|{{PAGENAME}}}}
+|msm portrait         = {{PAGENAME}}
+|release date         = 2025-10-29
+|release version      = 5.1.0
+|island(s)            = {{IslandsList|Bone Island|Magical Sanctum|Magical Nexus|Mirror Bone Island}}
+|available            = Level 9 
+|beds required        = 1 
+|size                 = 1 x 1
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|orb incubation time  = {{TransposeTime}}
+|likes                = {{LikesList|Phangler|G'day|Leafy Sea Dragon|Striking Bulbs|Cave Crystal Teleporter}}
+|transpose price gem  = 10
+|buying price gem     = '''Bone:'''<br>300 
+|buying price gem 2   = '''Sanctum:'''<br>425
+|selling price coin   = '''Bone:'''<br>225,000
+|selling price shard  = '''Sanctum:'''<br>40
+|selling price shard 2= '''Nexus:'''<br>6,000
+|placement xp         = 1,000
+|monster names        = {{List|infobox=True|Ainzool|Barbonza|Flurrill|Krakibb|Mulatorkk|Nekrawl|Sanzz|Skotuh|Sternarion|Zagat}}
+|first discovered     = Monkbot
+|regular version      = {{Imagelink|Clackula}}
+|rare version         = {{Imagelink|Rare Clackula}}
+}}
+{{Quote|True nobility comes with the most popped of collars. Epic Clackula sometimes makes outrageous claims, like how it invented the Excla-monster mark or how the hexagon is the best shape. Because it has such good manners, the other monsters are happy to let it slide, since Epic Clackula's mollusk-like appendages grow only the finest of pearlescent bobbles that it gifts to Monsters who play along with its claims. Its osseous eye-stalks allow it to keep a 360 degree view of its surroundings to make sure it's always aware of surrounding fanciness!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Epic Monsters|Epic]] [[Magical Monsters|Magical Monster]]. It was the first Epic Magical Monster to be added to the game. It was added alongside [[Epic Blipsqueak]] on October 29th, 2025 during [[version 5.1.0]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Plinkajou]] and [[Denchuhs]]. By default, its breeding time is 20 hours and 6 minutes long. Although an Epic Monster, {{PAGENAME}} still does not have high Coin production. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On [[Magical Sanctum]], {{PAGENAME}} is best obtained by teleporting when reaching level 15 or by breeding [[Enchantling]] and [[Osstax]]. {{PAGENAME}} has a high Shard production compared to [[Magical Sanctum#Strategy|other Monsters]] on Magical Sanctum.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 10 Diamonds ({{Diamonds}}) once fed to level 18. Its Transposing time is 1 day, 14 hours, and 6 minutes long. Unlike Bone Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Bone Island|Plinkajou|Denchuhs|Top}}
+{{BreedingCombo/Entry|island=Magical Sanctum|Enchantling|Osstax|End}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+===Availability===
+{{Availability|Epic Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Phangler|9|{{LikesIslands|Bone Island}}|G'day|9|{{LikesIslands|Magical Sanctum}}|Leafy Sea Dragon|20||Striking Bulbs|25||Cave Crystal Teleporter|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+====Bone Island====
+{{IncomeTable|Coins 
+|6|7|9|10|12|86
+|9|11|13|15|18|135
+|15|18|22|26|30|209
+|19|23|28|33|38|276
+|24|30|36|42|48|344
+|29|36|43|50|58|412
+|33|41|49|57|66|479
+|39|48|58|68|78|553
+|43|53|64|75|86|620
+|48|60|72|84|96|688
+|53|66|79|92|106|756
+|57|71|85|99|114|823
+|63|78|94|110|126|897
+|67|83|100|117|134|964
+|72|90|108|126|144|1,033
+|76|95|114|133|152|1,085
+|79|98|118|138|158|1,127
+|81|101|121|141|162|1,160
+|83|103|124|145|166|1,183
+|83|103|124|145|166|1,196
+}}
+====Magical Sanctum====
+{{IncomeTable|Shards
+|3|3|4|5|6|32
+|5|6|7|8|10|50
+|7|8|10|12|14|78
+|10|12|15|17|20|103
+|12|15|18|21|24|128
+|14|17|21|24|28|153
+|17|21|25|29|34|178
+|19|23|28|33|38|206
+|22|27|33|38|44|231
+|24|30|36|42|48|256
+|26|32|39|45|52|281
+|29|36|43|50|58|306
+|31|38|46|54|62|334
+|34|42|51|59|68|359
+|36|45|54|63|72|384
+|38|47|57|66|76|404
+|39|48|58|68|78|420
+|40|50|60|70|80|432
+|41|51|61|71|82|440
+|42|52|63|73|84|445
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+<gallery>
+EpicClackulaIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicClackula.gif|[[Mute]]d Epic Clackula
+Epic Clackula Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Clackula Release Promo.png|Release Promo
+Beat Hereafter 2025 Currency Sale Promo.png|Currency promotion, featuring Epic Clackula
+</gallery>
+
+==Notes==
+*Epic Clackula is the first Epic Magical Monster to be added to the game. 
+**In contrast, Clackula is the first Single-Elemental Magical to get an Epic Variant, while being the last one to get a Rare variant.
+*The line in its bio about "outrageous claims" may be a reference to Austin Powers, in which the character Dr. Evil claims his father made similar outrageous claims such as "inventing the question mark".
+**The remark that hexagon is the best shape may be a reference to the fact that the same version also released the Minor Mode [[Paironormal Carnival]], which is apparently related to hexagons.
+
+{{Navbox Monsters|Magical|Single|Epic}}
+[[Category:1 Bed]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Bone Element]]
+[[Category:Bone Island]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Magical Sanctum]]
+[[Category:Monsters with Families]]
+[[Category:Single Element Monsters]]
+[[ru:Цокула#Эпический]]

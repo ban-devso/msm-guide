@@ -1,0 +1,123 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Fire
+|element2           = Light
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-04-17
+|release version    = 4.2.1
+|island(s)          = {{IslandsList|Light Island|Magical Nexus|Mirror Light Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Pluckbill|Englobulated F.U.M.|Elmenco Stump|Orb of Aklino}}
+|liked by           = {{LikesList|Mammott}}
+|buying price gem   = 250
+|transpose price gem= 10
+|selling price coin = 187,500
+|selling price shard= '''Nexus:'''<br>4,000
+|placement xp       = 5,000
+|monster names      = {{List|infobox=True|Asteryt|Bilayak|Bilicato|Blumineer|Dorthena|Platbeek|Quasalar|Starawti|Summtar|Wilbluck}}
+|first discovered   = okroshka
+|regular version    = {{Imagelink|Pluckbill}}
+}}
+{{Quote|At one point in time, a [[Pluckbill]] sighting was quite rare, and this was especially true of the Rare Pluckbill. The migrations of the [[Phosphora]] [[Titans|Titan]] were more aimless back then, and less directed by the Aurora Monstralis, the stardust of which Pluckbills need to craft their strings. Rare Pluckbills have an additional adaptation: to give their strings a saffron color, they must mix a special residue from the Titan's nodules that is only harvestable with long-term exposure to the Aurora's ultraviolet rays. After becoming aware of this vulnerability to environmental change, Phosphora disciplined itself to follow the Aurora closely, and focused on the conservation of [[Light Island|Light Island's]] native species.|Monster Bio}} 
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[X'rt]], [[Pentumbra]], and [[Epic Viveine]] on April 17th, 2024 during [[Version History#Version 4.2.1|version 4.2.1]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 12 hours and 30 minutes long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 10 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 6 hours, and 30 minutes long. Unlike Light Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Pluckbill]]. The combination is:
+{{BreedingCombo|Kayna|Fluoress}}
+
+Any kind of breeding attempt which includes a Common Pluckbill may fail, and give a {{PAGENAME}} as a result instead of the Common Pluckbill. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Blow't|Pluckbill}}
+''(Best choice, slight chance of getting a [[Blow't]]. Can also result in [[Epic Drummidary]] if available.)''
+{{BreedingCombo|Pluckbill|Mammott}} 
+''(Good choice, if [[Mammott]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]], chance of getting a [[Fiddlement]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Pluckbill|9||Englobulated F.U.M.|24||Elmenco Stump|13||Orb of Aklino|20|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|633
+|16|20|24|28|32|995
+|24|30|36|42|48|1,537
+|32|40|48|56|64|2,035
+|40|50|60|70|80|2,532
+|48|60|72|84|96|3,029
+|56|70|84|98|112|3,527
+|64|80|96|112|128|4,069
+|72|90|108|126|144|4,567
+|80|100|120|140|160|5,064
+|88|110|132|154|176|5,561
+|96|120|144|168|192|6,059
+|104|130|156|182|208|6,601
+|112|140|168|196|224|7,099
+|120|150|180|210|240|7,603
+|126|157|189|220|252|7,983
+|131|163|196|229|262|8,299
+|135|168|202|236|270|8,536
+|138|172|207|241|276|8,710
+|139|173|208|243|278|8,806
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|2|Adult Loodvigg|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+<gallery>
+RarePluckbillIdle.gif|[[Idle Animations|Idle animation]]
+MutedRarePluckbill.gif|[[Mute]]d Rare Pluckbill
+Rare Pluckbill Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Pluckbill Release Promo.png|Release Promo
+Echoes of Eco 2024 Login Screen.png|[[Login Screen]] Teaser (Behind Logo)
+Rare Pluckbill's mouth.png|Rare Pluckbill opening its mouth in a "Bright Side" promotion
+</gallery>
+
+==Notes==
+*{{PAGENAME}} is the first Rare Magical Monster to be added after [[Magical Nexus|Magical Nexus's]] release.
+**It is also the last Rare Double-Element Magical to have the [[Fire Element]].
+*{{PAGENAME}} released in [[Echoes of Eco]] 2024. Fittingly, its bio mentions the protection and conservation of its species.
+**In real life, the platypus's status is "Near Threatened", according to the [[wikipedia:International_Union_for_Conservation_of_Nature|International Union for Conservation of Nature]].
+*{{PAGENAME}} not having a visible mouth comes from the [[Concept Art]] that inspired Common [[Pluckbill]].
+
+{{Navbox Monsters|Magical|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Light Island]]
+[[Category:Fire Element]]
+[[Category:Light Element]]
+[[Category:Double Element Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Nexus]]
+[[Category:2 Beds]]
+[[ru:Клювострун#Редкий]]

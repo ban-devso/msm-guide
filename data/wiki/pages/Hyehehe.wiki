@@ -1,0 +1,237 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Hyehehe
+|image                 = Hyehehe.png
+|element1              = Mythical
+|class                 = Mythical
+|egg                   = {{Egg|Hyehehe}}
+|msm portrait          = Hyehehe
+|release date          = 2023-02-15
+|release version       = 3.8.2
+|available             = Level 9
+|island(s)             = {{IslandsList|Earth Island|Mythical Island|Mirror Earth Island}}
+|beds required         = 3
+|size                  = 2x2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Epic Drumpler|Cherubble|Englobulated F.U.M.|Optiglowbe|Thumpies Totem}}
+|liked by              = {{LikesList|Cherubble|Wheezel|Rare Hyehehe|Epic Wubbox (Earth Island)}}
+|buying price gem      = '''Earth:'''<br>225
+|buying price gem 2    = '''Mythical:'''<br>500
+|discount price gem    = '''50% Off<br>(Earth):'''<br>112
+|discount price gem 2  = '''50% Off<br>(Mythical):'''<br>250
+|selling price coin    = 168,750
+|costumes              = {{CostumesList|Snicker Snorkel}}
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Awsmask|Boogley|Cathedrocks|Cleck|Fauxx|Hyehehehehehe|Iggy|Lancer|Lolo|mOnStErP05_nIcKnAmE1|Ragtaggedy|T-Rox|Tung|YucKLeS}}
+|first discovered      = Ash
+|rare version          = {{Imagelink|Rare Hyehehe}}
+|epic version          = {{Imagelink|Epic Hyehehe}}
+|dawn of fire version  = {{Imagelink/DoF|Hyehehe|Young}}
+}}
+{{Quote|If misfortune befalls you and you hear a snickering laugh nearby, you've been pranked by the one and only Hyehehe. This triple-eared trickster revels in the hot and humid weather patterns characteristic of [[Earth Island]], and uses it as a base of operations for its scheming. The Monster adorns its motley coat with a range of foreign symbols observed from the human world, and styles itself as a kind of court jester for its own world. In a startling turn of events, it was recently ascertained that the former #1 prankster of the [[Monster World]], the [[Hoola]], is actually Hyehehe's disciple! The [[Seasonal Monsters|Seasonal]] learned everything it knows about hoodwinking other Monsters from the cackling [[Mythical Monsters|Mythical]] who shares its preferred habitat. It's also believed that this jokester was responsible for popularizing the name '[[Hahoo]]' for the foremost stone scribe - turns out that's not the [[Titans|Titan]]'s real name at all! The Hyehehe is named, of course, after the iconic laughing call it makes as it dances… although in the [[SummerSong|summer months]], it has been known to emit a low ha.|Monster Bio}}
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show Other Bios" data-collapsetext="Hide Other Bios">
+<br>
+{{Quote|Hyehehe, high Monster overlord of all realms of the multiverse, keeper of the Clangor Keys, gravest ennui of the Stone Scribes (and a suitably stupendous surprise) has graced you with its presence. This Mythical is definitely way cooler and smarter than a certain Monster-Handler who is forced to wear a hat because he's {{Sic}} losing his hair.|2=[https://www.youtube.com/watch?v=rNULbP9YpYg Surely You Jest trailer]}}
+</div>
+
+==Description==
+'''Hyehehe''' (/ˈhjɛhɛhɛ/ ''h-YEH-he-he'') is a [[Mythical Monsters|Mythical Monster]] that is first found on [[Earth Island]] and can be [[Teleporting|teleported]] to [[Mythical Island]] once fed to level 15. It was designed by Quinn Kleinhans (QuinnQwerty), who pledged for the [[Creator Experience#Ultimate Creator Experience|Ultimate Creator Experience]] in [[My Singing Monsters: The Board Game]] Kickstarter. It was added alongside [[Wheezel]] and [[Epic Humbug]] on February 15th, 2023 during [[Version 3.8.2]]. Hyehehe is obtained by breeding [[Thumpies]] and [[PomPom]] on Earth Island. By default, its breeding time is 1 day and 4 hours long. Despite being an elusive Mythical Monster, Hyehehe does not have a high Coin production. The [[Goals|Goal]] for placing your first Hyehehe rewards the player with 5 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Samples:
+
+Cackle (with brief organ) (Memory Game; Earth Island): [[File:Hyehehe Memory Sample.mp3]]
+
+Organ and Distortion (Earth Island): [[File:Hyehehe Organ Earth.mp3]]
+
+Voice actor: [[Matt Stewart|Matthew J. Stewart]]
+
+Instrument: Electric organ
+
+Hyehehe makes the sound of an electronic organ. On some notes, a distortion effect is added to it. Hyehehe also blurts out a mischievous echoing cackle when it briefly stops playing the organ.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Mythical Island}}
+|
+*Track 1: D, Gm/D, Dbm#5, Gm/D, Dbm#5<.
+*Track 2:  D/A, E, D/A, E
+|}
+
+{{VSTHeader}}
+VST: PLAY/Opus<br>
+Sound Library: EastWest Goliath<br>
+Path: Vintage Organs<br>
+'''Earth Island'''<br>
+Presets: B3 rock organ MOD & B3 rock organ P2 MOD<br>
+'''Mythical Island'''<br>
+Preset: B3 jazz organ P2 MOD & B3 rock organ MOD
+
+;Effects
+VST: kHs Distortion
+
+==Breeding==
+On [[Earth Island]], Hyehehe can be obtained by breeding Thumpies and PomPom. Note that it's not a 100% success rate, but the chances can be increased with [[Wishing Torch|Wishing Torches]].
+{{BreedingCombo|Thumpies|PomPom}}
+''(Note that this combo can result in [[Rare Thumpies]], [[Rare PomPom]], [[Rare Tweedle]], or [[Rare Mammott]] if they’re available.)''
+
+On [[Mythical Island]], a duplicate Hyehehe can be obtained via unsuccessful breeding for a [[Wheezel]], which has only one combination: 
+{{BreedingCombo|Cataliszt|Hyehehe}}
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Cataliszt|Wheezel}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Wheezel}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Cherubble}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Sporerow}}
+<!--New combos should be placed above this line-->
+{{UsedInBreeding/Entry|Cataliszt|Hyehehe}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Hyehehe}}
+{{UsedInBreeding/Entry|Cataliszt|Cataliszt}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Cataliszt}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Cataliszt}}
+|-
+|}
+
+==Likes==
+{{MonsterLikes|Hyehehe|Epic Drumpler|7|{{LikesIslands|Earth Island}}|Cherubble|9|{{LikesIslands|Mythical Island}}|Englobulated F.U.M.|24||Optiglowbe|10||Thumpies Totem|14|{{LikesIslands|mystery=true}}}}
+
+''Note: [[Epic Drumpler]] is only obtainable for a limited time, and it may not be possible to get Hyehehe to 100% happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Hyehehe|Cherubble|{{LikesIslands|Mythical Island}}|Wheezel|{{LikesIslands|Mythical Island}}|Rare Hyehehe||Epic Wubbox (Earth Island)|{{LikesIslands|Earth Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Hyehehe|Snicker Snorkel|SummerSong}}||40 {{Diamonds}}||75,000 {{Coins}}||July 17th, 2024<br>{{Version|4.3.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|4|5|6|7|8|7,094
+|6|7|9|10|12|11,148
+|9|11|13|15|18|17,229
+|12|15|18|21|24|22,803
+|15|18|22|26|30|28,377
+|18|22|27|31|36|33,951
+|21|26|31|36|42|39,525
+|24|30|36|42|48|45,606
+|27|33|40|47|54|51,180
+|30|37|45|52|60|56,754
+|33|41|49|57|66|62,328
+|36|45|54|63|72|67,902
+|39|48|58|68|78|73,983
+|42|52|63|73|84|79,557
+|45|56|67|78|90|85,206
+|47|58|70|82|94|89,466
+|49|61|73|85|98|93,009
+|50|62|75|87|100|95,669
+|51|63|76|89|102|97,621
+|52|65|78|91|104|98,695
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Vhamp|3}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Hyehehe is not required for the Celestial to ascend. Also note that [[Mythical Monsters]], like Hyehehe, cannot be zapped from [[Mythical Island]].
+
+==Gallery==
+===In-Game===
+<gallery>
+HyeheheIdle.gif|[[Idle Animations|Idle animation]]
+MutedHyehehe.gif|[[Mute]]d Hyehehe
+Hyehehe Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Hyehehe Release Promo.png|Release Promo
+</gallery>
+===Stickers===
+<gallery>
+Sticker 127 (Sticker Symphony).png|Sticker 127 (Sticker Symphony)
+Sticker 60 (Summery Stickers).png|Sticker 60 (Summery Stickers)
+Sticker 128 (Summery Stickers).png|Sticker 128 (Summery Stickers)
+Sticker 135 (Stick(l)er for Detail).png|Sticker 135 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Hyehehe Concept Art 2.jpg|Concept Art
+Hyehehe Concept Art.png|More Concept Art
+Hyehehe Concept Art 3.png|Even more Concept Art
+</gallery>
+===Merchandise===
+<gallery>
+Makeship Hyehehe Plush.png|Makeship plush
+</gallery>
+===Other===
+<gallery>
+Earth Island Mythical Trailer
+Hyehehe Wordmark.png|Wordmark
+Hyehehe Constellation Teaser.png|Hyehehe's constellation teaser in the Living the Dream [[Trailers|trailer]].
+Hyehehe in a box.png|Hyehehe in a box, from the "Surely We Jest" video
+The Funny.jpg|Hyehehe inside a cardboard box
+Pop Quiz - Hyehehe (2.18.23).jpg|Hyehehe presenting the Monsterple Choice pop quiz
+Monster Mythos S1E1 - Hyehehe Tickles.png|Hyehehe tickling Rare Yawstrich in [[Monster Mythos]]
+Mythicals Dreaming About Dreamythicals.jpg|Hyehehe dreaming about its Dreamythical, [[Wheezel]].
+Hyehehe Hehe.gif|Hyehehe laughing (A sticker from the My Singing Monsters Official Discord Server)
+</gallery>
+
+==Notes== 
+*Its name is a portmanteau of the word "hyena" and the onomatopoeia "hehehe", used when someone is mischievously laughing.
+*Hyehehe emitting "a low ha" in the summer months is a reference to the Hawaiian word "aloha", which is used as a greeting, as well as a goodbye. This is most likely because Hawaii is associated with summer vacations.
+*Hyehehe is the first Mythical since [[G'joob]] and [[Yawstrich]] to like a Decoration that isn't a [[Creator Experience]] Decoration, that being the [[Thumpies Totem]].
+*It, [[Epic Glowl]], [[Epic Flowah]] (on [[Fire Haven]] only), and [[Epic TooToo]] are the only four Monsters to like an [[Epic Monsters|Epic Monster]].
+*Hyehehe and [[Wheezel]] together bear the four playing card suits: Hyehehe has Spades and Diamonds, while Wheezel has Hearts and Clubs.
+*Although different, an organ sound existed in the [[My Singing Monsters Playground]] Earth Island Theme before Hyehehe was added.
+*It is one of the few Monsters that have broken the fourth wall, being able to hide [[Seasonal Shanty]] from Monster-Handler Matt's in-game [[Map]], vandalizing the [[Earth Island]] icon in the same map, and seemingly able to change its bio. (as well as possibly giving T-Rox in DoF the nicknames of "T-Rox" and "New Monster")
+*Hyehehe was released the day before its creator's birthday.
+*In the [https://www.youtube.com/watch?v=rNULbP9YpYg Surely You Jest trailer], the reveal trailer for Hyehehe, the currency can be seen with letters in it, spelling "qu1nn w45 h323", or, without the substituted numbers, "quinn was here", with Quinn being Hyehehe's creator.
+*Hyehehe is a plush creature, meaning if unsewed it would be filled with nothing but cotton, as stated by its creator, QuinnQwerty.
+* Hyehehe and [[Cherubble]] like each other in-game. This is mainly because both creators, Quinn and Erik, are friends in real life.
+*Hyehehe is the first and only Monster to extend Earth Island's song.
+*A group of Hyehehes is called a cackle. This is also what a group of hyenas is called in real life, and Hyehehe is based on a hyena.
+*Hyehehe is the second Monster to have a nickname that is also the name of another Monster, this being [[T-Rox]]. The first one was [[Gheegur]] with the nickname "[[Cahoot]]". 
+**Note that Gheegur was released before Cahoot, but Hyehehe was released after T-Rox.
+*In episode 5 of Quick Questions with [[Tyson McGavin|Monster-Handler Tyson]], it is revealed that Hyehehe's ears are connected to its lungs.
+*Quinn has confirmed that biologically, Hyehehe's closest living relative (that's been discovered) is [[Plinkajou]].
+*Hyehehe's name was used for one of Quinn's Monsters before it was revealed.
+*Hyehehe is currently the only Monster species to make its series debut on [[Mirror Earth Island]], as every other Earth Island Monster species had been released before Mirror Islands were introduced.
+*Hyehehe's first Earth Island track has 48 beats when counting in 4/4 time, making it one of the few tracks with an amount of beats that is not a power of 2.
+*Since the release of the Fire Expansion, Hyehehe is the only Mythical to be on an island that doesn't have the [[Water Element]].
+*Hyehehe was the last single [[Mythical Element]] Monster to receive an [[Epic Hyehehe|Epic variant]].
+*Some of Hyehehe's names that were suggested by its creator did not make the cut or were removed after release;
+**For Names that Hadn't made the Cut
+***"New Monster" as "it was too convincing of a fake bug"
+***"Chatterchomp" and "Monchur" were "removed to make room for the game bug fakeout nicknames"
+**For the Only Removed Nickname;
+***Jazobell was Removed after Mantis (Who Made/Owned Jazobell) Committed a Felony
+
+{{Navbox Monsters|Mythical|Single}}
+[[Category:Earth Island]]
+[[Category:Collaborations]]
+[[Category:Mythical Monsters]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Common Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[ru:Гиехехе]]
+[[Category:Monsters with Costumes]]

@@ -1,0 +1,117 @@
+{{Infobox Monster
+|title              = Rare Xyster
+|image              = <gallery>
+Rare Xyster.png|Idle
+Rare Xyster (Playing).png|Playing
+</gallery>
+|element1           = Psychic
+|element2           = Bone
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|Rare Xyster}}
+|msm portrait       = Rare Xyster
+|release date       = 2023-01-18
+|release version    = 3.8.1
+|island(s)          = {{IslandsList|Magical Sanctum}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2 x 2 
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Xyster|Digger|Odd-o-Mobile|Swurlee Tree}}
+|liked by           = {{LikesList|Clackula|Carillong}}
+|buying price gem   = 300
+|selling price shard= 200
+|placement xp       = 50,000
+|monster names      = {{List|infobox=True|Condyl|Desmand|Dwarp|Gansu|Medogg|Rotrichus|Scalop|Scaptoc|Urops|Varpa}}
+|first discovered   = ConeLord
+|regular version    = {{Imagelink|Xyster}}
+}}
+{{Quote|Lacking the elongate antlers of the [[Xyster|Common Xyster]], this [[Rare Monsters|Rare]] [[Magical Monsters|Magical]] nevertheless has adapted itself to collect the thoughts of nearby beings. That said, it sets its sights on a much bigger target than mere Monsters - it can listen in on the ruminations of the [[Enchantler]] itself! The Rare Xyster is able to accomplish this via various villi covering its body that maximize surface contact as it tunnels through the pores of the [[Titans|Titan]].|Monster Bio}}
+
+==Description==
+'''Rare Xyster''' is a Double-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]].  It was added on January 18th, 2023 during [[Version 3.8.1]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 2 hours, and 30 minutes long. Although a Rare Monster, Rare Xyster still does not have high Shard production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Xyster''' can be bred the same way as a Common [[Xyster]]. The combination is:
+{{BreedingCombo|Theremind|Clackula}}
+
+Any kind of breeding attempt which includes a Common Xyster may fail, and give a Rare Xyster as a result instead of the Common Xyster. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Xyster|Enchantling}}
+''(Best choice, 100% chance of a Xyster.)''
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Xyster and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Xyster is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|Rare Xyster|Xyster|9||Digger|15||Odd-o-Mobile|15||Swurlee Tree|17|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|31
+|5|6|7|8|10|49
+|8|10|12|14|16|76
+|11|13|16|19|22|101
+|14|17|21|24|28|126
+|17|21|25|29|34|151
+|20|25|30|35|40|176
+|23|28|34|40|46|203
+|26|32|39|45|52|228
+|29|36|43|50|58|253
+|32|40|48|56|64|278
+|35|43|52|61|70|303
+|38|47|57|66|76|330
+|41|51|61|71|82|355
+|44|55|66|77|88|380
+|46|57|69|80|92|399
+|48|60|72|84|96|415
+|49|61|73|85|98|427
+|50|62|75|87|100|436
+|51|63|76|89|102|441
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Syncopite|2|Adult Loodvigg|2|Adult Plixie|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Xyster is not required for the Celestial to ascend.
+
+==Gallery==
+<gallery>
+RareXysterIdle.gif|[[Idle Animation|Idle animation]]
+MutedRareXyster.gif|[[Mute]]d Rare Xyster
+Rare Xyster Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Xyster Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Rare Xyster was the first [[Magical Monsters#Rare Magical Hybrids|Rare Pure Magical Hybrid]] to be added to the game, as well as the only one added in 2023.
+*Rare Xyster was the first Non-Mythical Monster to like a [[Creator Experience]] Decoration, that being the [[Odd-o-Mobile]].
+**It is also the first Rare Monster to like the Odd-o-Mobile.
+*Rare Xyster was the first Rare Monster that could be Zapped before its Common form, as while none of the Common Monsters on [[Magical Sanctum]] are used for any Monster's inventory on any of the Zapping Islands, Certain Adult Celestials have Flex Eggs that can be filled by Rare Double-Element Pure Magicals.
+
+{{Navbox Monsters|Magical|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Psychic Element]]
+[[Category:Bone Element]]
+[[Category:Magical Sanctum]]
+[[Category:Endemic Monsters]]
+[[Category:Monsters with Families]]
+[[Category:2 Beds]]
+[[ru:Змеитца#Редкая]]

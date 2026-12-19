@@ -1,0 +1,120 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Earth
+|element2           = Faerie
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2023-03-29
+|release version    = 3.8.4
+|island(s)          = {{IslandsList|Faerie Island|Magical Nexus|Mirror Faerie Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|HippityHop|Shrini|Mount Knottshurr|Ambered Thing}}
+|liked by           = {{LikesList|Ziggurab|Epic Mammott}}
+|transpose price gem= 10
+|buying price gem   = 250
+|selling price coin = 187,500
+|selling price shard= '''Nexus:'''<br>4,000
+|placement xp       = 5,000
+|monster names      = {{List|infobox=True|ErLang|GuuTaa|NiVei|PratInc|SchmitZee|ScoPol|StrigGy|TewWey|TyTo|UnctAtis}}
+|first discovered   = Tanner
+|regular version    = {{Imagelink|HippityHop}}
+}}
+{{Quote|Rare HippityHops strive to produce the purest, cleanest mouthy beats possible, without any rustling or flapping of its droopy sleeve furthers. That's why these Rare Magicals have evolved tiny serrations on the edges of their furthers that help break up the flow of air over its arms and body and reduce excess noise. They also sprout a secondary set of ears, all tipped with the same sensory organs used to navigate their underground tunnels - except these ones fold downwards, pointing at their facial discs to provide valuable acoustic feedback in performance mode.|Monster Bio}} 
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added on March 29th, 2023 during [[Version 3.8.4]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 12 hours and 30 minutes long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 10 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 6 hours, 30 minutes long. Unlike Faerie Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[HippityHop]]. The combination is:
+{{BreedingCombo|Noggin|Floot Fly}}
+
+Any kind of breeding attempt which includes a Common HippityHop may fail, and give a {{PAGENAME}} as a result instead of the Common HippityHop. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|HippityHop|Pladdie}}
+''(Best choice, slight chance of getting a [[Pladdie]], may result in an [[Epic Ffidyll]] if available.)''
+{{BreedingCombo|HippityHop|Noggin}} 
+''(Good choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|HippityHop|9||Shrini|17||Mount Knottshurr|16||Ambered Thing|22|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|546
+|14|17|21|24|28|858
+|22|27|33|38|44|1,326
+|29|36|43|50|58|1,755
+|36|45|54|63|72|2,184
+|43|53|64|75|86|2,613
+|50|62|75|87|100|3,042
+|58|72|87|101|116|3,510
+|65|81|97|113|130|3,939
+|72|90|108|126|144|4,368
+|79|98|118|138|158|4,797
+|86|107|129|150|172|5,226
+|94|117|141|164|188|5,694
+|101|126|151|176|202|6,123
+|108|135|162|189|216|6,558
+|113|141|169|197|226|6,886
+|117|146|175|204|234|7,159
+|120|150|180|210|240|7,364
+|122|152|183|213|244|7,514
+|123|153|184|215|246|7,597
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Scaratar|2|Adult Loodvigg|1|Adult Torrt|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+<gallery>
+RareHippityHopIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareHippityHop.gif|[[Mute]]d Rare HippityHop
+Rare HippityHop Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare HippityHop Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} seems to be based off a [[wikipedia:Barn_owl|Barn owl]].
+**It has a face composed of white skin and has brown fur on it's body, like the barn owl does.
+**Almost all of the default names it has reference species of barn owls.
+*According to the [[Eggs-Travaganza]] 2023 Monster-Handler Short, {{PAGENAME}} released because 2023 was the Year of the [[Blabbit]] (Year of the Rabbit in the Human World).
+
+{{Navbox Monsters|Magical|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Faerie Island]]
+[[Category:Magical Nexus]]
+[[Category:Earth Element]]
+[[Category:Faerie Element]]
+[[Category:Double Element Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:2 Beds]]
+[[ru:Хиппити-хоп#Редкий]]

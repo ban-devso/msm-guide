@@ -1,0 +1,162 @@
+{{Infobox Monster
+|title               = Rare Ghazt
+|image               = Rare Ghazt.png
+|element1            = Plasma
+|class               = Rare
+|subclass            = Ethereal
+|egg                 = {{Egg|Rare Ghazt}}
+|msm portrait        = Rare Ghazt
+|release date        = 2016-04-22
+|release version     = 1.4.0
+|island(s)           = {{IslandsList|Plant Island|Ethereal Island|Mirror Plant Island|Plasma Islet}}
+|available           = Level 9
+|beds required       = 5
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time        = '''Plant:'''<br>{{BreedingTime}}<br>'''Ethereal/<br>Plasma:'''<br>{{BreedingTime|Rare Ghazt|ethereal}}
+|enhanced time        = '''Plant:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Ghazt|ethereal+enhanced}}
+|boosted time         = '''Plant:'''<br>{{BreedingTime|Rare Ghazt|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Ghazt|ethereal+boosted}}
+|enhanced+boosted time= '''Plant:'''<br>{{BreedingTime|Rare Ghazt|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Ghazt|ethereal+enhanced+boosted}}
+|likes                = {{LikesList|Ghazt|Rare Whisp|Rare Blarret|Rare Auglur|Bass String Bridge|Hollow Log|Razzli Tree}}
+|liked by             = {{LikesList|Arackulele|Bellowfish|Rare Yooreek|Rare Meebkin|Rare Blarret|Rare Gaddzooks|Rare Auglur|Rare Flasque|Rare Whaill}}
+|buying price gem     = '''Plant:'''<br>1,500
+|buying price gem 2   = '''Ethereal:'''<br>1,900
+|selling price coin   = '''Plant:'''<br>1,125,000
+|selling price shard  = '''Ethereal/<br>Plasma:'''<br>200 
+|placement xp         = 375,000
+|monster names        = {{List|infobox=True|Caterwaul|Frenz|Glenstorm|Icksion|Kloudburth|Kyron|Orriyus|Phoaly|Rolff|Skamanda|Skeeeter|Splynch|Twycroz}}
+|first discovered     = franzid
+|regular version      = {{Imagelink|Ghazt}}
+|epic version         = {{Imagelink|Epic Ghazt}}
+}}
+{{Quote|Trying to get a [[Ghazt]] is akin to catching smoke with your hands. So you can imagine that trying to get your hands on a Rare Ghazt is like trying to catch a particular puff of smoke that floats by once in a blue moon, with your hands... while blindfolded. This centaurine 'Rarethereal' is the crowning jewel of any Monster collection.|Monster Bio}}
+
+==Description==
+'''Rare Ghazt''' is a Single-Element [[Rarethereal|Rarethereal Monster]]. It was added on April 22nd, 2016 during [[Version 1.4.0]], making it the first [[Rarethereal]] to be released. As a Rare Monster, it is only available at select times. It is best obtained by breeding [[Entbrat]] and [[T-Rox]]. By default, its breeding time is 1 day, 21 hours, and 30 minutes long. Rare Ghazt has a great Coin production on Plant Island that is bested by [[Plant Island#Strategy|very few Monsters]]. It has a Coin rate comparable to [[Epic Entbrat]], with Rare Ghazt being the better option when collecting once per day or less.
+
+Rare Ghazt can either be [[Teleporting|teleported]] to [[Ethereal Island]] when fed to level 15, or bred there with any combination that would result in a Rare Ghazt. It will take 12 hours, 38 minutes, and 20 seconds to breed. Like all Rare Single-Element Ethereals, Rare Ghazt has excellent Shard production, bested only by Epic Monsters. Note that Rare Ghazt has a slightly lower rate than [[Rare Reebro]], [[Rare Jeeode]], and [[Rare Humbug]].
+
+On [[Plasma Islet]], Rare Ghazt is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. As a Single-Element Rarethereal, Rare Ghazt does not have a high shard production compared to other Monsters on Plasma Islet.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+Like all other Rares, '''Rare Ghazt''' is only available for breeding during short time periods announced in the game.
+
+===Breeding on Plant Island===
+Like its Common variant, Rare Ghazt can be bred on [[Plant Island]] using a combination of [[Entbrat]] and a Triple-Element Monster. Possible combinations:
+{{BreedingCombo|Entbrat|Pummel|Top}}
+{{BreedingCombo/Entry|Entbrat|Clamble}}
+{{BreedingCombo/Entry|Entbrat|Bowgart}}
+{{BreedingCombo/Entry|Entbrat|T-Rox|End}}
+
+Failed breeding results are one of the parent Monsters, or a normal Ghazt. For the shortest wait time per attempt, '''Entbrat and T-Rox is recommended'''. Rare Ghazt's chances of breeding are less than the Common Ghazt's. Wishing Torches will increase the chance of success, and so will using high level Monsters. Note that a [[Rare Monsters|Rare Monster]] can substitute any parent.
+
+===Breeding on Ethereal Island===
+On [[Ethereal Island]], breeding a [[Ghazt]] with any other Monster can result in a Rare Ghazt instead of a Common [[Ghazt]]. Note that it is better to breed Ghazt with another Single-Element Ethereal rather than a Double-Element Ethereal, as this gives less chance of getting a Double-Element Ethereal, which takes a much longer time to breed and incubate. Possible combinations:
+{{BreedingCombo|Ghazt|Grumpyre|Top}}
+{{BreedingCombo/Entry|Ghazt|Reebro}}
+{{BreedingCombo/Entry|Ghazt|Jeeode}}
+{{BreedingCombo/Entry|Ghazt|Humbug|End}}
+
+Once a Rare Ghazt is obtained, breeding it with a regular Ghazt to get more Rare Ghazts will avoid getting one or two element Ethereals in the way, as long as Rare Ghazt is still available.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|Rare Ghazt|Ghazt|9||Rare Whisp|9|{{LikesIslands|Plasma Islet}}|Rare Blarret|19|{{LikesIslands|Plasma Islet}}|Rare Auglur|19|{{LikesIslands|Plasma Islet|mystery=true}}|Bass String Bridge|19|{{LikesIslands|Plant Island|Ethereal Island}}|Hollow Log|12|{{LikesIslands|Plant Island|Ethereal Island}}|Razzli Tree|12|{{LikesIslands|Plant Island|Ethereal Island|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare Ghazt|Arackulele|{{LikesIslands|Ethereal Island}}|Bellowfish|{{LikesIslands|Ethereal Island}}|Rare Yooreek|{{LikesIslands|Plasma Islet}}|Rare Meebkin|{{LikesIslands|Plasma Islet}}|Rare Blarret|{{LikesIslands|Plasma Islet}}|Rare Gaddzooks|{{LikesIslands|Plasma Islet}}|Rare Auglur|{{LikesIslands|Plasma Islet}}|Rare Flasque|{{LikesIslands|Plasma Islet}}|Rare Whaill|{{LikesIslands|Plasma Islet}}}}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Plant Island====
+{{IncomeTable|Coins
+|18|22|27|31|36|30,000
+|28|35|42|49|56|48,000
+|41|51|61|71|82|72,000
+|55|68|82|96|110|96,000
+|70|87|105|122|140|120,000
+|84|105|126|147|168|144,000
+|98|122|147|171|196|168,000
+|111|138|166|194|222|192,000
+|125|156|187|218|250|216,000
+|140|175|210|245|280|240,000
+|154|192|231|269|308|264,000
+|168|210|252|294|336|288,000
+|181|226|271|316|362|312,000
+|195|243|292|341|390|336,000
+|210|262|315|367|420|360,000
+|220|275|330|385|440|378,000
+|229|286|343|400|458|393,120
+|236|295|354|413|472|404,913
+|240|300|360|420|480|413,011
+|243|303|364|425|486|417,141
+}}
+====Ethereal Island====
+{{IncomeTable|Shards
+|3|3|4|5|6|30
+|4|5|6|7|8|48
+|6|7|9|10|12|73
+|8|10|12|14|16|96
+|10|12|15|17|20|120
+|13|16|19|22|26|144
+|14|17|21|24|28|168
+|16|20|24|28|32|193
+|18|22|27|31|36|216
+|20|25|30|35|40|240
+|23|28|34|40|46|264
+|24|30|36|42|48|288
+|26|32|39|45|52|313
+|28|35|42|49|56|336
+|30|37|45|52|60|360
+|31|38|46|54|62|378
+|32|40|48|56|64|393
+|33|41|49|57|66|404
+|34|42|51|59|68|413
+|34|42|51|59|68|417
+}}
+
+===Feeding Monsters===
+{{Feeding|20|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareGhaztIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareGhazt.gif|[[Mute]]d Rare Ghazt
+Rare Ghazt Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Ghazt Release Promo.png|Release Promo
+Anniversary Month 2024 Island Spotlight 1.png|Anniversary promotion with Rare Ghazt and many Rares and Epics and [[Incisaur]]
+Sticker 46 (Stick(l)er for Detail).png|Sticker 46 (Stick(l)er for Detail)
+Sticker 115 (Winter Stickerland).png|Sticker 115 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Rare Ghazt Teaser.gif|Teaser
+Rarethereal Research Rare Ghazt.png|Rarethereal Research
+</gallery>
+
+==Notes==
+*Rare Ghazt was the first Rare Ethereal Monster to release.
+*Before the release of Rare Ghazt, the common [[Ghazt]]'s original bio stated '''''"The rare Ghazt only manifests itself when conditions are absolutely perfect."''''' Once Rare Ghazt released it was changed to '''''"The extraordinary Ghazt..."'''''  to avoid confusion.
+
+{{Navbox Monsters|Ethereal|Single|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Plasma Element]]
+[[Category:Ethereal Island]]
+[[Category:Plant Island]]
+[[Category:Single Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Families]]
+[[Category:5 Beds]]
+[[ru:Вужас#Редкий]]
+[[Category:Plasma Islet]]

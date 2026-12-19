@@ -1,0 +1,136 @@
+{{Infobox Monster
+|title              = Epic Yool
+|image              = Epic Yool.png
+|element1           = Festival of Yay
+|class              = Epic
+|subclass           = Seasonal
+|egg                = {{Egg|Epic Yool}}
+|msm portrait       = Epic Yool
+|release date       = 2018-12-12<br>2018-12-21 (first availability)
+|release version    = 2.2.5
+|available          = Level 9
+|island(s)          = {{IslandsList|Cold Island|Gold Island|Seasonal Shanty|Mirror Cold Island}}
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Coldman Colloquy|Yaytide Trimmings|Gingerbread Bluff|Lamppost}}
+|buying price gem   = '''Cold:'''<br>1,000
+|buying price gem 2 = '''Seasonal:'''<br>1,225
+|selling price coin = 750,000
+|costumes           = {{CostumesList|Incognito Snowed}}
+|placement xp       = 220,000
+|monster names      = {{List|infobox=True|Bellsnickel|Eggbog|Fräustee|Hawly|Icetrikle|Nacht|Nite Kring|Olaf|Skrampus|Snowcake}}
+|first discovered   = Xander William
+|regular version    = {{Imagelink|Yool}}
+|rare version       = {{Imagelink|Rare Yool}}
+}}
+{{Quote|No matter how it may adorn itself with baubles and bows, Epic Yool always makes a chilling first impression. Thus, the first-known [[Epic Monsters|Epic]] [[Seasonal Monsters|Seasonal]] prefers a behind-the-scenes role in the [[Festival of Yay]] festivities: making lists, checking them thrice, yada yada yada. If [[Yool|Common]] and [[Rare Yool]] are the face of the Yay operation, the busy Epic Yool is the mastermind!|Monster Bio}}
+
+==Description==
+'''Epic Yool''' is an [[Epic Monsters|Epic]] Seasonal Monster that celebrates the [[Festival of Yay]] season and is found on [[Cold Island]], [[Seasonal Shanty]], and [[Gold Island]]. It was added on December 21st, 2018, during [[version 2.2.5]]. As an Epic Seasonal Monster, it is only available at certain times across all Islands. It is best obtained by breeding [[Deedge]] and [[Pango]]. By default, its breeding time is 1 day, 1 hour, and 12 minutes long. Although Epic Yool does not have good Coin production when collecting once per day, when collecting multiple times it can rival [[Cold Island#Strategy|other Monsters]] such as [[Grumpyre]] or [[Deedge]].
+
+Epic Yool can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Blabbit]] and [[Hoola]]. Epic Yool has a decent coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Yool''' is only available for breeding (or buying) during limited time events. It is available to breed near the end of [[Festival of Yay]].
+
+The combination to breed Epic Yool is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Cold Island|Deedge|Pango|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Blabbit|Hoola|End|note=May result in a [[Spurrit]]. Can also result in a [[Rare Spurrit]] if available}}
+Note that unlike most Quad + Double combinations on the Natural Islands, Epic Seasonal combinations also have a chance of resulting in a Quad.
+
+===Availability===
+{{Availability|Epic Seasonal}}
+
+==Likes==
+{{MonsterLikes|Epic Yool|Coldman Colloquy|9||Lamppost|9||Gingerbread Bluff|9||Yaytide Trimmings|9|{{LikesIslands|mystery=true}}}}
+
+''Note: All of Epic Yool's likes are only obtainable for a limited time.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic Yool|Incognito Snowed|Festival of Yay}}||Purchase the Gold Pack or All Packs<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||December 10th, 2025<br>{{Version|5.2.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|4,284
+|16|20|24|28|32|6,732
+|25|31|37|43|50|10,404
+|33|41|49|57|66|13,770
+|41|51|61|71|82|17,136
+|49|61|73|85|98|20,502
+|57|71|85|99|114|23,868
+|66|82|99|115|132|27,540
+|74|92|111|129|148|30,906
+|82|102|123|153|164|34,272
+|90|112|135|157|180|37,638
+|98|122|147|171|196|41,004
+|107|133|160|187|214|44,676
+|115|143|172|201|230|48,042
+|123|153|184|215|246|51,453
+|129|161|193|225|258|54,026
+|134|167|201|234|268|56,165
+|138|172|207|241|276|57,771
+|141|176|211|246|282|58,950
+|143|178|214|250|286|59,598
+}}
+
+===Feeding Monsters===
+The feeding for an Epic Yool is doubled that of a Common or Rare Yool.
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicYoolIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicYool.gif|[[Mute]]d Epic Yool
+Epic Yool Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Yool Release Promo.png|Release Promo
+Sticker 10 (Winter Stickerland).png|Sticker 10 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Epic Yool's Sundial.png|Epic Yool's sundial, similar to [[Theremind]]'s
+EpicYoolIdle (Glitched).gif|Epic Yool's idle animation with glitched textures as it's sprite sheet hadn't been added to the game before release.
+Pop Quiz - Epic Yool (12.24.22).jpg|Epic Yool presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Epic Yool's skin tone and eye color could be a reference to the [[wikipedia:Night King|Night King]] from ''[[wikipedia:Game of Thrones|Game of Thrones]]''.
+**The same character is also referenced by one of Epic Yool's [[Monster Names/Epic Seasonal Monsters|default names]], "Nite Kring".
+*When Epic Yool was initially added to the collection book, its sprites were not being downloaded from the BBB servers, causing its concealed form to look blocky.
+*Before Epic Yool came out, someone asked [[Matt Stewart|Monster-Handler Matt]]: "Is Epic Yool teasing itself?" Matt said it was a preposterous idea.
+*Epic Yool was the first Epic Seasonal to be released.
+*Epic Yool looks very similar to the TBT Yool with the carrot nose and Mammott appearance.
+*When playing, Epic Yool uses its ears to hover in midair slightly.
+*Epic Yool is the first Monster to have different idle/singing animations than its [[Yool|Common]] and [[Rare Yool|Rare]] variants. 
+*Epic Yool is the only Epic Seasonal that was not revealed in an MSM video.
+**Although Epic Punkleton was first shown without a face, it was only like that for a contest.
+*Epic Yool’s Breeding time, 25 hours and 12 minutes, references the day Christmas is celebrated on; the 25th day of the 12th month.
+
+{{Navbox Monsters|Seasonal|Core|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Cold Island]]
+[[Category:Gold Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:1 Bed]]
+[[ru:Йоле#Эпический]]
+[[Category:Monsters with Costumes]]

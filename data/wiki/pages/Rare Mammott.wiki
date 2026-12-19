@@ -1,0 +1,188 @@
+{{Infobox Monster
+|title                   = {{PAGENAME}}
+|image                   = <gallery>
+Rare Mammott.png|Current
+Rare Mammott (old design).png|Old Design
+</gallery>
+|element1                = Cold
+|class                   = Rare
+|subclass                = Natural
+|egg                     = {{Egg|{{PAGENAME}}}}
+|msm portrait            = {{PAGENAME}}
+|release date            = 2015-07-06 
+|release version         = 1.3.4
+|island(s)               = {{IslandsList|Plant Island|Cold Island|Air Island|Earth Island|Shugabush Island|Gold Island|Fire Oasis|Light Island|Faerie Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Earth Island|Mirror Light Island|Mirror Faerie Island}}{{IslandsList|upcoming=true|bbli$zard Island}}
+|available               = Level 4
+|beds required           = 1
+|size                    = 2 x 2
+|breeding                = {{BreedingCombosInfobox}}
+|breeding time           = {{BreedingTime}}
+|enhanced time           = {{EnhancedBreedingTime}}
+|likes                   = {{LikesList|Tweedle|Potbelly|Noggin|Toe Jammer|Mammott|PomPom|Deedge|Kayna|Fluoress|Floot Fly}}
+|liked by                = {{LikesList|Fwog|Quibble|Entbrat|Quarrister|Stogg|Pluckbill|Shugavox|Rare Noggin|Rare Toe Jammer|Rare Potbelly|Rare Tweedle|Rare Kayna}}
+|buying price gem        = 75
+|buying price gem 2      = '''Shugabush:'''<br>325
+|buying price starpower 3= 1,000
+|buying price starpower 4= '''Shugabush:'''<br>2,000
+|discount price starpower= '''50% Off:'''<br>500
+|discount price starpower 2= '''50% Off<br>(Shugabush):'''<br>1,000
+|selling price coin      = 56,250
+|costumes                = {{CostumesList|Kramp My Style}}
+|placement xp            = 150
+|monster names           = {{List|infobox=True|Belsk|Florn|Hawth|Izit|Jerauld|Layuh|Lidge|Morgg|Mungk|Shkywok|Solo|Thigget|Tonton|Voolfe|Wompuh}}
+|first discovered        = Kiba and akamaru
+|regular version         = {{Imagelink|Mammott}}
+|epic version            = {{Imagelink|Epic Mammott}}
+|karaoke version         = {{Imagelink|Rare Mammott|Karaoke}}
+}}
+{{Quote|Given the [[Mammott]]'s range across several habitats, one can expect to catch the Common [[Cold Element|Cold Elemental]] many times. The Rare Mammott is a Monster of a different color; it is a master of hide-and-seek and uses its stripes to camouflage seamlessly with its surroundings. It's even been known to taunt other Monsters by using its talent to throw its rumbly voice halfway across an [[Islands|island]]. The most resourceful will learn that the Rare Mammott can be caught when given the Cold shoulder.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Rare Monsters|Rare Monster]]. It was added on July 6th, 2015, during the {{Version|1.3.4}} Rare Single-Elemental update. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding two Triple-Element Monsters that have the [[Cold Element]], or by purchasing from the [[StarShop]]. By default, its breeding time is 6 hours long. Although a Rare Monster, {{PAGENAME}} does not have a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' may result from breeding any two distinct Triple-Element Monsters that share the [[Cold Element]]. These include:
+{{BreedingCombo/RareSingle|header=True|island=Plant Island|Clamble|Bowgart|T-Rox|Top}}
+{{BreedingCombo/RareSingle/Entry|island=Cold Island|Thumpies|Congle|Bowgart}}
+{{BreedingCombo/RareSingle/Entry|island=Air Island|PomPom|Congle|T-Rox}}
+{{BreedingCombo/RareSingle/Entry|island=Earth Island|Thumpies|PomPom|Clamble}}
+{{BreedingCombo/RareSingle/Entry|island=Fire Oasis|Congle|Woolabee|Wynq}}
+{{BreedingCombo/RareSingle/Entry|island=Light Island|Sooza|Spytrap|Fiddlement}}
+{{BreedingCombo/RareSingle/Entry|island=Faerie Island|Ziggurab|Cantorell|Clavi Gnat|End}}
+Like all other Rare Single-Element Monsters, it cannot be bred through breeding failure.
+
+It should be noted that Rare Mammott's combinations share two elements, thus having the potential to result in the corresponding Rare Single-Elemental if they happen to be available to breed.
+
+In addition to this list, it's possible to breed one on Shugabush Island using a regular [[Mammott]] and [[Shugabush]]. However, it may be easier to breed a second Rare Mammott on a different Island and teleport it to Shugabush Island (after feeding it to level 15). This is because the Shugabush Island combo can result in a [[Shugarock]] or a Shugabush, both of which have high breeding and incubation times. You can also buy Rare Mammott in the [[StarShop]] for twice the amount of [[Starpower]].
+{{BreedingCombo|island=Shugabush Island|Shugabush|Mammott|note=May result in a [[Shugarock]]. Can also result in an [[Epic PomPom]] if available}}
+
+The following combinations may be less efficient for breeding Rare Mammott, as they can result in other special Monsters:
+{{BreedingCombo|header=True|collapsible=True|island=Plant Island|Bowgart|T-Rox|result=Punkleton|no_time=True|Top}}
+{{BreedingCombo/Entry|island=Plant Island|Clamble|Bowgart|result=Shugabush|no_time=True}}
+{{BreedingCombo/Entry|island=Cold Island|Thumpies|Congle|result=Yool|no_time=True}}
+{{BreedingCombo/Entry|island=Cold Island|Thumpies|Congle|result=bbli$zard|no_time=True}}
+{{BreedingCombo/Entry|island=Earth Island|Thumpies|PomPom|result=Hyehehe|no_time=True}}
+{{BreedingCombo/Entry|island=Fire Oasis|Congle|Woolabee|result=Cherubble|no_time=True|End}}
+
+It is advised to use these breeding combos to breed Rare Mammott:
+{{BreedingCombo|header=True|island=Plant Island|T-Rox|Clamble|Top}}
+{{BreedingCombo/Entry|island=Fire Oasis|Congle|Wynq}}
+{{BreedingCombo/Entry|island=Light Island|Spytrap|Fiddlement}}
+{{BreedingCombo/Entry|island=Faerie Island|Cantorell|Clavi Gnat|End}}
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}}.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Mammott|2||Tweedle|4|{{LikesIslands|Cold Island|Air Island|Earth Island|Fire Oasis}}|Potbelly|9|{{LikesIslands|Plant Island|Cold Island|Earth Island|Light Island|Shugabush Island}}|Noggin|1|{{LikesIslands|Plant Island|Air Island|Earth Island|Faerie Island}}|Toe Jammer|4|{{LikesIslands|Plant Island|Cold Island|Air Island|Fire Oasis}}|Kayna|9|{{LikesIslands|Fire Oasis|Light Island|Faerie Island}}|Deedge|9|{{LikesIslands|Shugabush Island}}|PomPom|7|{{LikesIslands|Shugabush Island|mystery=true}}|Fluoress|9|{{LikesIslands|Light Island|mystery=true}}|Floot Fly|9|{{LikesIslands|Faerie Island|mystery=true}}}}
+Mystery Like ({{Mystery Like}}) of '''{{PAGENAME}}''' varies by Island:
+*[[Mammott]] on {{Plant Island}}, {{Cold Island}}, {{Air Island}}, {{Earth Island}}
+*[[Tweedle]] on {{Fire Oasis}}
+*[[Fluoress]] on {{Light Island}}
+*[[Floot Fly]] on {{Faerie Island}}
+*[[PomPom]] on {{Shugabush Island}}
+
+Unlike most Monsters, {{PAGENAME}} does not like any Decorations, only Monsters.
+
+''Note: {{PAGENAME}} only likes [[PomPom]] and [[Deedge]] on Shugabush Island, and not on their respective Natural Islands.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Kramp My Style|Festival of Yay}}||25 {{Diamonds}}||45,875 {{Coins}}||December 11th, 2024<br>{{version|4.6.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|3|3|4|5|6|240
+|6|7|9|10|12|384
+|8|10|12|14|16|576
+|12|15|18|21|24|768
+|15|18|22|26|30|960
+|17|21|25|29|34|1,152
+|21|26|31|36|42|1,344
+|23|28|34|40|46|1,536
+|27|33|40|47|54|1,728
+|30|37|45|52|60|1,920
+|32|40|48|56|64|2,112
+|36|45|54|63|72|2,304
+|38|47|57|66|76|2,496
+|42|52|63|73|84|2,688
+|45|56|67|78|90|2,880
+|47|58|70|82|94|3,024
+|49|61|73|85|98|3,144
+|50|62|75|87|100|3,239
+|51|63|76|89|102|3,304
+|52|65|78|91|104|3,337
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|end=True|Rare Bona-Petite|4|Rare Dwumrohl|3}}
+[[Rare Monsters|Rare]] [[Wublins]] have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareMammottIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareMammott.gif|[[Mute]]d Rare Mammott
+Rare Mammott Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Mammott Release Promo.png|Release Promo
+Rare Trio Rare Mammott. Shellbeat, Repatillo 2023.png|Rare Trio featuring Rare Mammott. Rare Shellbeat, and Rare Repatillo
+Festival of Yay 2024 The Big Chill Sale Promo.png|A teaser for Rare Mammott Costume
+Rare Mammott (Legacy Spooktacle).png|Rare Mammott's legacy [[Spooktacle]] costume
+</gallery>
+
+===Other===
+<gallery>
+Rare Mammott Alternate.png|Alternate Old Render
+Meet the Monsters Rare Mammott.jpg|[[Meet the Monsters]]
+Rare Mammott Portrait (Alternate).png|Alternate portrait
+Rare Mammott Teaser.png|Rare Mammott's playing hide and seek
+Mammott Family Picture.jpg|Rare Mammott in a picture with its Common, young, and Epic variants
+Mammott Sprite Sheet.png|[[Mammott]] and Rare Mammott's sprite sheet. This is one of the few sprite sheets officially shared by Big Blue Bubble<ref>https://youtu.be/8EUWrPMGzTU?si=M0VbHDkWhkzCEEcN</ref>
+</gallery>
+
+==Notes==
+*During the first few days of its release, its maximum income was relatively close to the amount of the Common Mammott. A few days later, the level 1 maximum income raised from 37 to 240 Coins.
+*The phrase "one can expect to catch the Common Cold Elemental many times" may be a reference to catching the [[wikipedia:Common_cold|common cold]].
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Single|Rare}}
+[[Category:Plant Island]]
+[[Category:Rare Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Cold Element]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Earth Island]]
+[[Category:Fire Oasis]]
+[[Category:Gold Island]]
+[[Category:Shugabush Island]]
+[[Category:Natural Monsters]]
+[[Category:Light Island]]
+[[Category:Faerie Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:1 Bed]]
+[[Category:StarShop]]
+[[Category:Monsters with Costumes]]
+[[ru:Мамунт#Редкий]]

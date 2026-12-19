@@ -1,0 +1,134 @@
+{{Infobox Monster
+|title                = {{PAGENAME}} 
+|image                = {{PAGENAME}}.png
+|element1             = Psychic 
+|class                = Epic
+|subclass             = Magical
+|egg                  = {{Egg|{{PAGENAME}}}}
+|msm portrait         = {{PAGENAME}}
+|release date         = 2026-08-05
+|release version      = 5.6.0
+|island(s)            = {{IslandsList|Psychic Island|Magical Sanctum|Magical Nexus|Mirror Psychic Island}}
+|available            = Level 9 
+|beds required        = 1 
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|orb incubation time  = {{TransposeTime}}
+|likes                = {{LikesList|La|Zuffle Tree|Mountain Morsel|Optiglowbe}}
+|buying price gem     = '''Psychic:'''<br>300 
+|buying price gem 2   = '''Sanctum:'''<br>425
+|transpose price gem  = 10
+|selling price coin   = '''Psychic:'''<br>225,000
+|selling price shard  = '''Sanctum:'''<br>40
+|selling price shard 2= '''Nexus:'''<br>6,000
+|placement xp         = 1,000
+|monster names        = {{List|infobox=True|Braude|Cozmoz|Hekkeider|Huschulz|LadiLau|Neuronna|Nommi|Syattyk|Toonootoop|Whirrnik}}
+|first discovered     = 96
+|regular version      = {{Imagelink|Theremind}}
+|rare version         = {{Imagelink|Rare Theremind}}
+}}
+{{Quote|To overcome our limitations and reach new heights, we're taught to put "mind over matter…" so what happens when the mind IS the matter? The Epic Theremind seems to have taken its quest for cognitive transcendence in a very physical direction. In stark contrast to its [[Rare Theremind|Rare counterpart]] that attempted to outgrow its mortal form, this Epic Magical has instead doubled down, allowing unfettered growth of dense weaves of neurons to subsume most of its body! While [[Theremind|Common Thereminds]] have always been skilled at reading the room, the Epic Theremind is a bit more of a rabble rouser. It turns out the neurotransmitter stalks extending from the Monster's body have greatly heightened its sensitivity to the elation of Monsters around it. At the slightest hint of a good time, the Epic Theremind will be down to clown, bringing an almost unhinged amount of joy and excitement to the party.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Epic Monsters|Epic]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Vitreous Ti]], [[King Do]], [[Superno-Fa]], [[Rare X'rt]], [[Alcordion]] and [[Epic Astropod]] on August 5th, 2026, during [[version 5.6.0]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Gloptic]] and [[Yuggler]]. By default, its breeding time is 1 day and 12 minutes long. Although an Epic Monster, {{PAGENAME}} still does not have high Coin production. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On [[Magical Sanctum]], {{PAGENAME}} is best obtained by teleporting when reaching level 15 or by breeding [[Enchantling]] and [[Déjà-Jin]]. {{PAGENAME}} has a high Shard production compared to [[Magical Sanctum#Strategy|other Monsters]] on Magical Sanctum.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 10 Diamonds ({{Diamonds}}) once fed to level 18. Its Transposing time is 1 day, 18 hours, and 12 minutes long. Unlike Psychic Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Psychic Island|Gloptic|Yuggler|Top}}
+{{BreedingCombo/Entry|island=Magical Sanctum|Enchantling|Déjà-Jin|End}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+===Availability===
+{{Availability|Epic Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|La|10||Zuffle Tree|20||Mountain Morsel|10||Optiglowbe|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+====Psychic Island====
+{{IncomeTable|Coins 
+|6|7|9|10|12|77
+|9|11|13|15|18|121
+|15|18|22|26|30|187
+|19|23|28|33|38|247
+|21|26|31|42|48|308
+|29|36|43|50|58|368
+|33|41|49|57|66|429
+|39|48|58|68|78|495
+|43|53|64|75|86|555
+|48|60|72|84|96|616
+|53|66|79|92|106|676
+|57|71|85|99|114|737
+|63|78|94|110|126|803
+|67|83|100|117|134|863
+|72|90|108|126|144|925
+|76|95|114|133|152|971
+|79|98|118|138|158|1,010
+|81|101|121|141|162|1,038
+|83|103|124|145|166|1,060
+|83|103|124|145|166|1,071
+}}
+====Magical Sanctum====
+{{IncomeTable|Shards
+|3|3|4|5|6|30
+|5|6|7|8|10|47
+|7|8|10|12|14|73
+|10|12|15|17|20|96
+|12|15|18|21|24|120
+|14|17|21|24|28|144
+|17|21|25|29|34|167
+|19|23|28|33|38|193
+|22|27|33|38|44|216
+|24|30|36|42|48|240
+|26|32|39|45|52|264
+|29|36|43|50|58|297
+|31|38|46|54|62|313
+|34|42|51|59|68|336
+|36|45|54|63|72|360
+|38|47|57|66|76|378
+|39|48|58|68|78|393
+|40|50|60|70|80|405
+|41|51|61|71|82|413
+|42|52|63|73|84|417
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+<gallery>
+EpicTheremindIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicTheremind.gif|[[Mute]]d Epic Theremind
+Epic Theremind Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Theremind Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last Epic Single-Element Magical Monster added to the game, thus allowing the [[Nexus Nucleus]] to have the upgrade for tracking Epic Monsters for the first time. This also teased its arrival in the August 2026 Lookahead.
+
+{{Navbox Monsters|Magical|Single|Epic}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Magical Sanctum]]
+[[Category:Psychic Element]]
+[[Category:Psychic Island]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Терменум#Эпический]]

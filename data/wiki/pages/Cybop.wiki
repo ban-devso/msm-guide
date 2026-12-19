@@ -1,0 +1,232 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Cybop
+|image               = Cybop.png
+|element1            = Air
+|element2            = Earth
+|class               = Natural
+|egg                 = {{Egg|Cybop}}
+|msm portrait        = Cybop
+|release date        = 2012-09-12
+|release version     = 1.0.2
+|island(s)           = {{IslandsList|Air Island|Water Island|Earth Island|The Colossingum|Gold Island|Fire Haven|Tribal Island|Composer Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island}}
+|available           = Level 7
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Tweedle|Cozee Cabin|Toob|Razzli Tree}}
+|liked by            = {{LikesList|Tweedle|Reebro|Rare Cybop}}
+|buying price gem    = 30
+|buying price gem 2  = '''Colossingum:'''<br>35
+|buying price coin 4 = '''Composer:'''<br>4,000
+|selling price coin  = 11,250
+|selling price coin 2= '''Composer:'''<br>3,000
+|costumes            = {{CostumesList|Chitin Mittens|Talent in Spades|Rag Mop|1derland Pirate|You Spin Me Round|Petal Propeller|Parasol-ing}}
+|placement xp        = 4,000
+|monster names       = {{List|infobox=True|Beezee|Blaise|Bot|Bukkit|Choppa|Clampy|Clatter|Hadar|HeliFish|Hooper|Kenji|Monoeye|Monono|Skeeb|Suman|Thrott}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Cybop}}
+|epic version        = {{Imagelink|Epic Cybop}}
+|dawn of fire version= {{Imagelink/DoF|Cybop|Young}}
+|composer version    = {{Imagelink|Cybop|Composer}}
+}}
+{{Quote|Much more than mere gizmos, Cybops are deep thinkers, and vibrantly alive. Occasionally, Cybops need reminders that attempting to scavenge the body parts of other Monsters for personal repair is not socially acceptable.|Monster Bio}}
+
+==Description==
+'''Cybop''' is a Double-Element Monster that is first unlocked on [[Air Island]]. It was added alongside [[PomPom]], [[Scups]], and [[Riff]] on September 12th, 2012, during {{Version|1.0.2}}. It is best obtained by breeding [[Tweedle]] and [[Noggin]]. By default, its breeding time is 8 hours long. As a Double-Elemental, Cybop does not have a high Coin production. The [[Goals|Goal]] for placing your first Cybop rewards the player with 50,000 Coins ({{Coins}}). Additionally, placing a Cybop on [[Gold Island]] for the first time rewards the player with 1,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio samples:
+
+More robotic (Memory Game; Air Island): [[File:Cybop Memory Sample.mp3]]
+
+Less robotic (Water Island): [[File:Cybop Less Robotic Water.mp3]]
+
+Voice actor: [[Dave Kerr]]
+
+Cybop's contribution to the songs of some Islands is a robotic vocalization, as if a talkbox is in use. Otherwise, it sounds like slap tongue, a jazz vocal technique.
+
+On Air Island, it sings, "Hooga, Booga booga, yaza pap pap, Nyouza pap pap, Nyouza!"
+
+On Water Island, it sings," A-shoom-bop-a-doom-bop-ma-doom-dow! A-shoom-ba-da-boom" in a lower pitched voice.
+
+On Earth Island, it sings, "Day daht doo-daht doo-daht, Day Day Day, daht doo-daht doo-daht Dow!"
+
+On Fire Haven, it sings, "Eighn daht do da, Eighn daht day! Heighn daht do da, Heighn daht do da da day!"
+
+On Tribal Island, it sings, "Jum bum ba dilly bum bum billy  lum bum ba dilly  dum bum, billy um bum ba diddle dum buga lily Ay."
+
+On Gold Island, it sings, "Dab dabbaw dab dab a doom-dow. Dab dabbaw dab dab a doom."
+
+In the Memory Game, it says "Nyouza," which is a snippet of its Air Island verse.
+
+{{VSTHeader}}
+
+; '''Effects'''
+
+VST: Cubase Distortion > AmpSimulator
+
+==Breeding==
+'''Cybop''' can be produced by breeding Monsters with the Elements of [[Air]] and [[Earth]].
+{{BreedingCombo|Tweedle|Noggin}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Mammott|PomPom}}
+{{UsedInBreeding/Entry|Mammott|Rare PomPom}}
+{{UsedInBreeding/Entry|Toe Jammer|Scups}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Scups}}
+{{UsedInBreeding/Entry|Potbelly|Reedling}}
+{{UsedInBreeding/Entry|Potbelly|Rare Reedling}}
+{{UsedInBreeding/Entry|Kayna|Floogull}}
+{{UsedInBreeding/Entry|Kayna|Rare Floogull}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Maw|Riff}}
+{{UsedInBreeding/Entry|Maw|Rare Riff}}
+{{UsedInBreeding/Entry|Oaktopus|Shellbeat}}
+{{UsedInBreeding/Entry|Oaktopus|Rare Shellbeat}}
+{{UsedInBreeding/Entry|Furcorn|Quarrister}}
+{{UsedInBreeding/Entry|Furcorn|Rare Quarrister}}
+{{UsedInBreeding/Entry|Flowah|Tring}}
+{{UsedInBreeding/Entry|Flowah|Rare Tring}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Quarrister|Epic Noggin}}
+{{UsedInBreeding/Entry|Riff|Epic Tweedle}}
+{{UsedInBreeding/Entry|Tring|Epic Potbelly}}
+{{UsedInBreeding/Entry|Thumpies|Epic Drumpler}}
+{{UsedInBreeding/Entry|Congle|Epic Pango}}
+{{UsedInBreeding/Entry|Pummel|Epic Dandidoo}}
+{{UsedInBreeding/Entry|Barrb|Epic Shrubb}}
+{{UsedInBreeding/Entry|T-Rox|Epic PomPom}}
+{{UsedInBreeding/Entry|Repatillo|Epic Reedling}}
+{{UsedInBreeding/Entry|Spunge|Epic Shellbeat}}
+{{UsedInBreeding/Entry|Clamble|Epic Humbug}}
+{{UsedInBreeding/Entry|Shellbeat|Epic Anglow}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Cybop|Tweedle|4||Cozee Cabin|19||Toob|10||Razzli Tree|12|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Cybop|Tweedle||Reebro|{{LikesIslands|Air Island}}|Rare Cybop|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Cybop|Chitin Mittens}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||November 9th, 2020<br>{{version|3.0.2}}
+|-
+|{{Imagelink|Cybop|Talent in Spades}}||'''Full'''<br>30 {{Diamonds}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||September 21st, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Cybop|Rag Mop}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||February 6th, 2025<br>{{version|4.6.2}}
+|-
+|{{Imagelink|Cybop|1derland Pirate}}||Complete "Spooktacle" in [[Sticker Album|Stick(l)er for Detail]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||September 2nd, 2026<br>{{version|5.7.0}}
+|-
+|{{Imagelink|Cybop|You Spin Me Round|Season of Love}}||20 {{Diamonds}}||37,500 {{Coins}}||February 11th, 2026<br>{{version|5.2.0}}
+|-
+|{{Imagelink|Cybop|Petal Propeller|Eggs-Travaganza}}||20 {{Diamonds}}||37,500 {{Coins}}||March 29th, 2023<br>{{Version|3.8.4}}
+|-
+|{{Imagelink|Cybop|Parasol-ing|SummerSong}}||20 {{Diamonds}}||37,500 {{Coins}}||July 21st, 2021<br>{{version|3.2.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 5| 6|  7|  8| 10|  300
+| 8|10| 12| 14| 16|  480
+|12|15| 18| 21| 24|  720
+|16|20| 24| 28| 32|  960
+|20|25| 30| 35| 40|1,200
+|24|30| 36| 42| 48|1,440
+|28|35| 42| 49| 56|1,680
+|32|40| 48| 56| 64|1,920
+|36|45| 54| 63| 72|2,160
+|40|50| 60| 70| 80|2,400
+|44|55| 66| 77| 88|2,640
+|48|60| 72| 84| 96|2,880
+|52|65| 78| 91|104|3,120
+|56|70| 84| 98|112|3,360
+|60|75| 90|105|120|3,600
+|63|78| 94|110|126|3,780
+|65|81| 97|113|130|3,931
+|67|83|100|117|134|4,049
+|68|85|102|119|136|4,130
+|69|86|103|120|138|4,171
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Pixolotl|14|Whajje|10|Blipsqueak|6|Gheegur|6}}
+{{ZappingEggs|Celestials|Vhamp|15|Attmoz|8|Torrt|6|Galvana|4|Scaratar|3|Syncopite|3|Furnoss|2}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|3|Adult Syncopite|3|Adult Vhamp|3|Adult Scaratar|3|Adult Torrt|3|Adult Attmoz|3}}
+{{ZappingEggs|Vessels|end=True|Kayna|8|Stogg|4|Floogull|4|Krillby|8|Flum Ox|7|Drummidary|3}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+CybopIdle.gif|[[Idle Animations|Idle animation]]
+MutedCybop.gif|[[Mute]]d Cybop
+Cybop Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Concept Art===
+<gallery>
+Tweedle, Grumpyre, and Cybop Concept Art.png|Concept art for [[Tweedle]], [[Grumpyre]], and Cybop
+Cybop Concept Art.jpeg|Concept Art
+Cybop and drumpler concepts.png|Cybop and Drumpler concepts
+</gallery>
+
+===Other===
+<gallery>
+Meet the Monsters Cybop.jpg|[[Meet the Monsters]]
+Cybop Board Game Promo Card (Scavenger).png|Promo Card 1
+Cybop Board Game Promo Card (Talent in Spades).png|Promo Card 2
+Cybop Board Game Concept Art Promo Card.png|Concept art Promo Card
+Cybop iOS sticker.gif|iOS Sticker
+Cybop (My Mammott).png|3D model seen in [[My Mammott]]
+Monster Mythos S1E4 - Monsters Eating Treats.jpg|Cybop enjoying a cake in [[Monster Mythos]]
+</gallery>
+
+==Notes== 
+*Cybop's name is rooted in "cyber," i.e. electronic- or computer-related, and "prop," an abbreviation for propeller. 
+**It may also be rooted in "Cyclops," a one eyed monster, and "bop," an onomatopoeia used by beatboxing and humming. Another possible root is from "cyborg," someone who is half-human and half-robot, and "bop."
+*Cybop is the only Natural airborne Monster to sleep (i.e. be muted, get K.O.'d, etc.) in mid-air.
+*Cybop's body slightly resembles a shrimp, hence the fact that one of the [[Monster Names|possible names]] for a hatched Cybop is "'''Shrimpy'''".
+*Cybop used to be the only Natural Monster whose eggs weren't used to power up a Wublin, until the release of [[Gheegur]]. 
+**Coincidentally, Gheegur only requires Monsters with Cybop's Elements.
+*It's impossible to tell what Cybop's propeller blades are shaped like, due to them always being motion-blurred.
+*Cybop appeared in the game [[My Mammott]].
+*Cybop is the only [[Double Element Monsters|Double-Element]] [[Natural Monsters|Natural Monster]] with the [[Air Element]] who has a non-bird-like appearance.
+*Cybop is the only Common [[Natural Monsters|Natural Monster]] with only one eye.
+*Cybop is the only [[Double Element Monsters|Double-Element]] [[Natural Monsters|Natural Monster]] to not be present on the game's release.
+*[[Jellbilly]]'s bio says that Cybops think of Jellbilly as a legend, and are big fans of it.
+**It is also worth nothing that Jellbilly and Cybop have only one eye, and they both float in the air.
+
+{{Navbox Monsters|Natural|Double}}
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Double Element Monsters]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Common Monsters]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:Fire Haven]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:2 Beds]]
+[[ru:Пропеборг]]

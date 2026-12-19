@@ -1,0 +1,148 @@
+{{Infobox Monster
+|title                = {{PAGENAME}}
+|image                = <gallery>
+Knight Fa.png|Normal
+Knight Fa (Hole).png|Hole
+</gallery>
+|element1             = Dipster
+|class                = Dipster
+|subclass             = Royal
+|door                 = {{PAGENAME}}
+|msm portrait         = {{PAGENAME}}
+|release date         = 2026-11-18<br>2026-11-25 (first availability)
+|release version      = 5.7.6
+|island(s)            = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Ethereal Island|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Magical Sanctum|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|available            = Level 10
+|beds required        = Zero
+|size                 = 2 x 2
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Aquatic Fa|Striking Bulbs|Thumpies Totem|Squeed Statue}}
+|liked by             = {{LikesList|Aquatic Fa}}
+|prize requirement    = 2
+|placement xp         = 75,000
+|limit                = 2
+|buying price keys    = {{DipsterPrice|Royal}}
+|selling price coin   = 187,500
+|selling price shard  = 1,125
+|monster names        = {{List|infobox=True|ArioSol|Dimmi|Dipcette|DipnDo|Dippato|Diptone|Diptze|FahReh|Fedde|Miipii|Miipiitii|MirMir|O'dip|Otufu|Sando}}
+|tonal version        = {{Imagelink|Fa}}
+|elemental version    = {{Imagelink|Aquatic Fa}}
+|astral version       = {{Imagelink|Superno-Fa}}
+|previous dipster     = {{Imagelink|Bishop Mi}}
+|next dipster         = <!-- placeholder -->
+}}
+{{Quote|They would be absolutely mortified if anyone were to find out (especially after all their naysaying at the Titanic convention), but [[Earth Island#Titan Skin|Hahoo]] the Stone Scribe had also undertaken a secret Dipster project following the original Tonal Monsters' formulation. Inspired by a set of famous figures from Monster World history, each member of this Royal rabble resonates with the epic sagas of the caliginous past. Hahoo even taught these Dipsters to arrange themselves in special little scacchic configurations - isn't it gratifying for everything to be so lawful and orderly? Hahoo thinks so.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Royal [[Dipsters|Dipster]]. It was added alongside [[Thrashendo]], [[Epic Maulch]], [[Epic Gob]], [[Aquatic Fa]], and [[Sol-stice]] on November 18th, 2026 during [[version 5.7.6]], though it was first made available on November 25th, 2026. {{PAGENAME}} can be unlocked as a reward when completing a level from [[Dipster Digs]]. Unlike other Monsters, the Dipsters take up no beds, but only 2 Royal Dipsters of each type can be placed per island.
+
+==Song==
+:''See [[Fa#Song|Fa]].''
+
+==Obtaining==
+{{PAGENAME}}, like all Royal Dipsters, can be obtained by completing a level in the [[Dipster Digs]] mini-game as one of the top prizes. After getting Knight Fa as a prize 2 times, it can be purchased with [[Keys]] in the [[Market]] while Dipster Digs is active.
+
+The price depends on the Island it is on.
+*32 {{Keys}} on [[Plant Island]]
+*34 {{Keys}} on [[Cold Island]]
+*36 {{Keys}} on [[Air Island]], [[Fire Haven]], and [[Fire Oasis]]
+*38 {{Keys}} on [[Water Island]]
+*40 {{Keys}} on [[Earth Island]]
+*42 {{Keys}} on [[Light Island]], [[Psychic Island]], [[Faerie Island]], and [[Bone Island]]
+*44 {{Keys}} on [[Ethereal Island]] and [[Magical Sanctum]]
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Aquatic Fa|10||Striking Bulbs|25||Thumpies Totem|14||Squeed Statue|16|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|{{PAGENAME}}|Aquatic Fa}}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Coins====
+{{IncomeTable|Coins 
+|10|12|15|17|20|2,700
+|16|20|24|28|32|4,243
+|24|30|36|42|48|6,557
+|32|40|48|56|64|8,679
+|40|50|60|70|80|10,800
+|48|60|72|84|96|12,921
+|56|70|84|98|112|15,043
+|64|80|96|112|128|17,357
+|72|90|108|126|144|19,479
+|80|100|120|140|160|21,600
+|88|110|132|154|176|23,721
+|96|120|144|168|192|25,843
+|104|130|156|182|208|28,157
+|112|140|168|196|224|30,279
+|120|150|180|210|240|32,428
+|126|157|189|220|252|34,050
+|131|163|196|229|262|35,398
+|135|168|202|236|270|36,411
+|138|172|207|241|276|37,153
+|139|173|208|243|278|37,562
+}}
+
+====Shards====
+{{IncomeTable|Shards 
+|3|3|4|5|6|24
+|5|6|7|8|10|38
+|7|8|10|12|14|58
+|10|12|15|17|20|77
+|12|15|18|21|24|96
+|14|17|21|24|28|115
+|17|21|25|29|34|134
+|19|23|28|33|38|154
+|22|27|33|38|44|173
+|24|30|36|42|48|192
+|26|32|39|45|52|211
+|29|36|43|50|58|230
+|31|38|46|54|62|250
+|34|42|51|59|68|269
+|36|45|54|63|72|288
+|38|47|57|66|76|303
+|39|48|58|68|78|315
+|40|50|60|70|80|324
+|41|51|61|71|82|330
+|42|52|63|73|84|334
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+<gallery>
+KnightFaIdle.gif|[[Idle Animations|Idle animation]]
+KnightFaIdle (Hole).gif|Idle animation (Hole)
+Royal Dipster Hole.png|[[Mute]]
+Knight Fa Discovery Screen.png|[[Discovery Screen]]
+Aquatic Fa, Knight Fa, and Sol-stice Release Promo.png|Release Promo, alongside [[Aquatic Fa]] and [[Sol-stice]]
+</gallery>
+
+==Notes==
+*Knight Fa was the only Royal Dipster to release alongside its Elemental counterpart and the only [[Epic Monsters|Epic Monster]] in general to release with its [[Rare Monsters|Rare]] counterpart.
+*Knight Fa is tied with the other Elemental and Royal Dipsters for being on the most [[islands]] at once upon release (13 islands, 22 including the [[Mirror Islands]]).
+
+{{Navbox Monsters|Dipster|Royal}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Bone Island]]
+[[Category:Cold Island]]
+[[Category:Dipsters]]
+[[Category:Earth Island]]
+[[Category:Epic Monsters]]
+[[Category:Ethereal Island]]
+[[Category:Faerie Island]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Light Island]]
+[[Category:Magical Sanctum]]
+[[Category:Monsters with Families]]
+[[Category:Plant Island]]
+[[Category:Psychic Island]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Фа#Королевский]]

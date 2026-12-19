@@ -1,0 +1,110 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Torrt
+|image                 = <gallery>
+Torrt.png|Reborn
+Torrt (Dormant).png|Dormant
+</gallery>
+|msm portrait          = Torrt
+|release date          = 2018-06-27
+|release version       = 2.2.1
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|Constellation         = Earthen Ellipse
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=7}}
+|buying price keys     = 7
+|discount price keys   = '''60% Off:'''<br>3
+|fill price gem        = 3,480
+|fill price wildcard   = 87
+|selling sleeping      = 110,000
+|selling awake         = 799,256
+|placement xp          = 1
+|limit                 = 5<br>(Shared with Adults)
+|monster names         = {{List|infobox=True|Dhrenzie|Ellgik|Ghowg|Grymyth|Myrtle|Nound|Shreebelle|Stalactort|Thurrk|Tombakka|Yharson}}
+|first discovered      = @ahmedmsm0
+|adult version         = {{Imagelink|Adult Torrt}}
+|dawn of fire version  = {{Imagelink/DoF|Torrt}}
+}}
+{{Quote|Torrt is the rock that all [[Earth Element]]als lean on: dependable, unwavering, and grounded. The steady beat of its drum actively defies the laws of physics, resonating throughout the Monster World and within each Earth Elemental regardless of distance or acoustics. This enduring rhythm has been harnessed by the Monsters for many surprising purposes, including lulling rambunctious young Monsters to sleep.|Monster Bio}}
+
+==Description==
+'''Torrt''' is a [[Celestial Monsters|Celestial Monster]] representing the [[Earth Element]] and the month of October. It was added alongside [[Hornacle]], [[Glaishur]], [[Blasoom]], and [[Attmoz]] on June 27th, 2018, during [[version 2.2.1]]. Torrt is obtained by being purchased in the [[Market]] for 7 Keys ({{Keys}}) as an inactive statue, which can be revived by zapping all required Monster eggs into it. It has the same Currency production rate as the other young Celestial Monsters. The [[Goals|Goal]] for placing your first Torrt rewards the player with 7 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample:
+[[File:Torrt Memory Sample.mp3]]
+
+Instruments: Kick drum/Cymbals
+
+Torrt makes an electric kick drum sound, and can also make a crash cymbal sound, ride cymbal sound, or a clap sound.
+
+{{VSTHeader}}
+;Ride Cymbal
+VST: HALion<br>
+Sound libraries: HALion Sonic Selection, HALion Sonic SE Pro<br>
+Presets (respective): R&B Multi, Garage Kit
+
+==Reviving==
+The allotted time to fill a Torrt in order to activate is 7 days. If the inventory is not completed in the time the Torrt resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Quarrister|1|Reedling|2|Scups|1|PomPom|3|Pummel|2|Clamble|2|T-Rox|6|Cybop|6|Shrubb|4|Fwog|4|Drumpler|6|Noggin|50}}
+{{DiamondFilling|Celestial|3,480|87}}
+
+==Income==
+Torrt, like all other Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), and Shards ({{Shards}}), but at no specified rate, although always less than a day. Multiple Torrts may produce any of these Currencies independently from each other.
+
+==Strategy==
+Unfortunately, it does not require Monsters on [[Cold Island]], [[Fire Oasis]], [[Light Island]], nor [[Psychic Island]].
+
+Breed the [[Quarrister]] on [[Earth Island]], [[PomPom]]s on [[Air Island]], [[Clamble]]s on [[Plant Island]], [[Pummel]]s on [[Water Island]], [[Reedling]]s on [[Fire Haven]], [[Drumpler]]s on [[Faerie Island]], and [[Fwog]]s on [[Bone Island]]. If you have [[Shugabush Island]], it may be a good idea to start the Celestial by zapping a PomPom from that Island. After breeding PomPoms, breed a [[Scups]], then [[T-Rox]]es. After breeding Reedlings, breed [[Cybop]]s. After breeding Clambles, breed [[Shrubb]]s. Finally, spam [[Noggin]]s on any Island with Noggin in it once the Drumplers and Fwogs are complete.
+
+==Gallery==
+===In-Game===
+<gallery>
+TorrtIdle.gif|[[Idle Animations|Idle animation]]
+TorrtRevival.gif|Revive animation
+MutedTorrt.gif|[[Mute]]d Torrt
+Torrt Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 133 (Sticker Symphony).png|Sticker 133 (Sticker Symphony)
+Sticker 143 (Stick(l)er for Detail).png|Sticker 143 (Stick(l)er for Detail)
+</gallery>
+====Promotions====
+<gallery>
+Celestial Island Release Promo.png|Release Promo, alongside [[Celestial Island]] and 4 other Celestials
+Torrt Lucky Star Sale Promo (October 2021).jpg|Lucky Star 2021 Promotion
+Torrt Lucky Star Sale Promo (October 2025).jpg|Lucky Star 2025 Promotion (Celestial Diamond costs changed to keys)
+Torrt Last Chance Sale Promo (October 2021).jpg|Last Chance 2021 Promotion
+Torrt Last Chance Sale Promo (October 2024).png|Last Chance 2024 Promotion (Sales from this point on are 60% off instead of 20% off and Celestial cost while on sale is excluded)
+</gallery>
+===Concept Art===
+<gallery>
+Young Torrt Concept Art.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Teenage Mutant Ninja Turtles Mutant Mayhem Film Parody.jpg|A ''[[wikipedia:Teenage Mutant Ninja Turtles: Mutant Mayhem|Teenage Mutant Ninja Turtles: Mutant Mayhem]]'' parody: Teenage Monster Ninja Torrt-les: Monster Mayhem
+</gallery>
+
+==Notes==
+*Torrt's name comes from the word "tortoise," referencing Torrt's large tortoise shell that it has on its back.
+*In September 2018, Torrt was discounted by 20% for 30 days.
+*The [[Critters#Other Games Gallery|Bitter Critters]] from [[My Singing Monsters Playground]] resemble Torrt.
+*Prior to [[Version History#Version 5.0.0|version 5.0.0]], all Celestials cost Diamonds in the Market. Torrt's price was 175 Diamonds ({{Diamonds}}).
+**The goal reward for placing your first of each Celestial was also a different amount of Diamonds, Torrt's being 50 Diamonds ({{Diamonds}}).
+**This also made it the most expensive Celestial prior to the price restructuring.
+
+{{Navbox Monsters|Celestial|Young}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Earth Element]]
+[[Category:Endemic Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Черебарабан]]
+[[Category:Common Monsters]]

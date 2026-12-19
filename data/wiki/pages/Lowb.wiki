@@ -1,0 +1,148 @@
+{{Infobox Monster
+|title               = Lowb
+|image               = <gallery>
+Lowb.png|Normal
+Lowb (Individual).png|Individual Juvenile
+</gallery>
+|element1primordial  = Plant
+|class               = Primordial
+|egg                 = {{Egg|Lowb}}
+|msm portrait        = Lowb
+|release date        = 2025-02-19
+|release version     = 4.7.0
+|island(s)           = {{IslandsList|Plasma Islet}}
+|available           = Level 19
+|beds required       = N/A
+|size                = 3x3
+|breeding time       = {{BreedingTime}}
+|boosted time          = <!-- intentionally blank as Plasma Islet doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Plasma Islet doesn't have skin boosts. -->
+|likes                 = {{LikesList|Blarret|Auglur|Flasque|Jellbilly}}
+|liked by              = {{LikesList|Whisp|Nebulob|Sox|Flasque|Whaill}}
+|buying price gem      = 5,000
+|selling price shard   = 1,000
+|placement xp          = 1,000,000
+|limit                 = 1
+|monster names         = {{List|infobox=True|Apretrot|Churry|Droowp|Drupah|Jambla|Leepche|Nektourin|Plummette|Skrubus|Tricaaht}}
+|first discovered      = Karlos
+}}
+{{Quote|The following is an excerpt retrieved from the Monster development journals of an unidentified [[Colossals|Colossal]], chronicling some of their earliest recorded efforts in the pocket dimension:
+
+"Progress halted on the skittish specimen codenamed 'Lowb.' Subject initially showed encouraging signs of maturation and musical resonance, but the duration of these fails to meet performance targets. Internal structure of the subject's thoracic cavity was designed to house a flowering bud, but external stimuli cause an unanticipated hardening of the outer shell. As such, this model has been shelved. Disappointing news, as the hope was for this creation to be designated as the Core Elemental of [[Plant Element|Plant]]. Nevertheless, the work continues: a [[Potbelly|promising new design]] has been stabilized with the assistance of pottery and will be explored further."
+
+Seemingly added much later, another Colossal's notes have been scribbled in the margin:
+
+"Cancellation of the Lowb prototype was premature. Using the [[Dish-Harmonizer]], I was able to harness the subject's shell hardening ability to fashion a dendritic structure composed of elder specimens on which the juvenile specimen can bounce. A constant cycle of renewal is now underway, in which old becomes reabsorbed and born anew. I knew this idea had potential, it just needed a few tweaks: now the Plant [[Primordial Monsters|Primordial]] has a new lease on life."|Monster Bio}}
+
+==Description==
+'''Lowb''' is a [[Primordial Monsters|Primordial Monster]] of the [[Plant Element]] ({{Plant|Primordial}}) and is exclusive to [[Plasma Islet]]. It was added alongside [[Rare Sporerow]] and [[Epic Fung Pray]] on February 19th, 2025 during [[version 4.7.0]]. As a Primordial Monster, it is obtained by [[Dish-Harmonizing]] after obtaining all other Monsters on Plasma Islet. Its incubation time is 2 days and 2 hours long. Being an elusive Primordial Monster, Lowb has an excellent shard production on Plasma Islet. However, only one can be placed. The [[Goals|Goal]] for placing your first Lowb rewards the player with 10 {{Diamonds}}.
+
+Being a Primordial Monster, Lowb functions like a [[Unity Tree]], with its presence allowing for Common Monsters to be placed anywhere on the Island without affecting the Happiness of other Common Monsters.
+
+==Song==
+Audio samples:
+
+Memory Game: [[File:Lowb Memory Sample.mp3]]
+
+Other sounds: [[File:Lowb Headsnap and Bounce.mp3]]
+
+Instrument: Foley; Avocado, wooden block, violin bow, guitar string, sheet metal, metal brackets, paper sheet, and saxophone 8x speed with sound effects.
+
+Performers: [[Celestyn]], [[Dylan Cole]], and [[Tom Meikle]]
+
+The juvenile Lowb can collide its shell with its body to produce a cymbal-like clashing sound, and can shake its body to make a bubbly shaking sound. It can also bounce on the elder specimens in the structure, producing thumping sounds, and light up its interior below the shell, causing the elders to glow and make a vibrant sound.
+
+Its array of sounds are sampled from various sources of foley, including an avocado being thrown at the floor, a wood block being hit with a mallet, a violin bow being swung in the air, the whooshing sound of a detached guitar string being spun around, a metal sheet, the sliding of two metal brackets, tearing paper, and a saxophone, all processed in a way where all of the source foley sounds are barely recognizable.<ref>"[https://www.youtube.com/watch?v=vLQ3C6jQNlc My Singing Monsters - The Making of Lowb (Official Behind the Scenes)]"; February 22, 2025.</ref>
+
+==Obtaining==
+Lowb becomes available once all of the [[Ethereal Monsters]] on Plasma Islet have been collected, and by having at least 3 of each elemental [[Meeb]]. When a Monster is Dish-Harmonized and results in a [[Whaill]], there is a chance for this Whaill to be "upgraded" into a Lowb.
+
+==Likes==
+{{MonsterLikes|Lowb|Blarret|19||Auglur|19||Flasque|19||Jellbilly|19|{{LikesIslands|mystery=true}}}}
+
+''Note: Since Lowb acts as a [[Unity Tree]], Monsters never need to be placed near it to increase its happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Lowb|Whisp||Nebulob||Sox||Flasque||Whaill|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Shards
+|5|6|7|8|10|35
+|10|12|15|17|20|70
+|15|18|22|26|30|105
+|20|25|30|35|40|140
+|25|31|37|43|50|175
+|30|37|45|52|60|210
+|35|43|52|61|70|245
+|40|50|60|70|80|280
+|45|56|67|78|90|315
+|50|62|75|87|100|350
+|55|68|82|96|110|385
+|60|75|90|105|120|420
+|65|81|97|113|130|455
+|70|87|105|122|140|490
+|75|93|112|131|150|525
+|80|100|120|140|160|560
+|85|106|127|148|170|595
+|90|112|135|157|180|630
+|95|118|142|166|190|665
+|100|125|150|175|200|700
+}}
+
+===Feeding Monsters===
+{{Feeding|100}}
+
+==Gallery==
+===In-Game===
+<gallery>
+File:LowbIdle.gif|[[Idle Animations|Idle animation]]
+File:MutedLowb.gif|[[Mute]]d Lowb
+File:Lowb Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+File:Lowb Release Promo.png|Release Promo
+File:Bowl of Diamonds.png|The "Bowl of Diamonds" currency pack, which depicts Lowb
+File:Small Rock (Ethereal Island - Life-Formula).png|Lowb's Life-Formula [[obstacles|obstacle]]
+File:Season of Love Junior 2025 Reliqaury of Coins + Bowl of Diamonds Sale Promo.jpeg|Reliquary of Coins and Bowl of Diamonds sale featuring Lowb in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]]
+File:Sticker 91 (Summery Stickers).png|Sticker 91 (Summery Stickers)
+File:Sticker 92 (Summery Stickers).png|Sticker 92 (Summery Stickers)
+File:Sticker 93 (Summery Stickers).png|Sticker 93 (Summery Stickers)
+</gallery>
+===Concept Art===
+<gallery>
+Lowb Concept Art.png|Concept art 1
+Lowb Concept Art 2.png|Concept art 2
+Lowb Concept Art 3.png|Concept art 3
+Lowb Concept Art 4.png|Concept art 4
+</gallery>
+===Other===
+<gallery>
+The Making of Lowb (Official Behind the Scenes)
+Gotta Hand It to You - Petting Lowb.jpg|[[Auglur]] petting Lowb in the Plasma Islet [[Trailers|Trailer]].
+</gallery>
+
+==Notes== 
+*Lowb's name is a nod to "lobe" (a roundish section or region of a certain organ, such as the heart, lungs, brain and/or kidney) and "low-β [[Plasma|plasma]]", and is an anagram of "bowl" in ode to its first depiction as a statue in-game: the '''Bowl''' of Diamonds currency pack.
+*Lowb’s bio, like the other [[Primordial Monsters]], involves first person writing, being notes written by two Colossals, the second likely being [[Ethereal Island|Zarroë]].  The Colossal that wrote the first note could be [[Grennitch]].
+*In ''[[My Singing Monsters: Dawn of Fire]]'', Lowb can be seen in the "Bowl of Diamonds" [[Market/DoF|Market]] item, as a [[Bubblerite|Bubblerite statue]] filled with Diamonds, while in ''My Singing Monsters'', the [[Life-Formula (Island Skin)|Life-Formula Island Skin]] features it as an [[Obstacle]] with green crystals instead.
+**Lowb's Life-Formula obstacle statue has a visible tail despite its live Monster form lacking one, likely due to its [[Colossal]] leaving its early draft behind as it was still in development.
+**In early versions of Dawn of Fire, it used to be called "Bag of Diamonds."
+*All of Lowb's likes are Monsters with the [[Plasma Element|Plasma]] and [[Poison Element]]s.
+*Lowb is the first Monster who never has to be placed directly next to one of its Likes to gain Happiness, since Lowb itself functions akin to the Unity Tree.
+*A note on Lowb's concept art stated that it was originally going to be a Plasma and Plant double elemental, rather than just the Primordial Element of Plant, which most likely means all Primordials were going to be an Ethereal Element + their respective Natural Element counterpart.
+*As seen on Sticker 92 of the Summery Stickers album, Lowb's concept notes from the Colossals translate to '''"Need solution for shell hardening"'''.
+
+==References==
+<references />
+
+{{Navbox Monsters|Primordial}}
+
+[[Category:3x3 Sized Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Plant Element]]
+[[Category:Plasma Islet]]
+[[Category:Primordial Monsters]]
+[[Category:Single Element Monsters]]
+[[ru:Шача]]
+[[Category:Unbreedable]]
+[[Category:Common Monsters]]

@@ -1,0 +1,134 @@
+{{Infobox_Monster
+|title             = Rare Gob
+|image             = <gallery>
+Rare Gob.png|Idle
+Rare Gob (Mouth Open).png|Mouth Open
+Rare Gob (Playing).png|Playing
+</gallery>
+|element1          = Plant
+|element2          = Light
+|class             = Rare
+|subclass          = Magical
+|egg               = {{Egg|Rare Gob}}
+|msm portrait      = Rare Gob
+|release date      = 2021-07-07
+|release version   = 3.2.1
+|island(s)         = {{IslandsList|Light Island|Magical Nexus|Mirror Light Island}}
+|available         = Level 9
+|beds required     = 2
+|size              = 2 x 2
+|breeding          = {{BreedingCombosInfobox}}
+|breeding time     = {{BreedingTime}}
+|enhanced time     = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes             = {{LikesList|Gob|Innertuba|Guitree|The Thunker}}
+|liked by          = {{LikesList|Blow't|Shhimmer|Epic Mammott}}
+|transpose price gem= 10
+|buying price gem   = 250
+|selling price coin = 187,500
+|selling price shard= '''Nexus:'''<br>4,000
+|placement xp      = 5,000
+|monster names     = {{List|infobox=True|Artham|Cerbita|Cnicci|Echopz|Eryng|Kali|Notaub|Onopp|Sonchu|Uucard}}
+|first discovered  = cooldude
+|regular version   = {{Imagelink|Gob}}
+|epic version        = {{Imagelink|Epic Gob}}
+}}
+{{Quote|Unlike the hydrophobic exterior of its [[Gob|Common cousin]], the Rare Gob's dermal tissue is hydrophilic and allows for dewdrops to arrange themselves into neat configurations for later consumption. Aside from their internal organs, Rare Gobs have an active interest in multi-instrumentalism and love to dabble with whatever musical objects they find around them. Given the unique anatomy of this [[Rare Monsters|Rare]] [[Magical Monsters|Magical]], this can be challenging... and sometimes amounts to little more than loudly singing in the direction of said objects.|Monster Bio}}
+
+==Description==
+'''Rare Gob''' is a Double-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Roarick]] on July 7th, 2021 during [[Version 3.2.1|version 3.2.1]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 12 hours and 30 minutes long. Although a Rare Monster, Rare Gob still does not have high Coin production.
+
+On [[Magical Nexus]], Rare Gob is obtained by Transposing by spending 10 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 6 hours, 30 minutes long. Unlike Light Island, Rare Gob does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion}}
+
+==Breeding==
+'''Rare Gob''' can be bred the same way as a Common [[Gob]]. The combination is:
+{{BreedingCombo|Potbelly|Fluoress}}
+
+Any kind of breeding attempt which includes a Common Gob may fail, and give a Rare Gob as a result instead of the Common Gob. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Gob|Blow't}}
+''(Best choice, slight chance of getting a [[Blow't]]. Can also result in [[Epic Fluoress]] if available.)''
+{{BreedingCombo|Gob|Potbelly}} 
+''(Good choice, if [[Potbelly]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]], and you can check the game frequently to retry the combination.)''
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Gob and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Gob is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|Rare Gob|Gob|9||Innertuba|20||Guitree|16||The Thunker|30|{{LikesIslands|mystery=true}}|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|coins
+|8|10|12|14|16|525
+|13|16|19|22|26|825
+|20|25|30|35|40|1,275
+|26|32|39|45|52|1,687
+|32|40|48|56|64|2,099
+|38|47|57|66|76|2,511
+|44|55|66|77|88|2,923
+|51|63|76|89|102|3,373
+|57|71|85|99|114|3,785
+|63|78|94|110|126|4,197
+|69|86|103|110|138|4,609
+|75|93|112|131|150|5,021
+|82|102|123|143|164|5,471
+|88|110|132|154|176|5,883
+|94|117|141|164|188|6,301
+|99|123|148|173|198|6,616
+|103|128|154|180|206|6,878
+|106|132|159|185|212|7,075
+|108|135|162|189|216|7,219
+|109|136|163|190|218|7,298
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|2|Adult Blasoom|2|Adult Loodvigg|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Gob is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareGobIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareGob.gif|[[Mute]]d Rare Gob
+Rare Gob Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Gob Release Promo.jpg|Release Promo
+</gallery>
+===Parodies===
+<gallery>
+The Waterboy Film Parody.jpg|A ''[[wikipedia:The Waterboy|The Waterboy]]'' parody: The WaterGob
+</gallery>
+===Other===
+<gallery>
+Rare Gob Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*Rare Gob was the first Rare Magical released on Light Island, and the first Rare Magical with the Light Element.
+*The reason Rare Gob names are based after thistles could be because of its prickly appearance.
+*Rare Gob's colors are [[Gob]]'s colors but inverted. From the body becoming white to black, the mouth becoming red to teal, and the light coming from its mouth when it's singing becomes orange to blue.
+**An invert filter can be used to see the resemblance.
+
+{{Navbox Monsters|Magical|Double|Rare}}
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Light Element]]
+[[Category:Plant Element]]
+[[Category:Light Island]]
+[[Category:Magical Nexus]]
+[[Category:Double Element Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:2 Beds]]
+[[ru:Комок#Редкий]]

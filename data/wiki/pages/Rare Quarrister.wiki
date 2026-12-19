@@ -1,0 +1,143 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Air
+|element2              = Plant
+|element3              = Earth
+|element4              = Cold
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2015-07-03
+|release version       = 1.3.4
+|island(s)             = {{IslandsList|Earth Island|Gold Island|Mirror Earth Island}}
+|available             = Level 9
+|beds required         = 4
+|size                  = 3 x 3
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Quarrister|Castanevine|Squeed Statue|Tub Fountain}}
+|liked by              = {{LikesList|Mammott}}
+|buying price gem      = 200
+|buying price starpower= 5,000
+|discount price starpower= '''50% Off:'''<br>2,500
+|selling price coin    = 150,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Bruire|Charre|Chipz|Claynadee|Grafful|Granook|Grinnsbur|Kavan|Klunk|Kordgoin|Krum|Marbz|Milkior|Sootomai|Thawck}}
+|first discovered      = Postal 2
+|regular version       = {{Imagelink|Quarrister}}
+|epic version          = {{Imagelink|Epic Quarrister}}
+}}
+{{Quote|The Rare Quarrister's body is composed of many different types of minerals and is encrusted with unusual crystals normally found all over the multiverse. Even though its individual heads all have different origins, this Earth Boss rocks just as equally as the Common Monster. The Rare Quarrister proudly celebrates diversity and inclusion, and proves that putting heads together with positive energy can achieve great harmony.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Rare Monsters|Rare Monster]]. It was added on July 3rd, 2015, during [[version 1.3.4]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding or by purchasing from the [[StarShop]]. Its breeding combination is the same as its Common variant. By default, its breeding time is 1 day, 6 hours, and 30 minutes long. {{PAGENAME}} has a great Coin production, which can be useful before getting its [[Epic Quarrister|Epic variant]] or other Monsters with [[Earth Island#Strategy|higher Coin production]].
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' has the same breeding combinations as the Common [[Quarrister]], using Monsters that combine to provide all four Elements, [[Plant Element|Plant]], [[Cold Element|Cold]], [[Air Element|Air]] and [[Earth Element|Earth]] without repeating any Elements.
+
+The following pairs of Double-Element Monsters can be used to breed a {{PAGENAME}}:
+{{BreedingCombo|Dandidoo|Drumpler|Top}}
+{{BreedingCombo/Entry|Cybop|Furcorn}}
+{{BreedingCombo/Entry|Pango|Shrubb|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success for getting a {{PAGENAME}} instead of one of the parents as the outcome:
+{{BreedingCombo|Reedling|Mammott|Top}}
+{{BreedingCombo/Entry|Thumpies|Noggin}}
+{{BreedingCombo/Entry|PomPom|Potbelly}}
+{{BreedingCombo/Entry|Clamble|Tweedle|End}}
+:''Of these, [[Thumpies]]+[[Noggin]] is the best combination, as it has the lowest average breeding times in case of breeding failure.''
+
+There is also a small chance of producing a Quarrister or {{PAGENAME}} from a failed breeding attempt, using a Quarrister and a non-Single-Element Monster.
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common Quarrister together. The outcome will always be a Quarrister, and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Quarrister|9||Castanevine|18||Squeed Statue|16||Tub Fountain|26|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|15|18|22|26|30|16,200
+|23|28|34|40|46|25,920
+|36|45|54|63|72|38,880
+|47|58|70|82|94|51,840
+|60|75|90|105|120|64,800
+|72|90|108|126|144|77,760
+|83|103|124|145|166|90,720
+|96|120|144|168|192|103,680
+|107|133|160|187|214|116,640
+|120|150|180|210|240|129,600
+|132|165|198|231|264|142,560
+|143|178|214|250|286|155,520
+|156|195|234|273|312|168,480
+|167|208|250|292|334|181,440
+|180|225|270|315|360|194,400
+|189|236|283|330|378|204,120
+|196|245|294|343|392|212,284
+|202|252|303|353|404|218,653
+|206|257|309|360|412|223,026
+|208|260|312|364|416|225,256
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Maulch|2|Rare Thwok|1|Rare Dwumrohl|1|Rare Fleechwurm|1|Rare Dermit|1|Rare Monculus|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Galvana|4|Adult Glaishur|1|Adult Blasoom|1|Adult Torrt|1|Adult Attmoz|1}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareQuarristerIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareQuarrister.gif|[[Mute]]d Rare Quarrister
+Rare Quarrister Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Quarrister Release Promo.png|Release Promo
+RareQuarristerBug.webp|Common/Rare hybrid glitch
+Rare Quarrister 3.0.1.png|Rare Quarrister's design from versions 3.0.1 to 3.9.4, which has unique hair on some heads that was later removed.
+</gallery>
+
+===Other===
+<gallery>
+Meet the Monsters Rare Quarrister.jpg|[[Meet the Monsters]]
+Rare Rerun Winner Promo (June 2015).jpg|Weekend Special image that teases Rare Quarrister
+Rare Quarrister Teaser.png|Teaser
+Rare Quarrister Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*The rainbow design of {{PAGENAME}} and how its description mentions diversity and inclusion, notably echo the legalization of same gender marriage in the U.S. the same week that the Monster was released, although this is likely just coincidence.
+*When version 3.0.1 released, the bottom left, top left and top right heads of {{PAGENAME}} were changed to have unique hair designs that had previously been unused. These hair sprites remained in the game until version 4.0.0, when they were randomly removed from the Monster's design for unknown reasons.
+**When these hair designs were first added, there was a glitch where some of {{PAGENAME}}'s heads, body and arms weren't colored correctly.
+*There is currently a bug when {{PAGENAME}} is in the "You've hatched..." section, in which the head to the top right disappears.
+*In {{PAGENAME}}'s fan kit image, its knee heads are a different shade of blue than they are in game.
+
+{{Navbox Monsters|Natural|Quad|Rare}}
+[[ru:Хорамень#Редкий]]
+[[Category:Rare Monsters]]
+[[Category:Plant Element]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Air Element]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Quad Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:4 Beds]]
+[[Category:StarShop]]

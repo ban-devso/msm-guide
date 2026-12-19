@@ -1,0 +1,170 @@
+{{LowercaseTitle}}
+{{Infobox Monster
+|title                  = eRmA gUrDy
+|subtitle               = The Mutual Paironormal
+|image                  = <gallery>
+eRmA gUrDy (Major).png|Major (eRmA)
+eRmA gUrDy (Minor).png|Minor (gUrDy)
+</gallery>
+|element1               = Control
+|element2               = Depths
+|class                  = Paironormal
+|egg                    = {{Egg|eRmA gUrDy}}
+|msm portrait           = eRmA gUrDy (Major)
+|msm portrait 2         = eRmA gUrDy (Minor)
+|release date           = 2025-12-10
+|release version        = 5.2.0
+|island(s)              = {{IslandsList|Paironormal Carnival}}
+|available              = Level 22
+|beds required          = 4
+|size                   = 2x2
+|breeding               = {{BreedingCombosInfobox}}
+|breeding time          = {{BreedingTime}}
+|enhanced time          = {{EnhancedBreedingTime}}
+|boosted time           = <!-- intentionally blank. -->
+|enhanced+boosted time  = <!-- intentionally blank. -->
+|fuguing time           = {{BreedingTime}}
+|fuguing fail time      = 22h
+|buying price gem       = 3,000
+|fuguing price starpower= 250
+|selling price coin     = 2,250,000 (Unpaired)<br>4,500,000 (Paired)
+|placement xp           = 440,000
+|monster names          = {{List|infobox=True|Betroowt|Bubyluhdy|Burhbl|Burhdi|Larry|Nimoy|Ouu'Gee'Boo|Purturr|TawBii|Yoh'em}}
+|first discovered       = '''Major & Minor:''' galfishler2
+}}
+{{Quote|Each sentient being has its own 'inner world' - a place where it can retreat from the pressures of daily life. In the case of eRmA gUrDy - yes, that's its full name - no, the mixed case spelling is not negotiable - uh, where were we? Right - in the case of eRmA gUrDy, the Mutual Paironormal, 'inner world' takes on a completely different meaning. The Monster's entire body is made up of a viscous, organic substance that occurs naturally in the deepest parts of the Beyond, and which serves as a vivarium for other lifeforms from even deeper parts. In its Major 'eRmA' form, the five-limbed body shelters the smaller lifeforms, and in exchange, they facilitate the performance of delightful music by swirling around in the substance. A perfect example of selfless mutualism, with neither side in control of the other… but things aren't quite as rosy in its 'gUrDy' form. The environmental quirks of the Minor Carnival cause the substance to undergo a chemical transformation that dissolves its eyes, and suddenly the Monster decides to commandeer the living arrangement. In response, the lifeforms mount a defense and secrete hard 'teeth' that they use to try and burrow out of the substance. Ultimately, gUrDy gathers up the 'teeth' and strives to continue its musical performance, and the lifeforms begrudgingly act as the Monster's 'eyes' to navigate the walkways of the Carnival.|Monster Bio}}
+
+==Description==
+'''eRmA gUrDy''' (/ɝməˌɡɝː.di/ ''ur-muh gur-dee'') is a Double-Element [[Paironormal Monsters|Paironormal]] Monster found on [[Paironormal Carnival]]. It was added alongside [[Fandhul]], [[bbli$zard]], [[Epic Gheegur]], [[Epic Rooba]], and [[Epic Cranchee]] on December 10th, 2025, during [[version 5.2.0]]. It is best obtained by breeding [[Hairionette]] and [[Shhimmer]]. By default, its breeding time is 1 day and 21 hours long. As a Double-Element Paironormal, eRmA gUrDy has a low [[Starpower]] production. The [[Goals|Goal]] for placing your first eRmA gUrDy rewards the player with 15 Diamonds ({{Diamonds}}). eRmA gUrDy can also be Fugued in the [[Centri-Fugue]] for 250 Starpower ({{Starpower}}) to fill its opposite form. Its successful Fuguing time is 1 day and 21 hours.
+
+==Song==
+Audio Sample (Major): [[File:eRmA gUrDy (Major) Memory Sample.mp3]]
+
+Audio Sample (Minor): [[File:eRmA gUrDy (Minor) Memory Sample.mp3]]
+
+Instrument: Hurdy-Gurdy
+
+eRmA gUrDy plays a [https://en.wikipedia.org/wiki/Hurdy-gurdy hurdy-gurdy].
+
+=== Note Sheet ===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Paironormal Carnival|Major}}
+|<nowiki>Track 1 (Major): (A3 + E4)... C♯5 E5 F♯5 A5, F♯5 E5 C♯5,  E5 C♯5 B4... | (A3 + E4)... C♯5 E5 F♯5 A5, F♯5 E5 C♯5,  E5 C♯5 B4... | (D3)... F♯4 A4 B4 C♯5, B4 A4 F♯4, A4 F♯4 E4... | (E3 + B3)... E4 F♯4 A4 G♯4, A4 G♯4 F♯4, G♯4 F♯4 E4... D4... |</nowiki><br>
+<nowiki>Track 2 (Major): D4 E4, A4 G♯4 | C♯4 F♯4, E4...</nowiki><br>
+Track 3 (Major): (D3 + A3)... G♯4 A4 G♯4 F♯4 A4... G♯4 A4 G♯4 F♯4 A4, G♯4 | (F#3 + C#4)... G♯4 A4 G♯4 F♯4 A4... | (E3 + B3)... G♯4... F♯4 E4... |<br>
+Track 1 (Minor): (A3 + E4)... | (A3 + E4)... | (F3 + C4)... | (E3 + B3)... (E3 + G♯4)... |<br>
+Track 2 (Minor): (A3 + E4...) D4 E4 F4 E4 | (F3 +C4...) D4 E4 F4 A4, (E3 + B3...) B4... |<br>
+Track 3 (Minor): (F3 + C4)... | (F3 + B3)... |
+|}
+'''(+)''' - When eRmA gUrDy plays two notes together.
+
+'''...''' - When eRmA gUrDy plays a sustained note.
+{{VSTHeader}}
+
+VST: Opus<br>
+Sound library: EastWest Hollywood Fantasy Strings<br>
+Path: Hurdy Gurdy 1
+;High Notes
+Folder: 03 Keyswitch<br>
+Preset: HurGur 1 KS Master<br>
+Articulation: Tromp Sus Vib
+;Drone
+Folder: 01 Legato<br>
+Preset: HurGur 1 Sus Complete MOD VB
+
+==Breeding==
+To breed eRmA gUrDy, you need to breed [[Hairionette]] and [[Shhimmer]]. Note that breeding for Paironormal hybrids is not a 100% success.
+{{BreedingCombo|Hairionette|Shhimmer}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Owlesque|Galymph}}
+{{UsedInBreeding/Entry|Arcorina|Unklaw}}
+{{UsedInBreeding/Entry|Dakktyl|STRingmaster}}
+{{UsedInBreeding/End}}
+
+==Statistics==
+{{IncomeHeader|Starpower}}
+====Major Paironormal Carnival====
+{{IncomeTable/Starpower
+|1|3|2
+|1.08|3.24|2
+|1.15|3.45|2
+|1.23|3.69|2
+|1.3|3.9|2
+|1.38|4.14|2
+|1.45|4.35|2
+|1.52|4.56|3
+|1.6|4.8|3
+|1.67|5.01|3
+|1.75|5.25|3
+|1.83|5.49|3
+|1.9|5.7|3
+|1.98|5.94|3
+|2.05|6.15|4
+|2.12|6.36|4
+|2.2|6.6|4
+|2.28|6.84|4
+|2.35|7.05|4
+|2.5|7.5|5
+}}
+====Minor Paironormal Carnival====
+Minor eRmA gUrDy, like all other Minor Paironormals on [[Paironormal Carnival]] Minor Mode, will produce [[Wildcards]] ({{Wildcards}}), with the chances of producing a Wildcard per day increasing by adding more Double-Element Monsters to the group.
+{{IncomeTable/Wildcard|2|2.9|3.5|4|4.3|4.6|3.9|5.1|5.3|5.5|5.6|5.8|5.9|6.1|6.2}}
+
+===Feeding Monsters===
+{{Feeding|44}}
+
+==Gallery==
+===In-Game===
+====Major (eRmA)====
+<gallery>
+eRmAgUrDyIdle (Major).gif|[[Idle Animations|Idle animation]]
+MutedeRmAgUrDy (Major).gif|[[Mute]]d eRmA
+eRmA gUrDy Discovery Screen (Major).png|[[Discovery Screens|Discovery screen]]
+Sticker 26 (Winter Stickerland).png|Sticker 26 (Winter Stickerland)
+</gallery>
+====Minor (gUrDy)====
+<gallery>
+eRmAgUrDyIdle (Minor).gif|[[Idle Animations|Idle animation]]
+MutedeRmAgUrDy (Minor).gif|[[Mute]]d gUrDy
+eRmA gUrDy Discovery Screen (Minor).png|Discovery Screen
+</gallery>
+===Other===
+<gallery>
+ERmA gUrDy Release Promo.png|size=160px|Release Promo
+ERmA gUrDy (Fan Kit; Major).png|Fan Kit Image where the bugs are over the body instead of under it.
+ERmA gUrDy (Major & Minor).png|eRmA and gUrDy together
+ERmA gUrDy Poster Major.jpg|A poster of eRmA in the Shadow Islet teaser
+ERmA gUrDy Poster Minor.jpg|A poster of gUrDy in the Shadow Islet teaser
+</gallery>
+
+==Notes==
+*eRmA gUrDy's name comes from a portmanteau of [https://knowyourmeme.com/memes/ermahgerd ermahgerd], a humorously altered pronunciation of "oh my god", popularized by an internet meme of a teenage girl holding [[wikipedia:Goosebumps|Goosebumps]] books, and "hurdy-gurdy", which is the instrument it plays.
+*eRmA's design is a play on the phrase "butterflies in my stomach".
+*eRmA has the same body shape and eye plan of a [https://en.wikipedia.org/wiki/Starfish starfish].
+*In the 5.2.0 trailer, Grumpyre sleeps next to a poster of eRmA gUrDy that has [[Monstrous]] text in a style similar to the [[wikipedia:Impact (typeface)|Impact typeface]]. The text reads "eRmA gUrDy, The Feeling Is Mutual".
+*eRmA gUrDy is the first Paironormal Hybrid to have the [[Depths Element|Depths]] Element and the first one to not have the Hoax Element.
+*eRmA gUrDy was first teased in the “Frisson Trigger” DOMA report, where it was described as a frequency manifesting on empty airwaves. The name and URL of the report features "MA321.322”, which matches with the [[wikipedia:Hornbostel-Sachs|Hornbostel-Sachs]] number that the hurdy-gurdy falls under. MA321.322 is under the category “burden” and the report uses the word “drone”, describing the sound produced by the hurdy-gurdy and the Monster's bio.
+*Prior to the release of [[Galymph]], trying to breed anything other than [[Scallyrags]] and [[Illoost]] with eRmA gUrDy on Paironormal Carnival wouldn’t work. No results were shown, and a pop up would appear saying "Whoops! This breeding combination won't work right now."
+*eRmA gUrDy is the only Paironormal to have unique names for its Major and Minor forms, with it's Major form being eRmA and the Minor form being gUrDy.[[File:Paironormal Carnival Breeding Fail.jpg|right|frameless]]
+*Upon [[Raqsoun]]'s release, a previously-unused track for both forms of eRmA gUrDy was added onto Paironormal Carnival.<!--Note to editors: although added in the files early, mentioning datamining is against TOS.-->
+
+{{Navbox Monsters|Paironormal|Double}}
+[[Category:2x2 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:6 or More Beds]]
+[[Category:Control Element]]
+[[Category:Depths Element]]
+[[Category:Double Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Paironormal Carnival]]
+[[Category:Paironormal Monsters]]
+[[ru:яПоНа ЛиРа]]
+[[Category:Common Monsters]]

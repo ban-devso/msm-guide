@@ -1,0 +1,113 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Legendary
+|class                 = Legendary
+|subclass              = Verchuoso
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2026-11-18
+|release version       = 5.7.4
+|island(s)             = {{IslandsList|Fire Haven}}
+|available             = Level 8
+|beds required         = 1
+|size                  = 3 x 3
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Charrkoll|Wild Bagpipe|Guitree|Elmenco Stump}}
+|liked by              = {{LikesList|Charrkoll}}
+|buying price relics   = 100
+|selling price coin    = 1,000,000<br>'''50% Off:'''<br>500,000
+|placement xp          = 500,000
+|monster names         = {{List|infobox=True|DannCore|Pianiel|Presshur|Th'walangash|Thraccord|Thramber|Thrashikhorrd|Thrashkey|Thravier|Wik'owallah}}
+}}
+{{Quote|There's a lot of pressure that comes with being the holotype of a new sub-class of [[Legendary Monsters|Legendary Monster]], but the Thrashendo is taking it in stride. While it's unknown at this time whether [[Verchuosos]] are capable of speech like their [[Werdos|Werdo]] fellows, we can confirm that they are extreme musical prodigies who focus instead on exhibiting a virtuosic command of multiple instruments. The Thrashendo's area of expertise is any keyboard instrument, and the Monster has the innate ability to create music from just about any source material, provided it has the [[Relic]]-powered inspiration to get started. Quirkily, it also has a knack for accidentally composing melodies that evoke existing songs... but this skill has proved unexpectedly helpful for its chosen habitat: an island whose motif is already a callback! On top of it's [sic] musical prowess, the Thrashendo is a talented comedian who can bring a smile even to a [[Flowah]]'s frowny face.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Verchuoso available on [[Fire Haven]].  It was initially called the "First Verchuoso" when it first released and a naming contest was held on its YouTube trailer. It was added alongside [[Epic Maulch]], [[Epic Gob]], [[Aquatic Fa]], [[Knight Fa]], and [[Sol-stice]] on November 18th, 2026, during [[version 5.7.6]]. {{PAGENAME}} was created in collaboration with YouTuber, comedian, and musician [[wikipedia:Daniel Thrasher|Daniel Thrasher]].
+
+{{PAGENAME}} is obtained by purchasing in the Market for 100 Relics ({{Relics}}). By default, its incubation time is 8 hours long. The [[Goals|Goal]] for placing your first {{PAGENAME}} rewards the player with 100,000 Coins ({{Coins}}) and 3 Relics ({{Relics}}) each.
+
+==Song==
+Audio Samples: 
+
+Piano and Bells (Memory Game): [[File:{{PAGENAME}} Memory Sample.mp3]]
+
+Synth: [[File:{{PAGENAME}} Synth Sample.mp3]]
+
+Performer: [[Wikipedia:Daniel Thrasher|Daniel Thrasher]]
+
+Instruments: Synthesized Piano and Bells, Synth Lead (likely from one of the MiniMoog's many sound options)
+
+Thrashendo plays a bright, crystalline-sounding piano, along with a high-pitched legato lead synth.
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Charrkoll|8||Wild Bagpipe|7||Guitree|16||Elmenco Stump|13|{{LikesIslands|mystery=True}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|{{PAGENAME}}|Charrkoll|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|16|20|24|28|32|29,400
+|26|32|39|45|52|47,040
+|39|48|58|68|78|70,560
+|52|65|78|91|104|94,080
+|65|81|97|113|130|117,600
+|78|97|117|136|156|141,120
+|91|113|136|159|182|164,640
+|104|130|156|182|208|188,160
+|117|146|175|204|234|211,680
+|130|162|195|227|260|235,200
+|143|178|214|250|286|258,720
+|156|195|234|273|312|282,240
+|169|211|253|295|338|305,760
+|182|227|273|318|364|329,280
+|196|245|294|343|392|352,800
+|205|256|307|358|410|370,440
+|214|267|321|374|428|385,257
+|220|275|330|385|440|396,815
+|224|280|336|392|448|404,751
+|227|283|340|397|454|408,799
+}}
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+<gallery>
+FirstVerchuosoIdle.gif|[[Idle Animations|Idle animation]]
+MutedFirstVerchuoso.gif|[[Mute]]d {{PAGENAME}}
+"First Verchuoso" Discovery Screen.png|Discovery Screen
+"First Verchuoso" Release Promo.png|Release Promo
+"First Verchuoso" Trailer
+My Singing Monsters Live November 2026 Teaser Promo.png|MSM Live November 2026 Promo, teasing Thrashendo and Albuquirky!
+Thrashendo Name Reveal Promo.png|Name Reveal promo
+</gallery>
+
+==Notes==
+*Thrashendo's name is a portmanteau of '''Thrashe'''r, "cresc'''endo'''", and also "'''ashen'''".
+*As mentioned in its bio, Thrashendo often mimics existing songs by accident, which is reflected in its tracks on Fire Haven.
+**Its second track begins with a musical quote from [[Fung Pray]]'s track on [[Ethereal Island]].
+**On Fire Haven, Dandidoo's track mimics Furcorn's track on Plant Island. This is also mentioned in Thrashendo's bio, which says that Fire Haven's motif is a callback.
+**This is in reference to one of Daniel Thrasher's series of skits where he plays the role of a student who accidentally composes songs that are nearly identical to existing ones.
+*Thrashendo was hinted to all the way back in a [https://www.youtube.com/shorts/zRwHqbEeWU0 short] from February 2026, where Daniel Thrasher was featured wearing a pair of horns that turned out to be the exact ones that this Monster possesses, and even faced Monster-Handler Tyson. He was featured in [https://www.youtube.com/shorts/wdJy5RPz7gM another short] two months later, and then [https://www.youtube.com/shorts/LSOEAwljJSs another one] two days before Thrashendo's release, followed by [https://www.youtube.com/shorts/Rk2INTrFOIY one last short] where Thrasher played the same instrument that Thrashendo possesses.
+**This was in following of a teaser from the November 2026 Lookahead, where the first feature mentioned a new [[Legendary Monsters|Legendary Monster]] releasing on November 18th. The Monster-Handlers did not give any details about it, other than mentioning to expect the unexpected.
+**[[Tyson McGavin|Monster-Handler Tyson]], however, did make a small hint that he was skeptical about this monster not fitting in well, but he later was impressed by their talent and even said that they proved themselves. This references Daniel Thrasher trying to convince Tyson that he is a monster in the shorts.
+*Thrashendo being described as a comedian references Daniel Thrasher's comedic abilities, as Thrasher has uploaded several comedy skits to [https://www.youtube.com/@danielthrasher/about his YouTube channel].
+*Thrashendo was erroneously referred to as the "First Verchuosos" in the YouTube short coinciding with its release, due to accidentally using the full Verchuosos wordmark.
+*{{PAGENAME}} is the first Monster to have a grid size of 3 x 3, but only take up 1 bed (not counting 3 x 3 Naturals on [[Composer Island]]).
+
+{{Navbox Monsters|Legendary|Verchuoso}}
+[[Category:1 Bed]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Collaborations]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Fire Haven]]
+[[Category:Instrumental Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Трэшендо]]

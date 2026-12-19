@@ -1,0 +1,139 @@
+{{Infobox Monster
+|title                 = Rare Riff
+|image                 = Rare Riff.png
+|element1              = Air
+|element2              = Earth
+|element3              = Water
+|element4              = Cold
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|Rare Riff}}
+|msm portrait          = Rare Riff
+|release date          = 2015-05-08
+|release version       = 1.3.3
+|island(s)             = {{IslandsList|Air Island|Gold Island|Mirror Air Island}}{{IslandsList|upcoming=True|bbli$zard Island}}
+|available             = Level 7
+|beds required         = 4
+|size                  = 3 x 3
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Riff|Piney Tree|Smunkin Patch|Fuzzle Tree}}
+|liked by              = {{LikesList|Toe Jammer}}
+|buying price gem      = 200
+|buying price starpower= 5,000
+|discount price starpower= '''50% Off:'''<br>2,500
+|selling price coin    = 150,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Knikee|Kuuper|Lapti|Malpf|Oglenee|Ramora|Sappa|Simmunz|Skimm|Sphling|Svimm|Thawb|Tweeg|Yooreka|Zeener}}
+|first discovered      = edvardine
+|regular version       = {{Imagelink|Riff}}
+|epic version          = {{Imagelink|Epic Riff}}
+|composer version      = {{Imagelink|Rare Riff|Composer}}
+}}
+{{Quote|Found much less frequently than the common [[Riff]], this [[Rare Monsters|Rare Monster]] nonetheless offers great insights into the habits and behaviours of this secretive species. For instance, it's now known that all Riffs share a symbiotic relationship with their guitars, which are actually living creatures as well! Riffs exchange the foods they collect with their toes for whispered messages of affirmation about their musical performances. Go team.|Monster Bio}}
+
+==Description==
+'''Rare Riff''' is a Quad-Element [[Rare Monsters|Rare Monster]]. It was added on May 8th, 2015, during [[version 1.3.3]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding or by purchasing from the [[StarShop]]. Its breeding combination is the same as its Common variant. By default, its breeding time is 1 day, 6 hours, and 30 minutes long. Rare Riff has a great Coin production, which can be useful before getting its [[Epic Riff|Epic variant]] or other Monsters with [[Air Island#Strategy|higher Coin production]].
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Riff''' has the same breeding combinations as the Common [[Riff]], using Monsters that combine to provide all four Elements, [[Cold Element|Cold]], [[Air Element|Air]], [[Water Element|Water]] and [[Earth Element|Earth]] without repeating any Element.
+
+The following pairs of Double-Element Monsters can be used to breed a Rare Riff:
+{{BreedingCombo|Cybop|Maw|Top}}
+{{BreedingCombo/Entry|Quibble|Drumpler}}
+{{BreedingCombo/Entry|Pango|Fwog|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has higher rate of success for getting a Rare Riff instead of one of the parents as the outcome:
+{{BreedingCombo|Scups|Mammott|Top}}
+{{BreedingCombo/Entry|T-Rox|Tweedle}}
+{{BreedingCombo/Entry|Congle|Noggin}}
+{{BreedingCombo/Entry|PomPom|Toe Jammer|End}}
+:''Of these, [[Congle]]+[[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly. [[T-Rox]] + [[Tweedle]] is a close second, because it has low average times in case of failure.''
+
+There is also a small chance of producing a Riff or Rare Riff from a failed breeding attempt, using a Riff and a non-Single-Element Monster.
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Riff and a Common Riff together. The outcome will always be a Riff, and if a Rare Riff is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|Rare Riff|Riff|7||Piney Tree|13||Smunkin Patch|11||Fuzzle Tree|13|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|21,601
+|22|27|33|38|44|34,562
+|32|40|48|56|64|51,842
+|43|53|64|75|86|69,123
+|55|68|82|96|110|86,405
+|66|82|99|115|132|103,686
+|77|96|115|134|154|120,967
+|87|108|130|152|174|138,247
+|98|122|147|171|196|155,528
+|110|137|165|192|220|172,810
+|121|151|181|211|242|190,091
+|132|165|198|231|264|207,372
+|142|177|213|248|284|224,652
+|153|191|229|267|306|241,933
+|165|206|247|288|330|259,215
+|173|216|259|302|346|272,175
+|180|225|270|315|360|283,062
+|185|231|277|323|370|291,554
+|189|236|283|330|378|297,385
+|191|238|286|334|382|300,359
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Gheegur|3|Rare Pixolotl|3|Rare Bona-Petite|2|Rare Thwok|1|Rare Dwumrohl|1|Rare Monculus|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Galvana|4|Adult Hornacle|1|Adult Glaishur|1|Adult Torrt|1|Adult Attmoz|1}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Riff is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareRiffIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareRiff.gif|[[Mute]]d Rare Riff
+Rare Riff Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Riff Release Promo.jpg|Release Promo
+Rare Trio Rare Potbelly, Riff, and Ziggurab 2024.png|Rare Trio featuring Rare Potbelly, Rare Riff, and Rare Ziggurab
+</gallery>
+
+===Other===
+<gallery>
+Meet the Monsters Rare Riff.jpg|[[Meet the Monsters]]
+Rare Rerun Winner Promo (Late April 2015).jpg|A weekend special image that teases Rare Riff's guitar and mohawk
+Rare Riff Teaser.png|Teaser for Rare Riff
+Rare Riff Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*According to [[Rare Monsters#Rares Research|Rares Research]], Rare Riff struggles to perceive fast moving objects.
+
+{{Navbox Monsters|Natural|Quad|Rare}}
+[[ru:Рифф#Редкий]]
+[[Category:Rare Monsters]]
+[[Category:Air Island]]
+[[Category:Quad Element Monsters]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Air Element]]
+[[Category:Gold Island]]
+[[Category:Natural Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:4 Beds]]
+[[Category:StarShop]]

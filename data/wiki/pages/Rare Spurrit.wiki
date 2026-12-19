@@ -1,0 +1,127 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Perplexplore
+|class              = Rare
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2023-11-15
+|release version    = 4.1.1
+|island(s)          = {{IslandsList|Fire Oasis|Seasonal Shanty}}
+|available          = Level 9
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Spurrit|Bottomless Pit|Digger|Flappy Flag}}
+|liked by           = {{LikesList|Jam Boree}}
+|buying price gem   = '''Oasis:'''<br>500
+|buying price gem 2 = '''Seasonal:'''<br>625
+|selling price coin = 375,000
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Altaper|Browdo|Charkel|Kosmo|Kruczy|Redneb|Sobotka|Shtarbuk|Thollomew|Xavier}}
+|first discovered   = um lugar novo
+|regular version    = {{Imagelink|Spurrit}}
+|epic version       = {{Imagelink|Epic Spurrit}}
+}}
+{{Quote|Research concludes that hydration with Monstroactive fluids has side effects other than longevity and edentulism - it causes duplication by fission! That's a lot of scientific jargon for: drinking the water of the living ocean can clone the [[Spurrit]]! But it's a little more complicated than that. The Perplexplore Seasonal's psyche has been subdivided - while the established Spurrit preserves the conscious part of its personality and is in touch with reality, the new Rare Spurrit is very impulsive and distracted. It shares the love of exploration and discovery, but its homemade inventions tend to be a little chaotic and its enthusiasm can be considered… 'unbridled.'|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] Seasonal Monster that celebrates the [[Perplexplore]] season and is found on [[Fire Oasis]] and [[Seasonal Shanty]]. It was added alongside [[Rare Candelavra]] and [[Rare Bona-Petite]] on November 15th, 2023, during [[version 4.1.1]]. As a Rare Seasonal Monster, it is only available at certain times across all Islands. On Fire Oasis, it is best obtained by breeding [[Wynq]] and [[Maw]]. By default, its breeding time is 1 day, 7 hours, and 45 minutes long. {{PAGENAME}} has a high Coin production.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to Seasonal Shanty once fed to level 15, or bred with the same combination as its Common counterpart. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}}, like all [[Seasonals]], is only available for breeding during short time periods announced in the game. It can be bred in the same way as a Common [[Spurrit]]. The combinations are:
+{{BreedingCombo|header=True|island=Fire Oasis|Wynq|Maw|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Blabbit|Hoola|End|note=Can also result in an [[Epic Yool]] if available}}
+
+Additionally, on [[Seasonal Shanty]], breeding [[Spurrit]] with any other Monster can result in a {{PAGENAME}}. In particular:
+{{BreedingCombo|Spurrit|Monculus}}
+*''Best choice, higher chance to produce Spurrit''
+{{BreedingCombo|Spurrit|Punkleton}}
+*''Lowest breeding time, lower chance to produce Spurrit''
+
+Spurrit + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in a {{PAGENAME}}. Spurrit + [[Gobbleygourd]] is also a good combination, but it has a slightly longer waiting time compared to Spurrit + Monculus.
+
+Once a {{PAGENAME}} is obtained, breeding it with a Common Spurrit can make it easier to breed another {{PAGENAME}}.
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Spurrit|9||Bottomless Pit|18||Digger|15||Flappy Flag|9|{{LikesIslands|mystery=true}}}}
+
+''Note: On Fire Oasis, [[Spurrit]] is only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|3,512
+|14|17|21|24|28|5,519
+|22|27|33|38|44|8,529
+|29|36|43|50|58|11,288
+|36|45|54|63|72|14,047
+|43|53|64|75|86|16,806
+|50|62|75|87|100|19,565
+|58|72|87|101|116|22,575
+|65|81|97|113|130|25,334
+|72|90|108|126|144|28,093
+|79|98|118|138|158|30,852
+|86|107|129|150|172|33,611
+|94|117|141|164|188|36,621
+|101|126|151|176|202|39,380
+|108|135|162|189|216|42,176
+|113|141|169|197|226|44,285
+|117|146|175|204|234|46,039
+|120|150|180|210|240|47,356
+|122|152|183|213|244|48,322
+|123|153|184|215|246|48,854
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareSpurritIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareSpurrit.gif|[[Mute]]d Rare Spurrit
+Rare Spurrit Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Spurrit Release Promo.png|Release Promo
+Perplexplore 2024 A Rare Analysis Sale Promo.jpg|"A Rare Analysis" promotional image
+Perplexplore Out of Season 2023 Sale Promo.png|2023 Out of Season promotion with its Common variant
+Sticker 9 (Summery Stickers).png|Sticker 9 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Rare Spurrit Teaser.png|Rare Spurrit's silhouette teaser as seen in the Extra Life 2023 Livestream
+Spurrits sailing.png|Rare Spurrit sailing on a boat, along with its [[Spurrit|Common]] and [[Epic Spurrit|Epic]] variants
+Spurrits in a forest.png|Rare Spurrit, along with its Common and Epic variants, adventuring on [[Plant Island]]
+Spurrits on Cold Island.png|Rare Spurrit, along with its Common and Epic variants, adventuring on [[Cold Island]]
+Spurrits in living ocean.png|Rare Spurrit, along with its Common and Epic variants, adventuring near [[Water Island]]
+Spurrits in Fire Haven.png|Rare Spurrit, along with its Common and Epic variants, adventuring beneath [[Fire Haven]]
+</gallery>
+
+==Notes==
+*Like all Rare Aux. Seasonals, {{PAGENAME}} was released 6 months after its Seasonal Event, and 1 year and 6 months after the release of its Common variant.
+*{{PAGENAME}}'s silhouette was first revealed in the [https://m.youtube.com/watch?v=yfa53pGmxCU Extra Life 2023 Livestream].
+*According to the Big Blue Bubble Extra Life 2023 Livestream, [[Spurrit]], Rare Spurrit, and [[Epic Spurrit]] are based on the id, ego, and super-ego. Rare Spurrit is presumably the id, as it is more impulsive and unbridled.
+*Rare Spurrit's curly white fur, hooves, and the mention of cloning in its bio are likely references to [[wikipedia:Dolly_(sheep)|Dolly the sheep]], the first mammal to ever be cloned.
+
+{{Navbox Monsters|Seasonal|Aux|Rare}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Духов#Редкий]]

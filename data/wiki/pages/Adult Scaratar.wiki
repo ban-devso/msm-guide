@@ -1,0 +1,88 @@
+:''For the elder Celestial found in Dawn of Fire, see: [[Scaratar/DoF]]''
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|msm portrait          = {{PAGENAME}}
+|release date          = 2023-08-02
+|release version       = 3.9.4
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|unlock price key      = 10
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=31}}
+|fill price gem        = 4,475
+|fill price wildcard   = 88
+|selling price coin    = 4,139,704
+|limit                 = 5<br>(Shared with Young)
+|monster names         = See [[Scaratar]]
+|first discovered      = MSM<nowiki>|</nowiki>$G.G$
+|young version         = {{Imagelink|Scaratar}}
+|dawn of fire version  = {{Imagelink/DoF|Scaratar}}
+}}
+{{Quote|No longer forced to lay its trademark instrument on the ground, the Scaratar fastidiously infuses wood with special toxins that transform it into a more ornate version. At this age, the Celestial of Poison is perhaps a little too preoccupied with superficially being an indicator of quality, and will often fixate on polishing its instrument rather than practicing its arpeggios.|In-game Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Celestials#Adult Celestials|adult Celestial Monster]] representing the [[Poison Element]] and the month of August. It was added alongside [[Adult Loodvigg]] on August 2nd, 2023, during [[version 3.9.4]]. It is obtained by ascending an awakened [[Scaratar|young Scaratar]] during the month of August by zapping all of the required eggs and then using 10 [[Keys]]. Unlike young Celestials, adults can earn Keys as well.
+
+==Song==
+:''See [[Scaratar#Song|Scaratar]]''
+
+==Ascending==
+'''{{PAGENAME}}''' is obtained by zapping all of the required eggs into a [[Scaratar]] and then using 10 [[Keys]] for it to ascend. It is only available for the month of August (31 days, or 30 days for 2023). If the inventory is not completed in that time, Scaratar will remain as a young Monster and all eggs inside are lost with compensation. Unlike Rare and Epic [[Wublins]], who are obtained in a similar method, the Scaratar remains awake and playing as its inventory is filled. The Flex Eggs are only able to be filled when the required Monsters are able to be bred. Otherwise, a minimum of 860 Diamonds ({{Diamonds}}) is required to fill it. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Dandidoo|3|Cybop|3|Pango|3|Shrubb|3|Furcorn|3|Drumpler|3|Reedling|2|Thumpies|2|PomPom|2|Clamble|2|Quarrister|1|Floot Fly|5|HippityHop|3|Squot|3|Wimmzies|3|Cantorell|2|Bridg-it|2|Clavi Gnat|2|Pladdie|1|Boo'qwurm|1|Rare Faerie Double Flex|2|Rare Fire Triple Flex|1}}
+{{DiamondFilling|Adult Celestial|4,475|88}}
+
+==Income==
+{{PAGENAME}}, like all other adult Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), Shards ({{Shards}}), and Keys ({{Keys}}), but at no specified rate, although always less than a day. Multiple adult Scaratars may produce any of these Currencies independently from each other.
+
+==Strategy==
+Before the start of August, breed as many Monsters in advance as you can. Start with [[Pladdie]] (Best obtained by breeding Pladdie + [[Drumpler]] or [[Clavi Gnat]] + [[Noggin]] if you don't have one yet) and [[Quarrister]] as they have the longest breeding times. Then, simply breed the rest of the Monsters. It is recommended to breed [[Clamble]] on [[Plant Island]], [[Thumpies]] on [[Cold Island]], [[PomPom]] on [[Air Island]], and [[Reedling]] on [[Water Island]] as to leave [[Earth Island]] open for the Quarrister, or any other Monster you might need because most of the Monsters adult Scaratar needs comes from there. [[Cybop]], [[Dandidoo]], and [[Shrubb]] can be bred from [[Fire Haven]], [[Pango]] can be bred from [[Fire Oasis]], [[Furcorn]] can be bred from [[Light Island]], and [[Drumpler]] can be bred from any [[Natural Islands|Natural Island]] after the Triple Elementals are zapped. This covers all of the Monsters from Earth Island that adult Scaratar needs.
+
+The other half of Monsters that adult Scaratar needs are the full Magical cast of [[Faerie Island]], so be sure to have that completed before the month begins and work your way down. [[Floot Fly]] can also be bred from [[Magical Sanctum]]. Having [[Mirror Faerie Island]] lets you breed the other [[Faerie Element]]als on two Islands instead of one, making it especially useful, but not required.
+
+[[Boo'qwurm]] is arguably the most challenging Monster to obtain in the inventory as it is usually only available for 12 days out of the year. {{PAGENAME}} does not need any eggs from [[Psychic Island]] other than Boo'qwurm, so you should try as hard as you can to get one.
+
+The [[Rare Monsters|Rares]] are a tough case as there's no concrete telling as to when a Rare Monster could be available. The event "Faerie Tales" will likely occur every August, so for candidates for the Flex Eggs, consider [[Rare Wimmzies]], [[Rare HippityHop]], [[Rare Knucklehead]], and [[Rare Bridg-it]] (which you may obtain by accident while filling in the other inventory slots). [[Rare Rootitoot]] and [[Rare Rooba]] may also be available at the tail end of [[MindBoggle]], which also work. It's also worth noting that the end of August marks the start of [[Anniversary Month]], and it is possible that all [[Bone Island]] Monsters will be available in an "Island Spotlights" promotion, making [[Rare Thrumble]] and [[Rare Banjaw]] possible candidates if you missed the other Flex Egg promotions that month.
+
+==Gallery==
+<gallery>
+AdultScaratarIdle.gif|[[Idle Animations|Idle animation]]
+MutedAdultScaratar.gif|[[Mute]]d adult Scaratar
+AdultScaratarAscension.gif|Scaratar [[Ascending]]
+Adult Scaratar Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Adult Scaratar Release Promo.jpg|Release Promo
+Adult Scaratar Higher Power Sale Promo (August 2024).png|2024 "Higher Power" promotion
+Screenshot 2023-09-07 193512.png|Adult Scaratar producing Keys
+MindBoggle 2024 Faerie Tales Sale Promo.png|Adult Scaratar's eyes in a "Faerie Tales" promotion
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the first adult Celestial to be released.
+*{{PAGENAME}} is the fifth Monster to have [[Wikipedia:Heterochromia iridum|heterochromia]].
+*{{PAGENAME}} requires most of the Monsters from [[Earth Island]] and [[Faerie Island]].
+**This is because [[Cloud Island]] is related to the Poison's Mark constellation, and Faerie Island later took Cloud Island's place; and the Poison's Mark constellation is related to the [[Poison Element]], which is connected to Earth Island.
+*{{PAGENAME}} is the first Monster to require a Seasonal Monster in an intentional way, that being Boo'qwurm, as it is the Seasonal Monster whose event is celebrated in Scaratar's Month of August.
+**{{PAGENAME}} is also the first Monster with an inventory where eggs from [[Magical Sanctum]] can be zapped into it.
+*In Episode 4 of [[The Exploratory Compendium of Monstrology]], it is said that the critters that surrounded Scaratar when it was young currently live inside of its instrument, now that it is an adult.
+*{{PAGENAME}} is the first adult Celestial to not get added to the Book of Monsters early, with the second being [[adult Plixie]], and the third being [[adult Syncopite]].
+*As Scaratar grows up, its eye colors seem to change; brown in its young form, one green and one brown in its adult form, and green in its elder form.
+*{{PAGENAME}} is the only adult celestial to not be released on the first day of a month, but rather the second day.
+*Adult Scaratar has never been seen flying, as it is so preoccupied with the "good vibes" on the ground that it chooses to stay on the ground.<ref>https://www.youtube.com/watch?v=q3nPOAyJuUs</ref>
+*Adult Scaratar, [[Rare Creepuscule]] and [[Rare Bisonorus]] were the final monsters released in Version 3 of My Singing Monsters.
+
+{{Navbox Monsters|Celestial|Adult}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Poison Element]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Скараситар#Взрослый]]
+[[Category:Rare Monsters]]

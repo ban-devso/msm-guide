@@ -1,0 +1,287 @@
+{{Infobox_Monster
+|title                = Werdos
+|image                = Werdos.png
+|element1             = Legendary
+|release date         = 2017-03-14
+|release version      = 2.0.4
+|island(s)            = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Fire Haven|Psychic Island||Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island}}
+|beds required        = 1
+|available            = Level 8
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|buying price relics  = 100
+|act(s)=[[Rapture in Ruins]]}}
+'''Werdos''' are six Monsters of the [[Legendary Monsters]] class, and include [[Tawkerr]], [[Parlsona]], [[Maggpi]], [[Stoowarb]], [[Charrkoll]], and [[AnomaLee]]. Tawkerr and Parlsona were introduced on March 14th, 2017 during Version 2.0.4, with Maggpi releasing a year later on February 7th, 2018, and Stoowarb a year after that in February 14th, 2019. Charrkoll was introduced on January 14th, 2026 during Version 5.2.0. AnomaLee was introduced on October 7th, 2026 during Version 5.7.2. They can be purchased for 100 Relics ({{Relics}}). Two Werdos are available on each of the [[Natural Islands]], and one Werdo appears on the [[Fire Islands|Fire]] and [[Magical Islands]] alongside a [[Verchuosos|Verchuoso]]. Unlike most Monsters, the Werdos sing actual lyrics. When added to an Island, they also alter its song by lengthening or adding sections.
+
+A few Werdos, namely Charrkoll and AnomaLee, originally released with the name "Mysterious Werdo," as there were contests to give them names from the community. The winner became the name of the Werdo and runner-ups were kept as nicknames.
+
+==Song==
+===Plant Island===
+On [[Plant Island]], [[Tawkerr]] and [[Parlsona]] both sing about personal growth, referencing the idea of raising plants both literally and as a metaphor. They also sing about how plants act in different climates and situations. They contribute to the following lyrics:
+
+'''[Parlsona]'''<br>
+Every Monster knows...<br>
+How the plants grow!<br>
+And every Monster cares!<br>
+And they know how they shape and they feed them! <br>
+And they keep them alive!<br>
+Let's watch plants grow!<br>
+Let's watch plants grow!
+
+'''[Both]'''<br>
+Everything here is alive! (X2)
+
+'''[Tawkerr]'''<br>
+They sleep when it gets cold.<br>
+And the leaves turn.<br>
+They turn red and they turn gold.<br>
+They need sunlight and water and earth and the air to keep them alive.<br>
+That's how plants grow!<br>
+That's how plants grow!
+
+'''[Both]'''<br>
+Everything here is alive! (X4)
+
+'''[Parlsona]'''<br>
+A note becomes a chord,<br>
+Becomes a phrase,<br>
+Becomes... a melody!<br>
+And a note...<br>
+Becomes...<br>
+A Monster!
+
+'''[Both]'''<br>
+Everything here is alive! (X2)
+
+'''[Both]'''<br>
+You plant a seed, it settles in...<br>
+And then it bursts! And then it splits, and makes a twin!<br>
+Then, there were more. Look, across the landscape, and you'll find.<br>
+It's just a bunch of plants!
+
+===Cold Island===
+On [[Cold Island]], Tawkerr and [[Maggpi]] are the only Werdos currently available. They sing about a completely different topic than Plant Island; the feeling of being lonely or outcast. They sing about acting cold towards others and how it can be off-putting, and how the outside world can feel cold or rough at times. Tawkerr sings in a quite lower tone than any other Island’s Werdo.
+
+'''[Maggpi]'''<br>
+Look at the stars in the big black ink, <br>
+Tell me what you feel and tell me what you think, <br>
+Is it cold outside? <br>
+Is it cold out?
+
+'''[Tawkerr]'''<br>
+This... is what I live for! <br>
+This... is a wondrous chill! <br>
+And yes... it can be lonely, <br>
+But hey... do what you will!
+
+'''[Both]'''<br>
+Nobody likes me, <br>
+Everyone's afraid of me. <br>
+It's because I am... weird. <br>
+Nobody likes me, <br>
+Everyone's afraid of me. <br>
+It's because I'm so... cold.
+
+'''[Both]'''<br>
+Is it cold outside? (X4)
+
+'''[Both]'''<br>
+Nobody likes me, <br>
+Everyone's afraid of me. <br>
+It's because I am... weird. <br>
+Nobody likes me, <br>
+Everyone's afraid of me. <br>
+It's because I'm so... cold.
+
+===Air Island===
+On [[Air Island]], Parlsona and [[Stoowarb]] sing about the meaning of their life, being discarded as elementary Monsters and being outcasts, yet overcoming and motivating each other to be positive and find joy in life.
+
+'''[Stoowarb]'''<br>
+They say that we are Monsters, <br>
+But I don't really care, <br>
+Just elementary monsters, <br>
+It's all up in the air!
+
+'''[Parlsona]'''<br>
+And now that you have landed, <br>
+Together we will share, <br>
+A carefree life for Monsters, <br>
+Because here we walk on air!
+
+'''[Both]'''<br>
+You can see me in the sky <br>
+And yet you don't know how to fly, <br>
+And I don't want to be here alone.
+
+'''[Both]'''<br>
+Take a chance, just take a step, <br>
+And take a leap o' faith with me, <br>
+Can't you feel it? <br>
+It's in the Air!
+
+===Water Island===
+On [[Water Island]], Maggpi and Parlsona sing about finding a home and overcoming negative emotions such as stress, and taking life on as it is.
+
+'''[Maggpi]'''<br>
+The ocean's deep, the currents strong!
+
+'''[Parlsona]'''<br>
+Right here I found, where I belong!
+
+'''[Both]'''<br>
+It's all around. <br>
+Can you feel the sound? <br>
+(I'm alright now - <br>
+Cool, calm, and clear like water. <br>
+I'll make it somehow. <br>
+I'll go with the flow like water!) x4
+
+===Earth Island===
+On [[Earth Island]], Tawkerr and Stoowarb dance the "Earthquake" and sing about bravery.
+
+'''[Stoowarb]'''<br>
+Just keep your feet on the ground<br>
+And move your head all around<br>
+You put your hands in the air<br>
+And move with the sound
+
+'''[Both]'''<br>
+Do the Earthquake!<br>
+Do the Earthquake!<br>
+Do the Earthquake!
+
+'''[Tawkerr]'''<br>
+I am a mountain...<br>
+You are my stones...<br>
+We come from the ashes<br>
+Of where I arose, and…<br>
+'''[Both]'''<br>
+I can be mighty<br>
+And you can be strong!<br>
+We build the foundation<br>
+Of where it all comes from!<br>
+Do the Earthquake!
+
+===Fire Haven===
+On [[Fire Haven|Fire Haven,]] Charrkoll talks about their hot world, and how they like it.
+
+'''[Charrkoll]'''<br>
+Our world's on fire, but that's how we like it.<br>
+The heat is on and it keeps on rising up.<br>
+We make it, make it hotter, ah, ah.<br>
+We make it, make it hotter, oh, oh, oh.<br>
+
+===Psychic Island===
+On [[Psychic Island]], AnomaLee talks about how it is slowly losing its sanity.
+
+'''[AnomaLee]'''<br>
+My mind is racing to the end...<br>
+I'm lost in thought, I'm on the edge.<br>
+As I rack my brain,<br>
+For ways to keep me sane.<br>
+
+==Feeding Monsters==
+{{Feeding|25}}
+
+==Breeding==
+The Werdos cannot be bred, regardless of their level.
+
+==Release Dates==
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Island
+!style="text-align:center"|Monster
+!style="text-align:center"|Date of Arrival
+|-
+|rowspan="2"|{{IslandLink|Plant Island}}
+|{{Imagelink|Tawkerr}}
+|rowspan="2"| March 14th, 2017
+|-
+|{{Imagelink|Parlsona}}
+|-
+|rowspan="2"|{{IslandLink|Cold Island}}
+|{{Imagelink|Tawkerr}}
+|November 1st, 2017
+|-
+|{{Imagelink|Maggpi}}
+|February 7th, 2018
+|-
+|rowspan="2"|{{IslandLink|Air Island}}
+|{{Imagelink|Parlsona}}
+|January 30th, 2019
+|-
+|{{Imagelink|Stoowarb}}
+|February 14th, 2019
+|-
+|rowspan="2"|{{IslandLink|Water Island}}
+|{{Imagelink|Maggpi}}
+|March 18th, 2020
+|-
+|{{Imagelink|Parlsona}}
+|April 1st, 2020
+|-
+|rowspan="2"|{{IslandLink|Earth Island}}
+|{{Imagelink|Tawkerr}}
+|rowspan="2"|July 15th, 2020
+|-
+|{{Imagelink|Stoowarb}}
+|-
+|{{IslandLink|Fire Haven}}
+|{{Imagelink|Charrkoll}}
+|January 14th, 2026
+|-
+|{{IslandLink|Psychic Island}}
+|{{Imagelink|AnomaLee}}
+|October 7th, 2026
+|}
+
+==Gallery==
+<gallery>
+File:Werdos Wordmark.png|Wordmark
+File:Fortnite Save the World Video Game Parody.jpg|A ''[[wikipedia:Fortnite: Save the World|Fortnite: Save the World]]'' parody: Werdos
+File:Werdo Family Youth Tee.png|Youth Tee
+File:Werdo Family Tee.png|Tee
+File:Wax Werdos.png|Wax Werdo statues from [https://www.youtube.com/watch?v=zKvDEzTGqCo What's the Werd?]
+</gallery>
+
+==Notes==
+[[file:more werdos is.png|thumb|Reading Mailbox of Werdos discount (Anniversary Month 2017)]]
+*The name "Werdo" is likely a portmanteau of "word" and "weirdo". Word as in they can sing actual words, and weirdo as in they are the only monsters who sing words that sing for most of the song with sentences that make sense (Apart from [[BeMeebEth]], [[bbli$zard]], and [[T-Pirainha]]).
+*The Werdos' names originate from their voice actors.
+**Taw'''kerr''' is voiced by Dave '''Kerr'''.
+**'''Par'''l'''son'''a is voiced by Sarah '''Parsons'''.
+**'''Maggpi''' is voiced by '''Maggi'''e '''P'''ark.
+**'''Stoowar'''b is voiced by Matthew J. '''Stewart'''.
+**'''Charr'''koll is voiced by '''Char'''les Duncan Green V (more well known as CG5).
+**'''A'''no'''maLee''' is voiced by '''Ama'''nda '''Lee''' (more well known as '''AmaLee''').
+*The [[Plant Island]] song was extended when they were introduced.
+**Tawkerr on [[Cold Island]] doesn't extend the song, though the last verse is modified. The song is extended with [[Maggpi]], though.
+*If one were to purchase 100 [[Relics]] (and thus a Werdo) solely with [[Diamonds]], on a single day, the cost would exceed 4765  {{Diamonds}}.
+*The first two Werdos (Parlsona and Tawkerr) were first teased in the "[https://www.youtube.com/watch?v=6XZvfcjkO8A Think you know the My Singing Monsters?]" Youtube video. At the end, they can be heard faintly singing 'Everything here is alive'.
+* The Werdos were discounted to 50% for a few days during [[Anniversary Month]] in 2017-2021. During holiday events since 2021 (and possibly previous years), the Werdos on the main holiday Island have been discounted to 50% for a few days.
+*During the planning stage for the Werdos, a [[Concept Art|concept]] known as the [[Concept_Art#Legendary_Monsters|Lyriks]] was made. Each Island was going to only have one Lyrik, and each Lyrik's design was going to look like the Island it inhabits.
+**The visual design idea was eventually reused for [[Epic Wubbox]].
+*All Werdos share the same color of horns (yellow-and-black stripes) and the same incubation time of 8 hours (or 6 hours when the Nursery is enhanced).
+*[[Relics]] are what empowers the Werdos to write their lyrics, as mentioned in the [https://www.youtube.com/watch?v=7OC6RcDun_g March 20th, 2020 MSM Live stream]. In a promotion, it is shown that the Werdos eat musical notes inside relics to get the lyric power.[[File:Werdos Love Relics.png|thumb]]
+*Plant Island and Earth Island are the only Natural Islands to have ''both'' their Werdos released on the same date.
+*During the ExtraLife MSM Live episode, it was confirmed by Monster-Handler Matt that all the Werdos are related in the same way all humans are distantly related.
+*The Werdos' tracks are too long to be replaced in the [[Recording Studio]].
+*There are no Islands with both [[Maggpi]] and [[Stoowarb]] together.
+**This duo will most likely never appear on ''any'' Island, due to Maggpi's voice actress, Maggie Park, no longer being involved at Big Blue Bubble, although she later came back along with Dave Kerr, so the chances of them appearing together have slightly increased.
+**It is unknown which Island would feature them, as each Natural Island already has a Werdo pair, and there are only 5 Natural Islands (not counting their [[Mirror Islands|Mirror]] counterparts), so the chances of them appearing together are still pretty slim.
+*No matter what language or country ''My Singing Monsters'' is played in, the Werdos will always speak English even if the language is not understandable for people that can't understand English. Dave Kerr confirmed that the other translations of the lyrics can't fit into the music, along with Dave not learning much of other languages.
+*The [[Dipsters]], the Werdos, the [[Shugafam]], and the [[bb$quad]] are the only Monster Classes where every unique species is in the same [[Monster Families|Monster Family]].
+{{Navbox Monsters|Legendary|Werdo}}
+[[ru:Словуны]]
+[[Category:Legendary Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Earth Island]]
+[[Category:Fire Haven]]
+[[Category:Classes]]
+[[Category:Psychic Island]]
+[[Category:1 Bed]]
+[[Category:Monsters with Costumes]]

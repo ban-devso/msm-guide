@@ -1,0 +1,169 @@
+{{Infobox Monster
+|title               = Bonkers
+|image               = Bonkers.png
+|element1            = Plant
+|element2            = Psychic
+|class               = Magical
+|egg                 = {{Egg|Bonkers}}
+|msm portrait        = Bonkers
+|release date        = 2019-09-25
+|release version     = 2.3.2
+|island(s)           = {{IslandsList|Psychic Island|Magical Nexus|Mirror Psychic Island}}
+|available           = Level 9
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Yuggler|Thumpies Totem|Hollow Log|Ambered Thing}}
+|liked by            = {{LikesList|Yuggler|Rare Bonkers|Epic Rootitoot}}
+|orb incubation time = {{TransposeTime}}
+|transpose price coin= 2,000,000
+|buying price gem    = 150
+|selling price coin  = 84,375
+|selling price shard = '''Nexus:'''<br>2,000
+|costumes            = {{CostumesList|Hardcover Hits}}
+|placement xp        = 5,000
+|monster names       = {{List|infobox=True|Brooz & Whelt|Bummp & Thummp|Clamor & Clatter|Hurly & Burly|Nokk & Thudd|Owchee & BooBoo|Slam & Smash|Thicket & Thinn|Wreck & Crash|Wurrm & Whiggle}}
+|first discovered    = AtticusP
+|rare version        = {{Imagelink|Rare Bonkers}}
+}}
+{{Quote|Bonkers go bonkers for thumpin' on stumpies! Uh, we mean "stumps." The understated sapling that the Bonkers thump their fuzzy heads against is no [[Great Tree Bawnzi|Great Tree]], but hey - they'll take what they can get! It still emanates a particular magic that compels Bonkers to beat up on bark. While certainly befuddling to us, this behavior is only natural to the [[Thumpies|other inhabitants]] of the Bonkers' percussive [[Thumpieverse|home dimension]].|Monster Bio}}
+
+==Description==
+'''Bonkers''' is a Double-Element [[Magical Monsters|Magical Monster]] that is found on [[Psychic Island]] and [[Magical Nexus]]. It was added on September 25th, 2019, during [[version 2.3.2]]. It is best obtained by breeding [[Potbelly]] and [[Theremind]]. By default, its breeding time is 9 hours long. As a Double-Elemental, the Bonkers do not have a high Coin production. The [[Goals|Goal]] for placing your first Bonkers rewards the player with 25,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Bonkers is obtained by transposing by spending 2,000,000 Coins ({{Coins}}) once fed to level 18. Its transposing time is 1 day, 3 hours long. Unlike Psychic Island, Bonkers does not produce Currency on Magical Nexus.
+
+==Song==
+Audio Sample:
+[[File:Bonkers Memory Sample.mp3]]
+
+Instrument: Slapaphone/Boomwhackers/PVC pipes
+
+The Bonkers hit their tree to make a sound that's similar to boomwhackers.  According to their concept art, the Bonkers play PVC pipes. They play in the second half of the [[Psychic Island]] song with [[Kayna]], [[Poppette]], [[Rootitoot]], etc.
+
+{{VSTHeader}}
+
+VST: Kontakt<br>
+Sound library: Decent Samples - PVC Tube<br>
+Preset: PVC Tube
+
+==Breeding==
+'''Bonkers''' can be bred with the Elements [[Plant Element|Plant]] ({{Plant}}) and [[Psychic Element|Psychic]] ({{Psychic}}). The breeding combinations include:
+{{BreedingCombo|Potbelly|Theremind}}
+Note that breeding a Double-Element Psychic Elemental is not a guaranteed success, as with all other Fire/Magical Double-Elementals.
+
+Bonkers can also be bred in a breeding failures. Some combinations that result in a Bonkers in a breeding failure include:
+{{BreedingCombo|Bonkers|Rare Bonkers}}
+(Best choice, 100% chance of a Bonkers if [[Rare Bonkers]] is unavailable)
+{{BreedingCombo|Bonkers|Gloptic}}
+(Good choice, very small chance of getting Gloptic, may result in [[Epic Boo'qwurm]] if available.)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Toe Jammer|Tapricorn}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Tapricorn}}
+{{UsedInBreeding/Entry|Kayna|Rooba}}
+{{UsedInBreeding/Entry|Kayna|Rare Rooba}}
+{{UsedInBreeding/Entry|Phangler|Gloptic}}
+{{UsedInBreeding/Entry|Phangler|Rare Gloptic}}
+{{UsedInBreeding/Entry|Periscorp|Boo'qwurm}}
+{{UsedInBreeding/Entry|Periscorp|Rare Boo'qwurm}}
+{{UsedInBreeding/Entry|Gloptic|Epic Boo'qwurm}}
+{{UsedInBreeding/Entry|Rootitoot|Epic Oaktopus}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Bonkers|Yuggler|9||Thumpies Totem|14||Hollow Log|12||Ambered Thing|22|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Bonkers|Yuggler||Rare Bonkers||Epic Rootitoot|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Bonkers|Hardcover Hits|MindBoggle}}||20 {{Diamonds}}||37,500 {{Coins}}<br>4 {{Shards}}||August 7th, 2024<br>{{Version|4.3.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|6|7|9|10|12|470
+|9|11|13|15|18|739
+|14|17|21|24|28|1,142
+|19|23|28|33|38|1,511
+|24|30|36|42|48|1,880
+|29|36|43|50|58|2,249
+|34|42|51|59|68|2,618
+|39|48|58|68|78|3,021
+|44|55|66|77|88|3,390
+|49|61|73|85|98|3,759
+|54|67|81|94|108|4,128
+|59|73|88|103|118|4,497
+|64|80|96|112|128|4,900
+|69|86|103|120|138|5,269
+|74|92|111|129|148|5,643
+|78|97|117|136|156|5,925
+|81|101|121|141|162|6,160
+|83|103|124|145|166|6,336
+|85|106|127|148|170|6,465
+|86|107|129|150|172|6,536
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Plixie|3}}
+{{ZappingEggs|Vessels|end=True|Bisonorus|3|Krillby|2|Gnarls|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+BonkersIdle.gif|[[Idle Animations|Idle animation]]
+MutedBonkers.gif|[[Mute]]d Bonkers
+Bonkers Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 151 (Summery Stickers).png|Sticker 151 (Summery Stickers)
+</gallery>
+===Concept Art===
+<gallery>
+Bonkers Concept Art.png|Concept art
+Bonkers Concept Art 2.jpg|Another concept art
+</gallery>
+
+===Merchandise===
+<gallery>
+Bonkers in a Can T-Shirt.jpg|Bonkers in a Can T-shirt
+</gallery>
+
+==Notes==
+*Bonkers' name comes from the word "bonkers," meaning "crazy." It also refers to the word "bonk," which means to hit something.
+*Bonkers are the only Double-Element [[Plant Element|Plant]] Monster that doesn't use a mouth to make music, since they don't ''have'' mouths.
+*Bonkers' description states that they come from a "percussive home dimension," as well as mentioning the Great Tree, meaning that they most likely come from the [[Thumpieverse]].
+**This was later confirmed with the release of their Rare variant during Cloverspell 2024.
+*The Bonkers are the first Monsters to use sounds from a free library/VST, other than [[Rare Wubbox]]. The second Monster would be [[Bogle]].
+*According to a piece of [[Concept Art#Magical Monsters|concept art]], the Bonkers were originally going to be called Whaps.
+*At the end of [https://youtube.com/shorts/FkEQihIsyP8 this video by Josh Harmon], there is a new track and animation for the Rare Bonkers. This was revealed to be a teaser for [[Magical Nexus]].
+*In the March 2026 episode of MSM Live, it was confirmed that Bonkers wasn't a creation of the Stair Shaper since it originated from the Thumpieverse. Despite this, it is unknown how it got to Magical Nexus.
+
+{{Navbox Monsters|Magical|Double}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Monsters with Costumes]]
+[[Category:Plant Element]]
+[[Category:Psychic Element]]
+[[Category:Psychic Island]]
+[[ru:Шибни]]

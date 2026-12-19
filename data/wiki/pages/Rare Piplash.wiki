@@ -1,0 +1,124 @@
+{{Infobox Monster
+|title                          = {{PAGENAME}}
+|image                          = {{PAGENAME}}.png
+|element1                       = Shadow
+|element2                       = Mech
+|element3                       = Poison
+|class                          = Rare
+|subclass                       = Ethereal
+|egg                            = {{Egg|{{PAGENAME}}}}
+|msm portrait                   = {{PAGENAME}}
+|release date                   = 2026-04-08
+|release version                = 5.3.2
+|island(s)                      = {{IslandsList|Ethereal Workshop|Shadow Islet|Mech Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available                      = Level 19
+|breeding time                  = {{BreedingTime}}
+|beds required                  = 15
+|size                           = 2 x 2
+|tune up                        = {{SimpleTuneUpCombo|Rare|Shadow|Mech|Poison}}
+|boosted time                   = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                          = {{LikesList|Piplash|Rare Arackulele|Rare Dragong|Rare Reebro||Rare Grumpyre|Rare Kazilleon|Guitree|Tree Hut|Leafy Sea Dragon}}
+|liked by                       = {{LikesList|Vhenshun|Rare Vhenshun}} 
+|buying price gem               = '''Workshop:'''<br>3,700
+|buying price gem 2             = '''Islets:'''<br>3,500
+|selling price shard            = '''Workshop:'''<br>475
+|selling price shard 2          = '''Islets:'''<br>550
+|dish-harmonization price shard = 6,000
+|placement xp                   = 375,000
+|monster names                  = {{List|infobox=True|Aretniv|Edgrr|Gibb|Kwyllzon|Mahrahbuh|Nadezhda|Rozetta|Samsa|Skwhirr|Whammimi}}
+|first discovered               = Becca
+|regular version                = {{Imagelink|Piplash}}
+}}
+{{Quote|This is by no means just a tribute. The Rare Piplash may in fact be the most tenacious Monster in the world. Once, a [[Piplash]] took a trek through the depths of the [[Ethereal Workshop|Workshop]] and was set upon by a wild and wonky [[Meebs|Meeb]]-cluster. And the cluster challenged, "Headbang the hardest anyMon ever has, or no Piplash you'll be!" And so it did. Piplash thrashed and moshed more than any Monster before and it was the sickest throwdown the Meebs had ever seen... Or so the Rare Piplash tells it. After being Tuned Up, this [[Ethereal Monsters|Ethereal]]'s imagination is rivaled only by its survivalist adaptations. Because of the environmental stresses of the Workshop, Rare Piplash is beyond durable. By all accounts nigh-invulnerable, and impervious to the heightened Etheric radiation of its home, it nonetheless has a soft spot for... sugar-water? Perhaps Rare Piplash's tough tales are also a form of preservation, since the ultimate form of preservation is self-preservation... and if you don't sing your own praises, who will?|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element Rarethereal Monster found on [[Ethereal Workshop]] and the [[Ethereal Islets]]. It was added alongside [[Epic Gnarl]] on April 8th, 2026 during [[version 5.3.2]]. As a Rarethereal on Ethereal Workshop, it is obtained by evolving a [[Piplash|Common Piplash]] by tuning up all of its elements using the Rarefied [[Attunement Structure]]. As a Triple-Element Rarethereal, {{PAGENAME}} has a great Shard production compared to [[Ethereal Workshop#Strategy|other Monsters]] on Ethereal Workshop.
+
+On [[Mech Islet]] and [[Shadow Islet]], {{PAGENAME}} is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. As a Triple-Element Rarethereal, {{PAGENAME}} has a great shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Tuning Up==
+A [[Piplash|Common Piplash]] can be evolved into a {{PAGENAME}} by tuning up all of its Elements using the Rarefied [[Attunement Structure]]. Ethereal Elements can only be tuned up when their corresponding Mirror Islands are farthest away from the Island sync.
+{{TuneUpCombo|Rare|Shadow|Mech|Poison}}
+
+On the [[Ethereal Islets]], {{PAGENAME}} is only available during short time periods announced in the game. When available, it can be obtained randomly through Dish-Harmonization using the Rarefied [[Dish-Harmonizer]].
+
+===Used in Synthesis===
+{{SeeCommonVersion|Used in Synthesis}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Piplash|19||Rare Arackulele|19|{{LikesIslands|Mech Islet|Shadow Islet}}|Rare Dragong|19|{{LikesIslands|Mech Islet}}|Rare Reebro|19|{{LikesIslands|Mech Islet|mystery=true}}|Rare Grumpyre|19|{{LikesIslands|Shadow Islet}}|Rare Kazilleon|19|{{LikesIslands|Shadow Islet|mystery=true}}|Guitree|16|{{LikesIslands|Ethereal Workshop}}|Tree Hut|17|{{LikesIslands|Ethereal Workshop}}|Leafy Sea Dragon|20|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes on the Ethereal Islets (except [[Piplash]]) are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|{{PAGENAME}}|Vhenshun|{{LikesIslands|Ethereal Workshop}}|Rare Vhenshun|{{LikesIslands|Mech Islet}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{Infobar Expand}}
+{{IncomeTable|Shards
+|6|7|9|10|12|76
+|9|11|13|15|18|
+|15|18|22|26|30|
+|19|23|28|33|38|
+|24|30|36|42|48|
+|29|36|43|50|58|
+|33|41|49|57|66|
+|39|48|58|68|78|
+|43|53|64|75|86|
+|48|60|72|84|96|
+|53|66|79|92|106|
+|57|71|85|99|114|
+|63|78|94|110|126|
+|67|83|100|117|134|
+|72|90|108|126|144|
+|76|95|114|133|152|883
+|79|98|118|138|158|918
+|81|101|121|141|162|944
+|83|103|124|145|166|963
+|83|103|124|145|166|974
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+<gallery>
+RarePiplashIdle.gif|[[Idle Animations|Idle animation]]
+MutedRarePiplash.gif|[[Mute]]d Rare Piplash
+RarePiplashEvolution.gif|[[Evolution]] animation
+Rare Piplash Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Piplash Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s bio was first teased in the April 2026 Lookahead.<ref>https://www.youtube.com/watch?v=0LJeynwbP3s&t=171s</ref>
+**From the information and image provided, it's evident to be inspired by real-world [https://en.wikipedia.org/wiki/Cockroach cockroaches], which are notorious for their resilience. The mention of "sugar-water" is in reference to this, as you may use it to attract and trap one.
+*The beginning of {{PAGENAME}}'s bio is a reference to the song [[wikipedia:Tribute (song)|Tribute]] by [[wikipedia:Tenacious D|Tenacious D]].
+*{{PAGENAME}} is so durable that it is able to survive falls from great heights, fires, and a 1,000-ton weight getting dropped on it.<ref>https://www.youtube.com/watch?v=oma2nujn_IY&t=13s</ref>
+
+==References==
+<references/>
+
+{{Navbox Monsters|Ethereal|Triple|Rare}}
+[[Category:6 or More Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Element]]
+[[Category:Mech Islet]]
+[[Category:Poison Element]]
+[[Category:Rare Monsters]]
+[[Category:Shadow Element]]
+[[Category:Shadow Islet]]
+[[Category:Triple Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Кнутоха#Редкая]]

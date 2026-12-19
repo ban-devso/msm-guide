@@ -1,0 +1,166 @@
+{{Infobox Monster
+|title               = Enchantling
+|image               = <gallery>
+Enchantling.png|Normal
+Enchantling (Playing).png|Playing
+</gallery>
+|element1            = Psychic
+|element2            = Bone
+|element3            = Light
+|element4            = Faerie
+|class               = Magical
+|egg                 = {{Egg|Enchantling}}
+|msm portrait        = Enchantling
+|release date        = 2021-07-21
+|release version     = 3.2.0
+|island(s)           = {{IslandsList|Magical Sanctum}}
+|available           = Level 9
+|beds required       = 4
+|size                = 3 x 3
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Roarick|Dragon Tower|Mountain Morsel|Ambered Thing}}
+|liked by            = {{LikesList|Roarick|Rare Enchantling}}
+|buying price gem    = 750
+|selling price shard = 400
+|costumes            = {{CostumesList|Lion Dancer}}
+|monster names       = {{List|infobox=True|Gorl'omyth|Grömwoob|Howlgroda|Magistrahd|Ræn'dor|Sacrowl|Staggwarrt|Tuskalhorn|Windigowl|Zhojurrn}}
+|first discovered    = jaystars
+|placement xp        = 200,000
+|rare version        = {{Imagelink|Rare Enchantling}}
+}}
+{{Quote|If [[Enchantler]] is the Titan-Who-Would-Be-Colossal, then Enchantling is the Monster-Who-Would-Be-Titan! Although there are other instances of Titans starting life in a miniaturized form, the exact nature of the relationship between these two entities remains a mystery. Some have suggested that the Enchantling taps into the same Monstromantic energies coursing through its namesake's antlers to transfigure itself into a shape more akin to that of Enchantler. The evidence that one has an effect on the other is incontrovertible, as the entire [[Magical Sanctum|Sanctum]] seemed to light up when it first made its appearance and sang forth its exuberant song.|Monster Bio}}
+
+==Description==
+'''Enchantling''' is a Quad-Element [[Magical Monsters|Magical Monster]] exclusive to [[Magical Sanctum]]. It was added on July 21st, 2021, during [[version 3.2.2]]. It is best obtained by breeding [[Larvaluss]] and [[Fluoress]]. By default, its breeding time is 2 days and 2 hours long. As a Quad-Elemental on Magical Sanctum, Enchantling does not have a high Shard production. The [[Goals|Goal]] for placing your first Enchantling rewards the player with 10 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio sample:  [[File:Enchantling Memory Sample.mp3]]
+
+Voice actor: Dan Rickard
+
+Enchantling sings ''"Huya-yo! Huya-yo, Huya-yo, ya, ya, Huya yo!"'' in a loud voice, similar to [[Roarick]] and [[Yelmut]]'s songs, but at a lower pitch.
+
+==Breeding==
+'''Enchantling''' can be bred using Monsters that combine to provide the following elements; [[Psychic]], [[Bone]], [[Light]], and [[Faerie]], without repeating any.
+
+The following pairs of Double-Element Monsters can be used to breed Enchantling:
+{{BreedingCombo|Déjà-Jin|Roarick|Top}}
+{{BreedingCombo/Entry|Xyster|Knucklehead}}
+{{BreedingCombo/Entry|Cahoot|Osstax|End}}
+
+However, the combination of a Triple-Element with a Single-Element Monster has a higher rate of success:
+{{BreedingCombo|Mushaboom|Theremind|Top}}
+{{BreedingCombo/Entry|G'day|Floot Fly}}
+{{BreedingCombo/Entry|Frondley|Clackula}}
+{{BreedingCombo/Entry|Larvaluss|Fluoress|End}}
+:''Of these, [[Larvaluss]]+[[Fluoress]] is the best combination, as it has the shortest wait time per failed attempt.''
+
+The [[Rare Monsters|Rare]] variant of any Monster can be used for breeding instead of the Common variant.
+{{BreedingCombo|Enchantling|Rare Enchantling}}
+(Best choice, 100% chance of an Enchantling if [[Rare Enchantling]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Déjà-Jin|Epic Theremind}}
+{{UsedInBreeding/Entry|Osstax|Epic Clackula}}
+{{UsedInBreeding/Entry|Cahoot|Epic Fluoress}}
+{{UsedInBreeding/Entry|Knucklehead|Epic Floot Fly}}
+{{UsedInBreeding/Entry|Roarick|Epic Carillong}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Enchantling|Roarick|9||Dragon Tower|20||Mountain Morsel|10||Ambered Thing|22|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Enchantling|Roarick||Rare Enchantling}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Enchantling|Lion Dancer|Crescendo Moon}}||30 {{Diamonds}}||6 {{Shards}}||February 11th, 2026<br>{{Version|5.2.0}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|45
+|7|8|10|12|14|71
+|10|12|15|17|20|110
+|13|16|19|22|26|146
+|17|21|25|29|34|182
+|21|26|31|36|42|218
+|24|30|36|42|48|254
+|28|35|42|49|56|293
+|31|38|46|54|62|329
+|34|42|51|59|68|365
+|37|46|55|64|74|401
+|40|50|60|70|80|437
+|44|55|66|77|88|476
+|47|58|70|82|94|512
+|50|62|75|87|100|548
+|53|66|79|92|106|575
+|55|68|82|96|110|598
+|57|71|85|99|114|615
+|58|72|87|101|116|628
+|59|73|98|103|118|635
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EnchantlingIdle.gif|[[Idle Animations|Idle animation]]
+MutedEnchantling.gif|[[Mute]]d Enchantling
+Enchantling Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Enchantling Release Promo.jpg|Release Promo
+Sticker 39 (Winter Stickerland).png|Sticker 39 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Whaill Concept Art.png|Concept art from before it was re-used for [[Whaill]]
+Enchantling Concept Art.png|2 Enchantling concepts, the left later reused for [[Bleatnik]]
+</gallery>
+===Other===
+<gallery>
+SummerEventImages4.png|Release Promo (Summer Events)
+Enchantling Names.jpg|Enchantling Nicknames (Social Post)
+</gallery>
+
+==Notes==
+*Enchantling's name comes from the name of Magical Sanctum's Titan, Enchantler. It may also be a portmanteau between that and "bantling," an archaic word meaning "young child," which is supported by the Monster's name being translated into other languages using words with similar meanings. The name also contains the word "chant," which could be referencing the way that it sings.
+*Enchantling was the last Magical Monster to be released.
+*After Enchantling was released, [[Magical Sanctum|Magical Sanctum's]] appearance was changed where the Island's Titan would open its eyes. 
+*Enchantling was the first Quad-Element Monster to not have any Natural Elements.
+*The mention of "Titans starting life in a miniaturized form" in its bio probably refers to the Glubpole of [[Party Island]] going on to become [[Glubber Lagoon]], as well as [[Gigacheep Nest]]'s critters being baby Gigacheeps. It could've also foreshadowed the [[Titansouls]].
+*Enchantling currently has the fifth longest breeding time of any Common Monster species and fourth longest altogether at 2 days and 2 hours, or 50 hours total, being beaten only by the Fire Quints, [[Rare Wubbox]], and the Monster evolutions for the Fire-Quads from the [[Crucible]].
+*Enchantling was the first Quad-Element Monster to produce [[Shards]].
+*Enchantling's antlers are a naturally occurring part of its anatomy. The Monstromantic energy coursing through the antlers cause them to be pockmarked due to their small size, as opposed to [[Titans|Enchantler]]'s large antlers that aren't marked by the glyphs.
+*Enchantling's concept arts are re-used for [[Whaill]] and [[Bleatnik]].
+*Enchantling is the only Magical Quad that is a vocalist.
+*Enchantling is the only Magical Quad that ''cannot'' be Transposed to [[Magical Nexus]].
+
+{{Navbox Monsters|Magical|Quad}}
+
+[[Category:3x3 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Bone Element]]
+[[Category:Endemic Monsters]]
+[[Category:Faerie Element]]
+[[Category:Light Element]]
+[[Category:Common Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Psychic Element]]
+[[Category:Quad Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Чародейчик]]
+[[Category:Monsters with Costumes]]

@@ -1,0 +1,131 @@
+{{Infobox Monster
+|title                          = {{PAGENAME}}
+|image                          = <gallery>
+Rare Yooreek.png|Normal
+Rare Yooreek (Playing).png|Tongue Out
+</gallery>
+|element1                       = Plasma
+|element2                       = Shadow
+|element3                       = Mech
+|class                          = Rare
+|subclass                       = Ethereal
+|egg                            = {{Egg|{{PAGENAME}}}}
+|msm portrait                   = {{PAGENAME}}
+|release date                   = 2025-09-03<br>2025-09-10 (first availability)
+|release version                = 4.9.0
+|island(s)                      = {{IslandsList|Ethereal Workshop|Plasma Islet|Mech Islet|Shadow Islet}}
+|available                      = Level 19
+|breeding time                  = {{BreedingTime}}
+|beds required                  = 15
+|size                           = 2 x 2
+|tune up                        = {{SimpleTuneUpCombo|Rare|Plasma|Shadow|Mech}}
+|boosted time                   = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                          = {{LikesList|Yooreek|Rare Gaddzooks|Rare Ghazt|Rare Whisp|Rare Nebulob|Rare Reebro|Rare Arackulele|Rare Grumpyre|Fuzzle Tree|Travelers' Sign|Odd-o-Mobile}}
+|liked by                       = {{LikesList|Meebkin|Rare Whisp|Rare Nebulob|Rare Meebkin|Rare Reebro|Rare Bellowfish|Rare Dragong|Rare Grumpyre}} 
+|buying price gem               = '''Workshop:'''<br>3,000
+|buying price gem 2             = '''Islets:'''<br>3,500
+|selling price shard            = '''Workshop:'''<br>300
+|selling price shard 2          = '''Islets:'''<br>550
+|dish-harmonization price shard = 6,000
+|placement xp                   = 200,000
+|monster names                  = {{List|infobox=True|Kadabbi|Legovvz|Roofulla|Spini|Wokkit|Yhabbe|Yiink|Yooraax|Zlauck|Zoowee}}
+|first discovered               = Lorelai uwu
+|regular version                = {{Imagelink|Yooreek}}
+}}
+{{Quote|Rare Yooreek's steadfastness and support of its friends can come off as a little single-minded at times, which can be troublesome as no one is sure where its mind is located yet. One sometimes has to wonder if Rare Yooreek is all there. Attached at the hip to its good buddy [[Rare Gaddzooks]], this [[Ethereal Monsters#Rarethereals|Rarethereal]] sure likes to go with the flow. But is that so bad? Like the old saying goes, a Mon in the hand is worth two in the [[Fire Bush]]. Whether its contrasting colors were the result of a genetic side effect or a part of its friends' elaborate schemes, Rare Yooreek is just happy to be matching.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element Rarethereal Monster found on [[Ethereal Workshop]] and the [[Ethereal Islets]]. It was added alongside [[Rare Meebkin]], [[Rare Blarret]], [[Rare Gaddzooks]] and [[Rare Auglur]] on September 3rd, 2025 during [[version 4.9.0]], though it was first made available on September 10th, 2025. As a Rarethereal on Ethereal Workshop, it is obtained by evolving a [[Yooreek|Common Yooreek]] by tuning up all of its elements using the Rarefied [[Attunement Structure]]. As a Triple-Element Rarethereal, {{PAGENAME}} has a great Shard production compared to [[Ethereal Workshop#Strategy|other Monsters]] on Ethereal Workshop.
+
+On [[Plasma Islet]], [[Mech Islet]] and [[Shadow Islet]], Rare Yooreek is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. As a Triple-Element Rarethereal, {{PAGENAME}} has a great shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Tuning Up==
+A [[Yooreek|Common Yooreek]] can be evolved into a {{PAGENAME}} by tuning up all of its Elements using the Rarefied [[Attunement Structure]]. Ethereal Elements can only be tuned up when their corresponding Mirror Islands are farthest away from the Island sync.
+{{TuneUpCombo|Rare|Plasma|Shadow|Mech}}
+
+On the [[Ethereal Islets]], {{PAGENAME}} is only available during short time periods announced in the game. When available, it can be obtained randomly through Dish-Harmonization using the Rarefied [[Dish-Harmonizer]].
+
+===Used in Synthesis===
+{{SeeCommonVersion|Used in Synthesis}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Yooreek|19||Rare Gaddzooks|19|{{LikesIslands|Plasma Islet|Mech Islet}}|Rare Ghazt|9|{{LikesIslands|Plasma Islet}}|Rare Whisp|9|{{LikesIslands|Plasma Islet|Shadow Islet}}|Rare Nebulob|9|{{LikesIslands|Mech Islet}}|Rare Reebro|9|{{LikesIslands|Mech Islet|mystery=true}}|Rare Arackulele|9|{{LikesIslands|Shadow Islet}}|Rare Grumpyre|9|{{LikesIslands|Shadow Islet|mystery=true}}|Fuzzle Tree|13|{{LikesIslands|Ethereal Workshop}}|Travelers' Sign|7|{{LikesIslands|Ethereal Workshop}}|Odd-o-Mobile|15|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+Mystery Like ({{Mystery Like}}) of '''Rare Yooreek''' varies by Island:
+
+*[[Odd-o-Mobile]] on {{Ethereal Workshop}}
+*[[Rare Whisp]] on {{Plasma Islet}}
+*[[Rare Reebro]] on {{Mech Islet}}
+*[[Rare Grumpyre]] on {{Shadow Islet}}
+
+''Note: All of {{PAGENAME}}'s likes on the Ethereal Islets (except [[Yooreek]]) are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare Yooreek|Meebkin|{{LikesIslands|Ethereal Workshop}}|Rare Whisp|{{LikesIslands|Plasma Islet|Shadow Islet}}|Rare Nebulob|{{LikesIslands|Plasma Islet|Mech Islet}}|Rare Meebkin|{{LikesIslands|Plasma Islet|Shadow Islet}}|Rare Reebro|{{LikesIslands|Mech Islet}}|Rare Bellowfish|{{LikesIslands|Mech Islet}}|Rare Dragong|{{LikesIslands|Mech Islet}}|Rare Grumpyre|{{LikesIslands|Shadow Islet}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|6|7|9|10|12|40
+|9|11|13|15|18|63
+|15|18|22|26|30|97
+|19|23|28|33|38|129
+|24|30|36|42|48|160
+|29|36|43|50|58|191
+|33|41|49|57|66|223
+|39|48|58|68|78|257
+|43|53|64|75|86|289
+|48|60|72|84|96|320
+|53|66|79|92|106|351
+|57|71|85|99|114|383
+|63|78|94|110|126|417
+|67|83|100|117|134|449
+|72|90|108|126|144|480
+|76|95|114|133|152|504
+|79|98|118|138|158|524
+|81|101|121|141|162|539
+|83|103|124|145|166|550
+|83|103|124|145|166|556
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+<gallery>
+RareYooreekIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareYooreek.gif|[[Mute]]d Rare Yooreek
+RareYooreekEvolution.gif|[[Evolution]] animation
+Rare Yooreek Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Yooreek Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Rare Yooreek is the only Monster to mention another Monster that was first made available only after the former's first availability, the latter being [[Rare Gaddzooks]].
+*Rare Yooreek's bio has a reference to the old saying that goes "A bird in the hand is worth two in the bush."
+*Excluding [[Mirror Islands]], Rare Yooreek is the first Monster to be initially made available on more than two Islands at once since the release of [[Rare Clackula]] in June 2024.
+
+{{Navbox Monsters|Ethereal|Triple|Rare}}
+[[Category:6 or More Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Element]]
+[[Category:Mech Islet]]
+[[Category:Plasma Element]]
+[[Category:Plasma Islet]]
+[[Category:Rare Monsters]]
+[[Category:Shadow Element]]
+[[Category:Shadow Islet]]
+[[Category:Triple Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Эврик#Редкий]]

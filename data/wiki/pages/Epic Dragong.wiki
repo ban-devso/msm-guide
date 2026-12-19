@@ -1,0 +1,105 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = <gallery>
+Epic Dragong.png|Normal
+Epic Dragong (Open Hood).png|Open Hood
+</gallery>
+|element1           = Mech
+|element2           = Poison
+|class              = Epic
+|subclass           = Ethereal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2025-01-22<br>2025-01-29 (first availability)
+|release version    = 4.6.2
+|island(s)          = {{IslandsList|Ethereal Island}}{{IslandsList|upcoming=true|Mech Islet|Poison Islet}}
+|available          = Level 9
+|beds required      = 10
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Ti|Inverdigus Fern|Thumpies Totem|Odd-o-Mobile}}
+|buying price gem   = 3,500
+|placement xp       = 110,000
+|selling price shard= 2,400
+|monster names      = {{List|infobox=True|Anguulum|Damdam|Dradunbil|Drommzur|Razsp|Sehtdrak|Shauu|Slypella|Tintael|Tryaang}}
+|first discovered   = aran
+|regular version    = {{Imagelink|Dragong}}
+|rare version       = {{Imagelink|Rare Dragong}}
+}}
+{{Quote|It is a well-established fact that [[Dragong|Dragongs]] use their metallic plates to glide across the surface of bodies of water big and small. For Epic Dragongs, there is simply no greater thrill than turning this leisurely pastime into a full-blown extreme sport! Reinforced plates fitted with outer flotation devices ensure reliable handling and back-up buoyancy, while the Monster's intimidating cranial hood flares out like a sail to manage speed and allow for precise directional control. Finally, the serpentine [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal's]] scale pattern acts as a reflective safety vest, visible even at great distances - one can never take water safety too seriously when you're shredding waves atop the aquaslime canals!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal Monster]] that is found on [[Ethereal Island]]. It was added alongside [[Rare G'day]] on January 22nd, 2025 during [[version 4.6.2]], though it was first made available on January 29th, 2025. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Whisp]] and [[Fung Pray]]. By default, its breeding time is 1 day and 12 hours long. Like all Epic Ethereals, {{PAGENAME}} has a high Shard production. Also note, that unlike their Common and Rare counterparts, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Whisp|Fung Pray}}
+
+===Availability===
+{{Availability|Epic Ethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Ti|10||Inverdigus Fern|25||Thumpies Totem|14||Odd-o-Mobile|15|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|47
+|8|10|12|14|16|74
+|12|15|18|21|24|114
+|16|20|24|28|32|151
+|20|25|30|35|40|188
+|24|30|36|42|48|225
+|28|35|42|49|56|262
+|32|40|48|56|64|302
+|36|45|54|63|72|339
+|40|50|60|70|80|376
+|44|55|66|77|88|413
+|48|60|72|84|96|450
+|52|65|78|91|104|490
+|56|70|84|98|112|527
+|60|75|90|105|120|564
+|63|78|94|110|126|593
+|66|82|99|115|132|616
+|67|83|100|117|134|634
+|69|86|103|120|138|647
+|70|87|105|122|140|654
+}}
+
+===Feeding Monsters===
+{{Feeding|40}}
+
+==Gallery==
+<gallery>
+EpicDragongIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicDragong.gif|[[Mute]]d Epic Dragong 
+Epic Dragong Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Dragong Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Epic Dragong's design is based on a snake (specifically a [[wikipedia:Cobra|cobra]]) since it was released during the [[wikipedia:Snake (zodiac)|Year of the Snake]], that being 2025.
+*Epic Dragong's scale patterns and colors seem to be based on the [[wikipedia:Milk_snake|milk snake]]. This is even referenced in its [[Monster Names|default names]].
+*Epic Dragong is tied with [[Epic Sox]] for having the shortest breeding time out of any Double-Element Epic Ethereals, at 1 day and 12 hours.
+*When playing their sound, Epic Dragong reveals their hood.
+**This is the second Epic Ethereal to reveal a body part when playing, with the first being [[Epic Whisp]].
+
+{{Navbox Monsters|Ethereal|Double|Epic}} 
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Mech Element]]
+[[Category:Poison Element]]
+[[Category:Ethereal Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Драконг#Эпический]]

@@ -1,0 +1,174 @@
+{{Infobox Monster
+|title               = Bulbo
+|image               = <gallery>
+Bulbo.png|Playing
+Bulbo (Idle).png|Idle
+</gallery>
+|element1            = Cold
+|element2            = Light
+|class               = Magical
+|egg                 = {{Egg|Bulbo}}
+|msm portrait        = Bulbo
+|release date        = 2020-11-04
+|release version     = 3.0.1
+|island(s)           = {{IslandsList|Light Island|Magical Nexus|Mirror Light Island}}
+|available           = Level 9
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Kayna|Zuffle Tree|Thumpies Totem|Crumpler Tree}}
+|liked by            = {{LikesList|TooToo|Rare Bulbo|Epic Flowah}}
+|orb incubation time = {{TransposeTime}}
+|transpose price coin= 2,000,000
+|buying price gem    = 150
+|selling price coin  = 84,375
+|selling price shard = '''Nexus:'''<br>2,000
+|costumes            = {{CostumesList|Merry and Bright}}
+|placement xp        = 5,000
+|monster names       = {{List|infobox=True|Abdolumen|Flintsect|Gourdo|Grogger|Güiracknid|Plectrum|Skrewbulb|Sparkthropod|Squashboard|StridulayShyne}}
+|first discovered    = JaceTheFunny
+|rare version        = {{Imagelink|Rare Bulbo}}
+}}
+{{Quote|Don't be creeped out by the creepy-crawly Bulbo if you spy its strange glow in the dead of night! This [[Light]] hybrid produces its eye-popping shine from its posterior bulb, a stunning piece of glasswork powered by the kinetic energy of its stridulatory organs. To maximize the impact of its radiant rump, Bulbos slink about in the dark, bulging their eyes to observe the expression of its listeners in the dimness... whether that expression is one of shock or awe.|Monster Bio}}
+
+==Description==
+'''Bulbo''' is a Double-Element [[Magical Monsters|Magical Monster]] that is found on [[Light Island]] and [[Magical Nexus]]. It was added on November 4th, 2020, during [[version 3.0.1]]. It is best obtained by breeding [[Mammott]] and [[Fluoress]]. By default, its breeding time is 9 hours long. As a Double-Elemental, Bulbo does not have a high Coin production. The [[Goals|Goal]] for placing your first Bulbo rewards the player with 25,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Bulbo is obtained by Transposing by spending 2,000,000 Coins ({{Coins}}) once fed to level 18. Its transposing time is 1 day, 3 hours long. Unlike Light Island, Bulbo does not produce Currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Bulbo Memory Sample.mp3]]
+
+Instrument: [[wikipedia:Güiro|Güiro]]
+
+Bulbo makes the sound of a güiro. It starts playing alongside [[Furcorn]] and [[Gob]].
+
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest Symphonic Orchestra Percussion<br>
+Path: Wood<br>
+Preset: Guiro RR
+
+==Breeding==
+'''Bulbo''' can be bred with the Elements [[Cold Element|Cold]] ({{Cold}}) and [[Light Element|Light]] ({{Light}}). The breeding combinations include:
+{{BreedingCombo|Mammott|Fluoress}}
+Note that breeding a Double-Element Light Elemental is not a guaranteed success, as with all other Fire/Magical Double-Elementals.
+
+Bulbo can also be bred in breeding failures. Some combinations that result in a Bulbo in a breeding failure include:
+{{BreedingCombo|Bulbo|Rare Bulbo}}
+(Best choice, 100% chance of a Bulbo if [[Rare Bulbo]] is unavailable)
+{{BreedingCombo|Bulbo|Blow't}}
+(Good choice, very small chance of getting Blow't, may result in [[Epic Whiz-bang]] if available)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Potbelly|Spytrap}}
+{{UsedInBreeding/Entry|Potbelly|Rare Spytrap}}
+{{UsedInBreeding/Entry|Kayna|Fiddlement}}
+{{UsedInBreeding/Entry|Kayna|Rare Fiddlement}}
+{{UsedInBreeding/Entry|Flowah|Blow't}}
+{{UsedInBreeding/Entry|Flowah|Rare Blow't}}
+{{UsedInBreeding/Entry|TooToo|Epic Boskus}}
+{{UsedInBreeding/Entry|Blow't|Epic Whiz-bang}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Bulbo|Kayna|9||Zuffle Tree|20||Thumpies Totem|14||Crumpler Tree|19|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Bulbo|TooToo||Rare Bulbo||Epic Flowah|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Bulbo|Merry and Bright|Festival of Yay}}||20 {{Diamonds}}||37,500 {{Coins}}<br>4 {{Shards}}||December 11th, 2024<br>{{Version|4.6.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|4|5|6|7|8|437
+|6|7|9|10|12|687
+|9|11|13|15|18|1,062
+|12|15|18|21|24|1,406
+|15|18|22|26|30|1,750
+|18|22|27|31|36|2,094
+|21|26|31|36|42|2,438
+|24|30|36|42|48|2,813
+|27|33|40|47|54|3,157
+|30|37|45|52|60|3,501
+|33|41|49|57|66|3,845
+|36|45|54|63|72|4,189
+|39|48|58|68|78|4,564
+|42|52|63|73|84|4,908
+|45|56|67|78|90|5,256
+|47|58|70|82|94|5,519
+|49|61|73|85|98|5,738
+|50|62|75|87|100|5,902
+|51|63|76|89|102|6,022
+|52|65|78|91|104|6,088
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|3}}
+{{ZappingEggs|Vessels|end=True|Ziggurab|3|PongPing|1|Tuskski|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+BulboIdle.gif|[[Idle Animations|Idle animation]]
+MutedBulbo.gif|[[Mute]]d Bulbo
+Bulbo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Bulbo Release Promo.png|Release Promo
+Bulbo (Merry and Bright) (Playing).png|Bulbo playing (Merry and Bright Costume)
+</gallery>
+
+===Parodies===
+<gallery>
+Charlotte's Web Book Parody.webp|A ''[[wikipedia:Charlotte's Web|Charlotte's Web]]'' parody: Bulbo's Web
+</gallery>
+===Other===
+<gallery>
+Bulbo Cooking Pizza.png|Bulbo using its bulb to cook a pizza
+BulboWithOrb.png|Bulbo holding an orb from [[Magical Nexus]]
+Bulboexclaim.png|The :bulboexclaim: emoji from the My Singing Monsters Official Discord Server.
+</gallery>
+
+==Notes==
+*Bulbo's name is a portmanteau  of "bulb" and "Güiro."
+*Bulbo was the only Light Monster to not be teased in any way.
+*Bulbo was the final Double-Element Monster to be released on [[Light Island]].
+*As shown by [[Fiddlement]]'s teaser, Bulbo represents the color blue.
+*It has been shown 1 minute and 30 seconds into the Magical Nexus trailer that Bulbo is capable of flying, even though it has never been mentioned in its description before.<ref>[https://youtu.be/DGWXHIxCPsw https://youtu.be/DGWXHIxCPsw&t=89]</ref>
+*With the release of [[Phosphoran Phlox]], there was a glitch when Bulbo's idle animation was not shown at the beginning and end of the Light Island song and its replaced with its sound animation, despite the fact that Bulbo does not play at the beginning and end of the song. Also, Bulbo's sound can be heard, but its sound animation is replaced with its idle animation when [[Furcorn]] first played until [[Blow't]] and [[Pluckbill]] finished playing. This has since been fixed.
+*Bulbo is the first Magical Monster to receive a Core Seasonal [[Costumes|Costume]].
+*Bulbo's bulb can heat up to 400 degrees Fahrenheit.<ref>https://x.com/SingingMonsters/status/1499837193036214281?s=20</ref>
+
+==References==
+<references/>
+
+{{Navbox Monsters|Magical|Double}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Cold Element]]
+[[Category:Double Element Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Light Element]]
+[[Category:Light Island]]
+[[Category:Common Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Monsters with Costumes]]
+[[ru:Скрецоколь]]

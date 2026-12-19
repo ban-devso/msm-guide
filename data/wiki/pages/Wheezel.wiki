@@ -1,0 +1,123 @@
+{{Infobox Monster
+|title                 = Wheezel
+|image                 = <gallery>
+Wheezel.png|Idle
+Wheezel_Open.png|Playing
+</gallery>
+|element1              = Dream
+|element2              = Mythical
+|class                 = Mythical
+|egg                   = {{Egg|Wheezel}}
+|msm portrait          = Wheezel
+|release date          = 2023-02-15
+|release version       = 3.8.2
+|island(s)             = {{IslandsList|Mythical Island}}
+|available             = Level 12
+|beds required         = 4
+|size                  = 2x2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank as Mythical Island doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Mythical Island doesn't have skin boosts. -->
+|likes                 = {{LikesList|Hyehehe|Kab's Wax|Mountain Morsel|Odd-o-Mobile}}
+|liked by              = {{LikesList|Rare Wheezel|Epic Cherubble|Epic shLep}}
+|buying price gem      = 750
+|discount price gem    = '''50% Off:'''<br>375
+|selling price coin    = 562,500
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Beacham|Claus|Dyemund|Gavarney|Haart|Jofox|Klubb|Marston|Mustel|Pokur|Roud|Schorne|Schpeyd|Yooker}}
+|first discovered      = Pitsboy
+|rare version          = {{Imagelink|Rare Wheezel}}
+|epic version={{Imagelink|Epic Wheezel}}}}
+{{Quote|Pop! goes the Wheezel… or maybe it's more like a plop. Of course the [[Earth Island|Earth]] [[Mythical Monsters|Mythical]] would dream up some bizarre, sibilating automaton like this. Of course it would be based on a classic prank like a [[Jack-in-the-Box|jack-in-the-box]]. Of course the [[Mythical Monsters|Dreamythical's]] outer shell would be adorned with the same unusual symbols that cover [[Hyehehe|its creator's]] pelt. Long before its creation in the [[Mythical Island|dreamspace]], toys just like it would find their way into the possession of beings across the [[Monster World]], and would subject the unsuspecting to a startling surprise - undoubtedly the handiwork of its progenitor. A Monster of this style calls to mind the unusual life-forms of [[Wublin Island]]; it just goes to show that if you can dream it, the power of dreamcraft will make it a reality!|Monster Bio}}
+
+==Description==
+'''Wheezel''' is a [[Mythical Monsters|Dreamythical]] Monster exclusive to [[Mythical Island]]. It was added alongside [[Hyehehe]] and [[Epic Humbug]] on February 15th, 2023, during [[version 3.8.2]]. It is best obtained by breeding [[Cataliszt]] and [[Hyehehe]]. By default, its breeding time is 1 day and 13 hours long. Wheezel has a low Coin production rate, but high maximum income compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island. The [[Goals|Goal]] for placing your first Wheezel rewards the player with 10 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio sample: [[File:Wheezel Memory Sample.mp3]]
+
+Instrument:  Electronic drums, Sub bass synth & cowbell
+
+Wheezel makes a synthetized sub bass sound to contribute to its song, alongside with some cowbells and other percussion.
+
+{{VSTHeader}}
+The VST(s) used for Wheezel have yet to be discovered.
+
+==Breeding==
+To breed Wheezel, you need to breed [[Cataliszt]] and [[Hyehehe]]. Note that it is not a 100% success rate, but the chances can be increased with [[Wishing Torch|Wishing torches]].
+{{BreedingCombo|Cataliszt|Hyehehe|note=Can also result in an [[Epic Cherubble]], or [[Epic Sporerow]] if any are available}}
+
+==Likes==
+{{MonsterLikes|Wheezel|Hyehehe|9||Kab's Wax|16||Mountain Morsel|10||Odd-o-Mobile|15|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Wheezel|Rare Wheezel||Epic Cherubble||Epic shLep}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|10,215
+|14|17|21|24|28|16,052
+|22|27|33|38|44|24,808
+|29|36|43|50|58|32,834
+|36|45|54|63|72|40,860
+|43|53|64|75|86|48,886
+|50|62|75|87|100|56,912
+|58|72|87|101|116|65,668
+|65|81|97|113|130|73,694
+|72|90|108|126|144|81,720
+|79|98|118|138|158|89,746
+|86|107|129|150|172|97,772
+|94|117|141|164|188|106,528
+|101|126|151|176|202|114,554
+|108|135|162|189|216|122,687
+|113|141|169|197|226|128,821
+|117|146|175|204|234|133,922
+|120|150|180|210|240|137,752
+|122|152|183|213|244|140,562
+|123|153|184|215|246|142,108
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+WheezelIdle.gif|[[Idle Animations|Idle animation]]
+MutedWheezel.gif|[[Mute]]d Wheezel
+Wheezel Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Wheezel Release Promo.jpg|Release Promo
+</gallery>
+===Parodies===
+<gallery>
+WALL-E Film Parody (October 2023).webp|A ''[[wikipedia:WALL-E|WALL-E]]'' parody: Wheeze-L
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Wheezel (2.25.23).jpg|Wheezel presenting the Monsterple Choice pop quiz
+Mythicals Dreaming About Dreamythicals.jpg|[[Hyehehe]] dreaming about its Dreamythical, Wheezel.
+</gallery>
+
+==Notes==
+*Wheezel's name is a combination of wheeze, a corruption of the word, weasel (from the phrase/nursery rhyme "Pop Goes The Weasel", which is mostly associated with Jack-In-The-Boxes, and said nursery rhyme is commonly used in these toys, as it's mentioned in its bio), and wheel.
+*Wheezel is the first Mythical Monster not mainly based on a real-life animal, but its appearance does resemble the [[wikipedia:Barnacle|barnacle]]. Its hand resembles a barnacle's cirri, the jack-in-the-box resembles the barnacle's shell, and it behaves like one when it opens its door to play. It resembles the feeding behaviors of barnacles when filtering the water for food, or absorbing oxygen from the water with their cirri.
+**Its name also comes from an animal, which, in this case, is obviously the [[wikipedia:Weasel|weasel]].
+*Like other Dreamythicals, Wheezel's income at Level 1 is 10,215 Coins ({{Coins}}), which is a reference to its release date.
+*Wheezel and [[Hyehehe]] together bear the four playing card suits: Wheezel has Hearts and Clubs, while Hyehehe has Spades and Diamonds.
+*Wheezel’s box is separate from its body, being worn similar to a hermit crab.
+
+{{Navbox Monsters|Mythical|Double}}
+[[Category:Mythical Island]]
+[[Category:Common Monsters]]
+[[Category:Mythical Monsters]]
+[[Category:Dream Element]]
+[[Category:Double Element Monsters]]
+[[Category:Mythical Element]]
+[[Category:Endemic Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:4 Beds]]
+[[ru:Плеваска]]

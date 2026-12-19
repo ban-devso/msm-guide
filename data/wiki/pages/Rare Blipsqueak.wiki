@@ -1,0 +1,95 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Electricity
+|class                 = Rare
+|subclass              = Supernatural Monsters{{!}}Supernatural
+|msm portrait          = {{PAGENAME}}
+|release date          = 2023-06-07
+|release version       = 3.9.2
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 2 x 2
+|selling price coin    = 1,427,251 
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|negative polarity from= Rare Tympa
+|positive polarity from= Rare Screemu
+|negative polarity to  = Rare Brump
+|positive polarity to  = Rare Scargo
+|wublin inventory      = {{EggInventoryInfobox}}
+|unlock price key      = 5
+|fill price gem        = 1,200
+|fill price wildcard   = 31
+|limit                 = 3
+|monster names         = See [[Blipsqueak]]
+|first discovered      = MonsterKeeperN8
+|regular version       = {{Imagelink|Blipsqueak}}
+|epic version          = {{Imagelink|Epic Blipsqueak}}
+}}
+{{Quote|While the Common [[Blipsqueak]] presents a balanced offering of organic eyes and toes, and robotic ears and nose, its gold-plated Rare variant leans completely into the world of mechanical automata. While those eyes may look biological, they are in fact fully synthetic, complementing its suite of retrofuturistic body parts from the kingdom of Mait-Land's illustrious history.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Epic Whisp]] on June 7th, 2023, during [[version 3.9.2]]. As a Rare Wublin, it is obtained by evolving an awakened Common [[Blipsqueak]] by spending 5 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Rare Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+{{PAGENAME}} is obtained by evolving its Common variant using 5 Keys ({{Keys}}). Then, you will be able to fill up the Wublin again, using eggs of the Rare variants of the Common Monster. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Rare Deedge|2|Rare PomPom|2|Rare T-Rox|3|Rare Cybop|3|Rare Toe Jammer|2}}
+{{DiamondFilling|Rare Wublin|1,200|31}}
+
+==Income==
+{{IncomeHeader/Wublin|rare|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for {{PAGENAME}} is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |{{PAGENAME}}'s Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|34.00%
+|29.21%
+|34.16%
+|2.63% 
+|647
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Rare Tympa|Rare Screemu|Rare Brump|Rare Scargo}}
+
+==Gallery==
+<gallery>
+RareBlipsqueakIdle.gif|[[Idle Animations|Idle animation]]
+RareBlipsqueakEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedRareBlipsqueak.gif|[[Mute]]d Rare Blipsqueak
+Rare Blipsqueak Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Blipsqueak Release Promo.png|Release Promo
+Rare Blipsqueak Collection Book.png|Rare Blipsqueak in a different pose in the [[Book of Monsters]]
+Sticker 54 (Summery Stickers).png|Sticker 54 (Summery Stickers)
+</gallery>
+
+==Notes==
+*Each Rare Wublin's design ties into a current event in the monster world. {{PAGENAME}}'s design and bio reference Mettle Gears, the month of [[Mech Element|Mech]], as it released in June 2023.
+*The eyes inside {{PAGENAME}}'s dome are reminiscent of [[Rare T-Rox]]'s and [[Rare Cybop]]'s. This makes sense, since both Rare T-Rox and Rare Cybop are required to evolve it.
+*{{PAGENAME}}'s [[Book of Monsters]] image features {{PAGENAME}} in a different pose.
+
+{{Navbox Monsters|Supernatural|Rare}}
+[[Category:Supernatural Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[ru:Импульспрыг#Редкий]]

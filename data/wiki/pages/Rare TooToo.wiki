@@ -1,0 +1,123 @@
+{{Infobox Monster
+|title              = Rare TooToo
+|image              = Rare TooToo.png
+|element1           = Plant
+|element2           = Fire
+|element3           = Light
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|Rare TooToo}}
+|msm portrait       = Rare TooToo
+|release date       = 2022-04-27
+|release version    = 3.4.1
+|island(s)          = {{IslandsList|Light Island|Magical Nexus|Mirror Light Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2x2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|TooToo|Ockulo Tree|Barbloo Statue|Spatial Sapling}}
+|liked by           = {{LikesList|Kayna}}
+|transpose price gem= 20
+|buying price gem   = 500
+|selling price coin = 375,000
+|selling price shard= '''Nexus:'''<br>6,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Cojo|Fontayn|Misty|Noonez|Nuryev|Povlo|Rysh|Sheeda|Tamar|Vyoleta}}
+|first discovered   = AimeePlaysMSM
+|regular version    = {{Imagelink|TooToo}} 
+|epic version       = {{Imagelink|Epic TooToo}} 
+}}
+{{Quote|Years of practicing hard every day have step-ball-changed this black swan into a professional Bah-llayrina. Taking center stage, the Rare TooToo executes the beautifully delicate music for which it is known with on point precision, and has so mastered the pirouette that its hairstyle has twisted around to follow suit! The [[Rare Monsters|Rare]] [[Magical Monsters|Magical's]] colorful rings perfectly complement those of its [[TooToo|Common Cousin]], but one must make sure that both are given an equal opportunity to shine, lest some unhealthy competitiveness begin to simmer. Just mention the word 'hangnail', and they'll set aside their differences to present a united front against every dancer's most nauseating nuisance...|Monster Bio}}
+
+==Description==
+'''Rare TooToo''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Viveine]] on April 27th, 2022 during [[Version 3.4.1]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, which the combination is the same as its Common variant. By default, its breeding time is 1 day, 1 hour, and 30 minutes long. As a Rare Monster, Rare TooToo has a rather good Coin production.
+
+On [[Magical Nexus]], Rare TooToo is obtained by Transposing by spending 20 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 19 hours, 30 minutes long. Unlike Light Island, Rare TooToo does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion}}
+
+==Breeding==
+'''Rare TooToo''' can be bred the same way as a Common [[TooToo]]. The following combinations are:
+{{BreedingCombo|Pluckbill|Potbelly|Top}}
+{{BreedingCombo/Entry|Gob|Kayna}}
+{{BreedingCombo/Entry|Flowah|Fluoress|End}}
+Any kind of breeding attempt which includes a Common TooToo may fail, and give a Rare TooToo as a result instead of the Common TooToo. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Blow't|TooToo}}
+''(Best choice, very small chance of getting a [[Blow't]]. Can also result in a [[Shhimmer]] if available)''
+{{BreedingCombo|TooToo|Potbelly}}
+''(Good choice, if [[Potbelly]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]], and you can check the game frequently to retry the combination)''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare TooToo and a regular {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare TooToo is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|Rare TooToo|TooToo|9||Ockulo Tree|13||Barbloo Statue|13||Spatial Sapling|21|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|7,200
+|16|20|24|28|32|11,314
+|25|31|37|43|50|17,485
+|33|41|49|57|66|23,142
+|41|51|61|71|82|28,799
+|49|61|73|85|98|34,456
+|57|71|85|99|114|40,113
+|66|82|99|115|132|46,284
+|74|92|111|129|148|51,941
+|82|102|123|143|164|57,598
+|90|112|135|157|180|63,255
+|98|122|147|171|196|68,912
+|107|133|160|187|214|75,083
+|115|143|172|201|230|80,740
+|123|153|184|215|246|86,473
+|129|161|193|225|258|90,797
+|134|167|201|234|268|94,393
+|138|172|207|241|276|97,093
+|141|176|211|246|282|99,074
+|143|178|214|250|286|100,164
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|1|Adult Blasoom|1|Adult Syncopite|1|Adult Scaratar|1|Adult Plixie|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare TooToo is not required for the Celestial to ascend.
+
+==Gallery==
+<gallery>
+RareTooTooIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareTooToo.gif|[[Mute]]d Rare TooToo
+Rare TooToo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare TooToo Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Rare TooToo was the only Rare Magical Monster to release with a Seasonal that cannot be found on a Magical Island, this being [[Viveine]].
+*The "Pirouette", as mentioned in Rare TooToo's bio, is a ballet move that consists of spinning on one foot, which is why its hair is in a spiral pattern. 
+
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[ru:Пачка#Редкая]]
+[[Category:Light Element]]
+[[Category:Light Island]]
+[[Category:Magical Nexus]]
+[[Category:Fire Element]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Plant Element]]
+[[Category:3 Beds]]
+[[Category:Monsters with Families]]

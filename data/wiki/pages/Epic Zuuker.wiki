@@ -1,0 +1,102 @@
+{{Infobox Monster
+|title                 = Epic Zuuker
+|image                 = Epic Zuuker.png
+|element1              = Electricity
+|class                 = Epic
+|subclass              = Supernatural
+|msm portrait          = Epic Zuuker
+|release date          = 2025-06-04
+|release version       = 4.8.3
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|negative polarity from= Unreleased
+|positive polarity from= Epic Maulch
+|negative polarity to  = Epic Thwok
+|positive polarity to  = Epic Bona-Petite
+|wublin inventory      = {{EggInventoryInfobox}}
+|unlock price key      = 10
+|fill price gem        = 1,800
+|fill price wildcard   = 61
+|selling price coin    = 1,478,755
+|limit                 = 1
+|monster names         = See [[Zuuker]]
+|first discovered      = Karlos
+|regular version       = {{Imagelink|Zuuker}}
+|rare version          = {{Imagelink|Rare Zuuker}}
+}}
+{{Quote|Born to be wild... a [[Wild Bagpipe]]! The Epic Zuuker draws air in through the various spiracles found all over its body, just as the [[Wubbox]] drew inspiration from the musical life-form that flourishes in high-altitude environment. It's basically a living instrument... but then, aren't all Singing Monsters living instruments, if you really think about it?|Monster Bio}}
+
+==Description==
+'''Epic Zuuker''' is an [[Epic Monsters|Epic]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added on June 4th, 2025, during [[version 4.8.3]]. As an Epic Wublin, it is obtained by evolving a [[Rare Zuuker]] by spending 10 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Epic Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+Epic Zuuker is obtained by evolving its [[Rare Zuuker|Rare variant]] using 10 Keys ({{keys}}). Then, you will be able to fill up the Rare Wublin again, using eggs of the Epic variant of the Common Monster, plus some Epic Fire Monster eggs. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Epic Oaktopus|1|Epic Furcorn|1|Epic Fwog|1|Epic Bowgart|1|Epic T-Rox|1|Epic Deedge|1|Epic Entbrat|1|Epic Floogull|1|Epic Krillby|1}}
+{{DiamondFilling|Epic Wublin|1,800|61}}
+
+==Income==
+{{IncomeHeader/Wublin|epic|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Epic Zuuker is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Epic Zuuker's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|TBD%
+|TBD%
+|TBD%
+|TBD%
+|TBD
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Unreleased|Epic Maulch|Epic Thwok|Epic Bona-Petite}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicZuukerIdle.gif|[[Idle Animations|Idle animation]]
+EpicZuukerEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedEpicZuuker.gif|[[Mute]]d Epic Zuuker
+Epic Zuuker Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Zuuker Release Promo.png|Release Promo
+Life-Formula 2025 Secret Sauce Sale Promo.png|"Secret Sauce" promotion alongside [[Epic Monculus]]
+</gallery>
+
+===Other===
+<gallery>
+Epic Zuuker App Store Promo.png|Promotion in the App Store/Google Play Store
+</gallery>
+
+==Notes==
+*Epic Zuuker was the first new Epic Wublin to be added to the game after the first five, which were released all at once.
+*Epic Zuuker was the first Epic Wublin to require an Epic Fire Expansion Monster in its inventory, that being [[Epic Krillby]].
+*Epic Zuuker and [[Epic Monculus]] were added to Wublin Island in the same day.
+*When Epic Zuuker first released, it required 3 Keys ({{Keys}}) instead of 10 Keys, as shown in the promotion.
+*Epic Zuuker was the 500th Monster to be released in My Singing Monsters, counting Paironormal and Epic Wubbox forms separately.
+
+{{Navbox Monsters|Supernatural|Epic|Wublin}}
+[[Category:Supernatural Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[ru:Зукаер#Эпический]]

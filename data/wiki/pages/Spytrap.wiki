@@ -1,0 +1,180 @@
+{{Infobox Monster
+|title               = Spytrap
+|image               = <gallery>
+Spytrap.png|Current Design
+Spytrap (Old).png|Old Design
+</gallery>
+|element1            = Plant
+|element2            = Cold
+|element3            = Light
+|class               = Magical
+|egg                 = {{Egg|Spytrap}}
+|msm portrait        = Spytrap
+|release date        = 2020-10-14 
+|release version     = 3.0.1 
+|island(s)           = {{IslandsList|Light Island|Magical Nexus|Mirror Light Island}}
+|available           = Level 9 
+|beds required       = 3
+|size                = 3x3 
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Potbelly|Squeed Statue|Inverdigus Fern|Castanevine}}
+|liked by            = {{LikesList|Potbelly|Rare Spytrap|Epic Boskus}}
+|orb incubation time = {{TransposeTime}}
+|transpose price coin= 4,000,000
+|buying price gem    = 300
+|selling price coin  = 168,750
+|selling price shard = '''Nexus:'''<br>4,000
+|costumes            = {{CostumesList|Prismatica Ball}}
+|placement xp        = 18,000
+|monster names       = {{List|infobox=True|Bloominous|Dionea|Hubbud|Moosca|Muscipyoola|Oddrey|Sapp Tapp|Snayr|Tooee|Veenuss}}
+|first discovered    = Aicil
+|rare version        = {{Imagelink|Rare Spytrap}}
+}}
+{{Quote|Looks can be deceiving... and so can the Spytrap. This botanical beast grows in the dark and does its darndest to go completely unnoticed by the surrounding fauna. But once an unsuspecting creature scuttles too close, SNAP - It is suddenly ensnared! And what better to do when encased in the acoustic wonderland of a Spytrap yap than to bang out a banger? In exchange for its ward's kind company and musical talent, the host Monster happily supplies a steady drip of some of the sweetest sap ever sampled.|Monster Bio}} 
+
+==Description==
+'''Spytrap''' is a Triple-Element [[Magical Monsters|Magical Monster]] that is found on [[Light Island]] and [[Magical Nexus]]. It was added on October 14th, 2020, during [[version 3.0.1]]. It is best obtained by breeding [[Gob]] and [[Mammott]]. By default, its breeding time is 16 hours long. As a Triple-Elemental, Spytrap has a somewhat decent Coin production. The [[Goals|Goal]] for placing your first Spytrap rewards the player with 50,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Spytrap is obtained by Transposing by spending 4,000,000 {{Coins}} once fed to level 18. Its Transposing time is 1 day, 10 hours long. Unlike Light Island, Spytrap does not produce currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Spytrap Memory Sample.mp3]]
+
+Instrument: Persian Battle Drums
+
+Spytrap's contribution to its islands' songs is the sound of Persian battle drums. On [[Light Island]], it plays in the verse with [[TooToo]] and [[Fiddlement]]. On [[Mirror Light Island]], it plays in the same part as [[Gob]] and [[Furcorn]]. On [[Magical Nexus]], it plays in the [[Bulbo]] verses, and also copies [[Bonkers]], [[Squot]], and [[Hawlo]] in the percussion section.
+
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest Stormdrum 2<br>
+Path: SD2 Pro new material<br>
+Preset: Persian Battle Drums
+
+==Breeding==
+'''Spytrap''' can be bred with the elements [[Plant]] ({{Plant}}), [[Cold]] ({{Cold}}) and [[Light]] ({{Light}}). Breeding combinations are as follows:
+{{BreedingCombo|Gob|Mammott|Top}}
+{{BreedingCombo/Entry|Furcorn|Fluoress}}
+{{BreedingCombo/Entry|Bulbo|Potbelly|End}}
+:''Of these, [[Gob]]+[[Mammott]] is the best combination, as failing and breeding a Mammott lets you retry the combo almost instantly. [[Furcorn]]+[[Fluoress]] is a close second, because it has low average times in case of breeding failure.''
+
+Spytrap can also be bred in a breeding failure. Some combinations that result in a Spytrap in a breeding failure include:
+{{BreedingCombo|Spytrap|Blow't}}
+(Good choice, very small chance of getting Blow't. May also result in [[Whiz-bang]], [[Rare Whiz-bang]], or [[Shhimmer]] if any are available.)
+{{BreedingCombo|Spytrap|Rare Spytrap}}
+(Best choice, 100% chance of a Spytrap if [[Rare Spytrap]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Kayna|Blow't}}
+{{UsedInBreeding/Entry|Kayna|Rare Blow't}}
+{{UsedInBreeding/Entry|Flowah|Epic TooToo}}
+{{UsedInBreeding/Entry|Sooza|Rare Potbelly}}
+{{UsedInBreeding/Entry|Sooza|Rare Mammott}}
+{{UsedInBreeding/Entry|TooToo|Rare Potbelly}}
+{{UsedInBreeding/Entry|Fiddlement|Rare Mammott}}
+{{UsedInBreeding/Entry|TooToo|Rare Fluoress}}
+{{UsedInBreeding/Entry|Fiddlement|Rare Fluoress}}
+{{UsedInBreeding/Entry|Blow't|Whiz-bang}}
+{{UsedInBreeding/Entry|Blow't|Rare Whiz-bang}}
+{{UsedInBreeding/Entry|Blow't|Shhimmer}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Spytrap|Potbelly|9||Squeed Statue|16||Inverdigus Fern|25||Castanevine|18|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Spytrap|Potbelly||Rare Spytrap||Epic Boskus}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Spytrap|Prismatica Ball|SkyPainting}}||25 {{Diamonds}}||45,875 {{Coins}}<br>5 {{Shards}}||June 26th, 2024<br>{{Version|4.3.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|6,567
+|14|17|21|24|28|10,320
+|22|27|33|38|44|15,949
+|29|36|43|50|58|21,109
+|36|45|54|63|72|26,269
+|43|53|64|75|86|31,429
+|50|62|75|87|100|36,589
+|58|72|87|101|116|42,218
+|65|81|97|113|130|47,378
+|72|90|108|126|144|52,538
+|79|98|118|138|158|57,698
+|86|107|129|150|172|62,858
+|94|117|141|164|188|68,487
+|101|126|151|176|202|73,647
+|108|135|162|189|216|78,876
+|113|141|169|197|226|82,820
+|117|146|175|204|234|86,100
+|120|150|180|210|240|88,562
+|122|152|183|213|244|90,369
+|123|153|184|215|246|91,363
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|2}}
+{{ZappingEggs|Vessels|end=True|Glowl|1|Tiawa|1|Tuskski|1|Gnarls|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+SpytrapIdle.gif|[[Idle Animations|Idle animation]]
+MutedSpytrap.gif|[[Mute]]d Spytrap
+Spytrap Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Spytrap Release Promo.png|Release Promo
+Sticker 14 (Sticker Symphony).png|Sticker 14 (Sticker Symphony)
+Sticker 106 (Summery Stickers).png|Sticker 106 (Summery Stickers)
+</gallery>
+
+===Other===
+<gallery>
+Spytrap Portrait (Old).png|Spytrap's original portrait.
+Stairway To Heaven - Stair Lift.jpg|Spytrap and [[Bridg-it]] on a chairlift in the Stairway To Heaven [[Trailers|trailer]].
+</gallery>
+
+==Notes==
+*Spytrap's name is a mix of the words "spy" and "trap". The word "spy" might be a play on the fact that the trapped ward inside resembles a spider (spy -> spider), and the fact that its eyes resemble night vision goggles, a staple in the "spy" genre, while "trap" might refer to the Monster itself being a plant that traps other creatures inside. It may also be intended to sound like "fly trap."
+*Spytrap is the first Monster to completely lack any significant facial features.
+*Spytrap may have originally been the Magical quad for Light Island instead of Blow't. Since some parts of the technical side of the game used to show it as having 4 elements and not 3.
+*Spytrap was previously teased in the [[Light Island|Light]] [[Light Island|Island]] Login screen. It could be found at the bottom of the screen.
+*Spytrap could possibly be based on the symbiosis between the ''[[wikipedia:Roridula#Distribution,_habitat_and_ecology|Roridula]] gorgonias (a protocarnivorous plant)'' and the [[wikipedia:Pameridea#Relationship_with_Roridula|Pameridea]] roridulae (a bug).
+*Up until [[Bulbo]]'s release, Spytrap was the only Triple-Element Monster with two possible breeding combinations.
+*When Spytrap first released, its portrait, and Fan Kit image had an earlier design, with the ward inside of it having two arms instead of four. It also had some other minor differences, such as the stem having less detail, and the bulb only being one layer, though these weren't in the Fan Kit image. This was fixed a few days later.
+*As shown by [[Fiddlement|Fiddlement's]] teaser, Spytrap represents the color red.
+*Spytrap was the first Light Element Monster, as well as the first Monster on Light Island, to only have one track. The second was Bulbo.
+*As seen in [[Trailers#Stairway To Heaven|Stairway To Heaven]] (the trailer for [[Magical Nexus]]), Spytrap, alongside [[Bridg-it]], cannot walk.
+*There used to be a glitch in the [[Scratch Ticket]] where a Spytrap egg has a chance to turn into a Rare, even though [[Rare Spytrap]] did not exist then.
+**This, as a result, would crash the game.
+*Spytrap is the first monster in the game to have a member of the community as its ‘official #1 fan’. This being the YouTuber  [https://www.youtube.com/@jacobthespider? JTS (JacobTheSpider)].<ref>https://www.youtube.com/live/5p-amiGsJvs?t=3487&</ref>
+
+{{Navbox Monsters|Magical|Triple}}
+[[ru:Шпиоловун]]
+[[Category:Magical Monsters]]
+[[Category:Light Element]]
+[[Category:Plant Element]]
+[[Category:Common Monsters]]
+[[Category:Light Island]]
+[[Category:Triple Element Monsters]]
+[[Category:Cold Element]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Costumes]]

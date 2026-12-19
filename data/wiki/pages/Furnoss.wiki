@@ -1,0 +1,118 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Furnoss
+|image                 = <gallery>
+Furnoss.png|Reborn
+Furnoss (Dormant).png|Dormant
+</gallery>
+|msm portrait          = Furnoss
+|release date          = 2018-11-29
+|release version       = 2.2.4
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=25}}
+|buying price keys     = 25
+|discount price keys   = '''60% Off:'''<br>10
+|fill price gem        = 3,760
+|fill price wildcard   = 94
+|selling sleeping      = 33,000
+|selling awake         = 5,614,875
+|placement xp          = 1
+|limit                 = 5<br>(Shared with Adults)
+|monster names         = {{List|infobox=True|Bombecue|Briquette|Chimnee|Hearthbeat|Smithy|Stoke|Tandoor|Torge}}
+|first discovered      = @ahmedmsm0
+|dawn of fire version  = {{Imagelink/DoF|Furnoss}}
+|adult version         = {{Imagelink|Adult Furnoss}}
+}}
+{{Quote|Upon its revival, Furnoss sensed that once-bright flame of the [[Fire Element]] had dimmed to a faint ember. The fiercely devoted [[Celestial]] of Fire recalled that even the tiniest of sparks can be reignited and began to drum diligently, its resounding beat stoking the flames of hope within all Fire Elementals.  With the Fire Element beginning to glow again, Furnoss now stores the Monster World's excess embers in its [[Bakery]]-like tummy.  It has rescued countless turkey dinners from burnt ends in the process.|Monster Bio}}
+
+==Description==
+'''Furnoss''' is a [[Celestial Monsters|Celestial Monster]] representing the [[Fire Element]] and month of February. It was added on November 29th, 2018, during [[version 2.2.4]]. Furnoss is obtained by being purchased in the [[Market]] for 25 Keys ({{Keys}}) as an inactive statue, which can be revived by zapping all required Monster eggs into it. It has the same Currency production rate as the other young Celestial Monsters. The [[Goals|Goal]] for placing your first Furnoss rewards the player with 25 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Samples:
+[[File:Furnoss Memory Sample.mp3]]
+
+Instrument: Tom and bass drums with heavy reverb
+
+Furnoss' song, just like its DoF counterpart, consists of drums. However, they are mostly toms and bass drums with heavy reverb. It also plays the drums in the Celestial Island trailer. Although probably a coincidence, the drums' pattern shares a similarity to the sound of thunder.
+
+{{VSTHeader}}
+
+DAW: Cubase<br>
+Loops & Samples Set: Allen Morgan Signature Drums (''requires Groove Agent'')<br>
+Sample: MHH_2_ClapFX
+
+==Reviving==
+The allotted time to fill a Furnoss in order to activate is 25 days. If the inventory is not completed in time, the Furnoss resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Tweedle|5|Potbelly|10|Noggin|25|Kayna|15|Dandidoo|2|Cybop|2|Shrubb|3|Glowl|7|Flowah|5|Stogg|5|Reedling|3|Barrb|3|Floogull|4|Repatillo|3|Tring|2}}
+{{DiamondFilling|Celestial|3,760|94}}
+
+==Income==
+Furnoss, like all other Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), and Shards ({{Shards}}), but at no specified rate, although always less than a day. Multiple Furnoss may produce any of these Currencies independently from each other.
+
+==Strategy==
+For this strategy, you must have access to all [[Natural Islands|Natural]], [[Fire Islands|Fire]], and [[Magical Islands]] and all their base Monsters. [[Mirror Islands]] are not required, as most of the breeding takes place on the Fire and Magical Islands. You don't need [[Wishing Torches]] or [[Breeding Structure#Enhanced Breeding Structure|Enhanced Breeding Structure]]s, but it would be nice to have them.
+
+Breed the [[Shrubb]]s on [[Plant Island]], [[Dandidoo]]s on [[Cold Island]], [[Cybop]]s on [[Air Island]], and [[Reedling]]s on [[Water Island|Water]] and [[Earth Island]]s, then after you are done, begin to breed the required [[Potbelly|Potbellies]] and [[Tweedle]]s (breed them with the Island Quad). This part is the least difficult part, so you can do these Monsters on any of the Natural Islands you want, but do not use the Fire and Magical Islands.
+
+Four of the required Monsters can exclusively be found on Fire Haven. It's suggested that you have both a [[Tring|Common Tring]] and a [[Rare Tring]] to consistently get Trings, but it's not required. If you don't have a Rare Tring, you can use a Tring and a Stogg, which also has a high chance of breeding a Tring. You can also use the Single-Element + Triple-Element breeding strategy, staring with [[Noggin]] + [[Barrb]]. This makes it so even if you fail to breed a Tring, you still get either a Noggin (which has a very low breeding time and is required) or a Barrb (which is required). If you do this until your Furnoss is filled with Barrbs, simply move to the next Single + Triple combo (although they will take significantly more time). Even then, it is still suggested that you have a Tring in your Breeding Structure ready to be zapped to your Furnoss when you start, as Tring has a very long breeding time (40 hours (30 hours with enhanced)) and has a low chance of success. After you have gotten both required Trings, simply use Tring + Fire-Triple Element for a guaranteed way to get the remaining Fire-Triple.
+
+Lastly, on Fire Oasis and all Magical Islands, breed [[Glowl]]s/[[Flowah]]s/[[Stogg]]s until you have all required, then breed [[Kayna]]s.
+
+Remember that you can come back to the game multiple times a day (eg: if you breed a Reedling at 10 AM, then it'll be done by 10 PM). It is suggested to return multiple times per day in order to speed up the process.
+
+==Gallery==
+===In-Game===
+<gallery>
+FurnossIdle.gif|[[Idle Animations|Idle animation]]
+FurnossRevival.gif|Revive animation
+MutedFurnoss.gif|[[Mute]]d Furnoss
+Furnoss Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 18 (Sticker Symphony).png|Sticker 18 (Sticker Symphony)
+Sticker 134 (Sticker Symphony).png|Sticker 134 (Sticker Symphony)
+Sticker 82 (Stick(l)er for Detail).png|Sticker 82 (Stick(l)er for Detail)
+</gallery>
+
+====Promotions====
+<gallery>
+Furnoss Lucky Star Sale Promo (February 2022).jpg|Lucky Star 2022 Promotion
+Furnoss Lucky Star Sale Promo (February 2023).jpg|Lucky Star 2023 Promotion (Updated Celestial Sigil)
+Furnoss Last Chance Sale Promo (February 2022).jpg|Last Chance 2022 Promotion
+Fire Haven Release Offer Wall Promo.jpg|Fire Haven Release [[Reward Offer Wall|Offer Wall]] Promotion
+</gallery>
+
+==Notes==
+*Furnoss' name comes from the word "furnace," a device used for heating. A furnace is very similar to an oven, but can get much hotter: they are used to make steel, pottery, etc. Foúrnos in Greek also means oven.
+*Furnoss was discounted from February 28th and for a short while for 20%, after the release of [[Galvana]].
+*Despite [[Fire Oasis]], [[Light Island]], [[Psychic Island]], [[Faerie Island]], [[Bone Island]], and [[Amber Island]] being released, Furnoss doesn't require the rest of the Fire Elementals. The same applies to [[Galvana]].
+*Furnoss was discovered by [[Attmoz]], [[Torrt]], [[Blasoom]], [[Hornacle]], and [[Glaishur]]. This is a reference to Fire being the lost 6th Natural Element, and Fire Elementals being rediscovered by the then-current Naturals.
+*All Monsters Furnoss needs can be found on [[Fire Haven]].
+*Furnoss has the highest sell price out of all the [[Celestials]] when revived, at 5,614,875 Coins.
+*Furnoss used to be a 3x3 Monster, but it was changed to 2x2 to match its DoF counterpart's size in [[version 2.4.1]].
+*In Furnoss' dormant form, it appears that the sticks it uses to make music with in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]] aren't there, yet when it's active, it ''does'' have them.
+*Furnoss was the first being in the Monster World dimension, and part of the group of twelve Celestials, to be born from a Big Bang-like event that disrupted the Primordial Cosmic Hush. <ref>Monster-Handler Matt, reading from a tome of knowledge with unknown authorship, Extra-Life 2021.</ref>
+**It "was forged in the epicenter of this Big Bang event, [which] would later be referred to as The Living Core."
+*This Monster was likely responsible for the release of [[Fire Haven]], since being the Celestial of Fire, it would require Fire Monsters.
+**This can be further evidenced by the fact that Furnoss released only a week after the release of Fire Haven.
+*Prior to [[Version History#Version 5.0.0|version 5.0.0]], all Celestials cost Diamonds in the Market. Furnoss's price was 85 Diamonds ({{Diamonds}}).
+**The goal reward for placing your first of each Celestial was also a different amount of Diamonds, Furnoss's being 20 Diamonds ({{Diamonds}}).
+
+==References==
+<references/>
+{{Navbox Monsters|Celestial|Young}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Fire Element]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Камелёг]]
+[[Category:Common Monsters]]

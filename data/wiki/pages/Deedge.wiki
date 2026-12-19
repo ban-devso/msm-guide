@@ -1,0 +1,253 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Deedge
+|image               = <gallery>
+Deedge.png|Normal
+Deedge (Shugabush Island).png|Shugabush Island
+</gallery>
+|element1            = Air
+|element2            = Plant
+|element3            = Water
+|element4            = Cold
+|class               = Natural
+|egg                 = {{Egg|Deedge}}
+|msm portrait        = Deedge
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Cold Island|Shugabush Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Cold Island}}
+|available           = Level 9
+|beds required       = 4
+|size                = 3 x 3
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Shugabuzz|Leafy Sea Dragon|Zuffle Tree|Piney Tree|Squeed Statue}}
+|liked by            = {{LikesList|Yool|Rare Deedge|Rare Mammott|Epic Oaktopus}}
+|buying price gem    = 150
+|buying price gem 2  = '''Shugabush:'''<br>700
+|buying price gem 3  = '''Colossingum:'''<br>165
+|buying price coin 4 = '''Composer:'''<br>16,000
+|selling price coin  = 112,500
+|selling price coin 2= '''Composer:'''<br>12,000
+|costumes            = {{CostumesList|Skrooball|Vintage Speakers|Ore So Vein|1derland Sweetheart|Cousin Steady|Beach Bum}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Aphex|Audric|Jerrick|Maegth|Ooteedee|Otilie|Qweetz|Roth|Scratch|Shlock|Skipp|Somerville|Taekni|Trapper|Wubadub}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Deedge}}
+|epic version        = {{Imagelink|Epic Deedge}}
+|dawn of fire version= {{Imagelink/DoF|Deedge|Young}}
+|composer version    = {{Imagelink|Deedge|Composer}}
+}}
+{{Quote|The Deedge, attuned to the beat of the Earth, pulls together multiple elements to produce a complex beat. A tireless, energetic performer, it keeps all the Monsters dancing.|Monster Bio}}
+
+==Description==
+'''Deedge''' is a Quad-Element Monster that can be found on [[Cold Island]]. It is best obtained by breeding [[Thumpies]] and [[Toe Jammer]]. By default, its breeding time is 24 hours long. Deedge has a decent Coin production, and can be useful for beginners before getting Monsters with [[Cold Island#Strategy|higher Coin production]]. On [[Shugabush Island]], Deedge's Coin production is only rivaled by its [[Rare Deedge|Rare]] and [[Epic Deedge|Epic]] variants. The [[Goals|Goal]] for placing your first Deedge rewards the player with 100,000 Coins ({{Coins}}). Additionally, placing a Deedge on [[Gold Island]] for the first time rewards the player with 3,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio samples:
+
+Percussion (Memory Game; Cold Island): [[File:Deedge Memory Sample.mp3]]
+
+Synth (Gold Island): [[File:Deedge Synth Gold.mp3]]
+
+Instrument: Synthesized drum kit, akin to a DJ (Cold), Stylophone (Gold)
+
+Deedge's contribution to an Island's song is heavily rhythmic, similar in sound to the electronic beats of a DJ. On [[Gold Island]], Deedge's song consists of a melodic series of Stylophone notes.
+
+{{VSTHeader}}
+;Cold Island
+DAW: Cubase<br>
+Loops & Samples Set: Dubstep<br>
+Loop: Complexstep_Beat 1
+
+;Shugabush Island
+VST: HALion 5<br>
+Sound library: HS SE Basic<br>
+Preset: [GM 133] R&B Kit
+
+;Tribal Island
+VST: Groove Agent ONE<br>
+Preset: Funky House Kit
+
+The VST used for Deedge on Gold Island has yet to be discovered.
+
+==Breeding==
+'''Deedge''' can be bred using Monsters that combine to provide all the Elements [[Air Element|Air]], [[Plant Element|Plant]], [[Water Element|Water]] and [[Cold Element|Cold]] without repeating any Element.
+
+The following pairs of Double-Element Monsters can be used to breed a Deedge:
+{{BreedingCombo|Dandidoo|Maw|Top}}
+{{BreedingCombo/Entry|Quibble|Furcorn}}
+{{BreedingCombo/Entry|Pango|Oaktopus|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success for getting a Deedge instead of one of the parents as the outcome:
+{{BreedingCombo|Spunge|Mammott|Top}}
+{{BreedingCombo/Entry|Thumpies|Toe Jammer}}
+{{BreedingCombo/Entry|Congle|Potbelly}}
+{{BreedingCombo/Entry|Bowgart|Tweedle|End}}
+:''Of these, [[Thumpies]] + [[Toe Jammer]] is the best combination, as failing and breeding a Toe Jammer lets you retry the combo almost instantly. [[Spunge]] + [[Mammott]] is a close second.''
+
+There is also a small chance of producing a Deedge from a failed breeding attempt, using a Deedge and a [[Pango]].
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version.
+{{BreedingCombo|Deedge|Rare Deedge}}
+(Best choice, 100% chance of a Deedge if Rare Deedge is unavailable)
+
+On [[Shugabush Island]], Deedge must either be purchased with Diamonds or teleported from a Natural Island once it reaches level 15. You cannot breed Deedge with Quibble and Furcorn on Shugabush, as the breeding combinations must include Shugabush.
+
+There is one breeding combination on Shugabush Island if you already have a Deedge:
+{{BreedingCombo|Shugabush|Deedge|note=May result in a [[Shugavox]]. Can also result in an [[Epic Furcorn]] if available}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Congle|Grumpyre}}
+{{UsedInBreeding/Entry|Bowgart|Grumpyre}}
+{{UsedInBreeding/Entry|Spunge|Grumpyre}}
+{{UsedInBreeding/Entry|Thumpies|Grumpyre}}
+{{UsedInBreeding/Entry|Congle|Rare Grumpyre}}
+{{UsedInBreeding/Entry|Bowgart|Rare Grumpyre}}
+{{UsedInBreeding/Entry|Spunge|Rare Grumpyre}}
+{{UsedInBreeding/Entry|Thumpies|Rare Grumpyre}}
+{{UsedInBreeding/Entry|Maw|Epic Mammott}}
+{{UsedInBreeding/Entry|Oaktopus|Epic Potbelly}}
+{{UsedInBreeding/Entry|Pango|Epic Yool}}
+{{UsedInBreeding/Entry|Quibble|Epic Toe Jammer}}
+{{UsedInBreeding/Entry|Dandidoo|Epic Tweedle}}
+{{UsedInBreeding/Entry|Furcorn|Epic Strombonin}}
+{{UsedInBreeding/Entry|Shugabush|Epic Furcorn}}
+{{UsedInBreeding/Entry|Shugabush|Shugavox}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Deedge|Shugabuzz|9|{{LikesIslands|Shugabush Island}}|Leafy Sea Dragon|20||Zuffle Tree|20||Piney Tree|13||Squeed Statue|16|{{LikesIslands|Cold Island}}}} Mystery Like ({{Mystery Like}}) of '''Deedge''' varies by Island:
+*[[Squeed Statue]] on {{Cold Island}}
+*[[Piney Tree]] on {{Shugabush Island}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Deedge|Yool|{{LikesIslands|Cold Island}}|Rare Deedge||Rare Mammott|{{LikesIslands|Shugabush Island}}|Epic Oaktopus|{{LikesIslands|Shugabush Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Deedge|Skrooball}}||'''Full'''<br>75,000 {{Coins}}<br>100 {{medals}}<br>'''Discounted'''<br>50,000 {{Coins}}||37,500 {{Coins}}||November 9th, 2020<br>{{Version|3.0.2}}
+|-
+|{{Imagelink|Deedge|Vintage Speakers}}||'''Full'''<br>60 {{Diamonds}}<br>200 {{medals}}<br>'''Discounted'''<br>40 {{Diamonds}}||75,000 {{Coins}}||November 23rd, 2020<br>{{Version|3.0.2}}
+|-
+|{{Imagelink|Deedge|Ore So Vein}}||'''Full'''<br>37 {{Diamonds}}<br>'''Discounted'''<br>25 {{Diamonds}}||45,875 {{Coins}}||April 13th, 2022<br>{{Version|3.4.1}}
+|-
+|{{Imagelink|Deedge|1derland Sweetheart}}||Complete "Soulmates" in [[Sticker Album|Summery Stickers]]<br>or "Year 14" in [[Sticker Album|Stick(l)er for Detail]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||May 28th, 2026<br>{{Version|5.4.2}}
+|-
+|{{Imagelink|Deedge|Cousin Steady|Festival of Yay}}||30 {{Diamonds}}||56,250 {{Coins}}||December 8th, 2021<br>{{Version|3.3.3}}
+|-
+|{{Imagelink|Deedge|Beach Bum|SummerSong}}||30 {{Diamonds}}||56,250 {{Coins}}||July 21st, 2021<br>{{Version|3.2.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 10| 12| 15| 17| 20| 17,280
+| 16| 20| 24| 28| 32| 27,648
+| 24| 30| 36| 42| 48| 41,472
+| 32| 40| 48| 56| 64| 55,296
+| 40| 50| 60| 70| 80| 69,120
+| 48| 60| 72| 84| 96| 82,944
+| 56| 70| 84| 98|112| 96,768
+| 64| 80| 96|112|128|110,592
+| 72| 90|108|126|144|124,416
+| 80|100|120|140|160|138,240
+| 88|110|132|154|176|152,064
+| 96|120|144|168|192|165,888
+|104|130|156|182|208|179,712
+|112|140|168|196|224|193,536
+|120|150|180|210|240|207,360
+|126|157|189|220|252|217,728
+|131|163|196|229|262|226,437
+|134|167|201|234|268|233,230
+|137|171|205|239|274|237,894
+|139|173|208|243|278|240,273
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Whajje|7|Astropod|5|Creepuscule|5|Blipsqueak|4|Dwumrohl|3|Zuuker|2|Thwok|1|Monculus|1}}
+{{ZappingEggs|Celestials|Glaishur|4|Loodvigg|2|Galvana|1}}
+{{ZappingEggs|Adult Celestials|Adult Hornacle|2|Adult Glaishur|2|Adult Blasoom|2|Adult Galvana|1|Adult Loodvigg|1|Adult Attmoz|2}}
+{{ZappingEggs|Vessels|end=True|Kayna|2|Sooza|1|Repatillo|1|Woolabee|1|Wynq|1|Tuskski|2|Bowhead|1|Gnarls|1}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+DeedgeIdle.gif|[[Idle Animations|Idle animation]]
+MutedDeedge.gif|[[Mute]]d Deedge
+Deedge Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 132 (Summery Stickers).png|Sticker 132 (Summery Stickers)
+Sticker 60 (Stick(l)er for Detail).png|Sticker 60 (Stick(l)er for Detail)
+1derland Sweetheart & Cream Avatar.png|The avatar of Deedge and [[Toe Jammer]] in their 1derland Costumes.
+</gallery>
+===Concept Art===
+<gallery>
+Shellbeat, Deedge, and Quarrister Concept Art.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Five Nights at Freddy's Video Game Parody (May 2021).jpg|A ''[[wikipedia:Five Nights at Freddy's|Five Nights at Freddy's]]'' parody: Five Nights at Deedge's
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Deedge.jpg|[[Meet the Monsters]]
+Meet the Monsters Obscured 19.jpg|Meet the Monsters silhouette
+Deedge iOS sticker.gif|iOS Sticker
+Deedge Phoning.png|Deedge as seen in the old FAQ page
+Deedge Uh-oh.jpg|An official full body shot of Deedge showing that it has no legs
+Sheetmusic Deedge Cold 1.png|Cold Island sheet music
+Ice Cream Month.png|Ice Cream Month
+Twitter Wallpaper 23.jpg|Deedge Wallpaper
+Deedge (Alternate).png|Alternative Image
+</gallery>
+
+==Notes==
+[[File:Deedge glitch.jpg|thumb|The error relating to the release of Rare Deedge on 26th March 2015]]
+*Deedge's name is a portmanteau of "DJ" and "Fridge," with the speakers being fridges.
+*Deedge and its variants do not have legs. It walks on its arms like a gorilla.<ref>https://twitter.com/SingingMonsters/status/1206671985763377153</ref>
+*Deedge was originally called "Chillex," which combines the words "chill", possibly "relax", and the music artist [http://en.wikipedia.org/wiki/Skrillex Skrillex].
+**As a reference to this name, one of Deedge's default names is "Skrill."
+***Additionally, Deedge's "Skrooball" costume might be a combination of "Screwball" and "Skrillex." It may also be a reference to President Skroob from the Mel Brooks film [https://en.wikipedia.org/wiki/Spaceballs Spaceballs: The Movie], in which the Spaceballs (the antagonists and the namesake of the film) wear ball-shaped helmets similar to the one Deedge is wearing.
+*On [[Shugabush Island]], Deedge's snow is absent. It is unknown if this was left in the game by mistake or as a reference to Shugabush Island's warm climate. Either way, it is one of four monsters on Shugabush Island to have a modified appearance for that Island specifically. The others are Oaktopus, Furcorn and Quibble.
+**However, if this is on purpose, then its ice blocks would most likely melt as well. Even if it was intentional, Big Blue Bubble would've not let this happen, otherwise Deedge wouldn't be able contribute to the song.
+*Apparently, Deedge's earwax can be used to dye things blue. This is noted from the descriptions of the [[Blue Bubblerite Path]] and of [[Shugavox]].
+*In the [[My Mammott]] trailer, Deedge's song can be heard. This is the same with [[Quibble]].
+*On March 26th, 2015, when playing its ice blocks on Shugabush Island, Deedge's wrists erroneously turned blue and its fingernails became golden, identical to those of Rare Deedge. This was corrected on the following day.
+*Deedge's song on [[Gold Island]] is much different than its sound heard on [[Cold Island|Cold]], [[Shugabush|Shugabush]], and Tribal Islands. Rather than playing a drum kit, it plays a synth.
+**This sound was used for [[Rare Deedge/Composer|Rare Deedge's]] song in [[My Singing Monsters: Composer]].
+*Before Version 1.1.4, Deedge was addressed as a "he" in its bio. 
+**This was later changed to "it", due to the fact that all Monsters are canonically referred to with it/its pronouns.
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Quad}}
+[[Category:Natural Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Air Element]]
+[[Category:Plant Element]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Cold Island]]
+[[Category:Shugabush Island]]
+[[Category:Tribal Island]]
+[[Category:Composer Island]]
+[[Category:Gold Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Common Monsters]]
+[[Category:4 Beds]]
+[[ru:Дидж]]

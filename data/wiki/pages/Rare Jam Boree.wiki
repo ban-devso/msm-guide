@@ -1,0 +1,160 @@
+{{Infobox Monster
+|title                = {{PAGENAME}}
+|tab1                  = Candleless
+|image                 = Rare Jam Boree.png
+|tab2                  = Candled
+|image2=<gallery>
+Rare Jam Boree (Year 14).png|Year 14 (Current)
+Rare Jam Boree (Year 13).png|Year 13
+Rare Jam Boree (Year 12).png|Year 12
+Rare Jam Boree (Year 11).png|Year 11
+Rare Jam Boree (Year 10).png|Year 10
+</gallery>
+|element1             = Anniversary Month
+|class                = Rare
+|subclass             = Seasonal
+|egg                  = {{Egg|{{PAGENAME}}}}
+|msm portrait         = {{PAGENAME}}
+|release date         = 2022-09-14
+|release version      = 3.7.0
+|island(s)            = {{IslandsList|Gold Island|Seasonal Shanty}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 3 x 3
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Jam Boree|Bass String Bridge|Saggle Tree|Eerie Remains}}
+|costumes             = {{CostumesList|Corporate Cake}}
+|placement xp         = 220,000
+|selling price coin   = 375,000
+|buying price gem     = 625
+|monster names        = {{List|infobox=True|Cingcero|Creepcake|Crittercake|Dencennimon|Droozilla|Glazer|Kaisillyus|Movid|Nearow|Seezer|Sugarshrill|Twoteirscare}}
+|first discovered     = Epic Clamble Is Epic
+|regular version      = {{Imagelink|Jam Boree}}
+|epic version         = {{Imagelink|Epic Jam Boree}}
+
+}}{{Quote|A decade has passed,<br>full of musical craze;<br>We've all grown together<br>through this Monstrous phase.
+
+Upon the [[Seasonal Shanty|Shanty]],<br>[[Seasonal Monsters|Seasonal]]s all sing carefree...<br>But still were surprised<br>to meet Rare Jam Boree!
+
+With a Roamin' candle placed<br>on its [[Chokkolit Fountain|Chokkolitty]] top,<br>Everyone knows<br>that the music won't stop.
+
+Sparklers for cheer,<br>and candles burning bright,<br>For all Singing Monsters,<br>there's no end in sight!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] Seasonal Monster that celebrates the [[Anniversary Month]] season and is found on [[Seasonal Shanty]]. It was added on September 14th, 2022, during [[version 3.7.0]]. As a Rare Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[Punkleton]] and [[Hoola]]. By default, its breeding time is 2 days and 2 hours. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]]. {{PAGENAME}} can be placed on [[Gold Island]] once it has been fed to level 15 on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion}}
+
+==Breeding==
+{{PAGENAME}}, like all [[Seasonal Monsters|Seasonals]] is only available for breeding during short time periods announced in the game.
+{{BreedingCombo|Punkleton|Hoola|note=Can also result in an [[Epic Schmoochle]] if available}}
+Any kind of breeding attempt which includes a Common Jam Boree may fail, and give a {{PAGENAME}} as a result instead of the Common Jam Boree. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Jam Boree|Monculus}}
+*''Best choice, higher chance to produce Jam Boree.''
+{{BreedingCombo|Jam Boree|Punkleton}}
+*''Lowest breeding time, lower chance to produce Jam Boree''
+
+Jam Boree + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in a {{PAGENAME}}. Jam Boree + [[Spurrit]] and Jam Boree + [[Gobbleygourd]] are also good combinations, but they have slightly longer waiting times compared to Jam Boree + Monculus.
+
+Once a {{PAGENAME}} is obtained, breeding it with a Common Jam Boree can make it easier to breed another {{PAGENAME}}.
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Jam Boree|9||Bass String Bridge|19||Saggle Tree|8||Eerie Remains|14|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rare Jam Boree|Corporate Cake}}
+|Purchase the Silver Pack or All Packs<br>50 {{Diamonds}} afterwards
+|91,750 {{Coins}}
+|September 3rd, 2025<br>{{Version|4.9.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|19|23|28|33|38|6,367
+|30|37|45|52|60|10,005
+|46|57|69|80|92|15,462
+|61|76|91|106|122|20,464
+|76|95|114|133|152|26,466
+|91|113|136|159|182|30,468
+|106|132|159|185|212|35,470
+|122|152|183|213|244|40,927
+|137|171|205|239|274|45,929
+|152|190|228|266|304|50,931
+|167|208|250|292|334|55,933
+|182|227|273|318|364|60,935
+|198|247|297|346|396|66,392
+|213|266|319|372|426|71,394
+|228|285|342|399|456|76,463
+|239|298|358|418|478|80,286
+|248|310|372|434|496|83,465
+|255|318|382|446|510|85,852
+|260|325|390|455|520|87,603
+|263|328|394|460|526|88,567
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareJamBoreeIdle (12th Anniversary).gif|[[Idle Animations|idle animation]] (12th Anniversary)
+RareJamBoreeIdle (11th Anniversary).gif|Idle animation (11th Anniversary)
+RareJamBoreeIdle (10th Anniversary).gif|Idle animation (10th Anniversary)
+MutedRareJamBoree.gif|[[Mute]]d Rare Jam Boree
+Rare Jam Boree Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Jam Boree Release Promo.png|Release Promo
+Anniversary Month 2023 Roamin' Candle Sale Promo.png|"Roamin' Candle" promotional image
+</gallery>
+===Other===
+<gallery>
+Rare Jam Boree Teaser.gif|Teaser
+Rare Jam Boree (Corporate Cake) (Year 13).png|Rare Jam Boree's "Corporate Cake" costume on the 13th anniversary
+Rare Jam Boree (Corporate Cake) (Year 14).png|Rare Jam Boree's "Corporate Cake" costume on the 14th anniversary
+</gallery>
+
+==Notes==
+*Before its reclassification in update 4.0, {{PAGENAME}} was the second Rare Aux. Seasonal to be released, following [[Rare Gobbleygourd]], and the first Rare Seasonal overall to be released since the introduction of [[Seasonal Shanty]].
+*Like Common Jam Boree, {{PAGENAME}}'s big candle corresponds with the latest Anniversary Month celebration, but with green [[wikipedia:Roman_numerals|Roman numerals]] (or "Roamin'", as stated in its bio) as opposed to the Common's blue Arabic ones.
+*{{PAGENAME}} is the third chocolate-themed Seasonal, the first being [[Rare Yool]], and the second being [[Epic Schmoochle]].
+*{{PAGENAME}} is the first and only Monster to have a bio written as a poem rather than the standard paragraph description.
+**It is also the second Monster to break such a norm in general, with the first being [[Epic Quibble]] and the third being [[Lowb]].
+*{{PAGENAME}} is currently the only Rare Seasonal with a breeding time that is not 1 day, 7 hours and 45 minutes long.
+*According to [[Epic Jam Boree]]'s bio, {{PAGENAME}} is a wanderer by nature.
+**The September 2023 My Singing Monsters Live confirmed the "Roamin'" in {{PAGENAME}}'s bio means it roams around the Monster World, even more so than Epic Jam Boree.
+*[[Monster-Handlers#Charlie Conlon|Monster-Handler Charlie]] wrote {{PAGENAME}}'s bio.<ref>https://www.youtube.com/watch?v=hmRtE82lJ0o</ref>
+*Assuming every Monster is at Level 20 with 100% Happiness, {{PAGENAME}} has the highest Coin earning rate compared to the amount of Treats it was fed.
+**Therefore, {{PAGENAME}} also has the highest Coin earning rate [[Feeding#Feeding Rate 10|out of all the other Monsters that take the same amount of Treats to feed]].
+*{{PAGENAME}} is the first Rare Seasonal to get a costume.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Seasonal|Aux|Rare}}
+
+[[Category:3 Beds]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Gold Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Джем Всборе#Редкий]]

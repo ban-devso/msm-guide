@@ -1,0 +1,152 @@
+{{Infobox Monster
+|title                    = Rare Gnarls
+|image                    = Rare Gnarls.png
+|element1                 = Plant
+|element2                 = Earth
+|element3                 = Water
+|element4                 = Cold
+|element5                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Rare Gnarls}}
+|msm portrait             = Rare Gnarls
+|release date             = 2024-10-16
+|release version          = 4.5.0
+|island(s)                = {{IslandsList|Bone Island|Amber Island|Mirror Bone Island}}
+|available                = Level 9
+|beds required            = 5
+|size                     = 2 x 2
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|boosted time             = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|enhanced+boosted time    = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|Rare Gnarls|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Gnarls|Repatillo|Sooza|Bisonorus|Englobulated F.U.M.|Floofy Nest|Miniature Island Complex}}
+|liked by                 = {{LikesList|Stogg|Barrb|Woolabee|Thrumble|Bisonorus|PongPing|Tiawa|Viveine|Rare Bowhead|Epic Flowah|Epic Ziggurab|Epic Repatillo}}
+|buying price starpower   = 15,000
+|discount price starpower = '''50% Off:'''<br>7,500
+|unlock price key         = 5
+|unlock price relic       = 2-12
+|selling price coin       = 1,406,250
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 180,000
+|monster names            = {{List|infobox=True|Barklay|Berkjon|Betaluh|Dooren|Eermahn|Isalvan|Lennisyll|Paypur|Rifeera|TerninOg}}
+|first discovered         = SeaweedOat
+|regular version          = {{Imagelink|Gnarls}}
+|epic version             = {{Imagelink|Epic Gnarl}}
+}}
+{{Quote|Plants and sunlight - name a more iconic duo. But what becomes of subterranean vegetation that begins its life cycle deep underground? Rare Gnarls hold the answer. Their garishly colored leaves and tentacles stand out in the dark, making it easier to locate one another and pair off before seeking a shared host. Host trees are similarly ostentatious, having evolved [[amber]] hued foliage to remind themselves of the changing seasons aboveground. Once they have fully matured and fused with an arboreal ally, Rare Gnarls are free to explore the [[Higher Plane|sunlit lands above]] (or stick around the [[Bone Island|cavernous depths below]], if they so choose). Though the cave-dwelling host trees have developed brittle, papery lenticels encasing their silvery bark, their limbs are no less strong than those hijacked by Rare Gnarls' [[Gnarls|Common cousins]]. Plus, they ooze some pretty tasty sap - try it sometime as an energy drink for your workouts!|Monster Bio}}
+
+==Description==
+'''Rare Gnarls''' is a Quint-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Bone Island]] and [[Amber Island]]. It was added alongside [[Rare Bleatnik]] on October 16th, 2024 during [[version 4.5.0]]. As a Rare Quint-Element Fire Monster, it is only available at select times. On Bone Island, it is obtained by purchasing from the [[StarShop]] using 15,000 {{Starpower}}. By default, its incubation time is 3 days, 23 hours, and 30 minutes long. As a Rare Quint-Element Monster, Rare Gnarls is one of the best Coin producers on Bone Island.
+
+On Amber Island, Rare Gnarls can only be obtained by successfully evolving a Common [[Gnarls]] that is at least level 4, via the [[Crucible]]. Its successful evolution time is 3 days, 23 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Likes==
+{{MonsterLikes|Rare Gnarls|Gnarls|9||Repatillo|9|{{LikesIslands|Amber Island}}|Sooza|9|{{LikesIslands|Amber Island}}|Bisonorus|9|{{LikesIslands|Amber Island|mystery=true}}|Englobulated F.U.M.|24|{{LikesIslands|Bone Island}}|Floofy Nest|24|{{LikesIslands|Bone Island}}|Miniature Island Complex|15|{{LikesIslands|Bone Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Rare Gnarls's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Rare Gnarls's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Bone Island====
+{{IncomeTable|Coins
+|34|42|51|59|68|25,549
+|53|66|79|92|106|40,148
+|83|103|124|145|166|62,048
+|109|136|163|190|218|82,122
+|136|170|204|238|272|102,196
+|163|203|244|285|326|122,270
+|189|236|283|330|378|142,344
+|219|273|328|383|438|164,244
+|245|306|367|428|490|184,318
+|272|340|408|476|544|204,392
+|299|373|448|523|598|224,466
+|325|406|487|568|650|244,540
+|355|443|532|621|710|266,440
+|381|476|571|666|762|286,514
+|408|510|612|714|816|306,856
+|429|536|643|750|858|322,199
+|446|557|669|780|892|334,958
+|459|573|688|803|918|344,538
+|468|585|702|819|936|351,567
+|473|591|709|827|946|355,434
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|2.70|3.38|4.05|4.73|5.40|3
+|2.89|3.61|4.34|5.05|5.78|3
+|2.99|3.74|4.49|5.23|5.97|3
+|3.10|3.88|4.65|5.43|6.20|4
+|3.20|4.00|4.80|5.60|6.40|4
+|3.31|4.14|4.98|5.80|6.63|4
+|3.43|4.29|5.14|6.00|6.85|4
+|3.55|4.44|5.33|6.21|7.10|4
+|3.68|4.60|5.51|6.44|7.35|4
+|3.80|4.75|5.70|6.65|7.60|4
+|3.94|4.93|5.91|6.89|7.88|5
+|4.08|5.10|6.11|7.14|8.15|5
+|4.23|5.29|6.34|7.40|8.45|5
+|4.36|5.45|6.55|7.64|8.73|5
+|4.51|5.64|6.78|7.90|9.03|5
+|4.68|5.85|7.01|8.19|9.35|5
+|4.84|6.05|7.26|8.47|9.68|5
+|5.00|6.25|7.50|8.75|10.00|6
+|5.19|6.49|7.79|8.98|10.38|6
+|5.36|6.70|8.05|9.39|10.72|6
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareGnarlsIdle.gif|[[Idle Animations|Idle animation]]
+RareGnarlsEvolution.gif|[[Evolution]] animation
+MutedRareGnarls.gif|[[Mute]]d Rare Gnarls
+Rare Gnarls Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Gnarls Release Promo.png|Release Promo
+</gallery>
+
+===Concept Art===
+<gallery>
+Rare Gnarls Concept Art.jpg|Concept art
+</gallery>
+
+==Notes==
+*Rare Gnarls is currently the only Rare Quint-Element Monster to be released in a Core Seasonal event, as other Rare Quint-Element Monsters have released during the Aux Seasonal Events associated to their respective Fire/Magical Islands.
+*The line "But what becomes of subterranean vegetation that begins its life cycle deep underground?" in its bio references the bio of [[Quarrister]].
+*Rare Gnarls, like all Rare Fire Quints, has the longest incubating and evolution time out of any Monster in the game, at 3 days, 23 hours and 30 minutes.
+*While not too similar in color, Rare Gnarls' bio mentions strength and workouts, which are [[Rare Potbelly|Rare Potbelly's]] main themes. It also has three heads, rather than the usual two of their Common variants, similar to Rare Potbelly. This continues the pattern of Rare Quints referencing Rare Singles.
+*The eyes on the extra Gnarl are slightly smaller in game than the image in the fan kit.
+*The teal and violet coloration of the parasites, as well as its bio mentioning that the lifestyle of Rare Gnarls directly contrasts that of other plants may suggest that they have undergone umbrasynthesis.
+**If this is so, then it would be the fourth Monster to undergo such a process, first being [[Rare Shrubb]], second being [[Rare Barrb]], and the third being [[Rare Edamimi]].
+*Rare Gnarls is the first Monster (not counting the [[Phosphoran Phlox]]) to release on a Magical Island and its Mirror counterpart simultaneously.
+*Rare Gnarls is currently tied with [[Rare Mimic]] for having the highest Coin Production Rate out of any Rare monster in the game.
+
+{{Navbox Monsters|Fire|Quint|Rare}}
+[[Category:Amber Island]]
+[[Category:Fire Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Quint Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Bone Island]]
+[[Category:5 Beds]]
+[[Category:StarShop]]
+[[ru:Ньарлы#Редкие]]

@@ -1,0 +1,168 @@
+{{Infobox Monster
+|title                 = Whaill
+|image                 = Whaill.png
+|element1              = Plasma
+|element2              = Shadow
+|element3              = Mech
+|element4              = Crystal
+|class                 = Ethereal
+|egg                   = {{Egg|Whaill}}
+|msm portrait          = Whaill
+|release date          = 2023-12-13
+|release version       = 4.1.2
+|island(s)             = {{IslandsList|Ethereal Workshop|Plasma Islet}}
+|available             = Level 19
+|beds required         = 20
+|size                  = 3 x 3
+|synthesis             = {{SimpleSynthesisCombo|Plasma|Shadow|Mech|Crystal}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|breeding time         = {{BreedingTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|Ghazt|Jellbilly|Blarret|Oogiddy|Lowb|Dragoon Statue|Stritch Skin|Inverdigus Fern}}
+|liked by              = {{LikesList|Whisp|Nebulob|Sox|Jellbilly|Oogiddy|Rare Whaill}}
+|buying price gem      = '''Workshop:'''<br>3,000
+|buying price gem 2    = '''Plasma:'''<br>4,000
+|selling price shard   = 750
+|synthesis price shard = 5,000
+|dish-harmonization price shard = 8,000
+|placement xp          = 750,000
+|monster names         = {{List|infobox=True|Astraliye|Gullet|Hifyve|Hu-yaly|Marhony|Mouf|Popachule|Sheban|Sixhed|Supurpod}}
+|first discovered      = Scuplin yt
+|rare version          = {{Imagelink|Rare Whaill}}
+}}
+{{Quote|Some [[Ethereals]] prefer to [[Whisp|whisper]], while others favor wailing. The Quad-Element Whaill is the latter, so-named for the ululations that gurgle forth from its many mouths. Although at first blush these sounds seem melodious, over time they can elicit feelings of dread and disorientation in the listener. That's because the sound waves the Whaill produces actually begin to tear apart the fabric of space time and threaten to expose reality to [[The Rift|the Rift]], the world between worlds. But how can the polystomatous [[Plasma Element|Plasma]] Boss help it?  When you have hands for mouths and mouths for hands, there's little else that you can do but wail.|Monster Bio}}
+
+==Description==
+'''Whaill''' is a Quad-Element Ethereal Monster that is found on [[Ethereal Workshop]] and [[Plasma Islet]]. It was added alongside [[Flasque]], [[Nitebear]], [[Rare Monculus]], [[Rare Scargo]], and [[Epic Bellowfish]] on December 13th, 2023 during [[version 4.1.2]]. As a Quad-Element Ethereal on Ethereal Workshop, it is obtained by successfully extracting the energies of a [[Plasma Element|Plasma]] [[Meebs|Meeb]], a [[Shadow Element|Shadow]] Meeb, a [[Mech Element|Mech]] Meeb, and a [[Crystal Element|Crystal]] Meeb, using the Refined [[Synthesizer]] by spending 5,000 {{Shards}}. Its successful Synthesis time is 1 day and 18 hours long. As a Quad-Element Ethereal, Whaill has a decent Shard production. When you first enter [[Plasma Islet]], it is already in an [[Egg Cup]] and you can place it down. The [[Goals|Goal]] for placing your first Whaill rewards the player with 200 {{Shards}}.
+
+Whaill can be teleported to [[Plasma Islet]] once fed to level 14 or obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 1 day and 16 hours long. As a Quad-Element Ethereal Monster, Whaill has a great Shard production compared to other Monsters on Plasma Islet.
+
+==Song==
+Audio sample: [[File:Whaill Memory Sample.mp3]]
+
+Voice actors: [[Maggie Park]] (main vocals) and [[Dave Kerr]] (background vocals) ({{Ethereal Workshop}})
+
+Amelia Fraser, and 2 anonymous people (one of whom would like to be referred to as “Berk”) ({{Plasma Islet}})<ref>https://bsky.app/profile/celestynwav.bsky.social/post/3limwopzlqk2y</ref>
+
+Whaill's contribution to the song is a choir of "aahhh"  and "oooh" vocalizations. Unlike most vocalist monsters that sing "aahhh", Whaill's has no attack/hold to it, making it sound more rough and coarse. It plays with every monster on the Workshop during the final verse except [[Piplash]].
+
+{{VSTHeader}}
+
+'''Effects (Plasma Islet)'''
+
+VST: Waves Audio Tune-Real Time
+
+==Synthesizing==
+Whaill is only available for purchase or synthesizing on [[Ethereal Workshop]]. As a Quad-Element Ethereal, it requires a preexisting Triple-Element Ethereal "to build upon", two [[Meebs]] attuned to each of the Triple-Element Ethereal's Elements, and three Meebs attuned to the fourth Element in the Refined [[Synthesizer]]. The following Triple-Elementals can be used to synthesize Whaill:
+{{SynthesisCombo|Monster=Yooreek|Crystal|Top}}
+{{SynthesisCombo|Monster=Meebkin|Mech|Entry}}
+{{SynthesisCombo|Monster=Gaddzooks|Shadow|Entry}}
+{{SynthesisCombo|Monster=Nitebear|Plasma|End}}
+:''There is no indication that Synthesis chances are affected by what combination is used. Of the four Triple-Element Monsters you can use, [[Yooreek]] is the easiest to obtain, as it is the most stable out of the four combinations.''
+'''Note that the successful synthesis of Whaill will result in the Triple-Element Ethereal Monster being lost in the process.'''
+
+===Used in Synthesis===
+{{UsedInSynthesis}}
+{{UsedInSynthesis/Entry|Poison|BeMeebEth|End}}
+
+==Likes==
+{{MonsterLikes|Whaill|Oogiddy|19|{{LikesIslands|Ethereal Workshop}}|Dragoon Statue|16|{{LikesIslands|Ethereal Workshop}}|Stritch Skin|6|{{LikesIslands|Ethereal Workshop}}|Inverdigus Fern|25|{{LikesIslands|Ethereal Workshop|mystery=true}}|Ghazt|19|{{LikesIslands|Plasma Islet}}|Jellbilly|19|{{LikesIslands|Plasma Islet}}|Blarret|19|{{LikesIslands|Plasma Islet}}|Lowb|19|{{LikesIslands|Plasma Islet|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Whaill|Oogiddy|{{LikesIslands|Ethereal Workshop}}|Whisp|{{LikesIslands|Plasma Islet}}|Nebulob|{{LikesIslands|Plasma Islet}}|Sox|{{LikesIslands|Plasma Islet}}|Jellbilly|{{LikesIslands|Plasma Islet}}|Rare Whaill|}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|7|8|10|12|14|54
+|11|13|16|19|22|84
+|15|18|22|26|30|114
+|19|23|28|33|38|144
+|23|28|34|40|46|174
+|27|33|40|47|54|204
+|31|38|46|54|62|234
+|35|43|52|61|70|264
+|39|48|58|68|78|294
+|43|53|64|75|86|324
+|47|58|70|82|94|354
+|51|63|76|89|102|384
+|55|68|82|96|110|414
+|59|73|88|103|118|444
+|63|78|94|110|126|474
+|67|83|100|117|134|504
+|71|88|106|124|142|534
+|75|93|112|131|150|564
+|79|98|118|138|158|594
+|83|103|124|145|166|624
+}}
+
+===Feeding Monsters===
+{{Feeding|80|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+WhaillIdle.gif|[[Idle Animations|Idle animation]]
+MutedWhaill.gif|[[Mute]]d Whaill
+Whaill Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Ethereal Workshop Wave 2 Release Promo.png|Release Promo
+Plasma Islet Release Promo.jpg|[[Plasma Islet|Plasma Islet]] release promo from the [[Mailbox|Mailbox]]
+Sticker 166 (Stick(l)er for Detail).png|Sticker 166 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Whaill Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+Festival of Yay 2023 Short Whaill Teaser.png|Teaser
+Whail-ows.png|Whail-ows, replacing Wallows in the [[Fyre Oasys Festyval]].
+Paironormal Activity - Extravagant Castle Interior.jpeg|Whaill walking down the Extravagant Castle hallway in the Paironormal Activity [[Trailers|trailer]].
+Paironormal Activity - Whaill Getting Grabbed.png|Whaill being taken by the [[Ethereal Island|Zarroë]]'s hand in the Paironormal Activity trailer.
+Gotta Hand It to You - Whaill in the Meebs.jpg|Whaill in the [[Dish-Harmonizer]] in the Gotta Hand It to You trailer.
+Gotta Hand It to You - Whaill Sees Portal.jpg|Whaill's back view seen in [[Trailers#Gotta Hand It to You|Gotta Hand It to You]]
+</gallery>
+
+==Notes==
+*Whaill was the first [[Quad Element Monsters|Quad-Element Monster]] to be released after the Celestial its Element is represented by.
+*Whaill's name is a corruption of (and sounds like) the word "wail," but it could also double as a portmanteau with "ill" and "ail."
+*Whaill was the first Quad-Element Ethereal to be added to the game, and the only one to be released in 2023.
+*Whaill is the most stable Ethereal Quad-Elemental, as [[Plasma Element|Plasma]] is the most stable element and it lacks the {{Poison}}[[Poison Element]], which is the most unstable.
+*Whaill was originally supposed to be the [[Magical Sanctum]] Quad-Element Monster, but it ultimately got replaced by [[Enchantling]].
+**It is also based on [[Enchantling|Enchantling's]] concept art, and it only slightly resembles [[Whisp]] in both appearance (the hair) and color (light blue).
+**Whaill uses its scrapped concept art design for its current [[Memory Game]] icon, similarly to [[Wubbox]] and some of the [[Epic Wubbox|Epic Wubbox's]] (like Plant Island Epic Wubbox).
+*Whaill's release added a track for [[Gaddzooks]] that was previously heard in the latter's teaser video.
+*Whaill was one of the first Monsters added to Ethereal Workshop with recorded vocals, along with [[Nitebear]].
+*According to the December 2023 MSM Live episode, Whaill is part of the same family of [[Whisp]] and [[Withur]], known as the [[Gaba-ghouls]] family.
+**This makes Whaill the first Quad-Element Monster to be part of a Monster family.
+*According to the December 2023 MSM Live episode, ex-BBB employee [[Maggie Park]] was given the opportunity to voice Whaill due to the imbalance of [[Seasonal Monsters/DoF|Seasonal Monsters]] that she and her husband, Dave Kerr, would be returning to voice for the upcoming [[Seasonal Events/DoF|Seasonal Events]] in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]].
+**Dave Kerr voices 4/5 Core Seasonal Monsters ([[Punkleton]], [[Yool]], [[Schmoochle]], and [[Blabbit]], barring their [[Seasonal Shanty]] tracks), while Maggie Park only voices [[Hoola]] (again, except on Seasonal Shanty and, to a lesser extent, the Surely You Jest trailer). This, combined with the fact that Dave recorded the tracks for [[Mimic/DoF|Mimic]] in the same session as the young Seasonals, explains the decision to give Maggie an additional voice role in the form of Whaill, as not to underrepresent her likeness.
+**It was also noted that Maggie Park originally provided the voice of [[Whisp]], a Monster within the same family as Whaill, which further influenced the decision.
+**Maggie provides the main vocals for Whaill, while Dave provides the background vocals, thus making Whaill the first, and currently only, vocal Monster that both of them have voiced together. 
+*Whaill was the only Monster to be added to Ethereal Workshop without all of its [[Likes]]. It only had three released likes until the release of [[Oogiddy]].
+*There was an error with Whaill's design in-game where its lips were miscolored. This was fixed in Festival of Yay 2024.
+*Similar to [[Frondley]] and [[Gaddzooks]], Whaill's second track was released after the Monster itself, with Whaill being released in December 2023 (Workshop wave 2) and its second track added during June 2024 (Workshop wave 5).
+*Whaill and [[Oogiddy]] are the only pair of Quad-Element Monsters on Ethereal Workshop to like each other, and the only Quad-Element Ethereals to like other Quad-Element Monsters in general.
+*Whaill has the power to start another Cataclysm by making tears in the Rift, but it could not do it by accident.<ref>https://www.youtube.com/watch?v=wH-C9W3h8kQ</ref>
+
+==References==
+<references/>
+{{Navbox Monsters|Ethereal|Quad}}
+
+[[Category:3x3 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Crystal Element]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Mech Element]]
+[[Category:Monsters with Families]]
+[[Category:Common Monsters]]
+[[Category:Plasma Element]]
+[[Category:Plasma Islet]]
+[[Category:Quad Element Monsters]]
+[[Category:Shadow Element]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Вопля]]

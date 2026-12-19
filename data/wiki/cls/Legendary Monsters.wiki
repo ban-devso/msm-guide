@@ -1,0 +1,408 @@
+{{LinkToCategory}}
+{{Infobox Element
+|title        = Legendary Monsters
+|image        = <gallery>
+Legendary Monsters.png|Monsters
+Legendary Element.png|Element
+</gallery>
+|imagecaption = Type: Legendary
+|available    = Level 8
+|island(s)    = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Shugabush Island|bbli$zard Island|Gold Island||Fire Haven|Psychic Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Mirror Psychic Island}}
+|act(s)       = [[Waveform]]<br>[[Rapture in Ruins]]<br>[[Albuquirky!]]
+|msm portrait = Legendary
+}}
+
+'''Legendary Monsters''' are a [[Classes|Class]] known for having Monsters based off of real voice actors or music artists. The Class started with [[Shugabush]] in July 2013 and has since expanded to contain the [[Werdos]] starting in March 2017, more Natural Island Legendaries starting in December 2025, and the [[Verchuosos]] starting in November 2026. The Natural Island Legendaries can reside on the [[Legendary Islands]] ([[Shugabush Island]] and [[bbli$zard Island]]); located on [[The Seam]] between the Monster World and the Human World, Earth, which shows their connection to the real world.
+
+==Breeding==
+[[Shugabush]] can be bred on [[Plant Island]] with [[Bowgart]] and [[Clamble]]. The rest of the [[Shugafam]] are exclusive to [[Shugabush Island]], and they can be bred with Shugabush and certain select [[Natural Monsters]], which, if ''not'' bred with Shugabush, must all be teleported to Shugabush Island at Monster Level 15. 
+
+[[bbli$zard]] can be bred on [[Cold Island]] with the [[Thumpies]] and [[Congle]]. The rest of the bb$quad are exclusive to [[bbli$zard Island]], and they can be bred with bbli$zard and certain select Natural Monsters, which, if ''not'' bred with bbli$zard, must all be teleported to bbli$zard Island at Monster Level 15.
+
+[[Alcordion]] can be bred on [[Air Island]] with [[Scups]] and [[PomPom]].
+
+[[T-Pirainha]] does not currently have a breeding combination. Instead, it is either obtainable from the Clubbox as a reward or, like how Alcordion is bought, bought for 500 {{Diamonds}}.
+
+The [[Werdos]] and [[Verchuosos]] cannot be bred in any way. Instead, they are bought from the Market for 100 {{Relics}} each.
+
+Shugabush is, as of now, the only Legendary Monster that can be placed on [[Gold Island]] at Level 15, but courtesy of Gold Island's help page on the My Singing Monsters Helpshift, it’s currently unknown if bbli$zard, Alcordion, and/or T-Pirainha will be added to Gold Island as well, but it is likely going to happen.
+
+==Affiliated Monsters==
+This is a list of all of the Monsters that are affiliated with the Legendary Element.
+
+===Shugafam===
+A group of Legendary Monsters based on and created in collaboration with singer-songwriter [https://en.wikipedia.org/wiki/Kristian_Bush Kristian Bush]. Beginning with the release of Shugabush on July 29th, 2013, the rest of the group was introduced with the release of Shugabush Island on December 10th, 2013.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost 
+!style="text-align:center"|Sells for 
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Shugabush}}
+|9
+|2
+|{{SizeLookup|Shugabush}}
+|{{Plant Island}} 200 {{Diamonds}}<br>{{Shugabush Island}} 700 {{Diamonds}}
+|150,000 {{Coins}}
+|{{ComboLookup|Shugabush}}
+|{{TimeLookup|Shugabush}}
+|{{IslandsList|Plant Island|Shugabush Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Shugabass}}
+|9
+|3
+|{{SizeLookup|Shugabass}}
+|700 {{Diamonds}} 
+|525,000 {{Coins}}
+|{{ComboLookup|Shugabass}}
+|{{TimeLookup|Shugabass}}
+|{{IslandsList|Shugabush Island}}
+|-
+|{{ImagelinkElements|Shugitar}}
+|9
+|3
+|{{SizeLookup|Shugitar}}
+|700 {{Diamonds}} 
+|525,000 {{Coins}}
+|{{ComboLookup|Shugitar}}
+|{{TimeLookup|Shugitar}}
+|{{IslandsList|Shugabush Island}}
+|-
+|{{ImagelinkElements|Shugajo}}
+|9
+|3
+|{{SizeLookup|Shugajo}}
+|700 {{Diamonds}}
+|525,000 {{Coins}}
+|{{ComboLookup|Shugajo}}
+|{{TimeLookup|Shugajo}}
+|{{IslandsList|Shugabush Island}}
+|-
+|{{ImagelinkElements|Shugarock}}
+|9
+|3
+|{{SizeLookup|Shugarock}}
+|700 {{Diamonds}}
+|525,000 {{Coins}}
+|{{ComboLookup|Shugarock}}
+|{{TimeLookup|Shugarock}}
+|{{IslandsList|Shugabush Island}}
+|-
+|{{ImagelinkElements|Shugabuzz}}
+|9
+|3
+|{{SizeLookup|Shugabuzz}}
+|700 {{Diamonds}}
+|525,000 {{Coins}}
+|{{ComboLookup|Shugabuzz}}
+|{{TimeLookup|Shugabuzz}}
+|{{IslandsList|Shugabush Island}}
+|-
+|{{ImagelinkElements|Shugabeats}}
+|9
+|3
+|{{SizeLookup|Shugabeats}}
+|700 {{Diamonds}}
+|525,000 {{Coins}}
+|{{ComboLookup|Shugabeats}}
+|{{TimeLookup|Shugabeats}}
+|{{IslandsList|Shugabush Island}}
+|-
+|{{ImagelinkElements|Shugavox}}
+|9
+|3
+|{{SizeLookup|Shugavox}}
+|700 {{Diamonds}}
+|525,000 {{Coins}}
+|{{ComboLookup|Shugavox}}
+|{{TimeLookup|Shugavox}}
+|{{IslandsList|Shugabush Island}}
+|}
+
+===bb$quad===
+A group of Legendary Monsters based on and created in collaboration with singer-songwriter [https://en.wikipedia.org/wiki/Bbno$ bbno$]. Beginning with the release of bbli$zard on December 10th, 2025, the rest of the group was introduced starting with the release of bbli$zard Island on September 2nd, 2026.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost 
+!style="text-align:center"|Sells for 
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|bbli$zard}}
+|9
+|2
+|{{SizeLookup|bbli$zard}}
+|{{Cold Island}} 200 {{Diamonds}}<br>{{bbli$zard Island}} 700 {{Diamonds}}
+|150,000 {{Coins}}
+|{{ComboLookup|bbli$zard}}
+|{{TimeLookup|bbli$zard}}
+|{{IslandsList|Cold Island|bbli$zard Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|bb$inistr}}
+|9
+|3
+|{{SizeLookup|bb$inistr}}
+|700 {{Diamonds}}
+|525,000 {{Coins}}
+|{{ComboLookup|bb$inistr}}
+|{{TimeLookup|bb$inistr}}
+|{{IslandsList|bbli$zard Island}}
+|-
+|{{ImagelinkElements|bb$kinbash}}
+|9
+|3
+|{{SizeLookup|bb$kinbash}}
+|700 {{Diamonds}}
+|525,000 {{Coins}}
+|{{ComboLookup|bb$kinbash}}
+|{{TimeLookup|bb$kinbash}}
+|{{IslandsList|bbli$zard Island}}
+|-
+|{{ImagelinkElements|bb$enior}}
+|9
+|3
+|{{SizeLookup|bb$enior}}
+|700 {{Diamonds}}
+|525,000 {{Coins}}
+|{{ComboLookup|bb$enior}}
+|{{TimeLookup|bb$enior}}
+|{{IslandsList|bbli$zard Island}}
+|-
+|{{ImagelinkElements|bbdek$tr}}
+|9
+|3
+|{{SizeLookup|bbdek$tr}}
+|700 {{Diamonds}}
+|525,000 {{Coins}}
+|{{ComboLookup|bbdek$tr}}
+|{{TimeLookup|bbdek$tr}}
+|{{IslandsList|bbli$zard Island}}
+|-
+|{{ImagelinkElements|bbjunior$}}
+|9
+|3
+|{{SizeLookup|bbjunior$}}
+|700 {{Diamonds}}
+|525,000 {{Coins}}
+|{{ComboLookup|bbjunior$}}
+|{{TimeLookup|bbjunior$}}
+|{{IslandsList|bbli$zard Island}}
+|-
+|{{ImagelinkElements|bb$ynth}}
+|9
+|3
+|{{SizeLookup|bb$ynth}}
+|700 {{Diamonds}}
+|525,000 {{Coins}}
+|{{ComboLookup|bb$ynth}}
+|{{TimeLookup|bb$ynth}}
+|{{IslandsList|bbli$zard Island}}
+|-
+|{{ImagelinkElements|bb$ervo}}
+|9
+|3
+|{{SizeLookup|bb$ervo}}
+|700 {{Diamonds}}
+|525,000 {{Coins}}
+|{{ComboLookup|bb$ervo}}
+|{{TimeLookup|bb$ervo}}
+|{{IslandsList|bbli$zard Island}}
+|}
+
+===Werdos===
+A group of Legendary Monsters based on their voice actors, who contribute English lyrics to the songs of the [[Natural Islands]], [[Fire Haven]], and [[Psychic Island]]. They were first introduced on March 14th, 2017, and were released on the Natural Islands periodically from 2017-2020. [[Charrkoll]] was eventually released on Fire Haven in collaboration with [https://en.wikipedia.org/wiki/CG5_(musician) CG5] on January 14th, 2026. [[AnomaLee]] was then released on Psychic Island in collaboration with [https://en.wikipedia.org/wiki/Amalee Amalee] on October 7th, 2026.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Tawkerr}}
+|8
+|1
+|{{SizeLookup|Tawkerr}}
+|100 {{Relics}}
+|1,000,000 {{Coins}}
+|{{TimeLookup|Tawkerr}}
+|{{IslandsList|Plant Island|Cold Island|Earth Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Parlsona}}
+|8
+|1
+|{{SizeLookup|Parlsona}}
+|100 {{Relics}}
+|1,000,000 {{Coins}}
+|{{TimeLookup|Parlsona}}
+|{{IslandsList|Plant Island|Air Island|Water Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Maggpi}}
+|8
+|1
+|{{SizeLookup|Maggpi}}
+|100 {{Relics}}
+|1,000,000 {{Coins}}
+|{{TimeLookup|Maggpi}}
+|{{IslandsList|Cold Island|Water Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Stoowarb}}
+|8
+|1
+|{{SizeLookup|Stoowarb}}
+|100 {{Relics}}
+|1,000,000 {{Coins}}
+|{{TimeLookup|Stoowarb}}
+|{{IslandsList|Air Island|Earth Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Charrkoll}}
+|8
+|1
+|{{SizeLookup|Charrkoll}}
+|100 {{Relics}}
+|1,000,000 {{Coins}}
+|{{TimeLookup|Charrkoll}}
+|{{IslandsList|Fire Haven}}
+| -
+|-
+|{{ImagelinkElements|AnomaLee}}
+|8
+|1
+|{{SizeLookup|AnomaLee}}
+|100 {{Relics}}
+|1,000,000 {{Coins}}
+|{{TimeLookup|AnomaLee}}
+|{{IslandsList|Psychic Island|Mirror Islands}}
+|[[Rapture in Ruins]]
+|}
+
+===Verchuosos===
+A group of Legendary Monsters based on various collaborators, who are like the Werdos in appearance and method of obtainment, but unlike the Werdos, contribute instrumental sections (so far only to the song of [[Fire Haven]]). They were first introduced on November 18th, 2026,
+
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+! colspan="8" |<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Thrashendo}}
+|8
+|1
+|{{SizeLookup|Thrashendo}}
+|100 {{Relics}}
+|1,000,000 {{Coins}}
+|{{TimeLookup|Thrashendo}}
+|{{IslandsList|Fire Haven}}
+|}
+
+===Other===
+Monsters based on and created in collaboration with other singer-songwriters.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost 
+!style="text-align:center"|Sells for 
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Alcordion}}
+|9
+|4
+|{{SizeLookup|Alcordion}}
+|{{Air Island}} 500 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Alcordion}}
+|{{TimeLookup|Alcordion}}
+|{{IslandsList|Air Island|Mirror Islands}}
+|[[Albuquirky!]]
+|-
+|{{ImagelinkElements|T-Pirainha}}
+|9
+|4
+|{{SizeLookup|T-Pirainha}}
+|{{Water Island}} 500 {{Diamonds}}
+|375,000 {{Coins}}
+| -
+|{{TimeLookup|T-Pirainha}}
+|{{IslandsList|Water Island|Mirror Islands}}
+|[[Waveform]]
+|}
+<nowiki>*</nowiki>Although T-Pirainha hatches instantly when acquired from the Waveform Act, hatching it during the Hatching Hubbub rewards the player 200 Encore Points (1 point per 15 minutes).
+
+==Gallery==
+<gallery>
+Shugafam.png|Shugafam
+Bb$quad.png|bb$quad
+Werdos.png|Werdos
+Verchuosos.png|Verchuosos
+Alcordion.png|Alcordion
+T-Pirainha.png|T-Pirainha
+</gallery>
+
+==Notes==
+*According to the Island description of [[Shugabush Island]], it was created as a result of a "confluence of Legendary Energies" between the Human and Monster worlds, suggesting that Legendary Monsters (such as the [[Shugafam]] and the [[Werdos]], for example) are physical incarnations of a bridge between the two realms. This suggests that whatever Legendary powers may exist, be they of a natural sort or more artificial (as in [[Galvana|Galvana's]] case), are/is capable of creating life and even beings as significant as [[Colossals]].
+**Given this, it is possible that the Legendary Element also represents a connection to the Human World.
+*All members of the Shugafam were inspired by singer [https://en.wikipedia.org/wiki/Kristian_Bush Kristian Bush] and his country music duo, [https://en.wikipedia.org/wiki/Sugarland Sugarland], hence the "Shuga-" part of their names.
+*There were unused Monsters called [[Lyriks]], as seen in concept art from Big Blue Bubble, but they were ultimately scrapped and replaced with the Werdos. However, one of them was repurposed as inspiration for Withur.
+**The arms of [[BeMeebEth]] also look very similar to the Lyriks' arms.
+*All {{PAGENAME}} have a size of 2 x 2 except for T-Pirainha and Thrashendo, which are 3 x 3.
+*The Legendary Class has a case similar to the Supernatural and Mythical classes. This is due to there being two different species of Monsters for all three Classes, those being Wubbox and the Wublins for Supernatural, Mythicals and Dreamythicals for Mythicals, and Shugafam and the Werdos for Legendary.
+**This was the case, at least, until [[bbli$zard]] was released on Cold Island during Festival of Yay 2025.
+**The Legendary Class is further similar to the Mythical Class, in that they have the same name for both their classes and elements.
+*This, the [[Seasonal Monsters|Seasonal]], [[Dipster]], [[Mythical Monsters|Mythical]], [[Titansouls|Titansoul]], [[Paironormal Monsters|Paironormal]], and [[Magical Monsters|Magical]] elements are the only canon elements in My Singing Monsters that do ''not'' have their own associated [[Celestials]]. This is because there are only 12 months in a year, and the Celestials represent a month each. 
+**That is, unless you count the possible [[Glowbes|Spectral]] element.
+*The [[Version 2.0.0]] update came with a graphical facelift and changed the element icons. The appearance of the Legendary Element icon changed from {{Legendary|Old|size=30px}} to {{Legendary|size=30px}}.
+*The star in the Legendary Element and the [[Starpower]] currency were reused from the stars in [[Fling a Thing!|Fling a Thing]].
+*Currently, all of the Core Legendaries have 2 tracks on their respective Natural Islands.
+*Once the class is complete, given a conservative estimate based on confirmed content, it will be the largest class in the game, with 5 Core Legendaries, 35 Island-Exclusive Legendaries, 6 Collaborative Werdos, 4 ''Non''-Collaborative Werdos, and 6 Verchuosos, making for a total of 56 Monsters. However, if each of the Fire and Magical Islands get 2 Werdos on them instead of 1, then the total number of Legendary Monsters will go to 62.
+
+{{Navbox Classes|Common}}{{Navbox Elements|Other}}
+[[ru:Легендарные Монстры]]
+[[Category:Classes]]
+[[Category:Legendary Monsters| ]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Earth Island]]
+[[Category:Shugabush Island]]
+[[Category:bbli$zard Island]]
+[[Category:Gold Island]]
+[[Category:Fire Haven]]
+[[Category:Psychic Island]]
+[[Category:Elements]]
+[[Category:Common Monsters]]

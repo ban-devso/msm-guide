@@ -1,0 +1,236 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Anglow
+|image                = Anglow.png
+|element1             = Mythical
+|class                = Mythical
+|egg                  = {{Egg|Anglow}}
+|msm portrait         = Anglow
+|clubbox portrait     = Anglow
+|release date         = 2023-04-05
+|release version      = 3.9.0
+|available            = Level 9
+|island(s)            = {{IslandsList|Water Island|Mythical Island|Mirror Water Island}}
+|act(s)               = *[[Waveform]]
+|beds required        = 3
+|size                 = 3x3
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Shellbeat|Pinghound|Jarhead|Optiglowbe|Englobulated F.U.M.}}
+|liked by             = {{LikesList|T-Pirainha|Pinghound|Rare Anglow|Epic Wubbox (Water Island)|Epic Sporerow}}
+|buying price gem     = '''Water:'''<br>225
+|buying price gem 2   = '''Mythical:'''<br>500
+|discount price gem   = '''50% Off<br>(Water):'''<br>112
+|discount price gem 2 = '''50% Off<br>(Mythical):'''<br>250
+|selling price coin   = 168,750
+|placement xp         = 110,000
+|costumes             = {{CostumesList|Little Cosmic Egg|Splashy Seafarer|Flashy Wobbler|Steamy Artificer}}
+|monster names        = {{List|infobox=True|Anglure|Aquazul|Benthyk|Boots|Bubbles|Cosmoglow|Domehedd|Gumbo|MatterChunk|Opisynth|Telloffi|Zepto}}
+|first discovered     = $caly *Highlighted*
+|rare version         = {{Imagelink|Rare Anglow}}
+|epic version         = {{Imagelink|Epic Anglow}}
+|dawn of fire version = {{Imagelink/DoF|Anglow|Young}}
+}}
+{{Quote|In the deepest possible depths of the [[Monster World#The Living Ocean|living ocean]], one might find a massive crack in the sea floor. This deep-sea ditch is known to many as the [[Monster World#Monstriana Trench|Monstriana Trench]], which acts as a sanctuary for hundreds of strange creatures. Some examples of these creatures are Anemonons, Glimmerglaws, and Jlelljiggles, but the most popular among these is the ambiguous but luminous Anglow, waiting to put on a fantastical light show just for you! The intergalactic isopod approaches and politely asks its soon-to-be viewer if it would like the opportunity of a lifetime, witnessing an unforgettable light show! If the viewer accepts, it is then dazzled and delighted by flashes of colors, and this barrel-eyed buddy never fails to put big, bright smiles on the faces of its audience. When the Anglow isn't bringing amazing light shows to the creatures of the deep, it searches the waters surrounding the islands for cupcakes and pizzas that might have slipped off the edge. But when the sky is clear, and its stomach is full, the [[Mythical Monsters|Mythical]] of [[Water Island]] prefers to gaze at the stars, nebulas, and planets of the cosmos, which is where many monsters think the Anglow came from!|Monster Bio}}
+
+==Description==
+'''Anglow''' is a [[Mythical Monsters|Mythical Monster]] that is first found on [[Water Island]] and can be [[Teleporting|teleported]] to [[Mythical Island]] once fed to level 15. It was designed by Chris Wimberly (ChrisShark), who pledged for the [[Creator Experience#Ultimate Creator Experience|Ultimate Creator Experience]] in [[My Singing Monsters: The Board Game]] Kickstarter. It was added alongside [[Pinghound]], [[Rare Brump]], [[Rare Zynth]], [[Rare Poewk]], [[Rare Thwok]], and [[Rare Dwumrohl]] on April 5th, 2023, during [[version 3.9.0]]. Anglow is obtained by breeding with [[Pummel]] and [[Scups]]. By default, its breeding time is 1 day and 9 hours long. Despite being an elusive Mythical Monster, Anglow does not have a high Coin production. The [[Goals|Goal]] for placing your first Anglow rewards the player with 5 Diamonds ({{Diamonds}}).
+
+Anglow can also be found in the [[Clubbox]], being one of the performers of the [[Waveform]] Act. It is the third performer unlocked, obtained after completing the Hype bar on Level 3.
+
+==Song==
+Audio samples:
+
+Alarm (Memory Game; Mythical Island): [[File:Anglow Memory Sample.mp3]]
+
+Synth Bass (Water Island): [[File:Anglow Water.mp3]]
+
+Waveform Sample (Splashy): [[File:Anglow Waveform Sample (Splashy Seafarer).mp3]]
+
+Waveform Sample (Flashy): [[File:Anglow Waveform Sample (Flasher Wobbler).mp3]]
+
+Waveform Sample (Steamy): [[File:Anglow Waveform Sample (Steamy Artificer).mp3]]
+
+Instrument: Synth Bass
+
+Anglow plays a sound similar to a synthesized bass with a prominent downward sweep effect plus a vibrato. On Mythical Island, it plays an additional sound reminiscent of an alarm.
+
+{{VSTHeader}}
+;Water Island and part of Clubbox Act - Waveform
+VST: HALion<br>
+Sound library: Voltage<br>
+Preset: Sweepstakes
+
+;Mythical Island (Track 2) and part of Clubbox Act - Waveform
+VST: Sugar Bytes - Factory<br>
+Author: Plaeground<br>
+Preset: Flux 140 Wubs
+
+The rest of the VSTs/presets used for Anglow have yet to be discovered.
+
+==Breeding==
+On [[Water Island]], Anglow can be obtained by breeding [[Pummel]] and [[Scups]]. Note that it's not a 100% success rate, but the chances can be increased with [[Wishing Torch|Wishing Torches]].
+{{BreedingCombo|Scups|Pummel}} 
+''(Note that this combo can result in a [[Rare Scups]], [[Rare Pummel]], [[Rare Noggin]], or [[Rare Toe Jammer]] if they are available.)''
+
+On [[Mythical Island]], a duplicate Anglow can be obtained via unsuccessful breeding for a [[Pinghound]], which has only one combination:
+{{BreedingCombo|Cataliszt|Anglow}}
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Cataliszt|Pinghound}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Pinghound}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Buzzinga}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Cranchee}}
+<!--New combos should be placed above this line-->
+{{UsedInBreeding/Entry|Cataliszt|Anglow}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Anglow}}
+{{UsedInBreeding/Entry|Cataliszt|Cataliszt}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Cataliszt}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Cataliszt}}
+|-
+|}
+
+==Likes==
+{{MonsterLikes|Anglow|Shellbeat|9|{{LikesIslands|Water Island}}|Pinghound|12|{{LikesIslands|Mythical Island}}|Jarhead|21||Optiglowbe|10||Englobulated F.U.M.|24|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Anglow|T-Pirainha|{{LikesIslands|Water Island}}|Pinghound|{{LikesIslands|Mythical Island}}|Rare Anglow||Epic Wubbox (Water Island)|{{LikesIslands|Water Island}}|Epic Sporerow|{{LikesIslands|Mythical Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Anglow|Little Cosmic Egg|Eggs-Travaganza}}||40 {{Diamonds}}||75,000 {{Coins}}||March 27th, 2024<br>{{Version|4.2.0}}
+|-
+|{{Imagelink|Anglow|Splashy Seafarer}}||Reach Hype level 3 in [[Waveform]]||183,500 {{Coins}}||April 30th, 2026<br>{{Version|5.4.0}}
+|-
+|{{Imagelink|Anglow|Flashy Wobbler}}||Reach Hype level 15 in [[Waveform]]||183,500 {{Coins}}||April 30th, 2026<br>{{Version|5.4.0}}
+|-
+|{{Imagelink|Anglow|Steamy Artificer}}||Reach Hype level 25 in [[Waveform]]||183,500 {{Coins}}||April 30th, 2026<br>{{Version|5.4.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|7,256
+|14|17|21|24|28|11,402
+|22|27|33|38|44|17,621
+|29|36|43|50|58|23,322
+|36|45|54|63|72|29,023
+|43|53|64|75|86|34,724
+|50|62|75|87|100|40,425
+|58|72|87|101|116|46,644
+|65|81|97|113|130|52,345
+|72|90|108|126|144|58,046
+|79|98|118|138|158|63,747
+|86|107|129|150|172|69,448
+|94|117|141|164|188|75,667
+|101|126|151|176|202|81,368
+|108|135|162|189|216|87,145
+|113|141|169|197|226|91,502
+|117|146|175|204|234|95,125
+|120|150|180|210|240|97,846
+|122|152|183|213|244|99,842
+|123|153|184|215|246|100,940
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Vhamp|3}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Anglow is not required for the Celestial to ascend. Also note that [[Mythical Monsters]], like Anglow, cannot be zapped from [[Mythical Island]].
+
+==Gallery==
+===In-Game===
+<gallery>
+AnglowIdle.gif|[[Idle Animations|Idle animation]]
+MutedAnglow.gif|[[Mute]]d Anglow
+Anglow Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Anglow Discovery Screen (Clubbox).png|Discovery Screen ([[Clubbox]])
+Anglow Release Promo.png|Release Promo
+Anglow Sale Promo August 2025.png|33% off promotion
+</gallery>
+===Stickers===
+<gallery>
+Sticker 60 (Summery Stickers).png|Sticker 60 (Summery Stickers)
+Sticker 173 (Summery Stickers).png|Sticker 173 (Summery Stickers)
+Sticker 177 (Summery Stickers).png|Sticker 177 (Summery Stickers)
+Sticker 137 (Stick(l)er for Detail).png|Sticker 137 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Anglow Concept Art 2.png|Anglow concept art
+Anglow Concept Art 3.png|Anglow Concept art 2
+</gallery>
+===Parodies===
+<gallery>
+Dave the Diver Video Game Parody.png|A ''[[wikipedia:Dave the Diver|Dave the Diver]]'' parody: Anglow the Mythical
+</gallery>
+===Other===
+<gallery>
+Water Island Mythical Trailer|Anglow release trailer
+Anglow Wordmark.png|Wordmark
+Anglow Constellation Teaser.png|Anglow's constellation teaser in the Living the Dream [[Trailers|trailer]].
+Pop Quiz - Anglow (4.8.23).jpg|Anglow presenting the Monsterple Choice pop quiz
+Monster Mythos S1E1 - Anglow Pulls.png|Anglow pulling Rare Yawstrich's head out in [[Monster Mythos]]
+Mythicals Dreaming About Dreamythicals.jpg|Anglow dreaming about its Dreamythical, [[Pinghound]].
+</gallery>
+
+==Notes==
+*Anglow's name is a portmanteau of "angler" and "glow."
+*According to Season 1 Episode 6 of [[Quick Questions|Quick Questions with Monster-Handler Tyson]], it has been confirmed that Anglow and Phangler are not related.
+*Anglow's design is largely based on a [[wikipedia:Barreleye|barreleye]].
+*Anglow is:
+**The last [[Mythical Monsters|Mythical Monster]] on a [[Natural Islands|Natural Island]] to be added to the game.
+**The last Mythical Monster designed by an Ultimate Creator.
+**The only Mythical to play at the beginning of its native Island's song.
+**The first Mythical to have its Dreamythical as one of its likes.
+**The Monster with the longest [[mute]] animation.
+*Anglow has the longest breeding time of any Mythical at 1 day and 9 hours.
+*The orbs/lights of Anglow are part of its anatomy rather than something that is found and collected.
+**They are not detachable.
+*In the April 5th, 2023 episode of MSM Live, the origin story of Anglow was shared:
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">
+{{Quote|During the Dawn of Fire, there was a distant planet where a strange species called home. This was a population of Anglows. On an unknown date, a specific Anglow was tasked by their leader to find a new planet in an attempt to make peace with the Monsters that lived there. The Anglow was then off to explore when suddenly the spaceship started to malfunction. The craft was sent hurdling though the cosmos with the frightened pilot still inside it. It crashed into the prehistoric living ocean in an area now known as the Monstriana Trench. The Anglow timidly stepped out of the ship and into the water, but this was not a new environment to it because its planet is entirely submerged anyways. The pilot in question later became known as the Elderglow, bringer of life to this new land. The more the Anglows rapidly populated the underwater ditch, the more the native inhabitants were speculative of the new species, and with some even thinking the Anglows were there to replace them. The Anglows, of course, meant no harm, so their minds quickly went to work brainstorming what they could do to gain the trust of the sea dwellers. Then the idea of preforming light shows was brought on to the scene, a skill that would be passed down for many generations. When Anglows started to perform the dazzling displays of light, a friendship of Anglows and sea creatures formed that would last many centuries. But, the Anglows were up to something more than light shows: they were mainly trying to learn more about the surface dwellers without breaching contact. But going in the exact opposite direction of what was planned, the young Anglings caught wind of what was going on and would sneak out of the water to see for themselves. Of course Anglings, being rowdy and rambunctious as they were, they eventually got spotted by the Monsterlings of the Continent. Rumors began to spread, stories were told, and eager Monsterlings would try to catch a glimpse of the elusive Anglows, but there were a handful of beings that knew from the start who these Anglows were, and these were none other than the Colossals themselves. They knew the Anglows were there, they knew that they were coming, and they knew that the Anglows and Monsters would one day cross paths. It surprised the Anglow population even more when the ground started to shake and the land above them crumbled and collapsed. The only way they escaped was through an underwater passage into a deeper part of the Monstriana Trench, far away from any land that was not submerged. One day, many centuries in the future, an ocean current knocked a valuable item out of the hands of a specific bubble-blowing Monster shaped like a rabbit into the domain of the Anglows.|Written by Ultimate Creator Chris, read by Monster-Handler Matt}}
+</div>
+*From this, we learn:
+**The Anglow species hails from another planet, making it the first confirmed extra-terrestrial Monster.
+**Anglows have been sneakily studying "surface" Monsters while hiding out in the [[Monster World#Monstriana Trench|Monstriana Trench]].
+**Anglows were already present in [[the Living Ocean]] during the [[My Singing Monsters: Dawn of Fire|Dawn of Fire]] era. 
+***In fact, myths of them, which spread around the [[Continent]], were what inspired [[Wynq/DoF|Wynqs]] to will themselves to resemble Anglows upon turning into [[Prismatic Monsters|Prismatics]] as a result of entering the [[Prism Gate]].
+***Anglow would later make its official appearance in Dawn of Fire on August 13th, 2025.
+*Anglow was the first Monster species to make its series debut on [[Mirror Water Island]], as every other Water Island Monster species before had been released prior to when the [[Mirror Islands]] were introduced.
+*On [[Mythical Island]], the [[Castle]]'s second track is played similarly to Anglow's second track. However, Anglow itself does ''not'' use the same instrument as the Castle.
+*According to Chris Wimberly (Anglow's creator):
+**Anglows always have recurring nightmares about being chased by giant penguins.<ref>https://www.youtube.com/watch?v=GcHe8DU9kcU&lc=UgxCegkT0G86-07_W0t4AaABAg.A1whmM-W-huA1wjXfblhZ0</ref> This suggests Anglows have Sphenisciphobia, which is the irrational fear of penguins.  It also suggests penguins, or a version of penguins, are native to either the [[Monster World]] or the Anglows’ home planet.
+**Anglow's transparent dome is a gooey, fluid membrane, similar to actual barreleyes.<ref>https://www.youtube.com/watch?v=xnVa9f7iZ04&lc=UgwYetO9LdWaGjGQlbF4AaABAg</ref>
+*According to QuinnQwerty (Hyehehe's creator), Anglow's first track on Mythical Island was composed before Anglow was created.<ref>https://x.com/QuinnQwerty/status/1701065076222915015</ref>
+*According to its DoF bio, a young Anglow is called an Angling.
+*There's currently a bug on [[Mirror Water Island]] where Anglow plays its 1st and 2nd tracks at the beginning, but its animations don’t play.
+
+==References==
+<references responsive="0" />4. https://m.youtube.com/post/UgkxesMVe8MCh9HlVtP97JT2Slj5CSy7SLM3<nowiki/>
+
+{{Navbox Monsters|Mythical|Single}}
+[[Category:3 Beds]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Clubbox]]
+[[Category:Collaborations]]
+[[Category:Common Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Mythical Element]]
+[[Category:Mythical Island]]
+[[Category:Mythical Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Water Island]]
+[[ru:Светильщик]]

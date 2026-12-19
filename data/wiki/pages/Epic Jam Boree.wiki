@@ -1,0 +1,140 @@
+{{Infobox Monster 
+|title                = {{PAGENAME}}
+|tab1                  = Bannerless
+|image                 = Epic Jam Boree.png
+|tab2                  = Bannered
+|image2=<gallery>
+Epic Jam Boree (Year 14).png|Year 14 (Current)
+Epic Jam Boree (Year 13).png|Year 13
+Epic Jam Boree (Year 12).png|Year 12
+Epic Jam Boree (Year 11).png|Year 11
+</gallery>
+|element1             = Anniversary Month
+|class                = Epic
+|subclass             = Seasonal
+|egg                  = {{Egg|{{PAGENAME}}}}
+|msm portrait         = {{PAGENAME}}
+|release date         = 2023-09-06
+|release version      = 4.0.0
+|available            = Level 9
+|island(s)            = {{IslandsList|Gold Island|Seasonal Shanty}}
+|beds required        = 3
+|size                 = 3 x 3
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|1st Anniversary Monument|2nd Anniversary Monument|3rd Anniversary Monument|4th Anniversary Monument|5th Anniversary Monument|6th Anniversary Monument|7th Anniversary Monument|8th Anniversary Monument|9th Anniversary Monument|10th Anniversary Monument|11th Anniversary Monument|12th Anniversary Monument|13th Anniversary Monument|14th Anniversary Monument}}
+|buying price gem     = 1,225
+|costumes             = {{CostumesList|Almighty Ambrosia}}
+|selling price coin   = 750,000
+|placement xp         = 220,000
+|monster names        = {{List|infobox=True|Abraxas|Andmy|Cammareri|Caskel|Castroy|Cosmatos|Craapht|Dunnough|Malus|Shamo}}
+|first discovered     = Arimo Z
+|regular version      = {{Imagelink|Jam Boree}}
+|rare version         = {{Imagelink|Rare Jam Boree}}
+}}
+{{Quote|You know who loves cheese? The Epic Jam Boree. So much so that this [[Seasonal Monsters|Seasonal Monster]] parades around with its very own mac and cheese integument, drizzled over its goblin-green body. In lieu of a candle, it proudly waves around a traditional tarp daubed with the number of the current celebration year in [[Monstrous]] numerals. Like [[Rare Jam Boree|its Rare cousin]], the Epic Jam Boree is a wanderer by nature, but always sets aside time at the beginning and end of [[Anniversary Month]] to return to the [[Seasonal Shanty|Shanty]]. It contends that the only thing better than cheddar is visiting with its Seasonal family and hearing stories of their adventure across the [[Monster World]] from the last year. Alright, we admit - that's a little cheesy.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] Seasonal Monster that celebrates the [[Anniversary Month]] season and is found on [[Seasonal Shanty]].  It was added alongside [[Buzzinga]], [[Knurv]], and [[Gold Island]] [[Epic Wubbox]] on September 6th, 2023, during [[version 4.0.0]]. As an Epic Seasonal Monster, it is only available at certain times. It is best obtained by breeding  [[Gobbleygourd]] and [[Boo'qwurm]] on Seasonal Shanty. By default, its breeding time is 1 day, 16 hours, and 23 minutes long. {{PAGENAME}} has a high Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty. {{PAGENAME}} can be placed on [[Gold Island]] once it has been fed to level 15 on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Gobbleygourd|Boo'qwurm}}
+
+===Availability===
+{{Availability|Epic Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|1st Anniversary Monument|9||2nd Anniversary Monument|9||3rd Anniversary Monument|9||4th Anniversary Monument|9|{{LikesIslands|mystery=true}}|5th Anniversary Monument|9|{{LikesIslands|mystery=true}}|6th Anniversary Monument|9|{{LikesIslands|mystery=true}}|7th Anniversary Monument|9|{{LikesIslands|mystery=true}}|8th Anniversary Monument|9|{{LikesIslands|mystery=true}}|9th Anniversary Monument|9|{{LikesIslands|mystery=true}}|10th Anniversary Monument|9|{{LikesIslands|mystery=true}}|11th Anniversary Monument|9|{{LikesIslands|mystery=true}}|12th Anniversary Monument|9|{{LikesIslands|mystery=true}}|13th Anniversary Monument|9|{{LikesIslands|mystery=true}}|14th Anniversary Monument|9|{{LikesIslands|mystery=true}}}}
+
+''Note: Up to four of Epic Jam Boree's likes can be placed for maximum happiness. Also, all of {{PAGENAME}}'s likes are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic Jam Boree|Almighty Ambrosia}}
+|Purchase the Gold Pack or All Packs<br>50 {{Diamonds}} afterwards
+|91,750 {{Coins}}
+|September 3rd, 2025<br>{{Version|4.9.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|23|28|34|40|46|7,641
+|36|45|54|63|72|12,007
+|56|70|84|98|112|18,556
+|74|92|111|129|148|24,559
+|92|115|138|161|184|30,562
+|110|137|165|192|220|36,565
+|128|160|192|224|256|42,568
+|148|185|222|259|296|49,117
+|166|207|249|290|332|55,120
+|184|230|276|322|368|61,123
+|202|252|303|353|404|67,126
+|220|275|330|385|440|73,129
+|240|300|360|420|480|79,678
+|258|322|387|451|516|85,681
+|276|345|414|483|552|91,764
+|290|362|435|507|580|96,352
+|301|376|451|562|602|100,168
+|310|387|465|542|620|103,033
+|316|395|474|553|632|105,135
+|319|398|478|558|638|106,291
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicJamBoreeIdle (12th Anniversary).gif|[[Idle Animations|Idle animation]] (12th Anniversary)
+EpicJamBoreeIdle (11th Anniversary).gif|Idle animation (11th Anniversary)
+MutedEpicJamBoree.gif|[[Mute]]d Epic Jam Boree
+Epic Jam Boree Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Jam Boree Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Epic Jam Boree (9.9.23).jpg|Epic Jam Boree presenting the Monsterple Choice pop quiz
+Epic Jam Boree (Year 14) (Fan Kit).png|Year 14 Fan Kit version with all candles unlit.
+Epic Jam Boree (Almighty Ambrosia) (Year 13).png|Epic Jam Boree's "Almighty Ambrosia" costume on the 13th anniversary
+Epic Jam Boree (Almighty Ambrosia) (Year 14).png|Epic Jam Boree's "Almighty Ambrosia" costume on the 14th anniversary
+</gallery>
+
+==Notes==
+*{{PAGENAME}} can like any Anniversary Monument aside from the [[1st Anniversary Monument|1st]], [[2nd Anniversary Monument|2nd]], [[3rd Anniversary Monument|3rd]] and [[13th Anniversary Monument]]s.
+**This makes Epic Jamboree the Monster with the most likes.
+*{{PAGENAME}} being covered in mac and cheese and its bio saying that {{PAGENAME}} is "goblin-green" might be a reference to the Cheddar Goblin from the film ''[[wikipedia:Mandy_(2018_film)|Mandy]]''.
+*Like its [[Jam Boree|Common]] and [[Rare Jam Boree|Rare variants]]' big candles, {{PAGENAME}}'s banner corresponds with the latest [[Anniversary Month]] celebration, but written in [[Monstrous]].
+*{{PAGENAME}}'s banner is a reference to the banners that were first shown in the first few [[Anniversary Month]] [[Login Screen|loading screens]].
+*{{PAGENAME}}'s breeding combination consists of both the first [[Seasonal Monsters|Aux. Seasonal]] ([[Gobbleygourd]]) and the last Aux. Seasonal ([[Boo'qwurm]]), possibly as a way to commemorate all of the new [[Seasonal Events]] that occurred for the first time throughout [[Anniversary Year]].
+*{{PAGENAME}} is the only Epic [[Seasonal Monsters|Seasonal]] whose [[likes]] can all be purchased with [[Coins]].
+*{{PAGENAME}}, alongside [[Buzzinga]] and [[Knurv]], are the first Monsters to be released in Version 4.0 of My Singing Monsters.
+*{{PAGENAME}} is the first Epic Seasonal to get a costume.
+
+{{Navbox Monsters|Seasonal|Aux|Epic}}
+[[Category:3 Beds]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Gold Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Джем Всборе#Эпический]]

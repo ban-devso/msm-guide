@@ -1,0 +1,140 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Air
+|element2           = Plant
+|element3           = Cold
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2018-10-10
+|release version    = 2.2.2
+|island(s)          = {{IslandsList|Cold Island|Earth Island|Gold Island|Mirror Cold Island|Mirror Earth Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|La|Bingo Bango Bongos|Thumpies Totem, Too|Fire Bush}}
+|buying price gem   = 500
+|placement xp       = 11,000
+|selling price coin = 375,000
+|costumes           = {{CostumesList|BoOoo and YucKLeS|MacE and KarrTooF}}
+|monster names      = {{List|infobox=True|Awn & Awff|Bawnee & Klyde|Burrt & Urrnee|Chipp & Dipp|Daffnee & Vellmuh|Hawnn & Choowee|RhooTz and IziT|Sahlt & Peppah|Shwete & Shawlty|Zyg & Zahg}}
+|first discovered   = ehsweep
+|regular version    = {{Imagelink|Thumpies}}
+|rare version       = {{Imagelink|Rare Thumpies}}
+|original version   = [[File:Thumpies Remake App Icon.png|link=Thumpies (game)|80px]]<br>[[Thumpies (game)]]
+}}
+{{Quote|You know [[FurFacE and NoObiE]], [[RawT and ReeCEsS]]... but do you recall the bounciest Thumpies of all? RhooTz and iziT the Epic Thumpies are more feisty furballs from the [[Thumpies (species)|Thumpies]] clan that have drifted from their [[Thumpieverse|home dimension]] into the [[Monster World]]. The horned and horticultural pair share a misshapen eye for design and aesthetics, decorating their percussive stump with an ornate tarp that the nearby wildlife find uniquely inviting.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Epic Monsters|Epic]] [[Natural Monsters|Natural Monster]] that is found on [[Cold Island]], [[Earth Island]], and [[Gold Island]]. It was added on October 10th, 2018, during [[version 2.2.2]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 1 day and 9 hours long. Although an Epic Monster, {{PAGENAME}} still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Cold Island|Congle|Oaktopus|Top}}
+{{BreedingCombo/Entry|island=Earth Island|Reedling|Pango|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|La|10||Bingo Bango Bongos|7||Thumpies Totem, Too|10||Fire Bush|5|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|BoOoo and YucKLeS|Spooktacle}}||35 {{Diamonds}}||65,625 {{Coins}}||March 6th, 2024<br>{{Version|4.1.4}}
+|-
+|{{Imagelink|{{PAGENAME}}|MacE and KarrTooF|SummerSong}}||35 {{Diamonds}}||65,625 {{Coins}}||March 6th, 2024<br>{{Version|4.1.4}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 11| 13| 16| 19| 22| 5,712
+| 17| 21| 25| 29| 34| 9,140
+| 26| 32| 39| 45| 52|13,708
+| 33| 41| 49| 57| 66|18,278
+| 42| 52| 63| 73| 84|22,848
+| 51| 63| 76| 89|102|27,418
+| 59| 73| 88|103|118|31,988
+| 68| 85|102|119|136|36,556
+| 75| 93|112|131|150|41,126
+| 84|105|126|147|168|45,696
+| 93|116|139|162|186|50,266
+|101|126|151|176|202|54,836
+|110|137|165|192|220|59,404
+|117|146|175|204|234|63,974
+|126|157|189|220|252|68,544
+|132|165|198|231|264|71,970
+|137|171|205|239|274|74,850
+|141|176|211|246|282|77,094
+|144|180|216|252|288|78,636
+|146|182|219|255|292|79,422
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Dwumrohl|1|Epic Dermit|1|Epic Monculus|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicThumpiesIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicThumpies.gif|[[Mute]]d Epic Thumpies
+Epic Thumpies Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Thumpies Release Promo.png|Release Promo
+Sticker 122 (Summery Stickers).png|Sticker 122 (Summery Stickers)
+Sticker 109 (Winter Stickerland).png|Sticker 109 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Epic Thumpies Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the first Epic:
+**to not be revealed by a YouTuber prior to its release (excluding [[Epic Noggin]] and [[Epic Furcorn]], the first Epic Monsters to release).
+**to not be released in a duo, but rather in a solo (perhaps because the Monster itself is a duo).
+*{{PAGENAME}}' bio most likely references ''Rudolph the Red Nosed Reindeer.''
+*RhooTz and iziT appear on the [[Thumpies Totem]] and [[Thumpies Totem, Too]] Decorations respectively.
+*The Decorative cloth on the drum is identical to the symbol seen on the [[Wubbox Stockpile]] and [[Shellbeat]]'s central drum.
+**The cloth also appears in both versions of '[[My Singing Monsters Thumpies|Thumpies]]', a game created by Big Blue Bubble.
+
+{{Navbox Monsters|Natural|Triple|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Cold Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Air Element]]
+[[Category:Cold Element]]
+[[Category:Plant Element]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Thumpies (disambiguation)]]
+[[ru:Тумпы#Эпические]]

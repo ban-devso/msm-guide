@@ -1,0 +1,145 @@
+{{Infobox_Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Cold
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2018-09-26
+|release version    = 2.2.2
+|island(s)          = {{IslandsList|Plant Island|Cold Island|Air Island|Earth Island|Shugabush Island|Gold Island|Fire Oasis|Light Island|Faerie Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Earth Island|Mirror Light Island|Mirror Faerie Island}}{{IslandsList|upcoming=true|bbli$zard Island}}
+|beds required      = 1
+|size               = 2 x 2
+|available          = Level 4
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Wubbox|Sneyser|Gob|HippityHop|Shugabush|Smunkit|Cold Globe|Star Rocks}}
+|buying price gem   = 250
+|buying price gem 2 = '''Shugabush:'''<br>500
+|selling price coin = 187,500
+|costumes           = {{CostumesList|E-I-E-I-BUM}}
+|placement xp       = 150
+|monster names      = {{List|infobox=True|Antelobe|Bill|Capra|Caprinea|Grapple|Hircus|Perytwinkle|Quadra|Slush|Snowmane}}
+|first discovered   = potawatomi
+|regular version    = {{Imagelink|Mammott}}
+|rare version       = {{Imagelink|Rare Mammott}}
+}}
+{{Quote|[[Mammott]]s may not shovel snow, but Epic Mammotts sure do! This many-limbed Monster has evolved to become the ultimate snow shoveling machine. Four furry arms for maximum snow removal, pointed claws and horns to crack stubborn ice, and floppy ears to protect its delicate eyes from rogue snowballs make Epic Mammott the ideal neighbor.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Epic Monsters|Epic Monster]]. It was added alongside [[Epic Potbelly]] on September 26th, 2018, during the {{Version|2.2.2}} 6th Anniversary update. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 5 hours long. Although an Epic Monster, {{PAGENAME}} does not have a high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Plant Island|Entbrat|Furcorn|Top}}
+{{BreedingCombo/Entry|island=Cold Island|Deedge|Maw}}
+{{BreedingCombo/Entry|island=Air Island|Riff|Pango}}
+{{BreedingCombo/Entry|island=Earth Island|Quarrister|Drumpler}}
+{{BreedingCombo/Entry|island=Shugabush Island|Shugabush|Oaktopus|note=May result in a [[Shugajo]]. Can also result in a [[Viveine]] or [[Rare Viveine]] if any are available.}}
+{{BreedingCombo/Entry|island=Fire Oasis|Sneyser|Quibble}}
+{{BreedingCombo/Entry|island=Light Island|Blow't|Flowah}}
+{{BreedingCombo/Entry|island=Faerie Island|Pladdie|Stogg|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Wubbox|20|{{LikesIslands|Plant Island|Cold Island|Air Island|Earth Island}}|Sneyser|9|{{LikesIslands|Fire Oasis}}|Gob|9|{{LikesIslands|Light Island}}|HippityHop|9|{{LikesIslands|Faerie Island}}|Shugabush|9|{{LikesIslands|Shugabush Island}}|Smunkit|11||Cold Globe|16||Star Rocks|12|{{LikesIslands|mystery=true}}}}
+
+''Note: {{PAGENAME}} only likes [[Shugabush]] on Shugabush Island, and not on Plant Island. Also, a [[Wubbox]] must be powered up before it counts towards {{PAGENAME}}'s happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|E-I-E-I-BUM|SummerSong}}||30 {{Diamonds}}||56,250 {{Coins}}||July 15th, 2026<br>{{version|5.5.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 5| 6| 7|  8| 10|  600
+| 8|10|12| 14| 16|  960
+|11|13|16| 19| 22|1,440
+|15|18|22| 26| 30|1,920
+|18|22|27| 31| 36|2,400
+|21|26|31| 36| 42|2,880
+|26|32|39| 45| 52|3,360
+|29|36|43| 50| 58|3,840
+|33|41|49| 57| 66|4,320
+|36|45|54| 63| 72|4,880
+|39|48|58| 68| 78|5,280
+|44|55|66| 77| 88|5,760
+|47|58|70| 82| 94|6,240
+|51|63|76| 89|102|6,720
+|54|67|81| 94|108|7,200
+|56|70|84| 98|112|7,560
+|59|73|88|103|118|7,860
+|60|75|90|105|120|8,080
+|62|77|93|108|124|8,260
+|62|77|93|108|124|8,340
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Dwumrohl|1|Epic Bona-Petite|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicMammottIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicMammott.gif|[[Mute]]d Epic Mammott
+Epic Mammott Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Mammott and Epic Potbelly Release Promo.png|Release Promo
+Epic Mammott (Legacy Spooktacle).png|Epic Mammott's legacy Spooktacle Costume
+Epic Mammott (Legacy Festival of Yay).png|Epic Mammott's legacy Festival of Yay Costume
+</gallery>
+===Other===
+<gallery>
+Epic Mammott Reveal
+Mammott Family Picture.jpg|Epic Mammott in a picture with its Common, young, and Rare variants
+Faerie Island at night.jpg|Epic Mammott, [[Rare Noggin]] and [[Epic Drumpler]] on Faerie Island at night
+</gallery>
+
+==Notes==
+*Epic Mammott was originally revealed by the YouTuber Logan Peters as Big Blue Bubble asked him to reveal it on YouTube. It was put across My Singing Monsters' social media pages, including Facebook and Twitter, at 12:00 Eastern Time (ET) on Monday (September 24th).
+**Epic Mammott was also the last Epic Monster to be revealed by a YouTuber.
+*Epic Mammott and Epic Potbelly were the first two Epics released at the same time to both be Single-Elements.
+*Epic Mammott is the only Natural Monster with a breeding combination that does not have its own Element. The breeding combination for Epic Mammott on [[Shugabush Island]] is [[Shugabush]] and [[Oaktopus]], neither of which have the [[Cold Element]].
+
+{{Navbox Monsters|Natural|Single|Epic}}
+[[Category:Cold Element]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Epic Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Fire Oasis]]
+[[Category:Light Island]]
+[[Category:Faerie Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Shugabush Island]]
+[[Category:1 Bed]]
+[[ru:Мамунт#Эпический]]

@@ -1,0 +1,115 @@
+{{Infobox Monster
+|title              = Epic TooToo
+|image              = Epic TooToo.png
+|element1           = Plant
+|element2           = Fire
+|element3           = Light
+|class              = Epic
+|subclass           = Magical
+|egg                = {{Egg|Epic TooToo}}
+|msm portrait       = Epic TooToo
+|release date       = 2026-02-25
+|release version    = 5.3.0
+|island(s)          = {{IslandsList|Light Island|Magical Nexus|Mirror Light Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Epic Tiawa|Swurlee Tree|Harpsitree|Orb of Aklino}}
+|buying price gem   = 1,000
+|transpose price gem= 40
+|selling price coin = 750,000
+|selling price shard= '''Nexus:'''<br>9,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|AyryAyr|Cabriella|Cherrebelle|FerrFerr|Mazzurika|Odette|Odile|Relevayla|Rouette|SooSoo}}
+|first discovered   = austinbellah54
+|regular version    = {{Imagelink|TooToo}}
+|rare version       = {{Imagelink|Rare TooToo}}
+}}
+{{Quote|What good is sitting alone in your room? Come hear the music play! Classically-trained at the Bah-llay school of dance in its youth, the Epic TooToo opts for a saucier performance style in adulthood. In fact, this [[Epic Monsters|Epic]] [[Magical Monsters|Magical]] is responsible for starting its very own dance academy, which holds Cah-bah-ray classes that challenge norms and innovate new techniques. It should come as no surprise that this Monster gets along famously with [[Epic Tiawa|another Epic denizen]] of its habitat, and one can always be spotted in the audience supporting the artistic endeavors of the other. They even match from a color scheme standpoint! If the Epic TooToo wasn't already the adoptive member of another [[Monster Families|Monster family]], it could be suggested that these two form a new one! But you don't know the life of a showMon, and you're never ever gonna.|Monster Bio}}
+
+==Description==
+'''Epic TooToo''' is a Triple-Element [[Epic Monsters|Epic]] [[Magical Monsters|Magical Monster]]. It was added on February 25th, 2026, during [[version 5.3.0]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Spytrap]] and [[Flowah]]. By default, its breeding time is 2 days, 5 hours, and 5 minutes long. As an Epic Monster, Epic TooToo has a rather good Coin production. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On [[Magical Nexus]], Epic TooToo is obtained by transposing by spending 40 Diamonds ({{Diamonds}}) once fed to level 18. Its transposing time is 2 days, 23 hours, and 5 minutes long. Unlike Light Island, Epic TooToo does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic TooToo''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an Epic TooToo.
+{{BreedingCombo|Spytrap|Flowah}}
+
+===Availability===
+{{Availability|Epic Magical}}
+
+==Likes==
+{{MonsterLikes|Epic TooToo|Epic Tiawa|9||Swurlee Tree|17||Harpsitree|14||Orb of Aklino|20|{{LikesIslands|mystery=true}}}}
+
+''Note: [[Epic Tiawa]] is only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|12|15|18|21|24|8,640
+|19|23|28|33|38|13,577
+|29|36|43|50|58|20,983
+|39|48|58|68|78|27,771
+|48|60|72|84|96|34,560
+|57|71|85|99|114|41,349
+|67|83|100|117|134|48,137
+|77|96|115|134|154|55,543
+|87|108|130|152|174|62,331
+|96|120|144|168|192|69,120
+|105|131|157|183|210|75,909
+|115|143|172|201|230|82,697
+|125|156|187|218|250|90,103
+|135|168|202|236|270|96,891
+|144|180|216|252|288|103,771
+|151|188|226|264|302|108,959
+|157|196|235|274|314|113,274
+|162|202|243|283|324|116,514
+|165|206|247|288|330|118,891
+|167|208|250|292|334|120,198
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+<gallery>
+EpicTooTooIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicTooToo.gif|[[Mute]]d Epic TooToo
+Epic TooToo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic TooToo Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Epic TooToo was the first [[Light Element]] Epic Magical Monster to be added to the game.
+**Epic TooToo was also the last Epic [[Monster Families#The Pomily|Pomily]] member to be released.
+*Epic TooToo's bio makes two references to the 1966 musical, ''"[[wikipedia:Cabaret (musical)|Cabaret]]."'' 
+**The first reference is the first line, "What good is sitting alone in your room? Come hear the music play!" This is a reference to the song from Cabaret also named ''"[[wikipedia:Cabaret (Cabaret song)|Cabaret]]."'' 
+**The second reference is the mention of it holding Cah-bah-ray classes.
+*The last line in Epic TooToo's bio is a reference to the song "[[wikipedia:The Life of a Showgirl|The Life of a Showgirl]]" by [[wikipedia:Taylor Swift|Taylor Swift]].
+*Epic TooToo was teased in February Lookahead where Monster-Handler Jenn describes that this new upcoming monster is a Pomily member. She also give away this hint and said 'We don't talk about it "too too" much.'
+*Epic TooToo was the first Monster to be added as a reward in the [[Clubbox]] at the same time it released on other Islands. This was later followed by [[T-Pirainha]] and [[The Inflatterer]].
+
+{{Navbox Monsters|Magical|Triple|Epic}}
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Epic Monsters]]
+[[Category:Fire Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Light Element]]
+[[Category:Light Island]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Monsters with Families]]
+[[Category:Plant Element]]
+[[Category:Triple Element Monsters]]
+[[ru:Пачка#Эпическая]]

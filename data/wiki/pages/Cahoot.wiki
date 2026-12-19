@@ -1,0 +1,129 @@
+{{Infobox_Monster
+|title               = Cahoot
+|image               = Cahoot.png
+|element1            = Psychic
+|element2            = Light
+|class               = Magical
+|egg                 = {{Egg|Cahoot}}
+|msm portrait        = Cahoot
+|release date        = 2021-05-12
+|release version     = 3.1.0
+|island(s)           = {{IslandsList|Magical Sanctum}}
+|available           = Level 9
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Mushaboom|Thumpies Totem|Digger|Spurrit Statue}}
+|liked by            = {{LikesList|Mushaboom|Rare Cahoot}}
+|buying price gem    = 200
+|selling price shard = 100
+|placement xp        = 50,000
+|monster names       = {{List|infobox=True|Aegolius|Ga'Hoole|Kimeedeez|Nimh|Ninocks|Soaren|Stinson|Stridgee|Tyton|Wedhig}}
+|first discovered    = Lookie
+|rare version        = {{Imagelink|Rare Cahoot}}
+}}
+{{Quote|No matter what dimension you inhabit, there's no better wingMon to call on than the dauntless Cahoot. Got a new music part you want to try out, but you're nervous to debut it publicly? Cahoot will lend an ear. Want to take up a new hobby, but you're concerned you're not cut out for it? Cahoot will be your cheering section. Its many gill-mouths harness its cosmic wingscape to produce a single unified voice that instils the listener with self-confidence and positivity. Trust us, you're gonna want to be in cahoots with Cahoot.|Monster Bio}}
+
+==Description==
+'''Cahoot''' is a Double-Element [[Magical Monsters|Magical Monster]] exclusive to [[Magical Sanctum]]. It was added alongside [[Epic Whaddle]] on May 12th, 2021, during [[version 3.1.0]]. It is best obtained by breeding [[Fluoress]] and [[Theremind]]. By default, its breeding time is 20 hours long. As a Double-Elemental, Cahoot does not have a high Shard production. The [[Goals|Goal]] for placing your first Cahoot rewards the player with 3 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample: [[File:Cahoot Memory Sample.mp3]]
+
+Voice Actor: [[Sam Clark]]
+
+Cahoot sings a soothing falsetto, with a similar sound to a muted clarinet. It sings ''"Hoooo.. whoooooaaaooh.. woaaaowoooaaoohoooo.. whooaaooh, whoooaaah, whoao."''
+
+==Breeding==
+'''Cahoot''' can be bred with the Elements [[Psychic]] ({{Psychic|size=25px}}) and [[Light]] ({{Light|size=25px}}). The following combination is:
+{{BreedingCombo|Theremind|Fluoress}}
+
+Attempting to breed a Double-Element Magical Monster cannot guarantee the desired Monster. Occasionally, its parents may be the result instead.
+
+Cahoot can also be bred in a breeding failures. Some combinations that result in a Cahoot in a breeding failure include:
+{{BreedingCombo|Cahoot|Enchantling|Top}}
+{{BreedingCombo/Entry|Cahoot|Rare Cahoot|End}}
+(Best choice, 100% chance of a Cahoot if [[Rare Cahoot]] or [[Epic Fluoress]] are unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Clackula|G'day}}
+{{UsedInBreeding/Entry|Clackula|Rare G'day}}
+{{UsedInBreeding/Entry|Floot Fly|Frondley}}
+{{UsedInBreeding/Entry|Floot Fly|Rare Frondley}}
+{{UsedInBreeding/Entry|Osstax|Enchantling}}
+{{UsedInBreeding/Entry|Osstax|Rare Enchantling}}
+{{UsedInBreeding/Entry|Larvaluss|Epic Knucklehead}}
+{{UsedInBreeding/Entry|Enchantling|Epic Fluoress}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Cahoot|Mushaboom|9||Thumpies Totem|14||Digger|15||Spurrit Statue|15|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Cahoot|Mushaboom||Rare Cahoot}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|25
+|4|5|6|7|8|39
+|6|7|9|10|12|60
+|8|10|12|14|16|79
+|10|12|15|17|20|98
+|13|16|19|22|26|117
+|15|18|22|26|30|136
+|17|21|25|29|34|157
+|19|23|28|33|38|176
+|21|26|31|36|42|195
+|23|28|34|40|46|214
+|25|31|37|43|50|233
+|27|33|40|47|54|254
+|29|36|43|50|58|273
+|31|38|46|54|62|292
+|33|41|49|57|66|307
+|34|42|51|59|68|319
+|35|43|52|61|70|328
+|36|45|54|63|72|335
+|36|45|54|63|72|339
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+CahootIdle.gif|[[Idle Animations|Idle animation]]
+MutedCahoot.gif|[[Mute]]d Cahoot
+Cahoot Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Cahoot Release Promo.jpg|Release Promo
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Cahoot (4.27.24).jpg|Cahoot presenting the [[Monsterple Choice]] pop quiz
+</gallery>
+
+==Notes==
+*Cahoot's name is based on the word "cahoot" which means a relationship or alliance, as Cahoot is known for helping. The "hoot" part is similar to the sound it makes. It may be a reference to how its large, bulbous eyes and facial structure resemble that of an owl.
+*Cahoot was the first Monster on Magical Sanctum to partially extend the song from the initial release without using the "secret verse" glitch.
+*In Cahoot's bio, it talks about "a new music part." Interestingly, the song of the Island was extended along with its release.
+*Cahoot is the only Monster that has no difference when flipped horizontally, if the pattern on the underside is excluded. Because by default, there's a red tint on the right, and a blue tint on the left.
+*Cahoot is the first Monster on [[Magical Sanctum]] to not be teased in any way.
+*Cahoot's name is the same as one of [[Gheegur]]'s default possible Monster names, being of course Cahoot. This is similar to [[Hyehehe]] having the same possible name as [[T-Rox]].
+*According to Monster-Handler Matt, it is "best to enjoy a Cahoot's wings from a distance," so one doesn't become a "string of atoms," implying that Cahoot's wings are similar to a black hole.
+
+{{Navbox Monsters|Magical|Double}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Common Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Light Element]]
+[[Category:Magical Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Psychic Element]]
+[[Category:Vocalist Monsters]]
+[[ru:Говоруха]]

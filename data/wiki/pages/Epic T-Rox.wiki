@@ -1,0 +1,134 @@
+{{Infobox_Monster 
+|title              = Epic T-Rox
+|image              = <gallery>
+epic T-Rox.png|Idle
+epic T-Rox (Playing).png|Playing
+</gallery>
+|element1           = Earth
+|element2           = Water
+|element3           = Cold
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|Epic T-Rox}}
+|msm portrait       = Epic T-Rox
+|release date       = 2018-12-12
+|release version    = 2.2.5
+|island(s)          = {{IslandsList|Plant Island|Air Island|Gold Island|Mirror Plant Island|Mirror Air Island}}
+|available          = Level 7
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Punkleton|Reebro|Innertuba|Smunkit|Elmenco Stump}}
+|buying price gem   = 500 
+|selling price coin = 375,000
+|costumes           = {{CostumesList|Dino-morph}}
+|placement xp       = 8,000
+|monster names      = {{List|infobox=True|Bishop|Clank|Delta|E-Rox|Gadget|Hal|Roombuh|Sommers|Starrk|Wall-T}}
+|first discovered   = Chorus Kids
+|regular version    = {{Imagelink|T-Rox}}
+|rare version       = {{Imagelink|Rare T-Rox}}
+}}
+{{Quote|Inspired by their [[Reebro|Ethereal neighbors']] impressive mech suits, a collection of clever [[Air Island]] [[T-Rox]]es put their heads together to build upon their own mechanical aspects. After much tinkering and occasional consultations with their brainy mentors, these tech-savvy T-Roxes crafted exoskeletons so advanced, they bonded with their organic components. The resulting cyborg is packed with exciting features: a scratch-resistant dome, built-in nightlights, and even a pair of foot-vacuums for tidying up after lunchtime.|Monster Bio}}
+
+==Description==
+'''Epic T-Rox''' is a Triple-Element [[Epic Monsters|Epic Monster]]. It was added on December 12th, 2018, during [[version 2.2.5]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 19 hours long. Although an Epic Monster, Epic T-Rox still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic T-Rox''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic T-Rox is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic T-Rox.
+{{BreedingCombo|header=True|island=Plant Island|Pummel|Drumpler|Top}}
+{{BreedingCombo/Entry|island=Air Island|Congle|Fwog|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|Epic T-Rox|Punkleton|9|{{LikesIslands|Plant Island}}|Reebro|9|{{LikesIslands|Air Island}}|Innertuba|20||Smunkit|11||Elmenco Stump|13|{{LikesIslands|mystery=true}}}}
+
+''Note: On Plant Island, [[Punkleton]] is only obtainable for a limited time, and it may not be possible to get Epic T-Rox to 100% happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic T-Rox|Dino-morph|Spooktacle}}||35 {{Diamonds}}||65,625 {{Coins}}||October 13th, 2021<br>{{Version|3.3.1}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 12| 15| 18| 21| 24| 4,320
+| 20| 25| 30| 35| 40| 6,912
+| 29| 36| 43| 50| 58|10,368
+| 39| 48| 58| 68| 78|13,824
+| 48| 60| 72| 84| 96|17,280
+| 57| 71| 85| 99|114|20,736
+| 68| 85|102|119|136|24,192
+| 77| 96|115|134|154|27,648
+| 87|108|130|152|174|31,104
+| 96|120|144|168|192|34,560
+|105|131|157|183|210|38,016
+|116|145|174|203|232|41,472
+|125|156|187|218|250|44,928
+|135|168|202|236|270|48,384
+|144|180|216|252|288|51,840
+|150|187|225|262|300|54,432
+|156|195|234|273|312|56,608
+|161|201|241|281|322|58,306
+|165|206|247|288|330|59,472
+|167|208|250|292|334|60,068
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Tympa|2|Epic Zynth|1|Epic Zuuker|1|Epic Blipsqueak|1|Epic Pixolotl|1|Epic Bona-Petite|1|Epic Monculus|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicT-RoxIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicT-Rox.gif|[[Mute]]d Epic T-Rox
+Epic T-Rox Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic T-Rox Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+Epic T-Rox Slight Helmet Opened.png|Epic T-Rox's helmet opened from the 2020 "Salt of the Earth" promotion.
+</gallery>
+
+==Notes==
+*Epic T-Rox's breeding combination on [[Air Island]] was teased in a [https://m.facebook.com/MySingingMonsters/photos/a.282855425149137/1667336063367726/?type=3 Facebook image].
+*Epic T-Rox does not have eyes. This can be seen when it lifts its green helmet up.
+*It is the only Epic Monster to like a [[Seasonal Monsters|Seasonal Monster]].
+
+{{Navbox Monsters|Natural|Triple|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Plant Island]]
+[[Category:Air Island]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Gold Island]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[ru:Ти-рокс#Эпический]]
+[[Category:Monsters with Costumes]]

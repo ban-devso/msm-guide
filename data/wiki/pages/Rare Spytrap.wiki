@@ -1,0 +1,133 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Plant
+|element2           = Cold
+|element3           = Light
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2025-04-16
+|release version    = 4.8.0
+|island(s)          = {{IslandsList|Light Island|Magical Nexus|Mirror Light Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Spytrap|Kab's Wax|Bloofi Tree|Englobulated F.U.M.}}
+|liked by           = {{LikesList|Potbelly|Epic Boskus}}
+|buying price gem   = 500
+|transpose price gem= 20
+|selling price coin = 375,000
+|selling price shard= '''Nexus:'''<br>6,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Anatus|Gojee|Iaca|Ippophae|Jostab|Mulberr|Murbur|Rubrum|Sebir|Zantee}}
+|first discovered   = Sirpunklton III
+|regular version    = {{Imagelink|Spytrap}}
+}}
+{{Quote|The symbiosis between the [[Spytrap]] and its arachnid 'ward' is taken to the next level with the [[Rare Monsters|Rare]] [[Magical Monsters|Magical]]... the Monster houses the larval form of its unsuspecting guest atop its pod! But that's not the only difference - perhaps out of boredom or some kind of unfulfilled void within itself, the ward of a Rare Spytap {{sic}} will also spontaneously start hosting a weekly talk show it refers to as a "pod-cast." Very few fellow Monsters ever tune in to listen, but the Spytrap goodnaturedly obliges this indulgence by continuing to 'co-host' the pod-cast free of any major licensing or distribution fees. Whatever those are.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Epic Brump]], [[Epic Zynth]], [[Epic Poewk]], [[Epic Thwok]], [[Epic Dwumrohl]], and [[Rare Roarick]] on April 16th, 2025 during [[version 4.8.0]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 1 hour, and 30 minutes long. As a Rare Monster, {{PAGENAME}} has a rather good Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 20 Diamonds ({{Diamonds}}) once fed to level 18. Its Transposing time is 1 day, 19 hours, and 30 minutes long. Unlike Light Island, {{PAGENAME}} does not produce Currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Spytrap]]. The following combinations are:
+{{BreedingCombo|Gob|Mammott|Top}}
+{{BreedingCombo/Entry|Furcorn|Fluoress}}
+{{BreedingCombo/Entry|Bulbo|Potbelly|End}}
+Any kind of breeding attempt which includes a Common Spytrap may fail, and give a {{PAGENAME}} as a result instead of the Common Spytrap. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Spytrap|Blow't}}
+''(Good choice, very small chance of [[Blow't]]. Can also result in a [[Whiz-bang]], [[Rare Whiz-bang]] , or [[Shhimmer]] if any are available)''
+{{BreedingCombo|Spytrap|Mammott}}
+''(Good choice, if [[Mammott]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Spytrap|9||Kab's Wax|16||Bloofi Tree|12||Englobulated F.U.M.|24|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|11|13|16|18|22|8,209
+|17|21|25|29|34|12,900
+|27|33|40|47|54|19,936
+|35|43|52|61|70|26,386
+|44|55|66|77|88|32,836
+|53|66|79|92|106|39,286
+|61|76|91|106|122|45,736
+|71|88|106|124|142|52,722
+|79|98|118|138|158|59,222
+|88|110|132|154|176|65,672
+|97|121|145|169|194|72,122
+|105|131|157|183|210|78,572
+|115|143|172|201|230|85,608
+|123|153|184|215|246|92,058
+|132|165|198|231|264|98,594
+|139|173|208|243|278|103,524
+|144|180|216|252|288|107,623
+|148|185|222|259|296|110,701
+|151|188|226|264|302|112,960
+|153|191|229|267|306|114,202
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Glaishur|1|Adult Blasoom|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareSpytrapIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareSpytrap.gif|[[Mute]]d Rare Spytrap
+Rare Spytrap Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Spytrap Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Rare Spytrap Concept Art.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+Rare Spytrap App Store Promo.png|Promotion in the App Store/Google Play Store
+Undefined Discovery Screen.png|A Glitched [[Discovery Screen]] that would occur if you hatched Rare Spytrap during [[Eggs-Travaganza]] 2025, before it was properly added to the game.
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last [[Rare Monster|Rare]] Triple-Element Monster to be added to [[Light Island]].
+*Before it was added to the game, there was a glitch where it was possible to get a {{PAGENAME}} from the [[Scratch Ticket]] during [[Eggs-Travaganza]] 2025, in which the egg would appear as a red square and trying to hatch it crashes the game, causing the [[Nursery]] to become unusable.
+*Visually, it appears to be based on [[Amber Island]]'s tree obstacles. This is likely intentional considering it was released at the beginning of Echoes of Eco.
+
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[Category:Light Element]]
+[[Category:Light Island]]
+[[Category:Cold Element]]
+[[Category:Plant Element]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Magical Nexus]]
+[[Category:3 Beds]]
+[[ru:Шпиоловун#Редкий]]

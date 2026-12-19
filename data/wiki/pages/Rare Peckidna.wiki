@@ -1,0 +1,126 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Earth
+|element2           = Bone
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2025-07-23<br>2025-07-30 (first availability)
+|release version    = 4.8.4
+|island(s)          = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Peckidna|Thumpies Totem|Orb of Aklino|Shrini}}
+|liked by           = {{LikesList|Kayna|Epic Stogg|Epic Incisaur}}
+|buying price gem   = 250
+|transpose price gem= 10
+|selling price coin = 187,500
+|selling price shard= '''Nexus:'''<br>4,000
+|placement xp       = 5,000
+|monster names      = {{List|infobox=True|Ataginnez|Daktael|Eeipi|Foleedawta|Javianca|Kewlew|Mutzia|Pawluan|Temynck|Zoondah}}
+|first discovered   = Mazzott
+|regular version    = {{Imagelink|Peckidna}}
+|epic version       = {{Imagelink|Epic Peckidna}}
+}}
+{{Quote|Most Monsters can be relied upon to reside in their habitat year-round, but this is not true of the Rare Peckidna. This [[Rare Monsters|Rare]] [[Magical Monsters|Magical's]] selective appearance is tied to the periodical life cycle of exceptionally uncommon insectoid [[critters]]. Instead of tiny birds perched on its dorsal spines, it is linked to the Cicadence, a term for the collective population of these bugs that perform a similar role in producing the Monster's music (thus preserving its position in the [[Monster Families#Playbackyderms|Playbackyderm family]]). Within a given brood, there's always a decent amount of diversity - different sizes and colors - but what the members of the Cicadence all have in common is that they'll bury themselves in the earth for extended periods of time. The Rare Peckidna will patiently synchronize its appearances with their emergence, and perform the delightful song that makes this species so instantly recognizable.|Monster Bio}} 
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Arcorina]], [[Rare Frondley]], and [[Rare Wheezel]] on July 23rd, 2025, during [[version 4.8.4]], though it was first made available on July 30th, 2025. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 12 hours and 30 minutes long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 10 Diamonds ({{Diamonds}}) once fed to level 18. Its Transposing time is 1 day, 6 hours, and 30 minutes long. Unlike Bone Island, {{PAGENAME}} does not produce Currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Peckidna]]. The combination is:
+{{BreedingCombo|Noggin|Clackula}}
+
+Any kind of breeding attempt which includes a Common Peckidna may fail, and give a {{PAGENAME}} as a result instead of the Common Peckidna. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Peckidna|Plinkajou}}
+''(Best choice, slight chance of getting a [[Plinkajou]]. Can also result in [[Epic Gnarl]] if available.)''
+{{BreedingCombo|Peckidna|Noggin}} 
+''(Good choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common Peckidna together. The outcome will always be a Peckidna and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Peckidna|9||Thumpies Totem|14||Orb of Aklino|20||Shrini|17|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|601
+|14|17|21|24|28|944
+|22|27|33|38|44|1,460
+|29|36|43|50|58|1,932
+|36|45|54|63|72|2,404
+|43|53|64|75|86|2,876
+|50|62|75|87|100|3,348
+|58|72|87|101|116|3,864
+|65|81|97|113|130|4,336
+|72|90|108|126|144|4,808
+|79|98|118|138|158|5,280
+|86|107|129|150|172|5,752
+|94|117|141|164|188|6,268
+|101|126|151|176|202|6,740
+|108|135|162|189|216|7,218
+|113|141|169|197|226|7,579
+|118|147|177|206|236|7,879
+|121|151|181|211|242|8,105
+|124|155|186|217|248|8,270
+|125|156|187|218|250|8,361
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Syncopite|2|Adult Loodvigg|1|Adult Torrt|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+<gallery>
+RarePeckidnaIdle.gif|[[Idle Animations|Idle animation]]
+MutedRarePeckidna.gif|[[Mute]]d Rare Peckidna
+Rare Peckidna Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Peckidna Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last Rare [[Magical Monsters|Magical Monster]] to be released on [[Bone Island]] and the last Double-Element Rare Impure Magical to release overall.
+**It was also the last Rare Magical with the [[Earth Element]], the last Rare Magical without the [[Psychic Element]], and the last Impure Rare Magical without the [[Water Element]] and the [[Fire Element]].
+*{{PAGENAME}}'s design is based on a [[wikipedia:Pangolin|pangolin]], which is referenced in its [[Monster Names|default names]].
+*The ''Cicadence'' critters on {{PAGENAME}}'s spines are based on [[wikipedia:Cicada|Cicadas]].
+**Specifically, they appear to be based on Annual Cicadas, which emerge every year during the months of July to September.
+***This lines up with {{PAGENAME}}'s release date, that being July 30th.
+**The Cicadence's name is a portmanteau of the words "cicada" and "cadence".
+
+{{Navbox Monsters|Magical|Double|Rare}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Bone Element]]
+[[Category:Bone Island]]
+[[Category:Double Element Monsters]]
+[[Category:Earth Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Monsters with Families]]
+[[Category:Rare Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Тукидна#Редкая]]

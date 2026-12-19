@@ -1,0 +1,505 @@
+{{LinkToCategory}}
+{{Infobox Monster
+|title                = Dipsters
+|image                = <gallery>
+Dipsters.png|Tonal
+Elemental Dipsters.png|Elemental
+Royal Dipsters.png|Royal
+Astral Dipsters.png|Astral
+Dipster Element.png|Element
+</gallery>
+|element1              = Dipster
+|msm portrait          = Dipster
+|island(s)             = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Ethereal Island|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Magical Sanctum|Celestial Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|available             = Level 10
+|beds required         = No
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|buying price keys     = Tonal: 1-7 {{Keys}}<br>Elemental: 16-22 {{Keys}}<br>Royal: 32-44 {{Keys}}
+|discount price keys   = Tonal: 1
+|selling price coin    = Tonal: 7,500 {{Coins}}<br>Elemental: 37,500 {{Coins}}<br>Royal: 187,500
+|selling price key     = Astral: 21
+|selling price shard   = Tonal: 225 {{Shards}}<br>Elemental: 300 {{Shards}}<br>Royal: 1,125
+|monster names         = {{List|infobox=True|Ascendip|Boundling|Crescendip|Dave|Dawts|Derms|Diggles|Dipity|DooDa|Doops|Doowopple|Grumbler|Lil' Dipper|Mellifluon|Nibbler|Noodlez|Pitch|Planterz|Ploots|Ranger|Scalestar|Scopestir|Sdipcatto|Sprytes|Treblin|Underling|Vegurms|Worbz}}
+|composer version      = {{Imagelink|Dipsters|Composer}}
+}}
+{{Quote|Timid in the light, Dipsters make their homes underground. The muffled Monster music from above gives Dipsters the courage to rise up and join in the harmonious melody!...although it may only be one note at a time.<br>Dipsters are resourceful creatures, and collect natural materials to disguise the entrances to their tunnels. No one knows how far down a Dipster hole goes.|Tonal Dipster Bio}}
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show All Bios" data-collapsetext="Hide Other Bios">
+<br>
+{{Quote|Following the perplexing-but-pleasing reveal that Dipsters were [[Life-Formula|Life-Formulated]] at the hands of a group of ambitious Titans, you might've expected the story to end there. But as is so often the case with the Monster World, there was more to discover. [[Plant Island#Titan Skin|Harvherd]], the keenest of the group to see their venture succeed, continued to study the scroll and later brought about a new race of Dipsters that exhibited undeniable connections to the [[Natural Islands|Natural]] and [[Fire Islands]]. These so-called Elemental Dipsters were still able to thrive in a multitude of environments, but there's no denying that each subspecies looked unmistakeably at home on a particular Island!|Elemental Dipster Bio}}<br>
+{{Quote|They would be absolutely mortified if anyone were to find out (especially after all their naysaying at the Titanic convention), but [[Earth Island#Titan Skin|Hahoo]] the Stone Scribe had also undertaken a secret Dipster project following the original Tonal Monsters' formulation. Inspired by a set of famous figures from Monster World history, each member of this Royal rabble resonates with the epic sagas of the caliginous past. Hahoo even taught these Dipsters to arrange themselves in special little scacchic configurations - isn't it gratifying for everything to be so lawful and orderly? Hahoo thinks so.|Royal Dipster Bio}}<br>
+{{Quote|When the condensed stardust from the [[Big Clangor]] was fashioned into [[Keys]], none could have predicted that they would one day be used to open [[Dipsters|Dipster]] doors among the [[Celestials]] themselves! It's unclear at this time how the Astral Dipsters come into being - are they parented to their own esoteric asterisms in the night sky? Also a mystery is how sound emanates from their seemingly quasarian mouths... and do they even have eyes? The Celestials seem unfazed by their new neighbors, and have welcomed them to join in the [[Celestial Island]] song!|Astral Dipster Bio}}
+</div>
+<br>
+==Description==
+The '''Dipsters''' are a set of seven Monsters that each only play typically one note of the musical scale, hence the names [[Do]], [[Re]], [[Mi]], [[Fa]], [[Sol]], [[La]], and [[Ti]]. All of these seven Monsters were released in [[Version 1.4.2]]. They pop up from the ground each time they sing a note and every note is a "dip," singing a certain pitch depending on what their name is. They also have different natural items on their heads.
+
+These Monsters are all unlocked at Level 10.
+
+==Song==
+Trailer: [[File:Dipsters.ogg]]
+
+In-game: [[File:Dipsters Trailer Recreation.mp3]]
+
+Voice actor: [[Dave Kerr]]
+
+All the Dipsters sing "dip," but with differing pitches depending on which Dipster they are. Do typically sings at the root (first note) of the scale, with Re typically singing the second note of the scale, Mi the third note, and so on for Fa, Sol, La, and Ti. The Dipsters behave like handbells, where one sings each note, each Dipster being a different bell. Although the Dipsters all sing different pitches, each one has the same voice, since they all use samples of Dave Kerr's voice.
+
+===Notes on Different Songs===
+{{Infobar Update|Add Dipster Digs notes and Sol-stice notes}}
+
+The Dipsters do not sing the same notes on every island. Instead, they follow their respective island's key and sing their respective pitch associated with their note type.
+
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+! colspan="15" |
+|-
+!rowspan="2" style="text-align:center"|Dipster
+!colspan="14" style="text-align:center"|Islands
+|-
+!style="text-align:center"|[[Plant Island|Plant]]
+!style="text-align:center"|[[Cold Island|Cold]]
+!style="text-align:center"|[[Air Island|Air]]
+!style="text-align:center"|[[Water Island|Water]]
+!style="text-align:center"|[[Earth Island|Earth]]
+!style="text-align:center"|[[Ethereal Island|Ethereal]]
+!style="text-align:center"|[[Fire Haven|Haven]]
+!style="text-align:center"|[[Fire Oasis|Oasis]]
+!style="text-align:center"|[[Light Island|Light]]
+!style="text-align:center"|[[Psychic Island|Psychic]]
+!style="text-align:center"|[[Faerie Island|Faerie]]
+!style="text-align:center"|[[Bone Island|Bone]]
+!style="text-align:center"|[[Magical Sanctum|Sanctum]]
+!style="text-align:center"|[[Dipster Digs]]
+|-
+|{{Imagelink|Do}}||C4 and C5||B3||G3 and G4||B3, B4 and D#4||C4||B3, and B4||B♭3||E♭4||D3||C4||C3, and C4||G4||E3, and E4||
+|-
+|{{Imagelink|Re}}||D4||D#4 and D#5||A3 and A4||C#3, and C#4||D3, and D4||C#4, and C#5||C4||F3 and F4||E♭3 and E♭4||D4||D3, and D4||A3, and A4||F#3, and F#4||
+|-
+|{{Imagelink|Mi}}||E♭4||E#4/F4||B3 and B||D#3, and D#4||E♭4, E♭3, and E3||D#4, and D#5||D4||G3, and G4||F3, and F4||E4||E3, and E4||B♭4||G3, and G4||
+|-
+|{{Imagelink|Fa}}||F4||F#4||C4 and C5||E3||F||E4||E♭||A♭3, and A♭4||G3, and G4||F#4||F3, and F4||C4, and C5||A3, and A4||
+|-
+|{{Imagelink|Sol}}||G4||G#4||D4||F#3, and F#4||G3, and G4||F#4||F3, and F4||B♭3, and B♭4||A3, and A4||G4||G3, and G4||D4||B3, and B4||
+|-
+|{{Imagelink|La}}||A♭4||A#4||E4||G#3, and G#4||A♭3, and A♭4||G#4||G3, and G4||C4||B♭3||A4||A3, and A4||E4||C3, and C4||
+|-
+|{{Imagelink|Ti}}||B♭4, B3, and B4||B4||F#4 ||A#4 and F#4||B3, B4||A4||A3||D3, and D4||C4||B4||B3, and B4||F4||D3, D4, and D5||
+|-
+!style="text-align:center"|Astral
+!style="text-align:center"|[[Celestial Island|Celestial]]
+! colspan="13" |
+|-
+|{{Imagelink|Superno-Fa}}||B♭3 and B♭4|| colspan="13" |
+|-
+|{{Imagelink|Sol-stice}}
+|
+| colspan="13" |
+|}
+
+==Variants==
+Dipsters have four different variants. Tonal Dipsters are the first seven Dipsters released, while Royal, Elemental, and Astral were all released alongside the Dipster Digs Minigame in [[version 5.6.0]].
+
+Each Dipster also has its own Dipster Door, which is shown when unlocking a Dipster for the first time on an Island. Originally, Dipster [[Discovery Screens]] were unskippable, until Dipster Doors were added in [[version 4.6.0]].
+
+===Tonal Dipsters===
+Tonal Dipsters are the first seven Dipsters released and are primarily obtained by purchasing them with [[Keys]] ({{Keys}}), but they can also be won from the [[Dipster Digs]] Minigame. All Tonal Dipsters are 1x1 in size, and have a limit of 10 per Island.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="3"|
+|-
+!style="text-align:center"|Dipster
+!style="text-align:center"|Idle
+!style="text-align:center"|Dipster Door
+|-
+|{{Imagelink|Do}}
+|{{Image|Do|Hole}}
+|[[File:Do-door.png|60px]]
+|-
+|{{Imagelink|Re}}
+|{{Image|Re|Hole}}
+|[[File:Re-door.png|60px]]
+|-
+|{{Imagelink|Mi}}
+|{{Image|Mi|Hole}}
+|[[File:Mi-door.png|60px]]
+|-
+|{{Imagelink|Fa}}
+|{{Image|Fa|Hole}}
+|[[File:Fa-door.png|60px]]
+|-
+|{{Imagelink|Sol}}
+|{{Image|Sol|Hole}}
+|[[File:Sol-door.png|60px]]
+|-
+|{{Imagelink|La}}
+|{{Image|La|Hole}}
+|[[File:La-door.png|60px]]
+|-
+|{{Imagelink|Ti}}
+|{{Image|Ti|Hole}}
+|[[File:Ti-door.png|60px]]
+|}
+
+===Elemental Dipsters===
+Elemental Dipsters are special variations of [[Dipsters]] that are primarily obtained through the [[Dipster Digs]] Minigame, but can be purchased with [[Keys]] ({{Keys}}) after placing 4 of the same type down. They are themed around the [[Natural Islands|Natural]] and [[Fire Islands|Fire Islands,]] and are considered the [[Rare Monsters|Rare versions]] of the Tonal Dipsters. Only 5 of each Elemental Dipster can be placed per Island.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+! colspan="6" |
+|-
+!style="text-align:center"|Dipster
+!style="text-align:center"|Idle
+!style="text-align:center"|Dipster Door
+|-
+|{{Imagelink|Aquatic Fa}}
+|{{Image|Aquatic Fa|Hole}}
+|[[File:Aquatic Fa-door.png|60px]]
+|-
+|{{Imagelink|Terrene Sol}}
+|{{Image|Terrene Sol|Hole}}
+|[[File:Terrene Sol-door.png|60px]]
+|-
+|{{Imagelink|Waxen La}}
+|{{Image|Waxen La|Hole}}
+|[[File:Waxen La-door.png|60px]]
+|-
+|{{Imagelink|Vitreous Ti}}
+|{{Image|Vitreous Ti|Hole}}
+|[[File:Vitreous Ti-door.png|60px]]
+|}
+
+===Royal Dipsters===
+Royal Dipsters are special variations of [[Dipsters]] that are primarily obtained through the [[Dipster Digs]] Minigame, but can be purchased with [[Keys]] ({{Keys}}) after placing 2 of the same type down. They are themed around chess pieces, and are considered the [[Epic Monsters|Epic versions]] of the Tonal Dipsters. Only 2 of each Royal Dipster can be placed per Island, and they take up a 2x2 grid space instead of 1x1.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+! colspan="6" |
+|-
+!style="text-align:center"|Dipster
+!style="text-align:center"|Idle
+!style="text-align:center"|Dipster Door
+|-
+|{{Imagelink|King Do}}
+|{{Image|King Do|Hole}}
+|[[File:King Do-door.png|60px]]
+|-
+|{{Imagelink|Queen Re}}
+|{{Image|Queen Re|Hole}}
+|[[File:Queen Re-door.png|60px]]
+|-
+|{{Imagelink|Bishop Mi}}
+|{{Image|Bishop Mi|Hole}}
+|[[File:Bishop Mi-door.png|60px]]
+|-
+|{{Imagelink|Knight Fa}}
+|{{Image|Knight Fa|Hole}}
+|[[File:Knight Fa-door.png|60px]]
+|}
+
+===Astral Dipsters===
+Astral Dipsters are special variations of [[Dipsters]] that can only be unlocked through the [[Dipster Digs]] Minigame. They can only be placed on [[Celestial Island]], where they produce currencies similar to adult [[Celestials]]. Only 1 of each Astral Dipster can be placed on Celestial Island, and they take up a 3x3 grid space.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+! colspan="6" |
+|-
+!style="text-align:center"|Dipster
+!style="text-align:center"|Idle
+!style="text-align:center"|Dipster Door
+|-
+|{{Imagelink|Superno-Fa}}
+|{{Image|Superno-Fa|Hole}}
+|[[File:Superno-Fa-door.png|60px]]
+|-
+|{{Imagelink|Sol-stice}}
+|{{Image|Sol-stice|Hole}}
+|[[File:Sol-stice-door.png|60px]]
+|}
+
+===Purchasing===
+Dipsters cannot be bred. Tonal Dipsters can be bought with [[Keys]] ({{Keys}}) at any time, while Elemental and Royal Dipsters must first be obtained from the Dipster Digs Minigame several times before also becoming purchaseable using Keys while the Minigame is running. Astral Dipsters cannot be purchased directly, and must be obtained from the Minigame, but they can be sold for 21 {{Keys}}. Costs for Dipsters of different variants and/or on different Islands vary. The table below shows the different values per Island.
+
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Tonal Cost
+!style="text-align:center"|Elemental Cost
+!style="text-align:center"|Royal Cost
+|-
+|{{Plant Island}}||1 {{Keys}}||16 {{Keys}}||32 {{Keys}}
+|-
+|{{Cold Island}}||2 {{Keys}}||17 {{Keys}}||34 {{Keys}}
+|-
+|{{Air Island}}{{Fire Haven}}{{Fire Oasis}}||3 {{Keys}}||18 {{Keys}}||36 {{Keys}}
+|-
+|{{Water Island}}||4 {{Keys}}||19 {{Keys}}||38 {{Keys}}
+|-
+|{{Earth Island}}||5 {{Keys}}||20 {{Keys}}||40 {{Keys}}
+|-
+|{{Light Island}}{{Psychic Island}}{{Faerie Island}}{{Bone Island}}||6 {{Keys}}||21 {{Keys}}||42 {{Keys}}
+|-
+|{{Ethereal Island}}{{Magical Sanctum}}||7 {{Keys}}||22 {{Keys}}||44 {{Keys}}
+|}
+
+==Full Bodies==
+Starting on September 15th, 2021, the My Singing Monsters Instagram, and later Twitter, social media accounts started posting images of what the Dipsters purportedly look like underneath the surface. As seen in the Bumpin' Basement trailer, it has been confirmed that these are not canon. In the [[Handler Hangout]] for October 28th, 2021, [[Monster-Handlers|Monster-Handler]] Matt stated:<br>
+{{Quote|The Monster-biologist [..] assured us that they are about 87% confident that 60% of the Dipsters are about 32% accurate}}
+
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="3"|
+|-
+!style="text-align:center"|Post
+!style="text-align:center; width:500px"|Post Description
+!style="text-align:center"|Date Posted
+|-
+|[[File:Do's Full Body.png|80px]]<br>Do
+|''"Not much is known about the Dipsters from the neck down, but we’ve finally managed to dig up the first recorded data of their full anatomy! Safe to say it’s not what ANYONE was expecting… What were you expecting anyways? 🕳️🐙"''
+|September 15th, 2021
+|-
+|[[File:Re's Full Body.png|80px]]<br>Re
+|''"Some of you may have stumbled upon the first known images of the Dipster, Do's full anatomy last week on our Instagram page! 🕳️<br><br>We're happy to share with you the Monsterbiologist's latest findings! 👀 I wonder what the rest of the Dipsters look like underground... 😅"''
+|September 22nd, 2021
+|-
+|[[File:Mi's Full Body.jpg|80px]]<br>Mi
+|''"We're happy to report more projected images of the Dipster anatomy from our resident Monsterbiologist!<br><br>Turns out Mi is actually short for Multitasking individual! 😅 What do you think?"''
+|September 29th, 2021
+|-
+|[[File:Fa's Full Body.jpg|80px]]<br>Fa
+|''"We’ve received more projected images of the Dipster anatomy! I’m going to need to see this one for myself to believe it… 🕳️👀<br><br>What is this torso even made of?! Can anyone offer some insight here? Mom come pick me up, I'm scared."''
+|October 6th, 2021
+|-
+|[[File:Sol's Full Body.jpg|80px]]<br>Sol
+|''"We've now almost caught a glimpse at every Dipster's full underground anatomy, and this week, the Monsterbiologist gives us a look at Sol!<br><br>Looks like we found the runt of the litter! Honestly, this is what I imagined all Dipsters to look like originally. What do you guys think?"''
+|October 13th, 2021
+|-
+|[[File:La's Full Body.jpg|80px]]<br>La
+|''"The Monsterbiologist keeps sending us these anatomies, and honestly I don't even know what to say about this one - but I'll take a... stab... at it. 😳<br><br>The medieval legend says, the chosen one who lifts and wields the mighty Sword of La, shall live a life of unmatched luxury. 👑"''
+|October 20th, 2021
+|-
+|[[File:Ti's Full Body.jpg|80px]]<br>Ti
+|''"They've done it! The Monsterbiologist has finally recorded their last projected image of Dipster anatomy! 🕳️<br><br>Presenting, Ti! 💪<br><br>Now that we've seen all of the Dipsters, how do you think they all get together for a family picture? 📸👨‍👩‍👦"''
+|October 27th, 2021
+|}
+
+==Version History==
+The Dipsters were originally only available on the five Natural Islands, but they have since been made available on 23 islands.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; width:60%"
+! colspan="3" |
+|-
+!width="33.3%" style="text-align:center"|Dipster(s)
+!width="33.3%" style="text-align:center"|Island(s)
+!width="33.3%" style="text-align:center"|Date<br>Version
+|-
+|{{PortraitList|size=50px|Do|Re|Mi|Fa|Sol|La|Ti}}
+|{{IslandIconsList|size=50px|Plant Island|Cold Island|Air Island|Water Island|Earth Island}}
+|June 30th, 2016<br>{{Version|1.4.2}}
+|-
+|{{PortraitList|size=50px|Do|Re|Mi|Fa|Sol|La|Ti}}
+|{{Plant Island|Mirror|size=50px}}{{Cold Island|Mirror|size=50px}}{{Air Island|Mirror|size=50px}}{{Water Island|Mirror|size=50px}}{{Earth Island|Mirror|size=50px}}
+|August 31st, 2016<br>{{Version|2.0.0}}
+|-
+|{{PortraitList|size=50px|Do|Re|Mi|Fa|Sol|La|Ti}}
+|{{Ethereal Island|size=50px}}
+|March 14th, 2018<br>{{Version|2.1.6}}
+|-
+|{{PortraitList|size=50px|Do|Re|Mi|Fa|Sol|La|Ti}}
+|{{Fire Haven|size=50px}}
+|November 20th, 2019<br>{{Version|2.3.4}}
+|-
+|{{PortraitList|size=50px|Do|Re|Mi|Fa|Sol|La|Ti}}
+|{{Fire Oasis|size=50px}}
+|January 29th, 2020<br>{{Version|2.3.7}}
+|-
+|{{PortraitList|size=50px|Do|Re|Mi|Fa|Sol|La|Ti}}
+|{{Bone Island|size=50px}}
+|October 26th, 2022<br>{{Version|3.7.2}}
+|-
+|{{PortraitList|size=50px|Do|Re|Mi|Fa|Sol|La|Ti}}
+|{{Faerie Island|size=50px}}
+|March 8th, 2023<br>{{Version|3.8.4}}
+|-
+|{{PortraitList|size=50px|Do|Re|Mi|Fa|Sol|La|Ti}}
+|{{Light Island|size=50px}}
+|June 28th, 2023<br>{{Version|3.9.3}}
+|-
+|{{PortraitList|size=50px|Do|Re|Mi|Fa|Sol|La|Ti}}
+|{{Psychic Island|size=50px}}
+|August 9th, 2023<br>{{Version|3.9.4}}
+|-
+|{{PortraitList|size=50px|Do|Re|Mi|Fa|Sol|La|Ti}}
+|{{Magical Sanctum|size=50px}}
+|January 30th, 2024<br>{{Version|4.1.3}}
+|-
+|{{PortraitList|size=50px|Do|Re|Mi|Fa|Sol|La|Ti}}
+|{{Light Island|Mirror|size=50px}}{{Psychic Island|Mirror|size=50px}}{{Faerie Island|Mirror|size=50px}}{{Bone Island|Mirror|size=50px}}
+|October 9th, 2024<br>{{Version|4.5.0}}
+|-
+|{{PortraitList|Vitreous Ti|King Do}}<hr>{{Portrait|Superno-Fa}}
+|All previous Islands<hr>{{Celestial Island|size=50px}}
+|August 5th, 2026<br>{{Version|5.6.0}}
+|-
+|{{PortraitList|Waxen La|Queen Re}}
+|All previous Islands
+|September 2nd, 2026<br>{{Version|5.7.0}} 
+|-
+|{{PortraitList|Terrene Sol|Bishop Mi}}
+|All previous Islands
+|October 28th, 2026<br>{{Version|5.7.4}} 
+|-
+|{{PortraitList|Aquatic Fa|Knight Fa}}<hr>{{Portrait|Sol-stice}}
+|All previous Islands<hr>{{Celestial Island|size=50px}}
+|November 25th, 2026<br>{{Version|5.7.6}}
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+Dipster.png|Unlocking screen for dipsters
+Boarded Elemental Dipster.png|An Elemental Dipster boarded up in the [[Market]]
+Boarded Royal Dipster.png|A Royal Dipster boarded up in the [[Market]]
+Dipsters Video Promo.jpg|Dipsters Video Promo
+Dipsters Release Promo.jpg|Dipsters Release Promo
+Ethereal Island Dipsters Release Promo.png|Ethereal Island Dipsters Release Promo
+Fire Haven Dipsters Release Promo.png|Fire Haven Dipsters Release Promo
+Fire Oasis Dipsters Release Promo.png|Fire Oasis Dipsters Release Promo
+Bone Island Dipsters Release Promo.png|Bone Island Dipsters Release Promo
+Faerie Island Dipsters Release Promo.png|Faerie Island Dipsters Release Promo
+Light Island Dipsters Release Promo.png|Light Island Dipsters Release Promo
+Psychic Island Dipsters Release Promo.png|Psychic Island Dipsters Release Promo
+Magical Sanctum Dipsters Release Promo.png|Magical Sanctum Dipsters Release Promo
+Unlockable Variant Dipsters Release Promo.png|Unlockable Variant Dipsters Release
+Sticker 48 (Stick(l)er for Detail).png|Sticker 48 (Stick(l)er for Detail)
+Sticker 66 (Stick(l)er for Detail).png|Sticker 66 (Stick(l)er for Detail)
+Sticker 180 (Stick(l)er for Detail).png|Sticker 180 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Dipsters Concept Art.png|Concept art
+Dipsters Concept Art 2.png|Concept art 2
+</gallery>
+===Parodies===
+<gallery>
+Trolls Band Together Film Parody.png|A ''[[wikipedia:Trolls Band Together|Trolls Band Together]]'' parody: Dips Band Together
+</gallery>
+===Merchandise===
+<gallery>
+Dipster Family Youth Tee.png|Youth Tee
+Dipster Family Tee.png|Tee
+</gallery>
+===Other===
+<gallery>
+Dipsters (Playground).png|Dipsters in My Singing Monsters: Playground
+Sheetmusic Dipsters Plant1.png|Sheet music
+Sheetmusic Dipsters Plant2(2).png|Sheet music 2
+Sheetmusic Dipsters Plant3.png|Sheet music 3
+Sheetmusic Dipsters Plant4.png|Sheet music 4
+Twitter Wallpaper 12.jpg|Dipsters wallpaper
+Do Full Body Design.png|Do's full body as seen in the Bumpin' Basement SummerSong 2025 trailer
+Dipsters Wordmark.png|Dipsters' logo from their launch.
+Dipsters with Diglett Parody.jpg|Image of Diglett with the Dipsters from an official Twitter post.
+Dip Dip.gif|A Dipster sticker from the My Singing Monsters Official Discord Server
+</gallery>
+
+
+==Notes==
+*The name Dipster is a portmanteau of Dip (what they sing) and Monster. 
+*The Dipsters' names are the [https://en.wikipedia.org/wiki/Tonic_sol-fa tonic sol-fa] and Solfège (except the extra Do at the end) names of the notes in a major scale: Do, Re, Mi, Fa, Sol, La, and Ti.
+*The Dipsters and Keys were unlocked at Level 8 when they were originally released. Their unlock level was changed to Level 10 in the [[Version History/2.0|2.0.4 update]], which added the Werdos, who are unlocked at Level 8 as well.
+*The Dipsters used to have no element, but they were given one (the Element of "Dipster") in the [[My Singing Monsters Official Guide]], released in June 2017. The element was eventually made visible in the game.
+*The Dipsters, the [[Wublins]], the [[Celestials]], and the [[Primordials]] are the only Monsters that do not require beds.
+**Of these, the Dipsters are the only ones that can be obtained on Islands that utilize beds (not counting [[Glowbes]], which are only technically considered monsters on Composer Island).
+*The main difference between the properties of Dipsters and those of most other Monsters is that each type of Dipster has a limit for how many can be placed on an Island (almost unlimited for most Monsters, minus bed consumption).
+**Because you can only have 10 of each Tonal Dipster per Island, 1,540 is the absolute maximum number of Tonal Dipsters you can have per account. To get 1,540 Tonal Dipsters, you would need 6,860 {{Keys}} (assuming the Dipsters are not bought on sale).
+**You can only have 5 of each Elemental Dipster and 2 of each Royal Dipster per Island. You are also limited to 1 of each Astral Dipster on Celestial Island.
+*The Dipsters share a striking resemblance to the Pokémon [https://bulbapedia.bulbagarden.net/wiki/Diglett_(Pok%C3%A9mon) Diglett], which the official My Singing Monsters Twitter account has noted with this [https://twitter.com/SingingMonsters/status/1541859001008275458?s=20&t=sRtxa0dPaknD3p07S352Fw tweet].
+*Out of all Monsters, the Dipsters appear on the most islands, with 14 islands overall (23 if you count the [[Mirror Islands]]).
+**In particular, they are the only Monsters that can be bought on all 5 [[Natural Islands]], as well as ''almost'' all [[Magical Islands]], the lone exception being [[Magical Nexus]].
+*The Dipsters used to be the only Monsters you could buy with [[Keys]] and nothing else.
+**As of Version 5.0, [[Celestials]] can now be bought with Keys. 
+**Ironically, the Dipsters themselves are named after musical keys.
+**The Dipsters use Keys to unlock doors in their Dipster burrows.
+**The [[Wublins|Rare & Epic Wublins]], the [[Celestials|Adult Celestials]], and [[Crucible|variants on Amber Island]] can also be obtained via Keys, however there is more to getting them than just some Keys, whereas the Dipsters do not require anything else to be obtained.
+*The Dipsters take as much [[feeding]] as Natural Quad-Element Monsters.
+*The Tonal Dipsters are the only common Monster class to not have any Monster [[Likes]]. All four of their Likes are Decorations.
+**They're not the only common '''Monsters''' however, as [[Wubbox]] and [[BeMeebEth]] also only have decoration likes.
+*All seven Dipsters of the same variant type share the same earning rate and maximum income at each level and at a certain [[Happiness]].
+*On Ethereal Island and Magical Sanctum, the Tonal Dipsters' earning rate and maximum income increment increase per level are mathematically different. It always increases by 20% of its starting statistics, as opposed to increasing at the same rate as all the other Monsters do.
+*An explanation as to why the Dipsters take up no Beds could be because they live underground.
+*Originally, when muted Dipsters hid in the ground; no "ZZZ's" came out. Now, Z rest signs float out of their holes when muted just like every other Monster in the game.
+*To have one of each Dipster on each of the five [[Natural Islands]] (outside of Hole-In-One promotions), you would need 105{{Keys}}.
+**Adding [[Ethereal Island]], the [[Fire Islands]], the [[Magical Islands]], and [[Magical Sanctum]], nearly quadruples it to 413{{Keys}}. 
+*When any Dipster pops out of the ground, little dirt particles can be seen flying out from the hole.
+*The Dipsters are one of 7 [[classes]] with no [[Celestials]] associated with their Elements, with the others being [[Legendary]], [[Mythical]], [[Magical Monsters|Magical]], [[Titansouls|Titansoul]], [[Paironormal Monsters|Paironormal]], and [[Seasonal Monsters|Seasonal]].
+**The Astral Dipsters could arguably be seen as the "Dipster Celestials", but they aren't considered Celestials and don't have the Celestial Element.
+*Since “[[Do]]“ appears twice on the musical scale of 8 notes (the first and last note), the Dipsters' order ends with [[Ti]].
+*The Dipsters are the only 1x1 Monsters on [[Fire Oasis]] and [[Ethereal Island]] (excluding the [[Glowbes]]).
+*The lore reason why the Dipsters need [[Keys]] to be bought is to unlock "tiny doors in the Dipsters' tunnel system." Link [https://twitter.com/SingingMonsters/status/1086669823059394560 here].  
+**The same post almost shows Ti's legs, but they are covered by the MSM logo.
+*If you tap a Dipster within its Info page, it will pop out of its hole and hide back.
+**However, it is not true with the [[Market]] and the [[Book of Monsters]].
+*When the Dipsters were first released on [[Fire Haven]] in [[Version 2.3.4]], they were bugged and would immediately pop up and in without an animation, with their signature "dip" being cut short. This was fixed a week later.
+*There are a few instances where the Dipsters do not pop up from the ground when they are supposed to, or they play the wrong note ([[Cold Island]] is a major exception of the latter). 
+**On [[Water Island]], before the last verse, Ti plays a G with Sol, who plays an F#; Ti is presumably supposed to stay silent, due to the musical dissonance. Ti also does not pop out of the ground there.
+**On [[Earth Island]], in the first verse, Ti does not pop out of its hole when it is supposed to.
+**On [[Ethereal Island]], whenever Fa plays its high note, it does not pop out of the ground, and it plays a D# instead of an E (E is the fourth note in the B Mixolydian scale; Fa plays the third note instead of the fourth).
+**On [[Celestial Island]], Superno-Fa predominantly plays F instead of B♭ (B♭ is the fourth note in the F Mixolydian scale instead of F, the first note), and it only plays B♭ in the final verse.
+*Despite [[Light Island]]'s key being B♭ Major, the Dipsters there are arranged in the D Phrygian scale.
+*When [[Version 3.0.4]] released, there was a bug that let you use the Dipsters in the [[Breeding Structure]]. Trying to breed anything with a Dipster produced no result.
+*The first letter of each Dipster is the same as the first letter of the flower in their respective [[Eggs-Travaganza]] costumes ('''D'''affodil, '''R'''anunculus, '''M'''uscari, '''F'''reesia, '''S'''nowdrop, '''L'''ily-of-the-Valley, & '''T'''ulip).
+*[[Goals]] for placing each of the Dipsters were added when the Dipsters were added to [[Bone Island]]. They simply say "Buy and place a [name of Dipster] Dipster."
+*The inspiration of creating the Dipsters was from Whack-A-Mole, an arcade game.
+**Additionally, in [[My Singing Monsters Playground]], there's a minigame where whacking Dipsters is the goal of the game.
+*Due to not occupying any Beds, it is possible to place up to 70 Dipsters inside of the [[Hotel]] on an Island.
+**This number jumps up to 119 if the max amount of Elemental and Royal Dipsters are added once all of them have been released.
+*The names Cresendip and Acendip are based on the music terms crescendo and ascension respectively.
+*The Tonal Dipsters in order of size (smallest to largest) are: Ti, Do, Sol, La, Mi, Fa, and Re.
+*The Dipsters, along with certain Rare Natural Monsters, are the only Monsters to exist in [[My Singing Monsters: Composer]] and not be present on [[The Colossingum|the Colossingum]].
+**The Dipsters are also one of the few Classes that appear in MSM: Composer, but are not present on [[Composer Island]].  The other classes are the [[Rare Monsters|Rares]] and the [[Seasonals]].
+*As of [[Version 4.1.1]], Mi harmonizes with Sol more on Faerie Island.
+*As of [[Version History#Version%204.1.3|Version 4.1.3]], the Dipsters are the only Monsters that can be found on multiple Pocket Dimension Islands.
+*The Dipsters have only received their costumes from the 5 Core [[Seasonal Events]].
+*All the Dipster variants use words that end in "'''al'''" (Ton'''al''', Element'''al''', Roy'''al,''' & Astr'''al''').
+*The Elemental Dipsters are the "Rare" variant of Dipsters, as they are found in the Rares sections of the [[Book of Monsters]].
+**Additionally, Monster-Handler Matt confirmed in an episode of MSM Live that the Elemental Dipsters are based off the 5 [[Natural Islands|Natural]] and 2 [[Fire Islands]], as shown in their shared bio. This means it's likely that the Dipsters will represent the Islands in the following order:
+***Elemental Do: [[Plant Island]] {{Plant Island}}
+***Elemental Re: [[Cold Island]] {{Cold Island}}
+***Elemental Mi: [[Air Island]] {{Air Island}}
+***Aquatic Fa: [[Water Island]] {{Water Island}}
+***Terrene Sol: [[Earth Island]] {{Earth Island}}
+***Waxen La: [[Fire Haven]] {{Fire Haven}}
+***Vitreous Ti: [[Fire Oasis]] {{Fire Oasis}}
+*The Royal Dipsters are the "Epic" variant of Dipsters, as they are found in the Epics sections of the [[Book of Monsters]].
+**Additionally, Monster Handler-Matt confirmed in an episode of MSM Live that the Royal Dipsters are based off the descending order of Chess pieces, also implied by their shared bio. This means it's likely that the Dipsters will represent the Chess pieces in the following order:
+***King Do: King Piece
+***Queen Re: Queen Piece
+***Bishop Mi: Bishop Piece
+***Knight Fa: Knight Piece
+***Rook Sol: Rook Piece
+***Pawn La: Pawn Piece
+****However, since Chess doesn't traditionally have a seventh piece, this leaves Ti without a corresponding Chess piece.
+*The Astral Dipsters are listed as "Young" in the [[Book of Monsters]]. It is unknown if there will be "Adult" Astral Dipsters, however as they have a limit of 1, and are able to produce Keys, they may not.
+**It is possible that they are only here due to the Adult Celestials being "Rare" versions of the Celestials, and Astral Dipsters being more similar to Common monsters than Rare monsters.
+*The Dipsters, the Werdos, the Shugafam, and the bb$quad are the only Monster Classes where every Unique Species is in the same Monster Family.
+*Each Elemental Dipster [[likes]] the Royal Dipster that Elemental released alongside with and vise versa (ex. [[Vitreous Ti]] likes [[King Do]], who likes Vitreous Ti back).
+*The Dipsters are currently the only class to have 4 variants instead of 3.
+**Additionally, they are also the only class to have only one variant be available on an island, as only Astral Dipsters can be on Celestial Island.
+
+{{Navbox Classes|Other}}{{Navbox Elements|Other}}
+[[Category:1x1 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Bone Island]]
+[[Category:Classes]]
+[[Category:Cold Island]]
+[[Category:Dipsters| ]]
+[[Category:Earth Island]]
+[[Category:Ethereal Island]]
+[[Category:Faerie Island]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Light Island]]
+[[Category:Magical Sanctum]]
+[[Category:Monsters with Costumes]]
+[[Category:Elements]]
+[[Category:Plant Island]]
+[[Category:Psychic Island]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Дипстеры]]
+[[Category:Common Monsters]]
+[[Category:Celestial Island]]

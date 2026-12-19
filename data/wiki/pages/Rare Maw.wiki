@@ -1,0 +1,145 @@
+{{Infobox Monster
+|title                 = Rare Maw
+|image                 = <gallery>
+Rare Maw.png|Idle
+Rare Maw (Singing).png|Singing
+</gallery>
+|element1              = Water
+|element2              = Cold
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|Rare Maw}}
+|msm portrait          = Rare Maw
+|release date          = 2015-01-23
+|release version       = 1.3.1
+|island(s)             = {{IslandsList|Plant Island|Cold Island|Air Island|Gold Island|Fire Oasis|Mirror Plant Island|Mirror Cold Island|Mirror Air Island}}
+|available             = Level 7
+|beds required         = 2
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Maw|Beeyoot Tree|Zuffle Tree|Guitree}}
+|liked by              = {{LikesList|Pummel|Pango|Grumpyre|Epic Bowgart}}
+|buying price gem      = 40
+|buying price starpower= 1,500
+|discount price starpower= '''50% Off:'''<br>750
+|selling price coin    = 30,000
+|costumes              = {{CostumesList|Smitten Stritch}}
+|placement xp          = 2,125
+|monster names         = {{List|infobox=True|Bloogoh|Cighz|Fawst|Gnaut|Gwai|Knox|Leez|Marlowe|Meff|Morzul|Shord|Stophan|Thoat|Umdan|Zling}}
+|first discovered      = grammie
+|regular version       = {{Imagelink|Maw}}
+|epic version          = {{Imagelink|Epic Maw}}
+}}
+{{Quote|When comparing the Rare Maw to its pink Common cousin, it's tempting to classify this maroon ball of fur as... well, not a [[Maw]] at all. Sprouting spindly horns, a matted goatee and, of course, beady little eyes, this ain't your mama's Maw. It fancies itself a master hunter, tickling its quarry into submission with its horns. No one has plucked up the courage to tell the Rare Maw that [[Treats|Cupcakes]] can't run away anyhow. Please don't spoil its fun.|Monster Bio}}
+
+==Description==
+'''Rare Maw''' is a Double-Element [[Rare Monsters|Rare Monster]]. It was added on January 23rd, 2015, during [[version 1.3.1]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Toe Jammer]] and [[Mammott]], or by purchasing from the [[StarShop]]. By default, its breeding time is 1 hour, 7 minutes, and 30 seconds long. Although a Rare Monster, Rare Maw still does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Maw''' has the same breeding combination as its Common variant:
+{{BreedingCombo|Toe Jammer|Mammott}}
+Any kind of breeding attempt which includes a Common Maw may fail, and give a Rare Maw as a result instead of the Common Maw. This includes all of the breeding combinations that can't ever work in the usual way.
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Maw and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Maw is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|Rare Maw|Maw|7||Beeyoot Tree|8||Zuffle Tree|20||Guitree|16|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rare Maw|Smitten Stritch|Season of Love}}||25 {{Diamonds}}||45,875 {{Coins}}||February 1st, 2023<br>{{version|3.8.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|5|6|7|8|10|375
+|7|8|10|12|14|600
+|12|15|18|21|24|900
+|16|20|24|28|32|1,200
+|20|25|30|35|40|1,500
+|23|28|34|40|46|1,800
+|27|33|40|47|54|2,100
+|32|40|48|56|64|2,400
+|36|45|54|63|72|2,700
+|40|50|60|70|80|3,000
+|43|53|64|75|86|3,300
+|47|58|70|82|94|3,600
+|52|65|78|91|104|3,900
+|56|70|84|98|112|4,200
+|60|75|90|105|120|4,500
+|63|78|94|110|126|4,725
+|65|81|97|113|130|4,914
+|67|83|100|117|134|5,061
+|68|85|102|119|136|5,162
+|69|86|103|120|138|5,214
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Bona-Petite|4|Rare Zynth|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|2|Adult Glaishur|2}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Maw is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareMawIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareMaw.gif|[[Mute]]d Rare Maw
+Rare Maw Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Maw Release Promo.png|Release Promo
+Rare Trio Rare Maw, Reedling, Sooza 2024.png|Rare Trio featuring Rare Maw, Rare Reedling, and Rare Sooza
+Sticker 63 (Winter Stickerland).png|Sticker 63 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Maw Concept Art 3.png|The horns from this [[Concept Art|early version]] of Maw were reused for Rare Maw
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Maw.jpg|[[Meet the Monsters]]
+Rare Rerun Winner Promo (Early January 2015).jpg|Teaser
+Rare Maw Portrait (Alternate).png|Alternate portrait
+Rare Maw Cupcake Hunter.jpg|A Rare Solo Promotion
+</gallery>
+
+==Notes==
+*The Stritch Skin on Rare Maw's Smitten Stritch Costume reads "love" in [[Monstrous]].
+
+{{Navbox Monsters|Natural|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Cold Element]]
+[[Category:Water Element]]
+[[Category:Double Element Monsters]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Fire Oasis]]
+[[Category:Gold Island]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:2 Beds]]
+[[Category:StarShop]]
+[[ru:Устолос#Редкий]]

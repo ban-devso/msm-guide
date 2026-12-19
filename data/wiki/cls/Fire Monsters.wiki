@@ -1,0 +1,1093 @@
+{{LinkToCategory}}
+{{For|Class|Element|Fire Element}}
+{{MonsterTabs|DoF}}
+{{Infobox_Monster
+|title                 = Fire Monsters
+|image                 = <gallery>
+Fire Monsters.png|Common Fire Monsters
+Rare Fire Monsters.png|Rare Fire Monsters
+Epic Fire Monsters.png|Epic Fire Monsters
+</gallery>
+|element1              = Fire
+|island(s)             = {{IslandsList|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Amber Island|Tribal Island|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|act(s)                = [[Pomily Family Band]]<br>[[BlitherPhish]]<br>[[LVX LVMENZ]]<br>[[Albuquirky!]]
+|available             = Level 9
+|beds required         = 1 to 5
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+}}
+
+'''Fire Monsters''' are a breedable [[Classes|class]] of [[Monsters]] in ''[[My Singing Monsters]]'' that are closely related to the [[Natural Monsters]]. They are mainly found on the two [[Fire Islands]]: [[Fire Haven]] and [[Fire Oasis]], alongside the [[Islands#Magical Islands|Magical Islands]], and [[Amber Island]]. [[Kayna]] can also be found on [[Tribal Island]]. They are all unlocked at [[Level]] 9.
+
+The Fire Monsters used to belong in the Natural Monsters class in ''[[My Singing Monsters: Dawn of Fire]]'', but they have since become their own class in the first game.
+
+Each Fire Monster has the [[Fire Element]] ({{Fire}}), but a hybrid of Fire and a Magical element is not considered a Fire Monster, rather it is a [[Magical Monsters|Magical Monster]] instead. 
+
+==Obtaining==
+===Breeding Fire Monsters===
+On the [[Fire Islands|Fire]] and [[Magical Islands]], the Single-Element Monster [[Kayna]] is obtained by buying it in the [[Market]] for 10{{Relics}} or by winning it in the [[Scratch Ticket]]. The other Fire Monsters are obtained by breeding one Fire Monster with a [[Natural Monsters|Natural Monster]] or other Fire Monster.
+
+The Fire Monsters are more difficult to breed and take longer to hatch, compared to their Natural and Magical counterparts. 
+*Kayna takes 7 hours to incubate, or 5 hours and 15 minutes when enhanced.
+*The Double-Element Fire Monsters take 10 hours to incubate, or 7 hours and 30 minutes when enhanced.
+*The Triple-Element Fire Monsters take 20 hours to incubate, or 15 hours when enhanced.
+*The Quad-Element Monsters take 40 hours to incubate, or 30 hours when enhanced.
+*The Quint-Element Monsters take 80 hours to incubate, or 60 hours when enhanced. However, none of these Monsters can be bred and are instead obtained by the methods below.
+
+===Other Methods===
+On [[Amber Island]], Fire Monsters are not bred. Rather, they are obtained by purchasing their [[Vessels|Vessel]] in the [[Market]], then [[Zapping]] Eggs from other Islands to fill the Vessel's inventory.
+
+In [[version 4.1.1]], certain Quad and Quint-Element Fire Monsters that were previously exclusive to Amber Island were made available on the Fire and Magical Islands in an event known as Fire Expansion. These Monsters cannot be bred, aside from their Epic variants. Rather, they are obtained by purchasing them from the Market with [[Relics]], similar to the [[Werdos]].
+
+==Levels==
+Monsters can be leveled up in order to make them grow in size, allowing them to be used in Breeding Structures, increasing currency generation, teleporting them to special islands, and collecting bonus goals. For details on Monster leveling, see the [[Treat]] and [[Feeding]] pages.
+
+==List of Fire Monsters==
+===Single Element===
+There is only one Single-Element Fire Monster, that being Kayna. This Monster can be bought with [[Relics]] from the [[Market]], and cannot be bred unless one of them is already owned. Additionally, Kayna is available as a special Monster on [[Tribal Island]], where it can be unlocked at Tribal level 100.
+
+On [[Amber Island]], Kayna's Vessel is the only one that is always available.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Required Inventory<br>(Amber Island)
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Kayna}}
+|1
+|{{SizeLookup|Kayna}}
+|10 {{Relics}}<br>{{Amber Island}} 5 {{Relics}}
+|22,500 {{Coins}}<br>{{Amber Island}} 2 {{Relics}}
+|{{ZappingLookup|Kayna|break_rate=5}}
+|{{TimeLookup|Kayna}}
+|{{IslandsList|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Amber Island|Tribal Island|Mirror Islands}}
+|}
+
+===Double Element===
+These Monsters can be bred from [[Kayna]] and a Single-Element Natural Monster. Unlike Natural Doubles, these Monsters cannot be bred with a 100% success rate.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Required Inventory<br>(Amber Island)
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Glowl}}
+|2
+|{{SizeLookup|Glowl}}
+|50 {{Relics}}<br>{{Amber Island}} 10 {{Relics}}
+|112,500 {{Coins}}<br>{{Amber Island}} 5 {{Relics}}
+|{{ComboLookup|Glowl}}
+|{{ZappingLookup|Glowl|break_rate=5}}
+|{{TimeLookup|Glowl}}
+|{{IslandsList|Fire Haven|Fire Oasis|Amber Island}}
+|-
+|{{ImagelinkElements|Flowah}}
+|2
+|{{SizeLookup|Flowah}}
+|50 {{Relics}}<br>{{Amber Island}} 10 {{Relics}}
+|112,500 {{Coins}}<br>{{Amber Island}} 5 {{Relics}}
+|{{ComboLookup|Flowah}}
+|{{ZappingLookup|Flowah|break_rate=5}}
+|{{TimeLookup|Flowah}}
+|{{IslandsList|Fire Haven|Light Island|Psychic Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Stogg}}
+|2
+|{{SizeLookup|Stogg}}
+|50 {{Relics}}<br>{{Amber Island}} 10 {{Relics}}
+|112,500 {{Coins}}<br>{{Amber Island}} 5 {{Relics}}
+|{{ComboLookup|Stogg}}
+|{{ZappingLookup|Stogg|break_rate=5}}
+|{{TimeLookup|Stogg}}
+|{{IslandsList|Fire Haven|Faerie Island|Bone Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Phangler}}
+|2
+|{{SizeLookup|Phangler}}
+|50 {{Relics}}<br>{{Amber Island}} 10 {{Relics}}
+|112,500 {{Coins}}<br>{{Amber Island}} 5 {{Relics}}
+|{{ComboLookup|Phangler}}
+|{{ZappingLookup|Phangler|break_rate=5}}
+|{{TimeLookup|Phangler}}
+|{{IslandsList|Fire Oasis|Psychic Island|Bone Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Boskus}}
+|2
+|{{SizeLookup|Boskus}}
+|50 {{Relics}}<br>{{Amber Island}} 10 {{Relics}}
+|112,500 {{Coins}}<br>{{Amber Island}} 5 {{Relics}}
+|{{ComboLookup|Boskus}}
+|{{ZappingLookup|Boskus|break_rate=5}}
+|{{TimeLookup|Boskus}}
+|{{IslandsList|Fire Oasis|Light Island|Faerie Island|Amber Island|Mirror Islands}}
+|}
+
+===Triple Element===
+These Monsters can be bred from a Single-Element Monster and a Double-Element Monster, and are more difficult to breed.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Required Inventory<br>(Amber Island)
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Barrb}}
+|3
+|{{SizeLookup|Barrb}}
+|{{Fire Haven}} 100 {{Relics}}<br>{{Amber Island}} 20 {{Relics}}
+|{{Fire Haven}} 225,000 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|{{ComboLookup|Barrb}}
+|{{ZappingLookup|Barrb|break_rate=5}}
+|{{TimeLookup|Barrb}}
+|{{IslandsList|Fire Haven|Amber Island}}
+| -
+|-
+|{{ImagelinkElements|Floogull}}
+|3
+|{{SizeLookup|Floogull}}
+|{{Fire Haven}} 100 {{Relics}}<br>{{Amber Island}} 20 {{Relics}}
+|{{Fire Haven}} 225,000 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|{{ComboLookup|Floogull}}
+|{{ZappingLookup|Floogull|break_rate=5}}
+|{{TimeLookup|Floogull}}
+|{{IslandsList|Fire Haven|Amber Island}}
+| -
+|-
+|{{ImagelinkElements|Whaddle}}
+|3
+|{{SizeLookup|Whaddle}}
+|{{Fire Oasis}} 100 {{Relics}}<br>{{Amber Island}} 20 {{Relics}}
+|{{Fire Oasis}} 225,000 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|{{ComboLookup|Whaddle}}
+|{{ZappingLookup|Whaddle|break_rate=5}}
+|{{TimeLookup|Whaddle}}
+|{{IslandsList|Fire Oasis|Amber Island}}
+| -
+|-
+|{{ImagelinkElements|Woolabee}}
+|3
+|{{SizeLookup|Woolabee}}
+|{{Fire Oasis}} 100 {{Relics}}<br>{{Amber Island}} 20 {{Relics}}
+|{{Fire Oasis}} 225,000 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|{{ComboLookup|Woolabee}}
+|{{ZappingLookup|Woolabee|break_rate=5}}
+|{{TimeLookup|Woolabee}}
+|{{IslandsList|Fire Oasis|Amber Island}}
+| -
+|-
+|{{ImagelinkElements|Repatillo}}
+|3
+|{{SizeLookup|Repatillo}}
+|{{Fire Haven}} 100 {{Relics}}<br>{{Amber Island}} 20 {{Relics}}
+|{{Fire Haven}} 225,000 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|{{ComboLookup|Repatillo}}
+|{{ZappingLookup|Repatillo|break_rate=5}}
+|{{TimeLookup|Repatillo}}
+|{{IslandsList|Fire Haven|Amber Island}}
+| -
+|-
+|{{ImagelinkElements|Rootitoot}}
+|3
+|{{SizeLookup|Rootitoot}}
+|{{Psychic Island}} 100 {{Relics}}<br>{{Amber Island}} 20 {{Relics}}
+|{{Psychic Island}} 225,000 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|{{ComboLookup|Rootitoot}}
+|{{ZappingLookup|Rootitoot|break_rate=5}}
+|{{TimeLookup|Rootitoot}}
+|{{IslandsList|Psychic Island|Amber Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Sooza}}
+|3
+|{{SizeLookup|Sooza}}
+|{{Light Island}} 100 {{Relics}}<br>{{Amber Island}} 20 {{Relics}}
+|{{Light Island}} 225,000 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|{{ComboLookup|Sooza}}
+|{{ZappingLookup|Sooza|break_rate=5}}
+|{{TimeLookup|Sooza}}
+|{{IslandsList|Light Island|Amber Island|Mirror Islands}}
+|[[Pomily Family Band]]
+|-
+|{{ImagelinkElements|Thrumble}}
+|3
+|{{SizeLookup|Thrumble}}
+|{{Bone Island}} 100 {{Relics}}<br>{{Amber Island}} 20 {{Relics}}
+|{{Bone Island}} 225,000 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|{{ComboLookup|Thrumble}}
+|{{ZappingLookup|Thrumble|break_rate=5}}
+|{{TimeLookup|Thrumble}}
+|{{IslandsList|Bone Island|Amber Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Ziggurab}}
+|3
+|{{SizeLookup|Whaddle}}
+|{{Faerie Island}} 100 {{Relics}}<br>{{Amber Island}} 20 {{Relics}}
+|{{Faerie Island}} 225,000 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|{{ComboLookup|Ziggurab}}
+|{{ZappingLookup|Ziggurab|break_rate=5}}
+|{{TimeLookup|Ziggurab}}
+|{{IslandsList|Faerie Island|Amber Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Wynq}}
+|3
+|{{SizeLookup|Wynq}}
+|{{Fire Oasis}} 100 {{Relics}}<br>{{Amber Island}} 20 {{Relics}}
+|{{Fire Oasis}} 225,000 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|{{ComboLookup|Wynq}}
+|{{ZappingLookup|Wynq|break_rate=5}}
+|{{TimeLookup|Wynq}}
+|{{IslandsList|Fire Oasis|Amber Island}}
+| -
+|}
+
+===Quad Element===
+On the [[Fire Islands]], these Monsters can be bred from one Single-Element Monster and one Triple-Element Monster, and are even harder to breed than both Triple-Element Fire Monsters and Quad-Element Natural Monsters. They can also be bred from two Double-Element Monsters with a much lower chance.
+
+On the [[Magical Islands]], however, these Monsters cannot be bred. Instead, they are obtained by purchasing them in the market with [[Relics]].
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Required Inventory<br>(Amber Island)
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Tring}}
+|4
+|{{SizeLookup|Tring}}
+|{{Fire Haven}} 200 {{Relics}}<br>{{Amber Island}} 30 {{Relics}}
+|{{Fire Haven}} 450,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|{{ComboLookup|Tring}}
+|{{ZappingLookup|Tring|break_rate=5}}
+|{{TimeLookup|Tring}}
+|{{IslandsList|Fire Haven|Amber Island}}
+|-
+|{{ImagelinkElements|Bisonorus}}
+|4
+|{{SizeLookup|Bisonorus}}
+|{{Psychic Island}} 300 {{Relics}}<br>{{Amber Island}} 30 {{Relics}}
+|{{Psychic Island}} 675,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+| -
+|{{ZappingLookup|Bisonorus|break_rate=5}}
+|{{TimeLookup|Bisonorus}}
+|{{IslandsList|Psychic Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Yelmut}}
+|4
+|{{SizeLookup|Yelmut}}
+|{{Light Island}} 300 {{Relics}}<br>{{Amber Island}} 30 {{Relics}}
+|{{Light Island}} 675,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+| -
+|{{ZappingLookup|Yelmut|break_rate=5}}
+|{{TimeLookup|Yelmut}}
+|{{IslandsList|Light Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Flum Ox}}
+|4
+|{{SizeLookup|Flum Ox}}
+|{{Bone Island}} 300 {{Relics}}<br>{{Amber Island}} 30 {{Relics}}
+|{{Bone Island}} 675,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+| -
+|{{ZappingLookup|Flum Ox|break_rate=5}}
+|{{TimeLookup|Flum Ox}}
+|{{IslandsList|Bone Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Krillby}}
+|4
+|{{SizeLookup|Krillby}}
+|{{Faerie Island}} 300 {{Relics}}<br>{{Amber Island}} 30 {{Relics}}
+|{{Faerie Island}} 675,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+| -
+|{{ZappingLookup|Krillby|break_rate=5}}
+|{{TimeLookup|Krillby}}
+|{{IslandsList|Faerie Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Sneyser}}
+|4
+|{{SizeLookup|Sneyser}}
+|{{Fire Oasis}} 200 {{Relics}}<br>{{Amber Island}} 30 {{Relics}}
+|{{Fire Oasis}} 450,000{{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|{{ComboLookup|Sneyser}}
+|{{ZappingLookup|Sneyser|break_rate=5}}
+|{{TimeLookup|Sneyser}}
+|{{IslandsList|Fire Oasis|Amber Island}}
+|-
+|{{ImagelinkElements|Edamimi}}
+|4
+|{{SizeLookup|Edamimi}}
+|{{Psychic Island}} 300 {{Relics}}<br>{{Amber Island}} 30 {{Relics}}
+|{{Psychic Island}} 675,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+| -
+|{{ZappingLookup|Edamimi|break_rate=5}}
+|{{TimeLookup|Edamimi}}
+|{{IslandsList|Psychic Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|PongPing}}
+|4
+|{{SizeLookup|PongPing}}
+|{{Faerie Island}} 300 {{Relics}}<br>{{Amber Island}} 30 {{Relics}}
+|{{Faerie Island}} 675,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+| -
+|{{ZappingLookup|PongPing|break_rate=5}}
+|{{TimeLookup|PongPing}}
+|{{IslandsList|Faerie Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Incisaur}}
+|4
+|{{SizeLookup|Incisaur}}
+|{{Bone Island}} 300 {{Relics}}<br>{{Amber Island}} 30 {{Relics}}
+|{{Bone Island}} 675,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+| -
+|{{ZappingLookup|Incisaur|break_rate=5}}
+|{{TimeLookup|Incisaur}}
+|{{IslandsList|Bone Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Tiawa}}
+|4
+|{{SizeLookup|Tiawa}}
+|{{Light Island}} 300 {{Relics}}<br>{{Amber Island}} 30 {{Relics}}
+|{{Light Island}} 675,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+| -
+|{{ZappingLookup|Tiawa|break_rate=5}}
+|{{TimeLookup|Tiawa}}
+|{{IslandsList|Light Island|Amber Island|Mirror Islands}}
+|}
+
+===Quint Element===
+These Monsters cannot be bred. Instead, they can be bought with 500 [[Relics]] from the [[Market]] on the Fire and Magical Islands. 
+
+On [[Amber Island]], each Quint-Element Monster requires [[Eggs]] of every breedable Monster with their representative Element, with the exception of Natural Single-Element Monsters.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells For
+!style="text-align:center"|Required Inventory<br>(Amber Island)
+!style="text-align:center"|Incubation Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Candelavra}}
+|5
+|{{SizeLookup|Candelavra}}
+|{{Fire Haven}} 500 {{Relics}}<br>{{Amber Island}} 40 {{Relics}}
+|{{Fire Haven}} 562,500{{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ZappingLookup|Candelavra|break_rate=5}}
+|{{TimeLookup|Candelavra}}
+|{{IslandsList|Fire Haven|Amber Island}}
+|[[LVX LVMENZ]]
+|-
+|{{ImagelinkElements|Drummidary}}
+|5
+|{{SizeLookup|Drummidary}}
+|{{Light Island}} 500 {{Relics}}<br>{{Amber Island}} 40 {{Relics}}
+|{{Light Island}} 562,500{{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ZappingLookup|Drummidary|break_rate=5}}
+|{{TimeLookup|Drummidary}}
+|{{IslandsList|Light Island|Amber Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Bowhead}}
+|5
+|{{SizeLookup|Bowhead}}
+|{{Psychic Island}} 500 {{Relics}}<br>{{Amber Island}} 40 {{Relics}}
+|{{Psychic Island}} 562,500{{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ZappingLookup|Bowhead|break_rate=5}}
+|{{TimeLookup|Bowhead}}
+|{{IslandsList|Psychic Island|Amber Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Tuskski}}
+|5
+|{{SizeLookup|Tuskski}}
+|{{Faerie Island}} 500 {{Relics}}<br>{{Amber Island}} 40 {{Relics}}
+|{{Faerie Island}} 562,500{{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ZappingLookup|Tuskski|break_rate=5}}
+|{{TimeLookup|Tuskski}}
+|{{IslandsList|Faerie Island|Amber Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Gnarls}}
+|5
+|{{SizeLookup|Gnarls}}
+|{{Bone Island}} 500 {{Relics}}<br>{{Amber Island}} 40 {{Relics}}
+|{{Bone Island}} 562,500{{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ZappingLookup|Gnarls|break_rate=5}}
+|{{TimeLookup|Gnarls}}
+|{{IslandsList|Bone Island|Amber Island|Mirror Islands}}
+| -
+|}
+
+==List of Rare Fire Monsters==
+'''Note:''' Rare Fire Monsters, aside from Rare Kayna, have the same breeding combinations as their Common variation. Additionally, all Rare Fire Monsters are obtained on [[Amber Island]] by evolving its Common variant in the [[Crucible]]. The Successful Evolution Time is the same as its regular Breeding/Incubation Time.
+===Rare Single Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="7"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Kayna}}
+|1
+|150 {{Diamonds}}<br>1,500 {{Starpower}}
+|112,500 {{Coins}}<br>{{Amber Island}} 5 {{Relics}}
+|{{ComboLookup|Rare Kayna}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Kayna}}<br><br>'''Evolution:'''<br>{{Rare}} 8h<br>{{Common|Fail}} 3h 30m
+|{{IslandsList|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Amber Island|Mirror Islands}}
+|}
+
+===Rare Double Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="6"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Glowl}}
+|2
+|250 {{Diamonds}}<br>2,500 {{Starpower}}
+|187,500 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Glowl}}<br><br>'''Evolution:'''<br>{{Rare}} 13h 30m<br>{{Common|Fail}} 5h
+|{{IslandsList|Fire Haven|Fire Oasis|Amber Island}}
+|-
+|{{ImagelinkElements|Rare Flowah}}
+|2
+|250 {{Diamonds}}<br>2,500 {{Starpower}}
+|187,500 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Flowah}}<br><br>'''Evolution:'''<br>{{Rare}} 13h 30m<br>{{Common|Fail}} 5h
+|{{IslandsList|Fire Haven|Light Island|Psychic Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Stogg}}
+|2
+|250 {{Diamonds}}<br>2,500 {{Starpower}}
+|187,500  {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Stogg}}<br><br>'''Evolution:'''<br>{{Rare}} 13h 30m<br>{{Common|Fail}} 5h
+|{{IslandsList|Fire Haven|Faerie Island|Bone Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Phangler}}
+|2
+|250 {{Diamonds}}<br>2,500 {{Starpower}}
+|187,500 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Phangler}}<br><br>'''Evolution:'''<br>{{Rare}} 13h 30m<br>{{Common|Fail}} 5h
+|{{IslandsList|Fire Oasis|Psychic Island|Bone Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Boskus}}
+|2
+|250 {{Diamonds}}<br>2,500 {{Starpower}}
+|187,500 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Boskus}}<br><br>'''Evolution:'''<br>{{Rare}} 13h 30m<br>{{Common|Fail}} 5h
+|{{IslandsList|Fire Oasis|Light Island|Faerie Island|Amber Island|Mirror Islands}}
+|}
+
+===Rare Triple Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+! colspan="7" |<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Rare Barrb}}
+|3
+|500 {{Diamonds}}<br>5,000 {{Starpower}}
+|{{Fire Haven}} 375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Barrb}}<br><br>'''Evolution:'''<br>{{Rare}} 1d 2h 30m<br>{{Common|Fail}} 10h
+|{{IslandsList|Fire Haven|Amber Island}}
+| -
+|-
+|{{ImagelinkElements|Rare Floogull}}
+|3
+|500 {{Diamonds}}<br>5,000 {{Starpower}}
+|{{Fire Haven}} 375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Floogull}}<br><br>'''Evolution:'''<br>{{Rare}} 1d 2h 30m<br>{{Common|Fail}} 10h
+|{{IslandsList|Fire Haven|Amber Island}}
+| -
+|-
+|{{ImagelinkElements|Rare Whaddle}}
+|3
+|500 {{Diamonds}}<br>5,000 {{Starpower}}
+|{{Fire Oasis}} 375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Whaddle}}<br><br>'''Evolution:'''<br>{{Rare}} 1d 2h 30m<br>{{Common|Fail}} 10h
+|{{IslandsList|Fire Oasis|Amber Island}}
+| -
+|-
+|{{ImagelinkElements|Rare Woolabee}}
+|3
+|500 {{Diamonds}}<br>5,000 {{Starpower}}
+|{{Fire Oasis}} 375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Woolabee}}<br><br>'''Evolution:'''<br>{{Rare}} 1d 2h 30m<br>{{Common|Fail}} 10h
+|{{IslandsList|Fire Oasis|Amber Island}}
+| -
+|-
+|{{ImagelinkElements|Rare Repatillo}}
+|3
+|500 {{Diamonds}}<br>5,000 {{Starpower}}
+|{{Fire Haven}} 375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Repatillo}}<br><br>'''Evolution:'''<br>{{Rare}} 1d 2h 30m<br>{{Common|Fail}} 10h
+|{{IslandsList|Fire Haven|Amber Island}}
+| -
+|-
+|{{ImagelinkElements|Rare Rootitoot}}
+|3
+|500 {{Diamonds}}<br>5,000 {{Starpower}}
+|{{Psychic Island}} 375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Rootitoot}}<br><br>'''Evolution:'''<br>{{Rare}} 1d 2h 30m<br>{{Common|Fail}} 10h
+|{{IslandsList|Psychic Island|Amber Island|Mirror Islands}}
+|[[Albuquirky!]]
+|-
+|{{ImagelinkElements|Rare Sooza}}
+|3
+|500 {{Diamonds}}<br>5,000 {{Starpower}}
+|{{Light Island}} 375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Sooza}}<br><br>'''Evolution:'''<br>{{Rare}} 1d 2h 30m<br>{{Common|Fail}} 10h
+|{{IslandsList|Light Island|Amber Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Rare Thrumble}}
+|3
+|500 {{Diamonds}}<br>5,000 {{Starpower}}
+|{{Bone Island}} 375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Thrumble}}<br><br>'''Evolution:'''<br>{{Rare}} 1d 2h 30m<br>{{Common|Fail}} 10h
+|{{IslandsList|Bone Island|Amber Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Rare Ziggurab}}
+|3
+|500 {{Diamonds}}<br>5,000 {{Starpower}}
+|{{Faerie Island}} 375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Ziggurab}}<br><br>'''Evolution:'''<br>{{Rare}} 1d 2h 30m<br>{{Common|Fail}} 10h
+|{{IslandsList|Faerie Island|Amber Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Rare Wynq}}
+|3
+|500 {{Diamonds}}<br>5,000 {{Starpower}}
+|{{Fire Oasis}} 375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Wynq}}<br><br>'''Evolution:'''<br>{{Rare}} 1d 2h 30m<br>{{Common|Fail}} 10h
+|{{IslandsList|Fire Oasis|Amber Island}}
+| -
+|}
+
+===Rare Quad Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="6"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Tring}}
+|4
+|750 {{Diamonds}}<br>7,500 {{Starpower}}
+|{{Fire Haven}} 562,500 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Tring}}<br><br>'''Evolution:'''<br>{{Rare}} 2d 4h 30m<br>{{Common|Fail}} 20h
+|{{IslandsList|Fire Haven|Amber Island}}
+|-
+|{{ImagelinkElements|Rare Bisonorus}}
+|4
+|10,000 {{Starpower}}
+|{{Psychic Island}} 843,750 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Bisonorus}}<br><br>'''Evolution:'''<br>{{Rare}} 2d 4h 30m<br>{{Common|Fail}} 20h
+|{{IslandsList|Psychic Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Yelmut}}
+|4
+|10,000 {{Starpower}}
+|{{Light Island}} 843,750 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Yelmut}}<br><br>'''Evolution:'''<br>{{Rare}} 2d 4h 30m<br>{{Common|Fail}} 20h
+|{{IslandsList|Light Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Flum Ox}}
+|4
+|10,000 {{Starpower}}
+|{{Bone Island}} 843,750 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Flum Ox}}<br><br>'''Evolution:'''<br>{{Rare}} 2d 4h 30m<br>{{Common|Fail}} 20h
+|{{IslandsList|Bone Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Krillby}}
+|4
+|10,000 {{Starpower}}
+|{{Faerie Island}} 843,750 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Krillby}}<br><br>'''Evolution:'''<br>{{Rare}} 2d 4h 30m<br>{{Common|Fail}} 20h
+|{{IslandsList|Faerie Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Sneyser}}
+|4
+|750 {{Diamonds}}<br>7,500 {{Starpower}}
+|{{Fire Oasis}} 562,500 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Sneyser}}<br><br>'''Evolution:'''<br>{{Rare}} 2d 4h 30m<br>{{Common|Fail}} 20h
+|{{IslandsList|Fire Oasis|Amber Island}}
+|-
+|{{ImagelinkElements|Rare Edamimi}}
+|4
+|10,000 {{Starpower}}
+|{{Psychic Island}} 843,750 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Edamimi}}<br><br>'''Evolution:'''<br>{{Rare}} 2d 4h 30m<br>{{Common|Fail}} 20h
+|{{IslandsList|Psychic Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare PongPing}}
+|4
+|10,000 {{Starpower}}
+|{{Faerie Island}} 843,750 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare PongPing}}<br><br>'''Evolution:'''<br>{{Rare}} 2d 4h 30m<br>{{Common|Fail}} 20h
+|{{IslandsList|Faerie Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Incisaur}}
+|4
+|10,000 {{Starpower}}
+|{{Bone Island}} 843,750 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Incisaur}}<br><br>'''Evolution:'''<br>{{Rare}} 2d 4h 30m<br>{{Common|Fail}} 20h
+|{{IslandsList|Bone Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Tiawa}}
+|4
+|10,000 {{Starpower}}
+|{{Light Island}} 843,750 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Tiawa}}<br><br>'''Evolution:'''<br>{{Rare}} 2d 4h 30m<br>{{Common|Fail}} 20h
+|{{IslandsList|Light Island|Amber Island|Mirror Islands}}
+|}
+
+===Rare Quint Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="6"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Candelavra}}
+|5
+|15,000 {{Starpower}}
+|{{Fire Haven}} 1,406,250{{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Candelavra}}<br><br>'''Evolution:'''<br>{{Rare}} 3d 23h 30m<br>{{Common|Fail}} 1d 16h
+|{{IslandsList|Fire Haven|Amber Island}}
+|-
+|{{ImagelinkElements|Rare Drummidary}}
+|5
+|15,000 {{Starpower}}
+|{{Light Island}} 1,406,250{{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Drummidary}}<br><br>'''Evolution:'''<br>{{Rare}} 3d 23h 30m<br>{{Common|Fail}} 1d 16h
+|{{IslandsList|Light Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Bowhead}}
+|5
+|15,000 {{Starpower}}
+|{{Psychic Island}} 1,406,250{{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Bowhead}}<br><br>'''Evolution:'''<br>{{Rare}} 3d 23h 30m<br>{{Common|Fail}} 1d 16h
+|{{IslandsList|Psychic Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Tuskski}}
+|5
+|15,000 {{Starpower}}
+|{{Faerie Island}} 1,406,250{{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Tuskski}}<br><br>'''Evolution:'''<br>{{Rare}} 3d 23h 30m<br>{{Common|Fail}} 1d 16h
+|{{IslandsList|Faerie Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Gnarls}}
+|5
+|15,000 {{Starpower}}
+|{{Bone Island}} 1,406,250{{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|'''Breeding:'''<br>{{TimeLookup|Rare Gnarls}}<br><br>'''Evolution:'''<br>{{Rare}} 3d 23h 30m<br>{{Common|Fail}} 1d 16h
+|{{IslandsList|Bone Island|Amber Island|Mirror Islands}}
+|}
+
+==List of Epic Fire Monsters==
+'''Note:''' Epic Fire Monsters have different breeding combinations unlike their Common and Rare counterparts. Additionally, all Epic Fire Monsters are also obtained on [[Amber Island]] by evolving its Common or Rare variant in the [[Crucible|Enhanced Crucible]].
+===Epic Single Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Kayna}}
+|1
+|300 {{Diamonds}}
+|225,000 {{Coins}}<br>{{Amber Island}} 10 {{Relics}}
+|{{ComboLookup|Epic Kayna}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Kayna}}<br><br>'''Evolution:'''<br>{{Epic}} 15h<br>{{Common|Fail}} 3h 30m<br>{{Rare|Fail}} 4h
+|{{IslandsList|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Amber Island|Mirror Islands}}
+|}
+===Epic Double Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Epic Glowl}}
+|2
+|500 {{Diamonds}}
+|375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|{{ComboLookup|Epic Glowl}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Glowl}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 1h<br>{{Common|Fail}} 5h<br>{{Rare|Fail}} 6h 45m
+|{{IslandsList|Fire Haven|Fire Oasis|Amber Island}}
+| -
+|-
+|{{ImagelinkElements|Epic Flowah}}
+|2
+|500 {{Diamonds}}
+|375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|{{ComboLookup|Epic Flowah}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Flowah}}<br><br>'''Evolution:'''<br>{{Epic}} 17h<br>{{Common|Fail}} 5h<br>{{Rare|Fail}} 6h 45m
+|{{IslandsList|Fire Haven|Light Island|Psychic Island|Amber Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Epic Stogg}}
+|2
+|500 {{Diamonds}}
+|375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|{{ComboLookup|Epic Stogg}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Stogg}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 5h<br>{{Common|Fail}} 5h<br>{{Rare|Fail}} 6h 45m
+|{{IslandsList|Fire Haven|Faerie Island|Bone Island|Amber Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Epic Phangler}}
+|2
+|500 {{Diamonds}}
+|375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|{{ComboLookup|Epic Phangler}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Phangler}}<br><br>'''Evolution:'''<br>{{Epic}} 23h<br>{{Common|Fail}} 5h<br>{{Rare|Fail}} 6h 45m
+|{{IslandsList|Fire Oasis|Psychic Island|Bone Island|Amber Island|Mirror Islands}}
+|[[BlitherPhish]]
+|-
+|{{ImagelinkElements|Epic Boskus}}
+|2
+|500 {{Diamonds}}
+|375,000 {{Coins}}<br>{{Amber Island}} 15 {{Relics}}
+|{{ComboLookup|Epic Boskus}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Boskus}}<br><br>'''Evolution:'''<br>{{Epic}} 19h<br>{{Common|Fail}} 5h<br>{{Rare|Fail}} 6h 45m
+|{{IslandsList|Fire Oasis|Light Island|Faerie Island|Amber Island|Mirror Islands}}
+| -
+|}
+
+===Epic Triple Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Barrb}}
+|3
+|750 {{Diamonds}}
+|{{Fire Haven}} 562,500 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ComboLookup|Epic Barrb}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Barrb}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 15h<br>{{Common|Fail}} 10h<br>{{Rare|Fail}} 13h 15m
+|{{IslandsList|Fire Haven|Amber Island}}
+|-
+|{{ImagelinkElements|Epic Floogull}}
+|3
+|750 {{Diamonds}}
+|{{Fire Haven}} 562,500 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ComboLookup|Epic Floogull}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Floogull}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 13h<br>{{Common|Fail}} 10h<br>{{Rare|Fail}} 13h 15m
+|{{IslandsList|Fire Haven|Amber Island}}
+|-
+|{{ImagelinkElements|Epic Whaddle}}
+|3
+|750 {{Diamonds}}
+|{{Fire Oasis}} 562,500 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ComboLookup|Epic Whaddle}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Whaddle}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 1h<br>{{Common|Fail}} 10h<br>{{Rare|Fail}} 13h 15m
+|{{IslandsList|Fire Oasis|Amber Island}}
+|-
+|{{ImagelinkElements|Epic Woolabee}}
+|3
+|750 {{Diamonds}}
+|{{Fire Oasis}} 562,500 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ComboLookup|Epic Woolabee}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Woolabee}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 19h<br>{{Common|Fail}} 10h<br>{{Rare|Fail}} 13h 15m
+|{{IslandsList|Fire Oasis|Amber Island}}
+|-
+|{{ImagelinkElements|Epic Repatillo}}
+|3
+|750 {{Diamonds}}
+|{{Fire Haven}} 562,500 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ComboLookup|Epic Repatillo}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Repatillo}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 9h<br>{{Common|Fail}} 10h<br>{{Rare|Fail}} 13h 15m
+|{{IslandsList|Fire Haven|Amber Island}}
+|-
+|{{ImagelinkElements|Epic Rootitoot}}
+|3
+|750 {{Diamonds}}
+|{{Psychic Island}} 562,000 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ComboLookup|Epic Rootitoot}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Rootitoot}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 11h<br>{{Common|Fail}} 10h<br>{{Rare|Fail}} 13h 15m
+|{{IslandsList|Psychic Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Sooza}}
+|3
+|750 {{Diamonds}}
+|{{Light Island}} 562,000 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ComboLookup|Epic Sooza}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Sooza}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 3h<br>{{Common|Fail}} 10h<br>{{Rare|Fail}} 13h 15m
+|{{IslandsList|Light Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Thrumble}}
+|3
+|750 {{Diamonds}}
+|{{Bone Island}} 562,500 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ComboLookup|Epic Thrumble}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Thrumble}}<br><br>'''Evolution:'''<br>{{Epic}} {{HoverText|hovertext=Epic Thrumble's evolution time is different from its breeding time, likely due to an oversight|text=1d 11h}}<br>{{Common|Fail}} 10h<br>{{Rare|Fail}} 13h 15m
+|{{IslandsList|Bone Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Ziggurab}}
+|3
+|750 {{Diamonds}}
+|{{Faerie Island}} 562,500 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ComboLookup|Epic Ziggurab}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Ziggurab}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 11h<br>{{Common|Fail}} 10h<br>{{Rare|Fail}} 13h 15m
+|{{IslandsList|Faerie Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Wynq}}
+|3
+|750 {{Diamonds}}
+|{{Fire Oasis}} 562,500 {{Coins}}<br>{{Amber Island}} 20 {{Relics}}
+|{{ComboLookup|Epic Wynq}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Wynq}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 5h<br>{{Common|Fail}} 10h<br>{{Rare|Fail}} 13h 15m
+|{{IslandsList|Fire Oasis|Amber Island}}
+|}
+
+===Epic Quad Element=== 
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Tring}}
+|4
+|1,000 {{Diamonds}}
+|{{Fire Haven}} 750,000 {{Coins}}<br>{{Amber Island}} 25 {{Relics}}
+|{{ComboLookup|Epic Tring}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Tring}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 21h<br>{{Common|Fail}} 20h<br>{{Rare|Fail}} 1d 2h 15m
+|{{IslandsList|Fire Haven|Amber Island}}
+|-
+|{{ImagelinkElements|Epic Bisonorus}}
+|4
+|1,250 {{Diamonds}}
+|{{Psychic Island}} 937,500 {{Coins}}<br>{{Amber Island}} 25 {{Relics}}
+|{{ComboLookup|Epic Bisonorus}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Bisonorus}}<br><br>'''Evolution:'''<br>{{Epic}} 2d 3h<br>{{Common|Fail}} 20h<br>{{Rare|Fail}} 1d 2h 15m
+|{{IslandsList|Psychic Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Yelmut}}
+|4
+|1,250 {{Diamonds}}
+|{{Light Island}} 937,500 {{Coins}}<br>{{Amber Island}} 25 {{Relics}}
+|{{ComboLookup|Epic Yelmut}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Yelmut}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 15h<br>{{Common|Fail}} 20h<br>{{Rare|Fail}} 1d 2h 15m
+|{{IslandsList|Light Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Flum Ox}}
+|4
+|1,250 {{Diamonds}}
+|{{Bone Island}} 937,500 {{Coins}}<br>{{Amber Island}} 25 {{Relics}}
+|{{ComboLookup|Epic Flum Ox}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Flum Ox}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 13h<br>{{Common|Fail}} 20h<br>{{Rare|Fail}} 1d 2h 15m
+|{{IslandsList|Bone Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Krillby}}
+|4
+|1,250 {{Diamonds}}
+|{{Faerie Island}} 937,500 {{Coins}}<br>{{Amber Island}} 25 {{Relics}}
+|{{ComboLookup|Epic Krillby}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Krillby}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 19h<br>{{Common|Fail}} 20h<br>{{Rare|Fail}} 1d 2h 15m
+|{{IslandsList|Faerie Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Sneyser}}
+|4
+|1,000 {{Diamonds}}
+|{{Fire Oasis}} 750,000 {{Coins}}<br>{{Amber Island}} 25 {{Relics}}
+|{{ComboLookup|Epic Sneyser}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Sneyser}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 17h<br>{{Common|Fail}} 20h<br>{{Rare|Fail}} 1d 2h 15m
+|{{IslandsList|Fire Oasis|Amber Island}}
+|-
+|{{ImagelinkElements|Epic Edamimi}}
+|4
+|1,250 {{Diamonds}}
+|{{Psychic Island}} 937,500 {{Coins}}<br>{{Amber Island}} 25 {{Relics}}
+|{{ComboLookup|Epic Edamimi}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Edamimi}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 21h<br>{{Common|Fail}} 20h<br>{{Rare|Fail}} 1d 2h 15m
+|{{IslandsList|Psychic Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic PongPing}}
+|4
+|1,250 {{Diamonds}}
+|{{Faerie Island}} 937,500 {{Coins}}<br>{{Amber Island}} 25 {{Relics}}
+|{{ComboLookup|Epic PongPing}}
+|'''Breeding:'''<br>{{TimeLookup|Epic PongPing}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 23h<br>{{Common|Fail}} 20h<br>{{Rare|Fail}} 1d 2h 15m
+|{{IslandsList|Faerie Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Incisaur}}
+|4
+|1,250 {{Diamonds}}
+|{{Bone Island}} 937,500 {{Coins}}<br>{{Amber Island}} 25 {{Relics}}
+|{{ComboLookup|Epic Incisaur}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Incisaur}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 17h<br>{{Common|Fail}} 20h<br>{{Rare|Fail}} 1d 2h 15m
+|{{IslandsList|Bone Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Tiawa}}
+|4
+|1,250 {{Diamonds}}
+|{{Light Island}} 937,500 {{Coins}}<br>{{Amber Island}} 25 {{Relics}}
+|{{ComboLookup|Epic Tiawa}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Tiawa}}<br><br>'''Evolution:'''<br>{{Epic}} 2d 1h<br>{{Common|Fail}} 20h<br>{{Rare|Fail}} 1d 2h 15m
+|{{IslandsList|Light Island|Amber Island|Mirror Islands}}
+|}
+===Epic Quint Element=== 
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Candelavra}}
+|5
+|1,750 {{Diamonds}}
+|{{Fire Haven}} 1,312,500 {{Coins}}<br>{{Amber Island}} 30 {{Relics}}
+|{{ComboLookup|Epic Candelavra}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Candelavra}}<br><br>'''Evolution:'''<br>{{Epic}} 2d 5h<br>{{Common|Fail}} 1d 16h<br>{{Rare|Fail}} 1d 23h 45m
+|{{IslandsList|Fire Haven|Amber Island}}
+|-
+|{{ImagelinkElements|Epic Drummidary}}
+|5
+|1,750 {{Diamonds}}
+|{{Light Island}} 1,312,500 {{Coins}}<br>{{Amber Island}} 30 {{Relics}}
+|{{ComboLookup|Epic Drummidary}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Drummidary}}<br><br>'''Evolution:'''<br>{{Epic}} 2d 1h<br>{{Common|Fail}} 1d 16h<br>{{Rare|Fail}} 1d 23h 45m
+|{{IslandsList|Light Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Bowhead}}
+|5
+|1,750 {{Diamonds}}
+|{{Psychic Island}} 1,312,500 {{Coins}}<br>{{Amber Island}} 30 {{Relics}}
+|{{ComboLookup|Epic Bowhead}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Bowhead}}<br><br>'''Evolution:'''<br>{{Epic}} 2d 3h<br>{{Common|Fail}} 1d 16h<br>{{Rare|Fail}} 1d 23h 45m
+|{{IslandsList|Psychic Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Tuskski}}
+|5
+|1,750 {{Diamonds}}
+|{{Faerie Island}} 1,312,500 {{Coins}}<br>{{Amber Island}} 30 {{Relics}}
+|{{ComboLookup|Epic Tuskski}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Tuskski}}<br><br>'''Evolution:'''<br>{{Epic}} 2d 7h<br>{{Common|Fail}} 1d 16h<br>{{Rare|Fail}} 1d 23h 45m
+|{{IslandsList|Faerie Island|Amber Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Gnarl}}
+|5
+|1,750 {{Diamonds}}
+|{{Bone Island}} 1,312,500 {{Coins}}<br>{{Amber Island}} 30 {{Relics}}
+|{{ComboLookup|Epic Gnarl}}
+|'''Breeding:'''<br>{{TimeLookup|Epic Gnarl}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 23h<br>{{Common|Fail}} 1d 16h<br>{{Rare|Fail}} 1d 23h 45m
+|{{IslandsList|Bone Island|Amber Island|Mirror Islands}}
+|}
+
+==Notes== 
+*The Fire-Elemental Monsters changed from the [[Natural]] Class to the Fire Class on March 24th, 2020. [https://x.com/SingingMonsters/status/1177642836885491714 Several Twitter replies] from [[Big Blue Bubble Inc.|Big Blue Bubble]] confirmed that the Fire Monsters belonged to their own class, prior to the change in the game. Fire Monster images in the Fan Kit were moved to their own folder to reflect this.
+*Most of the Fire Monsters first appeared in [[My Singing Monsters: Dawn of Fire|''My Singing Monsters: Dawn of Fire'']], the prequel to the original My Singing Monsters.
+**The few exceptions to this include [[Kayna]], who appeared on [[Tribal Island]] first (and with it introducing the Fire Monsters as a whole), as well as [[Bowhead]], [[Tuskski]], and [[Gnarls]] which first debuted on [[Amber Island]] before later being added to ''Dawn of Fire''.
+**[[PongPing]] uniquely appeared in both ''Dawn of Fire'' and the original at the same time.
+*There is no guarantee that you will breed a Double-Element Fire Monster, unlike the Natural Monsters. This also applies to the Magical Monsters.
+*A group of Fire Monsters of different species is called a Bondfire. This was confirmed in the season 1 finale of Quick Questions with Monster-Handler Tyson.
+*The Fire Monsters had a lifespan of new Monsters last 3,849 days if you count Dawn of Fire. Spanning 10 years, 6 months, and 16 days. If you start from the release of Fire Haven, it lasted for 2,330 days.
+*In the 3.3 update, the sell prices of the Fire Monsters have been reduced.
+**Kayna's sell price is reduced from 100,000{{Coins}} to 22,500{{Coins}}.
+**The Double-Element Fire Monsters' sell prices have been reduced from 250,000{{Coins}} to 112,500{{Coins}}.
+**The Triple-Element Fire Monsters' sell prices have been reduced from 1,000,000{{Coins}} to 225,000{{Coins}}.
+**The Quad-Element Fire Monsters' sell prices have been reduced from 2,000,000{{Coins}} to 450,000{{Coins}}.
+*The Fire Quints made their debuts in the series in the in-game order of elements if read right to left (Cold, Water, Earth, Plant, and Air).
+**Candelavra lacks the Cold Element, and came first.
+**Drummidary lacks the Water Element, and came second.
+**Bowhead lacks the Earth Element, and came third.
+**Tuskski lacks the Plant Element, and came fourth.
+**Gnarls lacks the Air Element, and came fifth.
+*Their breeding/incubation times are the same as their DoF teleportation times (with the exception of Party Island).
+*Interestingly, almost every Rare Fire Quad has the color blue somewhere in their design.
+**This is likely to contrast with the mostly orange tones of their Common counterparts, as blue is the [[wikipedia:Complementary colors#Traditional color model|traditional complementary color]] of orange.
+*No Fire Monster is 1x1 tile in size.
+**Other classes that share this trait are [[Ethereal Monsters]], [[Titansouls]], [[Paironormal Monsters]], [[Legendary Monsters]], [[Supernatural Monsters]], and [[Celestials]].
+*If the formerly Amber Island exclusive monsters are on the Magical Islands and Fire Haven (with Candelavra), they like StarShop Decorations.
+*Fire Monsters - one of several monster classes and the biggest class, all representatives of which can be found on one island, in this case [[Amber Island]].
+**Other classes that follow this are [[Seasonal Monsters]] on [[Seasonal Shanty]], [[Mythical Monsters]] on [[Mythical Island]], [[Dipsters]], [[Paironormal Monsters]] on [[Paironormal Carnival]], and [[Supernatural Monsters]] on [[Wublin Island]] (not counting the variation, since [[Epic Wubbox]] hasn't appeared there yet).
+
+{{Navbox Classes|Common}}
+[[ru:Огненные Монстры]]
+[[Category:Fire Monsters|Fire Monsters]]
+[[Category:Classes]]

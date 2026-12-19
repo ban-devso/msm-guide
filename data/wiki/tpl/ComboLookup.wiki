@@ -1,0 +1,364 @@
+<includeonly><onlyinclude>{{#switch:{{{1|}}} 
+<!--Natural Monsters-->
+|Dandidoo|Rare Dandidoo     = {{SimpleBreedingCombo|Tweedle|Potbelly}}
+|Cybop|Rare Cybop           = {{SimpleBreedingCombo|Tweedle|Noggin}}
+|Quibble|Rare Quibble       = {{SimpleBreedingCombo|Tweedle|Toe Jammer}}
+|Pango|Rare Pango           = {{SimpleBreedingCombo|Tweedle|Mammott}}
+|Shrubb|Rare Shrubb         = {{SimpleBreedingCombo|Potbelly|Noggin}}
+|Oaktopus|Rare Oaktopus     = {{SimpleBreedingCombo|Potbelly|Toe Jammer}}
+|Furcorn|Rare Furcorn       = {{SimpleBreedingCombo|Potbelly|Mammott}}
+|Fwog|Rare Fwog             = {{SimpleBreedingCombo|Noggin|Toe Jammer}}
+|Drumpler|Rare Drumpler     = {{SimpleBreedingCombo|Noggin|Mammott}}
+|Maw|Rare Maw               = {{SimpleBreedingCombo|Toe Jammer|Mammott}}
+|Reedling|Rare Reedling     = {{SimpleBreedingCombo|Noggin|Dandidoo}}
+|Spunge|Rare Spunge         = {{SimpleBreedingCombo|Toe Jammer|Dandidoo}}
+|Thumpies|Rare Thumpies     = {{SimpleBreedingCombo|Mammott|Dandidoo}}
+|Scups|Rare Scups           = {{SimpleBreedingCombo|Noggin|Quibble}}
+|PomPom|Rare PomPom         = {{SimpleBreedingCombo|Noggin|Pango}}
+|Congle|Rare Congle         = {{SimpleBreedingCombo|Toe Jammer|Pango}}
+|Pummel|Rare Pummel         = {{SimpleBreedingCombo|Noggin|Oaktopus}}
+|Clamble|Rare Clamble       = {{SimpleBreedingCombo|Noggin|Furcorn}}
+|Bowgart|Rare Bowgart       = {{SimpleBreedingCombo|Toe Jammer|Furcorn}}
+|T-Rox|Rare T-Rox           = {{SimpleBreedingCombo|Noggin|Maw}}
+|Shellbeat|Rare Shellbeat   = {{SimpleBreedingCombo|Noggin|Spunge}}
+|Quarrister|Rare Quarrister = {{SimpleBreedingCombo|Noggin|Thumpies}}
+|Deedge|Rare Deedge         = {{SimpleBreedingCombo|Toe Jammer|Thumpies}}
+|Riff|Rare Riff             = {{SimpleBreedingCombo|Noggin|Congle}}
+|Entbrat|Rare Entbrat       = {{SimpleBreedingCombo|Noggin|Bowgart}}
+|Rare Tweedle               = {{SimpleBreedingCombo|Rare Single|Air}}
+|Rare Potbelly              = {{SimpleBreedingCombo|Rare Single|Plant}}<br><hr>{{SimpleBreedingCombo|island=Shugabush Island|Shugabush|Potbelly}}
+|Rare Noggin                = {{SimpleBreedingCombo|Rare Single|Earth}}
+|Rare Toe Jammer            = {{SimpleBreedingCombo|Rare Single|Water}}
+|Rare Mammott               = {{SimpleBreedingCombo|Rare Single|Cold}}<br><hr>{{SimpleBreedingCombo|island=Shugabush Island|Shugabush|Mammott}}
+|Epic Tweedle               = {{SimpleBreedingCombo|island=Cold Island|Deedge|Dandidoo}}<br>{{SimpleBreedingCombo|island=Air Island|Riff|Cybop}}<br>{{SimpleBreedingCombo|island=Water Island|Shellbeat|Quibble}}<br>{{SimpleBreedingCombo|island=Earth Island|Quarrister|Pango}}<br>{{SimpleBreedingCombo|island=Fire Haven|Tring|Shrubb}}<br>{{SimpleBreedingCombo|island=Fire Oasis|Sneyser|Maw}}
+|Epic Potbelly              = {{SimpleBreedingCombo|island=Plant Island|Entbrat|Shrubb}}<br>{{SimpleBreedingCombo|island=Cold Island|Deedge|Oaktopus}}<br>{{SimpleBreedingCombo|island=Water Island|Shellbeat|Dandidoo}}<br>{{SimpleBreedingCombo|island=Earth Island|Quarrister|Furcorn}}<br>{{SimpleBreedingCombo|island=Shugabush Island|Shugabush|Furcorn}}<br>{{SimpleBreedingCombo|island=Fire Haven|Tring|Cybop}}<br>{{SimpleBreedingCombo|island=Light Island|Blow't|Boskus}}<br>{{SimpleBreedingCombo|island=Psychic Island|Gloptic|Phangler}}
+|Epic Noggin                = {{SimpleBreedingCombo|island=Plant Island|Entbrat|Fwog}}<br>{{SimpleBreedingCombo|island=Air Island|Riff|Drumpler}}<br>{{SimpleBreedingCombo|island=Water Island|Shellbeat|Shrubb}}<br>{{SimpleBreedingCombo|island=Earth Island|Quarrister|Cybop}}<br>{{SimpleBreedingCombo|island=Fire Haven|Tring|Dandidoo}}<br>{{SimpleBreedingCombo|island=Faerie Island|Pladdie|Boskus}}<br>{{SimpleBreedingCombo|island=Bone Island|Plinkajou|Phangler}}
+|Epic Toe Jammer            = {{SimpleBreedingCombo|island=Plant Island|Entbrat|Oaktopus}}<br>{{SimpleBreedingCombo|island=Cold Island|Deedge|Quibble}}<br>{{SimpleBreedingCombo|island=Air Island|Riff|Maw}}<br>{{SimpleBreedingCombo|island=Water Island|Shellbeat|Fwog}}<br>{{SimpleBreedingCombo|island=Fire Oasis|Sneyser|Pango}}<br>{{SimpleBreedingCombo|island=Psychic Island|Gloptic|Flowah}}<br>{{SimpleBreedingCombo|island=Bone Island|Plinkajou|Stogg}}
+|Epic Mammott               = {{SimpleBreedingCombo|island=Plant Island|Entbrat|Furcorn}}<br>{{SimpleBreedingCombo|island=Cold Island|Deedge|Maw}}<br>{{SimpleBreedingCombo|island=Air Island|Riff|Pango}}<br>{{SimpleBreedingCombo|island=Earth Island|Quarrister|Drumpler}}<br>{{SimpleBreedingCombo|island=Shugabush Island|Shugabush|Oaktopus}}<br>{{SimpleBreedingCombo|island=Fire Oasis|Sneyser|Quibble}}<br>{{SimpleBreedingCombo|island=Light Island|Blow't|Flowah}}<br>{{SimpleBreedingCombo|island=Faerie Island|Pladdie|Stogg}}
+|Epic Dandidoo              = {{SimpleBreedingCombo|island=Cold Island|Bowgart|Quibble}}<br>{{SimpleBreedingCombo|island=Water Island|Pummel|Cybop}}<br>{{SimpleBreedingCombo|island=Earth Island|Clamble|Pango}}<br>{{SimpleBreedingCombo|island=Fire Haven|Reedling|Flowah}}
+|Epic Cybop                 = {{SimpleBreedingCombo|island=Air Island|Congle|Drumpler}}<br>{{SimpleBreedingCombo|island=Water Island|Scups|Dandidoo}}<br>{{SimpleBreedingCombo|island=Earth Island|PomPom|Shrubb}}<br>{{SimpleBreedingCombo|island=Fire Haven|Reedling|Stogg}}
+|Epic Quibble               = {{SimpleBreedingCombo|island=Cold Island|Congle|Dandidoo}}<br>{{SimpleBreedingCombo|island=Air Island|Scups|Maw}}<br>{{SimpleBreedingCombo|island=Water Island|Spunge|Shrubb}}<br>{{SimpleBreedingCombo|island=Shugabush Island|Shugabush|PomPom}}<br>{{SimpleBreedingCombo|island=Fire Oasis|Wynq|Pango}}
+|Epic Pango                 = {{SimpleBreedingCombo|island=Cold Island|Thumpies|Oaktopus}}<br>{{SimpleBreedingCombo|island=Air Island|Congle|Cybop}}<br>{{SimpleBreedingCombo|island=Earth Island|Reedling|Furcorn}}<br>{{SimpleBreedingCombo|island=Fire Oasis|Whaddle|Maw}}
+|Epic Shrubb                = {{SimpleBreedingCombo|island=Plant Island|T-Rox|Oaktopus}}<br>{{SimpleBreedingCombo|island=Water Island|Reedling|Quibble}}<br>{{SimpleBreedingCombo|island=Earth Island|PomPom|Dandidoo}}<br>{{SimpleBreedingCombo|island=Fire Haven|Barrb|Cybop}}
+|Epic Oaktopus              = {{SimpleBreedingCombo|island=Plant Island|Bowgart|Shrubb}}<br>{{SimpleBreedingCombo|island=Cold Island|Spunge|Pango}}<br>{{SimpleBreedingCombo|island=Water Island|Reedling|Fwog}}<br>{{SimpleBreedingCombo|island=Shugabush Island|Shugabush|Quibble}}<br>{{SimpleBreedingCombo|island=Psychic Island|Rootitoot|Bonkers}}
+|Epic Furcorn               = {{SimpleBreedingCombo|island=Plant Island|Clamble|Fwog}}<br>{{SimpleBreedingCombo|island=Cold Island|Spunge|Maw}}<br>{{SimpleBreedingCombo|island=Earth Island|Thumpies|Drumpler}}<br>{{SimpleBreedingCombo|island=Shugabush Island|Shugabush|Deedge}}<br>{{SimpleBreedingCombo|island=Light Island|Sooza|Pluckbill}}
+|Epic Fwog                  = {{SimpleBreedingCombo|island=Plant Island|Pummel|Furcorn}}<br>{{SimpleBreedingCombo|island=Air Island|Scups|Pango}}<br>{{SimpleBreedingCombo|island=Water Island|Reedling|Oaktopus}}<br>{{SimpleBreedingCombo|island=Bone Island|Thrumble|Denchuhs}}
+|Epic Drumpler              = {{SimpleBreedingCombo|island=Plant Island|Clamble|Maw}}<br>{{SimpleBreedingCombo|island=Air Island|PomPom|Fwog}}<br>{{SimpleBreedingCombo|island=Earth Island|Thumpies|Cybop}}<br>{{SimpleBreedingCombo|island=Faerie Island|Ziggurab|HippityHop}}
+|Epic Maw                   = {{SimpleBreedingCombo|island=Plant Island|Bowgart|Drumpler}}<br>{{SimpleBreedingCombo|island=Cold Island|Spunge|Furcorn}}<br>{{SimpleBreedingCombo|island=Air Island|T-Rox|Quibble}}<br>{{SimpleBreedingCombo|island=Fire Oasis|Whaddle|Pango}}
+|Epic Reedling              = {{SimpleBreedingCombo|island=Water Island|Spunge|Fwog}}<br>{{SimpleBreedingCombo|island=Earth Island|Thumpies|Shrubb}}<br>{{SimpleBreedingCombo|island=Fire Haven|Repatillo|Cybop}}
+|Epic Spunge                = {{SimpleBreedingCombo|island=Cold Island|Thumpies|Quibble}}<br>{{SimpleBreedingCombo|island=Water Island|Scups|Oaktopus}}
+|Epic Thumpies              = {{SimpleBreedingCombo|island=Cold Island|Congle|Oaktopus}}<br>{{SimpleBreedingCombo|island=Earth Island|Reedling|Pango}}
+|Epic Scups                 = {{SimpleBreedingCombo|island=Air Island|PomPom|Maw}}<br>{{SimpleBreedingCombo|island=Water Island|Pummel|Dandidoo}}
+|Epic PomPom                = {{SimpleBreedingCombo|island=Air Island|T-Rox|Cybop}}<br>{{SimpleBreedingCombo|island=Earth Island|Reedling|Drumpler}}<br>{{SimpleBreedingCombo|island=Shugabush Island|Shugabush|Mammott}}
+|Epic Congle                = {{SimpleBreedingCombo|island=Cold Island|Thumpies|Maw}}<br>{{SimpleBreedingCombo|island=Air Island|Scups|Drumpler}}<br>{{SimpleBreedingCombo|island=Fire Oasis|Woolabee|Quibble}}
+|Epic Pummel                = {{SimpleBreedingCombo|island=Plant Island|Bowgart|Fwog}}<br>{{SimpleBreedingCombo|island=Water Island|Scups|Shrubb}}
+|Epic Clamble               = {{SimpleBreedingCombo|island=Plant Island|Pummel|Maw}}<br>{{SimpleBreedingCombo|island=Earth Island|PomPom|Furcorn}}
+|Epic Bowgart               = {{SimpleBreedingCombo|island=Plant Island|Clamble|Oaktopus}}<br>{{SimpleBreedingCombo|island=Cold Island|Congle|Furcorn}}
+|Epic T-Rox                 = {{SimpleBreedingCombo|island=Plant Island|Pummel|Drumpler}}<br>{{SimpleBreedingCombo|island=Air Island|Congle|Fwog}}
+|Epic Shellbeat             = {{SimpleBreedingCombo|Spunge|Cybop}}
+|Epic Quarrister            = {{SimpleBreedingCombo|Clamble|Dandidoo}}
+|Epic Deedge                = {{SimpleBreedingCombo|island=Cold Island|Bowgart|Pango}}<br>{{SimpleBreedingCombo|island=Shugabush Island|Shugabush|Potbelly}}
+|Epic Riff                  = {{SimpleBreedingCombo|PomPom|Quibble}}
+|Epic Entbrat               = {{SimpleBreedingCombo|T-Rox|Shrubb}}
+<!--Fire Monsters-->
+|Glowl|Rare Glowl         = {{SimpleBreedingCombo|Kayna|Tweedle}}
+|Flowah|Rare Flowah       = {{SimpleBreedingCombo|Kayna|Potbelly}}
+|Stogg|Rare Stogg         = {{SimpleBreedingCombo|Kayna|Noggin}}
+|Phangler|Rare Phangler   = {{SimpleBreedingCombo|Kayna|Toe Jammer}}
+|Boskus|Rare Boskus       = {{SimpleBreedingCombo|Kayna|Mammott}}
+|Barrb|Rare Barrb         = {{SimpleBreedingCombo|Glowl|Potbelly}}
+|Floogull|Rare Floogull   = {{SimpleBreedingCombo|Glowl|Noggin}}
+|Whaddle|Rare Whaddle     = {{SimpleBreedingCombo|Glowl|Toe Jammer}}
+|Woolabee|Rare Woolabee   = {{SimpleBreedingCombo|Glowl|Mammott}}
+|Repatillo|Rare Repatillo = {{SimpleBreedingCombo|Flowah|Noggin}}
+|Rootitoot|Rare Rootitoot = {{SimpleBreedingCombo|Flowah|Toe Jammer}}
+|Sooza|Rare Sooza         = {{SimpleBreedingCombo|Flowah|Mammott}}
+|Thrumble|Rare Thrumble   = {{SimpleBreedingCombo|Phangler|Noggin}}
+|Ziggurab|Rare Ziggurab   = {{SimpleBreedingCombo|Boskus|Noggin}}
+|Wynq|Rare Wynq           = {{SimpleBreedingCombo|Boskus|Toe Jammer}}
+|Tring|Rare Tring         = {{SimpleBreedingCombo|Barrb|Noggin}}
+|Sneyser|Rare Sneyser     = {{SimpleBreedingCombo|Woolabee|Toe Jammer}}
+|Rare Kayna               = {{SimpleBreedingCombo|Rare Single|Fire}}
+|Epic Kayna               = {{SimpleBreedingCombo|island=Fire Haven|Tring|Stogg}}<br>{{SimpleBreedingCombo|island=Fire Oasis|Sneyser|Phangler}}<br>{{SimpleBreedingCombo|island=Light Island|Blow't|Furcorn}}<br>{{SimpleBreedingCombo|island=Psychic Island|Gloptic|Oaktopus}}<br>{{SimpleBreedingCombo|island=Faerie Island|Pladdie|Drumpler}}<br>{{SimpleBreedingCombo|island=Bone Island|Plinkajou|Fwog}}
+|Epic Glowl               = {{SimpleBreedingCombo|island=Fire Haven|Floogull|Dandidoo}}<br>{{SimpleBreedingCombo|island=Fire Oasis|Wynq|Quibble}}
+|Epic Flowah              = {{SimpleBreedingCombo|island=Fire Haven|Barrb|Shrubb}}<br>{{SimpleBreedingCombo|island=Light Island|Fiddlement|Gob}}<br>{{SimpleBreedingCombo|island=Psychic Island|Rooba|Poppette}}
+|Epic Stogg               = {{SimpleBreedingCombo|island=Fire Haven|Repatillo|Glowl}}<br>{{SimpleBreedingCombo|island=Faerie Island|Bridg-it|Squot}}<br>{{SimpleBreedingCombo|island=Bone Island|Withur|Phangler}}
+|Epic Phangler            = {{SimpleBreedingCombo|island=Fire Oasis|Congle|Glowl}}<br>{{SimpleBreedingCombo|island=Psychic Island|Tapricorn|Yuggler}}<br>{{SimpleBreedingCombo|island=Bone Island|Banjaw|Peckidna}}
+|Epic Boskus              = {{SimpleBreedingCombo|island=Fire Oasis|Woolabee|Maw}}<br>{{SimpleBreedingCombo|island=Light Island|TooToo|Bulbo}}<br>{{SimpleBreedingCombo|island=Faerie Island|Cantorell|Wimmzies}}
+|Epic Barrb               = {{SimpleBreedingCombo|Floogull|Shrubb}}
+|Epic Floogull            = {{SimpleBreedingCombo|Reedling|Glowl}}
+|Epic Whaddle             = {{SimpleBreedingCombo|Congle|Phangler}}
+|Epic Woolabee            = {{SimpleBreedingCombo|Whaddle|Boskus}}
+|Epic Repatillo           = {{SimpleBreedingCombo|Floogull|Flowah}}
+|Epic Rootitoot           = {{SimpleBreedingCombo|Rooba|Oaktopus}}
+|Epic Sooza               = {{SimpleBreedingCombo|TooToo|Boskus}}
+|Epic Thrumble            = {{SimpleBreedingCombo|Uuduk|Denchuhs}}
+|Epic Ziggurab            = {{SimpleBreedingCombo|Bridg-it|Drumpler}}
+|Epic Wynq                = {{SimpleBreedingCombo|Congle|Boskus}}
+|Epic Tring               = {{SimpleBreedingCombo|Barrb|Stogg}}
+|Epic Sneyser             = {{SimpleBreedingCombo|Woolabee|Phangler}}
+|Epic Bisonorus           = {{SimpleBreedingCombo|Gloptic|Kayna}}
+|Epic Yelmut              = {{SimpleBreedingCombo|Blow't|Kayna}}
+|Epic Flum Ox             = {{SimpleBreedingCombo|Plinkajou|Kayna}}
+|Epic Krillby             = {{SimpleBreedingCombo|Pladdie|Kayna}}
+|Epic Edamimi             = {{SimpleBreedingCombo|Gloptic|Potbelly}}
+|Epic PongPing            = {{SimpleBreedingCombo|Pladdie|Floot Fly}}
+|Epic Incisaur            = {{SimpleBreedingCombo|Plinkajou|Clackula}}
+|Epic Tiawa               = {{SimpleBreedingCombo|Blow't|Potbelly}}
+|Epic Mimic               = {{SimpleBreedingCombo|Wynq|Glowl}}
+|Epic Candelavra          = {{SimpleBreedingCombo|Repatillo|Dandidoo}}
+|Epic Drummidary          = {{SimpleBreedingCombo|Blow't|Pluckbill}}
+|Epic Bowhead             = {{SimpleBreedingCombo|Gloptic|Poppette}}
+|Epic Tuskski             = {{SimpleBreedingCombo|Pladdie|Wimmzies}}
+|Epic Gnarl               = {{SimpleBreedingCombo|Plinkajou|Peckidna}}
+<!--Magical Monsters-->
+|Gob|Rare Gob                 = {{SimpleBreedingCombo|Potbelly|Fluoress}}
+|Bulbo|Rare Bulbo             = {{SimpleBreedingCombo|Mammott|Fluoress}}
+|Pluckbill|Rare Pluckbill     = {{SimpleBreedingCombo|Kayna|Fluoress}}
+|Bonkers|Rare Bonkers         = {{SimpleBreedingCombo|Potbelly|Theremind}}
+|Poppette|Rare Poppette       = {{SimpleBreedingCombo|Toe Jammer|Theremind}}
+|Yuggler|Rare Yuggler         = {{SimpleBreedingCombo|Kayna|Theremind}}
+|HippityHop|Rare HippityHop   = {{SimpleBreedingCombo|Noggin|Floot Fly}}
+|Squot|Rare Squot             = {{SimpleBreedingCombo|Mammott|Floot Fly}}
+|Wimmzies|Rare Wimmzies       = {{SimpleBreedingCombo|Kayna|Floot Fly}}
+|Peckidna|Rare Peckidna       = {{SimpleBreedingCombo|Noggin|Clackula}}
+|Denchuhs|Rare Denchuhs       = {{SimpleBreedingCombo|Toe Jammer|Clackula}}
+|Hawlo|Rare Hawlo             = {{SimpleBreedingCombo|Kayna|Clackula}}
+|Xyster|Rare Xyster           = {{SimpleBreedingCombo|Theremind|Clackula}}
+|Cahoot|Rare Cahoot           = {{SimpleBreedingCombo|Theremind|Fluoress}}
+|Déjà-Jin|Rare Déjà-Jin       = {{SimpleBreedingCombo|Theremind|Floot Fly}}
+|Roarick|Rare Roarick         = {{SimpleBreedingCombo|Clackula|Fluoress}}
+|Osstax|Rare Osstax           = {{SimpleBreedingCombo|Clackula|Floot Fly}}
+|Knucklehead|Rare Knucklehead = {{SimpleBreedingCombo|Fluoress|Floot Fly}}
+|Tapricorn|Rare Tapricorn     = {{SimpleBreedingCombo|Bonkers|Toe Jammer}}
+|Spytrap|Rare Spytrap         = {{SimpleBreedingCombo|Gob|Mammott}}
+|Rooba|Rare Rooba             = {{SimpleBreedingCombo|Yuggler|Potbelly}}
+|TooToo|Rare TooToo           = {{SimpleBreedingCombo|Pluckbill|Potbelly}}
+|Withur|Rare Withur           = {{SimpleBreedingCombo|Denchuhs|Noggin}}
+|Cantorell|Rare Cantorell     = {{SimpleBreedingCombo|Squot|Noggin}}
+|Uuduk|Rare Uuduk             = {{SimpleBreedingCombo|Hawlo|Noggin}}
+|Bridg-it|Rare Bridg-it       = {{SimpleBreedingCombo|Wimmzies|Noggin}}
+|Periscorp|Rare Periscorp     = {{SimpleBreedingCombo|Yuggler|Toe Jammer}}
+|Banjaw|Rare Banjaw           = {{SimpleBreedingCombo|Hawlo|Toe Jammer}}
+|Fiddlement|Rare Fiddlement   = {{SimpleBreedingCombo|Pluckbill|Mammott}}
+|Clavi Gnat|Rare Clavi Gnat   = {{SimpleBreedingCombo|Wimmzies|Mammott}}
+|G'day|Rare G'day             = {{SimpleBreedingCombo|Xyster|Fluoress}}
+|Larvaluss|Rare Larvaluss     = {{SimpleBreedingCombo|Osstax|Theremind}}
+|Frondley|Rare Frondley       = {{SimpleBreedingCombo|Déjà-Jin|Fluoress}}
+|Mushaboom|Rare Mushaboom     = {{SimpleBreedingCombo|Osstax|Fluoress}}
+|Gloptic|Rare Gloptic         = {{SimpleBreedingCombo|Rooba|Toe Jammer}}
+|Blow't|Rare Blow't           = {{SimpleBreedingCombo|TooToo|Mammott}}
+|Plinkajou|Rare Plinkajou     = {{SimpleBreedingCombo|Banjaw|Noggin}}
+|Pladdie|Rare Pladdie         = {{SimpleBreedingCombo|Clavi Gnat|Noggin}}
+|Enchantling|Rare Enchantling = {{SimpleBreedingCombo|Larvaluss|Fluoress}}
+|Rare Theremind               = {{SimpleBreedingCombo|Rare Single|Psychic}}
+|Rare Clackula                = {{SimpleBreedingCombo|Rare Single|Bone}}
+|Rare Fluoress                = {{SimpleBreedingCombo|Rare Single|Light}}
+|Rare Floot Fly               = {{SimpleBreedingCombo|Rare Single|Faerie}}
+|Epic Theremind               = {{SimpleBreedingCombo|island=Psychic Island|Gloptic|Yuggler}}<br>{{SimpleBreedingCombo|island=Magical Sanctum|Enchantling|Déjà-Jin}}
+|Epic Clackula                = {{SimpleBreedingCombo|island=Bone Island|Plinkajou|Denchuhs}}<br>{{SimpleBreedingCombo|island=Magical Sanctum|Enchantling|Osstax}}
+|Epic Fluoress                = {{SimpleBreedingCombo|island=Light Island|Blow't|Gob}}<br>{{SimpleBreedingCombo|island=Magical Sanctum|Enchantling|Cahoot}}
+|Epic Floot Fly               = {{SimpleBreedingCombo|island=Faerie Island|Pladdie|Squot}}<br>{{SimpleBreedingCombo|island=Magical Sanctum|Enchantling|Knucklehead}}
+|Epic Bonkers                 = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Gob                     = {{SimpleBreedingCombo|Fiddlement|Furcorn}}
+|Epic Peckidna                = {{SimpleBreedingCombo|Uuduk|Fwog}}
+|Epic HippityHop              = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Poppette                = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Denchuhs                = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Bulbo                   = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Squot                   = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Yuggler                 = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Hawlo                   = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Pluckbill               = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Wimmzies                = {{SimpleBreedingCombo|Bridg-it|Boskus}}
+|Epic Xyster                  = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Cahoot                  = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Déjà-Jin                = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Roarick                 = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Osstax                  = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Knucklehead             = {{SimpleBreedingCombo|Larvaluss|Cahoot}}
+|Epic Tapricorn               = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Spytrap                 = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Rooba                   = {{SimpleBreedingCombo|Periscorp|Flowah}}
+|Epic TooToo                  = {{SimpleBreedingCombo|Spytrap|Flowah}}
+|Epic Withur                  = {{SimpleBreedingCombo|Thrumble|Hawlo}}
+|Epic Cantorell               = {{SimpleBreedingCombo|Clavi Gnat|HippityHop}}
+|Epic Uuduk                   = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Bridg-it                = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Periscorp               = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Banjaw                  = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Fiddlement              = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Clavi Gnat              = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic G'day                   = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Larvaluss               = {{SimpleBreedingCombo|Mushaboom|Déjà-Jin}}
+|Epic Frondley                = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Mushaboom               = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Gloptic                 = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Blow't                  = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Plinkajou               = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Pladdie                 = {{SimpleBreedingCombo|Unknown|Unknown}}
+|Epic Enchantling             = {{SimpleBreedingCombo|Unknown|Unknown}}
+<!--Ethereal Monsters-->
+|Ghazt                      = {{SimpleBreedingCombo|Entbrat|T-Rox}}
+|Grumpyre                   = {{SimpleBreedingCombo|Deedge|Any Triple}}
+|Reebro                     = {{SimpleBreedingCombo|Riff|T-Rox}}
+|Jeeode                     = {{SimpleBreedingCombo|Shellbeat|Any Triple}}
+|Humbug                     = {{SimpleBreedingCombo|Quarrister|Any Triple}}
+|Whisp|Rare Whisp           = {{SimpleBreedingCombo|Ghazt|Grumpyre}}
+|Nebulob|Rare Nebulob       = {{SimpleBreedingCombo|Ghazt|Reebro}}
+|Sox|Rare Sox               = {{SimpleBreedingCombo|Ghazt|Jeeode}}
+|Jellbilly|Rare Jellbilly   = {{SimpleBreedingCombo|Ghazt|Humbug}}
+|Arackulele|Rare Arackulele = {{SimpleBreedingCombo|Grumpyre|Reebro}}
+|Boodoo|Rare Boodoo         = {{SimpleBreedingCombo|Grumpyre|Jeeode}}
+|Kazilleon|Rare Kazilleon   = {{SimpleBreedingCombo|Grumpyre|Humbug}}
+|Bellowfish|Rare Bellowfish = {{SimpleBreedingCombo|Reebro|Jeeode}}
+|Dragong|Rare Dragong       = {{SimpleBreedingCombo|Reebro|Humbug}}
+|Fung Pray|Rare Fung Pray   = {{SimpleBreedingCombo|Jeeode|Humbug}}
+|Yooreek                    = {{SimpleSynthesisCombo|Plasma|Shadow|Mech}}
+|Meebkin                    = {{SimpleSynthesisCombo|Plasma|Shadow|Crystal}}
+|Blarret                    = {{SimpleSynthesisCombo|Plasma|Shadow|Poison}}
+|Gaddzooks                  = {{SimpleSynthesisCombo|Plasma|Mech|Crystal}}
+|Auglur                     = '''(Most Unstable of base [[Synthesizer]])'''<br>{{SimpleSynthesisCombo|Plasma|Mech|Poison}}
+|Flasque                    = '''(Requires [[Synthesizer]] Upgrade 1)'''<br>{{SimpleSynthesisCombo|Plasma|Crystal|Poison}}
+|Nitebear                   = '''(Requires [[Synthesizer]] Upgrade 1)'''<br>{{SimpleSynthesisCombo|Shadow|Mech|Crystal}}
+|Piplash                    = '''(Requires [[Synthesizer]] Upgrade 2)'''<br>{{SimpleSynthesisCombo|Shadow|Mech|Poison}}
+|X'rt                       = '''(Requires [[Synthesizer]] Upgrade 3)'''<br>{{SimpleSynthesisCombo|Shadow|Crystal|Poison}}
+|Teeter-Tauter              = '''(Requires [[Synthesizer]] Upgrade 4)'''<br>{{SimpleSynthesisCombo|Mech|Crystal|Poison}}
+|Whaill                     = '''(Requires [[Synthesizer]] Upgrade 1<br>Most Unstable)'''<br>{{SimpleSynthesisCombo|Monster=Yooreek|Crystal}}<br>{{SimpleSynthesisCombo|Monster=Meebkin|Mech}}<br>{{SimpleSynthesisCombo|Monster=Gaddzooks|Shadow}}<br>{{SimpleSynthesisCombo|Monster=Nitebear|Plasma}}
+|Vhenshun                   = '''(Requires [[Synthesizer]] Upgrade 2<br>Most Unstable)'''<br>{{SimpleSynthesisCombo|Monster=Yooreek|Poison}}<br>{{SimpleSynthesisCombo|Monster=Blarret|Mech}}<br>{{SimpleSynthesisCombo|Monster=Auglur|Shadow}}<br>{{SimpleSynthesisCombo|Monster=Piplash|Plasma}}
+|Pentumbra                  = '''(Requires [[Synthesizer]] Upgrade 3<br>Most Unstable)'''<br>{{SimpleSynthesisCombo|Monster=Meebkin|Poison}}<br>{{SimpleSynthesisCombo|Monster=Blarret|Crystal}}<br>{{SimpleSynthesisCombo|Monster=Flasque|Shadow}}<br>{{SimpleSynthesisCombo|Monster=X'rt|Plasma}}
+|Rhysmuth                   = '''(Requires [[Synthesizer]] Upgrade 4<br>Most Unstable)'''<br>{{SimpleSynthesisCombo|Monster=Gaddzooks|Poison}}<br>{{SimpleSynthesisCombo|Monster=Auglur|Crystal}}<br>{{SimpleSynthesisCombo|Monster=Flasque|Mech}}<br>{{SimpleSynthesisCombo|Monster=Teeter-Tauter|Plasma}}
+|Oogiddy                    = '''(Requires [[Synthesizer]] Upgrade 5)'''<br>{{SimpleSynthesisCombo|Monster=Nitebear|Poison}}<br>{{SimpleSynthesisCombo|Monster=Piplash|Crystal}}<br>{{SimpleSynthesisCombo|Monster=X'rt|Mech}}<br>{{SimpleSynthesisCombo|Monster=Teeter-Tauter|Shadow}}
+|BeMeebEth                  = '''(Requires [[Synthesizer]] Upgrade 5<br>Most Unstable)'''<br>{{SimpleSynthesisCombo|Monster=Whaill|Poison}}<br>{{SimpleSynthesisCombo|Monster=Vhenshun|Crystal}}<br>{{SimpleSynthesisCombo|Monster=Pentumbra|Mech}}<br>{{SimpleSynthesisCombo|Monster=Rhysmuth|Shadow}}<br>{{SimpleSynthesisCombo|Monster=Oogiddy|Plasma}}
+|Rare Ghazt                 = {{SimpleBreedingCombo|island=Plant Island|Entbrat|T-Rox}}<br>or<br>{{SimpleBreedingCombo|island=Plant Island|Entbrat|Any Triple}}<br>{{SimpleBreedingCombo|island=Ethereal Island|Ghazt|Any Single Ethereal}}
+|Rare Grumpyre              = {{SimpleBreedingCombo|island=Cold Island|Deedge|Any Triple}}<br>{{SimpleBreedingCombo|island=Ethereal Island|Grumpyre|Any Single Ethereal}}
+|Rare Reebro                = {{SimpleBreedingCombo|island=Air Island|Riff|T-Rox}}<br>or<br>{{SimpleBreedingCombo|island=Air Island|Riff|Any Triple}}<br>{{SimpleBreedingCombo|island=Ethereal Island|Reebro|Any Single Ethereal}}
+|Rare Jeeode                = {{SimpleBreedingCombo|island=Water Island|Shellbeat|Any Triple}}<br>{{SimpleBreedingCombo|island=Ethereal Island|Jeeode|Any Single Ethereal}}
+|Rare Humbug                = {{SimpleBreedingCombo|island=Earth Island|Quarrister|Any Triple}}<br>{{SimpleBreedingCombo|island=Ethereal Island|Humbug|Any Single Ethereal}}
+|Rare Yooreek               = {{SimpleTuneUpCombo|Rare|Plasma|Shadow|Mech}}
+|Rare Meebkin               = {{SimpleTuneUpCombo|Rare|Plasma|Shadow|Crystal}}
+|Rare Blarret               = {{SimpleTuneUpCombo|Rare|Plasma|Shadow|Poison}}
+|Rare Gaddzooks             = {{SimpleTuneUpCombo|Rare|Plasma|Mech|Crystal}}
+|Rare Auglur                = {{SimpleTuneUpCombo|Rare|Plasma|Mech|Poison}}
+|Rare Flasque               = {{SimpleTuneUpCombo|Rare|Plasma|Crystal|Poison}}
+|Rare Nitebear              = {{SimpleTuneUpCombo|Rare|Shadow|Mech|Crystal}}
+|Rare Piplash               = {{SimpleTuneUpCombo|Rare|Shadow|Mech|Poison}}
+|Rare X'rt                  = {{SimpleTuneUpCombo|Rare|Shadow|Crystal|Poison}}
+|Rare Teeter-Tauter         = {{SimpleTuneUpCombo|Rare|Mech|Crystal|Poison}}
+|Rare Whaill                = {{SimpleTuneUpCombo|Rare|Plasma|Shadow|Mech|Crystal}}
+|Rare Vhenshun              = {{SimpleTuneUpCombo|Rare|Plasma|Shadow|Mech|Poison}}
+|Rare Pentumbra             = {{SimpleTuneUpCombo|Rare|Plasma|Shadow|Crystal|Poison}}
+|Rare Rhysmuth              = {{SimpleTuneUpCombo|Rare|Plasma|Mech|Crystal|Poison}}
+|Rare Oogiddy               = {{SimpleTuneUpCombo|Rare|Shadow|Mech|Crystal|Poison}}
+|Rare BeMeebEth             = {{SimpleTuneUpCombo|Rare|Plasma|Shadow|Mech|Crystal|Poison}}
+|Epic Ghazt                 = {{SimpleBreedingCombo|island=Plant Island|T-Rox|Furcorn}}<br>{{SimpleBreedingCombo|island=Ethereal Island|Boodoo|Dragong}}
+|Epic Grumpyre              = {{SimpleBreedingCombo|island=Cold Island|Bowgart|Dandidoo}}<br>{{SimpleBreedingCombo|island=Ethereal Island|Nebulob|Fung Pray}}
+|Epic Reebro                = {{SimpleBreedingCombo|island=Air Island|T-Rox|Pango}}<br>{{SimpleBreedingCombo|island=Ethereal Island|Sox|Kazilleon}}
+|Epic Jeeode                = {{SimpleBreedingCombo|island=Water Island|Pummel|Quibble}}<br>{{SimpleBreedingCombo|island=Ethereal Island|Jellbilly|Arackulele}}
+|Epic Humbug                = {{SimpleBreedingCombo|island=Earth Island|Clamble|Cybop}}<br>{{SimpleBreedingCombo|island=Ethereal Island|Whisp|Bellowfish}}
+|Epic Whisp                 = {{SimpleBreedingCombo|Nebulob|Kazilleon}}
+|Epic Nebulob               = {{SimpleBreedingCombo|Jellbilly|Boodoo}}
+|Epic Sox                   = {{SimpleBreedingCombo|Jellbilly|Bellowfish}}
+|Epic Jellbilly             = {{SimpleBreedingCombo|Arackulele|Fung Pray}}
+|Epic Arackulele            = {{SimpleBreedingCombo|Sox|Dragong}}
+|Epic Boodoo                = {{SimpleBreedingCombo|Kazilleon|Bellowfish}}
+|Epic Kazilleon             = {{SimpleBreedingCombo|Sox|Arackulele}}
+|Epic Bellowfish            = {{SimpleBreedingCombo|Whisp|Dragong}}
+|Epic Dragong               = {{SimpleBreedingCombo|Whisp|Fung Pray}}
+|Epic Fung Pray             = {{SimpleBreedingCombo|Nebulob|Boodoo}}
+<!--Paironormal Monsters-->
+|Hairionette     = {{SimpleBreedingCombo|Gloptic|Any Triple}}
+|Owlesque        = {{SimpleBreedingCombo|Pladdie|Any Triple}}
+|Arcorina        = {{SimpleBreedingCombo|Plinkajou|Any Triple}}
+|Shhimmer        = {{SimpleBreedingCombo|Blow't|Any Triple}}
+|Scallyrags      = {{SimpleBreedingCombo|Hairionette|Owlesque}}
+|Raqsoun         = {{SimpleBreedingCombo|Hairionette|Arcorina}}
+|eRmA gUrDy|ERmA gUrDy      = {{SimpleBreedingCombo|Hairionette|Shhimmer}}
+|Dakktyl         = {{SimpleBreedingCombo|Owlesque|Arcorina}}
+|The Inflatterer = {{SimpleBreedingCombo|Owlesque|Shhimmer}}
+|Vawk            = {{SimpleBreedingCombo|Arcorina|Shhimmer}}
+|Jerm            = {{SimpleBreedingCombo|Dakktyl|Hairionette}}
+|Galymph         = {{SimpleBreedingCombo|Scallyrags|Shhimmer}}
+|Unklaw          = {{SimpleBreedingCombo|Raqsoun|Shhimmer}}
+|Illoost         = {{SimpleBreedingCombo|Dakktyl|Shhimmer}}
+|STRingmaster    = {{SimpleBreedingCombo|Jerm|Shhimmer}}
+<!--Legendary Monsters-->
+|Shugabush  = {{SimpleBreedingCombo|Clamble|Bowgart}}
+|Shugarock  = {{SimpleBreedingCombo|Shugabush|Mammott}}
+|Shugabass  = {{SimpleBreedingCombo|Shugabush|Potbelly}}
+|Shugajo    = {{SimpleBreedingCombo|Shugabush|Oaktopus}}
+|Shugabeats = {{SimpleBreedingCombo|Shugabush|Furcorn}}
+|Shugabuzz  = {{SimpleBreedingCombo|Shugabush|Quibble}}
+|Shugitar   = {{SimpleBreedingCombo|Shugabush|PomPom}}
+|Shugavox   = {{SimpleBreedingCombo|Shugabush|Deedge}}
+|bbli$zard|Bbli$zard  = {{SimpleBreedingCombo|Thumpies|Congle}}
+|bb$inistr|Bb$inistr  = {{SimpleBreedingCombo|bbli$zard|Spunge}}
+|bb$kinbash|Bb$kinbash  = {{SimpleBreedingCombo|bbli$zard|Fwog}}
+|bb$enior|Bb$enior  = {{SimpleBreedingCombo|bbli$zard|Mammott}}
+|bbdek$tr|Bbdek$tr  = {{SimpleBreedingCombo|bbli$zard|Drumpler}}
+|bbjunior$|Bbjunior$  = {{SimpleBreedingCombo|bbli$zard|Tweedle}}
+|bb$ynth|Bb$ynth  = {{SimpleBreedingCombo|bbli$zard|Pango}}
+|bb$ervo|Bb$ervo  = {{SimpleBreedingCombo|bbli$zard|Riff}}
+|Alcordion  = {{SimpleBreedingCombo|Scups|PomPom}}
+<!--Seasonal Monsters-->
+|Punkleton                      = {{SimpleBreedingCombo|Bowgart|T-Rox}}
+|Yool                           = {{SimpleBreedingCombo|Thumpies|Congle}}
+|Schmoochle                     = {{SimpleBreedingCombo|Riff|Tweedle}}
+|Blabbit                        = {{SimpleBreedingCombo|Spunge|Scups}}
+|Hoola                          = {{SimpleBreedingCombo|Island=Air Island|island2=Earth Island|PomPom|Pango}}
+|Gobbleygourd|Rare Gobbleygourd = {{SimpleBreedingCombo|island=Fire Haven|island2=Fire Oasis|Glowl|Kayna}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Punkleton|Yool}}
+|Clavavera|Rare Clavavera       = {{SimpleBreedingCombo|island=Bone Island|Withur|Clackula}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Punkleton|Schmoochle}}
+|Viveine|Rare Viveine           = {{SimpleBreedingCombo|island=Shugabush Island|Shugabush|Oaktopus}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Punkleton|Blabbit}}
+|Jam Boree|Rare Jam Boree       = {{SimpleBreedingCombo|Punkleton|Hoola}}
+|Carillong|Rare Carillong       = {{SimpleBreedingCombo|island=Magical Sanctum|Mushaboom|Roarick}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Yool|Schmoochle}}
+|Whiz-bang|Rare Whiz-bang       = {{SimpleBreedingCombo|island=Light Island|Blow't|Spytrap}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Yool|Blabbit}}
+|Monculus|Rare Monculus         = {{SimpleBreedingCombo|island=Ethereal Island|Nebulob|Jeeode}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Yool|Hoola}}
+|Ffidyll|Rare Ffidyll           = {{SimpleBreedingCombo|island=Faerie Island|Pladdie|Floot Fly}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Schmoochle|Blabbit}}
+|Boo'qwurm|Rare Boo'qwurm       = {{SimpleBreedingCombo|island=Psychic Island|Periscorp|Bonkers}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Schmoochle|Hoola}}
+|Spurrit|Rare Spurrit           = {{SimpleBreedingCombo|island=Fire Oasis|Wynq|Maw}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Blabbit|Hoola}}
+|Rare Punkleton                 = {{SimpleBreedingCombo|island=Plant Island|Bowgart|T-Rox}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Punkleton|Any Aux Seasonal}}
+|Rare Yool                      = {{SimpleBreedingCombo|island=Cold Island|Thumpies|Congle}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Yool|Any Aux Seasonal}}
+|Rare Schmoochle                = {{SimpleBreedingCombo|island=Air Island|Riff|Tweedle}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Schmoochle|Any Aux Seasonal}}
+|Rare Blabbit                   = {{SimpleBreedingCombo|island=Water Island|Spunge|Scups}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Blabbit|Any Aux Seasonal}}
+|Rare Hoola                     = {{SimpleBreedingCombo|island=Air Island|island2=Earth Island|PomPom|Pango}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Hoola|Any Aux Seasonal}}
+|Epic Punkleton                 = {{SimpleBreedingCombo|island=Plant Island|Entbrat|Drumpler}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Schmoochle|Blabbit}}
+|Epic Yool                      = {{SimpleBreedingCombo|island=Cold Island|Deedge|Pango}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Hoola|Blabbit}}
+|Epic Schmoochle                = {{SimpleBreedingCombo|island=Air Island|Riff|Quibble}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Punkleton|Hoola}}
+|Epic Blabbit                   = {{SimpleBreedingCombo|island=Water Island|Shellbeat|Oaktopus}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Punkleton|Yool}}
+|Epic Hoola                     = {{SimpleBreedingCombo|island=Air Island|Riff|Fwog}}<br>{{SimpleBreedingCombo|island=Earth Island|Quarrister|Dandidoo}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Yool|Schmoochle}}
+|Epic Gobbleygourd              = {{SimpleBreedingCombo|island=Fire Haven|Tring|Flowah}}<br>{{SimpleBreedingCombo|island=Fire Oasis|Sneyser|Boskus}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Jam Boree|Clavavera}}
+|Epic Clavavera                 = {{SimpleBreedingCombo|island=Bone Island|Plinkajou|Hawlo}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Viveine|Whiz-bang}}
+|Epic Viveine                   = {{SimpleBreedingCombo|island=Shugabush Island|Shugabush|PomPom}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Ffidyll|Monculus}}
+|Epic Jam Boree                 = {{SimpleBreedingCombo|Gobbleygourd|Boo'qwurm}}
+|Epic Carillong                 = {{SimpleBreedingCombo|island=Magical Sanctum|Enchantling|Roarick}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Whiz-bang|Monculus}}
+|Epic Whiz-bang                 = {{SimpleBreedingCombo|island=Light Island|Blow't|Bulbo}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Boo'qwurm|Spurrit}}
+|Epic Monculus                  = {{SimpleBreedingCombo|island=Ethereal Island|Whisp|Humbug}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Ffidyll|Carillong}}
+|Epic Ffidyll                   = {{SimpleBreedingCombo|island=Faerie Island|Pladdie|HippityHop}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Viveine|Spurrit}}
+|Epic Boo'qwurm                 = {{SimpleBreedingCombo|island=Psychic Island|Gloptic|Bonkers}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Gobbleygourd|Clavavera}}
+|Epic Spurrit                   = {{SimpleBreedingCombo|island=Fire Oasis|Sneyser|Glowl}}<br>{{SimpleBreedingCombo|island=Seasonal Shanty|Jam Boree|Carillong}}
+<!--Mythical Monsters-->
+|G'joob|Rare G'joob                     = {{SimpleBreedingCombo|Pummel|T-Rox}}
+|Strombonin|Rare Strombonin             = {{SimpleBreedingCombo|Spunge|Bowgart}}
+|Yawstrich|Rare Yawstrich               = {{SimpleBreedingCombo|Scups|T-Rox}}
+|Anglow|Rare Anglow                     = {{SimpleBreedingCombo|Scups|Pummel}}
+|Hyehehe|Rare Hyehehe                   = {{SimpleBreedingCombo|Thumpies|PomPom}}
+|Buzzinga|Rare Buzzinga                 = {{SimpleBreedingCombo|Reedling|Barrb}}
+|Cherubble|Rare Cherubble               = {{SimpleBreedingCombo|Congle|Woolabee}}
+|Bleatnik|Rare Bleatnik|Epic Knurv      = {{SimpleBreedingCombo|Cataliszt|G'joob}}
+|Cranchee|Rare Cranchee|Epic Pinghound  = {{SimpleBreedingCombo|Cataliszt|Strombonin}}
+|Sporerow|Rare Sporerow|Epic Wheezel    = {{SimpleBreedingCombo|Cataliszt|Yawstrich}}
+|Pinghound|Rare Pinghound|Epic Cranchee = {{SimpleBreedingCombo|Cataliszt|Anglow}}
+|Wheezel|Rare Wheezel|Epic Sporerow     = {{SimpleBreedingCombo|Cataliszt|Hyehehe}}
+|Knurv|Rare Knurv|Epic shLep            = {{SimpleBreedingCombo|Cataliszt|Buzzinga}}
+|shLep|ShLep|Rare shLep|Epic Bleatnik   = {{SimpleBreedingCombo|Cataliszt|Cherubble}}
+|Rare Cataliszt|Epic Cataliszt          = {{SimpleBreedingCombo|Cataliszt|Any Single Mythical}}
+|Epic G'joob                = {{SimpleBreedingCombo|island=Plant Island|Entbrat|Maw}}<br>{{SimpleBreedingCombo|island=Mythical Island|Cataliszt|Yawstrich}}
+|Epic Strombonin            = {{SimpleBreedingCombo|island=Cold Island|Deedge|Furcorn}}<br>{{SimpleBreedingCombo|island=Mythical Island|Cataliszt|G'joob}}
+|Epic Yawstrich             = {{SimpleBreedingCombo|island=Air Island|Riff|Fwog}}<br>{{SimpleBreedingCombo|island=Mythical Island|Cataliszt|Strombonin}}
+|Epic Anglow                = {{SimpleBreedingCombo|island=Water Island|Shellbeat|Cybop}}<br>{{SimpleBreedingCombo|island=Mythical Island|Cataliszt|Cherubble}}
+|Epic Hyehehe               = {{SimpleBreedingCombo|island=Earth Island|Quarrister|Shrubb}}<br>{{SimpleBreedingCombo|island=Mythical Island|Cataliszt|Buzzinga}}
+|Epic Buzzinga              = {{SimpleBreedingCombo|island=Fire Haven|Tring|Glowl}}<br>{{SimpleBreedingCombo|island=Mythical Island|Cataliszt|Anglow}}
+|Epic Cherubble             = {{SimpleBreedingCombo|island=Fire Oasis|Sneyser|Boskus}}<br>{{SimpleBreedingCombo|island=Mythical Island|Cataliszt|Hyehehe}}
+<!--Invalid Input-->
+|#default = 
+}}</onlyinclude></includeonly><noinclude>{{Documentation}}[[Category:Data Recall Templates]]</noinclude>

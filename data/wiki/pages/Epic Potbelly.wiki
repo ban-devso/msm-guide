@@ -1,0 +1,148 @@
+{{Infobox_Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Plant
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2018-09-26
+|release version    = 2.2.2
+|island(s)          = {{IslandsList|Plant Island|Cold Island|Water Island|Earth Island|Shugabush Island|Gold Island|Fire Haven|Light Island|Psychic Island|Mirror Plant Island|Mirror Cold Island|Mirror Water Island|Mirror Earth Island|Mirror Light Island|Mirror Psychic Island}}
+|available          = Level 9
+|beds required      = 1
+|size               = 1 x 1
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Star Rocks|Elmenco Stump|Striking Bulbs|Castanevine}}
+|liked by              = {{LikesList|Epic Gob}}
+|buying price gem   = 250
+|buying price gem 2 = '''Shugabush:'''<br>500
+|selling price coin = 187,500
+|costumes           = {{CostumesList|Drake the Halls}}
+|placement xp       = 125
+|monster names      = {{List|infobox=True|Allo|Hurrb|Hydra|Mondrake|Puff|Smawg|Snackdragon|Spyrow|Trawgdor|Viseryon}}
+|first discovered   = Master kaydan
+|regular version    = {{Imagelink|Potbelly}}
+|rare version       = {{Imagelink|Rare Potbelly}}
+}}
+{{Quote|Every [[Potbelly|Common Potbelly]] shares a deep connection with the pot it calls home. Epic Potbellies, however, take this protective instinct to new heights!  This territorial Elemental is perfectly pleasant... until an unwitting Monster tries to borrow its pot.  Trespassers cause the Epic Potbelly to transform from delightful daisy to snarling snapdragon, baring its fearsome fangs and flapping its mighty wings. Tragically, the stone reinforcements added to its pot make it much too heavy to fly anywhere.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Epic Monsters|Epic Monster]]. It was added alongside [[Epic Mammott]] on September 26th, 2018, during the {{Version|2.2.2}} 6th Anniversary update. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 9 hours long. Although an Epic Monster, {{PAGENAME}} does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Plant Island|Entbrat|Shrubb|Top}}
+{{BreedingCombo/Entry|island=Cold Island|Deedge|Oaktopus}}
+{{BreedingCombo/Entry|island=Water Island|Shellbeat|Dandidoo}}
+{{BreedingCombo/Entry|island=Earth Island|Quarrister|Furcorn}}
+{{BreedingCombo/Entry|island=Shugabush Island|Shugabush|Furcorn|note=May result in a [[Shugabeats]].}}
+{{BreedingCombo/Entry|island=Fire Haven|Tring|Cybop}}
+{{BreedingCombo/Entry|island=Light Island|Blow't|Boskus}}
+{{BreedingCombo/Entry|island=Psychic Island|Gloptic|Phangler|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Star Rocks|12||Elmenco Stump|13||Striking Bulbs|25||Castanevine|18|{{LikesIslands|mystery=true}}}}
+Mystery Like ({{Mystery Like}}) of '''{{PAGENAME}}''' varies by Island:
+*[[Castanevine]] on {{Plant Island}}, {{Cold Island}}, {{Water Island}}, {{Earth Island}}, {{Shugabush Island}}, {{Fire Haven}}, {{Psychic Island}}
+*[[Star Rocks]] on {{Light Island}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|{{PAGENAME}}|Epic Gob|{{LikesIslands|Light Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Drake the Halls|Festival of Yay}}||30 {{Diamonds}}||56,250 {{Coins}}||December 8th, 2021<br>{{version|3.3.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|5|6|7|8|10|360
+|8|10|12|14|16|580
+|11|13|16|19|22|860
+|15|18|22|26|30|1,160
+|18|22|27|31|36|1,440
+|21|26|31|36|42|1,720
+|26|32|39|45|52|2,020
+|29|36|43|50|58|2,300
+|33|41|49|57|66|2,600
+|36|45|54|63|72|2,880
+|39|48|58|68|78|3,160
+|44|55|66|77|88|3,460
+|47|58|70|82|94|3,740
+|51|63|76|89|102|4,040
+|54|67|81|94|108|4,320
+|56|70|84|98|112|4,520
+|59|73|88|103|118|4,700
+|60|75|90|105|120|4,840
+|62|77|93|108|124|4,940
+|62|77|93|108|124|5,000
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Dwumrohl|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicPotbellyIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicPotbelly.gif|[[Mute]]d Epic Potbelly
+Epic Potbelly Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Mammott and Epic Potbelly Release Promo.png|Release Promo
+Epic Potbelly's Tail.png|A full shot of the tail underneath Epic Potbelly
+</gallery>
+===Other===
+<gallery>
+Epic Potbelly Reveal
+</gallery>
+
+==Notes==
+*Epic Potbelly was originally revealed by the YouTuber The Monster Explorers as Big Blue Bubble asked them to reveal it on YouTube. It was put across My Singing Monsters' social media pages including Facebook and Twitter, at 12:00 Eastern Time (ET) on Friday (September 21st). It arrived in the game on September 26th, 2018, along with Epic Mammott that was revealed on Monday, September 24th.
+*Epic Potbelly and [[Epic Mammott]] were the first two Epic Monsters released at the same time to both be Single-Elements.
+*Epic Potbelly is the only Epic Single-Element Monster that does not have a Monster as one of its likes.
+*When jumping out of its pot, Epic Potbelly has a tail instead of roots.
+*Epic Potbelly's Drake The Halls Costume is a reference to the song "Deck The Halls."
+
+{{Navbox Monsters|Natural|Single|Epic}}
+[[Category:1 Bed]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Cold Island]]
+[[Category:Earth Island]]
+[[Category:Epic Monsters]]
+[[Category:Fire Haven]]
+[[Category:Gold Island]]
+[[Category:Light Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Natural Monsters]]
+[[Category:Plant Element]]
+[[Category:Plant Island]]
+[[Category:Psychic Island]]
+[[Category:Shugabush Island]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Брюшок#Эпический]]

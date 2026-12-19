@@ -1,0 +1,104 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Fire
+|element2           = Faerie
+|class              = Epic
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2026-12-09
+|release version    = 5.8.0
+|island(s)          = {{IslandsList|Faerie Island|Magical Nexus|Mirror Faerie Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Fa|Flappy Flag|Odd-o-Mobile|Macho Monument}}
+|buying price gem   = 500
+|transpose price gem= 20
+|selling price coin = 375,000
+|selling price shard= '''Nexus:'''<br>7,000
+|placement xp       = 5,000
+|monster names      = {{List|infobox=True|Bo Peet|Diaphaney|Ethyelleen|FaRaDay|Gassammar|Gleemee|Hullaballu|Labaloo|Lumurmur|Sheenaghnighan}}
+|regular version    = {{Imagelink|Wimmzies}}
+|rare version       = {{Imagelink|Rare Wimmzies}}
+}}
+{{Quote|The Epic Wimmzies are so chock full of capricious pep that you'd better hold on tight! A lone Wimmzy belting out an airy tune, floating up into the rafters and separated from its choral companions, is an all too common sight at birthday parties and seasonal celebrations alike. All decked out in foil-like finery and filled to the brim with noble purpose (or maybe it's just noble gases), Epic Wimmzies best keep their cloven and clawed feet firmly planted, so they can continue to spread their characteristic joy and revelry to all.|Monster Bio}} 
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Epic Monsters|Epic]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Rare Teeter-Tauter]] on December 9th, 2026, during [[version 5.8.0]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Bridg-it]] and [[Boskus]]. By default, its breeding time is 1 day, 17 hours, and 10 minutes long. Although an Epic Monster, {{PAGENAME}} still does not have high Coin production. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by transposing by spending 20 Diamonds ({{Diamonds}}) once fed to level 18. Its transposing time is 2 days, 11 hours, and 10 minutes long. Unlike Faerie Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Bridg-it|Boskus}}
+{{NoResultFooter}}
+
+===Availability===
+{{Availability|Epic Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Fa|10||Flappy Flag|9||Odd-o-Mobile|15||Macho Monument|23|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|12|15|18|21|24|806
+|19|23|28|33|38|1,267
+|29|36|43|50|58|1,957
+|39|48|58|68|78|2,591
+|48|60|72|84|96|3,224
+|57|71|85|99|114|3,857
+|67|83|100|117|134|4,491
+|77|96|115|134|154|5,181
+|87|108|130|152|174|5,815
+|96|120|144|168|192|6,448
+|105|131|157|183|210|7,081
+|115|143|172|201|230|7,715
+|125|156|187|218|250|8,405
+|135|168|202|236|270|9,039
+|144|180|216|252|288|9,680
+|151|188|226|264|302|10,164
+|157|196|235|274|314|10,567
+|162|202|243|283|324|10,869
+|165|206|247|288|330|11,091
+|167|208|250|292|334|11,213
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+<gallery>
+EpicWimmziesIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicWimmzies.gif|[[Mute]]d Epic Wimmzies
+Epic Wimmzies Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Wimmzies Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was first teased in the December 2026 Lookahead video, where Monster-Handler Charlie blew some balloons and tossed them to Monster-Handler Tyson.
+*The “Noble Gases” mentioned in Epic Wimmzies bio is a reference to the [[wikipedia:Periodic table|Periodic table]], where group 18 is nicknamed the Noble Gases.
+
+{{Navbox Monsters|Magical|Double|Epic}}
+[[Category:2 Beds]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Faerie Element]]
+[[Category:Faerie Island]]
+[[Category:Fire Element]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Vocalist Monsters]]
+[[ru:Причуды#Эпические]]

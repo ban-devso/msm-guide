@@ -1,0 +1,130 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = MindBoggle
+|class              = Rare
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-02-14
+|release version    = 4.1.3
+|island(s)          = {{IslandsList|Psychic Island|Seasonal Shanty|Mirror Psychic Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Boo'qwurm|Bloofi Tree|Yum Yum Tree|Eerie Remains}}
+|buying price gem   = '''Psychic:'''<br>500
+|buying price gem 2 = '''Seasonal:'''<br>625
+|selling price coin = 375,000
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Ardliz|Bamy|Bloubrie|DeeAay|Dharchokk|Frivalyus|Kaffay|Perlar|Phaphish|Waanduh}}
+|first discovered   = Querez
+|regular version    = {{Imagelink|Boo'qwurm}}
+|epic version       = {{Imagelink|Epic Boo'qwurm}}
+}}
+
+{{Quote|You're perhaps familiar with 'cooking the books'… but have you ever heard of 'baking the books'? That's the Rare Boo'qwurm's specialty. In place of the typical stack of unapproachable Bib'leos, this Seasonal concocts layers of sugary confections that cause the most fanciful fictions to be imagined upon their delectation. Rather than using one's eyes to perceive the written word, these stories are delivered and deciphered via degustation! There are some who argue that the only way to enjoy a book is to read it the old-fashioned way, but as far as the Rare Boo'qwurm is concerned, encouraging a love of literacy by any means necessary is a recipe for success.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[MindBoggle]] season and is found on [[Psychic Island]] and [[Seasonal Shanty]]. It was added alongside [[Piplash]], [[Vhenshun]], [[Epic Woolabee]], and [[Epic Sox]] on February 14th, 2024, during [[version 4.1.3]]. As a Rare Seasonal Monster, it is only available at certain times across all Islands. On Psychic Island, it is best obtained by breeding [[Periscorp]] and [[Bonkers]]. By default, its breeding time is 1 day, 7 hours, and 45 minutes long. {{PAGENAME}} has a high Coin production.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to Seasonal Shanty once fed to level 15, or bred with the same combination as its Common variant. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}}, like all [[Seasonals]], is only available for breeding during short time periods announced in the game. It can be bred in the same way as a Common [[Boo'qwurm]]. The combinations are:
+{{BreedingCombo|header=True|island=Psychic Island|Periscorp|Bonkers|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Schmoochle|Hoola|End}}
+Additionally, on [[Seasonal Shanty]], breeding [[Boo'qwurm]] with any other Monster can result in a {{PAGENAME}}. In particular:
+{{BreedingCombo|Boo'qwurm|Monculus}}
+*''Best choice, higher chance to produce Boo'qwurm''
+{{BreedingCombo|Boo'qwurm|Punkleton}}
+*''Lowest breeding time, lower chance to produce Boo'qwurm''
+
+Boo'qwurm + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in a {{PAGENAME}}. Boo'qwurm + [[Spurrit]] and Boo'qwurm + [[Gobbleygourd]] are also good combinations, but they have slightly longer waiting times compared to Boo'qwurm + Monculus.
+
+Once a {{PAGENAME}} is obtained, breeding it with a common Boo'qwurm can make it easier to breed another {{PAGENAME}}.
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Boo'qwurm|9||Bloofi Tree|12||Yum Yum Tree|18||Eerie Remains|14|{{LikesIslands|mystery=true}}}}
+
+''Note: On Psychic Island, [[Boo'qwurm]] is only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|3,604
+|14|17|21|24|28|5,663
+|22|27|33|38|44|8,752
+|29|36|43|50|58|11,584
+|36|45|54|63|72|14,416
+|43|53|64|75|86|17,248
+|50|62|75|87|100|20,080
+|58|72|87|101|116|23,169
+|65|81|97|113|130|26,001
+|72|90|108|126|144|28,833
+|79|98|118|138|158|31,665
+|86|107|129|150|172|34,497
+|94|117|141|164|188|37,586
+|101|126|151|176|202|40,418
+|108|135|162|189|216|43,288
+|113|141|169|197|226|45,452
+|117|146|175|198|234|47,252
+|120|150|180|210|240|48,603
+|122|152|183|213|244|49,595
+|123|153|184|215|246|50,151
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareBoo'qwurmIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareBoo'qwurm.gif|[[Mute]]d Rare Boo'qwurm
+Rare Boo'qwurm Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 15 (Sticker Symphony).png|Sticker 15 (Sticker Symphony)
+Sticker 158 (Summery Stickers).png|Sticker 158 (Summery Stickers)
+Rare Boo'qwurm Release Promo.png|Release Promo
+MindBoggle 2024 Rare-udition Sale Promo.png|"Rare-udition" promotional image
+MindBoggle Out of Season 2024 Sale Promo.png|Out of Season promotion with its Common variant (2024)
+</gallery>
+
+===Concept Art===
+<gallery>
+Rare Boo'qwurm Concept Art.png|Concept art
+Rare Boo'qwurm Concept Art 2.png
+Rare Boo'qwurm Concept Art 3.png
+Rare Boo'qwurm Concept Art 4.png
+</gallery>
+
+===Other===
+<gallery>
+National Book Lover’s Day.png|National Book Lover’s Day
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s design is based on a gummy worm.
+*{{PAGENAME}} was the last Rare Seasonal to be released in the game.
+*Like all Rare Aux. Seasonals, {{PAGENAME}} was released 6 months after its Seasonal Event.
+
+{{Navbox Monsters|Seasonal|Aux|Rare}}
+
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Psychic Island]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[ru:Червнига#Редкая]]

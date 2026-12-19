@@ -1,0 +1,104 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = <gallery>
+Rare Wheezel.png|Normal
+Rare Wheezel (Playing).png|Playing
+</gallery>
+|element1              = Dream
+|element2              = Mythical
+|class                 = Rare
+|subclass              = Mythical
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2025-07-23
+|release version       = 4.8.4
+|available             = Level 12
+|island(s)             = {{IslandsList|Mythical Island}}
+|beds required         = 4
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Wheezel|Castanevine|Travelers' Sign|Smunkit}}
+|liked by              = {{LikesList|Epic Cherubble}}
+|buying price gem      = 1,100
+|selling price coin    = 825,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|D'wurk|Diz'ork|Druhl|Fluhnk|Phlurf|Schlurbb|Schponk|Squigg't|Topfft'or|Vuhlobb}}
+|first discovered      = SuperCart9
+|regular version       = {{Imagelink|Wheezel}}
+|epic version={{Imagelink|Epic Wheezel}}}}
+{{Quote|Because the [[Hyehehe|Earth Mythical]] can rip through the fabric of reality just as easily as it can stitch up its own plush pelt, it had run into all manner of [[Thumpies (species)|Thumpies]] (themselves dimensional travelers) long before reuniting on [[Earth Island]]. Admired for their own brand of mischief, the Thumpies made a lasting impression, even working their way into the dreams of the Earth Mythical over time. Of course, dreams have a tendency to distort details, and this is definitely what happened with the Rare Wheezel. A variation on the 'odd-ball' spherical form of Thumpies, the Monster's rubbery limbs dangle at odd angles, breaking up the silhouette. This Rare Dreamythical is imagined to originate from a 'swampy bog that time forgot' and is so wild that it requires incarceration within a wooden crate at all times. Not even a crowbar, thrust headlong through the center of the crate, can subdue it - although this could be one of those 'magic tricks' for which the Earth Mythical is famous.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Mythical Monsters|Dreamythical Monster]] that is found on [[Mythical Island]]. It was added alongside [[Arcorina]], [[Rare Frondley]], and [[Rare Peckidna]] on July 23rd, 2025, during [[version 4.8.4]]. As a Rare Dreamythical Monster, it is only available during select times. When available, it is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 22 hours, and 15 minutes long. As a Rare Dreamythical Monster, {{PAGENAME}} has a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Wheezel]]. The combination is:
+{{BreedingCombo|Cataliszt|Hyehehe|note=Can also result in a [[Epic Cherubble]] or [[Epic Sporerow]] if any are available.}}
+
+===Availability===
+{{Availability|Rare Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Wheezel|12||Castanevine|18||Travelers' Sign|7||Smunkit|11|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|11|13|16|19|22|12,769
+|17|21|25|29|34|20,066
+|27|33|40|47|54|31,010
+|35|43|52|61|70|41,043
+|44|55|66|77|88|51,076
+|53|66|79|92|106|61,109
+|61|76|91|106|122|71,142
+|71|88|106|124|142|82,086
+|79|98|118|138|158|92,119
+|88|110|132|154|176|102,152
+|97|121|145|169|194|112,185
+|105|131|157|183|210|122,218
+|115|143|172|201|230|133,162
+|123|153|184|215|246|143,195
+|132|165|198|231|264|153,362
+|139|173|208|243|278|161,030
+|144|180|216|252|288|167,407
+|148|185|222|259|296|172,195
+|151|188|226|264|302|175,708
+|153|191|229|269|306|177,640
+}}
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+<gallery>
+RareWheezelIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareWheezel.gif|[[Mute]]d Rare Wheezel
+Rare Wheezel Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Wheezel Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the very last Rare Mythical Monster to be added to the game.
+*{{PAGENAME}}'s design is a reference to the [[wikipedia:Boglins|Boglins]] toyline of the 1980's. 
+**The Boglins came in packaging that resembled wooden crates with metal bars, similar to how {{PAGENAME}}'s box looks.
+**{{PAGENAME}}'s bio states that it originated from a "swampy bog that time forgot", which is where the Boglins were said to originate as well.
+*{{PAGENAME}} and [[Rare Frondley]] were teased in the [[SummerSong]] 2025 [[Login Screen]] two weeks before their release.
+
+{{Navbox Monsters|Mythical|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Mythical Monsters]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Dream Element]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:4 Beds]]
+[[Category:Instrumental Monsters]]
+[[ru:Плеваска#Редкая]]

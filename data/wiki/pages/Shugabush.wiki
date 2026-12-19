@@ -1,0 +1,200 @@
+{{For|Monster|Island|Shugabush Island}}
+{{Infobox Monster
+|title               = Shugabush
+|image               = Shugabush.png
+|element1            = Legendary
+|class               = Legendary
+|subclass            = Shugafam
+|egg                 = {{Egg|Shugabush}}
+|msm portrait        = Shugabush
+|release date        = 2013-07-29
+|release version     = 1.1.7
+|island(s)           = {{IslandsList|Plant Island|Shugabush Island|Gold Island|Mirror Plant Island}}
+|available           = Level 9
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Furcorn|Babayag Tower|Tree Hut|Bottomless Pit|Razzli Tree}}
+|liked by            = {{LikesList|Epic Mammott}}
+|buying price gem    = '''Plant:'''<br>200
+|buying price gem 2  = '''Shugabush:'''<br>700
+|discount price gem  = '''50% Off<br>(Plant):'''<br>100
+|discount price gem 2= '''50% Off<br>(Shugabush):'''<br>350
+|selling price coin  = 150,000
+|placement xp        = 50,000
+|monster names       = {{List|infobox=True|Bloom|Decatur|Dorfbat|Eddie|Emory|Glibson|Knox|Merrill|Nosnorb|Pilgrim|Retsch|Settlin|Sevier}}
+|first discovered    = The Handler-Helper Community
+}}
+{{Quote|Despite originating from a warm climate, the kindly Shugabush is unusually furry. Its penchant for sweet treats is legendary, second only to its skill as a performer. The felt hat that adorns its head, which it has been overheard calling a phay-door-uh, is one of its prized possessions, alongside its trusty mandolin, of course. The Shugabush revels in jamming along with other Monsters  and is a true embodiment of the spirit of collaboration. |Monster Bio}}
+
+==Description==
+'''Shugabush''' is a member of the [[Legendary Monsters|Legendary]] [[Shugafam]] class of Monsters, and is found on [[Plant Island]]. It was added on July 29th, 2013 during [[Version 1.1.7]]. Shugabush was created in collaboration with musical artist [[wikipedia:Kristian Bush|Kristian Bush]] of the Sugarland duo.
+
+It can be obtained by breeding [[Bowgart]] and [[Clamble]]. By default, its incubation time is 35 hours long, or 1 day and 11 hours long. Despite being an elusive Legendary Monster, Shugabush does not have a high Coin production. The [[Goals|Goal]] for placing your first Shugabush rewards the player with 100,000 {{Coins}}.
+
+When fed to level 15, it can be [[Teleporting|teleported]] to [[Shugabush Island]]. Shugabush is required for all breeding combinations on its namesake island.
+
+==Song==
+Audio samples: Supplied by Kristian Bush/Used in "Love or Money" by Kristian Bush
+
+Vocals (Memory Game; Plant Island): [[File:Shugabush Memory Sample.mp3]]
+
+Mandolin (Plant Island): [[File:Shugabush Mandolin Plant.mp3]]
+
+Voice actor: [https://en.wikipedia.org/wiki/Kristian_Bush Kristian Bush]<br>Instrument: Mandolin
+
+Shugabush's contribution to [[Plant Island|Plant Island]] and [[Gold Island|Gold Island]]'s songs is playing its mandolin and occasionally vocalizing "yeah, yeah, yeah" if the mood strikes it. Closer to the end of the Plant Island song, Shugabush will sing, "yeah, yeah, yeah" with a much louder voice.
+
+On Shugabush Island, Shugabush does ''not'' vocalize, leaving that role to [[Shugavox]] instead.
+
+In the Memory Game, Shugabush only vocalizes "yeah, yeah, yeah".
+
+==Breeding==
+On [[Plant Island]], Shugabush can be obtained by breeding Bowgart and Clamble. Note that it's not a 100% success rate, so multiple breeding attempts may be required. The chances can also be improved with [[Wishing Torch|Wishing Torches]] and/or during Special Breeding Events.
+{{BreedingCombo|Bowgart|Clamble|note=Can result in a [[Rare Bowgart]], [[Rare Clamble]], [[Rare Potbelly]], or [[Rare Mammott]] if any are available}}
+The breeding combination on Plant Island was initially shared by Kristian Bush on [https://web.archive.org/web/20160530075132/http://kristianbush.com/news/166583 his website].<ref>Archived as of May 30th, 2016 via the Wayback Machine as it was deleted some time after that, likely between that and June 7th, 2017.</ref>
+
+On [[Shugabush Island]], there is not a specific combination to breed a Shugabush, so it instead needs to be teleported from Plant Island once it reaches level 15 or purchased in Shugabush Island's [[Market]] for [[Diamonds]]. Once a Shugabush is obtained, another Shugabush may be bred as a result of breeding failure while trying to breed a pre-existing Shugafam member. Examples of this are:
+{{BreedingCombo|Shugabush|Mammott|Top|note=May result in a [[Shugarock]]. Can also result in an [[Epic PomPom]] if available}}
+{{BreedingCombo/Entry|Shugabush|Potbelly|note=May result in a [[Shugabass]]. Can also result in an [[Epic Deedge]] if available}}
+{{BreedingCombo/Entry|Shugabush|Oaktopus|note=May result in a [[Shugajo]]. Can also result in a [[Viveine]], [[Rare Viveine]], or [[Epic Mammott]] if any are available}}
+{{BreedingCombo/Entry|Shugabush|Furcorn|note=May result in a [[Shugabeats]]. Can also result in an [[Epic Potbelly]] if available}}
+{{BreedingCombo/Entry|Shugabush|Quibble|note=May result in a [[Shugabuzz]]. Can also result in an [[Epic Oaktopus]] if available}}
+{{BreedingCombo/Entry|Shugabush|PomPom|note=May result in a [[Shugitar]]. Can also result in an [[Epic Quibble]] or [[Epic Viveine]] if any are available}}
+{{BreedingCombo/Entry|Shugabush|Deedge|note=May result in a [[Shugavox]]. Can also result in an [[Epic Furcorn]] if available|End}}
+Out of these, Shugabush + [[Mammott]] is the best combination for a failure, as it has the lowest average waiting time in case of not resulting in another Shugabush or the Shugafam member specific to this combination.
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Mammott|Shugarock}}
+{{UsedInBreeding/Entry|Potbelly|Shugabass}}
+{{UsedInBreeding/Entry|Oaktopus|Shugajo}}
+{{UsedInBreeding/Entry|Furcorn|Shugabeats}}
+{{UsedInBreeding/Entry|Quibble|Shugabuzz}}
+{{UsedInBreeding/Entry|PomPom|Shugitar}}
+{{UsedInBreeding/Entry|Deedge|Shugavox}}
+{{UsedInBreeding/Entry|Oaktopus|Viveine}}
+{{UsedInBreeding/Entry|Oaktopus|Rare Viveine}}
+{{UsedInBreeding/Entry|Mammott|Epic PomPom}}
+{{UsedInBreeding/Entry|Potbelly|Epic Deedge}}
+{{UsedInBreeding/Entry|Oaktopus|Epic Mammott}}
+{{UsedInBreeding/Entry|Furcorn|Epic Potbelly}}
+{{UsedInBreeding/Entry|Quibble|Epic Oaktopus}}
+{{UsedInBreeding/Entry|PomPom|Epic Quibble}}
+{{UsedInBreeding/Entry|Deedge|Epic Furcorn}}
+{{UsedInBreeding/Entry|PomPom|Epic Viveine}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Shugabush|Furcorn|9||Babayag Tower|15|{{LikesIslands|Plant Island}}|Tree Hut|17||Bottomless Pit|18||Razzli Tree|12|{{LikesIslands|Shugabush Island}}}} Mystery Like ({{Mystery Like}}) of '''Shugabush''' varies by Island:
+*[[Bottomless Pit]] on {{Plant Island}}
+*[[Razzli Tree]] on {{Shugabush Island}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Shugabush|Epic Mammott|{{LikesIslands|Shugabush Island}}|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|11|13|16|19|22|3,762
+|18|22|27|31|36|6,019
+|26|32|39|45|52|9,029
+|35|43|52|61|70|12,038
+|44|55|66|77|88|15,048
+|53|66|79|92|106|18,057
+|62|77|93|108|124|21,067
+|70|87|105|122|140|24,077
+|79|98|118|138|158|27,086
+|88|110|132|154|176|30,096
+|100|125|150|175|200|33,105
+|112|140|168|196|224|36,115
+|123|153|184|215|246|39,124
+|134|167|201|234|268|42,134
+|145|181|217|253|290|45,143
+|152|190|228|266|304|47,400
+|158|197|237|276|316|49,296
+|163|203|244|285|326|50,775
+|166|207|249|290|332|51,790
+|168|210|252|294|336|52,308
+}}
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+ShugabushIdle.gif|[[Idle Animations|Idle animation]]
+MutedShugabush.gif|[[Mute]]d Shugabush
+Shugabush Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Shugabush Island Login Screen Tip Reveal.png|Shugabush Island reveal
+Sticker 141 (Summery Stickers).png|Sticker 141 (Summery Stickers)
+Sticker 144 (Summery Stickers).png|Sticker 144 (Summery Stickers)
+Sticker 146 (Summery Stickers).png|Sticker 146 (Summery Stickers)
+Sticker 149 (Summery Stickers).png|Sticker 149 (Summery Stickers)
+Sticker 150 (Summery Stickers).png|Sticker 150 (Summery Stickers)
+Sticker 10 (Stick(l)er for Detail).png|Sticker 10 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Shugabush Concept Art.png|Shugabush concepts.
+Legendary Monsters Concept Art.png|Concepts of the Legendary Monsters, Tawkerr, Parlsona and Shugabush.
+</gallery>
+===Parodies===
+<gallery>
+Bigger Music Parody.jpg|A ''[[wikipedia:Bigger (album)|Bigger]]'' parody: Shugabush
+Homer Simpson Backs Into Bushes Meme Parody.jpg|A parody of the "[https://knowyourmeme.com/memes/homer-simpson-backs-into-bushes Homer Simpson Backs Into Bushes]" meme from ''[[wikipedia:The Simpsons|The Simpsons]].
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Shugabush.jpg|[[Meet the Monsters]]
+Shugabush Release Promo.png|Release Promo
+Pop Quiz - Shugabush (7.29.23).jpg|Shugabush presenting the Monsterple Choice pop quiz
+Sheetmusic Shugabush Plant 1.png|Sheet music
+Shugajo Examines an Instrument.png|Shugajo examining [[Epic Bowgart]]'s instrument
+Shugabush Getting Its Beard Shaven.jpg|Shugabeats about to shave Shugabush's beard
+Gold Island Shugabush Release Promo.png|Gold Island Release Promo
+</gallery>
+
+==Notes==
+*Shugabush's name is a portmanteau of the band "[[wikipedia:Sugarland|Sugarland]]" and its vocalist’s surname, "[http://en.wikipedia.org/wiki/Kristian_Bush Kristian Bush]". A "[[wikipedia:Sugar bush|sugar bush]]" is also a stand of sugar maple trees, which are tapped for sap to make maple syrup and/or maple sugar, and thus gives a reason why, in some languages, the [[Translations/Monsters|Monster is translated]] as "Sweet bush".
+*The reason Kristian Bush collaborated with My Singing Monsters was because he became a fan of the game after watching his son play. [https://x.com/kristianbush/status/345958731114229760 Bush got in touch with the developers] to collaborate on a new Monster and provided both the vocals ''and'' mandolin parts for Shugabush. It is unknown if he is still a fan of My Singing Monsters.
+*With the 2013 Anniversary update, Shugabush can now be fed up to level 15, instead of up to Level 10. As of Oct 3, 2013, Shugabush on Plant Island can be placed on Gold Island once it reaches level 15. Previously, attempting to do so displayed the following message: "This Legendary monster can't be placed on Gold Island, because of conflicts in dimensional magic. It's pretty sophisticated stuff." A news update from BBB declared, "The Conflicts in dimensional magic have been resolved! You can now place a Level 15 Shugabush on Gold Island." However, a Shugabush living on Shugabush Island ''still'' can't be placed on Gold Island, regardless of its level. This also makes it the only Legendary Monster that can be placed on Gold Island.
+*Shugabush was the first Monster based off of a real person, being released 1,324 days before the first [[Werdos]].
+*Shugabush is now the host of a whole new family of Monsters, complete with a namesake Island, [[Shugabush Island]]. This information was discovered via an [[Tips|in-game loading screen tip]].
+*One of the default names for Shugabush is "Pilgrim". This is because Kristian Bush started his career in an American folk rock duo called "[[wikipedia:Billy Pilgrim (duo)|Billy Pilgrim]]". Later, Bush joined the band "[https://en.wikipedia.org/wiki/Sugarland Sugarland]" in 2002.
+*A Shugabush and one Natural Monster are needed for breeding ''any'' other Monster on Shugabush Island.
+*Shugabush is the first of three Monsters in the game to resemble a real person, the second being [[G'joob]] (who resembles Wilford Brimley), and the third being [[Loodvigg]] (who resembles Ludwig van Beethoven).
+*Shugabush's description says "Its penchant for sweet treats is legendary", referencing the band Sugarland; Shugabush is based off of the band's lead singer.
+*Shugabush was the first Monster to like a Path, [[Inverdigus Sprig]], until all Paths were removed from lists of Monster likes on August 29, 2024.
+*Shugabush and [[Shugabuzz]] both start with the same seven letters, which is the most in the game.
+*Shugabush is the only Monster on [[Gold Island]] without a [[Rare Monsters|Rare]] or [[Epic Monsters|Epic]] counterpart.
+**It and the rest of the [[Shugafam]] seemingly will not get ''any'' Rare or Epic variants any time soon due to copyright issues.
+*Shugabush is one of the few instrumental Monsters that does not use a VST, because it used a live instrument instead, as the creator and voice of the Monster, Kristian Bush, brought his mandolin to the studio.
+*Shugabush's mandolin has an incorrect number of tuning pegs. It should have eight instead of four.
+*Shugabush is the only member of the Shugafam who is on more than one Island, with it being on two more ([[Plant Island]] and [[Gold Island]]).
+*Shugabush on Shugabush Island has a similar role to [[Cataliszt]] on [[Mythical Island]] when it comes to the breeding structure. This is due to the fact that they are both required to breed on their respective islands.
+*While the warm climate mentioned in Shugabush's bio may be interpreted as Shugabush Island, it's actually referring to Tennessee, where Kristian Bush grew up.{{Cite}}
+*Currently, Shugabush is the only Core Legendary who doesn't yet have a title like “'''L____ Legendary'''”, as [[bbli$zard]], [[Alcordion]], and [[T-Pirainha|T-Pirainha]] all have one.
+**It is also the only Core Legendary that, as of now, doesn't have a Costume.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Legendary|Shugafam}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Collaborations]]
+[[Category:Common Monsters]]
+[[Category:Gold Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Plant Island]]
+[[Category:Shugabush Island]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Сахабуш]]

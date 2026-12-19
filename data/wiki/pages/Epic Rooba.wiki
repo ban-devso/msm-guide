@@ -1,0 +1,110 @@
+{{Infobox Monster
+|title              = Epic Rooba
+|image              = Epic Rooba.png
+|element1           = Plant
+|element2           = Fire
+|element3           = Psychic
+|class              = Epic
+|subclass           = Magical
+|egg                = {{Egg|Epic Rooba}}
+|msm portrait       = Epic Rooba
+|release date       = 2025-12-10<br>2025-12-17 (first availability)
+|release version    = 5.2.0
+|island(s)          = {{IslandsList|Psychic Island|Magical Nexus|Mirror Psychic Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Edamimi|Floofy Nest|Jarhead|Harmonorb Holder}}
+|buying price gem   = 1,000
+|transpose price gem= 40
+|selling price coin = 750,000
+|selling price shard= '''Nexus:'''<br>9,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Arellauf|Byoot'n|Folyhkyl|Fu'awni|Jhaerree|Kirootin|Lou'fant|Tawpknawt|Trikkoh|Zopfie}}
+|first discovered   = cesarcalderon
+|regular version    = {{Imagelink|Rooba}}
+|rare version       = {{Imagelink|Rare Rooba}}
+}}
+{{Quote|Just as every musical note played with its bow has its own meaning, each of Epic Rooba's plush braids tells the story of past (or future) concerts. Other Monsters often refer to this [[Epic Monsters|Epic]] [[Magical Monsters|Magical]] as the 'Multidimensional Orchestrator' due to its ability to schedule multiple, sometimes simultaneous concerts across the Monster World. This leads some to suspect Epic Rooba might be weaving the [[Psychic Island]] [[critters]] into its braids to infuse itself with mysterious powers. When Epic Rooba isn't creating its own mellifluous melodies, it can be found relaxing listening to its second favorite musical artist, [[BlitherPhish]].|Monster Bio}}
+
+==Description==
+'''Epic Rooba''' is a Triple-Element [[Epic Monsters|Epic]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Fandhul]], [[eRmA gUrDy]], [[bbli$zard]], [[Epic Gheegur]], and [[Epic Cranchee]] on December 10th, 2025 during [[version 5.2.0]], though it was first made available on December 17th, 2025. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Periscorp]] and [[Flowah]]. By default, its breeding time is 2 days, 12 hours, and 5 minutes long. As an Epic Monster, Epic Rooba has a rather good Coin production. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On [[Magical Nexus]], Epic Rooba is obtained by Transposing by spending 40 Diamonds ({{Diamonds}}) once fed to level 18. Its Transposing time is 3 days, 6 hours, and 5 minutes long. Unlike Psychic Island, Epic Rooba does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Rooba''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an Epic Rooba.
+{{BreedingCombo|Periscorp|Flowah}}
+
+===Availability===
+{{Availability|Epic Magical}}
+
+==Likes==
+{{MonsterLikes|Epic Rooba|Edamimi|9||Floofy Nest|24||Jarhead|21||Harmonorb Holder|18|{{LikesIslands|mystery=true}}}}
+
+''Note: Edamimi is only obtainable for a limited time, and it may not be possible to get Epic Rooba to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|17|21|25|29|34|10,430
+|27|33|40|47|54|16,390
+|41|51|61|71|82|25,330
+|55|68|82|96|110|33,525
+|68|85|102|119|136|41,720
+|81|101|121|141|162|49,915
+|95|118|142|166|190|58,110
+|109|136|163|190|218|67,050
+|123|153|184|215|246|75,245
+|136|170|204|238|272|83,440
+|149|186|223|260|298|91,635
+|163|203|244|285|326|99,830
+|177|221|265|309|354|108,770
+|191|238|286|334|382|116,965
+|204|255|306|357|408|125,270
+|214|267|321|374|428|131,533
+|223|278|334|390|446|136,742
+|229|286|343|400|458|140,653
+|234|292|351|409|468|143,522
+|237|296|355|414|474|145,101
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+<gallery>
+EpicRoobaIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicRooba.gif|[[Mute]]d Epic Rooba
+Epic Rooba Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Rooba Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Epic Rooba was the first Triple-Element Epic Magical, the first Impure Epic Magical, and the first Epic Magical on Psychic Island to be added to the game.
+*Epic Rooba is the first Monster on Magical Nexus to have an orb incubation time that exceeds 3 days.
+*Epic Rooba's bio foreshadowed BlitherPhish, the second Clubbox Act.
+
+{{Navbox Monsters|Magical|Triple|Epic}}
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Epic Monsters]]
+[[Category:Fire Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Monsters with Families]]
+[[Category:Plant Element]]
+[[Category:Psychic Element]]
+[[Category:Psychic Island]]
+[[Category:Triple Element Monsters]]
+[[ru:Руба#Эпическая]]

@@ -1,0 +1,133 @@
+{{Infobox Monster
+|title               = Epic Wubbox
+|subtitle            = Earth Island
+|image               = <gallery>
+Epic Wubbox (Earth Island).png|Active
+Epic Wubbox Inactive (Earth Island).png|Inactive
+</gallery>
+|egg                  = {{Egg|Epic Wubbox|Earth Island}}
+|msm portrait         = Epic Wubbox (Earth Island)
+|release date         = 2022-08-03
+|release version      = 3.6.0 (288)
+|available            = Level 20
+|island(s)            = {{IslandsList|Earth Island|Mirror Earth Island}}
+|beds required        = 10
+|element1             = Electricity
+|class                = Epic
+|subclass             = Supernatural
+|size                 = 4 x 4
+|breeding time        = N/A
+|enhanced time        = N/A
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Hyehehe|Star Rocks (Earth Island)|Barbloo Statue|Ockulo Tree}}
+|selling price coin   = '''Inactive:''' 2,500
+|placement xp         = 375
+|buying price gem     = 1
+|selling price coin 2 = '''Active:''' 3,490,000
+|monster names         = {{List|infobox=True|Bhako|Bohncru|Devast|Ebherr|Erpillar|Hüük|Itaachi|Lohau|Miksmas|Ollvo|Omatsu|Scavhng|Skrapuh|Stator}}
+|first discovered      = N/A
+|previous              = {{Imagelink|Epic Wubbox|Water Island|island=Water Island}}
+|next                  = {{Imagelink|Epic Wubbox|Gold Island|island=Gold Island}}
+}}
+{{Quote|Could it be? It is! It's the Epic Wubbox! This is what happens when select cubic specimens are allowed to 'ripen' in the underground vault where this species was first discovered. While still preserving its connection with the [[Electricity Element]] and acting like a neuron for its slumbering [[Colossals|Colossal]], the powered down form of this Monster has been affected by extended exposure to the ambient environment of its Island home. We're anxious to discover what it looks and sounds like, but a significant consequence of its elemental transformation is the selection of Monsters required to power it up...
+
+This Monster is the pickiest of them all! Neither Commons nor Rares will suffice - only [[Natural Monsters|Natural]] [[Epic Monsters|Epics]] can be boxed within it.|Inactive Bio on the [[Natural Islands]]}}
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show Active Bio" data-collapsetext="Hide Active Bio">
+<br>
+{{Quote|The Epic Wubbox is the antithesis of the [[Rare Wubbox|Rare]] variant, who traveled abroad and became more in step with the technologies and forms of communication of the human world. Instead, it communes more deeply with its host [[Colossals|Colossal's]] Elemental affiliation than any of its cousins, which is reflected both in its appearance and in its musical performance. The [[Epic Monsters|Epics]] who shrunk down and are now living inside it attest that the virtual world of [[the Playground]] has never been more enjoyable, with a slew of endlessly entertaining Monster games to choose from. Wouldn't it be neat if we could somehow experience the fun and friendly competition of a [[My Singing Monsters Playground|Wubbox's Playground]] ourselves? We wonder...|Active Bio on the [[Natural Islands]]}}
+</div>
+
+==Description==
+The '''Earth Island Epic Wubbox''' is a variant of Epic Wubbox obtained on [[Earth Island]]. It was added on August 3rd, 2022, during [[version 3.6.0 (288)|version 3.6.0]]. It is purchased in the Market for 1 Diamond ({{Diamonds}}). When placed, it is placed as its Box form, which is activated by boxing all required [[Epic Monsters]].
+
+Epic Wubbox has a decent Coin production, comparable to a [[Ethereal Monsters|Rarethereal]] when collecting once per day, or to a Common Ethereal Monster when collecting twice per day. Its maximum income is the highest of any Monster, taking more than a day to reach at 100% happiness. Due to its large size and increased bed count, it is less efficient compared to its [[Wubbox|Common]] and especially its [[Rare Wubbox|Rare]] counterparts, it is not recommended for farming Coins.
+
+At level 15, the Earth Island Epic Wubbox can be placed on [[Gold Island]], where it becomes a [[Epic Wubbox/Gold Island|Gold Island Epic Wubbox]].
+
+==Song==
+Audio Sample: [[File:Epic Wubbox (Earth) Memory Sample.mp3]]
+
+Instrument: Distorted baritone saxophone, bass drums and clamshell bucket
+
+On Earth Island, Epic Wubbox makes a loud noise similar to an old rusty construction equipment's exhaust or horn, similar to on Water Island, except deeper and more like a rusty machine that needs oil with crumbling rock sounds underneath. After it has sung its first verse, it will start to make loud percussion noises.
+
+{{VSTHeader}}
+;Synth Growl
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library<br>
+Path: Band > Horns<br>
+Preset: Baritone Sax
+
+;Bass Drum
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Drums<br>
+Preset: 32in Gretsch Bass Drum
+
+;Bubble SFX
+Sample pack: Boom Library - Destruction<br>
+Path: Construction Kit<br>
+Sample used: FIRE Lava Bubble Small Splashy
+
+;Impact SFX
+Sample pack: Boom Library - Cinematic Elements: Fire & Water<br>
+Path: Construction Kit<br>
+Sample used: WOOD IMPACT Rock On Pallets
+
+;Effects (Synth Growl)
+VST: kHs Ring Mod
+
+The samples used for the rest of Earth Island Epic Wubbox's sound have not yet been found.
+
+==Activation==
+:''See [[Epic Wubbox#Activation]].''
+
+==Likes==
+{{MonsterLikes|Epic Wubbox|Hyehehe|9||Star Rocks|12||Barbloo Statue|13||Ockulo Tree|13|{{LikesIslands|mystery=true}}|starrocks=Earth Island}}
+
+==Statistics==
+:''See [[Epic Wubbox#Statistics]].''
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicWubboxIdle (Earth Island).gif|Idle animation
+MutedEpicWubbox (Earth Island).gif|Muted Epic Wubbox
+EpicWubboxPoweringUp (Earth Island).gif|Powering Up
+Epic Wubbox Discovery Screen (Earth Island).png|[[Discovery Screens|Discovery Screen]]
+Sticker 141 (Sticker Symphony).png|Sticker 141 (Sticker Symphony)
+Water Island and Earth Island Epic Wubbox Release Promo.jpg|Release Promo alongside Water Island Epic Wubbox
+Epic Wubbox Wordmark (Water Island & Earth Island).png|Wordmark
+</gallery>
+
+===Other===
+<gallery>
+Spider-Man Across the Spider-Verse Film Parody.png|A ''[[wikipedia:Spider-Man: Across the Spider-Verse|Spider-Man: Across the Spider-Verse]]'' parody: Wubbox: Across the Wubbox-Verse
+Elden Ring Shadow of the Erdtree Video Game Parody.jpg|An ''[[wikipedia:Elden Ring#Shadow of the Erdtree|Elden Ring Shadow of the Erdtree Edition]]'' parody: Earth Island Shadow of the Big Tree
+Epic Wubbox (Earth Island) Portrait (Fan Kit).png|[[Fan Kit]] Portrait
+</gallery>
+
+==Notes==
+*Earth Island Epic Wubbox shares its Memory Game sound with Gold Island Epic Wubbox.
+*The Epic Wubbox on Water and Earth Islands have several distinctions from their Plant, Cold, Air, & Gold variants:
+**They are the only designs to reuse the [[Wubbox|Common Wubbox's]] mouth, though Earth Island's has a glow in it.
+**They are the only designs to not use eye glow during any of their playing animations.
+**Their animations are a lot smoother, similar to Common Wubbox.
+**They are the only designs to not take the center spot in the Fabled Book of Monsters, instead both appearing to the right of Common Wubbox.
+**Their percussion track is the same as their first track, but without the synth growls.
+*Earth Epic Wubbox is the only Epic Wubbox to not have its power core move within its torso during its idle animation.
+**However, upon release, an animation bug caused Earth Epic Wubbox's power core to float out of its torso while muted. This was later fixed.
+*The text on Earth Island Epic Wubbox's arm translates to "CAUTION."
+
+{{Navbox Monsters|Supernatural|Epic|Wubbox}}
+[[Category:Electricity Element]]
+[[Category:Epic Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Earth Island]]
+[[Category:4x4 Sized Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Instrumental Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Коробас#Эпический]]

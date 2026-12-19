@@ -1,0 +1,169 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Echoes of Eco
+|class                    = Epic
+|subclass                 = Seasonal
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2024-04-17
+|release version          = 4.2.1
+|island(s)                = {{IslandsList|Shugabush Island|Seasonal Shanty|Amber Island}}
+|available                = Level 9
+|beds required            = 1
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|boosted time             = <!-- intentionally blank, this Monster cannot be bred nor incubated on Amber Island and Seasonal Shanty and Shugabush Island don't have skin boosts. -->
+|enhanced+boosted time    = <!-- intentionally blank, this Monster cannot be bred nor incubated on Amber Island and Seasonal Shanty and Shugabush Island don't have skin boosts. -->
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Quaint Outhouse|Greatfruit Tree|Plentiful Planter|Golden Simian}}
+|buying price gem         = '''Shugabush:'''<br>1,000
+|buying price gem 2       = '''Seasonal:'''<br>1,225
+|unlock price key         = 5
+|unlock price relic       = 24
+|selling price coin       = 750,000
+|selling price relic      = '''Amber:'''<br>18
+|placement xp             = 220,000
+|monster names            = {{List|infobox=True|Ahhnya|Bocchi|Fujiwara|Haruno|Kageyoshi|Kaoru|Linlyn|Madoka|Merry|Mitzsuri}}
+|first discovered         = '''Amber:''' Karlos
+|regular version          = {{Imagelink|Viveine}}
+|rare version             = {{Imagelink|Rare Viveine}}
+}}
+{{Quote|The exquisite Epic Viveine's blossoming foliage is anticipated all-year round, and all who witness it firsthand are moved to tears by its beauty. "The most elaborate trees of [[Greatfruit Grove]] cannot begin to rival its splendor," its ardent supporters claim. There's even a specific tradition of viewing the Monster swaying and performing called 'Hanami', during which we are reminded of the beauty of the natural world and emboldened in our duty to conserve it. Like its [[Viveine|Common]] and [[Rare Viveine|Rare cousins]], the Seasonal acts as a caretaker of [[Critters|fellow living things]], like [[Earth Island|Earth Island's]] visitor Wickman and [[Fire Haven|Fire Haven's]] flapping critter (among others). Instead of a Wingaling, however, the Epic Viveine experiences a stronger kinship with a tiny fox-like creature called a Soona-Kit. Alas, the Soona-Kit is beset by the same Seasonal allergies as the Wingaling, so it seems the more things change, the more they stay the same!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Echoes of Eco]] season and is found on [[Shugabush Island]], [[Amber Island]], and [[Seasonal Shanty]]. It was added alongside [[X'rt]], [[Pentumbra]], and [[Rare Pluckbill]] on April 17th, 2024, during [[version 4.2.1]]. As an Epic Seasonal Monster, it is only available at certain times across all Islands. It is best obtained by breeding [[Shugabush]] and [[PomPom]]. By default, its breeding time is 1 day, 8 hours, and 10 minutes long. {{PAGENAME}} has a high Coin production compared to [[Shugabush Island#Strategy|other Monsters]] on Shugabush Island.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Ffidyll]] and [[Monculus]]. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Viveine]] or a [[Rare Viveine]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day, 8 hours, and 10 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Shugabush Island|Shugabush|PomPom|Top|note=May result in a [[Shugitar]]. Can also result in an [[Epic Quibble]] if available}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Ffidyll|Monculus|End}}
+
+===Availability===
+{{Availability|Epic Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Quaint Outhouse|9||Greatfruit Tree|9||Plentiful Planter|9||Golden Simian|9|{{LikesIslands|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Shugabush Island/Seasonal Shanty====
+{{IncomeTable|Coins
+|8|10|12|14|16|6,300 
+|13|16|19|22|26|9,900
+|19|23|28|33|38|15,300
+|26|32|39|45|52|20,250
+|32|40|48|56|64|25,200
+|38|47|57|66|76|30,150
+|45|56|67|78|90|35,100
+|51|63|76|89|102|40,500
+|58|72|87|101|116|45,450
+|64|80|96|112|128|50,400
+|70|87|105|122|140|55,350
+|77|96|115|134|154|60,300
+|83|103|124|145|166|65,700
+|90|112|135|157|180|70,650
+|96|120|144|168|192|75,666
+|101|126|151|176|202|79,449
+|105|131|157|183|210|82,596
+|108|135|162|189|216|84,958
+|110|137|165|192|220|86,691
+|111|138|166|194|222|87,645
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.46|3.08|3.69|4.31|4.92|3
+|2.64|3.30|3.96|4.62|5.28|3
+|2.73|3.42|4.10|4.79|5.46|3
+|2.82|3.53|4.23|4.94|5.64|3
+|2.93|3.66|4.40|5.12|5.85|3
+|3.03|3.80|4.55|5.31|6.06|4
+|3.14|3.92|4.71|5.49|6.27|4
+|3.24|4.05|4.86|5.67|6.48|4
+|3.36|4.20|5.04|5.88|6.72|4
+|3.47|4.34|5.21|6.06|6.93|4
+|3.59|4.49|5.39|6.28|7.18|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|5
+|3.98|4.97|5.97|6.97|7.96|5
+|4.13|5.16|6.2|7.23|8.26|5
+|4.26|5.32|6.39|7.45|8.52|5
+|4.41|5.51|6.61|7.72|8.82|5
+|4.58|5.72|6.87|8.02|9.16|5
+|4.73|5.91|7.09|8.28|9.46|5
+|4.89|6.11|7.34|8.56|9.78|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+'''Tip''': ''If a [[Viveine]] or [[Rare Viveine]] is fed to level 20 on [[Amber Island]] BEFORE it is evolved into an Epic Viveine, the Epic Viveine will keep the same level when it is evolved, and it will cost much less Treats overall.''
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicViveineIdle.gif|[[Idle Animations|Idle animation]]
+EpicViveineEvolution.gif|[[Activating|Evolution]] animation
+MutedEpicViveine.gif|[[Mute]]d Epic Viveine
+Epic Viveine Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 91 (Sticker Symphony).png|Sticker 91 (Sticker Symphony)
+Sticker 100 (Sticker Symphony).png|Sticker 100 (Sticker Symphony)
+Epic Viveine Release Promo.png|Release Promo
+Soona-Kit.png|The Soona-Kit critter that appears on Epic Viveine during its playing and singing animations
+Echoes of Eco Out of Season 2024 Sale Promo.png|Out of Season Promotion
+</gallery>
+
+===Other===
+<gallery>
+Echoes of Eco 2024 Social Media Promo.jpg|Official post made on the same day as Echoes of Eco 2024 with its [[Viveine|Common]] and [[Rare Viveine|Rare]] counterparts. Notice its third eye.
+Pop Quiz - Epic Viveine (4.20.24).jpg|Epic Viveine presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Epic Viveine and [[Epic Quibble]] on [[Shugabush Island]] are the first Epic Monsters to share a breeding combination, being [[Shugabush]] and [[PomPom]].
+**Including Shugitar, this is the first instance of three non-Rare monsters sharing a singular breeding combo.
+*Epic Viveine references Japanese culture in several ways:
+**Its design is inspired by [[wikipedia:Prunus serrulata|sakura]] blossoms, the Japanese cherry blossom.
+**Its promotion during [[Echoes of Eco]] is called "Golden Week" as a reference to [[wikipedia:Golden Week (Japan)|the holiday period of the same name]], celebrated in Japan from April 29 to May 5. 
+***The promotion itself is active from April 29 to May 6, meaning that Epic Viveine usually remains available a few days after Echoes of Eco ends.
+**The Soona-Kit, a foxlike critter that replaces the Wingalings seen in Epic Viveine's Common and Rare counterparts, is based off of a [[wikipedia:Kitsune|kitsune]], a Japanese fox spirit.
+**[[wikipedia:Hanami|Hanami]] is also mentioned in its bio, which is a Japanese tradition of observing the transient beauty of flowers.
+**Its design could overall be a reference to [https://aesthetics.fandom.com/wiki/Gyaru gyaru/gal] fashion from Japan. Its eye design is similar to makeup often worn by gyaru, some gyaru wear hibiscus flowers in their hair, which could be replaced with a sakura flower for Epic Viveine's theming, and the contrast between its dark trunk and light blossoms could be a reference to how gyaru often tan their skin and bleach their hair. Epic Viveine's overall attitude in promotional material could also be a reference to the gyaru personality.
+*Because of [[Amber Island|Amber Island's]] [[Crucible]], Epic Viveine is one of only two Epic Seasonals outside of [[Gold Island]] to not be time limited on an Island, with the other being [[Epic Monculus]] on [[Wublin Island]].
+*[[Earth Island|Earth Island's]] critter can be seen circling Epic Viveine in its animation. This critter is known as Wickman from one of Big Blue Bubble's older games, [[Burn the Rope]].
+*If one looks closely, Epic Viveine has an eye in its chest. This eye belongs to a mysterious creature which can also be observed in the [[Woodgouge Path]].
+*In the [[Book of Monsters]], the sakura flowers at the top of Epic Viveine's head used to be missing.
+
+{{Navbox Monsters|Seasonal|Aux|Epic}}
+[[Category:Amber Island]]
+[[Category:Epic Monsters]]
+[[Category:Shugabush Island]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:1 Bed]]
+[[ru:Живербена#Эпическая]]

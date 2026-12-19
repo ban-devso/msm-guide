@@ -1,0 +1,167 @@
+{{Infobox Monster
+|title                    = Rare Sooza
+|image                    = Rare Sooza.png
+|element1                 = Plant
+|element2                 = Cold
+|element3                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Rare Sooza}}
+|msm portrait             = Rare Sooza
+|release date             = 2020-10-23
+|release version          = 3.0.1
+|island(s)                = {{IslandsList|Light Island|Amber Island|Mirror Light Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|Rare Sooza|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Sooza|Glowl|Repatillo|Sneyser|Crumpler Tree|Pipes of Cicado|Tree Hut}}
+|liked by                 = {{LikesList|Fiddlement|Phangler|Thrumble|Whaddle|Sneyser|Bisonorus|Rare Glowl|Rare Woolabee|Rare Gnarls|Epic Kayna|Epic Floogull|Epic Tring}}
+|buying price gem         = 500
+|buying price starpower   = 5,000
+|discount price starpower = '''50% Off:'''<br>2,500
+|unlock price key         = 3
+|unlock price relic       = 2-12
+|selling price coin       = 375,000
+|selling price relic      = '''Amber:'''<br>15
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Brooza|Harmon|Myootie|Qorq|Stoppur|Timbra|Trombeau|Trumpetino|Valverie|Whispa}}
+|first discovered         = Eeeek!!
+|regular version          = {{Imagelink|Sooza}}
+|epic version             = {{Imagelink|Epic Sooza}}
+}}
+{{Quote|By tilting its flat-topped head backwards, the jazzy Rare Sooza can plug up its horn to produce a smoother, more muted sound. Just don't expect any further tonal alteration from the selection of silvery valves that adorn this [[Fire Monsters|Fire]] [[Rare Monsters|Rare's]] instrument; those bits and bobs exist purely to lend Rare Sooza a sophisticated old-school air.|Monster Bio}}
+
+==Description==
+'''Rare Sooza''' is a Triple-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Light Island]] and [[Amber Island]]. It was added on October 23rd, 2020 during [[Version 3.0.1]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Flowah]] and [[Mammott]]. By default, its breeding time is 1 day, 2 hours, and 30 minutes long. As a Fire Triple-Elemental, Rare Sooza has decent Coin production, though [[Blow't]] is recommended.
+
+On [[Amber Island]], Rare Sooza can only be obtained by successfully evolving a Common [[Sooza]] that is at least level 4 via the [[Crucible]]. Its successful evolution time is 1 day, 2 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Sooza''' can be bred the same way as a regular [[Sooza]]. The combinations are:
+{{BreedingCombo|Boskus|Potbelly|Top}}
+{{BreedingCombo/Entry|Flowah|Mammott}}
+{{BreedingCombo/Entry|Furcorn|Kayna|End}}
+Any kind of breeding attempt which includes a Common Sooza may fail, and give a Rare Sooza as a result instead of the Common Sooza. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Sooza|Blow't}}
+''(Best choice, 100% chance of a Sooza if [[Shhimmer]] is unavailable)''
+{{BreedingCombo|Sooza|Mammott}}
+''(Good choice, if [[Mammott]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or [[Celestials|Celestial]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Sooza and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Sooza is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Fire}}
+
+==Likes==
+{{MonsterLikes|Rare Sooza|Sooza|9||Glowl|9|{{LikesIslands|Amber Island}}|Repatillo|9|{{LikesIslands|Amber Island}}|Sneyser|9|{{LikesIslands|Amber Island|mystery=true}}|Crumpler Tree|19|{{LikesIslands|Light Island}}|Pipes of Cicado|10|{{LikesIslands|Light Island}}|Tree Hut|17|{{LikesIslands|Light Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Rare Sooza's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Rare Sooza's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Light Island====
+{{IncomeTable|Coins
+| 14| 17| 21| 24| 28|  8,945
+| 22| 27| 33| 38| 44| 14,056
+| 34| 42| 51| 59| 68| 21,723
+| 45| 56| 67| 78| 90| 28,751
+| 56| 70| 84| 98|112| 35,779
+| 67| 83|100|117|134| 42,807
+| 78| 97|117|136|156| 49,835
+| 90|112|135|157|180| 57,502
+|101|126|151|176|202| 64,530
+|112|140|168|196|224| 71,558
+|123|153|184|215|246| 78,586
+|134|167|201|234|268| 85,614
+|146|182|219|255|292| 93,281
+|157|196|235|274|314|100,309
+|168|210|252|294|336|107,431
+|176|220|264|308|352|112,803
+|183|228|274|320|366|117,270
+|188|235|282|329|376|120,624
+|192|240|288|336|384|123,085
+|194|242|291|339|388|124,439
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.05|2.56|3.08|3.59|4.10|2
+|2.20|2.75|3.30|3.85|4.40|2
+|2.27|2.84|3.41|3.97|4.54|2
+|2.35|2.94|3.53|4.11|4.70|3
+|2.43|3.04|3.65|4.25|4.86|3
+|2.52|3.15|3.78|4.41|5.04|3
+|2.61|3.26|3.92|4.57|5.22|3
+|2.70|3.38|4.05|4.73|5.40|3
+|2.80|3.50|4.20|4.90|5.60|3
+|2.89|3.61|4.34|5.06|5.78|3
+|3.00|3.75|4.50|5.25|6.00|4
+|3.10|3.88|4.65|5.43|6.20|4
+|3.21|4.01|4.82|5.62|6.42|4
+|3.32|4.15|4.98|5.81|6.64|4
+|3.43|4.29|5.15|6.00|6.86|4
+|3.55|4.44|5.33|6.21|7.10|4
+|3.68|4.60|5.52|6.44|7.36|4
+|3.81|4.76|5.72|6.67|7.62|5
+|3.94|4.93|5.91|6.90|7.88|5
+|4.08|5.10|6.12|7.14|8.16|5
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|1|Adult Glaishur|1|Adult Blasoom|1|Adult Syncopite|1|Adult Scaratar|1|Adult Plixie|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Sooza is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareSoozaIdle.gif|[[Idle Animations|Idle animation]]
+RareSoozaEvolution.gif|[[Evolution]] animation
+MutedRareSooza.gif|[[Mute]]d Rare Sooza
+Rare Sooza Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Sooza Release Promo.png|Release Promo
+Rare Trio Rare Maw, Reedling, Sooza 2024.png|Rare Trio featuring Rare Maw, Rare Reedling, and Rare Sooza
+Sticker 54 (Sticker Symphony).png|Sticker 54 (Sticker Symphony)
+</gallery>
+
+===Other===
+<gallery>
+Rare Sooza Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*The shape of Rare Sooza's head and the color of its sousaphone bear a resemblance to the mufflers used in brass instruments to muffle their sound. Its description also references this.
+**Alternatively, its release was quite close to Halloween, which may also explain its Frankenstein-like head, bolts on its sousaphone, and Halloween-like color palette.
+*Out of any Rare Monster, Rare Sooza has the shortest release gap between its Common variant's release date and its own, at 23 days.
+
+{{Navbox Monsters|Fire|Triple|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Fire Element]]
+[[Category:Plant Element]]
+[[Category:Cold Element]]
+[[Category:Light Island]]
+[[Category:Triple Element Monsters]]
+[[Category:Fire Monsters]]
+[[Category:Monsters with Families]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Amber Island]]
+[[Category:3 Beds]]
+[[Category:StarShop]]
+[[ru:Редкая Суза]]

@@ -1,0 +1,116 @@
+{{Infobox Monster
+|title                    = Rare Mimic
+|image                    = Rare Mimic.png
+|element1                 = Air
+|element2                 = Plant
+|element3                 = Earth
+|element4                 = Water
+|element5                 = Cold
+|class                    = Rare
+|subclass                 = Natural
+|egg                      = {{Egg|Rare Mimic}}
+|msm portrait             = Rare Mimic
+|release date             = 2025-05-14
+|release version          = 4.8.2
+|island(s)                = {{IslandsList|Fire Oasis}}
+|available                = Level 9
+|beds required            = 5
+|size                     = 2 x 2
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|boosted time             = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|enhanced+boosted time    = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|likes                    = {{LikesList|Mimic|Eerie Remains|Freed Thing|Shrini}}
+|buying price starpower   = 15,000
+|discount price starpower = '''50% Off:'''<br>7,500
+|selling price coin       = 1,406,250
+|placement xp             = 180,000
+|monster names            = {{List|infobox=True|Duddlee|Maurii|Noinu|Oddo|Ourvell|Pwat|Raphez|Uritiuz|Wylberr|Yoyo}}
+|regular version          = {{Imagelink|Mimic}}
+|epic version             = {{Imagelink|Epic Mimic}}
+}}
+{{Quote|Previously believed to have gone extinct, the Rare Mimic has made a miraculous return to the modern Monster World! Or has it? It's perplexing at best to attempt to classify the Air Quint's subspecies and variant forms, because of the Monster's ability to shapeshift to impersonate (imMonsterate?) others. Adding to the bafflement are recently-published scientific studies that purport that [[Gobbleygourd|certain Monsters]] that have long been understood to be distinct species are actually just Mimics in disguise? Or maybe they decided to settle into a new form (and Class!) and stay that way forever? Even that part of the theory is convoluted. Rare Mimics are, at minimum, still identifiable as Mimics, even if some attributes have been tweaked.|Monster Bio}}
+
+==Description==
+'''Rare Mimic''' is a Quint-Element [[Rare Monsters|Rare]] [[Natural Monsters|Natural Monster]] that is found exclusively on [[Fire Oasis]]. It was added alongside [[Cruv'laaphtian Crocus]], [[Epic Cherubble]], [[Rare Tapricorn]], and [[Rare shLep]] on May 14th, 2025, during [[version 4.8.2]]. As a Rare Quint-Element Natural Monster, it is only available at select times. It is obtained by purchasing from the [[StarShop]] using 15,000 Starpower ({{Starpower}}). By default, its incubation time is 3 days, 23 hours, and 30 minutes long. As a Rare Quint-Element Monster, Rare Mimic is one of the best Coin producers on Fire Oasis.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Likes==
+{{MonsterLikes|Rare Mimic|Mimic|9||Eerie Remains|14||Freed Thing|14||Shrini|17|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|34|42|51|59|68|31,709
+|53|66|79|92|106|49,828
+|83|103|124|145|166|77,008
+|109|136|163|190|218|101,922
+|136|170|204|238|272|126,836
+|163|203|244|285|326|151,750
+|189|236|283|330|378|176,664
+|219|273|328|383|438|203,844
+|245|306|367|428|490|228,758
+|272|340|408|476|544|253,672
+|299|373|448|523|598|278,586
+|325|406|487|568|650|303,500
+|355|443|532|621|710|330,680
+|381|476|571|666|762|355,594
+|408|510|612|714|816|380,841
+|429|536|643|750|858|399,883
+|446|557|669|780|892|415,718
+|459|573|688|803|918|427,608
+|468|585|702|819|936|436,331
+|473|591|709|827|946|441,131
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareMimicIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareMimic.gif|[[Mute]]d Rare Mimic
+Rare Mimic Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Mimic Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Rare Mimic Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+Rare Mimic App Store Promo.png|Promotion in the App Store/Google Play Store
+Rare Monsters Icon (Rare Mimic).png|The Rare monster icon used exclusively for Rare Mimic promos
+</gallery>
+
+==Notes==
+*Rare Mimic was the last [[Rare Monsters|Rare]] [[Natural Monsters|Natural Monster]] to be added to the game.
+**It was added nearly 10 years after [[Rare Noggin]], who was the last Rare Natural to be discovered up to that point.
+***This is also the longest time-span between the release of two of a class's variants, at 3,570 days.
+*Rare Mimic was the last Rare Monster with the [[Air Element]] to be added to the game.
+*Rare Mimic was the last Rare Quint Element to be added to the game.
+*Rare Mimic's design resembles that of a [[wikipedia:Dodo|dodo]], an extinct flightless bird.
+*Rare Mimic, like the other Rare Quints, has the longest incubating time out of any Monster in the game, at 3 days, 23 hours and 30 minutes.
+*Rare Mimic has the best Coin Production out of every Rare Quint, since its production is very similar to that of its Common form, as it copies the Coin Rate and Max Income of other Quints, having the same Coin Rate as [[Rare Gnarls]] (the highest Coin Rate) and the same Max Income as [[Rare Tuskski]] (the highest Max Income).
+*Like its common counterpart, Rare Mimic's promos uses a special variant of the Rare monster icon with yellow eyes to match its eye color.
+
+{{Navbox Monsters|Natural|Quint|Rare}}
+[[Category:2x2 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Air Element]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Endemic Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Natural Monsters]]
+[[Category:Plant Element]]
+[[Category:Quint Element Monsters]]
+[[Category:Rare Monsters]]
+[[Category:StarShop]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Element]]
+[[ru:Мимик#Редкий]]

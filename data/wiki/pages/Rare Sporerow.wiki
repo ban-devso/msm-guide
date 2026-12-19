@@ -1,0 +1,108 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2025-02-19
+|release version       = 4.7.0
+|available             = Level 12
+|island(s)             = {{IslandsList|Mythical Island}}
+|beds required         = 4
+|element1              = Dream
+|element2              = Mythical
+|class                 = Rare
+|subclass              = Mythical
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Sporerow|Thumpies Totem|Eerie Remains|Guitree}}
+|liked by              = {{LikesList|Epic G'joob}}
+|buying price gem      = 1,100
+|selling price coin    = 825,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Amadoka|Hotus|Kimuushi|Kinoshe|Kodoma|Myrrtel|Nochi|Repsakk|Sporroid|Strigidoid}}
+|first discovered      = Ruby V.
+|regular version       = {{Imagelink|Sporerow}}
+|epic version          = {{imagelink|Epic Sporerow}}
+}}
+{{Quote|Rare Sporerow is so deeply in tune with nature, its appearance reflects the state of the biomes it embodies: in fallow fields or tainted bogs, its wooded body sits cold and hollow, while in healthy forests it is aglow from the inside out! Perhaps this is a reflection of the [[Air Island|Air]] [[Rare Yawstrich|Rare Mythical's]] own association with the miniature ecosystem it grows on its back! Lively Rare Sporerows also attract Kodamamites, tiny spirits that only appear when in vibrant and well-cared-for environments. Fortunately, Kodamamites are a fairly common sighting, given that the Monster World is so eco-friendly!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Mythical Monsters|Dreamythical Monster]] that is found on [[Mythical Island]]. It was added alongside [[Lowb]] and [[Epic Fung Pray]] on February 19th, 2025, during [[version 4.7.0]]. As a Rare Dreamythical Monster, it is only available during select times. When available, it is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 22 hours, and 15 minutes long. As a Rare Dreamythical Monster, {{PAGENAME}} has a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Sporerow]]. The combination is:
+{{BreedingCombo|Cataliszt|Yawstrich|note=Can also result in a [[Epic G'joob]] or [[Epic Wheezel]] if any are available.}}
+
+===Availability===
+{{Availability|Rare Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Sporerow|12||Thumpies Totem|14||Eerie Remains|14||Guitree|16|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|11|13|16|19|22|11,285
+|17|21|25|29|34|17,734
+|27|33|40|47|54|27,406
+|35|43|52|61|70|36,273
+|44|55|66|77|88|45,140
+|53|66|79|92|106|54,007
+|61|76|91|106|122|62,874
+|71|88|106|124|142|72,546
+|79|98|118|138|158|81,413
+|88|110|132|154|176|90,280
+|97|121|145|169|194|99,147
+|105|131|157|183|210|108,014
+|115|143|172|201|230|117,686
+|123|153|184|215|246|126,553
+|132|165|198|231|264|135,538
+|139|173|208|243|278|142,315
+|144|180|216|252|288|147,951
+|148|185|222|259|296|152,183
+|151|188|226|264|302|155,287
+|153|191|229|269|306|156,995
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareSporerowIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareSporerow.gif|[[Mute]]d Rare Sporerow
+Rare Sporerow Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 19 (Sticker Symphony).png|Sticker 19 (Sticker Symphony)
+Rare Sporerow Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Rare Sporerow Concept Art.png|Concept art
+</gallery>
+
+==Notes==
+*The Kodamamites are a reference to [[wikipedia:Kodama (spirit)|Kodamas]], spirits that inhabit trees in Japanese folklore.
+*Interestingly, both variants of Sporerow have released alongside new Islands. [[Sporerow|Common Sporerow]] released with [[Mythical Island]], and {{PAGENAME}} released with [[Plasma Islet]].
+*{{PAGENAME}} (if counting the Kodamamites) has the most visible eyes out of any Monster, at 22.
+*Rare Sporerow is the only Rare Dreamythical whose bio explicitly states that it was dreamt up by its respective [[Rare Yawstrich|Rare Mythical]].
+
+{{Navbox Monsters|Mythical|Double|Rare}}
+[[Category:Mythical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Dream Element]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:4 Beds]]
+[[Category:Instrumental Monsters]]
+[[ru:Споробей#Редкий]]

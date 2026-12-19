@@ -1,0 +1,160 @@
+{{Infobox Monster
+|title                = {{PAGENAME}}
+|image                = {{PAGENAME}}.png
+|element1             = Shadow
+|class                = Rare
+|subclass             = Ethereal
+|egg                  = {{Egg|{{PAGENAME}}}}
+|msm portrait         = {{PAGENAME}}
+|release date         = 2016-08-05
+|release version      = 1.4.3
+|island(s)            = {{IslandsList|Cold Island|Ethereal Island|Mirror Cold Island|Shadow Islet}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = '''Cold:'''<br>{{BreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|{{PAGENAME}}|ethereal}}
+|enhanced time        = '''Cold:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|{{PAGENAME}}|ethereal+enhanced}}
+|boosted time         = '''Cold:'''<br>{{BreedingTime|{{PAGENAME}}|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|{{PAGENAME}}|ethereal+boosted}}
+|enhanced+boosted time= '''Cold:'''<br>{{BreedingTime|{{PAGENAME}}|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|{{PAGENAME}}|ethereal+enhanced+boosted}}
+|likes                = {{LikesList|Grumpyre|Rare Arackulele|Rare Yooreek|Rare Nitebear|Puffle Tree|Babayag Tower|Harpsitree}}
+|liked by             = {{LikesList|Nebulob|Sox|Rare Yooreek|Rare Blarret|Rare Nitebear|Rare Piplash}}
+|buying price gem     = '''Cold:'''<br>1,500
+|buying price gem 2   = '''Ethereal:'''<br>1,900
+|selling price coin   = '''Cold:'''<br>1,125,000
+|selling price shard  = '''Ethereal:'''<br>200
+|placement xp         = '''Cold:'''<br>375,000
+|placement xp 2       = '''Ethereal:'''<br>10,125
+|monster names        = {{List|infobox=True|Bapplo|Belloy|Dustrail|Krentom|Lestab|Makootuh|Mizteri|N'Tros|Phorrest|Rokshee|Tabb|Tarydex|Vamp}}
+|first discovered     = Gabe
+|regular version      = {{Imagelink|Grumpyre}}
+|epic version         = {{Imagelink|Epic Grumpyre}}
+}}
+{{Quote|How does this Monster remain airborne with so many holes in its wings? Are those perforations the result of repeated run-ins with its own head spikes? Many questions swirl about this volitant being and the Rare Grumpyre finds it all very amusing. Or does it? Like the [[Grumpyre|Common variety]], this Monster's mood is difficult to interpret given its furrowed brow and fierce snarl. Oh, well - Shadow is as shadow does.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Rarethereal|Rarethereal Monster]]. It was added on August 5th, 2016 during [[Version 1.4.3]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding [[Deedge]] and a Triple-Element Monster. By default, its breeding time is 1 day, 21 hours, and 30 minutes long. {{PAGENAME}} has a great Coin production on Cold Island that is bested by [[Cold Island#Strategy|very few Monsters]]. It has a Coin rate between [[Rare Deedge]] and [[Epic Deedge]].
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Ethereal Island]] when fed to level 15, or bred there with any combination that would result in a {{PAGENAME}}. It will take 12 hours, 38 minutes, and 20 seconds to breed. Like all Rare Single-Element Ethereals, {{PAGENAME}} has excellent Shard production, bested only by Epic Monsters. Note that {{PAGENAME}} has a slightly lower rate than [[Rare Reebro]], [[Rare Jeeode]], and [[Rare Humbug]].
+
+On [[Shadow Islet]], {{PAGENAME}} is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. As a Single-Element Rarethereal, {{PAGENAME}} does not have a high shard production compared to other Monsters on Shadow Islet.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+Like all other Rares, '''{{PAGENAME}}''' is only available for breeding during short time periods announced in the game.
+
+===Breeding on Cold Island===
+Like its Common variant, {{PAGENAME}} can be bred on [[Cold Island]] using a combination of [[Deedge]] and a Triple-Element Monster. Possible combinations:
+{{BreedingCombo|Deedge|Spunge|Top}}
+{{BreedingCombo/Entry|Deedge|Thumpies}}
+{{BreedingCombo/Entry|Deedge|Congle}}
+{{BreedingCombo/Entry|Deedge|Bowgart|End}}
+
+Failed breeding results are one of the parent Monsters, or a normal Grumpyre. {{PAGENAME}}'s chances of breeding are less than the Common Grumpyre's. Wishing Torches will increase the chance of success, and so will using high level Monsters. Note that a [[Rare Monsters|Rare Monster]] can substitute any parent.
+
+===Breeding on Ethereal Island===
+On [[Ethereal Island]], breeding a [[Grumpyre]] with any other Monster can result in a {{PAGENAME}} instead of a Common [[Grumpyre]]. Note that it is better to breed Grumpyre with another Single-Element Ethereal rather than a Double-Element Ethereal, as this gives less chance of getting a Double-Element Ethereal, which takes a long time to breed and incubate. Possible combinations:
+{{BreedingCombo|Grumpyre|Ghazt|Top}}
+{{BreedingCombo/Entry|Grumpyre|Reebro}}
+{{BreedingCombo/Entry|Grumpyre|Jeeode}}
+{{BreedingCombo/Entry|Grumpyre|Humbug|End}}
+
+Once a {{PAGENAME}} is obtained, breeding it with a Common Grumpyre to get more {{PAGENAME}}s will avoid getting Single-Element or Double-Element Ethereals in the way, as long as {{PAGENAME}} is still available.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Grumpyre|9||Rare Arackulele|9|{{LikesIslands|Shadow Islet}}|Rare Yooreek|19|{{LikesIslands|Shadow Islet}}|Rare Nitebear|19|{{LikesIslands|Shadow Islet|mystery=true}}|Puffle Tree|14|{{LikesIslands|Cold Island|Ethereal Island}}|Babayag Tower|15|{{LikesIslands|Cold Island|Ethereal Island}}|Harpsitree|14|{{LikesIslands|Cold Island|Ethereal Island|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare Grumpyre|Nebulob|{{LikesIslands|Ethereal Island}}|Sox|{{LikesIslands|Ethereal Island}}|Rare Yooreek|{{LikesIslands|Shadow Islet}}|Rare Blarret|{{LikesIslands|Shadow Islet}}|Rare Nitebear|{{LikesIslands|Shadow Islet}}|Rare Piplash|{{LikesIslands|Shadow Islet}}}}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Cold Island====
+{{IncomeTable|Coins
+|18|22|27|31|36|28,750
+|27|33|40|47|54|46,000
+|42|52|63|73|84|69,000
+|56|70|84|98|112|92,000
+|70|87|105|122|140|115,000
+|84|105|126|147|168|138,000
+|97|121|145|169|194|161,000
+|112|140|168|196|224|184,000
+|126|157|189|220|252|207,000
+|140|175|210|245|280|230,000
+|154|192|231|269|308|253,000
+|167|208|250|292|334|276,000
+|182|227|273|318|364|299,000
+|196|245|294|343|392|322,000
+|210|262|315|367|420|345,000
+|220|275|330|385|440|362,250
+|229|286|343|400|458|376,740
+|236|295|354|413|472|388,042
+|240|300|360|420|480|395,803
+|243|303|364|425|486|399,761
+}}
+====Ethereal Island====
+{{IncomeTable|Shards
+|3|3|4|5|6|29
+|4|5|6|7|8|46
+|6|7|9|10|12|69
+|8|10|12|14|16|92
+|10|12|15|17|20|115
+|12|15|18|21|24|138
+|14|17|21|24|28|161
+|16|20|24|28|32|184
+|18|22|27|31|36|208
+|20|25|30|35|40|230
+|22|27|33|38|44|252
+|24|30|36|42|48|276
+|26|32|39|45|52|299
+|28|35|42|49|56|323
+|30|37|45|52|60|345
+|31|38|46|54|62|362
+|32|40|48|56|64|376
+|33|41|49|57|66|388
+|34|42|51|59|68|395
+|34|42|51|59|68|399
+}}
+
+===Feeding Monsters===
+{{Feeding|20|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareGrumpyreIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareGrumpyre.gif|[[Mute]]d Rare Grumpyre
+Rare Grumpyre Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Grumpyre Release Promo.png|Release Promo
+Perplexplore 2024 Winging It Sale Promo.png|"Winging It" promotion
+</gallery>
+
+===Other===
+<gallery>
+Rare Grumpyre Teaser.jpg|Teaser
+Rarethereal Research Rare Grumpyre.png|Rarethereal Research
+Rarethereal Monsters Grooming Themselves.jpg|Rare Grumpyre grooming with [[Rare Boodoo]] and [[Rare Sox]].
+</gallery>
+
+==Notes==
+*{{PAGENAME}} has 6 wings instead of 4, which is in reference to one of Common Grumpyre's concept art designs.
+
+{{Navbox Monsters|Ethereal|Single|Rare}}[[Category:Rare Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Cold Island]]
+[[Category:Ethereal Island]]
+[[Category:Ethereal Monsters]]
+[[Category:Shadow Element]]
+[[Category:Shadow Islet]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Сварливир#Редкий]]

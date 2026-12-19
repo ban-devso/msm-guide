@@ -1,0 +1,184 @@
+{{Infobox Monster
+|title              = Withur
+|image              = Withur.png
+|element1           = Earth
+|element2           = Water
+|element3           = Bone
+|class              = Magical
+|egg                = {{Egg|Withur}}
+|msm portrait       = Withur
+|release date       = 2020-04-08
+|release version    = 2.3.9
+|island(s)          = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Stogg|Fossil-osaurus|Mountain Morsel|Eerie Remains}}
+|liked by           = {{LikesList|Stogg|Arcorina|Arcorina (Minor)|Rare Withur}}
+|orb incubation time= {{TransposeTime}}
+|transpose price coin= 4,000,000
+|buying price gem   = 300
+|selling price coin = 168,750
+|selling price shard= '''Nexus:'''<br>4,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Fantasma|Gleem|Glo|Gossamur|Gozz|Lyra|Spectra|Willo’|Wrayth|Yazhmin}}
+|first discovered   = RawZebra
+|rare version       = {{Imagelink|Rare Withur}}
+|epic version={{Imagelink|Epic Withur}}}}
+{{Quote|Light as a feather and exquisitely empyreal, Withur shares a spiritual connection with a [[Whisp|similarly ghostly Ethereal]]. But whereas its spectral 'sister' makes music with its mellifluous voice, Withur favors the haunting vibrations produced by plucking the fins of the Lyrodocus Rex. Much like the famed [[Fossil-osaurus]], this skeletal creature is merely a fiberglass model from the days of yore - although it seems blissfully oblivious to this fact, tapping its tail along to the rhythm.|Monster Bio}} 
+
+==Description==
+'''Withur''' is a Triple-Element [[Magical Monsters|Magical Monster]] that is found on [[Bone Island]] and [[Magical Nexus]]. It was added on April 8th, 2020, during [[version 2.3.9]]. It is best obtained by breeding [[Denchuhs]] and [[Noggin]]. By default, its breeding time is 16 hours long. As a Triple-Elemental, Withur has a somewhat decent Coin production. The [[Goals|Goal]] for placing your first Withur rewards the player with 50,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Withur is obtained by Transposing by spending 4,000,000 {{coins}} once fed to level 18. Its Transposing time is 1 day, 10 hours long. Unlike Bone Island, Withur does not produce currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Withur Memory Sample.mp3]]
+
+Instrument: Koto 
+
+Withur makes a sound akin to the koto, a stringed instrument. Although, its concept art mentions that it actually plays the harp. 
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Bone Island|size=80px}}<br>[[Bone Island]]
+|
+* '''Track 1:''' G3 B3 G3 F3 G3 B3 G3 F3 G3 Bb3 G3 F3 G3 Bb3 G3 F3 G3 A3 G3 F3 G3 A3 G3 F3 G3 B3 D4 G3 D4 C4 G3 C4
+* '''Track 2:''' G3 D4 G3 D4 G3 D4 G3 D4 G3 D4 Db4 C4 C3 C4 C3 Bb3 G3 Bb3 G3 Bb3 A3
+|-
+|{{Magical Nexus|size=80px}}<br>[[Magical Nexus]]
+|
+* '''Track 1:''' D+F D+F E+G F+A D+F C+E C+E D+F E+G C+E B+D B+D A+C C+E
+* '''Track 2:''' Db+F Eb+G F+Ab G+Bb Ab+C Bb+Db
+* '''Track 3:''' Gb+A G+Bb Eb+G G+Bb Gb+A Eb F Eb D C D D E F G Ab
+* '''Track 4:''' D Eb F Eb D C D, C D Eb, D Eb F Eb D C D Eb
+|}
+Commas indicate when a Monster stops singing in the middle of their track.
+
+{{VSTHeader}}
+VST: PLAY<br/>
+Sound library: EastWest RA<br/>
+Path: Far East > Plucked > Koto > Elements<br/>
+Preset: Koto Exp Vib
+
+==Breeding==
+'''Withur''' requires the elements of [[Earth]] ({{Earth}}), [[Water]] ({{Water}}), and [[Bone]] ({{Bone}}). Breeding combinations are as follows:
+{{BreedingCombo|Denchuhs|Noggin|Top}} 
+{{BreedingCombo/Entry|Peckidna|Toe Jammer}}
+{{BreedingCombo/Entry|Fwog|Clackula|End}}
+:''Of these, [[Denchuhs]]+[[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly. [[Fwog]]+[[Clackula]] is a close second, because it has low average times in case of failure.''
+
+Withur can also be bred in a breeding failures. Some combinations that result in a Withur in a breeding failure include:
+{{BreedingCombo|Withur|Rare Withur}}
+(Best choice, 100% chance of a Withur if [[Rare Withur]] is unavailable)
+{{BreedingCombo|Withur|Plinkajou}}
+(Good choice, very small chance of getting Plinkajou, can also result in an [[Arcorina]] if available)
+{{BreedingCombo|Withur|Noggin}}
+(Good choice, slight chance of Withur but Noggin takes 5 seconds)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Kayna|Plinkajou}}
+{{UsedInBreeding/Entry|Kayna|Rare Plinkajou}}
+{{UsedInBreeding/Entry|Clackula|Clavavera}}
+{{UsedInBreeding/Entry|Clackula|Rare Clavavera}}
+{{UsedInBreeding/Entry|Plinkajou|Arcorina}}
+{{UsedInBreeding/Entry|Thrumble|Rare Noggin}}
+{{UsedInBreeding/Entry|Thrumble|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Uuduk|Rare Noggin}}
+{{UsedInBreeding/Entry|Uuduk|Rare Clackula}}
+{{UsedInBreeding/Entry|Banjaw|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Banjaw|Rare Clackula}}
+{{UsedInBreeding/Entry|Phangler|Epic Stogg}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Withur|Stogg|9||Fossil-osaurus|17||Mountain Morsel|10||Eerie Remains|14|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Withur|Stogg||Arcorina||Rare Withur|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins 
+| 11| 13| 16| 19| 22|  7,320
+| 17| 21| 25| 29| 34| 11,503
+| 26| 32| 39| 45| 52| 17,777
+| 34| 42| 51| 59| 68| 23,528
+| 42| 52| 63| 73| 84| 29,279
+| 50| 62| 75| 87|100| 35,030
+| 58| 72| 87|101|116| 40,781
+| 67| 83|100|117|134| 47,055
+| 75| 93|112|131|150| 52,806
+| 83|103|124|145|166| 58,557
+| 91|113|136|159|182| 64,308
+| 99|123|148|173|198| 70,059
+|108|135|162|189|216| 76,333
+|116|145|174|203|232| 82,084
+|124|155|186|217|248| 87,912
+|130|162|195|227|260| 92,308
+|135|168|202|236|270| 95,963
+|139|173|208|243|278| 98,708
+|142|177|213|248|284|100,722
+|144|180|216|252|288|101,830
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Syncopite|2}}
+{{ZappingEggs|Vessels|end=True|Stogg|1|Thrumble|1|Barrb|1|Bowhead|1|Drummidary|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+WithurIdle.gif|[[Idle Animations|Idle animation]]
+MutedWithur.gif|[[Mute]]d Withur
+Withur Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 34 (Sticker Symphony).png|Sticker 34 (Sticker Symphony)
+</gallery>
+===Concept Art===
+<gallery>
+Bone Monsters Concept Art 2.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Uncut Gems Film Parody.jpg|An ''[[wikipedia:Uncut Gems|Uncut Gems]]'' parody: Uncut Star Rocks
+Clifford the Big Red Dog Book Parody (September 2023).webp|A ''[[wikipedia:Clifford the Big Red Dog|Clifford the Big Red Dog]]'' parody.
+</gallery>
+
+==Notes==
+*Withur's name is a corruption of the word "[https://en.wikipedia.org/wiki/Withers wither]". It also derives from the instrument it plays, the zither.
+*It is said that Withur shares a spiritual link with [[Whisp]], much like [[The G'brood]], [[The Pomily]], and [[The Ghazkin]].
+**It has now been confirmed to be part of the [[Gaba-ghouls]].
+*The design of the Lyrodacus Rex, the skeleton instrument, is based on the Fossil-osaurus and Eerie Remains Decorations, which is referenced by those being the Likes of Withur.
+**It also bears a resemblance to the skeleton of an [[wikipedia:Ichthyosaur|Ichthyosaur]].
+*Withur and [[Larvaluss]] are the only monsters to play the koto.
+*Withur is the only member of the [[Gaba-ghouls]] that does not sing. It is also the only member to ''not'' be an [[Ethereal Monsters|Ethereal Monster]].
+
+{{Navbox Monsters|Magical|Triple}}
+[[Category:Bone Island]]
+[[Category:Magical Nexus]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Bone Element]]
+[[Category:Common Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Magical Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Families]]
+[[ru:Завяда]]
+[[pt-br:Murcha]]

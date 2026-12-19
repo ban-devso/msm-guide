@@ -1,0 +1,202 @@
+{{Infobox Monster
+|title                = Ti
+|image                = <gallery>
+Ti.png|Normal
+Ti (Hole).png|Hole
+</gallery>
+|element1             = Dipster
+|class                = Dipster
+|subclass             = Tonal
+|door                 = Ti
+|msm portrait         = Ti
+|release date         = 2016-06-30
+|release version      = 1.4.2
+|island(s)            = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Ethereal Island|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Magical Sanctum|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|available            = Level 10
+|beds required        = Zero
+|size                 = 1 x 1
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Saggle Tree|Zuffle Tree|Hollow Log|Trumplite}}
+|liked by             = {{LikesList|Epic Shrubb|Epic Scups|Epic Whaddle|Epic Grumpyre|Epic Dragong|Epic Cherubble|Epic Peckidna}}
+|buying price keys    = {{DipsterPrice}}
+|discount price keys  = 1
+|selling price coin   = 7,500
+|selling price shard  = 225
+|costumes             = {{CostumesList|Treat Bag Topper|Festive Tree Topper|Boquet Topper|Tulip Topper|Flora Topper}}
+|placement xp         = 1,500
+|limit                = 10
+|monster names        = See [[Dipsters]]
+|elemental version    = {{Imagelink|Vitreous Ti}}
+|royal version        = <!-- placeholder -->
+|astral version       = <!-- placeholder -->
+|previous dipster     = {{Imagelink|La}}
+|next dipster         = {{Imagelink|Do}}
+}}
+{{Quote|Timid in the light, Dipsters make their homes underground.  The muffled monster music from above gives Dipsters the courage to rise and join the harmonious melody! ... although it may only be one note at a time.  Dipsters are resourceful creatures, and collect natural materials to disguise the entrances to their tunnels.  No one knows how far down a Dipster hole goes.|Monster Bio}}
+
+==Description==
+'''Ti''' is the last of the seven [[Dipsters]] that can be unlocked. It was released with the other Dipsters on June 30th, 2016, in [[Version 1.4.2]].
+
+Each Dipster makes one sound in a particular pitch, which together form a melody. They are obtained by purchasing from the shop with [[Keys]], which the amount varies from Island to Island. Unlike other Monsters, the Dipsters take up no beds, but you are limited to 10 of each type per island. The [[Goals|Goal]] for placing Ti rewards the player with 2 {{Diamonds}}.
+
+==Song==
+[[File:Ti Memory Sample.mp3]]
+Ti will typically sing "dip" in ti, the leading note, also known as the seventh degree of the scale. It will sing the following note, or notes, on each of the following islands:
+
+*[[Plant Island]] - B3, B♭4, and B4
+*[[Cold Island]] - B4
+*[[Air Island]] - F#4
+*[[Water Island]] - F#4 and A#4
+*[[Earth Island]] - B3 and B4
+*[[Ethereal Island]] - A4
+*[[Fire Haven]] - A3
+*[[Fire Oasis]] - D3 and D4
+*[[Light Island]] - C4
+*[[Psychic Island]] - B4
+*[[Faerie Island]] - B3 and B4
+*[[Bone Island]] - F4
+*[[Magical Sanctum]] - D3, D4, and D5
+
+==Obtaining==
+Like all Dipsters, Ti's cannot be bred. Instead, they are bought with [[Keys]] in the [[Market]] for:
+*1 {{Keys}} on Plant Island
+*2 {{Keys}} on Cold Island
+*3 {{Keys}} on Air Island, Fire Haven, and Fire Oasis
+*4 {{Keys}} on Water Island
+*5 {{Keys}} on Earth Island
+*6 {{Keys}} on Light Island, Psychic Island, Faerie Island, and Bone Island
+*7 {{Keys}} on Ethereal Island and Magical Sanctum
+The [[Mirror Islands|Mirror Island]] prices correspond with their main island prices. For example, purchasing Ti on Mirror Plant Island will cost 1 {{Keys}}.
+
+==Likes==
+{{MonsterLikes|Ti|Saggle Tree|8||Zuffle Tree|20||Hollow Log|12||Trumplite|11|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Ti|Epic Shrubb|{{LikesIslands|Plant Island|Water Island|Earth Island|Fire Haven}}|Epic Scups|{{LikesIslands|Air Island|Water Island}}|Epic Whaddle|{{LikesIslands|Fire Oasis}}|Epic Grumpyre|{{LikesIslands|Cold Island|Ethereal Island}}|Epic Dragong|{{LikesIslands|Ethereal Island}}|Epic Cherubble|{{LikesIslands|Fire Oasis}}|Epic Peckidna|{{LikesIslands|Bone Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+Since Ti cannot be bred, the only way of obtaining its costumes is by buying them. You must buy these costumes for an already placed Ti, as it is impossible to buy a new Ti with the costume on it.
+
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Ti|Treat Bag Topper|Spooktacle}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|October 13th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|Ti|Festive Tree Topper|Festival of Yay}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|December 8th, 2021<br>{{Version|3.3.3}}
+|-
+|{{Imagelink|Ti|Bouquet Topper|Season of Love}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|January 26th, 2022<br>{{Version|3.3.4}}
+|-
+|{{Imagelink|Ti|Tulip Topper|Eggs-Travaganza}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|March 30th, 2022<br>{{Version|3.4.1}}
+|-
+|{{Imagelink|Ti|Flora Topper|SummerSong}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|July 21st, 2021<br>{{Version|3.2.2}}
+|}
+
+==Strategy==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 5| 6|  7|  8| 10| 1,350
+| 8|10| 12| 14| 16| 2,160
+|12|15| 18| 21| 24| 3,240
+|16|20| 24| 28| 32| 4,320
+|20|25| 30| 35| 40| 5,400
+|24|30| 36| 42| 48| 6,480
+|28|35| 42| 49| 56| 7,560
+|32|40| 48| 56| 64| 8,640
+|36|45| 54| 63| 72| 9,720
+|40|50| 60| 70| 80|10,800
+|44|55| 66| 77| 88|11,880
+|48|60| 72| 84| 96|12,960
+|52|65| 78| 91|104|14,040
+|56|70| 84| 98|112|15,120
+|60|75| 90|105|120|16,200
+|63|78| 94|110|126|17,010
+|65|81| 97|113|130|17,690
+|67|83|100|117|134|18,221
+|68|85|102|119|136|18,585
+|69|86|103|120|138|18,771
+}}
+===Shards===
+{{IncomeTable|Shards
+|1|1|1|1|2|12
+|1|1|1|1|2|14
+|1|1|1|1|2|17
+|1|1|1|1|2|19
+|1|1|1|1|2|22
+|2|2|3|3|4|24
+|2|2|3|3|4|26
+|2|2|3|3|4|29
+|2|2|3|3|4|31
+|2|2|3|3|4|34
+|3|3|4|5|6|36
+|3|3|4|5|6|38
+|3|3|4|5|6|41
+|3|3|4|5|6|43
+|3|3|4|5|6|46
+|4|5|6|7|8|48
+|4|5|6|7|8|50
+|4|5|6|7|8|53
+|4|5|6|7|8|55
+|4|5|6|7|8|58
+}}
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+<gallery>
+TiIdle.gif|[[Idle Animations|Idle animation]]
+Dipster Hole.png|[[Mute]]
+Ti Discovery Screen.png|[[Discovery Screen]]
+Sticker 125 (Summery Stickers).png|Sticker 125 (Summery Stickers)
+</gallery>
+
+==Notes==
+*"Ti" refers to the seventh note of a scale, which Ti typically sings at.
+*Ti and [[Fa]] are the only [[Dipsters]] to have fur.
+*The symbol used for the Dipster Element is the flower on top of Ti's head.
+*Its Festive Tree Topper [[Costumes|costume]] resembles the [[Legendary Monsters|Legendary]] Element.
+*It is the smallest Dipster in the game.
+
+{{Navbox Monsters|Dipster|Tonal}}
+
+[[Category:1x1 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Bone Island]]
+[[Category:Cold Island]]
+[[Category:Dipsters]]
+[[Category:Earth Island]]
+[[Category:Ethereal Island]]
+[[Category:Faerie Island]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Light Island]]
+[[Category:Magical Sanctum]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Plant Island]]
+[[Category:Psychic Island]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Си]]
+[[Category:Common Monsters]]

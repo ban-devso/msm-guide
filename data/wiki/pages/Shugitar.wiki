@@ -1,0 +1,110 @@
+{{Infobox Monster
+|title                = Shugitar
+|image                = Shugitar.png
+|element1             = Legendary
+|class                = Legendary
+|subclass             = Shugafam
+|egg                  = {{Egg|Shugitar}}
+|msm portrait         = Shugitar
+|release date         = 2013-12-10
+|release version      = 1.2.4
+|island(s)            = {{IslandsList|Shugabush Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Furcorn|Dragoon Statue|Crumpler Tree|Fire Bush}}
+|liked by             = {{LikesList|Shugabeats|Epic Furcorn}}
+|buying price gem     = 700
+|discount price gem   = '''50% Off:'''<br>350
+|selling price coin   = 525,000
+|placement xp         = 50,000
+|first discovered     = The Handler-Helper Community
+|monster names        = {{List|infobox=True|Bohred|Bridje|Jammon|Knut|Nekk|Pawp|Peggie|Phretz|Pikk|Pynz|Schlapp|Zaddle}}
+}}
+{{Quote|To date, no one knows what gives the Shugitar its distinctive ruddy coat. Some have suggested that it came about as a camouflage mechanism to blend in with its guitar... to that theory, others quip, "When have you ever heard of a guitarist who didn't want to be noticed or recognized?" Whatever the reason, its musical ability is undisputed. |Monster Bio}}
+
+==Description==
+'''Shugitar''' is a member of the [[Legendary Monsters|Legendary]] [[Shugafam]] class of Monsters, and is exclusive to [[Shugabush Island]]. It was added on December 10th, 2013 during [[Version 1.2.4]]. It is best obtained by breeding [[Shugabush]] and [[PomPom]]. By default, its incubation time is 1 day and 11 hours long. Despite being an elusive Legendary Monster, Shugitar does not have a high Coin production. The [[Goals|Goal]] for placing your first Shugitar rewards the player with 100,000 {{Coins}}.
+
+==Song==
+Audio sample: [[File:Shugitar Memory Sample.mp3]]
+
+Instrument: Acoustic guitar
+
+Shugitar produces an acoustic guitar riff that goes along with [[Shugavox]]'s singing.
+
+==Breeding==
+The Shugitar is only available for purchase or breeding on [[Shugabush Island]].
+{{BreedingCombo|Shugabush|PomPom|note=Can also result in an [[Epic Quibble]] or [[Epic Viveine]] if any are available}}
+
+==Likes==
+{{MonsterLikes|Shugitar|Furcorn|9||Dragoon Statue|16||Crumpler Tree|19||Fire Bush|5|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Shugitar|Shugabeats||Epic Furcorn|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 11| 13| 16| 19| 22| 3,762
+| 18| 22| 27| 31| 36| 6,019
+| 26| 32| 39| 45| 52| 9,029
+| 35| 43| 52| 61| 70|12,038
+| 44| 55| 66| 77| 88|15,048
+| 53| 66| 79| 92|106|18,058
+| 62| 77| 93|108|124|21,067
+| 70| 87|105|122|140|24,077
+| 79| 98|118|138|158|27,086
+| 88|110|132|154|176|30,096
+|100|125|150|175|200|33,105
+|112|140|168|196|224|36,115
+|123|153|184|215|246|39,124
+|134|167|201|234|268|42,134
+|145|181|217|253|290|45,143
+|152|190|228|266|304|47,400
+|158|197|237|276|316|49,296
+|163|203|244|285|326|50,775
+|166|207|249|290|332|51,790
+|168|210|252|294|336|52,308
+}}
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+ShugitarIdle.gif|[[Idle Animations|Idle animation]]
+MutedShugitar.gif|[[Mute]]d Shugitar
+Shugitar Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 146 (Summery Stickers).png|Sticker 146 (Summery Stickers)
+Sticker 150 (Summery Stickers).png|Sticker 150 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Shugitar.jpg|[[Meet the Monsters]]
+Monsters Relaxing around a Campfire.png|Shugitar by a campfire with Mammott and Furcorn
+Shugabush Getting Its Beard Shaven.jpg|Shugabeats about to shave Shugabush's beard
+</gallery>
+
+==Notes==
+*The name "'''Shugitar'''" is a portmanteau of the band "[http://en.wikipedia.org/wiki/Sugarland Sugarland]" and the instrument in which it plays, "[http://en.wikipedia.org/wiki/guitar Guitar]".
+*Shugitar is the only member of the Shugafam whose prefix is spelled differently, being "Shug'''i'''-" rather than "Shug'''a'''-".
+
+{{Navbox Monsters|Legendary|Shugafam}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Collaborations]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Shugabush Island]]
+[[Category:Single Element Monsters]]
+[[ru:Сахагитар]]
+[[Category:Common Monsters]]

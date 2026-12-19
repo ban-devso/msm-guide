@@ -1,0 +1,146 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|clubbox portrait      = {{PAGENAME}}
+|release date          = 2024-12-11<br>2024-12-18 (first availability)
+|release version       = 4.6.1
+|available             = Level 12
+|island(s)             = {{IslandsList|Mythical Island}}
+|act(s)                = *[[LVX LVMENZ]]
+|beds required         = 4
+|element1              = Dream
+|element2              = Mythical
+|class                 = Rare
+|subclass              = Mythical
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Cranchee|Squeed Statue|Cold Globe|Leafy Sea Dragon}}
+|liked by              = {{LikesList|Epic Yawstrich}}
+|buying price gem      = 1,100
+|selling price coin    = 825,000
+|costumes              = {{CostumesList|Drift Clutch|Metro Mobster}}
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Alwindiaz|Bluub'r|Burlinz|Churonex|Eymele|Fyzaela|Goop'r|Knudii|Kubozowa|O'pisto}}
+|first discovered      = Diamondking599
+|regular version       = {{Imagelink|Cranchee}}
+|epic version          = {{Imagelink|Epic Cranchee}}
+}}
+{{Quote|Frilly and flouncy, Rare Cranchee is the hoity toitiest [[Rare Monsters|Rare]] [[Mythical Monsters|Dreamythical]] around! Whereas the [[Cranchee|Common Cranchee's]] crankitude comes from its standoffish nature, Rare Cranchee's haughty demeanor is pure snobbery. If you cannot match its sophisticated taste in the arts, it will not even lift an eyelid to gaze upon you! The quickest way to thaw its frosty nature is to discuss its precious collection of ceramics. Why does it so prize these porcelain pieces, you ask? Why, because they resemble its own elegant coloring, of course!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Mythical Monsters|Dreamythical Monster]] that is found on [[Mythical Island]]. It was added alongside [[Hairionette]], [[Rare Drummidary]], [[Epic Strombonin]], and [[Rare Bulbo]] on December 11th, 2024, during [[version 4.6.0]], though it was first made available on December 18th, 2024, during [[version 4.6.1]]. As a Rare Dreamythical Monster, it is only available during select times. When available, it is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day and 16 hours long. As a Rare Dreamythical Monster, {{PAGENAME}} has a high Coin production.
+
+{{PAGENAME}} can also be found in the [[Clubbox]], being one of the performers of the [[LVX LVMENZ]] Act. It is the third performer unlocked, obtained after completing the Hype bar on Level 5.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+===Clubbox===
+LVX LVMENZ (Drift Clutch): [[File:Rare Cranchee LVX LVMENZ Sample (Drift Clutch).mp3]]
+
+LVX LVMENZ (Metro Mobster): [[File:Rare Cranchee LVX LVMENZ Sample (Metro Mobster).mp3]]
+
+Voice actor: ([[LVX LVMENZ]] - [[Mythical Island|from archival footage]]): [[Tom Meikle]]
+
+In [[LVX LVMENZ]], it uses sampled sounds from [[Mythical Island]], as well as a pitch-shifted version of its unused second track on said Island. Its main role in the song is counterpoint to [[Candelavra]].
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Cranchee]]. The combination is:
+{{BreedingCombo|Cataliszt|Strombonin|note=Can also result in a [[Epic Yawstrich]] or [[Epic Pinghound]] if any are available.}}
+
+===Availability===
+{{Availability|Rare Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Cranchee|12||Squeed Statue|16||Cold Globe|16||Leafy Sea Dragon|20|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Drift Clutch}}
+|Reach Hype level 5 in [[LVX LVMENZ]]
+|183,500 {{Coins}}
+|July 15th, 2026<br>{{Version|5.5.0}}
+|-
+|{{Imagelink|{{PAGENAME}}|Metro Mobster}}
+|Reach Hype level 10 in [[LVX LVMENZ]]
+|183,500 {{Coins}}
+|July 15th, 2026<br>{{Version|5.5.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|12,515
+|20|25|30|35|40|19,666
+|32|40|48|56|64|30,394
+|42|52|63|73|84|40,227
+|52|65|78|91|104|50,060
+|62|77|93|108|124|59,893
+|72|90|108|126|144|69,726
+|84|105|126|147|168|80,454
+|94|117|141|164|188|90,287
+|104|130|156|182|208|100,120
+|114|142|171|199|228|109,953
+|124|155|186|217|248|119,786
+|136|170|204|238|272|130,514
+|146|182|219|255|292|140,347
+|156|195|234|273|312|150,311
+|164|205|246|287|328|157,827
+|170|212|255|297|340|164,077
+|175|218|262|306|350|168,770
+|179|223|268|313|358|172,212
+|181|226|271|316|362|174,107
+}}
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareCrancheeIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareCranchee.gif|[[Mute]]d Rare Cranchee
+Rare Cranchee Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Cranchee Discovery Screen (Clubbox).png|Discovery Screen ([[Clubbox]])
+Rare Cranchee Release Promo.png|Release Promo
+Sticker 123 (Winter Stickerland).png|Sticker 123 (Winter Stickerland)
+Sticker 127 (Winter Stickerland).png|Sticker 127 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Rare Cranchee Art Museum.png|Rare Cranchee visiting an art museum
+Rare Cranchee Ceramic Collection.png|Rare Cranchee's ceramics collection
+Paironormal Activity - Extravagant Castle Interior.jpeg|Teaser in the Paironormal Activity [[Trailers|trailer]].
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s design seems to be based on [[wikipedia:Delftware|Delftware]], a type of porcelain known for its blue coloration.
+*{{PAGENAME}} and [[Rare Bulbo]] are the last Monsters to be released in 2024.
+*{{PAGENAME}}'s promotional image accidentally uses Epic Strombonin's Fleech instead of Rare Strombonin's Hora-guy.
+*Rare Cranchee is bioluminescent, as seen during the dark sections of [[LVX LVMENZ]].
+
+{{Navbox Monsters|Mythical|Double|Rare}}
+[[Category:Mythical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Dream Element]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:4 Beds]]
+[[Category:Vocalist Monsters]]
+[[Category:Clubbox]]
+[[Category:Monsters with Costumes]]
+[[ru:Кальприз#Редкий]]

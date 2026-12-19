@@ -1,0 +1,181 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Water
+|element2                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2019-08-09
+|release version          = 2.3.0
+|island(s)                = {{IslandsList|Fire Oasis|Psychic Island|Bone Island|Amber Island|Mirror Psychic Island|Mirror Bone Island}}
+|available                = Level 9
+|beds required            = 2
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Phangler|Edamimi|Tring|Drummidary|Fire Bush|Tree Forte Tower|Smunkin Patch}}
+|liked by                 = {{LikesList|Potbelly|Boskus|Thrumble|Yelmut|Krillby|Drummidary|Rare Barrb|Rare Tring|Epic Boskus|Epic Barrb|Epic Bisonorus|Epic Sneyser|Epic Krillby}}
+|buying price gem         = 250
+|buying price starpower   = 2,500
+|discount price starpower = '''50% Off:'''<br>1,250
+|selling price coin       = 187,500
+|selling price relic      = '''Amber:'''<br>10
+|unlock price key         = 2
+|unlock price relic       = 2-12
+|placement xp             = 5,000
+|monster names            = {{List|infobox=True|Daiyurnal|Glowby|Heeleeos|Heetsink|Nananana|Phinray|Smelt|Solmon|Sowlé|Sunphysh|ShymmyrSkayle}}
+|first discovered         = rakyuse
+|regular version          = {{Imagelink|Phangler}}
+|epic version             = {{Imagelink|Epic Phangler}}
+}}
+{{Quote|Long ago, when [[Phangler]]s were too fearful to venture to the surface of the [[Living Ocean|living ocean]], a small school would gaze longingly up at the glimmering sunset each evening as it sparkled on the waves. These Phanglers yearned for the warm embrace of sunshine on their scales so dearly that they grew hand-like fins to reach up to the sun itself! These sunkissed sea creatures became known as Rare Phanglers and today can be distinguished by their warm hue and lanky arms.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is first unlocked on either [[Fire Oasis]], [[Psychic Island]], or [[Bone Island]]. It was added on August 9th, 2019 during [[Version 2.3.0]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Toe Jammer]] and [[Kayna]], or by purchasing from the [[StarShop]]. By default, its breeding time is 13 hours and 30 minutes long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+On [[Amber Island]], {{PAGENAME}} can only be obtained by successfully evolving a Common [[Phangler]] that is at least level 4 via the [[Crucible]]. Its successful evolution time is 13 hours and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Phangler]]. The combination is:
+{{BreedingCombo|Toe Jammer|Kayna}}
+
+Any kind of breeding attempt which includes a Common Phangler may fail, and give a {{PAGENAME}} as a result instead of the Common Phangler. This includes all of the breeding combinations that can't ever work in the usual way.
+In particular:
+{{BreedingCombo|Phangler|Gloptic|Top}}
+{{BreedingCombo/Entry|Phangler|Plinkajou|End}}
+(Best choice, 100% chance of a Phangler if [[Epic Potbelly]] and [[Epic Noggin]] are unavailable.)
+
+Note: Avoid using Phangler and [[Sneyser]] on [[Fire Oasis]], due to being the breeding combo for [[Epic Kayna]], which has a higher chance of a Sneyser.
+{{BreedingCombo|Phangler|Toe Jammer}}
+''(Good choice, if [[Toe Jammer]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]] or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Fire}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Phangler|9||Edamimi|9|{{LikesIslands|Amber Island|}}|Tring|9|{{LikesIslands|Amber Island}}|Drummidary|9|{{LikesIslands|Amber Island|mystery=true}}|Fire Bush|5|{{LikesIslands|Fire Oasis|Psychic Island|Bone Island}}|Tree Forte Tower|17|{{LikesIslands|Fire Oasis|Psychic Island|Bone Island}}|Smunkin Patch|11|{{LikesIslands|Fire Oasis|Psychic Island|Bone Island|mystery=true}}}}
+
+''Note: {{PAGENAME}} only likes [[Edamimi]] on Amber Island, and not on Psychic Island. Also, on Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Coins====
+{{IncomeTable|Coins
+| 7| 8|  10| 12| 14| 625
+|11| 13| 16| 19| 22| 982
+|17| 21| 25| 29| 34|1,518
+|22| 27| 33| 38| 44|2,009
+|27| 33| 40| 47| 54|2,500
+|32| 40| 48| 56| 64|2,991
+|37| 46| 55| 64| 74|3,482
+|43| 53| 64| 75| 86|4,018
+|48| 60| 72| 84| 96|4,509
+|53| 66| 79| 92|106|5,000
+|58| 72| 87|101|116|5,491
+|63| 78| 94|110|126|5,982
+|69| 86|103|120|138|6,518
+|74| 92|111|129|148|7,009
+|79| 98|118|138|158|7,507
+|83|103|124|145|166|7,882
+|86|107|129|150|172|8,194
+|88|110|132|154|176|8,428
+|90|112|135|157|180|8,600
+|91|113|136|159|182|8,695
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|1.65|2.06|2.48|2.89|3.30|2
+|1.76|2.20|2.64|3.08|3.52|2
+|1.82|2.28|2.73|3.19|3.64|2
+|1.89|2.36|2.84|3.31|3.78|2
+|1.96|2.45|2.94|3.43|3.92|2
+|2.03|2.54|3.05|3.55|4.06|3
+|2.10|2.63|3.15|3.68|4.20|3
+|2.18|2.73|3.27|3.82|4.36|3
+|2.25|2.81|3.38|3.94|4.50|3
+|2.36|2.95|3.54|4.13|4.72|3
+|2.41|3.01|3.62|4.22|4.82|3
+|2.49|3.11|3.74|4.36|4.98|3
+|2.58|3.23|3.87|4.52|5.16|3
+|2.68|3.35|4.02|4.69|5.36|4
+|2.76|3.45|4.14|4.83|5.52|4
+|2.86|3.58|4.29|5.01|5.72|4
+|2.96|3.70|4.44|5.18|5.92|4
+|3.06|3.83|4.59|5.36|6.12|4
+|3.18|3.98|4.77|5.57|6.36|4
+|3.29|4.11|4.94|5.76|6.58|4
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RarePhanglerIdle.gif|[[Idle Animations|Idle animation]]
+RarePhanglerEvolution.gif|[[Evolution]] animation
+MutedRarePhangler.gif|[[Mute]]d Rare Phangler
+Rare Phangler Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Phangler Release Promo.png|Release Promo
+Rare Phangler Social Spotlight Teaser.png|Teaser in a social spotlight.
+Rare Trio Rare Furcorn, Scups, Phangler.jpg|Rare Trio featuring Rare Furcorn, Scups, and Phangler
+</gallery>
+===Parodies===
+<gallery>
+The Little Mermaid Film Parody (August 2019).jpg|A ''[[wikipedia:The Little Mermaid (1989 film)|The Little Mermaid]]'' parody.
+Le_Poisson_Rare_Phangler_🐠🎤|A ''Le Poisson Steve'' parody.
+</gallery>
+===Other===
+<gallery>
+Rare Phangler Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was teased in the Loading Screen for [[SummerSong]] 2019.
+*{{PAGENAME}} was the first Rare Monster to be released on [[Fire Oasis]] and [[Psychic Island]].
+**Ironically, [[Epic Phangler]] was the ''last'' Epic Fire Monster to release on Fire Oasis.
+**It was also the only Rare Monster to premiere on Fire Frontier. All Rares from [[Rare Flowah]] onward premiered after Fire Frontier was changed to [[Psychic Island]].
+**It was also one of the first two Rare Monsters to be on [[Bone Island]], since [[Rare Stogg]] was added to Bone Island alongside {{PAGENAME}}.
+*{{PAGENAME}} appears to have a glitched idle animation, as its second hop is delayed and cut off before it starts again.
+*Just like [[Rare Stogg]], {{PAGENAME}}'s initial release did not come with a release of all other non-Fire Rare Monsters.
+*There was a glitch that was occurring after the release of Fire Frontier, where {{PAGENAME}} could be bred and incubated, but it could not be placed or sold on Fire Frontier. This was fixed a day later.
+*{{PAGENAME}} was the last Rare Monster to feature a non-unique egg sprite. After September 25th, 2019, all Rares and Epics had entirely new egg sprites.
+*When {{PAGENAME}} was released on Bone Island, its singing animation had blue eyelids instead of brown eyelids, however, in [[Version 2.4.1|update 2.4.1]], this was fixed.
+**This bug later returned during the [[Perplexplore]] 2024 update and was later fixed once again.
+
+{{Navbox Monsters|Fire|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Fire Element]]
+[[Category:Water Element]]
+[[Category:Fire Oasis]]
+[[Category:Double Element Monsters]]
+[[Category:Fire Monsters]]
+[[Category:Psychic Island]]
+[[Category:Bone Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Amber Island]]
+[[Category:2 Beds]]
+[[Category:StarShop]]
+[[ru:Фанглер#Редкий]]

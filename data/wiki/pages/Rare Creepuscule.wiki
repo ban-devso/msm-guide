@@ -1,0 +1,91 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Electricity
+|class                 = Rare
+|subclass              = Supernatural Monsters{{!}}Supernatural
+|msm portrait          = {{PAGENAME}}
+|release date          = 2023-08-09
+|release version       = 3.9.4
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 3 x 3
+|selling price coin    = 2,966,704
+|negative polarity from= Rare Gheegur
+|positive polarity from= Rare Whajje
+|negative polarity to  = Rare Bona-Petite
+|positive polarity to  = Rare Screemu
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox}}
+|unlock price key      = 7
+|fill price gem        = 2,100
+|fill price wildcard   = 55
+|limit                 = 3
+|monster names         = See [[Creepuscule]]
+|first discovered      = WILL
+|regular version       = {{Imagelink|Creepuscule}}
+}}
+{{Quote|Rare Creepuscule ups the wig game of its Common counterpart, flaunting a red yarn hairpiece that complements its green scaly skin. From a distance, one might say that this Rare Wublin resembles a juicy tropical fruit - only upon closer examination do its rows of teeth and ossified drum negate the prior observation.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Rare Bisonorus]] on August 9th, 2023, during [[version 3.9.4]]. As a Rare Wublin, it is obtained by evolving an awakened Common [[Creepuscule]] by spending 7 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Rare Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+{{PAGENAME}} is obtained by evolving its Common variant using 7 Keys ({{Keys}}). Then, you will be able to fill up the Wublin again, using eggs of the Rare variants of the Common Monster. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Rare Shellbeat|2|Rare Deedge|2|Rare Congle|3|Rare Pummel|3|Rare T-Rox|3|Rare Quibble|4|Rare Noggin|4}}
+{{DiamondFilling|Rare Wublin|2,100|55}}
+
+==Income==
+{{IncomeHeader/Wublin|rare|3x3}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for {{PAGENAME}} is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |{{PAGENAME}}'s Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|TBA%
+|TBA%
+|TBA%
+|TBA%
+|TBA
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Rare Gheegur|Rare Whajje|Rare Bona-Petite|Rare Screemu}}
+
+==Gallery==
+<gallery>
+RareCreepusculeIdle.gif|[[Idle Animations|Idle animation]]
+RareCreepusculeEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedRareCreepuscule.gif|[[Mute]]d Rare Creepuscule
+Rare Creepuscule Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Creepuscule Release Promo.png|Release Promo
+State of Shock 2023 Sale Promo (Rare Creepuscule).png|”State of Shock” promotion
+</gallery>
+
+==Notes==
+*Each Rare Wublin's design ties into a current event in the Monster World. {{PAGENAME}}'s design and bio note that it resembles a watermelon, as it released directly after [[SummerSong]] 2023.
+
+{{Navbox Monsters|Supernatural|Rare}}
+[[Category:Supernatural Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[ru:Сумерок#Редкий]]

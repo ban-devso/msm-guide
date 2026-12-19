@@ -1,0 +1,154 @@
+{{Infobox Monster
+|title                     = Rare Yelmut
+|image                = <gallery>
+Rare Yelmut.png|Idle
+Rare Yelmut Yelling.png|Playing
+</gallery>
+|element1                  = Air
+|element2                  = Plant
+|element3                  = Cold
+|element4                  = Fire
+|class                     = Rare
+|subclass                  = Fire Monsters{{!}}Fire
+|egg                       = {{Egg|Rare Yelmut}}
+|msm portrait              = Rare Yelmut
+|release date              = 2022-12-07
+|release version           = 3.7.2
+|available                 = Level 9
+|island(s)                 = {{IslandsList|Light Island|Amber Island|Mirror Light Island}}
+|beds required             = 4
+|size                      = 2 x 2
+|breeding time             = {{BreedingTime}}
+|enhanced time             = {{EnhancedBreedingTime}}
+|boosted time              = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|enhanced+boosted time     = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|evolution time            = {{BreedingTime}}
+|evolution fail time       = {{EvolutionFailTime}}
+|boosted evolution success = {{BreedingTime|Rare Yelmut|boosted}}
+|boosted evolution fail    = {{EvolutionFailTime|boosted}}
+|likes                     = {{LikesList|Yelmut|Glowl|Woolabee|Bisonorus|Ockulo Tree|Swurlee Tree|Thumpies Totem, Too}}
+|liked by                  = {{LikesList|Stogg|Flowah|Floogull|Rare Kayna|Rare Woolabee|Rare Ziggurab|Rare Krillby|Rare Tuskski|Epic Stogg|Epic Thrumble|Epic Incisaur}}
+|buying price starpower    = 10,000
+|discount price starpower  = '''50% Off:'''<br>5,000
+|unlock price relic        = 2-12
+|unlock price key          = 4
+|selling price coin        = 843,750
+|selling price relic       = '''Amber:'''<br>20
+|placement xp              = 180,000
+|monster names             = {{List|infobox=True|Bell|Pockle|Pocklebell III|Pocklebell IV|Pocklebell V|Pocklebell VI|Pocklebell VII|Pocklebell VIII|Pocklesdottir|Pockleson}}
+|first discovered          = Kira
+|regular version           = {{Imagelink|Yelmut}}
+|epic version              = {{Imagelink|Epic Yelmut}}
+}}
+{{Quote|Maybe it's a result of having spent too much time since being able to 'touch grass', but a certain group of bubblegum-pink Yelmuts are convinced that the [[Colossals]] have been awake this whole time and are actively reading their thoughts. That's why they've ditched their typical headgear and swapped them with tin foil hats (these ones are DEFINITELY hats), to protect their precious brainwaves. This unusual (some might say unhinged) belief traces its way back to the founder of the movement, a Rare Yelmut named Pocklebell famous for its unbridled imagination and alternate version of reality called Pocklebell's canon.|Monster Bio}}
+
+==Description==
+'''Rare Yelmut''' is a Quad-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Light Island]] and [[Amber Island]]. It was added alongside [[Incisaur]] on December 7th, 2022 during [[Version 3.7.2]]. As a Rare Quad-Element Fire Monster, it is only available at select times. On Light Island, it is obtained by purchasing from the [[StarShop]] using 10,000 {{Starpower}}. By default, its incubation time is 2 days, 4 hours, and 30 minutes long. As a Rare Quad-Element Monster, Rare Yelmut has a very high Coin production on Light Island.
+
+On Amber Island, Rare Yelmut can only be obtained by successfully evolving a Common [[Yelmut]] that is at least level 4, via the [[Crucible]]. Its successful evolution time is 2 days, 4 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion}}
+
+==Likes==
+{{MonsterLikes|Rare Yelmut|Yelmut|9||Glowl|9|{{LikesIslands|Amber Island}}|Woolabee|9|{{LikesIslands|Amber Island}}|Bisonorus|9|{{LikesIslands|Amber Island|mystery=true}}|Ockulo Tree|13|{{LikesIslands|Light Island}}|Swurlee Tree|17|{{LikesIslands|Light Island}}|Thumpies Totem, Too|10|{{LikesIslands|Light Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Rare Yelmut's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Rare Yelmut's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Light Island====
+{{IncomeTable|Coins
+|20|25|30|35|40|27,858
+|31|38|46|54|62|43,777
+|48|60|72|84|96|67,655
+|64|80|96|112|128|89,543
+|80|100|120|140|160|111,431
+|96|120|144|168|192|133,319
+|112|140|168|196|224|155,207
+|129|161|193|225|258|179,085
+|145|181|217|253|290|200,973
+|161|201|241|281|322|222,861
+|177|221|265|309|354|244,749
+|193|241|289|337|386|266,637
+|210|262|315|367|420|290,515
+|226|282|339|395|452|312,403
+|242|302|363|423|484|334,584
+|254|317|381|444|508|351,313
+|264|330|396|462|528|365,225
+|272|340|408|476|544|375,670
+|278|347|417|486|556|383,334
+|281|351|421|491|562|387,551
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.45|3.06|3.68|4.29|4.90|3
+|2.63|3.29|3.95|4.60|5.26|3
+|2.71|3.39|4.07|4.74|5.42|3
+|2.81|3.51|4.22|4.92|5.62|3
+|2.91|3.64|4.37|5.09|5.82|3
+|3.01|3.76|4.52|5.27|6.02|4
+|3.11|3.89|4.67|5.44|6.22|4
+|3.23|4.04|4.85|5.65|6.46|4
+|3.34|4.18|5.01|5.85|6.68|4
+|3.45|4.31|5.18|6.04|6.90|4
+|3.58|4.48|5.37|6.27|7.16|4
+|3.70|4.63|5.55|6.48|7.40|4
+|3.84|4.80|5.76|6.72|7.68|4
+|3.96|4.95|5.94|6.93|7.92|5
+|4.10|5.13|6.15|7.18|8.20|5
+|4.25|5.31|6.38|7.44|8.50|5
+|4.40|5.50|6.60|7.70|8.90|5
+|4.55|5.69|6.83|7.96|9.10|5
+|4.71|5.89|7.07|8.24|9.42|5
+|4.88|6.10|7.32|8.54|9.76|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareYelmutIdle.gif|[[Idle Animations|Idle animation]]
+RareYelmutEvolution.gif|[[Evolution]] animation
+MutedRareYelmut.gif|[[Mute]]d Rare Yelmut
+Rare Yelmut Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Amber Island Wave 10 Release Promo.png|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Rare Yelmut Teaser.gif|Teaser
+Pop Quiz - Rare Yelmut (12.10.22).jpg|Rare Yelmut presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==  
+*Rare Yelmut's design is based on the stereotype of conspiracy theorists who wear [[wikipedia:Tin_foil_hat|tin foil hats]] to protect themselves from government mind control and other electromagnetic waves. 
+**In addition, the blue spikes that appear throughout its body may take some cues from the stereotypical design of a [[wikipedia:Neckbeard_(slang)|neckbeard]].  
+*Rare Yelmut was the first Rare Monster to be introduced on Amber Island.
+*Rare Yelmut's bio references the classical song "Canon in D" by Johann Pachelbel, often better known as "Pachelbel's Canon," the same song [[Gold Island]] is based on.
+*Rare Yelmut was the first Monster to be released that can not be purchased outright from the Market. 
+**However, this is no longer true with the Fire Expansion update.
+*As the first Rare Monster to be exclusive to Amber Island, it was also the first Rare to only be obtainable if you have its Common counterpart.
+*At the end of the December 2022 episode of My Singing Monsters Live, all the Monster-Handlers were wearing tin foil hats, teasing at Rare Yelmut wearing a tin foil hat.
+*In Rare Yelmut's bio, it says that the reason it thinks that the Colossals have been awake the entire time may be a result of having spent too much time since being able to 'touch grass'. This may be a reference to the modern-day slang, often used to tell internet users to log off and experience reality.
+*Before [[version 4.1.1]], Rare Yelmut's egg was unused in-game and only seen in the fan kit. This was changed in version 4.1.1 as Rare Yelmut was added to Light Island.
+
+{{Navbox Monsters|Fire|Quad|Rare}}
+[[ru:Кричашлем#Редкий]]
+[[Category:Amber Island]]
+[[Category:Fire Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Air Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Plant Element]]
+[[Category:Quad Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Light Island]]
+[[Category:4 Beds]]
+[[Category:StarShop]]

@@ -1,0 +1,139 @@
+{{Infobox Monster
+|title                = Epic Jeeode
+|image                = Epic Jeeode.png
+|element1             = Crystal
+|class                = Epic
+|subclass             = Ethereal
+|egg                  = {{Egg|Epic Jeeode}}
+|msm portrait         = Epic Jeeode
+|release date         = 2022-04-13
+|release version      = 3.4.1
+|island(s)            = {{IslandsList|Water Island|Ethereal Island|Mirror Water Island}}{{IslandsList|upcoming=true|Crystal Islet}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = '''Water:'''<br>{{BreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Jeeode|ethereal}}
+|enhanced time        = '''Water:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Jeeode|ethereal+enhanced}}
+|boosted time         = '''Water:'''<br>{{BreedingTime|Epic Jeeode|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Jeeode|ethereal+boosted}}
+|enhanced+boosted time= '''Water:'''<br>{{BreedingTime|Epic Jeeode|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Jeeode|ethereal+enhanced+boosted}}
+|likes                = {{LikesList|La|Elmenco Stump|Crumpler Tree|Hammock}}
+|buying price gem     = '''Water:'''<br>2,250
+|buying price gem 2   ='''Ethereal:'''<br>2,550
+|selling price coin   = '''Water:'''<br>1,687,500
+|selling price shard  = '''Ethereal:'''<br>400
+|placement xp         = '''Water:'''<br>375,000
+|placement xp 2       = '''Ethereal:'''<br>10,125
+|monster names        = {{List|infobox=True|Benny|Bogozeean|Bronstone|Jewellia|Jhosh|LaKeith|Minzel|Sandluh|Saphdee|Uncahjams|Zylzhel}}
+|first discovered     = Valiant
+|regular version      = {{Imagelink|Jeeode}}
+|rare version         = {{Imagelink|Rare Jeeode}}
+}}
+{{Quote|In order to become the ultimate muse, Epic Jeeode leaves no gems uncut, allowing the all-seeing eyes of its [[Rare Jeeode|Rare cousins]] to merge into its body. Then, the Epic Ethereal uses its flawless powers of perception to picture every possible scenario, not only to resolve conflicts but also to create inspiration among other monsters. Refining its skills by playing beautiful crystalized melodies, which has in turn prompted some to refer to it as an 'intellectual wizard', this Monster has fulfilled its destiny of becoming a being of pure impartiality.|Monster Bio}}
+
+==Description==
+'''Epic Jeeode''' is a Single-Element [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal Monster]]. It was added alongside [[Amber Island]] Wave 3 on April 13th, 2022, during [[version 3.4.1]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Quibble]] and [[Pummel]]. By default, its breeding time is 1 day and 2 hours long. Epic Jeeode has a great Coin production on Water Island that is bested by [[Water Island#Strategy|very few Monsters]]. It has a Coin rate between comparable to [[Epic Shellbeat]].
+
+Epic Jeeode can either be teleported to [[Ethereal Island]] when fed to level 15, or bred with [[Jellbilly]] and [[Arackulele]]. Its breeding time is 7 hours, 13 minutes, and 20 seconds long. Like all Epic Single-Element Ethereals, Epic Jeeode has the one of the best Shard productions on [[Ethereal Island]], though [[Epic Monculus]] is recommended. Also note that unlike their Common and Rare variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Jeeode''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Jeeode is different for each island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Jeeode.
+{{BreedingCombo|header=True|island=Water Island|Pummel|Quibble|Top}}
+{{BreedingCombo/Entry|island=Ethereal Island|Jellbilly|Arackulele|End}}
+
+===Availability===
+{{Availability|Epic Ethereal}}
+
+==Likes==
+{{MonsterLikes|Epic Jeeode|La|10||Elmenco Stump|13||Crumpler Tree|19||Hammock|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Water Island====
+{{IncomeTable|Coins
+|19|23|28|33|38|37,500
+|30|37|45|52|60|58,929
+|46|57|69|80|92|91,072
+|61|76|91|106|122|120,536
+|76|95|114|133|152|150,000
+|91|113|136|159|182|179,464
+|106|132|159|185|212|208,928
+|122|152|183|213|244|241,071
+|137|171|205|239|271|270,535
+|152|190|228|266|304|299,999
+|167|208|250|292|334|329,463
+|182|227|273|318|364|358,927
+|198|247|297|346|396|391,070
+|213|266|319|372|426|420,534
+|228|285|342|399|456|450,392
+|239|299|359|418|478|472,912
+|248|310|372|434|496|491,639
+|255|318|382|446|510|505,700
+|260|325|390|455|520|516,016
+|263|328|394|460|526|521,692
+}}
+
+====Ethereal Island====
+{{IncomeTable|Shards
+|4|5|6|7|8|36
+|6|7|9|10|12|57
+|9|11|13|15|18|88
+|12|15|18|21|24|116
+|15|18|22|26|30|144
+|18|22|27|31|36|172
+|21|26|31|36|42|200
+|24|30|36|42|48|231
+|27|33|40|47|54|259
+|30|37|45|52|60|287
+|33|41|49|57|66|315
+|36|45|54|63|72|343
+|39|48|58|68|78|374
+|42|52|63|73|84|402
+|45|56|67|78|90|431
+|47|58|70|82|94|453
+|49|61|73|85|98|471
+|50|62|75|87|100|484
+|51|63|76|89|102|494
+|52|65|78|91|104|499
+}}
+
+===Feeding Monsters===
+{{Feeding|20|shards}}
+
+==Gallery==
+<gallery>
+EpicJeeodeIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicJeeode.gif|[[Mute]]d Epic Jeeode
+Epic Jeeode Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Jeeode Release Promo.jpg|Release Promo
+Eggs-Travaganza 2022 Crystal Clear + Hole in One Sale Promo.jpeg|Teaser for Epic Jeeode (i.e. the crystal in the top left)
+</gallery>
+
+==Notes==
+*Epic Jeeode's egg was seen in the Eggs-Travaganza 2022 Loading Screen and at the end of the Eggs-Travaganza 2022 trailer. Part of their head was seen in the "Crystal Clear" promotion.
+*So far, all Epic Ethereals have been released during a Seasonal Event, but Epic Jeeode was the first Epic Ethereal to be released on a Seasonal Event that has to do with its own Island. This was later followed by [[Epic Whisp]] during [[Life-Formula]] 2023.
+*Epic Jeeode's extra eyes come from the Eye Pods of Rare Jeeode merging with its body. However, Epic Jeeode has 2 additional eyes even though Rare Jeeode has 4 Eye Pods. This is because the other 2 eyes are inside Epic Jeeode's body, looking at its core.<ref>https://www.youtube.com/live/yab3X2nBjc0?si=keLH38VggvFJSmBf&t=1384</ref>
+*Epic Jeeode has the shortest breeding time of any Epic Single-Element Ethereal Monster, at 26 hours (Water) and 7 hours, 13 minutes and 20 seconds (Ethereal).
+
+==References==
+<references/>
+
+{{Navbox Monsters|Ethereal|Single|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Crystal Element]]
+[[Category:Ethereal Island]]
+[[Category:Water Island]]
+[[Category:Single Element Monsters]]
+[[Category:Epic Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:5 Beds]]
+[[ru:Геода#Эпическая]]

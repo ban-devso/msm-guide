@@ -1,0 +1,163 @@
+{{Infobox Monster
+|title                = Rare Reebro
+|image                = Rare Reebro.png
+|element1             = Mech
+|class                = Rare
+|subclass             = Ethereal
+|egg                  = {{Egg|Rare Reebro}}
+|msm portrait         = Rare Reebro
+|release date         = 2016-09-16
+|release version      = 2.0.0
+|island(s)            = {{IslandsList|Air Island|Ethereal Island|Mirror Air Island|Mech Islet}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = '''Air:'''<br>{{BreedingTime}}<br>'''Ethereal/<br>Mech:'''<br>{{BreedingTime|Rare Reebro|ethereal}}
+|enhanced time        = '''Air:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Reebro|ethereal+enhanced}}
+|boosted time         = '''Air:'''<br>{{BreedingTime|Rare Reebro|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Reebro|ethereal+boosted}}
+|enhanced+boosted time= '''Air:'''<br>{{BreedingTime|Rare Reebro|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Reebro|ethereal+enhanced+boosted}}
+|likes                = {{LikesList|Reebro|Rare Nebulob|Rare Yooreek|Rare Teeter-Tauter|Flappy Flag|Squeed Statue|Leafy Sea Dragon}}
+|liked by             = {{LikesList|Whisp|Rare Yooreek|Rare Gaddzooks|Rare Auglur|Rare Piplash|Rare Teeter-Tauter|Rare Vhenshun|Epic T-Rox}}
+|buying price gem     = '''Air:'''<br>1,500
+|buying price gem 2   = '''Ethereal:'''<br>1,900
+|selling price coin   = '''Air:'''<br>1,125,000
+|selling price shard  = '''Ethereal/<br>Mech:'''<br>200
+|placement xp         = 375,000
+|monster names        = {{List|infobox=True|Akzon|Drudd|Exo|Fiicamee|Funteer|Hagalad|Hokkin|Kraymur|Nort|Shpache|Sy Naps|Ventris|Weyland}}
+|first discovered     = llamalover427
+|regular version      = {{Imagelink|Reebro}}
+|epic version         = {{Imagelink|Epic Reebro}}
+}}
+{{Quote|Rare Reebros make up the most gifted part of this Ethereal's population. As such, they are concerned - nay, obssessed - with protecting their intellect, using fortified helmets and stronger-than-average mech suits. These 'Bros' are particularly interested in journeying beyond the confines of the Monster World and exploring the multiverse... especially to investigate legends of [[Starhenge|a cosmic island from ancient times]].|Monster Bio}}
+
+==Description==
+'''Rare Reebro''' is a Single-Element [[Rarethereal|Rarethereal Monster]]. It was added alongside [[Rare Jeeode]] on September 16th, 2016, during [[version 2.0.0]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding [[Riff]] and [[T-Rox]]. By default, its breeding time is 1 day, 21 hours, and 30 minutes long. Rare Reebro has a great Coin production on Air Island that is comparable to [[Rare Riff]]. Although it is recommended to get other Monsters with [[Air Island#Strategy|higher Coin production]].
+
+Rare Reebro can either be [[Teleporting|teleported]] to [[Ethereal Island]] when fed to level 15, or bred there with any combination that would result in a Rare Reebro. It will take 12 hours, 38 minutes, and 20 seconds to breed. Like all Single-Element Rarethereals, Rare Reebro has excellent Shard production, bested only by Epic Monsters.
+
+On [[Mech Islet]], Rare Reebro is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. As a Single-Element Rarethereal, Rare Reebro does not have a high shard production compared to other Monsters on Mech Islet.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+Like all other Rares, '''Rare Reebro''' is only available for breeding during short time periods announced in the game.
+
+===Breeding on Air Island===
+Like its Common variant, Rare Reebro can be bred on [[Air Island]] using a combination of [[Riff]] and a Triple-Element Monster. Possible combinations:
+{{BreedingCombo|Riff|Scups|Top}}
+{{BreedingCombo/Entry|Riff|PomPom}}
+{{BreedingCombo/Entry|Riff|Congle}}
+{{BreedingCombo/Entry|Riff|T-Rox|End}}
+
+Failed breeding results are one of the parent Monsters, or a Common Reebro. For the shortest wait time per attempt, '''Riff and T-Rox is recommended'''. Rare Reebro's chances of breeding are less than the Common Reebro's. Wishing Torches will increase the chance of success, and so will using high level Monsters. The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version.
+
+===Breeding on Ethereal Island===
+On [[Ethereal Island]], breeding a [[Reebro]] with any other Monster can result in a Rare Reebro instead of a Common [[Reebro]]. Note that it is better to breed Reebro with another Single-Element Ethereal rather than a Double-Element Ethereal, as this gives less chance of getting a Double-Element Ethereal, which takes a long time to breed and incubate. Possible combinations:
+{{BreedingCombo|Reebro|Ghazt|Top}}
+{{BreedingCombo/Entry|Reebro|Grumpyre}}
+{{BreedingCombo/Entry|Reebro|Jeeode}}
+{{BreedingCombo/Entry|Reebro|Humbug|End}}
+
+Once a Rare Reebro is obtained, breeding it with a Common Reebro to get more Rare Reebros will avoid getting Single-Element or Double-Element Ethereals in the way, as long as Rare Reebro is still available.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|Rare Reebro|Reebro|9||Rare Nebulob|9|{{LikesIslands|Mech Islet}}|Rare Yooreek|19|{{LikesIslands|Mech Islet}}|Rare Teeter-Tauter|19|{{LikesIslands|Mech Islet|mystery=true}}|Flappy Flag|9|{{LikesIslands|Air Island|Ethereal Island}}|Squeed Statue|16|{{LikesIslands|Air Island|Ethereal Island}}|Leafy Sea Dragon|20|{{LikesIslands|Air Island|Ethereal Island|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes on the Ethereal Islets (except [[Reebro]]) are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare Reebro|Whisp|{{LikesIslands|Ethereal Island}}|Rare Yooreek|{{LikesIslands|Mech Islet}}|Rare Gaddzooks|{{LikesIslands|Mech Islet}}|Rare Auglur|{{LikesIslands|Mech Islet}}|Rare Piplash|{{LikesIslands|Mech Islet}}|Rare Teeter-Tauter|{{LikesIslands|Mech Islet}}|Rare Vhenshun|{{LikesIslands|Mech Islet}}|Epic T-Rox|{{LikesIslands|Air Island}}}}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+===Air Island===
+{{IncomeTable|Coins
+|16|20|24|28|32|31,250
+|26|32|39|45|52|50,000
+|39|48|58|68|78|75,000
+|42|52|63|73|84|100,000
+|55|68|82|96|110|125,000
+|68|85|102|119|136|150,000
+|81|101|121|141|162|175,000
+|94|117|141|164|188|200,000
+|107|133|160|187|214|225,000
+|120|150|180|210|240|250,000
+|133|166|199|232|266|275,000
+|146|182|219|255|292|300,000
+|159|198|238|278|318|325,000
+|172|215|258|301|344|350,000
+|195|243|292|341|390|375,000
+|204|255|306|357|408|393,750
+|212|265|318|371|424|409,500
+|219|273|328|383|438|421,785
+|223|278|334|390|446|430,220
+|225|281|337|393|450|434,522
+}}
+
+===Ethereal Island===
+{{IncomeTable|Shards
+|3|3|4|5|6|31
+|4|5|6|7|8|50
+|6|7|9|10|12|75
+|8|10|12|14|16|100
+|10|12|15|17|20|125
+|12|15|18|21|24|150
+|14|17|21|24|28|175
+|16|20|24|28|32|200
+|18|22|27|31|36|225
+|20|25|30|35|40|250
+|22|27|33|38|44|275
+|24|30|36|42|48|300
+|26|32|39|45|52|325
+|28|35|42|49|56|350
+|30|37|45|52|60|375
+|31|38|46|54|62|393
+|32|40|48|56|64|409
+|33|41|49|57|66|421
+|34|42|51|59|68|430
+|34|42|51|59|68|434
+}}
+
+===Feeding Monsters===
+{{Feeding|20|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareReebroIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareReebro.gif|[[Mute]]d Rare Reebro
+Rare Reebro Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Anniversary Month 2016 Rarethereal Rising.png|Rarethereal Rising promo, featuring tease of Rare Reebro
+Rare Reebro (Legacy Spooktacle).png|Rare Reebro’s legacy Spooktacle Costume
+</gallery>
+===Other===
+<gallery>
+Anniversary Month 2016 Rarethereal Rising (Square).png|Rarethereal Rising promo, featuring tease of Rare Reebro
+Rarethereal Research Rare Jeeode and Reebro.png|Rarethereal Research
+Rare Reebro Teaser - Desktop.jpg|Rare Reebro watching Starhenge fall
+Life-Formula 2023 Ether Way Sale Promo.png|Rare Reebro outside of its mechanical body in an Ether Way promotion.
+Space Exploration Day.png|Space Exploration Day
+</gallery>
+
+==Notes==
+*Rare Reebro's bio mentions a 'cosmic Island from ancient times.' There was speculation at the time of its release to be [[Starhenge]], an Island featured in [[My Singing Monsters: Dawn of Fire]].  With the release of [[Celestial Island]], this was confirmed, as in the Celestial Island trailer, a Rare Reebro could be seen looking into a telescope, watching Starhenge fall.
+**The telescope later became a [[Life-Formula]] Decoration, the [[Versegazing Telescope]].
+
+{{Navbox Monsters|Ethereal|Single|Rare}}[[Category:Rare Monsters]]
+[[Category:Mech Element]]
+[[Category:Air Island]]
+[[Category:Ethereal Island]]
+[[Category:Ethereal Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:5 Beds]]
+[[ru:Церебро#Редкий]]
+[[Category:Mech Islet]]

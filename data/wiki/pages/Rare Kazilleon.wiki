@@ -1,0 +1,131 @@
+{{Infobox Monster
+|title               = {{PAGENAME}}
+|image               = {{PAGENAME}}.png
+|element1            = Shadow
+|element2            = Poison
+|class               = Rare
+|subclass            = Ethereal
+|egg                 = {{Egg|{{PAGENAME}}}}
+|msm portrait        = {{PAGENAME}}
+|release date        = 2016-11-04
+|release version     = 2.0.1
+|island(s)           = {{IslandsList|Ethereal Island|Shadow Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available           = Level 9
+|beds required       = 10
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = '''Ethereal:'''<br>{{BreedingTime}}<br>'''Islets:'''<br>{{BreedingTime|{{PAGENAME}} (Islets)}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Kazilleon|Rare Blarret|Rare X'rt|Rare Pentumbra|Squeed Statue|Zuffle Tree|Fossil-osaurus}}
+|liked by            = {{LikesList|Humbug|Rare Blarret|Rare Piplash|Rare X'rt}}
+|buying price gem    = '''Ethereal:'''<br>2,000
+|buying price gem 2  = '''Islets:'''<br>2,500
+|selling price shard = '''Ethereal:'''<br>1,200
+|selling price shard 2= '''Islets:'''<br>350
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Archie|Braydee|Brouk|Calum|Furzifur|Jackson|Kinyong|Ooztalet|Pallion|Rampf|Rieppe|Trioc}}
+|first discovered    = Mara
+|regular version     = {{Imagelink|Kazilleon}}
+|epic version        = {{Imagelink|Epic Kazilleon}}
+}}
+{{Quote|The winged Rare Kazilleon differs from the [[Kazilleon|Common]] variety in that the exhaust it emits is inoffensive, non-toxic, and smells rather like Moonjube Upside-Down Cake (with a dollop of Lillypilly Cream). These colorful fumes purportedly soothe fussy babies and can curl a fellow monster's fur or tentacles into luxurious spirals within seconds of exposure. Up for anything, this intrepid [[Ethereal Monsters#Rarethereals|Rarethereal]] has seen and done everything there is to see and 'doo-wop!'|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Ethereal Monsters#Rarethereals|Rarethereal Monster]] that is found on [[Ethereal Island]] and [[Shadow Islet]]. It was added on November 4th, 2016 during [[Version 2.0.1]]. As a Rare Monster, it is only available at select times. It is bred using the same combination as its Common counterpart, being [[Grumpyre]] and [[Humbug]]. By default, its breeding time is 2 days, 4 hours, and 30 minutes long. As a Rare Double-Element Ethereal, {{PAGENAME}} has a decent Shard production, although Single-Element Ethereals are recommended.
+
+On [[Shadow Islet]], {{PAGENAME}} is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. It's incubation time is 1 day and 1 hour long. As a Double-Element Rarethereal, {{PAGENAME}} does not have a high shard production compared to other Monsters on Shadow Islet.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Kazilleon]]. The combination is:
+{{BreedingCombo|Grumpyre|Humbug}}
+
+Any kind of breeding attempt which includes a Common Kazilleon may fail, and give a {{PAGENAME}} as a result instead of the Common Kazilleon. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Kazilleon|Ghazt|Top}}
+{{BreedingCombo/Entry|Kazilleon|Grumpyre}}
+{{BreedingCombo/Entry|Kazilleon|Reebro}}
+{{BreedingCombo/Entry|Kazilleon|Jeeode}}
+{{BreedingCombo/Entry|Kazilleon|Humbug|End}}
+''(Good choice, if Single-Element Ethereal eggs can be safely disposed of to [[Nursery]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common Kazilleon together. The outcome will always be a Kazilleon and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Kazilleon|9||Rare Blarret|19|{{LikesIslands|Shadow Islet}}|Rare X'rt|19|{{LikesIslands|Shadow Islet}}|Rare Pentumbra|19|{{LikesIslands|Shadow Islet|mystery=true}}|Squeed Statue|16|{{LikesIslands|Ethereal Island}}|Zuffle Tree|20|{{LikesIslands|Ethereal Island}}|Fossil-osaurus|17|{{LikesIslands|Ethereal Island|mystery=true}}}}
+
+''Note: All of Rare Kazilleon's likes on the Ethereal Islets (except [[Kazilleon]]) are only obtainable for a limited time, and it may not be possible to get Rare Kazilleon to 100% happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|{{PAGENAME}}|Humbug|{{LikesIslands|Ethereal Island}}|Rare Blarret|{{LikesIslands|Shadow Islet}}|Rare Piplash|{{LikesIslands|Shadow Islet}}|Rare X'rt|{{LikesIslands|Shadow Islet}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|4|5|6|7|8|39
+|6|7|9|10|12|63
+|9|11|13|15|18|93
+|13|16|19|22|26|124
+|15|18|22|26|30|155
+|18|22|27|31|36|186
+|21|26|31|36|42|218
+|24|30|36|42|48|248
+|28|35|42|49|56|279
+|30|37|45|52|60|310
+|33|41|49|57|66|341
+|36|45|54|63|72|373
+|39|48|58|68|78|403
+|43|53|64|75|86|434
+|45|56|67|78|90|465
+|47|58|70|82|94|488
+|49|61|73|85|98|507
+|50|62|75|87|100|523
+|51|63|76|89|102|533
+|52|65|78|91|104|538
+}}
+
+===Feeding Monsters===
+{{Feeding|40|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareKazilleonIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareKazilleon.gif|[[Mute]]d Rare Kazilleon
+Rare Kazilleon Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Kazilleon Release Promo.png|Release Promo
+Rare Kazilleon Social Spotlight Teaser.jpg|Teaser promo
+Perplexplore 2024 Winging It Sale Promo.png|"Winging It" promotion
+Sticker 53 (Stick(l)er for Detail).png|Sticker 53 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Rare Kazilleon Teaser.gif|Teaser
+Rare Kazilleon Release Promo (Square).png|Release Promo
+Rarethereal Research Rare Kazilleon.png|Rarethereal Research
+</gallery>
+
+==Notes==
+*Although its bio states that its gas differs from its Common variant, in-game, the gas that comes from its mouth is the same color as its Common variant.
+*{{PAGENAME}} has wings similar to that of a cicada.
+*{{PAGENAME}} is able to change colors, just like its common counterpart, [[Kazilleon]].
+
+{{Navbox Monsters|Ethereal|Double|Rare}}
+[[Category:6 or More Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Island]]
+[[Category:Ethereal Monsters]]
+[[Category:Poison Element]]
+[[Category:Rare Monsters]]
+[[Category:Shadow Element]]
+[[Category:Shadow Islet]]
+[[Category:Vocalist Monsters]]
+[[ru:Хамиллеон#Редкий]]

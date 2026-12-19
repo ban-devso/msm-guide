@@ -1,0 +1,148 @@
+{{Infobox_Monster
+|title               = Osstax
+|image               = <gallery>
+Osstax.png|Idle
+Osstax (Playing).png|Playing
+</gallery>
+|element1            = Bone
+|element2            = Faerie
+|class               = Magical
+|egg                 = {{Egg|Osstax}}
+|msm portrait        = Osstax
+|release date        = 2021-06-09
+|release version     = 3.1.0
+|island(s)           = {{IslandsList|Magical Sanctum}}
+|available           = Level 9
+|beds required       = 2
+|size                = 1 x 1
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|G'day|Thumpies Totem|Wild Bagpipe|Hollow Log}}
+|liked by            = {{LikesList|G'day|Rare Osstax}}
+|buying price gem    = 200
+|selling price shard = 100
+|costumes            = {{CostumesList|Golden Ginkgos}}
+|placement xp        = 50,000
+|monster names       = {{List|infobox=True|Alyan|Doodem|Golox|Gyang|Heidah|Kiutl|Lingit|Nouka|Shian|Staxle}}
+|first discovered    = me hohohocode
+|rare version        = {{Imagelink|Rare Osstax}}
+}}
+{{Quote|Not unlike [[Quarrister|other species]] in the Monster World, Osstax begin as disparate individuals who find each other and join together to make a whole greater than the sum of its parts. This can be a tricky process, though, as it's important for the individual beings to fit together perfectly, both physically and as a kinship group. The bottom Osstak is generally understood to be the leader and most important of the three, although there have been exceptions. The bony enamel of their exteriors, matched with the intricacy of their chambered interiors, produce a haunting wheeze that is identifiable across the entire [[Magical Sanctum|Sanctum]].|Monster Bio}}
+
+==Description==
+'''Osstax''' (/ˈɑstæks/ ''aws-stacks'') is a Double-Element [[Magical Monsters|Magical Monster]] exclusive to [[Magical Sanctum]]. It was added alongside [[Rare Banjaw]] on June 9th, 2021, during [[version 3.1.1]]. It is best obtained by breeding [[Clackula]] and [[Floot Fly]]. By default, its breeding time is 20 hours long. As a Double-Elemental, Osstax does not have a high Shard production. The [[Goals|Goal]] for placing your first Osstax rewards the player with 3 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample: [[File:Osstax Memory Sample.mp3]]
+
+Voice actor: [[Sam Clark]]
+
+Osstax make a monotone, echoed sound, chanting "Eeeey".
+
+{{VSTHeader}}
+
+'''Effects'''
+
+VST: Waves Audio SoundShifter
+
+==Breeding==
+'''Osstax''' can be bred with the elements [[Bone]] ({{Bone}}) and [[Faerie]] ({{Faerie}}). The following combination is:
+{{BreedingCombo|Clackula|Floot Fly}}
+Attempting to breed a Double-Element Magical Monster cannot guarantee the desired Monster. Occasionally, its parents may be the result instead.
+
+Osstax can also be bred in a breeding failures. Some combinations that result in a Osstax in a breeding failure include:
+{{BreedingCombo|Osstax|Enchantling|Top}}
+{{BreedingCombo/Entry|Osstax|Rare Osstax|End}}
+(Best choices, 100% chance of a Osstax if [[Rare Osstax]] or [[Epic Clackula]] are unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Theremind|Larvaluss}}
+{{UsedInBreeding/Entry|Theremind|Rare Larvaluss}}
+{{UsedInBreeding/Entry|Fluoress|Mushaboom}}
+{{UsedInBreeding/Entry|Fluoress|Rare Mushaboom}}
+{{UsedInBreeding/Entry|Cahoot|Enchantling}}
+{{UsedInBreeding/Entry|Cahoot|Rare Enchantling}}
+{{UsedInBreeding/Entry|Enchantling|Epic Clackula}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Osstax|G'day|9||Thumpies Totem|14||Wild Bagpipe|7||Hollow Log|12|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Osstax|G'day||Rare Osstax}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Osstax|Golden Ginkgos|Crescendo Moon}}||20 {{Diamonds}}||4 {{Shards}}||January 22nd, 2025<br>{{Version|4.6.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|26
+|4|5|6|7|8|41
+|6|7|9|10|12|63
+|8|10|12|14|16|83
+|10|12|15|17|20|103
+|13|16|19|22|26|123
+|15|18|22|26|30|143
+|17|21|25|29|34|165
+|19|23|28|33|38|185
+|21|26|31|36|42|205
+|23|28|34|40|46|225
+|25|31|37|43|50|245
+|27|33|40|47|54|267
+|29|36|43|50|58|287
+|31|38|46|54|62|307
+|33|41|49|57|66|322
+|34|42|51|59|68|335
+|35|43|52|61|70|345
+|36|45|54|63|72|352
+|36|45|54|63|72|356
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+OsstaxIdle.gif|[[Idle Animations|Idle animation]]
+MutedOsstax.gif|[[Mute]]d Osstax
+Osstax Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Osstax Release Promo.jpg|Release Promo
+Sticker 36 (Winter Stickerland).png|Sticker 36 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Osstax Concept Art.png|Concept art
+Osstax (Golden Ginkgos) Concept Art.png|Concept art for Osstax's Golden Ginkgos costume
+</gallery>
+
+==Notes==
+*Osstax's name comes from the prefix "oss-" meaning related to bone, and "stack". Its name may also be based on Osedax, a deep-sea bone eating worm.
+*Osstax are one of ten Monsters on [[Magical Sanctum]] that do not play in the final verse, the others being [[Floot Fly]], [[Carillong]], and the [[Dipsters]].
+*The "other species" that Osstax's bio is referring to is likely [[Quarrister]], as they ''also'' begin life as separate entities.
+*The singular form of Osstax is Osstak.
+
+{{Navbox Monsters|Magical|Double}}
+[[Category:Magical Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Faerie Element]]
+[[Category:Bone Element]]
+[[Category:Double Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:2 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Столпкости]]

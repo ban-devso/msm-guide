@@ -1,0 +1,232 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Rootitoot
+|image                = <gallery>
+Rootitoot.png|Normal
+Rootitoot (Vessel).png|Vessel
+</gallery>
+|egg                  = {{Egg|Rootitoot}}
+|msm portrait         = Rootitoot
+|release date         = 2019-09-04
+|release version      = 2.3.2
+|element1             = Plant
+|element2             = Water
+|element3             = Fire
+|class                = Fire Monsters{{!}}Fire
+|island(s)            = {{IslandsList|Psychic Island|Amber Island|Mirror Psychic Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Kayna|Floogull|Ziggurab|Krillby|Babayag Tower|Toob|Piney Tree}}
+|liked by             = {{LikesList|Oaktopus|Glowl|Sooza|Woolabee|Wynq|Rare Rootitoot|Rare Floogull|Rare PongPing|Rare Candelavra|Epic Kayna|Epic Boskus|Epic Barrb|Epic Flum Ox|Epic Gnarl}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 100
+|buying price relics 2= '''Amber:'''<br>20
+|fill price gem       = 1,440
+|fill price wildcard  = 52
+|selling price coin   = 225,000
+|selling price relic  = '''Amber:'''<br>10
+|costumes             = {{CostumesList|Jigsaw Spud}}
+|placement xp         = 18,000
+|monster names        = {{List|infobox=True|Artie|Arvid|Benny|Bjork|Elwood|Kekoa|Linford|Lubna|Tuber|Tuberhorn|Wurgroot}}
+|first discovered     = drago
+|rare version         = {{Imagelink|Rare Rootitoot}}
+|epic version         = {{Imagelink|Epic Rootitoot}}
+|dawn of fire version = {{Imagelink/DoF|Rootitoot|Young}}
+}}
+{{Quote|Rootitoots are natural-born hosts, blessing many a soirée with a knack for storytelling, an enviable wit, and general zest for life. A Rootitoot's dinner party traditionally offers as many dishes as it can carry upon its tubular vents, doubled. But don't overburden this Monster... oh, great... you had to have the [[Treats|Biiiiig Salad]]!|Monster Bio}}
+
+==Description==
+'''Rootitoot''' is a Triple-Element [[Fire Monsters|Fire Monster]] found on [[Psychic Island]] and [[Amber Island]]. It was added on September 4th, 2019 during the {{Version|2.3.2}} Psychic Island update. It is best obtained by breeding [[Flowah]] and [[Toe Jammer]]. By default, its breeding time is 20 hours long. As a Fire Triple-Elemental, Rootitoot has decent Coin production, though [[Gloptic]] is recommended. The [[Goals|Goal]] for placing your first Rootitoot rewards the player with 50,000 Coins ({{Coins}}) and 3 Relics ({{Relics}}).
+
+On [[Amber Island]], Rootitoot is only available at select times. When available, it is obtained by purchasing in the Market for 20 {{Relics}} as a Vessel, which then can be revitalized by zapping eggs into it. As a Fire Triple-Elemental, Rootitoot has decent Relic production.
+
+==Song==
+Audio Sample:
+[[File:Rootitoot Memory Sample.mp3]]
+
+Instrument: Oboe
+
+Much like its counterpart [[Rootitoot/DoF|in Dawn of Fire]], Rootitoot uses the tube-like branches on its head to play an oboe-like melody. On [[Psychic Island]], it plays alongside [[Phangler]], [[Kayna]], and [[Oaktopus]]. On [[Mirror Psychic Island]], it plays at the beginning with [[Tapricorn]], and then again with the [[Dipsters]]. On [[Amber Island]], it plays alongside [[Flum Ox]], [[Boskus]], [[Krillby]], and [[Gnarls]].
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Psychic Island}}
+|
+* '''Track 1:''' G A D, G B A D, G A D C
+|}
+Commas indicate when a monster stops singing in the middle of their track.
+
+{{VSTHeader}}
+;Psychic Island
+VST: Kontakt 6<br>
+Sound library: Kontakt Factory Library 1<br>
+Path: Orchestral > 2 - VSL Woodwinds<br>
+Preset: Oboe
+
+;Amber Island
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Woodwinds Diamond<br>
+Path: Oboe > 05 Legato<br>
+Preset: OB Leg Slur Exp
+
+==Breeding==
+'''Rootitoot''' requires the elements of [[Plant Element|Plant]], [[Water Element|Water]], and [[Fire Element|Fire]]. Breeding combinations are as follows:
+{{BreedingCombo|Oaktopus|Kayna|Top}}
+{{BreedingCombo/Entry|Flowah|Toe Jammer}}
+{{BreedingCombo/Entry|Phangler|Potbelly|End}}
+:''Of these, [[Flowah]]+[[Toe Jammer]] is the best combination, as failing and breeding a Toe Jammer lets you retry the combo almost instantly.''
+
+Rootitoot can also be bred in a breeding failures. Some combinations that result in a Rootitoot in a breeding failure include:
+{{BreedingCombo|Rootitoot|Gloptic|Top}}
+{{BreedingCombo/Entry|Rootitoot|Rare Rootitoot|End}}
+(Best choice, 100% chance of a Rootitoot if [[Rare Rootitoot]] and [[Hairionette]] are unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Theremind|Gloptic}}
+{{UsedInBreeding/Entry|Theremind|Rare Gloptic}}
+{{UsedInBreeding/Entry|Gloptic|Hairionette}}
+{{UsedInBreeding/Entry|Rooba|Rare Potbelly}}
+{{UsedInBreeding/Entry|Rooba|Rare Kayna}}
+{{UsedInBreeding/Entry|Periscorp|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Periscorp|Rare Kayna}}
+{{UsedInBreeding/Entry|Tapricorn|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Tapricorn|Rare Potbelly}}
+{{UsedInBreeding/Entry|Bonkers|Epic Oaktopus}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Rootitoot|Kayna|9||Floogull|9|{{LikesIslands|Amber Island}}|Ziggurab|9|{{LikesIslands|Amber Island}}|Krillby|9|{{LikesIslands|Amber Island|mystery=true}}|Babayag Tower|15|{{LikesIslands|Psychic Island}}|Toob|10|{{LikesIslands|Psychic Island}}|Piney Tree|13|{{LikesIslands|Psychic Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Rootitoot's likes are only obtainable for a limited time, with the exception of [[Kayna]]. Amber [[Vessels]] must be revitalized before they count towards Rootitoot's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rootitoot|Oaktopus|{{LikesIslands|Psychic Island}}|Glowl|{{LikesIslands|Amber Island}}|Sooza|{{LikesIslands|Amber Island}}|Woolabee|{{LikesIslands|Amber Island}}|Wynq|{{LikesIslands|Amber Island}}|Rare Rootitoot||Rare Floogull|{{LikesIslands|Amber Island}}|Rare PongPing|{{LikesIslands|Amber Island}}|Rare Candelavra|{{LikesIslands|Amber Island}}|Epic Kayna||Epic Boskus|{{LikesIslands|Amber Island}}|Epic Barrb|{{LikesIslands|Amber Island}}|Epic Flum Ox|{{LikesIslands|Amber Island}}|Epic Gnarl|{{LikesIslands|Amber Island}}}}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Entbrat|1|Bowgart|2|Spunge|4|Barrb|1|Wynq|1|Tapricorn|1|Oaktopus|7|Furcorn|7|Flowah|4|Phangler|5|Gob|1|Kayna|2}}
+{{DiamondFilling|Amber|1,440|52}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rootitoot|Jigsaw Spud|MindBoggle}}||25 {{Diamonds}}||45,875 {{Coins}}<br>1 {{Relics}}||August 6th, 2025<br>{{Version|4.8.6}}
+|}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Psychic Island====
+{{IncomeTable|Coins
+|14|17|21|24|28|7,116
+|22|27|33|38|44|11,182
+|34|42|51|59|68|17,281
+|45|56|67|78|90|22,872
+|56|70|84|98|112|28,463
+|67|83|100|117|134|34,054
+|78|97|117|136|156|39,645
+|90|112|135|157|180|45,744
+|101|126|151|176|202|51,335
+|112|140|168|196|224|56,926
+|123|153|184|215|246|62,517
+|134|167|201|234|268|68,108
+|146|182|219|255|292|74,207
+|157|196|235|274|314|79,798
+|168|210|252|294|336|85,464
+|176|220|264|308|352|89,737
+|183|228|274|320|366|93,291
+|188|235|282|329|376|95,959
+|192|240|288|336|384|97,917
+|194|242|291|339|388|98,994
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.64|2.05|2.46|2.87|3.28|2
+|1.76|2.20|2.64|3.08|3.52|2
+|1.82|2.28|2.73|3.19|3.64|2
+|1.88|2.35|2.82|3.29|3.76|2
+|1.95|2.44|2.93|3.41|3.90|2
+|2.02|2.53|3.03|3.54|4.04|2
+|2.09|2.61|3.14|3.66|4.18|2
+|2.16|2.70|3.24|3.78|4.32|3
+|2.24|2.80|3.36|3.92|4.48|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.75|3.44|4.13|4.81|5.50|3
+|2.84|3.55|4.26|4.97|5.68|3
+|2.94|3.68|4.41|5.15|5.88|3
+|3.05|3.81|4.58|5.34|6.10|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Vessels|end=True|Phangler|1|Barrb|1|Candelavra|1|Bowhead|1|Gnarls|1|Viveine|1}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RootitootIdle.gif|[[Idle Animations|Idle animation]]
+MutedRootitoot.gif|[[Mute]]d Rootitoot
+Rootitoot Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+MSM Rootitoot glitch.jpg|[[Amber Island]] visual bug. Notice the missing hole on one of its rhizomes.
+Sticker 156 (Summery Stickers).png|Sticker 156 (Summery Stickers)
+Sticker 78 (Winter Stickerland).png|Sticker 78 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Amber Island Wave 6 Release Promo.jpg|Amber Island promotional image
+Pop Quiz - Rootitoot (5.21.22).jpg|Rootitoot presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Rootitoot's name is a mix between the words: root and toot. Root because it is very tree-like, and trees have roots, and toot as this is the sound associated with a horn, a wind instrument - the same family of instrument as the oboe sound which Rootitoot produces. Also, in phrase word of its name is "rootin'-tootin".
+*Rootitoot was the first Triple-Elemental, and also the only new (re-introduced) Common [[Fire Monsters|Fire Monster]], to appear on [[Psychic Island]]. The same applies to [[Sooza]] on [[Light Island]], [[Ziggurab]] on [[Faerie Island]], and [[Thrumble]] on [[Bone Island]].
+*Unlike in Dawn of Fire, Rootitoot's track is divided into 3 parts instead of a continuous sound.
+*The "Biiiiig Salad" in Rootitoot's description is possibly a reference to a [https://www.youtube.com/watch?v=caBNCUmcLGA scene from Seinfeld].
+*Rootitoot is the first Monster on [[Amber Island]] to have all four of its Likes available upon release.
+*On Amber Island, there is an error where one of Rootitoot's rhizome holes disappears briefly before it plays its sound. This error only occurs with its Common variant, and has yet to be fixed.
+*Most notable on Amber Island, Rootitoot's idle animation is slightly broken as you can see them snap back into position at the end of every bar.
+*Rootitoot and [[Bowhead]] both inhabit the same Islands, even in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]].
+**Both also share every Island with [[Flowah]].
+*Rootitoot was the only instrumental Monster on Psychic Island while it held a different name (Fire Frontier) and there were no Psychic Monsters.
+
+{{Navbox Monsters|Fire|Triple}}
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Amber Island]]
+[[Category:Fire Element]]
+[[Category:Fire Monsters]]
+[[Category:Common Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Plant Element]]
+[[Category:Psychic Island]]
+[[Category:Triple Element Monsters]]
+[[Category:Water Element]]
+[[ru:Корнедуд]]

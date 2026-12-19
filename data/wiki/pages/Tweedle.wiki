@@ -1,0 +1,312 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Tweedle
+|image               = Tweedle.png
+|element1            = Air
+|class               = Natural
+|egg                 = {{Egg|Tweedle}}
+|msm portrait        = Tweedle
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Cold Island|Air Island|Water Island|Earth Island|bbli$zard Island|The Colossingum|Gold Island|Fire Haven|Fire Oasis|Tribal Island|Composer Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island}}
+|available           = Level 4
+|beds required       = 1
+|size                = 2 x 2
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Bowgart|Cybop|Wynq|bb$ynth|Reflecting Pool|Razzli Tree|Harpsitree}}
+|liked by            = {{LikesList|Bowgart|Cybop|Wynq|Jeeode|Hoola|Rare Tweedle|Rare Noggin|Rare Mammott|Rare Toe Jammer|Rare Potbelly|Rare Kayna}}
+|buying price coin   = 300
+|buying price coin 2 = '''Composer:'''<br>2,000
+|buying price gem 3  = '''bbli$zard:'''<br>250
+|buying price gem 4  = '''Colossingum:'''<br>25
+|selling price coin  = 225
+|selling price coin 2= '''Composer:'''<br>1,500
+|costumes            = {{CostumesList|Party Hardy Hat|Plaster of Power|All-Seeing Belly|Growth Spur-ts|Tuxtweedo Mask|1derland Chick|Rose-Colored Glasses|Be Like the Bluebird|Clubbox Necklace}}
+|placement xp        = 150
+|monster names       = {{List|infobox=True|Amelia|Byrd|Canopee|Diddjahear|Flap|Flitz|Fludder|Fyre|Palila|Polly|Pritty|Purps|Torio|Tryll|Tweets|Zippora}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Tweedle}}
+|epic version        = {{Imagelink|Epic Tweedle}}
+|dawn of fire version= {{Imagelink/DoF|Tweedle|Young}}
+|composer version    = {{Imagelink|Tweedle|Composer}}
+|karaoke version     = {{Imagelink|Tweedle|Karaoke}}
+}}
+{{Quote|Tweedles are nothing but [[Air Element|Air]]! These flighty creatures really get around, and see themselves as fashionable and popular. Tweedles love to spread whispers and gossip, keeping the social life on their [[Islands|island]] very interesting.|Monster Bio}}
+
+==Description==
+'''Tweedle''' is the Single-Element Monster of the [[Air Element]], and is first unlocked on [[Cold Island]]. It is obtained by purchasing in the Market for 300 Coins ({{Coins}}). By default, its incubation time is 4 hours long. As a Single Elemental, Tweedle does not have a high Coin production. The [[Goals|Goal]] for placing your first Tweedle rewards the player with 250 Coins ({{Coins}}) and 10,000 XP ({{XP}}). Additionally, placing a Tweedle on [[Gold Island]] for the first time rewards the player with 1,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio samples:
+
+Cold Island: [[File:Tweedle Memory Sample.mp3]]<br>bbli$zard Island: [[File:Tweedle screaming.wav]]
+
+Voice actress(es): Ceris Anne Thomas ({{Cold Island}},{{Air Island}}); [[Maggie Park]] ({{Water Island}},{{Earth Island}},{{Tribal Island}},{{Gold Island}}); Karen Chalmers ({{Fire Haven}},{{Fire Oasis}}); Dave Kerr ({{Gold Island}});  TBA ({{Bbli$zard Island}})
+
+Tweedle's contribution to a song is a repeated "la" sound. On most [[Islands#Natural Islands|Natural Islands]] and [[Gold Island]], it harmonizes with itself and sings two or more parts at the same time, whereas on [[Earth Island]], [[Tribal Island]], and the [[Islands#Fire Islands|Fire Islands]], it sounds more like two people singing the same part at the same time.
+
+Tweedle's range is from G3 to E5, making it a mezzo-soprano.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Cold Island|size=80px}}<br>[[Cold Island]]
+|
+*'''Track 1:''' D#4 C#4 A#3, A#3 G#3 B3 A#3
+|-
+|{{Air Island|size=80px}}<br>[[Air Island]]
+|
+*'''Track 1:''' B3 B3 B3 A3 G3, A3 B3 A3 G3
+|-
+|{{Water Island|size=80px}}<br>[[Water Island]]
+|
+*'''Track 1:''' D#4 D#4 D#4 E4 D#4 C#4 C#4 C#4 D#4 C#4 B3 B3 B3 C#4 B3 A#3
+|-
+|{{Earth Island|size=80px}}<br>[[Earth Island]]
+|
+*'''Track 1:''' C3, G3, A♭3, B♭3 A♭3 G3
+|-
+|{{Imagelink|bbli$zard Island}}
+|
+* '''Track 3:''' B4, A#4, F#4, G#4, A#3, B3, F#4
+|-
+|{{Fire Haven|size=80px}}<br>[[Fire Haven]]
+|
+*'''Track 1:''' B♭3 B♭3 C4 D4 E♭4 D4 B♭3 B♭3 B♭3 A3 B♭3 C4 A3
+|-
+|{{Fire Oasis|size=80px}}<br>[[Fire Oasis]]
+|
+*'''Track 1:''' F3 E♭3 B♭2 E♭3 F3 G3 F3 E♭3 B♭2 E♭3 F3 E♭3 B♭2 E♭3 F3 G3 F3 E♭3 B♭2 E♭3
+*'''Track 2:''' F3 E♭3 B♭2 E♭3 F3 G3 F3 E♭3 B♭2 E♭3 F3 E♭3 B♭2 E♭3 F3 G3 F3 E♭
+|-
+|{{Tribal Island|size=80px}}<br>[[Tribal Island]]
+|
+*'''Track 1:''' A♭3 G3 A♭3 G3 F3 E♭3 F3 G3 F3 E♭3, A♭3 G3 A♭3 G3 F3 E♭3 F3 G3
+|-
+|{{Gold Island|size=80px}}<br>[[Gold Island]]
+|
+*'''Track 1:''' G3… F#3, G3… A3
+*'''Track 2:''' B3… A3 (2x)
+|}
+Commas indicate when a Monster stops singing in the middle of their track.
+… indicates when Tweedle sings a long note.
+
+==Breeding==
+{{Main|Breeding}}
+Being a Single-Elemental Natural, Tweedle has no specific breeding combination. Instead, it must be purchased in the [[Market]] at level 4 for 300 Coins ({{Coins}}); in case of the Natural Islands though, Tweedle can be hatched from an already-placed egg present on each Island's Nursery, though it doesn't include [[Mirror Islands]]. After a Tweedle is owned, another Tweedle may be bred as a result of breeding failure while trying to breed a Tweedle with another Monster that isn't a Natural Single-Elemental. Although any other Monster may be used, combinations using a Quad-Elemental will result in a Tweedle 100% of the time. Examples of this include:
+{{BreedingCombo|Deedge|Tweedle|Top}}
+{{BreedingCombo/Entry|Riff|Tweedle|note=Can result in a [[Schmoochle]] or [[Rare Schmoochle]] if available}}
+{{BreedingCombo/Entry|Shellbeat|Tweedle}}
+{{BreedingCombo/Entry|Quarrister|Tweedle}}
+{{BreedingCombo/Entry|Tring|Tweedle}}
+{{BreedingCombo/Entry|Sneyser|Tweedle|End}}
+
+On [[bbli$zard Island]], Tweedle must either be purchased with Diamonds or teleported from a Natural Island once it reaches level 15.
+
+There is one breeding combination on bbli$zard Island if you already have a Tweedle:
+{{BreedingCombo|bbli$zard|Tweedle}}
+(May result in a [[bbjunior$]].)
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant; and much like most Rares, a Tweedle can breed with its Rare variant, which will always result in another Tweedle. However, it works the same as if using a Quad-Elemental, therefore never resulting in another Rare Tweedle.
+{{BreedingCombo|Tweedle|Rare Tweedle}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Doubles -->
+{{UsedInBreeding/Entry|Noggin|Cybop}}
+{{UsedInBreeding/Entry|Noggin|Rare Cybop}}
+{{UsedInBreeding/Entry|Mammott|Pango}}
+{{UsedInBreeding/Entry|Mammott|Rare Pango}}
+{{UsedInBreeding/Entry|Toe Jammer|Quibble}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Quibble}}
+{{UsedInBreeding/Entry|Potbelly|Dandidoo}}
+{{UsedInBreeding/Entry|Potbelly|Rare Dandidoo}}
+{{UsedInBreeding/Entry|Kayna|Glowl}}
+{{UsedInBreeding/Entry|Kayna|Rare Glowl}}
+<!-- Triples-->
+{{UsedInBreeding/Entry|Maw|Congle}}
+{{UsedInBreeding/Entry|Maw|Rare Congle}}
+{{UsedInBreeding/Entry|Furcorn|Thumpies}}
+{{UsedInBreeding/Entry|Furcorn|Rare Thumpies}}
+{{UsedInBreeding/Entry|Oaktopus|Spunge}}
+{{UsedInBreeding/Entry|Oaktopus|Rare Spunge}}
+{{UsedInBreeding/Entry|Drumpler|PomPom}}
+{{UsedInBreeding/Entry|Drumpler|Rare PomPom}}
+{{UsedInBreeding/Entry|Fwog|Scups}}
+{{UsedInBreeding/Entry|Fwog|Rare Scups}}
+{{UsedInBreeding/Entry|Shrubb|Reedling}}
+{{UsedInBreeding/Entry|Shrubb|Rare Reedling}}
+{{UsedInBreeding/Entry|Stogg|Floogull}}
+{{UsedInBreeding/Entry|Stogg|Rare Floogull}}
+{{UsedInBreeding/Entry|Flowah|Barrb}}
+{{UsedInBreeding/Entry|Flowah|Rare Barrb}}
+{{UsedInBreeding/Entry|Phangler|Whaddle}}
+{{UsedInBreeding/Entry|Phangler|Rare Whaddle}}
+{{UsedInBreeding/Entry|Boskus|Woolabee}}
+{{UsedInBreeding/Entry|Boskus|Rare Woolabee}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Bowgart|Deedge}}
+{{UsedInBreeding/Entry|Bowgart|Rare Deedge}}
+{{UsedInBreeding/Entry|T-Rox|Riff}}
+{{UsedInBreeding/Entry|T-Rox|Rare Riff}}
+{{UsedInBreeding/Entry|Pummel|Shellbeat}}
+{{UsedInBreeding/Entry|Pummel|Rare Shellbeat}}
+{{UsedInBreeding/Entry|Clamble|Quarrister}}
+{{UsedInBreeding/Entry|Clamble|Rare Quarrister}}
+{{UsedInBreeding/Entry|Repatillo|Tring}}
+{{UsedInBreeding/Entry|Repatillo|Rare Tring}}
+{{UsedInBreeding/Entry|Wynq|Sneyser}}
+{{UsedInBreeding/Entry|Wynq|Rare Sneyser}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Riff|Schmoochle}}
+{{UsedInBreeding/Entry|Riff|Rare Schmoochle}}
+{{UsedInBreeding/Entry|bbli$zard|bbjunior$}}
+{{UsedInBreeding/End}}It can also be obtained via [[Scratch Ticket]].<sup>[pending verification]</sup>
+
+==Likes==
+{{MonsterLikes|Tweedle|Bowgart|9|{{LikesIslands|Cold Island}}|Cybop|7|{{LikesIslands|Air Island|Water Island|Earth Island|Fire Haven}}|Wynq|9|{{LikesIslands|Fire Oasis}}|bb$ynth|9|{{LikesIslands|bbli$zard Island}}|Reflecting Pool|6||Razzli Tree|12||Harpsitree|14|{{likesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Tweedle|Bowgart|{{LikesIslands|Cold Island}}|Cybop|{{LikesIslands|Air Island|Water Island|Earth Island|Fire Haven}}|Wynq|{{LikesIslands|Fire Oasis}}|Hoola|{{LikesIslands|Air Island|Earth Island}}|Jeeode|{{LikesIslands|Water Island}}|Rare Tweedle||Rare Noggin|{{LikesIslands|Air Island|Water Island|Earth Island|Fire Haven}}|Rare Mammott|{{LikesIslands|Cold Island|Air Island|Earth Island|Fire Oasis}}|Rare Toe Jammer|{{LikesIslands|Cold Island|Air Island|Water Island|Fire Oasis}}|Rare Potbelly|{{LikesIslands|Cold Island|Water Island|Earth Island|Fire Haven}}|Rare Kayna|{{LikesIslands|Fire Haven|Fire Oasis}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Tweedle|Party Hardy Hat}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||September 4th, 2020<br>{{Version|3.0.0}}
+|-
+|{{Imagelink|Tweedle|Plaster of Power}}||'''Full'''<br>30 {{Diamonds}}<br>100 {{Medals}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||September 25th, 2020<br>{{Version|3.0.0}}
+|-
+|{{Imagelink|Tweedle|All-Seeing Belly}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||September 14th, 2020<br>{{Version|3.0.0}}
+|-
+|{{Imagelink|Tweedle|Growth Spur-ts}}||'''Full'''<br>52 {{Diamonds}}<br>'''Discounted'''<br>35 {{Diamonds}}||65,625 {{Coins}}||July 16th, 2021<br>{{Version|3.2.2}}
+|-
+|{{Imagelink|Tweedle|Tuxtweedo Mask}}||'''Full'''<br>30 {{Diamonds}}<br>100 {{Medals}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||February 6th, 2025<br>{{Version|4.6.2}}
+|-
+|{{Imagelink|Tweedle|1derland Chick}}||Complete "Plucky Pals" in [[Sticker Album|Sticker Symphony]]<br>or "Year 3"  in [[Sticker Album|Stick(l)er for Detail]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Tweedle|Rose-Colored Glasses|Season of Love}}||20 {{Diamonds}}||37,500 {{Coins}}||April 2nd, 2025<br>{{Version|4.7.2}}
+|-
+|{{Imagelink|Tweedle|Be Like the Bluebird|Eggs-Travaganza}}||20 {{Diamonds}}||37,500 {{Coins}}||January 26th, 2022<br>{{Version|3.3.4}}
+|-
+|{{Imagelink|Tweedle|Clubbox Necklace|SummerSong}}||20 {{Diamonds}}||37,500 {{Coins}}||July 21st, 2021<br>{{Version|3.2.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|2|2|3|3|4|40
+|3|3|4|5|6|64
+|5|6|7|8|10|96
+|6|7|9|10|12|128
+|8|10|12|14|16|160
+|10|12|15|17|20|192
+|11|13|16|19|22|224
+|13|16|19|22|26|256
+|14|17|21|24|28|288
+|16|20|24|28|32|320
+|18|22|27|31|36|352
+|19|23|28|33|38|384
+|21|26|31|36|42|416
+|22|27|33|38|44|448
+|24|30|36|42|48|480
+|25|31|37|43|50|504
+|26|32|39|45|52|524
+|26|32|39|45|52|539
+|27|33|40|47|54|550
+|27|33|40|47|54|556
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Whajje|6|Dwumrohl|4}}
+{{ZappingEggs|Celestials|Attmoz|25|Galvana|10|Vhamp|9|Loodvigg|8|Scaratar|6|Syncopite|6}}
+{{ZappingEggs|Vessels|end=True|Kayna|10}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+TweedleIdle.gif|[[Idle Animations|Idle animation]]
+MutedTweedle.gif|[[Mute]]d Tweedle
+Tweedle Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+bbli$zard Island Wave 3 Promo.png|bbli$zard Island Wave 3 Promo featuring Tweedle and bbjunior$.
+</gallery>
+===Stickers===
+<gallery>
+Sticker 102 (Stick(l)er for Detail).png|Sticker 102 (Stick(l)er for Detail)
+Sticker 43 (Winter Stickerland).png|Sticker 43 (Winter Stickerland)
+Sticker 92 (Winter Stickerland).png|Sticker 92 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Tweedle Concept Art.png|Concept art
+Tweedle, Grumpyre, and Cybop Concept Art.png|Concept art for Tweedle, [[Grumpyre]], and [[Cybop]]
+</gallery>
+===Merchandise===
+<gallery>
+Commonwealth Tweedle Plush.jpg|Commonwealth plush
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Tweedle.jpg|[[Meet the Monsters]]
+Tweedle Board Game Promo Card (Sleeping).png|Promo Card
+Tweedle Board Game Promo Card (All-Seeing Belly).png|Promo Card 2
+Tweedle Board Game Concept Art Promo Card.png|Promo Card with concept art
+Tweedle iOS sticker.gif|iOS [[Stickers|Sticker]]
+Monster Mythos S1E4 - Tweedle Returning Clamble's Cymbal.jpg|Tweedle giving [[Clamble]] its cymbal back in [[Monster Mythos]]
+Tweedle mimic.jpg|[[Mimic]] disguised as Tweedle
+Pi Day.png|Pi Day
+National Pet a Bird Day.jpg|National Pet a Bird Day
+Tweedle Sprite Sheet.png|Tweedle and [[Rare Tweedle]]'s sprite sheet. This is one of the few sprite sheets officially shared by Big Blue Bubble<ref>https://youtu.be/8EUWrPMGzTU?si=M0VbHDkWhkzCEEcN</ref>
+Tweedle (bbli$zard Island Music Video).png|Tweedle, as it appeared in the [[bbli$zard Island]] music video
+LinkedIn Art Manager Monsters.jpg|Promotional image from Big Blue Bubble's LinkedIn, featuring Tweedle among other Monsters
+</gallery>
+
+==Notes==
+*Tweedle's name comes from the English word "tweedle," which is a wavering chirp or whistle.
+*Tweedle appears to have two yellow fingers on the end of each wing, similar to the way a bat has claws on its wing tips.
+*Tweedle is one of only two [[Natural Monsters]] that are airborne, the other being [[Cybop]].
+*Tweedle is the only Natural Single-Element Monster to not appear on the [[Magical Islands]].
+*In the game ''[[Jammer Splash]]'', Tweedle is a 'power up.' Tweedle will clear any blocks/obstacles in a single column and row depending on where you command Tweedle to go on the board.
+*A hatched Tweedle will be in the nursery of every Natural Island when the Island is first purchased, other than Plant Island.
+*According to [https://twitter.com/SingingMonsters/status/1522608571338399745 an official social media post], Tweedle is about the size of a human world ostrich.
+*Out of all the [[Feeding#Natural_Single_and_Doubles|other Monsters that take the same amount of Treats to feed]], Tweedle and [[Toe Jammer]] have the lowest Coin earning rate at level 20 and 100% happiness, although Toe Jammer has a lower Max Income.
+*A group of Tweedles is called a "fleet."<ref>https://youtu.be/l7UhkjacgEU?t=118</ref>
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Single}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Air Element]]
+[[Category:Air Island]]
+[[Category:bbli$zard Island]]
+[[Category:Cold Island]]
+[[Category:Common Monsters]]
+[[Category:Composer Island]]
+[[Category:Earth Island]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Gold Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Natural Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Tribal Island]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Легптица]]

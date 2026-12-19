@@ -1,0 +1,122 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = Rare Cherubble.png
+|element1           = Mythical
+|class              = Rare
+|subclass           = Mythical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-06-05
+|release version    = 4.3.0
+|island(s)          = {{IslandsList|Fire Oasis|Mythical Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Cherubble|Sweetstreamz Tree|Jarhead|Hammock}}
+|liked by           = {{LikesList|shLep}}
+|buying price gem   = '''Oasis:'''<br>500
+|buying price gem 2 = '''Mythical:'''<br>625
+|selling price coin = 375,000
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Beeblay|Blubfren|ChuShru|Eadin|EridyDruid|Guardin|Gup|Lullamon|Misty|Peekmen|Shmeeblor|Shyllian|Susheep|Vinessa|Vinyrlia|Zeegiel}}
+|first discovered   = (odieblak)
+|regular version    = {{Imagelink|Cherubble}}
+|epic version       = {{Imagelink|Epic Cherubble}}
+}}
+
+{{Quote|Behold Rare Cherubble's fantastic kleptoplastic photosynthesystem! The lush cerata garden growing wild atop its back acts as a vibrant nature reserve for all manner of critters, including the affable Algaernons that flutter about its body. Rare Cherubble's verdant hues are derived from its symbolic relationship with its tiny companions: when the Algaernons has snacked on one too many sea pickles and feel green around the gills, this Rare Mythical absorbs the excess plant matter into an endless cycle of photosynthesis. Yet no matter how much energy it produces, Rare Cherubble still seems to slumber.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] Mythical Monster that is found on [[Fire Oasis]] and [[Mythical Island]]. It was added alongside [[Epic Monculus]], [[Epic Sooza]], [[Rare Hyehehe]], and [[Epic Nebulob]] on June 5th, 2024, during [[version 4.3.0]]. As a Rare Mythical Monster, it is only available at certain times. It is best obtained by breeding [[Congle]] and [[Woolabee]]. By default, its breeding time is 22 hours and 30 minutes long. {{PAGENAME}} has a decent Coin production compared to [[Fire Oasis#Strategy|other Monsters]] on Fire Oasis.
+
+On [[Mythical Island]], {{PAGENAME}} is best obtained by [[teleporting]] when reaching to level 15, or by breeding with [[Cataliszt]] and [[Cherubble]]. {{PAGENAME}} has a decent Coin production compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}}, like all [[Rare Monsters]] is only available for breeding during short time periods announced in the game.
+
+There is only one combination on [[Fire Oasis]]:
+{{BreedingCombo|Congle|Woolabee|note=Can also result in a [[Rare Tweedle]] or [[Rare Mammott]] if available.}}
+
+On [[Mythical Island]], there is a small chance to get {{PAGENAME}} in an unsuccessful breeding for [[shLep]], which has only one combination:
+{{BreedingCombo|Cataliszt|Cherubble|note=May result in a [[shLep]]. Can also result in a [[Rare Cataliszt]], [[Epic Anglow]], [[Rare shLep]], or [[Epic Bleatnik]] if any are available.}}
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Cherubble|9||Sweetstreamz Tree|23||Jarhead|21||Hammock|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Coins}}
+{{IncomeTable|Coins
+|5|6|7|8|10|8,867
+|8|10|12|14|16|13,934
+|12|15|18|21|24|21,534
+|16|20|24|28|32|28,501
+|20|25|30|35|40|35,468
+|24|30|36|42|48|42,435
+|28|35|42|49|56|49,402
+|32|40|48|56|64|57,002
+|36|45|54|63|72|63,969
+|40|50|60|70|80|70,936
+|44|55|66|77|88|77,903
+|48|60|72|84|96|84,870
+|52|65|78|91|104|92,470
+|56|70|84|98|112|99,437
+|60|75|90|105|120|106,496
+|63|78|94|110|126|111,822
+|66|82|99|115|132|116,250
+|67|83|100|117|134|119,575
+|69|86|103|120|138|122,014
+|70|87|105|122|140|123,356
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareCherubbleIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareCherubble.gif|[[Mute]]d Rare Cherubble
+Rare Cherubble Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Cherubble Release Promo.png|Release Promo
+Month of the Mythical 2024 Login Screen.png|Rare Cherubble on the Month of the Mythical 2024 [[Login Screen]]
+Sticker 57 (Summery Stickers).png|Sticker 57 (Summery Stickers)
+Sticker 115 (Summery Stickers).png|Sticker 115 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+A Friend in Need Art Parody (SkyPainting 2024 Short).jpg|"A Fiend in Need" from the SkyPainting 2024 Monster-Handler short. A parody of ''[[wikipedia:Dogs Playing Poker|A Friend in Need]]''.
+</gallery>
+
+==Notes==
+*{{PAGENAME}} may be based on the [[wikipedia:Costasiella_kuroshimae|''Costasiella kuroshimae'']] (commonly known as the leaf slug), a small sea slug that can feed itself by photosynthesis.
+*{{PAGENAME}} was the first... 
+**Rare [[Mythical Monsters|Mythical]] to release after [[Anniversary Year]].
+**Rare Mythical since [[Rare Yawstrich]] in February 2023.
+**Rare Ultimate Creator Mythical to be released in game.
+*"Algaernons" is likely a reference to the titular mouse from the story "[[wikipedia:Flowers for Algernon|Flowers for Algernon]]" by Daniel Keyes.
+*The Algaernons were not designed by Erik. They were instead designed by the [[Monster-Handlers]].
+
+{{Navbox Monsters|Mythical|Single|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Mythical Monsters]]
+[[Category:Mythical Island]]
+[[Category:Single Element Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Instrumental Monsters]]
+[[Category:Mythical Element]]
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Families]]
+[[ru:Херузырь#Редкий]]

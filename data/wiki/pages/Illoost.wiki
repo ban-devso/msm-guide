@@ -1,0 +1,165 @@
+{{Infobox Monster
+|title                  = Illoost
+|subtitle               = The Mesmer Paironormal
+|image                  = <gallery>
+Illoost (Major).png|Major
+Illoost (Minor).png|Minor
+Illoost (Minor) (Playing).png|Minor (Playing)
+</gallery>
+|element1               = Hoax
+|element2               = Ruin
+|element3               = Depths
+|class                  = Paironormal
+|egg                    = {{Egg|Illoost}}
+|msm portrait           = Illoost (Major)
+|msm portrait 2         = Illoost (Minor)
+|release date           = 2026-01-28
+|release version        = 5.2.0
+|island(s)              = {{IslandsList|Paironormal Carnival}}
+|available              = Level 22
+|beds required          = 6 <small>(Unpaired)</small><br>12 <br><small>(Paired)</small>
+|size                   = 3x3
+|breeding               = {{BreedingCombosInfobox}}
+|breeding time          = {{BreedingTime}}
+|enhanced time          = {{EnhancedBreedingTime}}
+|boosted time           = <!-- intentionally blank. -->
+|enhanced+boosted time  = <!-- intentionally blank. -->
+|fuguing time           = {{BreedingTime}}
+|fuguing fail time      = 22h
+|buying price gem       = 4,000
+|fuguing price starpower= 450
+|selling price coin     = 3,000,000 (Unpaired)<br>6,000,000 (Paired)
+|placement xp           = 880,000
+|monster names          = {{List|infobox=True|A Go Go|Beezoo|Caindinsky|Ellison|Meeraj|Mixnmatch|Pareii|Toybawks|Woosgorks|Zuubl}}
+|first discovered      = '''Major:''' FrozenMage<br>'''Minor:''' GHOSTYMPA
+}}
+{{Quote|The Mesmer Paironormal Illoost is a Monster out of time. Its attitude and outlook being somewhat of an anachronism, this Triple-Element Paironormal lives out its days with an "as if" attitude. Rather than seeing its hodge-podge of parts as a mismatched amalgamation, this carnival resident considers every peculiar bit removed, every colorful motif embellished, and every gangly doohickey added as steps towards becoming who it really wants to be, "as if" it always destined to turn out this way. When the Illoost was first spotted on the [[Paironormal Carnival|Carnival]], conflicting reports of its initial appearance gave pause. Descriptions varied wildly, leading different Paironormal researchers to form diverse conclusions. Some depicted an inviting figure replete with fanciful patterns, sounds, colors, and impossible optical perceptions to dazzle and enlighten. Others, by contrast, painted the picture of a discombobulated creature straining for attention, sputtering its song and daring its fellow Carnival revelers to behold its mystifying optical tricks. Did the Illoost not always look like this? Do these descriptions simply illustrate the dual Major and Minor quality of its [[Paironormal Monsters|Paironormal class]]? Or is it possible that every being that looks upon the Monster sees something unique? To the Illoost, there are no illusions in its abstractions, and the chaos of its form reveals its true nature. Identity is change, and a mask can become truth... as if!|Monster Bio}}
+
+==Description==
+'''Illoost''' is a Triple-Element [[Paironormal Monsters|Paironormal]] Monster found on [[Paironormal Carnival]]. It was added alongside [[Rare Whaill]] on January 28th, 2026, during [[version 5.2.0]]. It is best obtained by breeding [[Dakktyl]] and [[Shhimmer]]. By default, its breeding time is 2 days and 8 hours long. As a Triple-Element Paironormal, Illoost has a decent [[Starpower]] production. The [[Goals|Goal]] for placing your first Illoost rewards the player with 20 Diamonds ({{Diamonds}}). Illoost can also be Fugued in the [[Centri-Fugue]] for 450 Starpower ({{Starpower}}) to fill its opposite form. Its successful Fuguing time is 2 days and 8 hours.
+
+==Song==
+Audio Sample (Major): [[File:Illoost (Major) Memory Sample.mp3]]
+
+Audio Sample (Minor; Memory Sound): [[File:Illoost (Minor) Memory Sample.mp3]]
+
+Audio Sample (Minor; With Effects): [[File:Illoost Minor Memory Sound Fixed.mp3]]
+
+Instrument: Theremin
+
+Illoost's contribution to the song is a theremin. The Minor form applies a gate sequencer effect and bitcrushing towards the end of its notes. 
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Paironormal Carnival|Major|size=80px}}{{Paironormal Carnival|Minor|size=80px}}<br>[[Paironormal Carnival]]
+|
+*Track 1 (Major): A5 F♯6 E6, A5 F♯6 E6, F#5 F♯6 E6, E5 D6 C♯6 B5.
+*Track 2 (Major): A5 G♯5 E5, E5 C♯5.
+*Track 1 (Minor): A5 A6 G6, A5 A6 G6, F5 F6 E6, E5 E6 B5.
+*Track 2 (Minor): D5 A5, G#5.
+|}
+
+{{VSTHeader}}
+VST: Kontakt<br>
+Sound library: Soundiron Theremin+<br>
+Preset: Theremin+ Classic (''modified'')
+;Effects
+VST: kHs Trance Gate, kHs Bitcrush
+
+==Breeding==
+'''Illoost''' can be bred using a combination of the [[Hoax Element|Hoax]], [[Ruin Element|Ruin]] and [[Depths Element|Depths]] elements. Possible combination(s):
+{{BreedingCombo|Dakktyl|Shhimmer|Top}}
+{{BreedingCombo/Entry|The Inflatterer|Arcorina}}
+{{BreedingCombo/Entry|Vawk|Owlesque|End}}
+:''Of these, [[Dakktyl]]+[[Shhimmer]] is the best combination, as it has the shortest wait time per failed attempt.''
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Hairionette|STRingmaster}}
+{{UsedInBreeding/End}}
+
+==Statistics==
+{{IncomeHeader|Starpower}}
+====Major Paironormal Carnival====
+{{IncomeTable/Starpower
+|2|6|4
+|2.1|6.2|4
+|2.2|6.6|4
+|2.3|6.9|4
+|2.4|7.2|4
+|2.5|7.5|5
+|2.6|7.8|5
+|2.7|8.1|5
+|2.8|8.4|5
+|2.9|8.7|5
+|3|9|6
+|3.1|9.3|6
+|3.2|9.6|6
+|3.3|9.9|6
+|3.4|10.2|6
+|3.5|10.5|7
+|3.6|10.8|7
+|3.7|11.1|7
+|3.8|11.4|7
+|4|12|8
+}}
+
+====Minor Paironormal Carnival====
+Minor Illoost, like all other minor Paironormals on [[Paironormal Carnival]] Minor Mode, will produce [[Wildcards]] ({{Wildcards}}), with the chances of producing a Wildcard per day increasing by adding more Triple-Element Monsters to the group.
+{{IncomeTable/Wildcard|2.9|4.2|5.1|5.8|6.3|6.8|7.1|7.5|7.8|8|8.3|8.5|8.7|8.9}}
+
+===Feeding Monsters===
+{{Feeding|88}}
+
+==Gallery==
+===In-Game===
+====Major ====
+<gallery>
+IlloostIdle (Major).gif|[[Idle Animations|Idle animation]]
+MutedIlloost (Major).gif|[[Mute]]d Illoost
+Illoost Discovery Screen (Major).png|[[Discovery Screens|Discovery screen]]
+</gallery>
+====Minor====
+<gallery>
+IlloostIdle (Minor).gif|[[Idle Animations|Idle animation]]
+MutedIlloost (Minor).gif|[[Mute]]d Illoost
+Illoost Discovery Screen (Minor).png|Discovery screen
+Sticker 27 (Winter Stickerland).png|Sticker 27 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Illoost Release Promo.png|Release Promo
+Illoost (Major & Minor).png|Both forms of Illoost together.
+</gallery>
+
+==Notes==
+*Illoost's name derives from the words "illusion" and "illustration".
+*Illoost is the first Triple-Element Paironormal to have the [[Depths|Depths Element]], and a 2.5D animation similar to the [[Centri-Fugue]].
+*Illoost's bio and names have small nods towards the web-series ''[[wikipedia:The Amazing Digital Circus|The Amazing Digital Circus]]'' (as referenced through words like "abstractions", "gangly"), while its design uses a revolutionary style [[wikipedia:Pablo Picasso|Pablo Picasso]] invented called "cubism".
+*Illoost's sound was teased from the "Analyst & Quantization Reports" section of the [[Department of Monstrous Anomalies|D.O.M.A]] website. The 7th report has the number "5311" in the URL. Instruments classified under the Hornbostel-Sachs number 531.1 are analogue synthesizers and other electronic instruments, including the '''theremin'''. Notably, the "Jumpstart January 2026 Lookahead" video claimed that a Monster who played either the '''theremin''', the toha, the stylophone, or the bass flute would release on January 28th, 2026, which was none other than Illoost.
+**Illoost's left "eye" was also seen on Jumpstart January loading screen, floating near Pentumbra.
+**The title of Illoost's report ("'''колебания шарашки'''") is in Russian, which translates to "'''Fluctuations of the Ball'''". It's also in reference to the late Russian inventor '''[[wikipedia:Leon Theremin|Leon <u>Theremin</u>]]''', who made the instrument that Illoost plays. The report itself centers around the idea of competiting over embellishments to embrace a true sense of self, an early nod towards Illoost's bio.
+*Illoost's "pupils" reference ferrofluid speakers and the symbols [[wikipedia:Bouba/kiki effect|bouba and kiki]].
+*The glue-like substance holding the fragments of Illoost's Minor form’s face has the coloration of the Paironormal Sigil.
+*Illoost is one of two Monsters to have their name be in alphabetical order, the other being [[Do]].
+*Illoost's Depths Element was mistakenly listed as its first element in-game during its initial release. This was later fixed.
+*Illoost had quite a few bugs until [[version 5.5.0]]. For example, Minor Illoost's sound in the Memory Game didn't have the tremolo effect, while Illoost's animations were bugged, causing the pupils to go out of place.
+
+{{Navbox Monsters|Paironormal|Triple}}
+[[Category:3x3 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Depths Element]]
+[[Category:Endemic Monsters]]
+[[Category:Hoax Element]]
+[[Category:Paironormal Carnival]]
+[[Category:Paironormal Monsters]]
+[[Category:Ruin Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Instrumental Monsters]]
+[[ru:Иллюста]]
+[[Category:Common Monsters]]

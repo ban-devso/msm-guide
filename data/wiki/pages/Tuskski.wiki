@@ -1,0 +1,219 @@
+{{MonsterTabs|DoF}}{{Infobox Monster
+|title                = Tuskski
+|image                = <gallery>
+Tuskski.png|Normal
+Tuskski (Vessel).png|Vessel
+</gallery>
+|element1             = Air
+|element2             = Earth
+|element3             = Water
+|element4             = Cold
+|element5             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Tuskski}}
+|msm portrait         = Tuskski
+|release date         = 2023-03-08
+|release version      = 3.8.4
+|island(s)            = {{IslandsList|Faerie Island|Amber Island|Mirror Faerie Island}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 3 x 3
+|breeding time        = {{BreedingTime}} 
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Krillby|Flowah|Candelavra|Incisaur|Star Rocks (Faerie Island)|Cold Globe|Swurlee Tree}}
+|liked by             = {{LikesList|Sooza|Sneyser|Edamimi|Drummidary|Rare Tuskski|Rare Flowah|Rare Whaddle|Rare Candelavra|Epic Glowl|Epic Wynq|Epic Sooza|Epic Bowhead}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 500
+|buying price relics 2= '''Amber:'''<br>40
+|discount price relics= '''50% Off<br>(Faerie):'''<br>250
+|fill price gem       = 1,720
+|fill price wildcard  = 75
+|selling price coin   = 1,125,000<br>'''50% Off'''<br>562,500
+|selling price relic  = '''Amber:'''<br>20
+|costumes             = {{CostumesList|Green Jumbo}}
+|placement xp         = 360,000
+|monster names        = {{List|infobox=True|Bridjuz|Donnie|Jheff|Kerabat|Kintanna|Koh-hen|Lebrrrrski|Mawdd|Raymond|Sobchak|Uli}}
+|first discovered     = Dankillaz
+|rare version         = {{Imagelink|Rare Tuskski}}
+|epic version         = {{Imagelink|Epic Tuskski}}
+|dawn of fire version = {{Imagelink/DoF|Tuskski|Young}}
+}}
+{{Quote|The 'Big' Tuskski abides by a simple philosophy: staying chill when life throws something unexpected at you. Wherever it roams, the [[Cold Element|Cold]] Top Boss can generate its own frosty condensation, and offers its service as a private snow maker. On its own time, the Tuskski will seek out hills and mountains, blanket them with snow and uses its tusks to uproot the miniature coniferous trees on its back. Then, it arranges them in specific configurations and makes use of the uniquely-adapted nails on its hind feet to whisk down the slopes and participate in what it calls 'ten-pine bowling.' Even though it's personally enthralled by this pastime, others do not share the [[Quint Element Monsters|Quint]]'s enthusiasm and say it's boring... yeah, well, you know, that's just, like, your opinion, Mon.|Monster Bio}}
+
+==Description==
+'''Tuskski''' (/ˈtʌsk.skiː/ ''tuhsk-skee)'' is a Quint-Element [[Fire Monsters|Fire Monster]] that is found on [[Faerie Island]] and [[Amber Island]].  It was added alongside [[Rare Edamimi]] on March 8th, 2023, during [[version 3.8.4]]. As a Quint-Element Fire Monster on a Magical Island, Tuskski is only available at select times. When available, it is obtained by purchasing in the Market for 250 Relics ({{Relics}}). By default, its incubation time is 3 days and 8 hours long. As a Quint-Elemental, Tuskski has excellent Coin production on Faerie Island, although Quads and their variants are more efficient in maximum income per bed. The [[Goals|Goal]] for placing your first Tuskski rewards the player with 250,000 Coins ({{Coins}}) and 5 {{Relics}}.
+
+On [[Amber Island]], Tuskski is only available at select times. When available, it is obtained by purchasing in the Market for 40 {{Relics}} as a Vessel, which then can be revitalized by zapping eggs into it. As a Fire Quint-Elemental, Tuskski has a superb Relic production.
+
+Unlike in [[My Singing Monsters: Dawn of Fire]], Tuskski ''cannot'' be obtained through breeding.
+
+==Song==
+Audio sample: [[File:Tuskski Memory Sample.mp3]]
+
+Instrument: Alphorn/Alpenhorn
+
+Tuskski's contribution to the song is a soft brass. On [[Amber Island]], it plays in [[Whaddle]]'s verse, while copying its singing at one point.
+
+On [[Faerie Island]], it plays alongside [[Floot Fly]], [[Krillby]], and [[Clavi Gnat]], as well as with [[Noggin]] at the end of the song. It also sort of copies [[Mammott]] and [[Bridg-it]]'s parts at different points in the song. 
+
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest RA<br>
+Path: Europe > Wind > Alpenhorn<br>
+Preset: Alpenhorn KS C5-G5 (Stac, Slide Oct Up, Exp Fast and Sus)
+
+==Likes==
+{{MonsterLikes|Tuskski|Krillby|9||Flowah|9|{{LikesIslands|Amber Island}}|Candelavra|9|{{LikesIslands|Amber Island}}|Incisaur|9|{{LikesIslands|Amber Island|mystery=true}}|Star Rocks|12|{{LikesIslands|Faerie Island}}|Cold Globe|16|{{LikesIslands|Faerie Island}}|Swurlee Tree|17|{{LikesIslands|Faerie Island|mystery=true}}|starrocks=Faerie Island}}
+
+''Note: On Amber Island, all of Tuskski's likes are only obtainable for a limited time. [[Krillby]] is only available for a limited time on Faerie Island as well. Amber [[Vessels]] must be revitalized before they count towards Tuskski's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Tuskski|Sooza|{{LikesIslands|Amber Island}}|Sneyser|{{LikesIslands|Amber Island}}|Edamimi|{{LikesIslands|Amber Island}}|Drummidary|{{LikesIslands|Amber Island}}|Rare Tuskski||Rare Flowah|{{LikesIslands|Amber Island}}|Rare Whaddle|{{LikesIslands|Amber Island}}|Rare Candelavra|{{LikesIslands|Amber Island}}|Epic Glowl|{{LikesIslands|Amber Island}}|Epic Wynq|{{LikesIslands|Amber Island}}|Epic Sooza|{{LikesIslands|Amber Island}}|Epic Bowhead|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Tuskski|Green Jumbo|Cloverspell}}||35 {{Diamonds}}||65,625 {{Coins}}<br>1 {{Relics}}||March 11th, 2026<br>{{Version|5.3.1}}
+|-
+|{{Imagelink|Tuskski|Sundae Sailor|Creator}}||25,000 {{Coins}}||18,750 {{Coins}}<br>1 {{Relics}}||October 28th, 2026<br>{{Version|5.7.4}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Deedge|2|Quarrister|1|Riff|1|Entbrat|1|Sneyser|1|Blow't|1|Pladdie|1|Thumpies|1|PomPom|1|Congle|1|Clamble|1|Bowgart|1|T-Rox|1|Wynq|1|Woolabee|1|Sooza|1|Ziggurab|1|Spytrap|1|Cantorell|1|Fiddlement|1|Clavi Gnat|1|Pango|3|Furcorn|3|Drumpler|3|Maw|3|Boskus|3|Bulbo|2|Squot|2|Kayna|2}}
+{{DiamondFilling|Amber|1,720|75}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Faerie Island====
+{{IncomeTable|Coins
+|22|27|33|38|44|25,367
+|35|43|52|61|70|39,862
+|54|67|81|94|108|61,605
+|71|88|106|124|142|81,536
+|88|110|132|154|176|101,467
+|105|131|157|183|210|121,398
+|122|152|183|213|244|141,329
+|141|176|211|246|282|163,072
+|158|197|237|276|316|183,003
+|175|218|262|306|350|202,934
+|192|240|288|336|384|222,865
+|209|261|343|365|418|242,796
+|228|285|342|399|456|264,539
+|245|306|367|428|490|284,470
+|262|327|393|458|524|304,667
+|275|343|412|481|550|319,900
+|286|357|429|500|572|332,568
+|294|367|441|514|588|342,079
+|300|375|450|525|600|349,057
+|303|378|454|530|606|352,897
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|2.16|2.70|3.24|3.78|4.32|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.74|3.43|4.11|4.80|5.48|3
+|2.84|3.55|4.26|4.97|5.68|4
+|2.94|3.68|4.41|5.15|5.88|4
+|3.04|3.80|4.56|5.32|6.08|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+|3.38|4.23|5.07|5.92|6.76|4
+|3.49|4.36|5.24|6.11|6.98|4
+|3.61|4.51|5.42|6.32|7.22|4
+|3.74|4.68|5.61|6.55|7.48|5
+|3.87|4.84|5.81|6.77|7.74|5
+|4.00|5.00|6.00|7.00|8.00|5
+|4.15|5.19|6.23|7.26|8.30|5
+|4.29|5.36|6.44|7.51|8.58|5
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+TuskskiIdle.gif|[[Idle Animations|Idle animation]]
+MutedTuskski.gif|[[Mute]]d Tuskski
+Tuskski Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 57 (Sticker Symphony).png|Sticker 57 (Sticker Symphony)
+Amber Island Wave 13 Release Promo.png|Release Promo
+Sundae Sailor Costume Release Promo.png|Sundae Sailor Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Tuskski Concept Art.png|Concept art 1
+Tuskski Concept Art 2.png|Concept art 2
+Tuskski (Sundae Sailor) (Original).png|Original design of Sundae Sailor by riles_art
+</gallery>
+===Parodies===
+<gallery>
+Sing Film Parody.png|A ''[[wikipedia:Sing (2016 American film)|Sing]]'' parody.
+</gallery>
+===Other===
+<gallery>
+Tuskski looking at Cave Painting.jpg|Tuskski looking at a cave painting of its Young Form
+</gallery>
+
+==Notes==
+*Tuskski's name is a combination of "tusk," as it has tusks, and "ski," as its back feet's nails are shaped like skis. It could also be a play on the word "husky", a breed of dog used in the polar regions, such as Alaska, Northern Canada, Greenland, and Siberia, especially for work as sled dogs.
+*Tuskski is the third Fire Monster to be released in My Singing Monsters before being released in [[My Singing Monsters: Dawn of Fire]]. The first is [[Kayna]], the second is [[Bowhead]], and the fourth is [[Gnarls]].
+*Tuskski is the last Air Elemental Monster to be released on Amber Island.
+*Even though it's the Cold Quint, it has [[Air Island]]'s elements plus Fire. This is because Bowhead had already taken [[Cold Island]]'s elements plus Fire, and [[Candelavra]] had already taken [[Water Island]]'s elements plus Fire.
+*Similarly to the other Quint Element Monsters, Tuskski requires the egg of every Monster with a specific Element. In this case, it requires the egg of every Monster with the [[Cold Element]]. This excludes [[Mammott]], however.
+**[[Glaishur]] ''also'' requires only Monsters with the Cold Element, but it does ''not'' require the other Natural Quads with the Cold Element, Fire Monsters, or Magical Monsters.
+*Tuskski's name and bio reference ''[[wikipedia:The Big Lebowski|The Big Lebowski]]'', including its love of bowling and the memetic "That's just, like, your opinion, man" line.
+*Tuskski was released in the month of March, which is the month of the Frozen Form constellation according to [[Starhenge]].
+*Tuskski is primarily based on a [[wikipedia:Woolly_mammoth|Woolly Mammoth]], with its four tusks possibly being inspired by [[wikipedia:Gomphothere|gomphotheres]].
+**Coincidentally, this makes Tuskski more befitting of Mammott's name than the titular monster itself.
+**Design-wise, Tuskski contrasts [[Deedge]] (the Cold Quad) when compared to Mammott. While Deedge takes after Mammott's furry design, Tuskski takes the meaningful approach to Mammott's name.
+*Despite not having the {{Plant}}[[Plant Element]], Tuskski has pine trees scattered along its back.
+**It might be a reference to the "Forget it, Donny, you're out of your element!" line from The Big Lebowski.
+**According to the biography, Tuskski plucks the pine trees to use as bowling pins, thus making a parallel with the absence of the Plant Element, since it removes them from its body.
+*At launch, Tuskski's Memory Game sample was accidentally the same as Bowhead's.
+*Tuskski, [[PongPing]], and [[Incisaur]] were available from the start of [[Cloverspell]] 2023 (March 8th) to the start of [[Perplexplore]] 2023 (May 17th). This 70-day-long period was the longest time that a group of [[Vessels]] has ever been available (not counting [[Kayna|Kayna's]] Vessel).
+*Tuskski shares merits with [[Sneyser]]. Both play music through their nostrils. Tuskski also shares all of Sneyser's elements.
+*Tuskski was the penultimate Common Fire Element Monster to be released on Amber Island, with [[Gnarls]] being the last Common Fire Element Monster, which was added on Amber Island alongside [[Viveine]].
+*According to the [https://www.bigbluebubble.com/update-3-8-4/ official update notes], Tuskski is the size of a mammoth, the animal that it is based on.
+*Tuskski is the first and only Monster to have the [[Water Element]] on [[Faerie Island]]. It is also one of only two Monsters to have the [[Air Element]] on [[Faerie Island]], the other being [[Krillby]].
+*Tuskski is the only Common Monster to like a Fire Expansion Monster outside of Amber Island.
+*By coincidence, because it was added to the game at the same time, Tuskski's egg first appeared in the 2023 Cloverspell trailer, where it was rescued by Ffidyll after plummeting from Amber Island, foreshadowing Tuskski's arrival on Faerie Island 8 months in advance.
+*Being the Cold Quint, Tuskski represents the [[Cold Element]] most prominently in its appearance, despite it having [[Air Island]]'s elements.
+**However, it is ''not'' on [[Cold Island]], despite it being based on the wooly mammoth with snow on its back and its hind nails shaped like skis.
+*For currently unknown reasons, Tuskski has ties to Faerie Island, as well as Cloud Island in Dawn of Fire. It inhabits Faerie Island via Fire Expansion, and [[Cloud Island]] in Dawn of Fire, as well as releasing during Faerie Island's Seasonal Event, Cloverspell.
+*A baby Tuskski is called a calf.
+*Tuskski appears to have a mouth in the birthday Twitter post.
+*There is currently a bug where Tuskski's idle and playing animations are swapped on [[Mirror Faerie Island]].
+*Tuskski was the last Quint-Elemental Monster to receive a costume (and the second-to-last Fire Monster), finally getting one during Cloverspell 2026.
+
+{{Navbox Monsters|Fire|Quint}}
+[[Category:Monsters with Costumes]]
+[[Category:Fire Monsters]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Air Element]]
+[[Category:Fire Element]]
+[[Category:Amber Island]]
+[[Category:Common Monsters]]
+[[Category:Quint Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Faerie Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:5 Beds]]
+[[ru:Бивеньски]]

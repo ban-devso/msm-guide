@@ -1,0 +1,182 @@
+{{Infobox Monster
+|title               = Periscorp
+|image               = <gallery>
+Periscorp.png|Current
+Periscorp (Old).png|Old
+</gallery>
+|element1            = Water
+|element2            = Fire
+|element3            = Psychic
+|class               = Magical
+|egg                 = {{Egg|Periscorp}}
+|msm portrait        = Periscorp
+|release date        = 2019-09-25
+|release version     = 2.3.2
+|island(s)           = {{IslandsList|Psychic Island|Magical Nexus|Mirror Psychic Island}}
+|available           = Level 9
+|beds required       = 3
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Poppette|Pipes of Cicado|Inverdigus Fern|Dragon Tower}}
+|liked by            = {{LikesList|Poppette|Edamimi|Rare Periscorp|Epic Flowah}}
+|orb incubation time = {{TransposeTime}}
+|transpose price coin= 4,000,000
+|buying price gem    = 300
+|selling price coin  = 168,750
+|selling price shard = '''Nexus:'''<br>4,000
+|placement xp        = 18,000
+|costumes            = {{CostumesList|Other Monster}}
+|monster names       = {{List|infobox=True|Arthropop|Beatbug|Dubscorp|Hi'Scorp|Insectro|Scorrwell|Scortissimo|Skitter|Stingurr|Thoraxica}}
+|first discovered    = Crystal Hamilton
+|rare version        = {{Imagelink|Rare Periscorp}}
+}}
+{{Quote|If Periscorp's eyes look familiar, you must have gazed upon the pupils of [[Psychic Island|Psychic Island's]] [[Critters]]! Periscorps share a feed with those all-seeing eyeballs, storing its favorite footage within its gelatinous dorsal sacs. When these sacs are agitated by Periscorp's dual stingers, they play a brief soundbite from their stored footage - who knew the Psychic Island Critters had ears, too?|Monster Bio}}
+
+==Description==
+'''Periscorp''' is a Triple-Element [[Magical Monsters|Magical Monster]] that is found on [[Psychic Island]] and [[Magical Nexus]]. It was added on September 25th, 2019, during [[version 2.3.2]]. It is best obtained by breeding [[Yuggler]] and [[Toe Jammer]]. By default, its breeding time is 16 hours long. As a Triple-Elemental, Periscorp has a somewhat decent Coin production. The [[Goals|Goal]] for placing your first Periscorp rewards the player with 50,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Periscorp is obtained by Transposing by spending 4,000,000 {{coins}} once fed to level 18. Its Transposing time is 1 day, 10 hours long. Unlike Psychic Island, Periscorp does not produce currency on Magical Nexus.
+
+==Song==
+Synth Bass + Hi-Hats (Memory Sound; Psychic Island):
+[[File:Periscorp Memory Sample.mp3]]
+
+Cymbal + Snare (Psychic Island): [[File:Periscorp Cymbal and Snare.mp3]]
+
+Instrument: Synthesized drum kit
+
+Periscorp is a living synthesized drum kit. It plays a synth bass-like sound as if they were tom-drums. It plays hi-hats, a synth sounding maraca, and a synth sounding snare. In addition, it also plays a synth sounding cymbal.
+
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest Goliath<br>
+Path: Electronic Drumkits<br>
+'''Bass and Open Hi-hat'''<br>
+Preset: Hotstove Kit<br>
+'''Closed Hi-hat and Clap/Snare (latter is Magic Nexus only)'''<br>
+Preset: Old Skool Neve<br>
+'''Clap, Snare and Kick'''<br>
+Preset: 508 Kit
+
+==Breeding==
+'''Periscorp''' requires the elements of [[Water]] ({{Water}}), [[Fire]] ({{Fire}}) and [[Psychic]] ({{Psychic}}). Breeding combinations are as follows:
+{{BreedingCombo|Phangler|Theremind|Top}}
+{{BreedingCombo/Entry|Poppette|Kayna}}
+{{BreedingCombo/Entry|Yuggler|Toe Jammer|End}}
+:''Of these, [[Yuggler]]+[[Toe Jammer]] is the best combination, as failing and breeding a Toe Jammer lets you retry the combo almost instantly.''
+
+Periscorp can also be bred in breeding failures. Some combinations that result in a Periscorp in a breeding failure include:
+{{BreedingCombo|Periscorp|Rare Periscorp}}
+(Best choice, 100% chance of a Periscorp if [[Rare Periscorp]] is unavailable)
+{{BreedingCombo|Periscorp|Gloptic}}
+(Good choice, very small chance of getting Gloptic, can also result in a [[Hairionette]] if available)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Potbelly|Gloptic}}
+{{UsedInBreeding/Entry|Potbelly|Rare Gloptic}}
+{{UsedInBreeding/Entry|Gloptic|Hairionette}}
+{{UsedInBreeding/Entry|Bonkers|Boo'qwurm}}
+{{UsedInBreeding/Entry|Bonkers|Rare Boo'qwurm}}
+{{UsedInBreeding/Entry|Tapricorn|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Tapricorn|Rare Theremind}}
+{{UsedInBreeding/Entry|Rooba|Rare Kayna}}
+{{UsedInBreeding/Entry|Rooba|Rare Theremind}}
+{{UsedInBreeding/Entry|Rootitoot|Rare Kayna}}
+{{UsedInBreeding/Entry|Rootitoot|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Flowah|Epic Rooba}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Periscorp|Poppette|9||Inverdigus Fern|25||Dragon Tower|20||Pipes of Cicado|10|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Periscorp|Poppette||Edamimi||Rare Periscorp||Epic Flowah}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Periscorp|Other Monster|MindBoggle}}||25 {{Diamonds}}||45,875 {{Coins}}<br>5 {{Shards}}||August 7th, 2024<br>{{Version|4.3.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|7,013
+|20|25|30|35|40|11,020
+|31|38|46|54|62|17,031
+|41|51|61|71|82|22,541
+|51|63|76|89|102|28,051
+|61|76|91|106|122|33,561
+|71|88|106|124|142|39,071
+|82|102|123|143|164|45,082
+|92|115|138|161|184|50,592
+|102|127|153|178|204|56,102
+|112|140|168|196|224|61,612
+|122|152|183|213|244|67,122
+|133|166|199|232|266|73,133
+|143|178|214|250|286|78,643
+|153|191|229|267|306|84,227
+|161|201|241|281|322|88,438
+|167|208|250|292|334|91,940
+|172|215|258|301|344|94,569
+|176|220|264|308|352|96,498
+|178|222|267|311|356|97,559
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Plixie|2}}
+{{ZappingEggs|Vessels|end=True|Sneyser|1|Candelavra|1|Bowhead|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+PeriscorpIdle.gif|[[Idle Animations|Idle animation]]
+MutedPeriscorp.gif|[[Mute]]d Periscorp
+Periscorp Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 17 (Sticker Symphony).png|Sticker 17 (Sticker Symphony)
+Sticker 155 (Summery Stickers).png|Sticker 155 (Summery Stickers)
+</gallery>
+===Concept Art===
+<gallery>
+Periscorp Concept Art.png|Concept art
+Periscorp Concept Art 2.png|More Concept Art
+</gallery>
+
+==Notes==
+*Periscorp's name is likely a portmanteau of "periscope" and "scorpion."
+*Periscorp's eyes loosely resemble the floating eyes around Psychic Island. This is even noted in its bio.
+*Periscorp and [[Clavi Gnat]] have the same three Decorations as [[Likes]].
+*Periscorp has only played three pitched notes: A and A Sharp (or B Flat) on [[Psychic Island]], and G sharp (or A flat) on [[Magical Nexus]]. 
+*Periscorp's "Other Monster" costume appears to be based off of the Other Mother (real name being The Beldam) from the 2002 novel ''[[wikipedia:Coraline|Coraline]]''.
+*In MindBoggle 2024, the ends of Periscorp's tails were changed to have a shine like how they do in its official PNG.
+*On Psychic Island, Periscorp plays for the entire song. However, this isn't the case for Mirror Psychic Island, since Mirror Islands have different structures in terms of music. However, Periscorp was pretty close, as the only part they didn't play is the beginning.
+*Periscorp is the last Triple-Element Magical, as well as the last Magical Monster on [[Psychic Island]], and the last impure Magical Monster, to have a Rare Variant.
+**To add to this, as of the current update, it is the final monster on Magical Nexus to have a Rare Variant.
+
+{{Navbox Monsters|Magical|Triple}}
+[[Category:Psychic Island]]
+[[Category:Water Element]]
+[[Category:Fire Element]]
+[[Category:Psychic Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Nexus]]
+[[Category:3 Beds]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]
+[[ru:Перискорп]]

@@ -1,0 +1,184 @@
+{{Infobox Monster
+|title               = {{PAGENAME}}
+|image               = Rare Monculus.png|Normal
+|element1            = Life-Formula
+|class               = Rare
+|subclass            = Seasonal
+|egg                 = {{Egg|{{PAGENAME}}}}
+|msm portrait        = {{PAGENAME}}
+|release date        = 2023-12-13
+|release version     = 4.1.2
+|island(s)           = {{IslandsList|Ethereal Island|Seasonal Shanty|Wublin Island}}
+|available           = Level 9
+|beds required       = 1
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Monculus|Floofy Nest|Kab's Wax|Crumpler Tree}}
+|liked by            = {{LikesList|Gobbleygourd|Epic Wubbox (Ethereal Island)}}
+|wublin inventory    = {{EggInventoryInfobox}}
+|buying price gem    = '''Ethereal:'''<br>500
+|buying price gem 2  = '''Seasonal:'''<br>625
+|fill price gem      = 1,000
+|fill price wildcard = 35
+|selling price coin  = '''Wublin:'''<br>1,631,688
+|selling price shard = '''Ethereal:'''<br>300
+|selling price coin 3= '''Seasonal:'''<br>375,000
+|unlock price key    = 12
+|placement xp        = 110,000
+|limit               = '''Wublin''': 3
+|monster names       = {{List|infobox=True|Delft|Kratuh|Lekaniss|Lekky|Meiping|Oenoc|Pitcha|Seramik|Thous|Umfora}}
+|first discovered    = Spencer_Stone48
+|regular version     = {{Imagelink|Monculus}}
+|epic version        = {{Imagelink|Epic Monculus}}
+}}
+{{Quote|During the era when all of the [[Colossals]] were using the pocket dimension as the site of their world-building experimentation, the spirits would gather the requisite materials in jars and vases. In what can now be viewed as a humorous oversight, the same [[Bubblerite]] clay that was filling the vessels was also used to craft the vessels themselves; meaning that as the prototype [[Monculus]] was receiving the spark of life, that same energy animated the jars and vases as well! And thus, the Rare Monculus was 'born.' Coincidentally, it was also the discovery of [[Monster World Minerals#Krystillium|Krystillium's]] ability to alter its plasmic form, which opened up a world of possibility for more advanced crystalline manipulation in the future.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Life-Formula]] season and is found on [[Ethereal Island]], [[Seasonal Shanty]], and [[Wublin Island]]. It was added alongside [[Flasque]], [[Nitebear]], [[Whaill]], [[Rare Scargo]], and [[Epic Bellowfish]] on December 13th, 2023, during [[version 4.1.2]]. As a Rare Seasonal Monster, it is only available at certain times across all Islands. On Ethereal Island, it is best obtained by breeding [[Nebulob]] and [[Jeeode]]. By default, its breeding time is 1 day, 7 hours, and 45 minutes long. {{PAGENAME}} has an excellent Shard production, only being surpassed by its [[Epic Monculus|Epic variant]].
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with the same combination as its Common counterpart. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+On Wublin Island, it is obtained by evolving an awakened Common [[Monculus]] by spending 12 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Rare Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}}, like all [[Seasonals]], is only available for breeding during short time periods announced in the game. It can be bred in the same way as a common [[Monculus]]. The combinations are:
+{{BreedingCombo|header=True|island=Ethereal Island|Nebulob|Jeeode|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Yool|Hoola|End}}
+
+Additionally, on [[Seasonal Shanty]], breeding [[Monculus]] with any other Monster can result in a {{PAGENAME}}. In particular:
+{{BreedingCombo|Monculus|Spurrit}}
+*''Best choice, higher chance to produce Monculus''
+{{BreedingCombo|Monculus|Punkleton}}
+*''Lowest breeding time, lower chance to produce Monculus''
+
+Monculus + [[Spurrit]] is the best combination, as it has the lowest waiting time in case of not resulting in a {{PAGENAME}}. Monculus + [[Gobbleygourd]] is also a good combination, but it has a slightly longer waiting time compared to Monculus + Spurrit.
+
+Once a {{PAGENAME}} is obtained, breeding it with a Common Monculus can make it easier to breed another {{PAGENAME}}.
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Powering Up==
+On Wublin Island, {{PAGENAME}} is obtained by evolving its Common counterpart using 12 Keys ({{Keys}}). Then, you will be able to fill up the Seasonal again, using eggs of the Rare counterparts of the Common variant. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Rare Shellbeat|1|Rare Deedge|1|Rare Quarrister|1|Rare Riff|1|Rare Entbrat|1|Rare Reedling|1|Rare Thumpies|1|Rare PomPom|1|Rare Clamble|1|Rare T-Rox|1}}
+{{DiamondFilling|Rare Wublin|1,000|35}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Monculus|9||Floofy Nest|24||Kab's Wax|16||Crumpler Tree|19|{{LikesIslands|mystery=true}}}}
+
+''Note: On [[Wublin Island]], {{PAGENAME}} does not have any likes. Placing these Decorations near {{PAGENAME}} will not affect the Currency it generates. Also, on Ethereal Island, [[Monculus]] is only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Ethereal Island====
+{{IncomeTable|Shards
+|4|5|6|7|8|41
+|6|7|9|10|12|64
+|9|11|13|15|18|99
+|12|15|18|21|24|131
+|15|18|22|26|30|163
+|18|22|27|31|36|195
+|21|26|31|36|42|227
+|24|30|36|42|48|262
+|27|33|40|47|54|294
+|30|37|45|52|60|326
+|33|41|49|57|66|358
+|36|45|54|63|72|390
+|39|48|58|68|78|425
+|42|52|63|73|84|457
+|45|56|67|78|90|489
+|47|58|70|82|94|513
+|49|61|73|85|98|533
+|50|62|75|87|100|548
+|51|63|76|89|102|559
+|52|65|78|91|104|565
+}}
+
+====Seasonal Shanty====
+{{IncomeTable|Coins
+|10|12|15|17|20|2,505
+|16|20|24|28|32|3,936
+|25|31|37|43|50|6,083
+|33|41|49|57|66|8,051
+|41|51|61|71|82|10,019
+|49|61|73|85|98|11,987
+|57|71|85|99|114|13,955
+|66|82|99|115|132|16,102
+|74|92|111|129|148|18,070
+|82|102|123|143|164|20,038
+|90|112|135|157|180|22,006
+|98|122|147|171|196|23,974
+|107|133|160|187|214|26,121
+|115|143|172|201|230|28,089
+|123|153|184|215|246|30,083
+|129|161|193|225|258|31,587
+|134|167|201|234|268|32,838
+|138|172|207|241|276|33,777
+|141|176|211|246|282|34,466
+|143|178|214|250|286|34,845
+}}
+===Wublin Island===
+{{IncomeHeader/Wublin|rare monculus}}
+
+====Currency Distribution====
+{{Main|Wublins#Currency Type Distribution}}
+The currency for {{PAGENAME}} is randomly selected from the 4 Currencies it can produce. The chances to get each Currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |{{PAGENAME}}'s Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|32.9%
+|30.8%
+|31.6%
+|4.7%
+|234
+|}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+<gallery>
+RareMonculusIdle.gif|[[Idle Animations|Idle animation]]
+RareMonculusEvolution.gif|[[Activating#Evolution|Evolution]] animation 
+RareMonculusEvolution (Old).gif|Evolution animation (Old)
+MutedRareMonculus.gif|[[Mute]]d Rare Monculus
+Rare Monculus Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Monculus Release Promo.png|Release Promo
+Life-Formula 2024 A Rare Spark Sale Promo.png|"A Rare Spark" promotional image
+Life-Formula Out of Season 2023 Sale Promo.png|Out of Season promotion with its Common variant (2023)
+Wublin Island Monculus Glitch.png|Rare Monculus costing Coins on Wublin Island due to a glitch with the "Song in your Heart" promotion
+Rare Monculus Coin Purchase Glitch Promo.jpg|Notice to players regarding the Market error
+Sticker 85 (Summery Stickers).png|Sticker 85 (Summery Stickers)
+</gallery>
+
+==Notes==
+*Like all Rare Aux. Seasonals, {{PAGENAME}} was released 6 months after its Seasonal Event.
+*While you can have many Rare Monculi on Seasonal Shanty and Ethereal Island, you can only have three on [[Wublin Island]], similarly to Rare Wublins.
+*Since {{PAGENAME}} can be evolved at any time on Wublin Island, it is one of two Rare Seasonals, outside of [[Gold Island]], to not be time-limited on an Island, along with [[Rare Viveine]] on [[Amber Island]].
+*{{PAGENAME}}' color scheme greatly resembles the [[Titansouls]]' Wordmark's color scheme. What this may mean or allude to at this time is unknown.
+*On December 25, 2024, during the "Song in Your Heart" promotion for [[Festival of Yay]], {{PAGENAME}} was made available to buy in Wublin Island's [[Market]] for 2,175,584 Coins ({{Coins}}) without the need to zap any eggs and allowing for more than three to be placed on the Island. This likely occurred due to an oversight where {{PAGENAME}} was made available instead of its Common counterpart. {{PAGENAME}} being pre-filled most likely happened due to the fact that {{PAGENAME}} normally evolves from a Common Monculus and has no inactive form. Obtaining the Monster for the first time with this bug skips the [[Discovery Screens|discovery screen]], and adds it to the [[Book of Monsters]], without making the Rare Monster counter go up. This was patched a few hours later, though any Rare Monculi that were purchased beforehand past the limit of three were not removed. Big Blue Bubble later stated that an update will be released in 2025 to remove any surplus Rare Monculi.
+**On April 1st, 2025 this update came, and all Rare Monculi obtained via the glitch were removed from players' Wublin Islands. This did not apply to any Rare Monculi in the Buyback section of the shop, however, meaning that players that sold one of their Rare Monculi beforehand got to keep one.
+*At the start of [[Life-Formula]] 2025, Rare Monculus received a new animation for evolving.
+
+{{Navbox Monsters|Seasonal|Aux|Rare}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Ethereal Island]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Wublin Island]]
+[[ru:Гомонкул#Редкий]]

@@ -1,0 +1,252 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Entbrat
+|image               = Entbrat.png
+|element1            = Plant
+|element2            = Earth
+|element3            = Water
+|element4            = Cold
+|class               = Natural
+|egg                 = {{Egg|Entbrat}}
+|msm portrait        = Entbrat
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Plant Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Plant Island}}
+|available           = Level 9
+|beds required       = 4
+|size                = 3 x 3
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Mammott|Flappy Flag|Guitree|Babayag Tower}}
+|liked by            = {{LikesList|Mammott|Ghazt|Rare Entbrat}}
+|buying price gem    = 150
+|buying price gem 2  = '''Colossingum:'''<br>165
+|buying price coin 4 = '''Composer:'''<br>16,000
+|selling price coin  = 100,000
+|selling price coin 2= '''Composer:'''<br>12,000
+|costumes            = {{CostumesList|Spiral Engravings|He-Brat Harness|Horn Warmers|Playground Hydrangea|Playground Peony|1derland Cat|Brat-wurst|Gigacheep Chic|Security Guard}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Bardolf|Bertilda|Forie|Garble|Hagger|Hepht|Horace|Horns|Klomach|Laahh|Moryn|Mulch|Sabba|Stefford|Vardit}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Entbrat}}
+|epic version        = {{Imagelink|Epic Entbrat}}
+|dawn of fire version= {{Imagelink/DoF|Entbrat|Young|size=60px}}
+|composer version    = {{Imagelink|Entbrat|Composer|size=60px}}
+|playground version  = {{Imagelink|Entbrat|Playground|size=60px}}
+|karaoke version     = {{Imagelink|Entbrat|Karaoke|size=60px}}
+}}
+{{Quote|The complex combination of elements that produces an Entbrat results in a truly gentle giant. This massive Monster's great bellow vibrates the particles of the world from the clouds in the sky to the stones in the ground. Entbrats are not notably intelligent.|Monster Bio}}
+
+==Description==
+'''Entbrat''' is a Quad-Element Monster that can be found on [[Plant Island]]. It is best obtained by breeding [[Bowgart]] and [[Noggin]]. By default, its breeding time is 24 hours long. Entbrat has a decent Coin production, which can be useful for beginners before getting Monsters with [[Plant Island#Strategy|higher Coin production]]. The [[Goals|Goal]] for placing your first Entbrat rewards the player with 10,000 Coins ({{Coins}}) and 50 Treats ({{Treats}}). Additionally, placing an Entbrat on [[Gold Island]] for the first time rewards the player with 3,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio samples:
+
+Bellowing (Memory Game; Plant Island): [[File:Entbrat Memory Sample.mp3]]
+
+Hey-yo (Tribal Island): [[File:Entbrat Tribal.mp3]]
+
+Voice actor: Erick Desjardins
+
+Entbrat's contribution to an Island's song is a loud, bellowing vocal line, recognizable by its rumbling quality and sustained notes of length. This remained true for every Island except Tribal Island on where it sung "A-yo, Aaa-yo!", similar to [[Mammott]] on [[Air Island]]. It has a deep, rumbly voice.
+
+==Breeding==
+'''Entbrat''' can be bred using Monsters that combine to provide all the Elements [[Plant Element|Plant]], [[Earth Element|Earth]], [[Water Element|Water]], and [[Cold Element|Cold]] without repeating any Element.
+
+The following pairs of Double-Element Monsters can be used to breed an Entbrat:
+{{BreedingCombo|Shrubb|Maw|Top}}
+{{BreedingCombo/Entry|Oaktopus|Drumpler}}
+{{BreedingCombo/Entry|Furcorn|Fwog|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success for getting an Entbrat instead of one of the parents as the outcome:
+{{BreedingCombo|Pummel|Mammott|Top}}
+{{BreedingCombo/Entry|Clamble|Toe Jammer}}
+{{BreedingCombo/Entry|Bowgart|Noggin}}
+{{BreedingCombo/Entry|T-Rox|Potbelly|End}}
+:''Of these, [[Bowgart]] + [[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly (Though, small chance of a Bowgart). [[T-Rox]] + [[Potbelly]] is a close second, because it has low average times in case of failure.''
+
+There is also a small chance of producing an Entbrat from a failed breeding attempt, using an Entbrat and a [[Drumpler]].
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version.
+{{BreedingCombo|Entbrat|Rare Entbrat}}
+(Best choice, 100% chance of a Entbrat if [[Rare Entbrat]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|T-Rox|Ghazt}}
+{{UsedInBreeding/Entry|Pummel|Ghazt}}
+{{UsedInBreeding/Entry|Clamble|Ghazt}}
+{{UsedInBreeding/Entry|Bowgart|Ghazt}}
+{{UsedInBreeding/Entry|T-Rox|Rare Ghazt}}
+{{UsedInBreeding/Entry|Pummel|Rare Ghazt}}
+{{UsedInBreeding/Entry|Clamble|Rare Ghazt}}
+{{UsedInBreeding/Entry|Bowgart|Rare Ghazt}}
+{{UsedInBreeding/Entry|Drumpler|Epic Punkleton}}
+{{UsedInBreeding/Entry|Fwog|Epic Noggin}}
+{{UsedInBreeding/Entry|Shrubb|Epic Potbelly}}
+{{UsedInBreeding/Entry|Furcorn|Epic Mammott}}
+{{UsedInBreeding/Entry|Oaktopus|Epic Toe Jammer}}
+{{UsedInBreeding/Entry|Maw|Epic G'joob}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Entbrat|Mammott|2||Flappy Flag|9||Guitree|16||Babayag Tower|15|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Entbrat|Mammott||Ghazt||Rare Entbrat|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Entbrat|Spiral Engravings}}||'''Full'''<br>75,000 {{Coins}}<br>100 {{medals}}<br>'''Discounted'''<br>50,000 {{Coins}}||37,500 {{Coins}}||September 4th, 2020<br>{{Version|3.0.0}}
+|-
+|{{Imagelink|Entbrat|He-Brat Harness}}||'''Full'''<br>45 {{diamonds}}<br>150 {{medals}}<br>'''Discounted'''<br>30 {{diamonds}}||56,250 {{Coins}}||November 23rd, 2020<br>{{Version|3.0.2}}
+|-
+|{{Imagelink|Entbrat|Horn Warmers}}||'''Full'''<br>52 {{diamonds}}<br>'''Discounted'''<br>35 {{diamonds}}||65,625 {{Coins}}||October 9th, 2020<br>{{Version|3.0.1}}
+|-
+|{{Imagelink|Entbrat|Playground Hydrangea}}||15 {{Diamonds}}||28,125 {{Coins}}||November 10th, 2021<br>{{Version|3.3.2}}
+|-
+|{{Imagelink|Entbrat|Playground Peony}}||20 {{Diamonds}}||37,500 {{Coins}}||September 18th, 2024<br>{{Version|4.4.0}}
+|-
+|{{Imagelink|Entbrat|1derland Cat}}||Complete "Key Masters" in [[Sticker Album|Sticker Symphony]]<br>or "Year 13" in [[Sticker Album|Stick(l)er for Detail]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Entbrat|Brat-wurst|Spooktacle}}||30 {{Diamonds}}||56,250 {{Coins}}||October 13th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|Entbrat|Gigacheep Chic|Eggs-Travaganza}}||30 {{Diamonds}}||56,250 {{Coins}}||March 29th, 2023<br>{{Version|3.8.4}}
+|-
+|{{Imagelink|Entbrat|Security Guard}}||Purchase the Anniversary Pack Deluxe<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||September 2nd, 2026<br>{{Version|5.7.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 12| 15| 18| 21| 24| 11,232
+| 19| 23| 28| 33| 38| 17,971
+| 29| 36| 43| 50| 58| 26,957
+| 38| 47| 57| 66| 76| 35,942
+| 48| 60| 72| 84| 96| 44,928
+| 58| 72| 87|101|116| 53,914
+| 67| 83|100|117|134| 62,899
+| 77| 96|115|134|154| 71,885
+| 86|107|129|150|172| 80,870
+| 96|120|144|168|192| 89,856
+|106|132|159|185|212| 98,842
+|115|143|172|201|230|107,827
+|125|156|187|218|250|116,813
+|134|167|201|234|268|125,798
+|144|180|216|252|288|134,784
+|151|188|226|264|302|141,523
+|157|196|235|274|314|147,184
+|161|201|241|281|322|151,599
+|165|206|247|288|330|154,631
+|166|207|249|290|332|156,177
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Pixolotl|6|Bona-Petite|5|Maulch|4|Dermit|3|Dwumrohl|3|Zuuker|2|Thwok|1|Monculus|1}}
+{{ZappingEggs|Celestials|Plixie|5|Blasoom|3|Galvana|1}}
+{{ZappingEggs|Adult Celestials|Adult Hornacle|2|Adult Glaishur|2|Adult Blasoom|2|Adult Galvana|1|Adult Torrt|2|Adult Plixie|1}}
+{{ZappingEggs|Vessels|end=True|Kayna|2|Flowah|1|Floogull|1|Rootitoot|1|Gnarls|2|Bowhead|1|Drummidary|1|Tuskski|1|Viveine|1}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+EntbratIdle.gif|[[Idle Animations|Idle animation]]
+MutedEntbrat.gif|[[Mute]]d Entbrat
+Entbrat Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Stickers===
+<gallery>
+Sticker 69 (Sticker Symphony).png|Sticker 69 (Sticker Symphony)
+Sticker 75 (Sticker Symphony).png|Sticker 75 (Sticker Symphony)
+Sticker 139 (Summery Stickers).png|Sticker 139 (Summery Stickers)
+Sticker 37 (Stick(l)er for Detail).png|Sticker 37 (Stick(l)er for Detail)
+Sticker 64 (Stick(l)er for Detail).png|Sticker 64 (Stick(l)er for Detail)
+Sticker 110 (Stick(l)er for Detail).png|Sticker 110 (Stick(l)er for Detail)
+Sticker 124 (Stick(l)er for Detail).png|Sticker 124 (Stick(l)er for Detail)
+Sticker 49 (Winter Stickerland).png|Sticker 49 (Winter Stickerland)
+Sticker 71 (Winter Stickerland).png|Sticker 71 (Winter Stickerland)
+</gallery>
+
+===Concept Art===
+<gallery>
+Entbrat and Riff Concept Art.png|Concept art shown on MSM Live
+Entbrat Concept Art.png|Entbrat concept
+Sticker 49 (Winter Stickerland).png|Sticker 49 (Winter Stickerland)
+</gallery>
+===Merchandise===
+<gallery>
+PlayMonster Entbrat and Flappy Flag Figures.jpg|PlayMonster Entbrat and Flappy Flag figures
+Entbrat Plush (Discontinued).png|Discontinued plush
+</gallery>
+===Parodies===
+<gallery>
+Kung Fu Panda 4 Film Parody.png|A ''[[wikipedia:Kung Fu Panda 4|Kung Fu Panda 4]]'' parody: Kung Fu Entbrat
+SpongeBob SquarePants TV Show Parody (November 2021).png|A ''[[wikipedia:SpongeBob SquarePants|SpongeBob SquarePants]]'' parody.
+My Neighbor Totoro Film Parody.jpg|A ''[[wikipedia:My Neighbor Totoro|My Neighbor Totoro]]'' parody: My Neighbor Entbrat
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Entbrat.jpg|[[Meet the Monsters]]
+Meet the Monsters Obscured 10.jpg|Meet the Monsters silhouette
+Entbrat with megaphone.png|Entbrat with a Megaphone
+Entbrat Monster Card.jpg|Entbrat's Monster card
+Entbrat iOS sticker.gif|Entbrat charging forward with its hands on its sides.
+Entbrat giving a thumbs up.png|Entbrat with its  thumbs up.
+Sheetmusic Entbrat Plant1.png|Sheet music
+MSM Discord entbratsmirk.webp|The :entbratsmirk: emoji from the Official My Singing Monsters Discord Server
+Gorilla Suit Day.png|Gorilla Suit Day
+Plucks of the Cradle - Entbrat Riding Flying Book.jpg|Entbrat riding a flying book in its dream in [[Community Collaboration|Plucks of the Cradle]]
+Entbrat (Security Guard) (Original).png|Entbrat's security guard costume in older [[SummerSong]] trailers
+</gallery>
+
+==Notes==
+[[File:Name that Monster Entbrat.png|thumb|Sheet Music for Entbrat]]
+*Entbrat's name is a combination between [[wikipedia:Ent|Ent]] (humanoid tree creature) and "brat."
+**According to an [https://www.card.com/blog/future-my-singing-monsters-and-how-hit-game-started interview] Big Blue Bubble had with CARD Corporation, Monster designer Chris wondered what the bratty child of an Ent might look like, and thus was inspired to create Entbrat.
+*Entbrat has the lowest maximum income out of all the Quad-Element Monsters.
+*Entbrat and its Rare and Epic counterparts are the only 3x3 Monsters on Plant Island.
+*Entbrat is the first Quad-Element Monster to have a Rare counterpart, as well as the first Quad-Element to have an Epic counterpart.
+*On February 21st, 2016, the Monster-Handlers posted [https://www.facebook.com/MySingingMonsters/photos/a.282855425149137.49453.277649252336421/742898935811448/?type=3&theater a "Name that Monster" puzzle], which consisted of a single bar of sheet music that matched up with a certain Monster's song. The answer was quickly discovered to be the second half of Entbrat's Plant Island song.
+*A group of Entbrats is called a moot.
+*Each Entbrat represents a season. Common Entbrat's leaves are green and represent spring, Rare Entbrat's leaves are orange and yellow, representing fall, and Epic Entbrat is pale with almost no leaves, which represents winter.
+*Entbrat and [[T-Rox]] are the only two Monsters that are needed to wake up both [[Viveine]] and [[Monculus]].
+*According to a community post by the MSM account itself, Entbrat is 6.5 and weighs 307 pounds, which translates to a BMI of 36.4.
+**Additionally, Entbrats in their free time eat roughly 641 pounds (around 290 kilograms) of treats per day. This is roughly the same as 320.5 whole pizzas.<ref>https://www.youtube.com/watch?v=sqRuXBO3pKs</ref> Note that this does not happen in-game, and Entbrats only consume what the player feeds them.
+*Matt theorizes that Entbrat's leaves and beard are possibly dependent on exposure from the sun and how much water they take.
+*Entbrat's concept art shows that originally, Entbrat would've pulled its horns to make its sound.
+*Interestingly, the product description for Entbrat shirts on Amazon<ref>https://www.amazon.com/My-Singing-Monsters-Entbrat-Premium/dp/B07RV7627J?th=1&customId=B07536XX75&customizationToken=MC_Assembly_1%23B07536XX75&psc=1</ref> showcase an entirely different bio from both of the games' bios. It reads as follows: ''"The Entbrats are gentle giants who will sing their hearts out more than any other monster. Happiness and excitement can be felt in their bellowing songs which are known to resonate throughout the entire Monster world."''
+*Entbrat Security is the term used for the moderation team of the [[Discord Servers|My Singing Monsters Official Discord Server]].
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Quad}}
+[[Category:3x3 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Cold Element]]
+[[Category:Composer Island]]
+[[Category:Earth Element]]
+[[Category:Gold Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Natural Monsters]]
+[[Category:Plant Element]]
+[[Category:Plant Island]]
+[[Category:Quad Element Monsters]]
+[[Category:Tribal Island]]
+[[Category:Vocalist Monsters]]
+[[Category:Common Monsters]]
+[[Category:Water Element]]
+[[ru:Избалолист]]

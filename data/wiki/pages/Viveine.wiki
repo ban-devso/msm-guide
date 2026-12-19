@@ -1,0 +1,228 @@
+{{Infobox_Monster
+|title                = Viveine
+|image                = <gallery>
+Viveine.png|Normal
+Viveine (Vessel).png|Vessel
+</gallery>
+|element1             = Echoes of Eco
+|class                = Aux. Seasonal
+|subclass             = Echoes of Eco
+|egg                  = {{Egg|Viveine}}
+|msm portrait         = Viveine
+|release date         = 2022-04-27
+|release version      = 3.4.1
+|island(s)            = {{IslandsList|Shugabush Island|Seasonal Shanty|Amber Island}}
+|available            = Level 9
+|beds required        = 1
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Shugavox|Boo'qwurm|Flowah|Barrb|Edamimi|Gnarls|Zuffle Tree|Pipes of Cicado|Razzli Tree}}
+|liked by             = {{LikesList|Carillong|Rare Viveine}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price gem     = '''Shugabush:'''<br>225
+|buying price gem 2   = '''Seasonal:'''<br>500
+|buying price relics 3= '''Amber:'''<br>25
+|discount price ge m  = '''50% Off<br>(Seasonal):'''<br>250
+|fill price gem       = 800
+|fill price wildcard  = 26
+|selling price coin   = 168,750
+|selling price relic  = '''Amber:'''<br>12
+|placement xp         = 110,000
+|monster names        = {{List|infobox=True|Alda|Atten|Gudawl|Ladouk|Maathai|Mendess|Mweer|Raich|Taurro|Toonburg}}
+|rare version         = {{Imagelink|Rare Viveine}}
+|epic version         = {{Imagelink|Epic Viveine}}
+}}
+
+{{Quote|The Viveine is a warm and caring soul with the ability to commune with all creatures, big and small - but it's no secret that its favorites are the [[Critters|critters]] that populate the diverse ecosystems of the Monster World. This [[Seasonal Monsters|Seasonal Monster]] has a particular soft spot for Wingalings, the protomorphic Mon-drakes that make their homes among the copses of [[Obstacles|Green Trees]]. Despite its gentle disposition, it is fiercely protective of the natural world, and will go to great lengths to preserve it. The gentle, rhythmic rustling of its branches attracts all manner of critters to settle in and keep the Viveine company - although the constant movement has a tendency to kick up pollen and activate Seasonal allergies.|Monster Bio}}
+
+==Description==
+'''Viveine''' is a [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Echoes of Eco]] season and is found on [[Shugabush Island]], [[Seasonal Shanty]], and [[Amber Island]]. It was added alongside [[Rare TooToo]] on April 27th, 2022, during [[version 3.5.0]]. As a Seasonal Monster, Viveine is only available at certain times. On Shugabush Island, it is best obtained by breeding [[Shugabush]] and [[Oaktopus]]. By default, its breeding time is 1 day, 2 hours, 5 minutes, and 20 seconds long. Viveine does not have a high Coin production.
+
+On Seasonal Shanty, Viveine can either be [[Teleporting|teleported]] there from [[Shugabush Island]] once fed to level 15 or by breeding [[Punkleton]] and [[Blabbit]]. Viveine has a low Coin production, but high maximum income compared to [[Seasonal Shanty#Strategy|other Monsters]]. The [[Goals|Goal]] for placing a Viveine on Seasonal Shanty rewards the player with 5 Diamonds ({{Diamonds}}).
+
+On Amber Island, when available, it is obtained by purchasing in the Market for 25 Relics ({{Relics}}) as a [[Vessel]], which then can be revitalized by zapping eggs into it. It has the best Relic production of any regular monster.
+
+==Song==
+Audio Samples:
+
+Maracas + Sneeze (Memory Game; Seasonal Shanty): [[File:Viveine Memory Sample.mp3|frameless]]
+
+Vocal (Shugabush Island): [[File:Viveine Shugabush.mp3|frameless]]
+
+Instrument: Maracas (Sounding like leaves)<br>Voice actors: Amelia Fraser ([[Seasonal Shanty]]) Jenn Iannessa ([[Shugabush Island]])
+
+Viveine contributes to the song by making a maraca-like leaves sound. On Seasonal Shanty, the Wingaling in its head makes a sneezing sound at the end of its track. Viveine also says "Ooh! Oh yeah!" on Shugabush Island with [[Oaktopus]].
+
+{{VSTHeader}}
+;Amber Island (SFX 1)
+VST: Kontakt<br>
+Sound library: Free ASMR (Made by 8dio)<br>
+Preset: Nature<br>
+
+;Shugabush Island
+Sound library: General Series 6000<br>
+Sound effect used: 56 - leaves leaves - rustling
+
+The sample used for Viveine's shaker sound on Seasonal Shanty and half of Amber Island has not yet been found.
+
+==Breeding==
+'''Viveine''' can only be bred for a limited time during the [[Echoes of Eco]] season on [[Shugabush Island]], or anytime on [[Seasonal Shanty]]. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|header=True|island=Shugabush Island|Shugabush|Oaktopus|Top|note=May result in a [[Shugajo]]. Can also result in an [[Epic Mammott]] if available}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Punkleton|Blabbit|End}}
+
+Viveine can also be bred in breeding failures on [[Seasonal Shanty]]. Some combinations that result in a Viveine in a breeding failure include:
+{{BreedingCombo|Viveine|Rare Viveine}}
+(Best choice, 100% chance of a Viveine if [[Rare Viveine]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Whiz-bang|Epic Clavavera}}
+{{UsedInBreeding/Entry|Spurrit|Epic Ffidyll}}
+{{UsedInBreeding/End}}
+
+===Availability===
+{{Availability|Seasonal}}
+
+==Likes==
+{{MonsterLikes|Viveine|Shugavox|9|{{LikesIslands|Shugabush Island}}|Boo'qwurm|9|{{LikesIslands|Seasonal Shanty}}|Flowah|9|{{LikesIslands|Amber Island}}|Barrb|9|{{LikesIslands|Amber Island}}|Edamimi|9|{{LikesIslands|Amber Island}}|Gnarls|9|{{LikesIslands|Amber Island|mystery=true}}|Zuffle Tree|20|{{LikesIslands|Shugabush Island|Seasonal Shanty}}|Pipes of Cicado|10|{{LikesIslands|Shugabush Island|Seasonal Shanty}}|Razzli Tree|12|{{LikesIslands|Shugabush Island|Seasonal Shanty|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Viveine|Carillong|{{LikesIslands|Seasonal Shanty}}|Rare Viveine|}}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Entbrat|1|Spunge|1|Scups|2|Bowgart|1|T-Rox|2|Barrb|2|Rootitoot|1|Shrubb|3|Oaktopus|3|Kayna|4}}
+{{DiamondFilling|Amber|800|26}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader}}
+====Shugabush Island/Seasonal Shanty====
+{{IncomeTable|Coins
+|5|6|7|8|10|4,500
+|8|10|12|14|16|6,600
+|12|15|18|21|24|10,200
+|16|20|24|28|32|13,500
+|20|25|30|35|40|16,800
+|24|30|36|42|48|20,100
+|28|35|42|49|56|23,400
+|32|40|48|56|64|27,000
+|36|45|54|63|72|30,300
+|40|50|60|70|80|33,600
+|44|55|66|77|88|36,900
+|48|60|72|84|96|40,200
+|52|65|78|91|104|43,800
+|56|70|84|98|112|47,100
+|60|75|90|105|120|50,444
+|63|78|94|110|126|52,966
+|65|82|97|113|130|55,063
+|67|84|100|117|134|56,638
+|68|85|102|119|136|57,793
+|69|86|103|120|138|58,429
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.64|2.05|2.46|2.87|3.28|2
+|1.76|2.20|2.64|3.08|3.52|2
+|1.82|2.28|2.73|3.19|3.64|2
+|1.88|2.35|2.82|3.29|3.76|2
+|1.95|2.44|2.93|3.41|3.90|2
+|2.02|2.53|3.03|3.54|4.04|2
+|2.09|2.61|3.14|3.66|4.18|2
+|2.16|2.70|3.24|3.78|4.32|3
+|2.24|2.80|3.36|3.92|4.48|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.75|3.44|4.13|4.81|5.50|3
+|2.84|3.55|4.26|4.97|5.68|3
+|2.94|3.68|4.41|5.15|5.88|3
+|3.05|3.81|4.58|5.34|6.10|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Loodvigg|1}}
+Also note that [[Seasonal Monsters]], like Viveine, cannot be zapped from [[Seasonal Shanty]].
+
+==Gallery==
+===In-Game===
+<gallery>
+ViveineIdle.gif|[[Idle Animations|Idle animation]]
+MutedViveine.gif|[[Mute]]d Viveine
+Viveine Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 91 (Sticker Symphony).png|Sticker 91 (Sticker Symphony)
+Sticker 147 (Summery Stickers).png|Sticker 147 (Summery Stickers)
+Sticker 127 (Stick(l)er for Detail).png|Sticker 127 (Stick(l)er for Detail)
+Viveine Release Promo.jpg|Release Promo
+Echoes of Eco 2024 Promo.png|Echoes of Eco promotional image
+Echoes of Eco Out of Season 2024 Sale Promo.png|2024 Out of Season Promotion
+</gallery>
+===Concept Art===
+<gallery>
+Viveine Concept Art.png|Concept art
+Viveine (Vessel) Concept Art.png|Concept art of Viveine's vessel.
+</gallery>
+
+===Parodies===
+<gallery>
+Kool-Aid Drink Parody.jpeg|A ''[[wikipedia:Kool-Aid|Kool-Aid]]'' parody.
+</gallery>
+===Other===
+<gallery>
+Viveine Teaser.gif|Teaser
+Echoes of Eco 2024 Social Media Promo.jpg|Official post made on the same day as Echoes of Eco 2024 
+Pop Quiz - Viveine (4.29.23).jpg|Viveine presenting the Monsterple Choice pop quiz
+Twitter Wallpaper 3.jpg|[[Seasonal Shanty]] wallpaper
+</gallery>
+
+==Notes==
+*Viveine's name comes in part from the Latin root word -viv-, used to denote something as alive or lively. Matt stated in the September 2022 edition of MSM Live that it also references a type of real-world flower, [https://en.wikipedia.org/wiki/Vervain vervain]. It could also be based on the female name "Vivienne," possibly referencing its feminine appearance.
+*On the [[My Singing Monsters Live]] of April 2022, it was hinted by Monster-Handler Matt that in the future, Viveine would go to an Island that has [[Flowah]], which would mean that the possible candidates before the exact Island was revealed were [[Light Island]], [[Psychic Island]], or [[Amber Island]]. ([[Fire Haven]] did not count since it already had [[Gobbleygourd]].)
+**During the My Singing Monsters Live 10th Anniversary Edition, it was accidentally revealed by Tyson that Viveine would indeed go on Amber Island. 
+***In a [https://www.youtube.com/watch?v=0wHWKu1yqy4 Board Game Art Print Livestream], it was also hinted that the Island Viveine would go to was themed around preservation.
+***In a turn of tables, Viveine also got added to [[Shugabush Island]], making it the first (and currently only) time that island's song was updated since it first released. This is most likely due to an Island Spotlight that featured it, [[Water Island]], and [[Psychic Island]], while the Time of the Season sale featured Viveine, [[Blabbit]], and [[Boo'qwurm]] respectively. Tyson also said Viveine was added to Shugabush Island as a surprise, since he accidentally spoiled Viveine going to Amber Island.
+****It was confirmed on [[My Singing Monsters Live]] of April 2023 Vol. 2 that BBB contacted Kristian Bush to ask him permission to add Viveine on Shugabush Island, as the island's song is a remix of ''Love or Money'', a song made by Kristian Bush himself.
+*Several [[Critters]] appear on and around Viveine as it plays and idles; Plant Island's 'bird', Cold Island's 'bunny', and Amber Island's Wingaling.
+**However, the Wingaling doesn't appear at all when Viveine plays or sings on Shugabush Island.
+*In Viveine's song on [[Seasonal Shanty]], there is a sneeze, which does not come from Viveine itself, but the Wingaling instead. This is the first in-game occurrence where a critter "sings", which would be followed much later with [[Meebkin]].
+*In the 2022 SummerSong trailer, Viveine has been shown to be airborne with the help of the Wingalings. This was also done in the trailer for [[Echoes of Eco]].
+*Viveine is the third Seasonal Monster to appear on two different islands (not counting the [[Mirror Islands]], [[Seasonal Shanty]], [[The Colossingum]], and [[Gold Island]]) after [[Hoola]] and [[Gobbleygourd]].
+*It spoke English for the first time on Shugabush Island.
+*Viveine used to be the only Common Monster on [[Amber Island]] to have Decorations as likes rather than Monsters, until August 29th, 2024, where it now likes other Monsters.
+*When Viveine was first added to Amber Island, its vessel in the shop mistakenly displayed every island in the game except for Light Island, Psychic Island, Ethereal Island, Mythical Island, Wublin Island, Celestial Island, and Tribal Island under the "Islands" section of its info page.
+*There was a glitch where Viveine wouldn't sing on Shugabush Island. As of May 17th, 2023, it has been fixed.
+*Viveine is one of three seasonal monsters to share breeding a combination with another monster, sharing a breeding combination with [[Shugajo]] (on Shugabush Island).
+**Another seasonal with this trait is [[Whiz-bang]], who shares a breeding combination with [[Shhimmer]].
+**Another seasonal with this trait is [[Yool]], who shares a breeding combination with [[Bbli$zard]].
+*Viveine is the only non-Fire Monster to be on Amber Island.
+**Viveine is also the only Monster to be on Amber Island and not be on a Fire or Magical Island.
+*Kayna and Viveine are the only two monsters on Amber Island to not require any Magical eggs in their inventories.
+*Viveine is the only monster on Amber Island to need more than 2 Kayna eggs in its inventory. Kayna itself needs no Kayna eggs, and all of the other Fire Monsters need 2 Kayna eggs.
+*Viveine is the only monster so far that doesn't have a first discoverer, despite a monster that can be discovered by breeding; (if not counting the monsters that aren't able to be discovered through breeding).
+*During Echoes of Eco, the vessels available on Amber Island happen to line up with Viveine's likes, being Flowah, Barrb, Edamimi, and Gnarls.
+
+{{Navbox Monsters|Seasonal|Aux}}
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Common Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Amber Island]]
+[[Category:Shugabush Island]]
+[[Category:1 Bed]]
+[[ru:Живербена]]

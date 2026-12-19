@@ -1,0 +1,140 @@
+{{Infobox Monster
+|title               = Rare Yool
+|image               = Rare Yool.png
+|egg                 = {{Egg|Rare Yool}}
+|msm portrait        = Rare Yool
+|release date        = 2016-12-02
+|release version     = 2.0.3
+|available           = Level 9
+|island(s)           = {{IslandsList|Cold Island|Gold Island|Seasonal Shanty|Mirror Cold Island}}
+|beds required       = 1
+|element1            = Festival of Yay
+|class               = Rare
+|subclass            = Seasonal
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Yool|Harpsitree|Flappy Flag|Tree Forte Tower}}
+|buying price gem    = '''Cold:'''<br>500
+|buying price gem 2  = '''Seasonal:'''<br>625
+|selling price coin  = 375,000
+|costumes            = {{CostumesList|Know Me Better}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Blitzen|Danka|Dashow|Dodder|FraTra|Howl|Kommut|Kyupit|Mondha|Priyanka|Stu|Teetor|Vikson}}
+|first discovered    = soccer girl 19
+|regular version     = {{Imagelink|Yool}}
+|epic version        = {{Imagelink|Epic Yool}}
+}}
+{{Quote|Hitching a ride with its [[Yool|Common]] [[Seasonal Monsters|Seasonal]] cousin, the Rare Yool journeys to [[Cold Island]] each year to ring in the heart-warming [[Festival of Yay]] with its fellow Monsters. Legend says it was once a curmudgeonly loner, preferring to spend time by itself - but once it discovered the joy of friendship, it sprinkled its beard with scrumptious candy and resolved to hold the message of goodwill towards all Monsterkind in its heart, no matter the season.|Monster Bio}}
+
+==Description==
+'''Rare Yool''' is a [[Rare Monsters|Rare]] Seasonal Monster that celebrates the [[Festival of Yay]] season and is found on [[Cold Island]], [[Seasonal Shanty]], and [[Gold Island]]. It was added on December 2nd, 2016, during [[version 2.0.3]]. As a Rare Seasonal Monster, it is only available at certain times across all Islands. It is best obtained by breeding [[Thumpies]] and [[Congle]]. By default, its breeding time is 1 day, 7 hours, and 45 minutes long. Although Rare Yool does not have good Coin production when collecting once per day, when collecting multiple times it can rival [[Cold Island#Strategy|other Monsters]] such as Ethereals or Quad-Elements.
+
+Rare Yool can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with the same combination as its Common counterpart. Rare Yool has a high Coin production comparable to [[Hoola]].
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+Voice actor: Eric De Val (A Story of Sprinkles & Following The Trail Part 2)
+
+==Breeding==
+Rare Yool like all [[Seasonals]] is only available for breeding during short time periods announced in the game.
+
+There is only one combination in [[Cold Island]]:
+{{BreedingCombo|Thumpies|Congle}}
+
+On [[Seasonal Shanty]], breeding a [[Yool]] with any other Monster can result in a Rare Yool instead of a Common [[Yool]]. However, breeding a Yool with an Aux. Seasonal is preferable, as it has a higher chance of getting another Yool than that of getting an Aux. Seasonal:
+{{BreedingCombo|Yool|Gobbleygourd|Top}}
+{{BreedingCombo/Entry|Yool|Clavavera}}
+{{BreedingCombo/Entry|Yool|Viveine}}
+{{BreedingCombo/Entry|Yool|Jam Boree}}
+{{BreedingCombo/Entry|Yool|Carillong}}
+{{BreedingCombo/Entry|Yool|Whiz-bang}}
+{{BreedingCombo/Entry|Yool|Monculus}}
+{{BreedingCombo/Entry|Yool|Ffidyll}}
+{{BreedingCombo/Entry|Yool|Boo'qwurm}}
+{{BreedingCombo/Entry|Yool|Spurrit|End}}
+Out of these, Yool + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in a Rare Yool. Yool + [[Spurrit]] and Yool + [[Gobbleygourd]] are also good combinations, but they have slightly longer waiting times compared to Yool + Monculus. Once a Rare Yool is obtained, breeding it with a Common Yool can make it easier to breed another Rare Yool.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Likes==
+{{MonsterLikes|Rare Yool|Yool|9||Harpsitree|14||Flappy Flag|9||Tree Forte Tower|17|{{LikesIslands|mystery=true}}}}
+
+''Note: On Cold Island, [[Yool]] is only obtainable for a limited time, and it may not be possible to get Rare Yool to 100% happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rare Yool|Know Me Better|Festival of Yay}}||Purchase the Silver Pack or All Packs<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||December 10th, 2025<br>{{Version|5.2.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|8|10|12|14|16|3,570
+|15|18|22|26|30|5,712
+|22|27|33|38|44|8,568
+|29|36|43|50|58|11,424
+|36|45|54|63|72|14,280
+|43|53|64|75|86|17,136
+|50|62|75|87|100|19,992
+|57|71|85|99|114|22,848
+|64|80|96|112|128|25,704
+|71|88|106|124|142|28,560
+|78|97|117|136|156|31,416
+|85|106|127|148|170|34,272
+|92|115|138|161|184|37,128
+|99|123|148|173|198|39,984
+|105|131|157|183|210|42,840
+|110|137|165|192|220|44,982
+|114|142|171|199|228|46,781
+|118|147|177|206|236|48,184
+|120|150|180|210|240|49,148
+|121|151|181|211|242|49,639
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+<gallery>
+RareYoolIdle.gif|[[Idle Animations|Idle Animation]]
+MutedRareYool.gif|[[Mute]]d Rare Yool
+Rare Yool Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Yool Release Promo.png|Release Promo
+Rare Yool memory.png|Rare Yool in the [[Book of Monsters]] three days prior to its release
+Sticker 8 (Winter Stickerland).png|Sticker 8 (Winter Stickerland)
+</gallery>
+
+==Notes==
+*A teaser of the Rare Yool could be seen at the bottom of the 2016 Festival of Yay [[Login Screen]].
+*There was a glitch that caused the Rare Yool to not appear in the Mirror Cold Island Market. This was fixed a few hours after it became available in the Cold Island Market.
+*The Rare Yool's red nose is similar to that of [[wikipedia:Rudolph the Red-Nosed Reindeer|Rudolph the Red-Nosed Reindeer]].
+*Rare Yool's jingle bells can be seen under the Castle's platform on [[Seasonal Shanty]].
+*Rare Yool's personality and The Story Of Sprinkes is a possible reference to The Grinch.
+*On October 4, 2023, Rare Yool's breeding and incubation time (along with [[Rare Schmoochle]] and [[Rare Blabbit]]) was shortened from 1 day, 21 hours, and 30 minutes to 1 day, 7 hours, and 45 minutes. This makes the [[Yool]] line the first monster line to have a constantly decreasing breeding/incubation time.
+
+{{Navbox Monsters|Seasonal|Core|Rare}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Cold Island]]
+[[Category:Gold Island]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Йоле#Редкий]]
+[[Category:Monsters with Costumes]]

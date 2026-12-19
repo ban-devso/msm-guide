@@ -1,0 +1,288 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Hoola
+|image               = Hoola.png
+|element1            = SummerSong
+|class               = Core Seasonal
+|subclass            = SummerSong
+|egg                 = {{Egg|Hoola}}
+|msm portrait        = Hoola
+|clubbox portrait    = Hoola
+|release date        = 2013-07-16
+|release version     = 1.1.7
+|island(s)           = {{IslandsList|Air Island|Earth Island|The Colossingum|Gold Island|Seasonal Shanty|Mirror Air Island|Mirror Earth Island}}
+|act(s)              = *[[Pomily Family Band]]
+|available           = Level 9
+|beds required       = 1
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Tweedle|Punkleton|Tree Hut|Tree Forte Tower|Castanevine}}
+|liked by            = {{LikesList|Punkleton|Rare Hoola}}
+|buying price gem    = '''Air/Earth:'''<br>225
+|buying price gem 2  = '''Colossingum:'''<br>250
+|buying price gem 3  = '''Seasonal:'''<br>500
+|discount price gem  = '''50% Off<br>(Seasonal):'''<br>250
+|selling price coin  = 168,750
+|costumes            = {{CostumesList|DJ Epic Drip|Golf Pro|M-Pop Vocalist|Flower Earth Child|Bubblegum Citrus|Drift Powerslide|Metro Moderne}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Ashrita|Benifer|Dizzie|Floww|Hibbs|Knerrla|Loola|Loopy|Lou Lou|Marlecks|Melina|Rachael|Rattan|Roxann|Whammo}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Hoola}}
+|epic version        = {{Imagelink|Epic Hoola}}
+|dawn of fire version= {{Imagelink/DoF|Hoola|Young}}
+|composer version    = {{Imagelink|Hoola|Composer}}
+}}
+{{Quote|Often mistaken for a [[PomPom]] that has expanded its traditional diet of exclusively red foods, the Hoola is actually a distinct creature. This doesn't stop them from getting along famously, and they share something of a [[The Pomily|sisterly bond]]. The Hoola is a born troublemaker, pulling pranks on other Monsters and using its special hoop to get up to all kinds of mischief. Luckily, a [[PomPom]] is usually nearby to help set things right.|Monster Bio}}
+
+==Description==
+'''Hoola''' is a [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[SummerSong]] season and is found on [[Air Island]], [[Earth Island]], [[Seasonal Shanty]], [[The Colossingum]], and [[Gold Island]]. It was added on July 16th, 2013, during [[version 1.1.7]]. As a Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[PomPom]] and [[Pango]] on both islands. By default, its breeding time is 1 day and 1 hour long. Although Hoola does not have good Coin production when collecting once per day, when collecting multiple times it can rival other monsters on [[Air Island#Strategy|Air]] and [[Earth Island#Strategy|Earth Islands]], such as [[Ethereal Monsters|Ethereals]] or Quad-Element Monsters.
+
+Hoola can be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15. It has the best Coin production out of all of the common Monsters, and is only exceeded by [[Epic Yool]]. The [[Goals|Goal]] for placing a Hoola on Seasonal Shanty rewards the player with 3 {{Diamonds}}.
+
+Hoola can also be found in the [[Clubbox]], being one of the performers of the [[Pomily Family Band]] Act. It is the second performer unlocked, obtained after completing the Hype bar on Level 1.
+
+==Song==
+Memory sample: [[File:Hoola Memory Sample.mp3]]
+
+Pomily Family Band Sample (M-Pop): [[File:Hoola Pomily Family Band Sample (M-Pop Vocalist).mp3]]
+
+Pomily Family Band Sample (Flower): [[File:Hoola Pomily Family Band Sample (Flower Earth Child).mp3]]
+
+Pomily Family Band Sample (Bubblegum): [[File:Hoola Pomily Family Band Sample (Bubblegum Citrus).mp3]]
+
+Voice actress: [[Maggie Park]] (Natural Islands, Gold Island), Amelia Fraser (Seasonal Shanty, Pomily Family Band)
+
+Hoola sings along with [[PomPom]] to create a pleasant harmony. Hoola has a higher-pitched voice than PomPom. Its chant is a variation of PomPom's:
+
+*[[Air Island]] - Hey Nana Hey Nana Hey Nana Hey Low; Hey Nana, Hey Nana, Hey Nana Uh-Oh.
+*[[Earth Island]] - Yippitie Yay, Yippitie Yo, Yippite Yay Yippitie Yo Do.
+*[[Seasonal Shanty]] (Track 1) - Yippitie Yay; Yippitie Yo-o; Yippitie Yay, Yippitie Yo; Hoolala!
+*[[Seasonal Shanty]] (Track 2) - Yo Yo Yo! Yo Yo Yo! Hoolala! Oola-Hoolala!
+*[[Gold Island]] - Yippitie Yay, Yippitie Yay, Yippitie Yo-o; Yippitie Yay, Yippitie Yay, Yippitie, Oh.
+*[[The Colossingum|Colossingum]] - Yippie/Yay (in varying pitch)
+*[[Pomily Family Band]] - Hoola-la, Hoola la! Yodo. / Hoola-la, Hoola-la! Yodo. / Yo Yo Yo! Yo Yo Yo! / Yo Yo Yo! Yay! Let's go!
+*[[Memory Game]] - Yippitie Yay (Earth snippet)
+
+On [[Air Island]], Hoola plays in the first, second, and fourth [[PomPom]] verses.
+
+On [[Earth Island]], Hoola plays in the [[Tweedle]] verse and duets with PomPom again.
+
+On [[Seasonal Shanty]], Hoola and [[Schmoochle]] play together. Hoola plays from the beginning until [[Punkleton|Punkleton's]] first verse, then in between Punkleton and [[Spurrit|Spurrit's]] verses. Then, it plays its second track with Punkleton at the end.
+
+[[Mirror Air Island]] is the only Island where Hoola and PomPom have separate parts. Hoola plays with [[Wubbox]], [[Reebro]], [[Epic Wubbox]], and Tweedle when all of the other Monsters drop out.
+
+On [[Mirror Earth Island]], Hoola duets with PomPom's first track.
+
+==Breeding==
+On [[Air Island]] and [[Earth Island]], Hoola can only be bred for a limited time during the [[SummerSong]] season or an Out of Season Promotion. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|PomPom|Pango}}
+
+On [[Seasonal Shanty]], the only way to get a Hoola without already having another Hoola on the island is through [[Teleporting|teleporting]] one at level 15 or buying it from the store.
+
+Any breeding combinations containing a Hoola may fail, and give one of the parents as a result. However, breeding a Hoola with an Aux. Seasonal is preferable, as it has a higher chance of getting another Hoola than that of getting an Aux.:
+{{BreedingCombo|Hoola|Gobbleygourd|Top}}
+{{BreedingCombo/Entry|Hoola|Clavavera}}
+{{BreedingCombo/Entry|Hoola|Viveine}}
+{{BreedingCombo/Entry|Hoola|Jam Boree}}
+{{BreedingCombo/Entry|Hoola|Carillong}}
+{{BreedingCombo/Entry|Hoola|Whiz-bang}}
+{{BreedingCombo/Entry|Hoola|Monculus}}
+{{BreedingCombo/Entry|Hoola|Ffidyll}}
+{{BreedingCombo/Entry|Hoola|Boo'qwurm}}
+{{BreedingCombo/Entry|Hoola|Spurrit|End}}
+
+Out of these, Hoola + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in another Hoola. Hoola + [[Spurrit]] and Hoola + [[Gobbleygourd]] are also good choices.
+
+The Rare variant of any breeding Monster can be used instead of the Common variant. 
+
+However, on Seasonal Shanty, the best way of getting a duplicate Hoola is by breeding a Common Hoola with its [[Rare Hoola|Rare variant]], with 100% chance of getting it if the Rare variant is not available:
+{{BreedingCombo|Hoola|Rare Hoola}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Punkleton|Jam Boree}}
+{{UsedInBreeding/Entry|Punkleton|Rare Jam Boree}}
+{{UsedInBreeding/Entry|Punkleton|Epic Schmoochle}}
+{{UsedInBreeding/Entry|Yool|Monculus}}
+{{UsedInBreeding/Entry|Yool|Rare Monculus}}
+{{UsedInBreeding/Entry|Schmoochle|Boo'qwurm}}
+{{UsedInBreeding/Entry|Schmoochle|Rare Boo'qwurm}}
+{{UsedInBreeding/Entry|Blabbit|Spurrit}}
+{{UsedInBreeding/Entry|Blabbit|Rare Spurrit}}
+{{UsedInBreeding/Entry|Blabbit|Epic Yool}}
+{{UsedInBreeding/End}}
+
+===Availability===
+{{Availability|Seasonal}}
+
+'''NOTE''': ''Hoola can only be bred or purchased during the available dates. Any Hoolas on Air Island, Earth Island, or [[The Colossingum]] that are obtained during that time will stay unless they are sold. However, as stated before, Hoola can be bought or bred on Seasonal Shanty at any time, though it is discounted when it is available on other islands. Hoola is also obtainable via weekly [[Scratch Ticket|Scratch Tickets]] on Air Island, Earth Island, or their Mirror Islands. Additionally, Hoola can be placed on Gold Island at any time once it is level 15 on Air Island, Earth Island, or their Mirror Islands.''
+
+==Likes==
+{{MonsterLikes|Hoola|Tweedle|4|{{LikesIslands|Air Island}}{{LikesIslands|Earth Island}}|Punkleton|9|{{LikesIslands|Seasonal Shanty}}|Tree Hut|17||Tree Forte Tower|17||Castanevine|18|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Hoola|Punkleton|{{LikesIslands|Seasonal Shanty}}|Rare Hoola|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Hoola|DJ Epic Drip}}||'''Full'''<br>75 {{Diamonds}}<br>'''Discounted'''<br>50 {{Diamonds}}<hr>Reach Hype level 24 in [[LVX LVMENZ]]||93,750 {{Coins}}||July 21st, 2021<br>{{Version|3.2.2}}
+|-
+|{{Imagelink|Hoola|Golf Pro|SummerSong}}||Purchase the Bronze Pack or All Packs<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||July 15th, 2026<br>{{Version|5.5.0}}
+|-
+|{{Imagelink|Hoola|M-Pop Vocalist}}||Reach Hype level 1 in [[Pomily Family Band]]||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Hoola|Flower Earth Child}}||Reach Hype level 12 in [[Pomily Family Band]]||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Hoola|Bubblegum Citrus}}||Reach Hype level 22 in [[Pomily Family Band]]||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Hoola|Drift Powerslide}}||Reach Hype level 3 in [[LVX LVMENZ]]||183,500 {{Coins}}||July 15th, 2026<br>{{Version|5.5.0}}
+|-
+|{{Imagelink|Hoola|Metro Moderne}}||Reach Hype level 14 in [[LVX LVMENZ]]||183,500 {{Coins}}||July 15th, 2026<br>{{Version|5.5.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|6|7|9|10|12|3,600
+|10|12|15|17|20|5,760
+|14|17|21|24|28|8,640
+|19|23|28|33|38|11,520
+|24|30|36|42|48|14,400
+|29|36|43|50|58|17,280
+|34|42|51|59|68|20,160
+|38|47|57|66|76|23,040
+|43|53|64|75|86|25,920
+|48|60|72|84|96|28,800
+|53|66|79|92|106|31,680
+|58|72|87|101|116|34,560
+|62|77|93|108|124|37,440
+|67|83|100|117|134|40,320
+|72|90|108|126|144|43,200
+|75|93|112|131|150|45,360
+|78|97|117|136|156|47,174
+|80|100|120|140|160|48,589
+|82|102|123|143|164|49,561
+|83|103|124|145|166|50,057
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Galvana|1}}
+Also note that [[Seasonal Monsters]], like Hoola, cannot be zapped from [[Seasonal Shanty]].
+
+==Gallery==
+===In-Game===
+<gallery>
+HoolaIdle.gif|[[Idle Animations|Idle animation]]
+MutedHoola.gif|[[Mute]]d Hoola
+Hoola Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Hoola Discovery Screen (Clubbox).png|Discovery Screen ([[Clubbox]])
+Meet the Monsters Hoola.jpg|[[Meet the Monsters]]
+Hoola Release Promo.png|Release Promo
+Hoola Teaser.png|Teaser
+SummerSong 2014 Teaser.png|Teaser SummerSong 2014
+Hoola Social Media Promo 2014.png|Hoola SummerSong 2014
+Farewell Hoola Promo (July 2015).png|Promotional image from 2015, showing how Hoola left Earth Island in a ship
+Hoola Return 2016.png|Hoola SummerSong 2016 Promo
+Summer 2016 Last Chance Sale Promo.png|Summer 2016 Last Chance Promo
+Hoola + Rare Hoola Return 2017.png|2017 Promo
+Hoola + Rare Hoola Sale Promo (July 2017).png|2017 Promo
+SummerSong Out of Season 2023 Offer Wall Promo.jpg|Hoola in an [[Reward Offer Wall|Offer Wall]] promo
+System Message Colossingum Hiatus (August 2022).png|Hoola in Colossingum hiatus notice
+PoseHoola.png|A Pose Hoola hits on the [[Clubbox|Clubbox]]
+</gallery>
+
+===Stickers===
+<gallery>
+Sticker 3 (Sticker Symphony).png|Sticker 3 (Sticker Symphony)
+Sticker 7 (Sticker Symphony).png|Sticker 7 (Sticker Symphony)
+Sticker 131 (Summery Stickers).png|Sticker 131 (Summery Stickers)
+Sticker 134 (Summery Stickers).png|Sticker 134 (Summery Stickers)
+Sticker 9 (Stick(l)er for Detail).png|Sticker 9 (Stick(l)er for Detail)
+Sticker 20 (Stick(l)er for Detail).png|Sticker 20 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Hoola Concept Art 2.jpg|Concept Art
+Hoola Concept Art.jpg|More Concept Art
+</gallery>
+===Parodies===
+<gallery>
+Dunkaroos Food Parody.jpg|A ''[[wikipedia:Dunkaroos|Dunkaroos]]'' parody: Hoolaroos
+The Invisible Man 2020 Film Parody.jpg|A ''[[wikipedia:The Invisible Man (2020 film)|The Invisible Man]]'' parody: The Invisible Mammott
+Alice in Wonderland Film Parody (May 2018).jpg|A ''[[wikipedia:Alice in Wonderland (1951 film)|Alice in Wonderland]]'' parody: Hoola in Wonderland
+Beauty and the Beast Film Parody.jpg|A ''[[wikipedia:Beauty and the Beast (1991 film)|Beauty and the Beast]]'' parody.
+The Princess and the Frog Film Parody (July 2019).jpg|A ''[[wikipedia:The Princess and the Frog|The Princess and the Frog]]'' parody: The Princess and the Fwog.
+</gallery>
+===Other===
+<gallery>
+SummerSong 2019 - DJ Epic.png|DJ Epic in the SummerSong 2019 [[Trailers|trailer]].
+SummerSong 2019 - DJ Epic Reveal.png|thumb|DJ Epic revealing its identity in the SummerSong 2019 trailer.
+SummerSong 2020 - Hoolas in Pools.png|Hoolas dancing in pools in the SummerSong 2020 trailer.
+SqueezedBlabbit.png|Blabbit being squeezed by Hoola
+Pop Quiz - Hoola (7.15.23).jpg|Hoola presenting the Monsterple Choice pop quiz
+Pop Quiz - Hoola (7.23.22).jpg|Hoola presenting another Monsterple Choice pop quiz
+Monster Mythos S1E3 - DJ Epic on Seasonal Shanty.jpg|Hoola/DJ Epic relaxing in [[Monster Mythos]]
+Opposite Day.png|Opposite Day
+Sisters Day.png|Sisters Day
+Hoola & donuts.png|Hoola indulging in donuts
+Ring-Jumping Reedling.jpg|Ring-Jumping Reedling
+Twitter Wallpaper 3.jpg|[[Seasonal Shanty]] wallpaper
+Sillyhoola.png|The :sillyhoola: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Hoola's name is derived from the [[wikipedia:Hula hoop|Hula-hoop]].
+*Hoola is the only Monster:
+**in the [[The Pomily|Pomily]] (along with its [[Rare Hoola|Rare]] and [[Epic Hoola|Epic]] variants) to not be a Triple-Element Monster.
+**as a Seasonal alongside [[Yool]] who still cost 150{{Diamonds}} during the regular availability times.
+**alongside [[Rare Wubbox]], [[Whajje]], and (possibly) [[Hyehehe]] to say their species' name.
+*Hoola's breeding combination for [[Air Island|Air]] and [[Earth Island]]s are the same.
+*Hoola is the only [[Seasonal Monsters#Core Seasonals|Core Seasonal]] that isn't voiced by [[Dave Kerr]]. 
+*During the week of July 22nd to July 26th, 2013, a Facebook contest was held, which awarded random users a free Hoola.
+*Hoola's earning rate and max income numbers are the same as the ones for [[Congle]].
+*Hoola was the first Seasonal Monster, and the only Core Seasonal, that could be obtained on two islands, excluding [[Seasonal Shanty]].
+**[[Gobbleygourd]], [[Viveine]], and [[Monculus]], which are Aux. Seasonals, also hold this title. 
+*Inhabiting Air Island, Earth Island, Seasonal Shanty, [[The Colossingum]], [[Gold Island]], [[Mirror Air Island]], and [[Mirror Earth Island]], Hoola is currently available on the most amount of islands out of all the Seasonals, that being 7 (5 if one doesn't count the Mirror Islands). 
+**This count goes up to 9 (7 if one, again, doesn't count the [[Mirror Islands]]) when considering [[Hoola/DoF|Hoola's appearance]] in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]]. 
+**The other Core Seasonals all inhabit 4 (5 with the Mirror Islands) while every other Seasonal is only found on 3 or 2.
+*When Hoolas [[Mute|sleep (i.e., are muted, K.O.'d, etc.)]], they hula-hoop in their sleep, albeit at half-speed. This only happens in the [[My Singing Monsters (game)|original game]].
+*The reason Hoola is also found on Air Island in addition to Earth Island is because PomPom is like a "sisterly" figure for Hoola. This was confirmed on a [[My Singing Monsters Live]] episode.
+**Reflecting this, PomPom and [[Pango]] are used to breed Hoola, and the two monsters are on both Air and Earth Island.
+***It is also worth noting that PomPom will almost always be on an island with Pango, with the lone exception being [[Shugabush Island]], because PomPom contains Pango's elements-[[Cold Element|Cold]] and [[Air Element|Air]].
+*In the [[Recording Studio]], if one listens closely to Hoola's Air Island track, PomPom can be heard very faintly. This is probably a singing cue for the voice actress.
+*Leading up to [[SummerSong]] 2019, leaflets and decals to the mysterious '''DJ Epic''' was hidden in multiple posts. Rather than being Epic Hoola, it was [https://www.facebook.com/MySingingMonsters/videos/838081299895477/ revealed] that DJ Epic was actually ''Common'' Hoola all along. In MSM Live #37, it was further explained that the trio of Common, Rare, and Epic Hoola together made up the artist DJ Epic.
+*One of Hoola's concept arts features PomPom with a hula-hoop. This can be seen [[:File:Seasonal Monsters Concept Art.png|here]].
+*Hoola and [[Schmoochle]] are the first Seasonals to share an Island other than Seasonal Shanty, The Colossingum, or Gold Island with another Seasonal, that being Air Island with each other.  
+**As of May 17th, 2023, Gobbleygourd and [[Spurrit]] also have this attribute on [[Fire Oasis]].
+*On the SummerSong 2022 loading screen, once the game data loaded up to 100%, Hoola winked with its right eye.
+**Also, on SummerSong 2024 loading screen, once the game data loaded up to 100%, Hoola would look at [[Oogiddy]]'s silhouette between its Rare and Epic counterparts.
+*Before November 9th, 2022, it was possible to breed Hoola on Seasonal Shanty using any combination of 2 Aux. Seasonals.
+*In Hyehehe's bio, it is said that Hoola's skill for pranks is an effect of learning from Hyehehe, as they are both on Earth Island.
+
+{{Navbox Monsters|Seasonal|Core}}
+[[Category:Seasonal Monsters]]
+[[Category:Earth Island]]
+[[Category:Air Island]]
+[[Category:Gold Island]]
+[[Category:Monsters with Families]]
+[[Category:Common Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:1 Bed]]
+[[ru:Хула]]
+[[Category:Clubbox]]

@@ -1,0 +1,148 @@
+{{Infobox Monster
+|title                 = Oogiddy
+|image                 = Oogiddy.png
+|element1              = Shadow
+|element2              = Mech
+|element3              = Crystal
+|element4              = Poison
+|class                 = Ethereal
+|egg                   = {{Egg|Oogiddy}}
+|msm portrait          = Oogiddy
+|release date          = 2024-07-17
+|release version       = 4.3.3
+|island(s)             = {{IslandsList|Ethereal Workshop}}{{IslandsList|upcoming=true|Poison Islet}}
+|available             = Level 19
+|beds required         = 20
+|size                  = 3 x 3
+|synthesis             = {{SimpleSynthesisCombo|Shadow|Mech|Crystal|Poison}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|Whaill|Kab's Wax|Zuffle Tree|Bass String Bridge}}
+|liked by              = {{LikesList|Whaill}}
+|buying price gem      = 3,400
+|selling price shard   = 850
+|synthesis price shard = 5,000
+|placement xp          = 850,000
+|monster names         = {{List|infobox=True|Ahpy'eet|Guuhnge|Haisplat|Haneuvor|Madronokz|Murkas|Muurmble|Pherlaeyn|Sh'plesh|Splaawz}}
+|first discovered      = Hobocat
+}}
+{{Quote|Look, we get it - Oogiddy doesn't exactly give everyone the warm fuzzies. But what if we told you that in the midst of its nauseating display, it is actually performing a crucial function to preserve the ecosystem of the [[Ethereal Workshop|Workshop]]? Oogiddy traps [[Poison Element|Poisonous]] gasses within its bulbous body, mixing them with its own uniquely fragrant blend of acidic juices to neutralize all toxicity. The goopy byproduct created through this process ain't pretty, but it acts as a highly effective fertilizer (or hair gel!). Oogiddy even bids its fellow Monsters to steer clear of noxious substances by aggressively pulsating its chromatophores in warning.|Monster Bio}}
+
+==Description==
+Oogiddy is a Quad-Element Ethereal Monster that is found on [[Ethereal Workshop]]. It was added alongside [[Epic Kazilleon]] on July 17th, 2024 during [[version 4.3.3]]. As a Quad-Element Ethereal on Ethereal Workshop, it is obtained by successfully extracting the energies of a [[Shadow Element|Shadow]] [[Meebs|Meeb]], a [[Mech Element|Mech]] Meeb, a [[Crystal Element|Crystal]] Meeb, and a [[Poison Element|Poison]] Meeb, using the Ultra-Mega-Super-Hyper-Refined [[Synthesizer]] by spending 5,000 {{Shards}}. Its successful Synthesis time is 1 day and 18 hours long. As a Quad-Element Ethereal, Oogiddy has a decent Shard production. The [[Goals|Goal]] for placing your first Oogiddy rewards the player with 200 {{Shards}}.
+
+==Song==
+Audio: [[File:Oogiddy Memory Sample.mp3]]
+
+Instruments: Cymbals, tambourine, clapping, various SFX (gas station service bell, splashing, etc.)
+
+Oogiddy's contribution to the song is making various cymbal sounds and splashy percussion sounds, as well as a tambourine sound in its fourth track.
+
+{{VSTHeader}}
+
+;Claps (Track 4)
+Sound library: General Series 6000<br>
+Sound effect used: 89 - footsteps. mud male - walk
+
+The rest of the samples used for Oogiddy have not yet been found.
+
+==Synthesizing==
+Oogiddy is only available for purchase or synthesizing on [[Ethereal Workshop]]. As a Quad-Element Ethereal, it requires a pre-existing Triple-Element Ethereal "to build upon", two [[Meebs]] attuned to each of the Triple-Element Ethereal's Elements, and three Meebs attuned to the fourth element in the Ultra-Mega-Super-Hyper-Refined [[Synthesizer]]. The following Triple Elementals can be used to synthesize Oogiddy:
+{{SynthesisCombo|Monster=Nitebear|Poison|Top}}
+{{SynthesisCombo|Monster=Piplash|Crystal|Entry}}
+{{SynthesisCombo|Monster=X'rt|Mech|Entry}}
+{{SynthesisCombo|Monster=Teeter-Tauter|Shadow|End}}
+:''There is no indication that Synthesis chances are affected by what combination is used. Of the four Triple-Element Monsters you can use, [[Nitebear]] is the easiest to obtain, as it is the most stable out of the four combinations.''
+Note that the successful synthesis of Oogiddy will result in the Triple-Element Ethereal Monster being lost in the process.
+
+===Used in Synthesis===
+{{UsedInSynthesis}}
+{{UsedInSynthesis/Entry|Plasma|BeMeebEth|End}}
+
+==Likes==
+{{MonsterLikes|Oogiddy|Whaill|19||Kab's Wax|16||Zuffle Tree|20||Bass String Bridge|19|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Oogiddy|Whaill}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|7|8|10|12|14|150
+|11|13|16|19|22|180
+|15|18|22|26|30|210
+|19|23|28|33|38|240
+|23|28|34|40|46|270
+|27|33|40|47|54|300
+|31|38|46|54|62|330
+|35|43|52|61|70|360
+|39|48|58|68|78|390
+|43|53|64|75|86|420
+|47|58|70|82|94|450
+|51|63|76|89|102|480
+|55|68|82|96|110|510
+|59|73|88|103|118|540
+|63|78|94|110|126|570
+|67|83|100|117|134|600
+|71|88|106|124|142|630
+|75|93|112|131|150|660
+|79|98|118|138|158|690
+|83|103|124|145|166|720
+}}
+
+===Feeding Monsters===
+{{Feeding|80|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+OogiddyIdle.gif|[[Idle Animations|Idle animation]]
+MutedOogiddy.gif|[[Mute]]d Oogiddy
+Oogiddy Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Ethereal Workshop Final Wave Release Promo.png|Release Promo
+SummerSong 2024 Currency Sale Promo.jpg|Currency promotion, featuring Oogiddy
+Humbug Sale Promo (July 2024).png|The 50% Off Humbug promotion, teasing Oogiddy
+</gallery>
+
+===Other===
+<gallery>
+Oogiddy silhouette.png|Oogiddy's silhouette, as seen on BBB's website
+Oogiddy (No Puddle).png|Oogiddy without its goo puddle seen in the Book of Monsters
+Oogiddysplash.png|The :oogiddysplash: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Oogiddy's name comes from the words '''Oo'''ze, '''Giddy''', '''Oddity''', D'''itty''', and g'''oo''' (or to a lesser extent, the backwards of goo, '''Oog'''). It may also be derived from phrases like "'''Oogity''' Boogity", or "B'''oogidy''' b'''oogidy''' b'''oogidy'''".
+*Oogiddy was the last Quad-Element Ethereal Monster to be added to the game.
+*Oogiddy is based on a [[wikipedia:Cuttlefish|cuttlefish]] which has the same [[wikipedia:Chromatophore|chromatophores]] as mentioned in its bio, or a [[wikipedia:Blue-ringed_octopus|Blue-ringed octopus]] due to its rings, yellow coloration, and heavy affiliation with poison.
+*With an instability score of 120, Oogiddy is the most unstable Quad-Element Ethereal Monster, and one of the two most unstable Ethereal Monsters overall, tied with [[BeMeebEth]].
+*Oogiddy and [[BeMeebEth]] are the only Ethereal Workshop Monsters to be not be added alongside other Monsters.
+*Oogiddy, [[Edamimi]] and [[Boodoo]] are the only 3 monsters that play the [[wikipedia:Tambourine|tambourine]], except Oogiddy plays other sounds.
+*Oogiddy was teased in a promotion on July 11th, 2024 where [[Humbug]] was 50% off, showing a puddle of its goo on the bottom right corner.
+*Oogiddy is the only Monster: 
+**who does not feature its Memory Game sample in all its tracks upon release. As of August 2026, it still does not feature it in its tracks.
+**alongside [[Whaill]] as Quad-Element Ethereals to like other Quad-Element Monsters in general. They mutually have each other in their likes.
+***Coincidentally, Whaill is the first and most stable Quad-Element Ethereal, while Oogiddy was the last and most unstable.
+**alongside [[BeMeebEth]] to be not be added alongside other Monsters, and share an instability score of 120.
+***This makes Oogiddy the most unstable Quad-Element Ethereal Monster and one of the two most unstable Ethereal Monsters overall, tied with [[BeMeebEth]].
+*Prior to BeMeebEth's release, Oogiddy played its first track repeatedly at the start of the final verse. However, it now plays its third track throughout the verse, as its old part was moved to BeMeebEth's first verse.
+*Oogiddy's [[Book of Monsters]] image is missing its puddle of goo, prior to BeMeebEth's release.
+
+{{Navbox Monsters|Ethereal|Quad}}
+
+[[Category:3x3 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Crystal Element]]
+[[Category:Endemic Monsters]]
+[[Category:Common Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Element]]
+[[Category:Poison Element]]
+[[Category:Shadow Element]]
+[[Category:Quad Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Оомерзение]]

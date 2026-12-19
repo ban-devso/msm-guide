@@ -1,0 +1,509 @@
+{{LinkToCategory}}
+{{Infobox
+|title= Epic Monsters
+|image= Epic Monsters Icon.png
+}}
+{{Quote|Epics are the ultimate forms of your favorite Monsters. Rarer than Rares, they have unique Breeding Combinations per Island, generate even more Currency, and cannot breed. All of these traits come together to create the most impressive and coveted creatures in the Monster World.|In-game description of Epics}}
+:''For a list of all currently available Epics, see: [[Availability#Current Sales]]''
+
+'''Epic Monsters''' are a variant [[Classes|Class]] of [[Monsters]] that are rarer than [[Rare Monsters]] are also only available during limited-time promotions. They are much harder to obtain, produce more [[Currency]], and have entirely unique [[Epic Breeding Combinations|breeding combinations]]. Most Epic Monsters have the same sounds and animations as their Common and Rare variants with some exceptions. Epic Seasonals, Mythicals, and Wublins have distinct animations and [[Epic Wubbox]] has entirely unique sounds and animations due to its difficulty to obtain.
+
+Epic Monsters were first introduced on September 5th, 2018. Unlike Rares, Epics are incapable of breeding and will not show up in the [[Breeding Structure]] menu. They are also not available to purchase in the [[StarShop]].
+
+==Obtaining==
+:''For the availability history of Epics, see: [[Availability/Epic]]''
+===Breeding===
+{{Main|Epic Breeding Combinations}}
+Epic Monsters are typically obtained through breeding. They are much harder to breed than [[Rare Monsters]] are and have entirely unique [[Epic Breeding Combinations|breeding combinations]]. They are typically available for around a week upon release and become available again in promotions. These promotions are most commonly seen during [[Seasonal Events]] or for the release of Monsters that require other Epic Monsters to unlock, such as Epic Wublins.
+
+It should also be noted that Epic Monsters cannot be used to breed other Monsters and won't appear in the [[Breeding]] menu.
+
+===Other===
+There are also other ways aside from breeding to get Epic Monsters, with some Islands having different mechanics entirely. These are listed below.
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Island
+!style="text-align:center; width:500px"|Requirement
+|-
+|{{Shugabush Island}}[[Shugabush Island]]<br>{{Ethereal Island}}[[Ethereal Island]]<br>{{Mythical Island}}[[Mythical Island]]<br>{{Magical Sanctum}}[[Magical Sanctum]]<br>{{Seasonal Shanty}}[[Seasonal Shanty]]
+|[[Teleporting|Teleport]] at level 15.
+|-
+|{{Gold Island}}[[Gold Island]]
+|Place at level 15.
+|-
+|{{Magical Nexus}}[[Magical Nexus]]
+|Transpose at level 18 for a [[Diamonds|Diamond]] ({{Diamonds}}) price.
+|-
+|{{Amber Island}}[[Amber Island]]
+|Evolve a Common or Rare Monster in the [[Crucible]].
+|-
+|{{Wublin Island}}[[Wublin Island]]
+|Unlock a Rare Monster's evolutionary potential with [[Keys]] ({{Keys}}) and then fill its required inventory.
+|}
+
+==Monsters==
+===Natural Monsters===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+!colspan="5"|Single Element
+|-
+|width="20%"|{{Imagelink|Epic Tweedle}}
+|width="20%"|{{Imagelink|Epic Potbelly}}
+|width="20%"|{{Imagelink|Epic Noggin}}
+|width="20%"|{{Imagelink|Epic Toe Jammer}}
+|width="20%"|{{Imagelink|Epic Mammott}}
+|-
+!colspan="5"|Double Element
+|-
+|{{Imagelink|Epic Dandidoo}}
+|{{Imagelink|Epic Cybop}}
+|{{Imagelink|Epic Quibble}}
+|{{Imagelink|Epic Pango}}
+|{{Imagelink|Epic Shrubb}}
+|-
+|{{Imagelink|Epic Oaktopus}}
+|{{Imagelink|Epic Furcorn}}
+|{{Imagelink|Epic Fwog}}
+|{{Imagelink|Epic Drumpler}}
+|{{Imagelink|Epic Maw}}
+|-
+!colspan="5"|Triple Element
+|-
+|{{Imagelink|Epic Reedling}}
+|{{Imagelink|Epic Spunge}}
+|{{Imagelink|Epic Thumpies}}
+|{{Imagelink|Epic Scups}} 
+|{{Imagelink|Epic PomPom}} 
+|-
+|{{Imagelink|Epic Congle}}
+|{{Imagelink|Epic Pummel}}
+|{{Imagelink|Epic Clamble}}
+|{{Imagelink|Epic Bowgart}}
+|{{Imagelink|Epic T-Rox}}
+|-
+!colspan="5"|Quad Element
+|-
+|{{Imagelink|Epic Shellbeat}}
+|{{Imagelink|Epic Quarrister}}
+|{{Imagelink|Epic Deedge}}
+|{{Imagelink|Epic Riff}}
+|{{Imagelink|Epic Entbrat}}
+|-
+!colspan="5"|Quint Element
+|-
+|
+|
+|{{Imagelink|Epic Mimic}}
+|
+|
+|}
+
+===Fire Monsters===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+!colspan="5"|Single Element
+|-
+|width="20%"|
+|width="20%"|
+|width="20%"|{{Imagelink|Epic Kayna}}
+|width="20%"|
+|width="20%"|
+|-
+!colspan="5"|Double Element
+|-
+|{{Imagelink|Epic Glowl}}
+|{{Imagelink|Epic Flowah}}
+|{{Imagelink|Epic Stogg}}
+|{{Imagelink|Epic Phangler}}
+|{{Imagelink|Epic Boskus}}
+|-
+!colspan="5"|Triple Element
+|-
+|{{Imagelink|Epic Barrb}} 
+|{{Imagelink|Epic Floogull}} 
+|{{Imagelink|Epic Whaddle}}
+|{{Imagelink|Epic Woolabee}}
+|{{Imagelink|Epic Repatillo}}
+|-
+|{{Imagelink|Epic Rootitoot}}
+|{{Imagelink|Epic Sooza}}
+|{{Imagelink|Epic Thrumble}}
+|{{Imagelink|Epic Ziggurab}}
+|{{Imagelink|Epic Wynq}}
+|-
+!colspan="5"|Quad Element
+|-
+|{{Imagelink|Epic Tring}}
+|{{Imagelink|Epic Bisonorus}}
+|{{Imagelink|Epic Yelmut}}
+|{{Imagelink|Epic Flum Ox}}
+|{{Imagelink|Epic Krillby}}
+|-
+|{{Imagelink|Epic Sneyser}}
+|{{Imagelink|Epic Edamimi}}
+|{{Imagelink|Epic PongPing}}
+|{{Imagelink|Epic Incisaur}}
+|{{Imagelink|Epic Tiawa}}
+|-
+!colspan="5"|Quint Element
+|-
+|{{Imagelink|Epic Candelavra}}
+|{{Imagelink|Epic Drummidary}}
+|{{Imagelink|Epic Bowhead}}
+|{{Imagelink|Epic Tuskski}}
+|{{Imagelink|Epic Gnarl}}
+|}
+
+===Magical Monsters===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!colspan="4"|Single Element
+|-
+|width="25%"|{{Imagelink|Epic Theremind}}
+|width="25%"|{{Imagelink|Epic Clackula}}
+|width="25%"|{{Imagelink|Epic Fluoress}}
+|width="25%"|{{Imagelink|Epic Floot Fly}}
+|-
+!colspan="4"|Double Element
+|-
+|{{Imagelink|Epic Gob}}
+|{{Imagelink|Epic Peckidna}}
+|{{Imagelink|Epic Wimmzies}}
+|{{Imagelink|Epic Knucklehead}}
+|-
+!colspan="4"|Triple Element
+|-
+|{{Imagelink|Epic Rooba}}
+|{{Imagelink|Epic TooToo}}
+|{{Imagelink|Epic Cantorell}}
+|{{Imagelink|Epic Withur}}
+|-
+|colspan="4"|{{Imagelink|Epic Larvaluss}}
+|}
+
+===Ethereal Monsters===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+!colspan="5"|Single Element
+|-
+|width="20%"|{{Imagelink|Epic Ghazt}} 
+|width="20%"|{{Imagelink|Epic Grumpyre}}
+|width="20%"|{{Imagelink|Epic Reebro}}
+|width="20%"|{{Imagelink|Epic Jeeode}}
+|width="20%"|{{Imagelink|Epic Humbug}}
+|-
+!colspan="5"|Double Element
+|-
+|{{Imagelink|Epic Whisp}}
+|{{Imagelink|Epic Nebulob}}
+|{{Imagelink|Epic Sox}}
+|{{Imagelink|Epic Jellbilly}}
+|{{Imagelink|Epic Arackulele}}
+|-
+|{{Imagelink|Epic Boodoo}}
+|{{Imagelink|Epic Kazilleon}}
+|{{Imagelink|Epic Bellowfish}}
+|{{Imagelink|Epic Dragong}}
+|{{Imagelink|Epic Fung Pray}}
+|}
+
+===Supernatural Monsters===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+!colspan="5"|Wubbox
+|-
+|width="20%"|{{Imagelink|Epic Wubbox|Plant Island}}
+|width="20%"|{{Imagelink|Epic Wubbox|Cold Island}}
+|width="20%"|{{Imagelink|Epic Wubbox|Air Island}}
+|width="20%"|{{Imagelink|Epic Wubbox|Water Island}}
+|width="20%"|{{Imagelink|Epic Wubbox|Earth Island}}
+|-
+|{{Imagelink|Epic Wubbox|Gold Island}}
+|{{Imagelink|Epic Wubbox|Ethereal Island}}
+|{{Imagelink|Epic Wubbox|Fire Haven}}
+|{{Imagelink|Epic Wubbox|Fire Oasis}}
+|
+|-
+!colspan="5"|Wublins
+|-
+|{{Imagelink|Epic Brump}}
+|{{Imagelink|Epic Zynth}}
+|{{Imagelink|Epic Poewk}}
+|{{Imagelink|Epic Thwok}}
+|{{Imagelink|Epic Dwumrohl}}
+|-
+|{{Imagelink|Epic Zuuker}}
+|
+|{{Imagelink|Epic Tympa}}
+|{{Imagelink|Epic Dermit}}
+|{{Imagelink|Epic Gheegur}}
+|-
+|
+|
+|{{Imagelink|Epic Blipsqueak}}
+|
+|{{Imagelink|Epic Astropod}}
+|-
+|{{Imagelink|Epic Pixolotl}}
+|{{Imagelink|Epic Bona-Petite}}
+|{{Imagelink|Epic Maulch}}
+|{{Imagelink|Epic Fleechwurm}}
+|
+|}
+
+===Seasonal Monsters===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+!colspan="5"|Core Seasonals
+|-
+|width="20%"|{{Imagelink|Epic Punkleton}}
+|width="20%"|{{Imagelink|Epic Yool}}
+|width="20%"|{{Imagelink|Epic Schmoochle}}
+|width="20%"|{{Imagelink|Epic Blabbit}}
+|width="20%"|{{Imagelink|Epic Hoola}}
+|-
+!colspan="5"|Aux. Seasonals & Jam Boree
+|-
+|{{Imagelink|Epic Gobbleygourd}} 
+|{{Imagelink|Epic Clavavera}} 
+|{{Imagelink|Epic Viveine}}
+|{{Imagelink|Epic Jam Boree}}
+|{{Imagelink|Epic Carillong}}
+|-
+|{{Imagelink|Epic Whiz-bang}}
+|{{Imagelink|Epic Monculus}}
+|{{Imagelink|Epic Ffidyll}} 
+|{{Imagelink|Epic Boo'qwurm}}
+|{{Imagelink|Epic Spurrit}} 
+|}
+
+===Mythical Monsters===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="12"|
+|-
+!colspan="12"|Single Element
+|-
+|colspan="3" width="25%"|{{Imagelink|Epic Cataliszt}}
+|colspan="3" width="25%"|{{Imagelink|Epic G'joob}}
+|colspan="3" width="25%"|{{Imagelink|Epic Strombonin}}
+|colspan="3" width="25%"|{{Imagelink|Epic Yawstrich}}
+|-
+|colspan="3"|{{Imagelink|Epic Anglow}}
+|colspan="3"|{{Imagelink|Epic Hyehehe}}
+|colspan="3"|{{Imagelink|Epic Buzzinga}}
+|colspan="3"|{{Imagelink|Epic Cherubble}}
+|-
+!colspan="12"|Double Element
+|-
+|colspan="3" |{{Imagelink|Epic Bleatnik}}
+|colspan="3" |{{Imagelink|Epic Cranchee}}
+|colspan="3" |{{Imagelink|Epic Sporerow}}
+|colspan="3" |{{Imagelink|Epic Pinghound}}
+|-
+|colspan="4"|{{Imagelink|Epic Wheezel}}
+|colspan="4"|{{Imagelink|Epic Knurv}}
+|colspan="4"|{{Imagelink|Epic shLep}}
+|}
+
+==Upcoming Epics==
+{{Main|Upcoming Features#More Epic Monsters}}
+Of the confirmed Monsters, the following 36 Epic Monsters will be released in the future: 31 Magicals and 5 Supernaturals. It has previously been confirmed that Epic forms will ''not'' be coming for the [[Celestials]], [[Legendary Monsters]], [[Glowbes]], or [[Titansouls]].
+
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="6"|
+|-
+!colspan="6"|Upcoming Epic Magicals
+|-
+|{{PortraitLink|Bonkers|Upcoming|Epic}}
+|{{PortraitLink|Poppette|Upcoming|Epic}}
+|{{PortraitLink|Yuggler|Upcoming|Epic}}
+|{{PortraitLink|Denchuhs|Upcoming|Epic}}
+|{{PortraitLink|Hawlo|Upcoming|Epic}}
+|{{PortraitLink|Bulbo|Upcoming|Epic}}
+|-
+|{{PortraitLink|Pluckbill|Upcoming|Epic}}
+|{{PortraitLink|HippityHop|Upcoming|Epic}}
+|{{PortraitLink|Squot|Upcoming|Epic}}
+|{{PortraitLink|Wimmzies|Upcoming|Epic}}
+|{{PortraitLink|Xyster|Upcoming|Epic}}
+|{{PortraitLink|Cahoot|Upcoming|Epic}}
+|-
+|{{PortraitLink|Déjà-Jin|Upcoming|Epic}}
+|{{PortraitLink|Roarick|Upcoming|Epic}}
+|{{PortraitLink|Osstax|Upcoming|Epic}}
+|{{PortraitLink|Tapricorn|Upcoming|Epic}}
+|{{PortraitLink|Periscorp|Upcoming|Epic}}
+|{{PortraitLink|Uuduk|Upcoming|Epic}}
+|-
+|{{PortraitLink|Banjaw|Upcoming|Epic}}
+|{{PortraitLink|Spytrap|Upcoming|Epic}}
+|{{PortraitLink|Fiddlement|Upcoming|Epic}}
+|{{PortraitLink|Bridg-it|Upcoming|Epic}}
+|{{PortraitLink|Clavi Gnat|Upcoming|Epic}}
+|{{PortraitLink|G'day|Upcoming|Epic}}
+|-
+|{{PortraitLink|Frondley|Upcoming|Epic}}
+|{{PortraitLink|Mushaboom|Upcoming|Epic}}
+|{{PortraitLink|Gloptic|Upcoming|Epic}}
+|{{PortraitLink|Plinkajou|Upcoming|Epic}}
+|{{PortraitLink|Blow't|Upcoming|Epic}}
+|{{PortraitLink|Pladdie|Upcoming|Epic}}
+|-
+|colspan="6"|{{PortraitLink|Enchantling|Upcoming|Epic}}
+|-
+!colspan="6"|Upcoming Epic Supernatural Monsters
+|-
+| colspan="3" |{{PortraitLink|Screemu|Upcoming|Epic}}
+| colspan="3" |{{PortraitLink|Whajje|Upcoming|Epic}}
+|-
+| colspan="3" |{{PortraitLink|Creepuscule|Upcoming|Epic}}
+| colspan="3" |{{PortraitLink|Scargo|Upcoming|Epic}}
+|-
+| colspan="6" |{{PortraitLink|Epic Wubbox}}<br>({{Wublin Island}})
+|-
+!colspan="6"|Upcoming Epic Ethereals
+|-
+|colspan="3"|[[File:Ethereal Symbol.png|50px|link=Ethereal Monsters]][[File:Ethereal Islets.png|100px|link=Ethereal Islets]]<br>All Epic [[Ethereal Monsters]]<br>on the [[Ethereal Islets]]
+|colspan="3"|[[File:Ethereal Symbol.png|50px|link=Ethereal Monsters]]{{Ethereal Workshop|size=50px}}<br>Epic [[Ethereal Monsters]]<br>with 3 or more Elements
+|-
+!colspan="6"|Upcoming Epic Miscellaneous Monsters
+|-
+|colspan="6"|[[File:Primordial Monsters Icon.png|50px|link=Primordial Monsters]]<br>Epic [[Primordial Monsters]]
+|}
+
+==Version History==
+Epic Monsters were first teased on September 4th, 2018 on the My Singing Monsters account's [https://twitter.com/SingingMonsters/status/1037007387142578177 Twitter] and [https://www.facebook.com/MySingingMonsters/ Facebook], with a post saying: "''[[Noggin]] was scrolling through our feed and discovered something shocking! Read the first word from each of our tweets since August 20th to find out what has [[Noggin]] so rattled.''" When fans took the first words of each post, then scrambled the words around, they got: "''[[Scaratar]] was just the beginning, anniversary month is about to get a little bit more EPIC.''"
+
+From August 30th to September 3rd, 2018, five different videos, with jumbled titles and descriptions were uploaded the official YouTube channel, each one being pieces of one big recording. Each one featured a mysterious voice commentating about the Monster World.
+
+Eventually, on September 4th, 2018 a video titled "[https://www.youtube.com/watch?v=x1_ZioqlVyk A Recorded Interview With Dr. Wardin E. Spurrit]" was posted on [https://www.youtube.com/user/BBBSTAGGER Youtube]. The video is a cleaner version of all the previous videos combined. In it, the voice now known as [[Dr. Wardin E. Spurrit]] talks about some new, unspecified monsters. At the end of the video, a red eye with black eyelids opens up and looks at the viewer. This eye would later be identified as [[Epic Noggin]].
+
+Many of the first few Epic Monsters were first teased or announced through YouTube videos. Two from the official account and 6 from YouTubers who were granted the opportunity to reveal them. [[Epic Maw]] was different to the rest because it was first teased in an Extra Life livestream on November 3rd, 2018, but it was also later given it's own reveal from the official account.
+
+<gallery>
+My Singing Monsters Epic Monsters Are Here!|Epic Monsters reveal from the official account (September 5th, 2018)
+Epic Tweedle Reveal|[[Epic Tweedle]] reveal from Diane Delsig (September 7th, 2018)
+Epic Entbrat Reveal|[[Epic Entbrat]] reveal from WbangcaHD (September 10th, 2018)
+Epic PomPom Reveal|[[Epic PomPom]] reveal from MSMPokeGamer (September 14th, 2018)
+Epic Toe Jammer Reveal|[[Epic Toe Jammer]] reveal from PhoenixKev (September 17th, 2018)
+Epic Potbelly Reveal|[[Epic Potbelly]] reveal from The Monster Explorers (September 21st, 2018)
+Epic Mammott Reveal|[[Epic Mammott]] reveal from Logan Peters (September 24th, 2018)
+Epic Maw Reveal|[[Epic Maw]] reveal from the official account (November 5th, 2018)
+</gallery>
+
+Below is a list of the version history of Epic Monsters by year. For more precise information, see [[Monster Release Dates]].
+
+{|class="fandom-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="2"|
+|-
+!style="text-align:center; width:330px"|Monster(s)
+!style="text-align:center"|Year
+|-
+|{{PortraitList|Epic Noggin|Epic Furcorn|Epic Tweedle|Epic Entbrat|Epic Toe Jammer|Epic PomPom|Epic Potbelly|Epic Mammott|Epic Thumpies|Epic Maw|Epic T-Rox|Epic Yool}}
+|2018
+|-
+|{{PortraitList|Epic Deedge|Epic Fwog|Epic Schmoochle|Epic Bowgart|Epic Cybop|Epic Scups|Epic Blabbit|Epic Oaktopus|Epic Quarrister|Epic Spunge|Epic Quibble|Epic Congle|Epic Shellbeat|Epic Hoola|Epic Pango|Epic Reedling|Epic Shrubb|Epic Riff|Epic Punkleton|Epic Pummel|Epic Dandidoo}}
+|2019
+|-
+|{{PortraitList|Epic Clamble|Epic Drumpler}}
+|2020
+|-
+|{{PortraitList|Epic Ghazt|Epic Kayna|Epic Whaddle|Epic Stogg|Epic Ziggurab|Epic Reebro|Epic Wubbox (Plant Island)|Epic Gobbleygourd|Epic Tring|Epic Wubbox (Cold Island)}}
+|2021
+|-
+|{{PortraitList|Epic Boskus|Epic Wubbox (Air Island)|Epic Jeeode|Epic Rootitoot|Epic Grumpyre|Epic Wubbox (Water Island)|Epic Wubbox (Earth Island)|Epic Glowl}}
+|2022
+|-
+|{{PortraitList|Epic Humbug|Epic Sneyser|Epic Whisp|Epic Jam Boree|Epic Wubbox (Gold Island)|Epic Thrumble|Epic Boodoo|Epic Clavavera|Epic Bellowfish}}
+|2023
+|-
+|{{PortraitList|Epic Wynq|Epic Carillong|Epic Woolabee|Epic Sox|Epic Ffidyll|Epic Flowah|Epic Barrb|Epic Jellbilly|Epic Viveine|Epic Phangler|Epic Spurrit|Epic Sooza|Epic Monculus|Epic Nebulob|Epic Repatillo|Epic Whiz-bang|Epic Kazilleon|Epic Boo'qwurm|Epic G'joob|Epic Yawstrich|Epic Arackulele|Epic Floogull|Epic Wubbox (Fire Haven)|Epic Wubbox (Fire Oasis)|Epic Buzzinga|Epic Strombonin}}
+|2024
+|-
+|{{PortraitList|Epic Yelmut|Epic Dragong|Epic Krillby|Epic Fung Pray|Epic PongPing|Epic Edamimi|Epic Anglow|Epic Brump|Epic Zynth|Epic Poewk|Epic Thwok|Epic Dwumrohl|Epic Wubbox (Ethereal Island)|Epic Cherubble|Epic Tiawa|Epic Zuuker|Epic Incisaur|Epic Hyehehe|Epic Bisonorus|Epic Tympa|Epic Flum Ox|Epic Bleatnik|Epic Clackula|Epic Blipsqueak|Epic Candelavra|Epic Knurv|Epic Gheegur|Epic Rooba|Epic Cranchee}}
+|2025
+|-
+|{{PortraitList|Epic Bowhead|Epic Dermit|Epic Drummidary|Epic Sporerow|Epic TooToo|Epic Tuskski|Epic Floot Fly|Epic Fleechwurm|Epic Pinghound|Epic Gnarl|Epic Knucklehead|Epic Mimic|Epic shLep|Epic Peckidna|Epic Bona-Petite|Epic Fluoress|Epic Cantorell|Epic Wheezel|Epic Theremind|Epic Astropod|Epic Cataliszt|Epic Pixolotl|Epic Larvaluss|Epic Withur|Epic Maulch|Epic Gob|Epic Wimmzies}}
+|2026
+|}
+
+==Gallery==
+===Monsters===
+<gallery>
+Epic Natural Monsters.png|Epic Natural Monsters
+Epic Fire Monsters.png|Epic Fire Monsters
+Epic Magical Monsters.png|Epic Magical Monsters
+Epic Ethereal Monsters.png|Epic Ethereal Monsters
+Epic Wubbox Lineup.png|Epic Wubbox
+Epic Wublins.png|Epic Wublins
+Epic Seasonal Monsters.png|Epic Seasonal Monsters
+Epic Mythical Monsters.png|Epic Mythical Monsters
+</gallery>
+===Icons===
+<gallery>
+Epic Monsters Icon.png|Epic Default
+Epic Monsters Icon (Epic Mimic).png|Epic Default ([[Epic Mimic]])
+Epic Fire Monsters Icon.png|Epic Fire Monsters
+Epic Magicals Icon.png|Epic Magicals
+Epic Ethereals Icon.png|Epic Ethereals
+Epic Mythicals Icon.png|Epic Mythicals
+</gallery>
+===Wordmarks===
+<gallery>
+Epic Monsters Wordmark.png|Wordmark
+Epic Fire Monsters Wordmark.png|Epic Fire Monsters Wordmark
+Epic Magicals Wordmark.png|Epic Magicals Wordmark
+Epic Ethereal Wordmark.png|Epic Ethereals Wordmark
+Epic Mythicals Wordmark.png|Epic Mythicals Wordmark
+Epic Seasonals Wordmark.png|Epic Seasonals Wordmark
+Epic Wublins Wordmark.png|Epic Wublins Wordmark
+Epic Wubbox Wordmark (Plant Island).png|[[Epic Wubbox]] Wordmark ([[Plant Island]])
+Epic Wubbox Wordmark (Cold Island).png|Epic Wubbox Wordmark ([[Cold Island]])
+Epic Wubbox Wordmark (Air Island).png|Epic Wubbox Wordmark ([[Air Island]])
+Epic Wubbox Wordmark (Water Island & Earth Island).png|Epic Wubbox Wordmark ([[Water Island]] & [[Earth Island]])
+Epic Wubbox Wordmark (Gold Island).png|Epic Wubbox Wordmark ([[Gold Island]])
+Epic Wubbox Wordmark (Fire Islands).png|Epic Wubbox Wordmark ([[Fire Islands]])
+Epic Wubbox Wordmark (Ethereal Island).png|Epic Wubbox Wordmark ([[Ethereal Island]])
+</gallery>
+===Masks of Power Stickers===
+<gallery>
+Sticker 33 (Summery Stickers).png|Sticker 33
+Sticker 35 (Summery Stickers).png|Sticker 35
+Sticker 37 (Summery Stickers).png|Sticker 37
+Sticker 39 (Summery Stickers).png|Sticker 39
+Sticker 40 (Summery Stickers).png|Sticker 40
+</gallery>
+===Other===
+<gallery widths="185">
+My Singing Monsters Epic Monsters Are Here!
+Epic Monsters Announcement Video Promo.png|Announcement video promo
+Epic Monsters Release Promo.jpg|Release Promo
+51FD011C-A74B-4EB1-9760-ADED4CDA35AD.jpeg|An [[Epic Noggin]] [[Eggs|egg]], before [[version 2.3.2]]
+Epic Noggin and Epic Furcorn Release Promo.jpg|[[Epic Noggin]] and [[Epic Furcorn]] Release Promo
+4D8CDF4D-966B-41D2-B4D4-71F4785AD792.png|Epic Monsters seen in the [[Market#Monsters|Market]]
+SummerSong 2019 Salad Days Sale Promo.png|Epic Plant Element Monsters on sale in 2019 "Salad Days" promotion
+</gallery>
+
+==Notes== 
+*Epics are more like evolutions than a true subspecies, as stated in many of their bios, even though they are still considered otherwise.     
+**Many of the Epics evolved from either their common or rare forms. For instance, [[Epic Pango]] came to be after a [[Rare Pango]] created a perfect ice sculpture and feels so self-confident, that its soul causes the sculpture to become an Epic. [[Epic Bowgart]] came to be after a Common [[Bowgart]] stepped in ice cream rather then mud causing a sugar rush. While this is the case for many Epics, a lot of them do not explain where they came from.
+*When Epics were first added, they shared the same [[Eggs|Egg]] design as their Common variants. The only way to tell them apart was the breeding time being longer and a special shimmer effect on the egg.
+**They were later given their own unique designs in [[version 2.3.2]].
+*[[Epic Carillong]]'s bio states that the yellow colour associated with Epic Monsters is because of said monster.
+*As of Version 3.3.0, the sell prices for Epic Monsters are now made to be much higher than their Common and [[Rare Monsters|Rare]] variants.
+*Epic Noggin and Epic Furcorn were the first Epics ever. This is likely referencing how Rare Furcorn was the first Natural Rare, while Rare Noggin was the last.
+*Epic Mimic was the last Natural Epic to be released.
+*[[Epic Boodoo]] is the only Epic to share its breeding time with its Common variant.   
+**It is also the only Epic Monster to share its breeding time with the Monsters used to breed it.
+*When they first released, it was speculated that the Epic Mythicals seemingly reference the Seasonal events of their respective islands in their designs. This was brought up by Monster Handler Matt in “DeBunker 2025”, who stated that this was unintentional; although there may be a few similarities with the initial Epic Mythicals’ designs and their island’s Seasonal events, this is definitely not the case for the Ultimate Creator Mythicals, who were designed in consultation with their respective creators.
+*The Epic Fire Expansion monsters have notably shorter breeding/incubation time than their Rare variants. This is because their Rare variants are brought in the shop (meaning they only have to be incubated) while the Epics themselves can be bred, thus the amount of time was evened out.
+
+{{Navbox Classes|Epic}}
+[[ru:Эпические Монстры]]
+[[Category:Epic Monsters| ]]
+[[Category:Classes]]

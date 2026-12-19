@@ -1,0 +1,152 @@
+{{Infobox Monster
+|title                     = {{PAGENAME}}
+|image                     = {{PAGENAME}}.png
+|element1                  = Air
+|element2                  = Water
+|class                     = Rare
+|subclass                  = Natural
+|egg                       = {{Egg|{{PAGENAME}}}}
+|msm portrait              = {{PAGENAME}}
+|release date              = 2015-01-09
+|release version           = 1.3.1
+|island(s)                 = {{IslandsList|Cold Island|Air Island|Water Island|Shugabush Island|Gold Island|Fire Oasis|Mirror Cold Island|Mirror Air Island|Mirror Water Island}}
+|available                 = Level 7
+|beds required             = 2
+|size                      = 3 x 3
+|breeding                  = {{BreedingCombosInfobox}}
+|breeding time             = {{BreedingTime}}
+|enhanced time             = {{EnhancedBreedingTime}}
+|likes                     = {{LikesList|Quibble|Travelers' Sign|Floofy Nest|Bottomless Pit}}
+|liked by                  = {{LikesList|Mammott|Scups|Shugajo|Epic Phangler|Epic Deedge}}
+|buying price coin         =
+|buying price gem          = 40
+|buying price gem 2        = '''Shugabush:'''<br>375
+|buying price starpower 3  = 1,500
+|buying price starpower 4  = '''Shugabush:'''<br>3,000
+|discount price starpower  = '''50% Off:'''<br>750
+|discount price starpower 2= '''50% Off<br>(Shugabush):'''<br>1,500
+|selling price coin        = 30,000
+|costumes                  = {{CostumesList|Sunday Best}}
+|placement xp              = 3,250
+|monster names             = {{List|infobox=True|Astrid & Otto|Carol & Anne|Cookie & Gerry|Deedee & Delsig|Dubyu & Beesho|Evelyn & Evelyn|Jax & Jolee|Jax & Jollie|Phlat & Szharp|Punk & Pagus|Scoogie & Bobdoe|Sid & Nancy|Vert & Violet|Whep & Moray|Yan & Ying|Yip & Yup|Zig & Zag|Zop & Zip}}
+|first discovered          = Begemot
+|regular version           = {{Imagelink|Quibble}}
+|epic version              = {{Imagelink|Epic Quibble}}
+|composer version          = {{Imagelink|Rare Quibble|Composer}}
+}}
+{{Quote|Some [[Quibble]]s flat out refuse to grow up – in fact, it's one of the few things the two heads can agree upon. Rare Quibbles, who naturally retain the short, stout beaks of their youth, really commit: they preen their crests into radical feather-dos and never replace the colorful keyboards they played as [[Quibble/DoF|hatchlings]]. They do need to use beak extenders to reach the rocks... but whatever, man. Still totally hardcore.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Rare Monsters|Rare Monster]]. It was added on January 9th, 2015, during [[version 1.3.1]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Tweedle]] and [[Toe Jammer]], or by purchasing from the [[StarShop]]. By default, its breeding time is 10 hours and 30 minutes long. Although a Rare Monster, {{PAGENAME}} does not have a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Quibble]]. The combination is:
+{{BreedingCombo|Tweedle|Toe Jammer}}
+
+On [[Shugabush Island]], Rare Quibble can be bred with [[Shugabush]] and Quibble (which may result in [[Shugabuzz]]), or teleported from any other Island it is found on once it reaches level 15.
+{{BreedingCombo|Shugabush|Quibble|note=May result in a [[Shugabuzz]]. Can also result in an [[Epic Oaktopus]] if available}}
+
+Any kind of breeding attempt which includes a Common Quibble may fail, and give a Rare Quibble as a result instead of the Common Quibble.
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Quibble|7||Travelers' Sign|7||Floofy Nest|24||Bottomless Pit|18|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Sunday Best|Eggs-Travaganza}}||25 {{Diamonds}}||45,875 {{Coins}}||April 2nd, 2025<br>{{version|4.7.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|3|3|4|5|6|281
+|6|7|9|10|12|450
+|8|10|12|14|16|675
+|12|15|18|21|24|900
+|15|18|22|26|30|1,125
+|17|21|25|29|34|1,350
+|21|26|31|36|42|1,575
+|23|28|34|40|46|1,800
+|27|33|40|47|54|2,025
+|30|37|45|52|60|2,250
+|32|40|48|56|64|2,475
+|36|45|54|63|72|2,700
+|38|47|57|66|76|2,925
+|42|52|63|73|84|3,150
+|45|56|67|78|90|3,375
+|47|58|70|82|94|3,543
+|49|61|73|85|98|3,685
+|50|62|75|87|100|3,796
+|51|63|76|89|102|3,871
+|52|65|78|91|104|3,910
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Creepuscule|4|Rare Screemu|3|Rare Thwok|2}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|2|Adult Attmoz|2}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareQuibbleIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareQuibble.gif|[[Mute]]d Rare Quibble
+Rare Quibble Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Quibble Release Promo.png|Release Promo
+Rare Trio Rare Quibble, Clamble, Barrb.png|Rare Trio featuring Rare Quibble, Clamble, and Barrb
+Rare Trio Promo (Epic Barrb Teaser).png|Rare Trio featuring Rare Quibble, Clamble, and Barrb (Epic Barrb teaser)
+Christmas 2014 Rare Reprise Sale Promo.jpg|Teaser (bottom left)
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Quibble.jpg|[[Meet the Monsters]]
+Rare Quibble (Alternate).png|Alternate artwork
+Rare Quibble Without Beak or Piano.png|Rare Quibble without a beak extender or its piano
+Rare Quibble Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*Rare Quibble's ripples travel outwards faster than its Common counterpart.
+*Its bio mentions that it retains the short beaks and colorful keyboard from its youth. This was of course later expanded upon in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]] when it was released, where the [[Quibble/DoF|young Quibble]] indeed has both of the aforementioned traits.
+*Rare Quibble, along with [[Rare Clamble]], was teased in a special holiday Rare Reprise in 2014.
+
+{{Navbox Monsters|Natural|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Fire Oasis]]
+[[Category:Gold Island]]
+[[Category:Air Element]]
+[[Category:Water Element]]
+[[Category:Shugabush Island]]
+[[Category:Double Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:2 Beds]]
+[[Category:StarShop]]
+[[Category:Monsters with Families]]
+[[Category:Monsters with Costumes]]
+[[ru:Клавмный#Редкий]]

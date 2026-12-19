@@ -1,0 +1,151 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Earth
+|element2                 = Cold
+|element3                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2021-08-18
+|release version          = 3.2.2
+|island(s)                = {{IslandsList|Faerie Island|Amber Island|Mirror Faerie Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Squot|Glowl|Sneyser|Woolabee|Gnarls|Ockulo Tree|Tub Fountain|The Thunker}}
+|buying price gem         = 750
+|unlock price key         = 7
+|unlock price relic       = 24
+|selling price coin       = 562,500
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Akarkuf|Akkad|Babblon|Chet|Chogah|Etemen|Mardook|Sanbil|Urr|Zialk}}
+|first discovered         = Player 2036
+|regular version          = {{Imagelink|Ziggurab}}
+|rare version             = {{Imagelink|Rare Ziggurab}}
+}}
+{{Quote|'Step' right up and witness the audacious architectural anatomy of the Epic Ziggurab! In this case of rapid-fire evolution, a cast of these carcinised [[Fire Monsters]] acclimated to the puckish rock formations of [[Faerie Island]] and it kickstarted a magical transformation! Boasting more tiers and right angles than ever before, they now feel more at home than ever before standing proudly in the mists and vapours of [[Faesodd]]'s isolated idyll.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Faerie Island]] and [[Amber Island]]. It was added on August 18th, 2021, during [[version 3.2.2]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Bridg-it]] and [[Drumpler]]. By default, its breeding time is 1 day and 11 hours long. As a Fire Triple-Elemental, {{PAGENAME}} has a fairly high Coin production, though [[Pladdie]] is recommended. Also note that unlike its Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Ziggurab]] or a [[Rare Ziggurab]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 11 hours long.
+
+==Song==
+{{SeeCommonVersion}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Bridg-it|Drumpler}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Squot|9|{{LikesIslands|Faerie Island}}|Glowl|9|{{LikesIslands|Amber Island}}|Sneyser|9|{{LikesIslands|Amber Island}}|Woolabee|9|{{LikesIslands|Amber Island}}|Gnarls|9|{{LikesIslands|Amber Island|mystery=true}}|Ockulo Tree|13|{{LikesIslands|Faerie Island}}|Tub Fountain|26|{{LikesIslands|Faerie Island}}|The Thunker|30|{{LikesIslands|Faerie Island|mystery=true}}}}
+
+''Note: On Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Faerie Island====
+{{IncomeTable|Coins
+|20|25|30|35|40|9,327
+|31|38|46|54|62|14,657
+|48|60|72|84|96|22,652
+|64|80|96|112|128|29,981
+|80|100|120|140|160|37,310
+|96|120|144|168|192|44,639
+|112|140|168|196|224|51,968
+|129|161|193|225|258|59.963
+|145|181|187|253|290|67,292
+|161|201|241|282|322|74,621
+|177|221|265|309|354|81,950
+|193|241|289|337|386|89,279
+|210|262|315|367|420|97,274
+|226|282|339|395|452|104,603
+|242|302|363|423|474|112,030
+|254|317|381|444|508|117,632
+|264|330|396|462|528|121,290
+|272|340|408|476|544|125,787
+|278|347|417|486|556|128,353
+|281|351|421|491|562|129,765
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.46|3.08|3.69|4.31|4.92|3
+|2.64|3.30|3.96|4.62|5.28|3
+|2.73|3.42|4.10|4.79|5.46|3
+|2.82|3.53|4.23|4.94|5.64|3
+|2.93|3.66|4.40|5.12|5.85|3
+|3.03|3.80|4.55|5.31|6.06|4
+|3.14|3.92|4.71|5.49|6.27|4
+|3.24|4.05|4.86|5.67|6.48|4
+|3.36|4.20|5.04|5.88|6.72|4
+|3.47|4.34|5.21|6.06|6.93|4
+|3.59|4.49|5.39|6.28|7.18|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|5
+|3.98|4.97|5.97|6.97|7.96|5
+|4.13|5.16|6.2|7.23|8.26|5
+|4.26|5.32|6.39|7.45|8.52|5
+|4.41|5.51|6.61|7.72|8.82|5
+|4.58|5.72|6.87|8.02|9.16|5
+|4.73|5.91|7.09|8.28|9.46|5
+|4.89|6.11|7.34|8.56|9.78|5
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Tympa|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicZiggurabIdle.gif|[[Idle Animations|Idle animation]]
+EpicZiggurabEvolution.gif|Evolving
+MutedEpicZiggurab.gif|[[Mute]]d Epic Ziggurab
+Epic Ziggurab Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Ziggurab Release Promo.jpg|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Epic Ziggurab Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*While the Common Ziggurab is a mix of a ziggurat and a crab, {{PAGENAME}} is based entirely on a ziggurat.
+*{{PAGENAME}}'s design took inspiration from one of Ziggurab's [[Concept Art|concepts]]. More specifically, the one that is also based on a ziggurat.
+
+{{Navbox Monsters|Fire|Triple|Epic}}
+[[Category:Faerie Island]]
+[[Category:Fire Element]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Fire Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Amber Island]]
+[[Category:3 Beds]]
+[[ru:Зиккураб#Эпический]]

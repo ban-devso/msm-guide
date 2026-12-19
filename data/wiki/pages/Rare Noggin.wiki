@@ -1,0 +1,180 @@
+{{Infobox Monster
+|title                  = Rare Noggin
+|image                  = Rare Noggin.png
+|element1               = Earth
+|class                  = Rare
+|subclass               = Natural
+|egg                    = {{Egg|Rare Noggin}}
+|msm portrait           = Rare Noggin
+|release date           = 2015-08-05
+|release version        = 1.3.4
+|island(s)              = {{IslandsList|Plant Island|Air Island|Water Island|Earth Island|Gold Island|Fire Haven|Faerie Island|Bone Island|Mirror Plant Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Mirror Faerie Island|Mirror Bone Island}}
+|available              = Level 4
+|beds required          = 1
+|size                   = 2 x 2
+|breeding               = {{BreedingCombosInfobox}}
+|breeding time          = {{BreedingTime}}
+|enhanced time          = {{EnhancedBreedingTime}}
+|likes                  = {{LikesList|Tweedle|Potbelly|Noggin|Toe Jammer|Mammott|Kayna|Floot Fly|Clackula}}
+|liked by               = {{LikesList|Drumpler|Shellbeat|Hawlo|Rare Mammott|Rare Toe Jammer|Rare Potbelly|Rare Tweedle|Rare Kayna}}
+|buying price gem       = 75
+|buying price starpower = 1,000
+|discount price starpower= '''50% Off:'''<br>500
+|selling price coin     = 56,250
+|costumes               = {{CostumesList|Rock and Dice Roll}}
+|placement xp           = 150
+|monster names          = {{List|infobox=True|Aakee|Chutt|Coob|Dultoro|Fwaim|Geeyermo|Karoo|Pan|Plok|Skoor|Splix|Tho|Tronom|Unian|Yeez|Yelloestone|Zerkzeez}}
+|first discovered       = Coke_Can
+|regular version        = {{Imagelink|Noggin}}
+|epic version           = {{Imagelink|Epic Noggin}}
+|composer version       = {{Imagelink|Rare Noggin|Composer}}
+}}
+{{Quote|After scouring the Monster World for what felt like forever, the Rare Noggin has been unearthed. Not satisfied with a simple existence as a musical rock, this capricious creature reinvented itself as the building block of an exotic edifice. Because of their limited maneuverability, it's unclear whether a group of Rare Noggins could ever actually cooperate to build anything... perhaps a more down-to-Earth goal would be to just keep the rhythm for its [[Monsters|fellow Monsters]].|Monster Bio}}
+
+==Description==
+'''Rare Noggin''' is a Single-Element [[Rare Monsters|Rare Monster]]. It was added on August 5th, 2015, during the {{Version|1.3.4}} Rare Single Elemental update. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding two Triple-Element Monsters that have the [[Earth Element]], or by purchasing from the [[StarShop]]. By default, its breeding time is 6 hours long. Although a Rare Monster, Rare Noggin still does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Noggin''' may result from breeding any two distinct Triple-Element Monsters that share the [[Earth Element]]. These include:
+{{BreedingCombo/RareSingle|header=True|island=Plant Island|Pummel|Clamble|T-Rox|Top}}
+{{BreedingCombo/RareSingle/Entry|island=Air Island|Scups|PomPom|T-Rox}}
+{{BreedingCombo/RareSingle/Entry|island=Water Island|Reedling|Scups|Pummel}}
+{{BreedingCombo/RareSingle/Entry|island=Earth Island|Reedling|PomPom|Clamble}}
+{{BreedingCombo/RareSingle/Entry|island=Fire Haven|Reedling|Floogull|Repatillo}}
+{{BreedingCombo/RareSingle/Entry|island=Faerie Island|Ziggurab|Cantorell|Bridg-it}}
+{{BreedingCombo/RareSingle/Entry|island=Bone Island|Thrumble|Withur|Uuduk|End}}
+Like all other Rare Single-Element Monsters, it cannot be bred through breeding failure.
+
+It should be noted that Rare Noggin's combinations share two elements, thus having the potential to result in the corresponding Rare Single-Elemental if they happen to be available to breed.
+
+The following combinations may be less efficient for breeding Rare Noggin, as they can result in other special Monsters:
+{{BreedingCombo|header=True|collapsible=True|island=Plant Island|Pummel|T-Rox|result=G'joob|no_time=True|Top}}
+{{BreedingCombo/Entry|island=Air Island|Scups|T-Rox|result=Yawstrich|no_time=True}}
+{{BreedingCombo/Entry|island=Air Island|Scups|PomPom|result=Alcordion|no_time=True}}
+{{BreedingCombo/Entry|island=Water Island|Scups|Pummel|result=Anglow|no_time=True|End}}
+
+It is advised to use these breeding combos to breed Rare Noggin:
+{{BreedingCombo|header=True|island=Plant Island|T-Rox|Clamble|Top}}
+{{BreedingCombo/Entry|island=Air Island|T-Rox|PomPom}}
+{{BreedingCombo/Entry|island=Water Island|Reedling|Scups}}
+{{BreedingCombo/Entry|island=Water Island|Reedling|Pummel}}
+{{BreedingCombo/Entry|island=Faerie Island|Cantorell|Bridg-it}}
+{{BreedingCombo/Entry|island=Bone Island|Withur|Uuduk|End}}
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Noggin and a Common {{CommonVersion}} together. The outcome will always be a common {{CommonVersion}}.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|Rare Noggin|Tweedle|4|{{LikesIslands|Air Island|Water Island|Earth Island|Fire Haven}}|Potbelly|9|{{LikesIslands|Plant Island|Water Island|Earth Island|Fire Haven}}|Noggin|1||Toe Jammer|4|{{LikesIslands|Plant Island|Air Island|Water Island|Bone Island}}|Mammott|2|{{LikesIslands|Plant Island|Air Island|Earth Island|Faerie Island}}|Kayna|9|{{LikesIslands|Fire Haven|Faerie Island|Bone Island}}|Floot Fly|9|{{LikesIslands|Faerie Island|mystery=true}}|Clackula|9|{{LikesIslands|Bone Island|mystery=true}}}}
+Mystery Like ({{Mystery Like}}) of '''Rare Noggin''' varies by Island:
+*[[Mammott]] on {{Plant Island}}, {{Air Island}}, {{Earth Island}}
+*[[Toe Jammer]] on {{Water Island}}
+*[[Tweedle]] on {{Fire Haven}}
+*[[Floot Fly]] on {{Faerie Island}}
+*[[Clackula]] on {{Bone Island}}
+
+Unlike most Monsters, Rare Noggin does not like any Decorations, only Monsters.
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rare Noggin|Rock and Dice Roll|Spooktacle}}||25 {{Diamonds}}||45,875 {{Coins}}||October 13th, 2021<br>{{version|3.3.1}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|5|6|7|8|10|240
+|7|8|10|12|14|384
+|12|15|18|21|24|576
+|16|20|24|28|32|768
+|20|25|30|35|40|960
+|23|28|34|40|46|1,152
+|27|33|40|47|54|1,344
+|32|40|48|56|64|1,536
+|36|45|54|63|72|1,728
+|40|50|60|70|80|1,920
+|43|53|64|75|86|2,112
+|47|58|70|82|94|2,304
+|52|65|78|91|104|2,496
+|56|70|84|98|112|2,688
+|60|75|90|105|120|2,880
+|63|78|94|110|126|3,024
+|65|81|97|113|130|3,144
+|67|83|100|117|134|3,239
+|68|85|102|119|136|3,304
+|69|86|103|120|138|3,337
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|end=True|Rare Creepuscule|4|Rare Dwumrohl|3|Rare Maulch|3}}
+[[Rare Monsters|Rare]] [[Wublins]] have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareNogginIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareNoggin.gif|[[Mute]]d Rare Noggin
+Rare Noggin Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Noggin Release Promo.jpg|Release Promo
+Rare Noggin (Legacy Spooktacle).png|Rare Noggin's 2015/2019 legacy Spooktacle Costume
+Rare Solo Rare Noggin 2018 Sale Promo.png|A "Rare Solo" promotion
+Sticker 29 (Stick(l)er for Detail).png|Sticker 29 (Stick(l)er for Detail)
+Sticker 158 (Stick(l)er for Detail).png|Sticker 158 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Noggin.jpg|[[Meet the Monsters]]
+Rare Noggin Teaser.png|Teaser
+Rare Noggin Portrait (Alternate).png|Alternate portrait
+Rare Noggin Arch.jpg|Another Rare Solo Promo
+Faerie Island at night.jpg|Rare Noggin, [[Epic Mammott]] and [[Epic Drumpler]] on Faerie Island at night
+Noggin Sprite Sheet.png|[[Noggin]] and Rare Noggin's sprite sheet. This is one of the few sprite sheets officially shared by Big Blue Bubble<ref>https://youtu.be/8EUWrPMGzTU?si=M0VbHDkWhkzCEEcN</ref>
+</gallery>
+
+==Notes==
+*Rare Noggin was the last [[Natural Monsters#Rare Single Element|Rare Natural Single-Elemental]] to be added to the game, as well as the only Rare Natural Single-Elemental to not be released in July.
+**At its release, it was considered the last Rare Natural Monster to be added, as the Quint-Element Natural [[Mimic]] did not exist yet. This changed when [[Rare Mimic]] was added nearly 10 years later.
+***This is also the longest time-span between the release of two of a class's variants, at 3,570 days.
+*Rare Noggin's [[Spooktacle]] series Costume, "Rock and Dice Roll," is actually designed incorrectly. A regular six-sided dice always has its numbers laid out so that any two numbers on the opposite sides of the dice from each other will add up to seven: 1 is opposite from 6, 2 is opposite from 5, and 3 is opposite from 4. The costume, however, has its 4 (front-facing side) and 3 adjacent to each other.
+*In game, Rare Noggin's purple toenails are mistakenly placed slightly off from where they are supposed to be, revealing yellow toenails underneath.
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Single|Rare}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Bone Island]]
+[[Category:Earth Element]]
+[[Category:Earth Island]]
+[[Category:Faerie Island]]
+[[Category:Fire Haven]]
+[[Category:Gold Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Natural Monsters]]
+[[Category:Plant Island]]
+[[Category:Rare Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:StarShop]]
+[[Category:Water Island]]
+[[ru:Барабамень#Редкий]]

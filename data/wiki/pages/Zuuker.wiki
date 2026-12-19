@@ -1,0 +1,275 @@
+{{Infobox Monster
+|title                 = Zuuker
+|subtitle              = <!-- Dawn of Fire -->
+|image                 = <gallery>
+Zuuker.png|Active
+Zuuker (Inactive).png|Inactive
+</gallery>
+|release date          = 2016-04-29
+|release version       = 1.4.0
+|msm portrait          = Zuuker
+|available             = Level 13
+|island(s)             = {{IslandsList|Wublin Island}}
+|beds required         = N/A
+|element1              = Electricity
+|class                 = Supernatural
+|subclass              = Wublin
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=10}}
+|negative polarity from= Screemu
+|positive polarity from= Maulch
+|negative polarity to  = Thwok
+|positive polarity to  = Bona-Petite
+|buying price coin     = 20,000
+|fill price gem        = 900
+|fill price wildcard   = 30
+|selling sleeping      = 15,000
+|selling awake         = 695,005
+|placement xp          = 1
+|monster names         = {{List|infobox=True|Aetch|Billigan|Duckie|Guhlet|Jemima|Kaizu|Kazongkerz|Oozak|Timbral}}
+|first discovered      = Eggplanx
+|rare version          = {{Imagelink|Rare Zuuker}}
+|epic version          = {{Imagelink|Epic Zuuker}}
+}}
+{{quote|How do Zuukers stay warm? Their mostly featherless bodies would appear to have little insulation. These ingenious specimens breathe in through their mouths, warm the air inside, and pump out their signature drone through their blowholes, producing a nice and toasty sensation. That's also why Zuukers always appear red in the face.|Monster Bio}}
+
+==Description==
+'''Zuuker''' is a [[Supernatural Monsters|Supernatural Monster]] exclusive to [[Wublin Island]]. It was added on April 29th, 2016, during [[version 1.4.0]]. Zuuker is obtained by being purchased in the [[Market]] for 20,000 Coins ({{Coins}}) as an inactive statue, which can be woken up by zapping all required Monster Eggs into it. It has a decent currency production compared to other Wublins. The [[Goals|Goal]] for placing your first Zuuker rewards the player with 20,000 Experience ({{XP}}).
+
+==Song==
+[[File: Zuuker Memory Sample.mp3]]
+
+Instrument: Kazoo
+
+Performer: [[Dave Kerr]]
+
+Zuuker's song is that of a kazoo. As it plays, it also vibrates.
+
+Zuuker plays alongside [[Gheegur|Gheegur's]] second and third track in the [[Monculus]] verse and the [[Scargo]] verse.
+
+==Powering Up==
+The allotted time to fill a Zuuker in order to activate is 10 days. If the inventory is not completed in the time the Zuuker resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Deedge|2|Entbrat|2|Bowgart|4|T-Rox|6|Oaktopus|6|Furcorn|6|Fwog|4}}
+{{DiamondFilling|Wublin|900|30}}
+
+==Income==
+{{IncomeHeader/Wublin|wublin|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Zuuker is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Zuuker's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|32.75%
+|31.25%
+|30.58%
+|5.42%
+|1,200
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Screemu|Maulch|Thwok|Bona-Petite}}
+
+==Strategy==
+:''The following section details strategy for powering up Zuuker, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+Zuuker can be powered up with just Cold Island unlocked. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s.
+
+The following strategies require zapping Eggs twice per day, once in the morning and once at night. More than two Monsters may be included in a day if it has a lower breeding time. For Fwog, the player will need to return to the game to zap another in 30 minutes.
+
+If you have just Plant and Cold Islands unlocked, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="9"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+!style="text-align:center"|Day 6
+!style="text-align:center"|Day 7
+!style="text-align:center"|Day 8
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|Bowgart|2|size=50px}}
+|{{EggLink|Bowgart|2|size=50px}}
+|{{EggLink|Fwog|4|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Oaktopus|2|size=50px}}
+|{{EggLink|Oaktopus|2|size=50px}}
+|{{EggLink|Oaktopus|2|size=50px}}
+|}
+
+Also having Air Island available allows Zuuker to be filled faster:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="7"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+!style="text-align:center"|Day 6
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Bowgart|2|size=50px}}
+|{{EggLink|Oaktopus|2|size=50px}}
+|{{EggLink|Oaktopus|2|size=50px}}
+|{{EggLink|Oaktopus|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Bowgart|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}
+|
+|}
+
+With all Islands up to Earth Island unlocked, Zuuker can be completed even faster:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|Bowgart|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Bowgart|2|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|T-Rox|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Oaktopus|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|Oaktopus|2|size=50px}}
+|{{EggLink|Fwog|size=50px}}<br>{{EggLink|Oaktopus|2|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|}
+
+===Advanced Strategy===
+With all Normal and Mirror Islands unlocked, and Bonus Breeding Structures on every Island Zuuker can be completed even faster. Note that this strategy requires you to prebreed a Deedge and breed Furcorn on Shugabush Island. Since Shugabush Island breeding is unreliable, the strategy assumes that you can only breed on it once.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Bowgart|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Bowgart|2|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}<br>{{EggLink|T-Rox|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Oaktopus|2|size=50px}}
+|{{EggLink|Oaktopus|2|size=50px}}
+|{{EggLink|Fwog|2|size=50px}}<br>{{EggLink|Oaktopus|2|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|size=50px}}
+|-
+|{{IslandLink|Shugabush Island}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Furcorn|size=50px}}
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+ZuukerIdle.gif|[[Idle Animations|Idle animation]]
+ZuukerWakingUp.gif|[[Waking Up]]
+MutedZuuker.gif|[[Mute]]d Zuuker
+Zuuker Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Zuuker Release Promo.jpg|Release Promo
+Sticker 82 (Sticker Symphony).png|Sticker 82 (Sticker Symphony)
+</gallery>
+===Concept Art===
+<gallery>
+Wublins Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+Zuuker Launching Petite.png|Zuuker launching Petite with hot air
+</gallery>
+
+==Notes==
+*Zuuker's name is likely derived from the musical instrument Ka'''zoo'''. Its name can be made by reversing the syllables of "kazoo". Its name may also be pronounced "Zuh-ker", referencing its duck/pelican like appearance. The latter half of the monster's name could also be referencing its performer's last name, Dave Kerr.
+*Zuuker was teased on the loading screen featuring the Wublins, its head appearing at the bottom-left corner.
+*Despite its posture, feet, and two pipes in the back looking similar to a [[Reedling]], it actually doesn't require ''any'' Reedlings.
+*The video teaser that went with [https://www.facebook.com/MySingingMonsters/videos/775828115851863/ the Facebook post of Zuuker] shows a message that says "If it looks like a Wublin, and sounds like a Wublin...". The message itself is similar to "If it looks like a duck, and sounds like a duck", which also correlates to its duck-like appearance.
+*It is possible to power up Zuuker ''without'' using speed-ups, Bonus Breeding Structures, Enhanced Breeding Structures, or the [[Mirror Islands]] within the 10 days when using only Plant and Cold Islands.
+*Zuuker is the first new Wublin to be added to the game, as the first five were released all at once (as well as their Rare variants later on).
+*On August 28th, 2016, BBB posted an animated GIF with some [https://x.com/SingingMonsters/status/769957864936988673 "more research on the Wublins"], consisting of some trivia about the second set of five Wublins. The facts for Zuuker are:
+**Its temper is even shorter than its arms.
+**Its wideset toes are perfect for plucking a [[Harpsitree]].
+**Dreams of vacationing on [[Cold Island]] to beat the heat.
+
+{{Navbox Monsters|Supernatural}}
+[[Category:Supernatural Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Common Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[ru:Зукаер]]

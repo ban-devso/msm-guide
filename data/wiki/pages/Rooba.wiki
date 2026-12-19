@@ -1,0 +1,206 @@
+{{Infobox Monster
+|title              = Rooba
+|image              = Rooba.png
+|element1           = Plant
+|element2           = Fire
+|element3           = Psychic
+|class              = Magical
+|egg                = {{Egg|Rooba}}
+|msm portrait       = Rooba
+|clubbox portrait   = Rooba
+|release date       = 2019-09-25
+|release version    = 2.3.2
+|island(s)          = {{IslandsList|Psychic Island|Magical Nexus|Mirror Psychic Island}}
+|act(s)             = *[[Pomily Family Band]]
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Gloptic|Inverdigus Fern|Puffle Tree|Crumpler Tree}}
+|liked by           = {{LikesList|Theremind|Rare Rooba}}
+|orb incubation time= {{TransposeTime}}
+|transpose price coin= 4,000,000
+|buying price gem   = 300
+|selling price coin = 168,750
+|selling price shard= '''Nexus:'''<br>4,000
+|costumes           = {{CostumesList|M-Pop Visual|Flower Boho Chic|Bubblegum Floss}}
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Beetnik|Blooma|BoHo|Buddie|Dillruba|Eyevee|Grewvy|Hurb|PalmPalm|Yippie}}
+|first discovered   = TheMuchSavage
+|rare version       = {{Imagelink|Rare Rooba}}
+|epic version       = {{Imagelink|Epic Rooba}}
+}}
+{{Quote|In keeping with the biology of their [[The Pomily|coiffed-calved relatives]], Roobas consume a holistic plant-based diet that not only gives them a lush green hue, but also a foliage-like consistency to their furthered body - and even accelerated hair growth! This naturalistic Monster will be happy to open your mind to a wild world of vegetation, from its fondness for fronds to its soft spot for sprouts. Just make sure to check for stray hairs before dining!|Monster Bio}}
+
+==Description==
+'''Rooba''' is a Triple-Element [[Magical Monsters|Magical Monster]] that is found on [[Psychic Island]] and [[Magical Nexus]]. It was added on September 25th, 2019, during [[version 2.3.2]]. It is best obtained by breeding [[Yuggler]] and [[Potbelly]]. By default, its breeding time is 16 hours long. As a Triple-Elemental, Rooba has a somewhat decent Coin production. The [[Goals|Goal]] for placing your first Rooba rewards the player with 50,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Rooba is obtained by Transposing by spending 4,000,000 {{coins}} once fed to level 18. Its Transposing time is 1 day, 10 hours long. Unlike Psychic Island, Rooba does not produce currency on Magical Nexus.
+
+Rooba can also be found in the [[Clubbox]], being one of the performers of the [[Pomily Family Band]] Act. It is the fourth performer unlocked, obtained after completing the Hype bar on Level 5.
+
+==Song==
+Memory Sample: [[File:Rooba Memory Sample.mp3]]
+
+Pomily Family Band Sample (M-Pop): [[File:Rooba Pomily Family Band Sample (M-Pop Visual).mp3]]
+
+Pomily Family Band Sample (Flower): [[File:Rooba Pomily Family Band Sample (Flower Boho Chic).mp3]]
+
+Pomily Family Band Sample (Bubblegum): [[File:Rooba Pomily Family Band Sample (Bubblegum Floss).mp3]]
+
+Instrument: [[wikipedia:Dilruba|Dilruba]]
+
+Rooba plays a tune that sounds like a dilruba, sounding similar to other bowed string Monsters like [[Bowgart]], [[Bowhead]] and [[Fung Pray]]. A wooden block sound can also be faintly heard during its song.
+
+{{VSTHeader}}
+VST: PLAY<br/>
+Sound library: EastWest Silk<br/>
+Path: India > Dilruba (Bowed String) > Elements<br/>
+Preset: Dilruba Sus Vib
+
+; '''Effect'''
+
+VST: Soundtoys - FilterFreak 1 (Flower Boho Chic)
+
+==Breeding==
+'''Rooba''' requires the elements of [[Plant]] ({{Plant}}), [[Fire]] ({{Fire}}) and [[Psychic]] ({{Psychic}}). Breeding combinations are as follows:
+{{BreedingCombo|Flowah|Theremind|Top}}
+{{BreedingCombo/Entry|Bonkers|Kayna}}
+{{BreedingCombo/Entry|Yuggler|Potbelly|End}}
+:''Of these, [[Yuggler]]+[[Potbelly]] is the best combination, as it has the shortest wait time per failed attempt.''
+Rooba can also be bred in breeding failures. Some combinations that result in a Rooba in a breeding failure include:
+{{BreedingCombo|Rooba|Rare Rooba}}
+(Best choice, 100% chance of a Rooba if [[Rare Rooba]] is unavailable)
+{{BreedingCombo|Rooba|Gloptic}}
+(Good choice, very small chance of getting Gloptic, can also result in a [[Hairionette]] if available)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Toe Jammer|Gloptic}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Gloptic}}
+<!-- Paironormal -->
+{{UsedInBreeding/Entry|Gloptic|Hairionette}}
+<!-- Rare Singles -->
+{{UsedInBreeding/Entry|Rootitoot|Rare Kayna}}
+{{UsedInBreeding/Entry|Rootitoot|Rare Potbelly}}
+{{UsedInBreeding/Entry|Tapricorn|Rare Potbelly}}
+{{UsedInBreeding/Entry|Tapricorn|Rare Theremind}}
+{{UsedInBreeding/Entry|Periscorp|Rare Kayna}}
+{{UsedInBreeding/Entry|Periscorp|Rare Theremind}}
+{{UsedInBreeding/Entry|Oaktopus|Epic Rootitoot}}
+{{UsedInBreeding/Entry|Poppette|Epic Flowah}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Rooba|Gloptic|9||Inverdigus Fern|25||Puffle Tree|14||Crumpler Tree|19|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rooba|Theremind||Rare Rooba|}}
+
+== Costumes ==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rooba|M-Pop Visual}}||Reach Hype level 5 in [[Pomily Family Band]]||183,500 {{Coins}}<br>16 {{Shards}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Rooba|Flower Boho Chic}}||Reach Hype level 12 in [[Pomily Family Band]]||183,500 {{Coins}}<br>16 {{Shards}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Rooba|Bubblegum Floss}}||Reach Hype level 27 in [[Pomily Family Band]]||183,500 {{Coins}}<br>16 {{Shards}}||February 25th, 2026<br>{{Version|5.3.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 11| 13| 16| 19| 22| 6,953
+| 17| 21| 25| 29| 34|10,926
+| 26| 32| 39| 45| 52|16,886
+| 34| 42| 51| 59| 68|22,349
+| 42| 52| 63| 73| 84|27,812
+| 50| 62| 75| 87|100|33,275
+| 58| 72| 87|101|116|38,738
+| 67| 83|100|117|134|44,698
+| 75| 93|112|131|150|50,161
+| 83|103|124|145|166|55,624
+| 91|113|136|159|182|61,087
+| 99|123|148|173|198|66,550
+|108|135|162|189|216|72,510
+|116|145|174|203|232|77,973
+|124|155|186|217|248|83,509
+|130|162|195|227|260|87,684
+|135|168|202|236|270|91,156
+|139|173|208|243|278|93,763
+|142|177|213|248|284|95,676
+|144|180|216|252|288|96,728
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Plixie|2}}
+{{ZappingEggs|Vessels|end=True|Flowah|1|Sooza|1|Candelavra|1|Gnarls|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+RoobaIdle.gif|Idle animation
+MutedRooba.gif|[[Mute]]d Rooba
+Rooba Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rooba Discovery Screen (Clubbox).png|Discovery Screen ([[Clubbox]])
+Sticker 2 (Sticker Symphony).png|Sticker 2 (Sticker Symphony)
+System Message Colossingum Hiatus (August 2022).png|Rooba in Colossingum hiatus notice
+PoseRooba.png|A Pose Rooba hits on the [[Clubbox|Clubbox]]
+</gallery>
+===Concept Art===
+<gallery>
+Rooba Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+Good Hair Day.png|Good Hair Day
+Rooba’s Eyes.png|Rooba’s eyes seen in the Paironormal Activity trailer
+Rooba with Glitched Legs.png|An error in the "Flower" variation of [[Pomily Family Band]], in which their thighs have completely disappeared
+Roobascream.png|The :roobascream: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Rooba's name is derived from Dilruba, and possibly root, rhubarb, and rubato.
+*Rooba is the third Common Monster to have a similar body structure to [[PomPom]], the other three being [[Hoola]] and [[Sooza]], and obviously, PomPom.
+**Rooba also follows the "double o" naming pattern of both H'''oo'''la and S'''oo'''za (and to a lesser extent, P'''o'''mP'''o'''m).
+**It is also the second monster resembling PomPom that plays an instrument rather than singing. The other is Sooza.
+**Out of all four, though, Rooba is the only one to play a string-like instrument. It is also the first one to be a Magical Monster.
+**Coincidentally, PomPom's elements are the same ones that could be voted for as the fourth element of Fire Frontier, which eventually became Psychic Island (where Rooba is on).
+*Rooba's sleeping animation seems to be bugged, as it freezes when it goes through half the animation.
+*There was a bug where all [[Monster Names]] for Rooba are actually names from [[Tapricorn]], particularly evident when there are given names that are references to Tapricorn's biology rather than Rooba's. This was fixed as of October 4th, 2019.
+*Rooba appears to be a hippie, because of its hair design and bandana.
+**According to its in-game bio, Rooba is a vegetarian, which is a common dietary choice amongst hippies.
+**Rooba's hippie aesthetic and Psychic Element parentage might reference the dilruba's presence in psychedelic music, most notably "Within You Without You" by The Beatles.
+*Rooba is the last member of the Pomily to get a Rare variant.
+*Rooba is the only Pomily member that does ''not'' have visible eyes, as they are covered by its hair.
+* There is a bug, in which when Rooba is wearing their "Flower Boho Chic" costume when in [[Pomily Family Band]], Rooba's thighs completely disappear while doing their backflip. (see above for reference)
+
+{{Navbox Monsters|Magical|Triple}}
+[[Category:Psychic Island]]
+[[Category:Plant Element]]
+[[Category:Fire Element]]
+[[Category:Common Monsters]]
+[[Category:Psychic Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Monsters with Families]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Nexus]]
+[[Category:3 Beds]]
+[[ru:Руба]]
+[[Category:Clubbox]]
+[[Category:Monsters with Costumes]]

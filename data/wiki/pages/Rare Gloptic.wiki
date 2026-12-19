@@ -1,0 +1,147 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = <gallery>
+Rare Gloptic.png|Normal
+Rare Gloptic (Playing).png|Playing
+</gallery>
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-08-07<br>2024-08-14 (first availability)
+|release version    = 4.3.3
+|available          = Level 9
+|island(s)          = {{IslandsList|Psychic Island|Magical Nexus|Mirror Psychic Island}}
+|beds required      = 4
+|element1           = Plant
+|element2           = Water
+|element3           = Fire
+|element4           = Psychic
+|class              = Rare
+|subclass           = Magical
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Gloptic|Ambered Thing|Eerie Remains|Englobulated F.U.M.}}
+|liked by           = {{LikesList|Rooba|Bowhead|Epic Oaktopus}}
+|buying price gem   = 750
+|transpose price gem= 40
+|selling price coin = 562,500
+|selling price shard= '''Nexus:'''<br>10,000
+|placement xp       = 180,000
+|monster names      = {{List|infobox=True|Amburatorz|Gloosu|Ikyoyok|Kesardavur|Kippary|Klaxzi|Lix'kir|Myrrha|Nevrok|Rezniur|Vizkidus}}
+|first discovered   = Mr. Holmes
+|regular version    = {{Imagelink|Gloptic}}
+}}
+{{Quote|Gloptical Illoozions are so powerful, not even [[Gloptic]] itself can resist! When a covetous Common Gloptic gazes too long at its reflection in a glassy [[Relics|Relic]], admiring both the amber's beauty and its own, it is susceptible to an unintentional instance of auto-hypnosis. This trance-like state is so strong, it can convince even the cleverest Gloptic that the Relic and itself are one and the same, willing its gloopy body to transform into oozing amber. Rare Gloptic's sticky, resinous limbs are prone to picking up all manner of detritus over the course of its lengthy lifespan.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Rare Cataliszt]], [[Rare Bowhead]], and [[Epic Boo'qwurm]] on August 7th, 2024 during [[version 4.3.3]], though it was first made available on August 14th, 2024. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 18 hours, and 30 minutes long. As a Rare Quad-Element Monster, {{PAGENAME}} has excellent Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 40 {{Diamonds}} once fed to level 18. Its Transposing time is 2 days, 12 hours, and 30 minutes long. Unlike Psychic Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Gloptic]].
+
+The following pairs of Double-Element Monsters that can be used to breed {{PAGENAME}} are:
+{{BreedingCombo|Oaktopus|Yuggler|Top}}
+{{BreedingCombo/Entry|Flowah|Poppette}}
+{{BreedingCombo/Entry|Phangler|Bonkers|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success for getting a {{PAGENAME}} instead of one of the parents as the outcome:
+{{BreedingCombo|Rootitoot|Theremind|Top}}
+{{BreedingCombo/Entry|Tapricorn|Kayna}}
+{{BreedingCombo/Entry|Rooba|Toe Jammer}}
+{{BreedingCombo/Entry|Periscorp|Potbelly|End}} 
+:''Of these, [[Rooba]]+[[Toe Jammer]] is the best combination, as failing and breeding a Toe Jammer lets you retry the combo almost instantly.''
+
+Any kind of breeding attempt which includes a Common Gloptic may fail, and give a Rare Gloptic as a result instead of the Common Gloptic. In particular:
+{{BreedingCombo|Gloptic|Oaktopus}}
+Breeding a Gloptic with an Oaktopus has an increased chance of getting a Gloptic, due to being the breeding combo for [[Epic Kayna]], thus having a higher chance of getting {{PAGENAME}}. However, this combination may also result in an Epic Kayna if it is available.
+
+There is also a small chance of producing a Gloptic or {{PAGENAME}} from a failed breeding attempt, using a Gloptic and a non-Natural Single-Element Monster.
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Gloptic|9||Ambered Thing|22||Eerie Remains|14||Englobulated F.U.M.|24|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|20|25|30|35|40|29,145
+|31|38|46|54|62|45,799
+|49|61|73|85|98|70,781
+|64|80|96|112|128|93,680
+|80|100|120|140|160|116,580
+|96|120|144|168|192|139,480
+|111|138|166|194|222|162,379
+|129|161|193|225|258|187,361
+|144|180|216|252|288|210,260
+|160|200|240|280|320|233,160
+|176|220|264|308|352|256,060
+|191|238|286|334|382|278,959
+|209|261|313|365|418|303,941
+|224|280|336|392|448|326,840
+|240|300|360|420|480|350,046
+|252|315|378|441|504|367,548
+|262|327|393|458|524|382,103
+|270|337|405|472|540|393,031
+|275|343|412|481|550|401,049
+|278|347|417|486|556|405,461
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1|Adult Blasoom|1|Adult Vhamp|2|Adult Galvana|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareGlopticIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareGloptic.gif|[[Mute]]d Rare Gloptic
+Rare Gloptic Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Gloptic Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+Rare Gloptic Fyre Oasys Festyval Teaser.png|Rare Gloptic teaser in [[Fyre Oasys Festyval]]
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the first:
+**Rare Quad-Element Magical Monster to be added to the game.
+**Impure Rare Magical with the [[Psychic Element]] to be added since the release of [[Magical Nexus]].
+*{{PAGENAME}} was first teased in the [[Fyre Oasys Festyval]] video, where its silhouette can be seen in the background of Monsters cheering on DJ Epic.<ref>https://www.youtube.com/watch?v=QbjHHBnnb68&t=2546s</ref>
+*There is a bug on [[Magical Nexus]] where Rare Gloptic's eye can be seen on its tentacles while strumming.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Magical|Quad|Rare}}
+[[Category:Psychic Island]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Water Element]]
+[[Category:Plant Element]]
+[[Category:Fire Element]]
+[[Category:Psychic Element]]
+[[Category:Quad Element Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]] 
+[[Category:Magical Nexus]]
+[[Category:4 Beds]]
+[[ru:Клейкоглаз#Редкий]]

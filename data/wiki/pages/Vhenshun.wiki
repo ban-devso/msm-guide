@@ -1,0 +1,174 @@
+{{Infobox Monster
+|title                 = Vhenshun
+|image                 = Vhenshun.png
+|element1              = Plasma
+|element2              = Shadow
+|element3              = Mech
+|element4              = Poison
+|class                 = Ethereal
+|egg                   = {{Egg|Vhenshun}}
+|msm portrait          = Vhenshun
+|release date          = 2024-02-14
+|release version       = 4.1.3
+|island(s)             = {{IslandsList|Ethereal Workshop|Mech Islet}}
+|available             = Level 19
+|beds required         = 20
+|size                  = 3 x 3
+|synthesis             = {{SimpleSynthesisCombo|Plasma|Shadow|Mech|Poison}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|breeding time         = {{BreedingTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|Piplash|Reebro|Dragong|Bogle|Orb of Aklino|Ambered Thing|Guitree}}
+|liked by              = {{LikesList|Piplash|Nebulob|Arackulele|Dragong|Rare Vhenshun}}
+|buying price gem      = '''Workshop:'''<br>3,100
+|buying price gem 2    = '''Mech:'''<br>4,000
+|selling price shard   = '''Workshop:'''<br>775
+|selling price shard 2 = '''Mech:'''<br>750
+|synthesis price shard = 5,000
+|dish-harmonization price shard = 8,000
+|placement xp          = 775,000
+|monster names         = {{List|infobox=True|Claump|Gere|Klaue|Koggg|Nardo|Pikkacks|Pllyer|Steamus|Vhinki|Wizsl}}
+|first discovered      = zj
+|rare version          = {{Imagelink|Rare Vhenshun}}
+}}
+{{Quote|Behold… a workshop within the [[Ethereal Workshop|Workshop]]! Fittingly, the [[Mech Element|Mech]] Quad Vhenshun looks like the wooden [[Workshop|workbench]] of Monster antiquity where items and decorations alike were crafted… if that workbench sprang to life and swapped crafting for clanging! Not only is this contraption itself a product of mechanical invention, it's an inventor in its own right! The Monster is constantly experimenting with the materials available to devise new gadgets and gizmos - not unlike the [[Celestials|Celestial]] that [[Vhamp|shares its Elemental affiliation]]. Rumors swirl around that it's planning a hi-Mech heist to distract [[Zarroë]] and escape into the great beyond, but we're not sure the world is prepared for Vhenshun impact.|Monster Bio}}
+
+==Description==
+'''Vhenshun''' (/vɛnʃən/ ''VEN-shuhn'') is a Quad-Element Ethereal Monster that is found on [[Ethereal Workshop]] and [[Mech Islet]]. It was added alongside [[Piplash]], [[Epic Woolabee]], [[Rare Boo'qwurm]], and [[Epic Sox]] on February 14th, 2024, during [[version 4.1.3]]. As a Quad-Element Ethereal on Ethereal Workshop, it is obtained by successfully extracting the energies of a [[Plasma Element|Plasma]] [[Meebs|Meeb]], a [[Shadow Element|Shadow]] Meeb, a [[Mech Element|Mech]] Meeb, and a [[Poison Element|Poison]] Meeb, using the Hyper-Refined [[Synthesizer]] by spending 5,000 {{Shards}}. Its successful Synthesis time is 1 day and 18 hours long. As a Quad-Element Ethereal, Vhenshun has a decent Shard production. The [[Goals|Goal]] for placing your first Vhenshun rewards the player with 200 {{Shards}}.
+
+Vhenshun can be teleported to [[Mech Islet]] once fed to level 14 or obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 1 day and 16 hours long. As a Quad-Element Ethereal Monster, Vhenshun has a great Shard production compared to other Monsters on Mech Islet.
+
+==Song==
+Audio sample: [[File:Vhenshun Memory Sample.mp3]]
+
+Instruments: Carpenter saw and steam whooshing SFX, whistles, metallic percussion
+
+Vhenshun's contribution to the song is a variety of construction-based sound effects to make a percussive rhythm, and it also plays a set of regular metal whistles and steam whooshing sounds. On Mech Islet, it can also make a sound similar to a train whistle.
+
+{{VSTHeader}}
+;Steam Whooshes
+Sound library: General Series 6000<br>
+Sound effects used: STEAM - SINGLE BLAST 01 and STEAM - HEAVY STEAM RELEASE
+;Steam Whistle (Mech Islet only)
+Sound library: General Series 6000<br>
+Sound effect used: TRAIN, STEAM WHISTLE, ON BOARD MOVING TRAIN, MANY BLASTS
+;Hammer
+Sound library: General Series 6000<br>
+Sound effect used: HAMMER, WOOD HAMMER - NAIL INTO WOOD, CONSTRUCTION
+;Log Hits (Mech Islet only)
+Sound library: General Series 6000<br>
+Sound effect used: BODYFALL, HUMAN BODYFALL ON WOOD
+
+'''Effect (Mech Islet)'''
+
+VST: kHs Pitch Shifter
+
+The rest of the samples used for Vhenshun have not yet been found.
+
+==Synthesizing==
+Vhenshun is only available for purchase or synthesizing on [[Ethereal Workshop]]. As a Quad-Element Ethereal, it requires a pre-existing Triple-Element Ethereal to "build upon". Vhenshun, being a Quad-Element Ethereal, requires two [[Meebs]] attuned to each of the Triple-Element Ethereal's Elements, and three Meebs attuned to the fourth Element in the Hyper-Refined [[Synthesizer]]. The following Triple-Elementals can be used to synthesize Vhenshun:
+{{SynthesisCombo|Monster=Yooreek|Poison|Top}}
+{{SynthesisCombo|Monster=Blarret|Mech|Entry}}
+{{SynthesisCombo|Monster=Auglur|Shadow|Entry}}
+{{SynthesisCombo|Monster=Piplash|Plasma|End}}
+:''There is no indication that Synthesis chances are affected by what combination is used. Of the four Triple-Element Monsters you can use, [[Yooreek]] is the easiest to obtain, as it is the most stable out of the four combinations.''
+'''Note that the successful synthesis of Vhenshun will result in the Triple-Element Ethereal Monster being lost in the process.'''
+
+===Used in Synthesis===
+{{UsedInSynthesis}}
+{{UsedInSynthesis/Entry|Crystal|BeMeebEth|End}}
+
+==Likes==
+{{MonsterLikes|Vhenshun|Piplash|19||Reebro|19|{{LikesIslands|Mech Islet}}|Dragong|19|{{LikesIslands|Mech Islet}}|Bogle|19|{{LikesIslands|Mech Islet|mystery=true}}|Orb of Aklino|20|{{LikesIslands|Ethereal Workshop}}|Ambered Thing|22|{{LikesIslands|Ethereal Workshop}}|Guitree|16|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Vhenshun|Piplash||Nebulob|{{LikesIslands|Mech Islet}}|Arackulele|{{LikesIslands|Mech Islet}}|Dragong|{{LikesIslands|Mech Islet}}|Rare Vhenshun|}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|7|8|10|12|14|60
+|11|13|16|19|22|90
+|15|18|22|26|30|120
+|19|23|28|33|38|150
+|23|28|34|40|46|180
+|27|33|40|47|54|210
+|31|38|46|54|62|240
+|35|43|52|61|70|270
+|39|48|58|68|78|300
+|43|53|64|75|86|330
+|47|58|70|82|94|360
+|51|63|76|89|102|390
+|55|68|82|96|110|420
+|59|73|88|103|118|450
+|63|78|94|110|126|480
+|67|83|100|117|134|510
+|71|88|106|124|142|540
+|75|93|112|131|150|570
+|79|98|118|138|158|600
+|83|103|124|145|166|630
+}}
+
+===Feeding Monsters===
+{{Feeding|80|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+VhenshunIdle.gif|[[Idle Animations|Idle animation]]
+MutedVhenshun.gif|[[Mute]]d Vhenshun
+Vhenshun Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Ethereal Workshop Wave 3 Release Promo.png|Release Promo
+Vhenshun (Old).png|Original version (non-damaged leg)
+Sticker 89 (Summery Stickers).png|Sticker 89 (Summery Stickers)
+Sticker 138 (Summery Stickers).png|Sticker 138 (Summery Stickers)
+Sticker 170 (Stick(l)er for Detail).png|Sticker 170 (Stick(l)er for Detail)
+</gallery>
+
+===Other===
+<gallery>
+Breakout Stars - Vhenshun Cutting A Branch.jpg|Vhenshun using its buzzsaw in the Breakout Stars [[Trailers|trailer]].
+Breakout Stars - Vhenshun Outside.png|Vhenshun without its saw in its mouth in the Breakout Stars trailer.
+Breakout Stars - Sparks.jpg|Vhenshun wearing a welding mask in the Breakout Stars trailer.
+The Vhenshun Redempshun - Vhenshun's Watch.jpeg|Vhenshun's watch from the Vhenshun Redempshun trailer.
+The Vhenshun Redempshun - Vhenshun Taking a Shower.png|Vhenshun taking a shower in the Vhenshun Redempshun trailer.
+Creator Month Kickoff Mech Islet Teaser.png|Teaser for [[Mech Islet]] that appeared last second in the Creator Month [[Trailers#Kickoffs|Kickoff]].
+The Vhenshun Redempshun - Vhenshun waking up.jpeg|Vhenshun without its saw in its mouth in the Vhenshun Redempshun trailer.
+Vhenshunstare.png|The :vhenshunstare: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Vhenshun's name is a corruption of the word "invention".
+*Vhenshun is the second [[Quad Element Monsters|Quad-Element Monster]] to be released after the Celestial its Element is represented by, with the first being [[Whaill]].
+*Vhenshun was the only Ethereal Quad to release ''before'' the Adult Celestial its Element is represented by.
+*Although Vhenshun is the Mech Quad, it was released ''before'' [[Pentumbra]], the [[Shadow Element|Shadow]] Quad, despite Shadow coming ''before'' Mech in elemental and instability order. This also makes Vhenshun more stable than Pentumbra, despite representing a less stable element.
+**This is because, in order of stability, the Mech element is ''in the middle''. Had the conventional order been followed, Vhenshun and Pentumbra would swap elements, leaving Vhenshun, the Mech Quad, without the Mech element.
+**Similarly, [[Reebro]], the Mech Single Elemental, was released before [[Grumpyre]], the Shadow Single Elemental, a decade before Vhenshun was released.
+*When Vhenshun initially released, its back camera-facing leg was undamaged. This was later fixed in [[version 4.1.4]].
+*Vhenshun's first track in Workshop can be heard in the first Workshop track of [[Pentumbra]].
+*Although, not seen in-game. Vhenshun actually has a removable buzz-saw part and an additional claw, as revealed in [[Trailers#Breakout Stars|Breakout Stars, the SummerSong 2024 trailer]].
+**Vhenshun is also shown to have an additional pickaxe in [[Trailers#The Vhenshun Redempshun|The Vhenshun Redempshun trailer]].
+**In the same trailer, Vhenshun is seen building a machine in order to visit the Clubbox, which references its bio.
+***This machine is seen again at the end of [https://www.youtube.com/watch?v=lnsEMpHYRUk My Singing Monsters - Out of the Blue (Official Creator Month Kickoff)]. The panel spells out "warp?". 
+**The melody of “Down In The Workshop” can be heard playing in the background of the trailer, which is a popular fan-made song about Vhenshun that was made by [https://www.youtube.com/@Ashvee72-from-Thewildguess/ The Wild Guess].
+*When [[version 4.4.0]] initially released, there was a bug where Vhenshun played at a part it wasn't meant to, playing its track 2 sound at measures 33 and 34 in the song table. This has since been fixed.
+*Vhenshun's bio references the video game Genshin Impact. Whether or not this was intentional is unknown.
+
+{{Navbox Monsters|Ethereal|Quad}}
+
+[[Category:3x3 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Element]]
+[[Category:Mech Islet]]
+[[Category:Plasma Element]]
+[[Category:Poison Element]]
+[[Category:Quad Element Monsters]]
+[[Category:Shadow Element]]
+[[Category:Unbreedable]]
+[[Category:Common Monsters]]
+[[ru:Бретений]]

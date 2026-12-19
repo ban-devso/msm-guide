@@ -1,0 +1,139 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Air
+|element2                 = Earth
+|element3                 = Water
+|element4                 = Cold
+|element5                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2024-03-13
+|release version          = 4.1.4
+|island(s)                = {{IslandsList|Faerie Island|Amber Island|Mirror Faerie Island}}
+|available                = Level 9
+|beds required            = 5
+|size                     = 3 x 3
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|boosted time             = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|enhanced+boosted time    = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Tuskski|Stogg|Yelmut|Wynq|Piney Tree|Mount Knottshurr|Thumpies Totem, Too}}
+|liked by                 = {{LikesList|Sooza|Sneyser|Edamimi|Drummidary|Rare Flowah|Rare Whaddle|Rare Candelavra|Epic Glowl|Epic Wynq}}{{LikesList|Epic Sooza}}
+|buying price starpower   = 15,000
+|discount price starpower = '''50% Off:'''<br />7,500
+|unlock price key         = 5
+|unlock price relic       = 2-12
+|selling price coin       = 1,406,250
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 180,000
+|monster names            = {{List|infobox=True|Anudaisen|Awlblu|Bluristata|Elphbyne|Firleur|Grandulai|Launeh|Probphyta|Sch'noosliiide|Taulsam}}
+|first discovered         = phi 7566six559IF
+|regular version          = {{Imagelink|Tuskski}}
+|epic version             = {{Imagelink|Epic Tuskski}}
+}}
+{{Quote|Back when the world was whole, a group of dauntless [[Tuskski|Tuskskis]] embarked on a voyage over the perilous mountains of the [[The Continent|Cold Lands]]. They were seeking the optimal grove of conifers to engage in some ten-pine bowling, but ended up getting cut off from the rest of the Monster World for countless generations. Only recently in the contemporary era have they renewed contact, and it's obvious that the long-term exposure to the chilling cold of the mountains made these [[Cold Element|Cold]] Top Bosses even colder (if that's even possible). Now covered in a veritable forest of firs and their four ski-toenails replaced by two board-like plates, might they now more accurately be called Tusksnurfers? That'll take some getting used to.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quint-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Faerie Island]] and [[Amber Island]]. It was added alongside [[Rare Bonkers]] and [[Epic Ffidyll]] on March 13th, 2024 during [[Version History#Version 4.1.4|version 4.1.4]]. As a Rare Quint-Element Fire Monster, it is only available at select times. On Faerie Island, it is obtained by purchasing from the [[StarShop]] using 15,000 {{Starpower}}. By default, its incubation time is 3 days, 23 hours, and 30 minutes long. As a Rare Quint-Element Monster, {{PAGENAME}} is one of the best Coin producers on Faerie Island.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a Common [[Tuskski]] that is at least level 4, via the [[Crucible]]. Its successful evolution time is 3 days, 23 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Tuskski|9||Stogg|9|{{LikesIslands|Amber Island}}|Yelmut|9|{{LikesIslands|Amber Island}}|Wynq|9|{{LikesIslands|Amber Island|mystery=true}}|Piney Tree|13|{{LikesIslands|Faerie Island}}|Mount Knottshurr|16|{{LikesIslands|Faerie Island}}|Thumpies Totem, Too|10|{{LikesIslands|Faerie Island|mystery=true}}}}
+
+''Note: {{PAGENAME}} only likes [[Stogg]] on Amber Island, and not on Faerie Island. Also, on Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Faerie Island====
+{{IncomeTable|Coins
+|28|35|42|49|56|31,709
+|44|55|66|77|88|49,828
+|68|85|102|119|136|77,008
+|90|112|120|157|180|101,922
+|112|140|168|196|224|126,836
+|134|167|201|234|268|151,750
+|156|195|234|273|312|176,664
+|180|225|270|315|360|203,844
+|202|252|303|353|404|228,758
+|224|280|336|392|448|253,672
+|246|307|369|430|492|278,586
+|268|335|402|469|536|303,500
+|292|365|438|511|584|330,680
+|314|392|471|549|628|355,594
+|336|420|504|588|672|380,841
+|353|441|529|617|706|399,883
+|367|458|550|642|734|415,718
+|378|472|567|661|756|427,608
+|385|481|577|673|770|436,331
+|390|487|585|682|780|441,131
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.70|3.38|4.05|4.73|5.40|3
+|2.89|3.61|4.34|5.05|5.78|3
+|2.99|3.74|4.49|5.23|5.97|3
+|3.10|3.88|4.65|5.43|6.20|4
+|3.20|4.00|4.80|5.60|6.40|4
+|3.31|4.14|4.98|5.80|6.63|4
+|3.43|4.29|5.14|6.00|6.85|4
+|3.55|4.44|5.33|6.21|7.10|4
+|3.68|4.60|5.51|6.44|7.35|4
+|3.80|4.75|5.70|6.65|7.60|4
+|3.94|4.93|5.91|6.89|7.88|5
+|4.08|5.10|6.11|7.14|8.15|5
+|4.23|5.29|6.34|7.40|8.45|5
+|4.36|5.45|6.55|7.64|8.73|5
+|4.51|5.64|6.78|7.90|9.03|5
+|4.68|5.85|7.01|8.19|9.35|5
+|4.84|6.05|7.26|8.47|9.68|5
+|5.00|6.25|7.50|8.75|10.00|6
+|5.19|6.49|7.79|8.98|10.38|6
+|5.36|6.70|8.05|9.39|10.73|6
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+<gallery>
+RareTuskskiIdle.gif|[[Idle Animations|Idle animation]]
+RareTuskskiEvolution.gif|[[Evolution]] animation
+MutedRareTuskski.gif|[[Mute]]d Rare Tuskski
+Rare Tuskski Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Tuskski Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}}, like all Rare Fire Quints, has the longest incubating and evolution time out of any Monster in the game, at 3 days, 23 hours and 30 minutes.
+*Rare Tuskski has a similar design to [[Rare Mammott]], mainly in color scheme.
+*Rare Tuskski was the first Fire Expansion Monster to be released since the initial debut of Fire Expansion in [[Feast-Ember]] 2023.
+
+{{Navbox Monsters|Fire|Quint|Rare}}
+[[Category:Amber Island]]
+[[Category:Fire Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Quint Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Faerie Island]]
+[[Category:5 Beds]]
+[[Category:StarShop]]
+[[ru:Бивеньски#Редкий]]

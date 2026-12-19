@@ -1,0 +1,332 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Loodvigg
+|image                 = <gallery>
+Loodvigg.png|Reborn
+Loodvigg (Dormant).png|Dormant
+</gallery>
+|msm portrait          = Loodvigg
+|release date          = 2018-09-27
+|release version       = 2.2.2
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 3 x 3
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=8}}
+|buying price keys     = 8
+|discount price keys   = '''60% Off:'''<br>3
+|fill price gem        = 4,840
+|fill price wildcard   = 121
+|selling sleeping      = 100,000
+|selling awake         = 955,431
+|placement xp          = 1
+|limit                 = 5<br>(Shared with Adults)
+|monster names         = {{List|infobox=True|Botias|Crinnerk|Deegz|Enday|Flawnson|Phalange|Rondathan|Sakiv|Vivoorie|Whooju|Zart}}
+|first discovered      = Utimate Citrus
+|dawn of fire version  = {{Imagelink/DoF|Loodvigg}}
+|adult version         = {{Imagelink|Adult Loodvigg}}
+}}
+{{Quote|Loodvigg's skeletal visage may suggest it lacks a pulse, but take the time to revive it, and you will find that the [[Celestials|Celestial]] of [[Shadow Element|Shadow]] is very much alive! This peculiar pianist is a role model for all startling Shadow Elementals that feel misunderstood by their peers. Though Loodvigg's appearance may chill onlookers to the bone, inside lies a creative soul capable of elegant self-expression through the gentlest caress of its keys. Sadly, the occasional mood swing can lead the adolescent Celestial to be a little forceful with its keyboard - hence the braces.|Monster Bio}}
+
+==Description==
+'''Loodvigg''' is a [[Celestial Monsters|Celestial Monster]] representing the [[Shadow Element]] and the month of September. It was added on September 27th, 2018, during [[version 2.2.2]]. Loodvigg is obtained by being purchased in the [[Market]] for 8 Keys ({{Keys}}) as an inactive statue, which can be revived by zapping all required Monster eggs into it. It has the same Currency production rate as the other young Celestial Monsters. The [[Goals|Goal]] for placing your first Loodvigg rewards the player with 8 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Samples:
+[[File:Loodvigg Memory Sample.mp3]]
+
+Instrument: Concert grand piano
+
+Loodvigg plays a concert grand piano, which adds an ominous tone to the song, like in Dawn of Fire. It also plays throughout the entire song, making it the only Celestial to do so. Its melody rhymes with the melody of [[Plixie]].
+
+{{VSTHeader}}
+
+VST: HALion<br>
+Sound library: HALion 4 Factory Content<br>
+Preset: 4.0. Bright Concert Grand
+
+==Reviving==
+The allotted time to fill a Loodvigg in order to activate is 8 days. If the inventory is not completed in the time the Loodvigg resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Deedge|2|Spunge|1|Thumpies|2|Congle|2|Bowgart|5|Dandidoo|5|Quibble|4|Pango|2|Oaktopus|8|Furcorn|6|Maw|15|Tweedle|8|Potbelly|6|Toe Jammer|30|Mammott|25}}
+{{DiamondFilling|Celestial|4,840|121}}
+
+==Income==
+Loodvigg, like all other Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), and Shards ({{Shards}}), but at no specified rate, although always less than a day. Multiple Loodviggs may produce any of these Currencies independently from each other.
+
+==Strategy==
+Players with high level Monsters and permanent [[Wishing Torch]]es should avoid using a breeding combination of a Quad-Element and a Triple-Element Monster to get a Triple-Element Monster egg, because the chances of obtaining an [[Ethereal Monsters|Ethereal Monster]] that will block the Breeding Structure for a long time are high. Unless a respective Rare Monster is available, it is better to breed a Triple-Element Monster with another Single, Double, or Triple-Element Monster required for Loodvigg.
+
+All eggs required to revive Loodvigg correspond to all the natural Monsters that can be found on [[Cold Island]] (which also contains the Ethereal Monster of its corresponding type, [[Grumpyre]]). It's therefore recommended to breed only Monsters that do not have the Earth Element, since that Element is absent on Cold Island.
+
+''Strategy by [[User:MistofMists|MistofMists]]:''
+*This strategy fills one [[Plixie]], one [[Vhamp]], and one Loodvigg at the same time. This is done because Plixie has an overreliance on Plant Island.
+*This requires all 5 Natural Islands and Mirror Islands, and 2 Breeding Structures on each.
+*All or no Breeding Structures are assumed to be Enhanced in order to synchronize new breeding starts.
+*Each column is 4 hours (or 3 with Enhanced Breeding Structures).
+*Each row is one designated Breeding Structure.
+*For Monsters with a breeding time shorter than one column, multiples are listed.
+*It takes slightly more than 70 hours (52 hours with Enhanced Breeding Structures), much less than the time limit of any of the Celestials.
+*After having done everything in the Breeding Table, just zip through the remaining [[Noggin]], [[Toe Jammer]], and [[Mammott]] eggs (can be done in a bit over an hour).
+<div style="overflow:auto">
+{|class="article-table mw-collapsible mw-collapsed center" border="2"
+!colspan="18"|Breeding Table
+|-
+!colspan="18"|Plant Island
+|-
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+!colspan="18"|Cold Island
+|-
+|colspan="6"|{{Image|Deedge|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="6"|{{Image|Deedge|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+!colspan="18"|Air Island
+|-
+|colspan="6"|{{Image|Riff|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="3"|{{Image|PomPom|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|-
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|-
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|-
+!colspan="18"|Water Island
+|-
+|colspan="3"|{{Image|Scups|size=40px}}
+|colspan="3"|{{Image|Scups|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Fwog|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Fwog|size=40px}}
+|-
+|colspan="3"|{{Image|Scups|size=40px}}
+|colspan="3"|{{Image|Spunge|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Fwog|size=40px}}<sub>x6</sub>
+|-
+|colspan="3"|{{Image|Pummel|size=40px}}
+|colspan="3"|{{Image|Pummel|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Fwog|size=40px}}<sub>x6</sub>
+|-
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Fwog|size=40px}}<sub>x6</sub>
+|-
+!colspan="18"|Earth Island
+|-
+|colspan="3"|{{Image|Thumpies|size=40px}}
+|colspan="3"|{{Image|Clamble|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="1"|{{Image|Drumpler|size=40px}}<sub>x6</sub>
+|-
+|colspan="3"|{{Image|Thumpies|size=40px}}
+|colspan="3"|{{Image|Clamble|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="1"|{{Image|Drumpler|size=40px}}<sub>x6</sub>
+|-
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="1"|{{Image|Drumpler|size=40px}}<sub>x6</sub>
+|-
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="1"|{{Image|Drumpler|size=40px}}<sub>x6</sub>
+|}
+</div>
+
+==Gallery==
+===In-Game===
+<gallery>
+LoodviggIdle.gif|[[Idle Animations|Idle animation]]
+LoodviggRevival.gif|Revive animation
+MutedLoodvigg.gif|[[Mute]]d Loodvigg
+Loodvigg Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 124 (Sticker Symphony).png|Sticker 124 (Sticker Symphony)
+Sticker 131 (Sticker Symphony).png|Sticker 131 (Sticker Symphony)
+</gallery>
+====Promotions====
+<gallery>
+Loodvigg Lucky Star Sale Promo (September 2023).jpg|Lucky Star 2023 Promotion (Sales from this point on are 60% off instead of 20% off)
+Loodvigg Lucky Star Sale Promo (September 2024).jpg|Lucky Star 2024 Promotion (Updated "Celestial Island" symbol)
+Loodvigg Last Chance Sale Promo (September 2023).jpg|Last Chance 2023 Promotion (Sales from this point on are 60% off instead of 20% off and Celestial cost while on sale is excluded)
+Loodvigg Last Chance Sale Promo (September 2024).png|Last Chance 2024 Promotion (Updated "Celestial Island" symbol)
+Anniversary Month 2018 Offer Wall Promo.jpg|Anniversary Month 2018 [[Reward Offer Wall|Offer Wall]] Promotion
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Young Loodvigg (9.2.23).jpg|Young Loodvigg presenting the Monsterple Choice pop quiz
+Loodviggstare.png|The :loodviggstare: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Loodvigg's name comes from German composer ''Ludwig'' van Beethoven. (Americanized as "'''lood'''-vig ..."). [[Wikipedia:Ludwig van Beethoven|Beethoven]] composed many pieces, including piano sonatas and piano concertos, hence Loodvigg's piano playing.
+*Like [[Knucklehead]], [[Creepuscule]], [[Jerm]], and [[Unklaw]], Loodvigg's idle animation cannot be seen during the song, and can only be seen through methods such as in the Recording Studio or in the Book of Monsters.
+*Loodvigg's dormant form was first teased in an [[Anniversary Month]] promotion.
+*It, like all [[Celestials]] that represent an Ethereal Element, requires all of the Natural Monsters from its respective Ethereal's Island - in this case being [[Cold Island]].
+*Despite being a piano Monster, Loodvigg is ironically tied with [[Galvana]] for requiring the least amount of [[Quibble]] eggs among the Celestials.
+*It shares the name "Deegz" with [[T-Rox]].
+*Prior to [[Version History#Version 5.0.0|version 5.0.0]], all Celestials cost Diamonds in the Market. Loodvigg's price was 160 Diamonds ({{Diamonds}}).
+**The goal reward for placing your first of each Celestial was also a different amount of Diamonds, Loodvigg's being 40 Diamonds ({{Diamonds}}).
+*Loodvigg is the only Celestial Monster to not take up a 2x2 space.
+**It was originally the ''only'' Monster on [[Celestial Island]] to not take up a 2x2 space, but that has changed since the release of [[Superno-Fa]].
+*It is also one of the Celestial Monsters to have the longest Memory Game sound. The other is [[Plixie]]. 
+
+{{Navbox Monsters|Celestial|Young}}
+[[Category:3x3 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Shadow Element]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Людвиг]]
+[[category:clubbox]]
+[[Category:Common Monsters]]

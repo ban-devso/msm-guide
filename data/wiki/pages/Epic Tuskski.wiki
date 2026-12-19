@@ -1,0 +1,153 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Air
+|element2                 = Earth
+|element3                 = Water
+|element4                 = Cold
+|element5                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2026-03-11
+|release version          = 5.3.1
+|island(s)                = {{IslandsList|Faerie Island|Amber Island|Mirror Faerie Island}}
+|available                = Level 9
+|beds required            = 5
+|size                     = 3 x 3
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|breeding                 = {{BreedingCombosInfobox}}
+|likes                    = {{LikesList|PongPing|Floogull|Bowhead|Gnarls|Ambered Thing|Eerie Remains|Wubbox Stockpile}}
+|buying price gem         = 1,750
+|unlock price key         = 10
+|unlock price relic       = 24
+|selling price coin       = 1,312,500
+|selling price relic      = '''Amber:'''<br>30
+|placement xp             = 360,000
+|monster names            = {{List|infobox=True|Brrriskovka|Effie|Fizzook|Gilya|Jarkov|Lubbuh|Malalyawk|Nunchooga|Sopkorgski|Uukah}}
+|first discovered         = Nitz - (*-*)
+|regular version          = {{Imagelink|Tuskski}}
+|rare version             = {{Imagelink|Rare Tuskski}}
+}}
+{{Quote|Somewhere in the frozen reaches of the northern [[Monster World]] rests a giant. Deep beneath the snow-capped peaks of its coldest regions, a layer of Permacold kept record of ages past. As the world changed, erosion set in and great tracts of land were hewn away from one another, exposing layers of history to the world. Gargantuan layers of pure ice tumbled from newly formed cliff faces, hurtling into the churning ocean below. These icebergs left adrift would finally find their homes as they crash ashore the islands of the contemporary era. Finally exposed to more moderate climates, the Permacold would melt, and from its near eternal slumber, a relic lost to time returned. A veritable living fossil, the Epic Tuskski has both internalized and externalized the power of [[Cold]], preserving its skeleton within and cladding its body in a permanent layer of crystalline ice. Its Diamond-strength exterior has not changed the Monster's characteristic chill disposition, however. Moments after emerging from an epochal slumber, the self-introduced "El Tuskerino" was already scouting for bowling partners.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quint-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Faerie Island]] and [[Amber Island]]. It was added alongside [[Faesoddoid Fungus]], [[Epic Floot Fly]], and [[Epic Fleechwurm]] on March 11th, 2026, during [[version 5.3.1]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Pladdie]] and [[Wimmzies]]. By default, its breeding time is 2 days and 7 hours long. As an Epic Quint-Element Monster, {{PAGENAME}} has the best Coin production on [[Faerie Island]]. Also note that Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Tuskski]] or a [[Rare Tuskski]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 2 days and 7 hours long. Epic Tuskski has a high Relic production compared to other Monsters on Amber Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Pladdie|Wimmzies}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+===Availability===
+{{Availability|Fire Expansion}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|PongPing|9||Floogull|9|{{LikesIslands|Amber Island}}|Bowhead|9|{{LikesIslands|Amber Island}}|Gnarls|9|{{LikesIslands|Amber Island|mystery=true}}|Ambered Thing|22|{{LikesIslands|Faerie Island}}|Eerie Remains|14|{{LikesIslands|Faerie Island}}|Wubbox Stockpile|20|{{LikesIslands|Faerie Island|mystery=true}}}}
+
+''Note: On [[Amber Island]], all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Faerie Island====
+{{IncomeTable|Coins
+|33|41|50|57|66|38,051
+|52|65|78|91|104|59,794
+|80|100|120|140|160|92,410
+|106|132|159|185|212|112,307
+|132|165|198|231|264|152,204
+|158|197|237|276|316|182,101
+|184|230|276|322|368|211,998
+|212|265|318|371|424|244,614
+|238|297|357|416|476|274,511
+|264|330|396|462|528|304,408
+|290|362|435|507|580|334,305
+|316|395|474|553|632|364,202
+|344|430|501|602|688|396,818
+|370|462|555|647|740|426,715
+|396|461|594|693|792|457,012
+|416|520|624|728|832|479,862
+|433|541|649|757|866|498,865
+|445|556|667|778|890|513,132
+|454|567|681|794|908|523,600
+|459|573|668|803|918|529,360
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|3.24|4.05|4.86|5.67|6.48|4
+|3.46|4.33|5.21|6.06|6.93|4
+|3.58|4.49|5.38|6.27|7.17|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|4
+|3.97|4.96|5.97|6.96|7.95|4
+|4.11|5.15|6.17|7.20|8.22|5
+|4.26|5.32|6.39|7.46|8.52|5
+|4.41|5.52|6.62|7.73|8.82|5
+|4.56|5.70|6.84|7.98|9.12|5
+|4.72|5.91|7.10|8.27|9.45|5
+|4.89|6.12|7.33|8.56|9.78|5
+|5.07|6.35|7.61|8.88|10.14|6
+|5.24|6.54|7.86|9.17|10.47|6
+|5.42|6.76|8.13|9.48|10.83|6
+|5.61|7.02|8.42|9.82|11.22|6
+|5.80|7.26|8.71|10.15|11.61|6
+|6.00|7.50|9.00|10.50|12.00|6
+|6.23|7.79|9.35|10.89|12.46|7
+|6.44|8.04|9.66|11.27|12.87|7
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+<gallery>
+EpicTuskskiIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicTuskski.gif|[[Mute]]d Epic Tuskski
+EpicTuskskiEvolution.gif|[[Evolution]] animation
+Epic Tuskski Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Tuskski Release Promo.png|Release Promo
+March 2026 Lookahead - Epic Monster Haiku Hint.png|Haiku teaser from March 2026 Lookahead
+Epic Tuskski (Cloverspell 2026 Trailer).png|Epic Tuskski's appearance in [https://www.youtube.com/watch?v=eNcTyh0sY_o Spell Checkers]
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was first teased in March 2026 Lookahead video through a haiku.
+*Epic Tuskski was the penultimate [[Epic Monsters|Epic]] [[Fire Monsters|Fire]] monster to be released. 
+*Epic Tuskski can be seen cracking the ground during its playing animation on [[Faerie Island]].
+*Epic Tuskski's Permacold has traces of living ocean water, which could explain how the fossil is able to move and sing.<ref>https://www.youtube.com/watch?v=poHXK4rVl6c&t=33s</ref>
+
+==References==
+<references/>
+
+{{Navbox Monsters|Fire|Quint|Epic}}
+[[Category:3x3 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Air Element]]
+[[Category:Amber Island]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Epic Monsters]]
+[[Category:Fire Element]]
+[[Category:Fire Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Faerie Island]]
+[[Category:Quint Element Monsters]]
+[[Category:Water Element]]
+[[ru:Бивеньски#Эпический]]

@@ -1,0 +1,175 @@
+{{Infobox Monster
+|title              = Hawlo
+|image              = <gallery>
+Hawlo.png|Normal
+Hawlo (Old).png|Original Design
+</gallery>
+|element1            = Fire
+|element2            = Bone
+|class               = Magical
+|egg                 = {{Egg|Hawlo}}
+|msm portrait        = Hawlo
+|release date        = 2020-04-08
+|release version     = 2.3.9
+|island(s)           = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|available           = Level 9
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Noggin|Piney Tree|Thumpies Totem|Flappy Flag}}
+|liked by            = {{LikesList|Peckidna|Rare Hawlo}}
+|orb incubation time = {{TransposeTime}}
+|transpose price coin= 2,000,000
+|buying price gem    = 150
+|selling price coin  = 84,375
+|selling price shard = '''Nexus:'''<br>2,000
+|costumes            = {{CostumesList|Hawlo Knight}}
+|placement xp        = 5,000
+|monster names       = {{List|infobox=True|Barkolomew|Blumber|Burch|Chestknot|Chuck|Duglus|HawHawthorne|Lumbersmack|Maypul|Sproos}}
+|first discovered    = StarCam
+|rare version        = {{Imagelink|Rare Hawlo}}
+}}
+{{Quote|The Hawlo is 'knot' what it appears to be... but just what IS it? No one dares woodchip the chipper wood making up this percussive Monster's disguise to find out. Instead, its peers have chosen to accept Hawlo's perplexing presentation, and simply shake their trunk to the 'berry' delightful rhythm of its stump or admire its talent for pyrogravure.|Monster Bio}} 
+
+==Description==
+'''Hawlo''' is a Double-Element [[Magical Monsters|Magical Monster]] that is found on [[Bone Island]] and [[Magical Nexus]]. It was added on April 8th, 2020, during [[version 2.3.9]]. It is best obtained by breeding [[Kayna]] and [[Clackula]]. By default, its breeding time is 9 hours long. As a Double-Elemental, Hawlo does not have a high Coin production. The [[Goals|Goal]] for placing your first Hawlo rewards the player with 25,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Hawlo is obtained by Transposing by spending 2,000,000 {{Coins}} once fed to level 18. Its Transposing time is 1 day, 3 hours long. Unlike Bone Island, Hawlo does not produce currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Hawlo Memory Sample.mp3]]
+
+Instrument: Un-pitched Log Drums 
+
+Hawlo hits its stomach to create the sound of an un-pitched log drum.
+
+{{VSTHeader}}
+VST: PLAY<br/>
+Sound library: EastWest Stormdrum 2<br/>
+Path: Woods and Shakers<br/>
+Preset: 12 ft Log Drum
+
+==Breeding==
+'''Hawlo''' can be bred with the elements [[Fire]] ({{Fire}}) and [[Bone]] ({{Bone}}). There is only one breeding combination:
+{{BreedingCombo|Kayna|Clackula}}
+Note that breeding a Double-Element Bone Elemental is not a guaranteed success, as with all other Fire/Magical Double-Elementals.
+
+Hawlo can also be bred in breeding failures. Some combinations that result in a Hawlo in a breeding failure include:
+{{BreedingCombo|Hawlo|Rare Hawlo}}
+(Best choice, 100% chance of a Hawlo if [[Rare Hawlo]] is unavailable)
+{{BreedingCombo|Hawlo|Plinkajou}}
+(Good choice, very small chance of [[Plinkajou]], may result in [[Epic Clavavera]] if available.)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Noggin|Uuduk}}
+{{UsedInBreeding/Entry|Noggin|Rare Uuduk}}
+{{UsedInBreeding/Entry|Toe Jammer|Banjaw}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Banjaw}}
+{{UsedInBreeding/Entry|Fwog|Plinkajou}}
+{{UsedInBreeding/Entry|Fwog|Rare Plinkajou}}
+{{UsedInBreeding/Entry|Plinkajou|Epic Clavavera}}
+{{UsedInBreeding/Entry|Thrumble|Epic Withur}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Hawlo|Noggin|1||Piney Tree|13||Thumpies Totem|14||Flappy Flag|9|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Hawlo|Peckidna||Rare Hawlo|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Hawlo|Hawlo Knight|Creator}}<br>''Creator: LI6D''||25,000 {{Coins}}<br>12 {{Shards}}||18,750 {{Coins}}<br>2 {{Shards}}||October 1st, 2025<br>{{Version|5.0.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins 
+|  9| 11| 13| 15| 18|  512
+| 14| 17| 21| 24| 28|  805
+| 22| 27| 33| 38| 44|1,244
+| 29| 36| 43| 50| 58|1,646
+| 36| 45| 54| 63| 72|2,048
+| 43| 53| 64| 75| 86|2,450
+| 50| 62| 75| 87|100|2,852
+| 58| 72| 87|101|116|3,291
+| 65| 81| 97|113|130|3,693
+| 72| 90|108|126|144|4,095
+| 79| 98|118|138|158|4,497
+| 86|107|129|150|172|4,899
+| 94|117|141|164|188|5,338
+|101|126|151|176|202|5,740
+|108|135|162|189|216|6,148
+|113|141|169|197|226|6,455
+|117|146|175|204|234|6,711
+|120|150|180|210|240|6,903
+|122|152|183|213|244|7,044
+|123|153|184|215|246|7,121
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Syncopite|3}}
+{{ZappingEggs|Vessels|end=True|Edamimi|2|Candelavra|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+HawloIdle.gif|[[Idle Animations|Idle animation]]
+MutedHawlo.gif|[[Mute]]d Hawlo
+Hawlo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 77 (Summery Stickers).png|Sticker 77 (Summery Stickers)
+Sticker 118 (Winter Stickerland).png|Sticker 118 (Winter Stickerland)
+</gallery>
+===Parodies===
+<gallery>
+Hollow Knight Video Game Parody (November 2022).jpg|A ''[[wikipedia:Hollow Knight|Hollow Knight]]'' parody: Hawlo Knight
+</gallery>
+===Other===
+<gallery>
+Hawlo Portrait (Old).png|Hawlo's original portrait
+HawloWithOrb.png|Hawlo holding an orb from [[Magical Nexus]]
+Twitter Wallpaper 10.jpg|Hawlo and [[Furcorn]] wallpaper
+</gallery>
+
+==Notes==
+*Hawlo's name is a play on the word "hollow" (referring to how its trunk is hollow). It also may refer to the berries on its head, which appear similarly to hawthorn berries.
+**It, and Hawlo as a whole, may also be a homage to ''Hollow Knight'', the cherries being a nod to the development team, Team Cherry.
+*Initially, Hawlo had a leaf on its head, instead of the berries shown in its official renders and spoken about in its bio. This most likely had been a beta design for Hawlo, considering that it was changed a few hours later.
+**This makes it the first monster whose design was changed after release, with the second being [[Mammott]], the third being [[G'day]], the fourth being [[Jam Boree]], the fifth being [[Clavavera]], and the sixth being the minor form of [[Hairionette]].
+*Hawlo is unusual among other monsters in that, despite having plant-based characteristics (a hollow log covering it, and berries on top of that log), it ironically lacks the [[Plant Element]].
+**This is likely because the hollow log that it hides in is not part of its anatomy, but rather something that covers its body. This can be compared to [https://en.wikipedia.org/wiki/Hermit_crab hermit crabs] using abandoned [https://en.wikipedia.org/wiki/Mollusca mollusk] shells to cover the soft part of their bodies, yet the shells are not part of them.
+*While Hawlo's visual design seems to lack any traits relating to both of its elements, its description mentions that it has a talent for [[Wikipedia:Pyrography|pyrogravure]], the practice of creating art by decorating wood with burn marks.
+*Although usually being a monster that is not heard and used for background noise, the Bone Island OST heavily bass-boosts Hawlo, making it easier to hear.
+*Episode 5 of Quick Questions with Monster-Handler Tyson confirms that Hawlo has stage fright when playing its sound, so it hides in a hollow log.
+*Hawlo is the only Bone Magical to not duet with [[HippityHop]] on [[Magical Nexus]].
+*Hawlo is the only Magical to not appear on the island at the end of the [[Magical Nexus]] trailer.
+*The name of Hawlo's "Hawlo Knight" costume is a reference to the game ''Hollow Knight''.
+
+{{Navbox Monsters|Magical|Double}}
+[[Category:Fire Element]]
+[[Category:Bone Element]]
+[[Category:Double Element Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Bone Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Nexus]]
+[[Category:2 Beds]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]
+[[ru:Пустал]]
+[[Category:Collaborations]]

@@ -1,0 +1,106 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Earth
+|element2           = Cold
+|element3           = Faerie
+|class              = Epic
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2026-07-15
+|release version    = 5.5.0
+|island(s)          = {{IslandsList|Faerie Island|Magical Nexus|Mirror Faerie Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 1 x 1
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|La|Spatial Sapling|Cave Crystal Teleporter|Optiglowbe}}
+|buying price gem   = 1,000
+|transpose price gem= 40
+|selling price coin = 750,000
+|selling price shard= '''Nexus:'''<br>9,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Arvovere|Filleas|Girr'ick|Glurrea|Leppotta|MyLyBy|Odaktiz|PurPurr|Strofia|Vhirrecent}}
+|first discovered   = !Pabski
+|regular version    = {{Imagelink|Cantorell}}
+|rare version       = {{Imagelink|Rare Cantorell}}
+}}
+{{Quote|Among the broader family of Sporechids, the Epic Cantorell holds a unique place in the natural lifecycle of its [[Faerie Island|home island]]. While all Cantorells connected to the mycelial network contribute to the breakdown and eventual recycling of fallen trees and biological material, Epic Cantorells have adapted to one species in particular, attaching themselves to errant [[Spatial Sapling|Spatial Saplings]]. These fungal wonders slowly break down the lignin within fallen saplings, causing them to grow and multiply prodigiously. Beyond their rapid growth, a hearty diet of green glowing goo has had some interesting effects on this Epic Magical. To counterbalance their vigorous replication rate, the fruiting bodies of Epic Cantorells are relatively short-lived, sprouting quickly and receding in a flash. In taking on the characteristic glow of their fallen hosts, dense clusters harmoniously pop up, bathing their surroundings in a magical light.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Epic Monsters|Epic]] [[Magical Monsters|Magical Monster]]. It was added alongside [[The Inflatterer]] and [[Epic Wheezel]] on July 15th, 2026, during [[version 5.5.0]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Clavi Gnat]] and [[HippityHop]]. By default, its breeding time is 2 days, 12 hours, and 32 minutes long. As an Epic Monster, {{PAGENAME}} has a rather good Coin production. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by transposing by spending 40 Diamonds ({{Diamonds}}) once fed to level 18. Its transposing time is 3 days, 6 hours, and 32 minutes long. Unlike Faerie Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Clavi Gnat|HippityHop}}
+
+===Availability===
+{{Availability|Epic Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|La|10||Spatial Sapling|21||Cave Crystal Teleporter|10||Optiglowbe|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|18|22|27|31|36|10,176
+|28|35|42|49|56|15,991
+|44|55|66|77|88|24,713
+|58|72|87|101|116|32,709
+|72|90|108|126|144|40,704
+|86|107|129|150|172|48,699
+|100|125|150|175|200|56,695
+|116|145|174|203|232|65,417
+|130|162|195|227|260|73,413
+|144|180|216|252|288|81,408
+|158|197|237|276|316|89,403
+|172|215|258|301|344|97,399
+|188|235|282|329|376|106,121
+|202|252|303|353|404|114,117
+|216|270|324|378|432|122,219
+|227|283|340|397|454|128,330
+|236|295|354|413|472|133,412
+|243|303|364|425|486|137,227
+|248|310|372|434|496|140,027
+|250|312|375|437|500|141,567
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+<gallery>
+EpicCantorellIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicCantorell.gif|[[Mute]]d Epic Cantorell
+Epic Cantorell Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Cantorell Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Epic Cantorell currently holds the record for the longest orb incubation time out of all Monsters on [[Magical Nexus]], at 3 days, 6 hours and 32 minutes.
+*Similar to [[Epic Cherubble]] compared to its [[Cantorell|Common]] and [[Rare Cantorell|Rare variants]], the small head of Epic Cantorell closes its eyes all the time when [[mute]]d.
+
+{{Navbox Monsters|Magical|Triple|Epic}}
+[[Category:1x1 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Epic Monsters]]
+[[Category:Faerie Element]]
+[[Category:Faerie Island]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Triple Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Ушемор#Эпический]]

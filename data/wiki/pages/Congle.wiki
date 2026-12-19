@@ -1,0 +1,277 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Congle
+|image               = Congle.png
+|element1            = Air
+|element2            = Water
+|element3            = Cold
+|class               = Natural
+|egg                 = {{Egg|Congle}}
+|msm portrait        = Congle
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Cold Island|Air Island|The Colossingum|Gold Island|Fire Oasis|Tribal Island|Composer Island|Mirror Cold Island|Mirror Air Island}}
+|available           = Level 7
+|beds required       = 3
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Potbelly|T-Rox|Boskus|Fossil-osaurus|Guitree|Meldablend}}
+|liked by            = {{LikesList|Potbelly|T-Rox|Phangler|Rare Congle}}
+|buying price gem    = 50
+|buying price gem 2  = '''Colossingum:'''<br>60
+|buying price coin 4 = '''Composer:'''<br>8,000
+|selling price coin  = 18,750
+|selling price coin 2= '''Composer:'''<br>6,000
+|costumes            = {{CostumesList|Ten Gallon Hat|Monster Mothma|Water-shellon|Catch of the Day|Playground Calico|Playground Snow Crab|Giddy Giftwrap|Beat Poet|Chick 'n' Chokk}}
+|placement xp        = 11,000
+|monster names       = {{List|infobox=True|Alger|Bartel|Bubb|Dory|Egbert|Ennis|Enola|Garlan|Jorak|Nestor|Reuvin|Sanderson|Tido|Vilbur|Xander}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Congle}}
+|epic version        = {{Imagelink|Epic Congle}}
+|dawn of fire version= {{Imagelink/DoF|Congle|Young|size=60px}}
+|composer version    = {{Imagelink|Congle|Composer|size=60px}}
+|playground version  = {{Imagelink|Congle|Playground|size=60px}}
+}}
+{{Quote|So that's what happens to the shells when Monsters hatch! Congles are great recyclers, and use a lot of drums. Eggshells can only stand so much pounding, after all.|Monster Bio}}
+
+==Description==
+'''Congle''' is a Triple-Element Monster that is first unlocked on [[Cold Island]]. It is best obtained by breeding two Monsters that have the combined Elements of [[Cold Element|Cold]], [[Water Element|Water]], and [[Air Element|Air]]. By default, its breeding time is 12 hours long. As a Triple-Elemental, Congle does not have a high Coin production. The [[Goals|Goal]] for placing your first Congle rewards the player with 25,000 Coins ({{Coins}}). Additionally, placing a Congle on [[Gold Island]] for the first time rewards the player with 2,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio samples:
+
+Conga (Memory Game; Cold Island): [[File:Congle Memory Sample.mp3]]
+
+Vocal (Tribal Island): [[File:Congle Voice Tribal.mp3]]
+
+Voice actor: [[Dave Kerr]] (Tribal Island)<br>Instrument: Conga drum/Dununba/Djembe/Tabla<br>Performer: Dave Kerr (probably) (Cold Island, Air Island)
+
+Congle's contribution to an Island's song is a conga drum sound.
+
+On [[Tribal Island]], Congle sings, "Come on, let's go!" with [[PomPom]], in addition to playing the conga.
+
+{{VSTHeader}}
+;Fire Oasis
+VST: Kontakt<br>
+'''Lower drums'''<br>
+Sound library: West Africa<br>
+Preset: Dunun (Dununba)<br>
+'''Higher drums'''<br>
+Sound library: Kontakt Factory Library 1/2<br>
+Path: World (Factory 1)/Acoustic (Factory 2) > 8 - Percussion (Factory 1)/9 - Percussion (Factory 2)<br>
+Preset: Djembe
+
+;Tribal Island
+DAW: Cubase<br>
+Loops & Samples Pack: Loop Mash Factory Library<br>
+Loop: 34_tabla
+
+;Gold Island
+VST: HALion 4<br>
+Sound library: HALion Sonic Factory<br>
+Preset: Standard Dry Kit
+
+==Breeding==
+'''Congle''' can be bred using Monsters that combine to provide all the Elements of [[Air Element|Air]], [[Water Element|Water]], and [[Cold Element|Cold]]. Possible combinations:
+{{BreedingCombo|Maw|Tweedle|Top}}
+{{BreedingCombo/Entry|Pango|Toe Jammer}}
+{{BreedingCombo/Entry|Quibble|Mammott|End}}
+:''Of these, [[Pango]] + [[Toe Jammer]] is the best combination, as failing and breeding a Toe Jammer lets you retry the combo almost instantly. [[Maw]] + [[Tweedle]] is a close second, because it has low average times in case of failure.''
+
+Congle can also be bred in breeding failures. Some combinations that result in a Congle in a breeding failure include:
+{{BreedingCombo|Congle|Rare Congle}}
+(Best choice, 100% chance of a Congle if Rare Congle is unavailable)
+{{BreedingCombo|Congle|Deedge|Top}}
+{{BreedingCombo/Entry|Congle|Riff|End}}
+(Good choice, 1% chance of a [[Grumpyre]]/[[Reebro]])
+{{BreedingCombo|Congle|Toe Jammer}}
+(Good choice, slight chance of Congle, good if Toe Jammer eggs can be deposited)
+{{BreedingCombo|Congle|Sneyser}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Potbelly|Deedge}}
+{{UsedInBreeding/Entry|Potbelly|Rare Deedge}}
+{{UsedInBreeding/Entry|Noggin|Riff}}
+{{UsedInBreeding/Entry|Noggin|Rare Riff}}
+{{UsedInBreeding/Entry|Kayna|Sneyser}}
+{{UsedInBreeding/Entry|Kayna|Rare Sneyser}}
+<!-- Ethereals -->
+{{UsedInBreeding/Entry|Deedge|Grumpyre}}
+{{UsedInBreeding/Entry|Deedge|Rare Grumpyre}}
+{{UsedInBreeding/Entry|Riff|Reebro}}
+{{UsedInBreeding/Entry|Riff|Rare Reebro}}
+<!-- Rare Singles -->
+{{UsedInBreeding/Entry|Bowgart|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Bowgart|Rare Mammott}}
+{{UsedInBreeding/Entry|Spunge|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Spunge|Rare Tweedle}}
+{{UsedInBreeding/Entry|Thumpies|Rare Tweedle}}
+{{UsedInBreeding/Entry|Thumpies|Rare Mammott}}
+{{UsedInBreeding/Entry|T-Rox|Rare Mammott}}
+{{UsedInBreeding/Entry|T-Rox|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Scups|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Scups|Rare Tweedle}}
+{{UsedInBreeding/Entry|PomPom|Rare Tweedle}}
+{{UsedInBreeding/Entry|PomPom|Rare Mammott}}
+{{UsedInBreeding/Entry|Woolabee|Rare Mammott}}
+{{UsedInBreeding/Entry|Woolabee|Rare Tweedle}}
+{{UsedInBreeding/Entry|Whaddle|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Whaddle|Rare Tweedle}}
+{{UsedInBreeding/Entry|Wynq|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Wynq|Rare Mammott}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Furcorn|Epic Bowgart}}
+{{UsedInBreeding/Entry|Oaktopus|Epic Thumpies}}
+{{UsedInBreeding/Entry|Dandidoo|Epic Quibble}}
+{{UsedInBreeding/Entry|Drumpler|Epic Cybop}}
+{{UsedInBreeding/Entry|Fwog|Epic T-Rox}}
+{{UsedInBreeding/Entry|Cybop|Epic Pango}}
+{{UsedInBreeding/Entry|Boskus|Epic Wynq}}
+{{UsedInBreeding/Entry|Phangler|Epic Whaddle}}
+{{UsedInBreeding/Entry|Glowl|Epic Phangler}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Thumpies|Yool}}
+{{UsedInBreeding/Entry|Thumpies|Rare Yool}}
+{{UsedInBreeding/Entry|Thumpies|bbli$zard}}
+{{UsedInBreeding/Entry|Woolabee|Cherubble}}
+{{UsedInBreeding/Entry|Woolabee|Rare Cherubble}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Congle|Potbelly|9|{{LikesIslands|Cold Island}}|T-Rox|7|{{LikesIslands|Air Island}}|Boskus|9|{{LikesIslands|Fire Oasis}}|Fossil-osaurus|17||Guitree|16||Meldablend|5|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Congle|Potbelly|{{LikesIslands|Cold Island}}|T-Rox|{{LikesIslands|Air Island}}|Phangler|{{LikesIslands|Fire Oasis}}|Rare Congle|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Congle|Ten Gallon Hat}}||'''Full'''<br>56,250 {{Coins}}<br>75 {{Medals}}<br>'''Discounted'''<br>37,500 {{Coins}}||28,125 {{Coins}}||September 14th, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Congle|Monster Mothma}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||January 15th, 2021<br>{{version|3.0.3}}
+|-
+|{{Imagelink|Congle|Water-shellon}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||July 30th, 2021<br>{{version|3.2.2}}
+|-
+|{{Imagelink|Congle|Catch of the Day}}||'''Full'''<br>37 {{Diamonds}}<br>'''Discounted'''<br>25 {{Diamonds}}||45,875 {{Coins}}||February 6th, 2025<br>{{version|4.6.2}}
+|-
+|{{Imagelink|Congle|Playground Calico}}||10 {{Diamonds}}||18,750 {{coins}}||November 10th, 2021<br>{{version|3.3.2}}
+|-
+|{{Imagelink|Congle|Playground Snow Crab}}||15 {{Diamonds}}||28,125 {{coins}}||September 18th, 2024<br>{{version|4.4.0}}
+|-
+|{{Imagelink|Congle|Giddy Giftwrap|Festival of Yay}}||25 {{Diamonds}}||45,875 {{Coins}}||December 8th, 2021<br>{{version|3.3.3}}
+|-
+|{{Imagelink|Congle|Beat Poet|Season of Love}}||25 {{Diamonds}}||45,875 {{Coins}}||February 5th, 2025<br>{{version|4.6.2}}
+|-
+|{{Imagelink|Congle|Chick 'n' Chokk|Eggs-Travaganza}}||25 {{Diamonds}}||45,875 {{Coins}}||March 30th, 2022<br>{{version|3.4.1}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 6|  7|  9| 10| 12| 3,600
+|10| 12| 15| 17| 20| 5,760
+|14| 17| 21| 24| 28| 8,640
+|19| 23| 28| 33| 38|11,520
+|24| 30| 36| 42| 48|14,400
+|29| 36| 43| 50| 58|17,280
+|34| 42| 51| 59| 68|20,160
+|38| 47| 57| 66| 76|23,040
+|43| 53| 64| 75| 86|25,920
+|48| 60| 72| 84| 96|28,800
+|53| 66| 79| 92|106|31,680
+|58| 72| 87|101|116|34,560
+|62| 77| 93|108|124|37,440
+|67| 83|100|117|134|40,320
+|72| 90|108|126|144|43,200
+|75| 93|112|131|150|45,360
+|78| 97|117|136|156|47,174
+|80|100|120|140|160|48,589
+|82|102|123|143|164|49,561
+|83|103|124|145|166|50,057
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Creepuscule|8|Dwumrohl|4|Zynth|1}}
+{{ZappingEggs|Celestials|Galvana|3|Hornacle|3|Vhamp|3|Attmoz|2|Glaishur|2|Loodvigg|2}}
+{{ZappingEggs|Adult Celestials|Adult Hornacle|2|Adult Glaishur|2|Adult Vhamp|2|Adult Galvana|2|Adult Loodvigg|2|Adult Attmoz|2}}
+{{ZappingEggs|Vessels|end=True|Glowl|1|Repatillo|5|Woolabee|4|Flum Ox|4|Sneyser|1|Bowhead|1|Tuskski|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+CongleIdle.gif|[[Idle Animations|Idle animation]]
+MutedCongle.gif|[[Mute]]d Congle
+Congle Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Concept Art===
+<gallery>
+Congle, Pummel, and Clamble Concept Art.png|Concept art
+Clamble Concept Art.png|Ditto but with [[Clamble]]
+</gallery>
+===Parodies===
+<gallery>
+The Garfield Movie Film Parody.png|A ''[[wikipedia:The Garfield Movie|The Garfield Movie]]'' parody: The Congle Movie
+Jingle All the Way Film Parody (December 2018).jpg|A ''[[wikipedia:Jingle All the Way|Jingle All the Way]]'' parody: Congle All the Way
+</gallery>
+===Other===
+<gallery>
+Congle (Fan Kit).png|Congle's fan kit render, which has different shading on its body
+Meet the Monsters Congle.jpg|[[Meet the Monsters]]
+Meet the Monsters Obscured 13.jpg|Meet the Monsters silhouette
+Congle Board Game Promo Card (Balancing).png|Promo Card
+Congle Board Game Concept Art Promo Card.png|Promo Card with concept arts
+Congle iOS sticker.gif|Waving Congle (iOS sticker)
+Epic Congle Teaser.gif|Congle and Rare Congle being hatched from their unusually large eggs
+Congle Without Drum.jpeg|Congle without the drum
+CongleCaked.png|Congle getting caked as a result of one of Hoola's pranks
+Pop Quiz - Congle (7.30.22).jpg|Congle presenting the Monsterple Choice pop quiz
+Upcycling Day.png|Upcycling Day
+Opposite Day.png|Opposite Day
+Sheetmusic Congle Cold 1.png|Cold Island sheet music
+</gallery>
+
+==Notes==
+*Congle's name is a reference to the instrument called a [[wikipedia:Conga|conga]], which has the same sound as Congle's membranophone.
+**Congle's name may also be a reference to Dongle from [[Fling a Thing!]], who has a similar color scheme to Congle.
+*Congle shares the name "Xander" with [[Ghazt]].
+**It also shares the name "Enola" with [[Pango]].
+*Congle has the highest maximum income value of the three-Element Natural Monsters. This may be because the Elements which it possesses are the top 3 highest-income Natural Single-Element Monsters.
+*Ironically, Congle, [[Gobbleygourd]], and [[Mimic/DoF|Mimic in Dawn of Fire]] are the only Monsters in the entire franchise to feature actual eggs in their egg designs.
+*Congle is one of the few Monsters to both sing and play an instrument, though it only does so on [[Tribal Island]].
+**It is also among the few Monsters that have spoken English words.
+*Congle on [[Tribal Island]] has the shortest track in My Singing Monsters, excluding any [[The Colossingum|Colossingum]], [[Composer Island]], and [[Dipsters|Dipster]] tracks.
+*A baby Congle is called a "congling."
+
+{{Navbox Monsters|Natural|Triple}}
+[[Category:Air Element]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Gold Island]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:Fire Oasis]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:Common Monsters]]
+[[ru:Конгушка]]

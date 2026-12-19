@@ -1,0 +1,99 @@
+{{Infobox Monster
+|title                 = Epic Zynth
+|image                 = Epic Zynth.png
+|element1              = Electricity
+|class                 = Epic
+|subclass              = Supernatural
+|msm portrait          = Epic Zynth
+|release date          = 2025-04-16
+|release version       = 4.8.0
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 2 x 2
+|selling price coin    = 254,001 
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox}}
+|negative polarity from= Epic Astropod
+|positive polarity from= Epic Gheegur
+|negative polarity to  = Unreleased
+|positive polarity to  = Epic Dermit
+|unlock price key      = 3
+|fill price gem        = 1,400
+|fill price wildcard   = 34
+|limit                 = 1
+|monster names         = See [[Zynth]]
+|first discovered      = SuperCart9
+|regular version       = {{Imagelink|Zynth}}
+|rare version          = {{Imagelink|Rare Zynth}}
+}}
+{{Quote|Is that a rock? Or a rock lobster? Neither, it's the Epic Zynth! Some have purported that this Epic Wublin and a certain [[Oogiddy|Poison Quad]] from [[Ethereal Island|Zarroë's]] [[Ethereal Workshop|Workshop]] share a few too many traits for it to be a coincidence: the multiple eyes and distinctive 'raptor arms' posture, to name a few. The allegation of creative plagiarism alone is enough to scandalize - but it's just a happy accident, the [[Wubbox]] assures you!|Monster Bio}}
+==Description==
+'''Epic Zynth''' is an [[Epic Monsters|Epic]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Rare Spytrap]], [[Epic Brump]], [[Epic Poewk]], [[Epic Thwok]], [[Epic Dwumrohl]], and [[Rare Roarick]] on April 16th, 2025 during [[Version 4.8.0]]. As an Epic Wublin, it is obtained by evolving a [[Rare Zynth]] by spending 3 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Epic Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+Epic Zynth is obtained by evolving its [[Rare Zynth|Rare variant]] using 3 Keys ({{Keys}}). Then, you will be able to fill up the Rare Wublin again, using eggs of the Epic variant of the Common Monster, plus some Epic Fire Monster eggs. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Epic Pango|1|Epic Oaktopus|1|Epic Drumpler|1|Epic Maw|1|Epic Congle|1|Epic T-Rox|1|Epic Phangler|1}}
+{{DiamondFilling|Epic Wublin|1,400|34}}
+
+==Income==
+{{IncomeHeader/Wublin|epic|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Epic Zynth is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Epic Zynth's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|TBD%
+|TBD%
+|TBD%
+|TBD%
+|TBD
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Epic Astropod|Epic Gheegur|Unreleased|Epic Dermit}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicZynthIdle.gif|[[Idle Animations|Idle animation]]
+EpicZynthEvolution.gif|[[Activating#Evolution|Evolution]] animation
+Epic Zynth Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+MutedEpicZynth.gif|[[Mute]]d Epic Zynth
+Epic Wublins Release Promo.png|Release Promo
+Secret Sauce 2025 Sale Promo (Epic Zynth).png|"Secret Sauce" promotion
+</gallery>
+
+===Other===
+<gallery>
+Epic Zynth Teaser.png|Teaser in Eggs-Travaganza 2025 Monster-Handler Short
+Epic Zynth Post.png|Epic Zynth featured in a social media post
+</gallery>
+
+==Notes==
+* Its bio references the song [[wikipedia:Rock_Lobster|Rock Lobster]] by [[wikipedia:The_B-52s|The B-52's]], which was associated with a popular trend where people would sing the song around the time Epic Zynth was released. 
+** Its bio also mentions its resemblance to [[Oogiddy]].
+*The bio's mention of a "Happy Accident" could be a reference to famous artist [https://en.wikipedia.org/wiki/Bob_Ross Bob Ross], who was known for saying "There are no mistakes, just happy little accidents."
+{{Navbox Monsters|Supernatural|Epic|Wublin}}
+[[Category:Supernatural Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[ru:Зинт#Эпический]]

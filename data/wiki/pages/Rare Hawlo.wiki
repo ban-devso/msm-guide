@@ -1,0 +1,118 @@
+{{Infobox Monster
+|title              = Rare Hawlo
+|image              = Rare Hawlo.png
+|element1           = Fire
+|element2           = Bone
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|Rare Hawlo}}
+|msm portrait       = Rare Hawlo
+|release date       = 2022-03-02
+|release version    = 3.4.0
+|island(s)          = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2x2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Hawlo|Mount Knottshurr|Reflecting Pool|Cold Globe}}
+|liked by           = {{LikesList|Peckidna}}
+|transpose price gem= 10
+|buying price gem   = 250
+|selling price coin = 187,500
+|selling price shard= '''Nexus:'''<br>4,000
+|placement xp       = 5,000
+|monster names      = {{List|infobox=True|Bblu|Cyaan|Deego|Dennim|Empyrea|Kobalt|Lapys|Nayvy|Quoyse|Welkyn}}
+|first discovered   = Hermano
+|regular version    = {{Imagelink|Hawlo}}
+}}
+{{Quote|Living so far underground has its downsides, and one of those is seldom (if ever) seeing the sky. The striped subspecies of [[Hawlo]], seeking to make the dimly-lit ambience of [[Bone Island]] more comfortable for all Monsters, crafts its disguise from the Azurewood tree. Staring at the grain of the wood produces a mesmerizing effect that mimics the actual blue sky far above, but staring too long induces a suggestible, hypnotic state in some. Best enjoyed in moderation.|Monster Bio}}
+
+==Description==
+'''Rare Hawlo''' is a Double-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Ffidyll]] on March 2nd, 2022 during [[Version 3.4.0]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 12 hours and 30 minutes long. Although a Rare Monster, Rare Hawlo does not have high Coin production.
+
+On [[Magical Nexus]], Rare Hawlo is obtained by Transposing by spending 10 Diamonds ({{Diamonds}}) once fed to level 18. Its Transposing time is 1 day, 6 hours, 30 minutes long. Unlike Bone Island, Rare Hawlo does not produce Currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Hawlo''' can be bred the same way as a Common [[Hawlo]]. The combination is:
+{{BreedingCombo|Kayna|Clackula}}
+
+Any kind of breeding attempt which includes a Common Hawlo may fail, and give a Rare Hawlo as a result instead of the Common Hawlo. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Hawlo|Plinkajou}}
+''(Best choice, slight chance of getting a [[Plinkajou]], may result in an [[Epic Clavavera]] if available.)''
+{{BreedingCombo|Hawlo|Noggin}} 
+''(Good choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or [[Celestials|Celestial]], chance of getting an [[Uuduk]].)''
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Hawlo and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Hawlo is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|Rare Hawlo|Hawlo|9||Mount Knottshurr|16||Reflecting Pool|6||Cold Globe|16|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|671
+|16|20|24|28|32|1,054
+|25|31|37|43|50|1,629
+|33|41|49|57|66|2,156
+|41|51|61|71|82|2,683
+|49|61|73|85|98|3,210
+|57|71|85|99|114|3,737
+|66|82|99|115|132|4,312
+|74|92|111|129|148|4,839
+|82|102|123|143|164|5,366
+|90|112|135|157|180|5,893
+|98|122|147|171|196|6,420
+|107|133|160|187|214|6,995
+|115|143|172|201|230|7,522
+|123|153|184|215|246|8,056
+|129|161|193|225|258|8,549
+|134|167|201|234|268|8,794
+|138|172|207|241|276|9,046
+|141|176|211|246|282|9,231
+|143|178|214|250|286|9,333
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Syncopite|2|Adult Loodvigg|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Hawlo is not required for the Celestial to ascend.
+
+==Gallery==
+<gallery>
+RareHawloIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareHawlo.gif|[[Mute]]d Rare Hawlo
+Rare Hawlo Discovery Screen.png|[[Discovery Screens|Discovery Screen}}
+Rare Hawlo Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Rare Hawlo is the first Double-Element Rare Magical to be released on Bone Island.
+*There used to be a typo in the Rare Hawlo's bio where it said "mimcs" instead of "mim'''i'''cs."
+*Unlike its Common variant, Rare Hawlo doesn't have stage fright and appreciates other Monsters looking at its Azurewood. This has been confirmed in Episode 5 of [[Quick Questions]] with Monster-Handler Tyson.
+
+{{Navbox Monsters|Magical|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Bone Island]]
+[[Category:Magical Nexus]]
+[[Category:Fire Element]]
+[[Category:Bone Element]]
+[[Category:Double Element Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:2 Beds]]
+[[ru:Пустал#Редкий]]

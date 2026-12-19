@@ -1,0 +1,97 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Electricity
+|class                 = Epic
+|subclass              = Supernatural
+|msm portrait          = {{PAGENAME}}
+|release date          = 2026-03-11
+|release version       = 5.3.1
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 3 x 3
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|negative polarity from= Epic Dwumrohl
+|positive polarity from= Epic Pixolotl
+|negative polarity to  = Epic Dwumrohl
+|positive polarity to  = Epic Brump
+|wublin inventory      = {{EggInventoryInfobox}}
+|unlock price key      = 5
+|fill price gem        = 1,600
+|fill price wildcard   = 48
+|selling price coin    = 1,545,252
+|limit                 = 1
+|monster names         = See [[Fleechwurm]]
+|first discovered      = jakezesnake
+|regular version       = {{Imagelink|Fleechwurm}}
+|rare version          = {{Imagelink|Rare Fleechwurm}}
+}}
+{{Quote|Steptanium is the construction material of choice for both the [[Wubbox]] and [[Clubbox]], due to its ability to easily conduct [[Electricity Element|Electricity]], as well as its unique metaphysical quality of containing vast, almost inconceivably-sized spaces within. When it came time to design the Epic Fleechwurm, the Wubbox chose to utilize a rare Steptanium alloy to bring to life an ornate work of art, with tinted glass highlights for good measure.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Faesoddoid Fungus]], [[Epic Floot Fly]], and [[Epic Tuskski]] on March 11th, 2026, during [[version 5.3.1]]. As an Epic Wublin, it is obtained by evolving a [[Rare Fleechwurm]] by spending 5 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Epic Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+{{PAGENAME}} is obtained by evolving its [[Rare Fleechwurm|Rare variant]] using 5 Keys ({{Keys}}). Then, you will be able to fill up the Rare Wublin again, using eggs of the Epic variant of the Common Monster, plus some Epic Fire Monster eggs. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Epic Dandidoo|1|Epic Furcorn|1|Epic Reedling|1|Epic Spunge|1|Epic Pummel|1|Epic Shellbeat|1|Epic Quarrister|1|Epic Phangler|1}}
+{{DiamondFilling|Epic Wublin|1,600|48}}
+
+==Income==
+{{IncomeHeader/Wublin|epic|3x3}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for {{PAGENAME}} is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |{{PAGENAME}}'s Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|TBD%
+|TBD%
+|TBD%
+|TBD%
+|TBD
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Epic Dwumrohl|Epic Pixolotl|Epic Dwumrohl|Epic Brump}}
+
+==Gallery==
+<gallery>
+EpicFleechwurmIdle.gif|[[Idle Animations|Idle animation]]
+EpicFleechwurmEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedEpicFleechwurm.gif|[[Mute]]d Epic Fleechwurm
+Epic Fleechwurm Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Fleechwurm Release Promo.png|Release Promo
+Secret Sauce 2026 Sale Promo (Epic Fleechwurm).png|"Secret Sauce" Promo
+March 2026 Lookahead - Epic Fleechwurm Moodboard.png|Moodboard from March 2026 Lookahead video, hinting Epic Fleechwurm's design
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s design was first teased in March 2026 Lookahead video through a moodboard that features various Turkish lamps, stained glass, and green color palette.
+*{{PAGENAME}}'s design was inspired by [[Epic Strombonin]]'s Fleech companion and the green hues of [[Cloverspell]].<ref>https://www.youtube.com/watch?v=poHXK4rVl6c&t=124s</ref>
+
+==References==
+<references/>
+
+{{Navbox Monsters|Supernatural|Epic|Wublin}}
+[[Category:3x3 Sized Monsters]]
+[[Category:Electricity Element]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Unbreedable]]
+[[Category:Wublin Island]]
+[[ru:Червеугодник#Эпический]]

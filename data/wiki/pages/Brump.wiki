@@ -1,0 +1,208 @@
+{{Infobox Monster
+|title                 = Brump
+|image                 = <gallery>
+Brump.png|Active
+Brump (Inactive).png|Inactive
+</gallery>
+|release date          = 2016-03-24
+|release version       = 1.4.0
+|msm portrait          = Brump
+|available             = Level 13
+|island(s)             = {{IslandsList|Wublin Island}}
+|beds required         = N/A
+|element1              = Electricity
+|class                 = Supernatural
+|subclass              = Wublin
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=2}}
+|negative polarity from= Blipsqueak
+|positive polarity from= Fleechwurm
+|negative polarity to  = Astropod
+|positive polarity to  = Poewk
+|buying price coin     = 2,000
+|fill price gem        = 240
+|fill price wildcard   = 8
+|selling sleeping      = 1,500
+|selling awake         = 55,000
+|placement xp          = 1
+|monster names         = {{List|infobox=True|Blech|Blot|Dregg|Fluunder|Glaeg|Gugg|Gullp|Heeve|Hoest|Orri Fees|Oss|Porr|Pluggz|Ralph|Zimple}}
+|epic version          = {{Imagelink|Epic Brump}}
+|rare version          = {{Imagelink|Rare Brump}}
+}}
+{{Quote|Eww. Almost unique among [[Wublins]], this Monster's appearance definitely brings to mind the eggs used to wake it... and also elicits a gag reflex. The Brump uses its [[Furcorn]]-like headstalks and [[Fwog]]gy feet to forage for food. It's pretty nasty, but presumably like you, we just can't seem to look away.|Monster Bio}}
+
+==Description==
+'''Brump''' is a [[Supernatural Monsters|Supernatural Monster]] exclusive to [[Wublin Island]]. It was added alongside [[Zynth]], [[Poewk]], [[Thwok]], and [[Dwumrohl]] on March 24th, 2016, during [[version 1.4.0]]. Brump is obtained by being purchased in the [[Market]] for 2,000 Coins ({{Coins}}) as an inactive statue, which can be woken up by zapping all required Monster eggs into it. It has the lowest Currency production compared to other Wublins. The [[Goals|Goal]] for placing your first Brump rewards the player with 2,000 Experience ({{XP}}).
+
+==Song==
+[[File:Brump Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]]
+
+Brump sings in a raspy, digitally altered tone. It repeatedly says "Wake up the Wublins."
+
+==Powering Up==
+The allotted time to fill a Brump in order for it to activate is 2 days. If the inventory is not completed in time, then the Brump resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Furcorn|6|Fwog|2}}
+{{DiamondFilling|Wublin|240|8}}
+
+==Income==
+{{IncomeHeader/Wublin|wublin|2x2}}
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The Currency for Brump is randomly selected from the 4 Currencies it can produce. The chances to get each Currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{|class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+style="text-align:center"|Brump's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds
+!Datapoints
+|-
+|32.46%
+|31.67%
+|32.33%
+|3.53%
+|3,795
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Blipsqueak|Fleechwurm|Astropod|Poewk}}
+
+==Strategy==
+:''The following section details strategy for powering up {{PAGENAME}}, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+It is recommended to have at least Cold Island unlocked, but Brump can be powered up with only Plant Island. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s.
+
+The following strategies require zapping eggs twice per day, once in the morning and once at night. More than two Monsters may be included in a day if it has a lower breeding time. For Fwog, the player will need to return to the game to zap it in 30 minutes.
+
+===Beginner Strategy===
+If you have only one Breeding Structure on the Natural Islands, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="3"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Prebreeding
+!style="text-align:center"|Day 1
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Furcorn|size=50px}}
+|{{EggLink|Furcorn|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Furcorn|size=50px}}
+|{{EggLink|Furcorn|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Fwog|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Fwog|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Furcorn|size=50px}}
+|{{EggLink|Furcorn|size=50px}}
+|}
+
+===Intermediate Strategy===
+If you have the requirements for the "Beginner" strategy, as well as owning the Magical and Legendary Islands, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="3"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Prebreeding
+!style="text-align:center"|Day 1
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Furcorn|size=50px}}
+|{{EggLink|Furcorn|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Furcorn|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Fwog|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Fwog|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Furcorn|size=50px}}
+|-
+|{{IslandLink|Shugabush Island}}
+|{{EggLink|Furcorn|size=50px}}
+|-
+|{{IslandLink|Light Island}}
+|{{EggLink|Furcorn|size=50px}}
+|}
+
+===Advanced Strategy===
+If you have all of the requirements for the previous strategies, as well as owning the Mirror Islands and having Bonus Structures (in this scenario, the former won't be necessary for {{PAGENAME}}), breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="3"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Prebreeding
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Furcorn|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Furcorn|2|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Fwog|2|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Furcorn|2|size=50px}}
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+BrumpIdle.gif|[[Idle Animations|Idle animation]]
+BrumpWakingUp.gif|[[Waking Up]]
+MutedBrump.gif|[[Mute]]d Brump
+Brump Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Wublin Island Release Promo.jpg|Wublin Island Release Promo featuring Brump among other Monsters
+Sticker 72 (Sticker Symphony).png|Sticker 72
+</gallery>
+
+===Concept Art===
+<gallery>
+Wublins Concept Art.png|Concept Art
+Wublins Concept Art 2.png|Ditto
+</gallery>
+===Merchandise===
+<gallery>
+Wake Up The Wublins Brump T-Shirt.jpg|T-shirt
+</gallery>
+
+==Notes==
+*Brump's name may come from the slang word "brump," which means something that lacks social skills but is still tolerable, as stated in its description.
+*There used to be a typographical error in "and also '''illicits''' a gag reflex" in Brump's biography. "Illicit" is an adjective describing something that is illegal. The correct word is "elicit," meaning to inspire or provoke, which meant, for a while, it was saying "It also makes gagging against the law." This was corrected to "and also '''elicits''' a gag reflex" in a later update.
+*Brump was the first Monster ever to solely ever speak English sentences, and the third Monster to have lyrics in general, after [[PomPom]] and [[Congle]] on [[Tribal Island]].
+*The way that Brump has Furcorn Egg-like headstalks on the holes on its head may be based on the [[wikipedia:Common Suriname toad|Common Suriname toad]], whose eggs stay embedded on its skin until they hatch. However, Brumps appear not to hatch these eggs, based on part of the description of the Monster "using Furcorn-like stalks to forage for food."
+*Brump uses the least number of unique species eggs out of all nineteen Wublins, using only two species' eggs.
+*Brump only requires six Furcorn eggs to power up, yet there is one extra seventh Furcorn egg that appears when Brump is active. It is not known where it comes from.
+*On March 29th, 2016, BBB posted an animated GIF with some [https://m.facebook.com/story.php?story_fbid=760763397358335&id=277649252336421 "more research on the Wublins"], consisting of some trivia about the first set of five Wublins. The facts for Brump are:
+**Everyone has that one friend: Brump is that friend.
+**A great listener, despite having no ears.
+**Please, no jokes about hair plugs.
+*Brump is the only Wublin to have only 2 days to wake up, mainly because it is the easiest to wake up.
+*Brump has the lowest Currency production of any Monster on Wublin Island.
+*Brump is the least expensive Wublin to buy.
+
+{{Navbox Monsters|Supernatural}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Electricity Element]]
+[[Category:Endemic Monsters]]
+[[Category:Common Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Wublin Island]]
+[[ru:Брамп]]

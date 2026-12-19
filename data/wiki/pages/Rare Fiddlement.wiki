@@ -1,0 +1,131 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image               = <gallery>
+Rare Fiddlement.png|Light On
+Rare Fiddlement Light Off.png|Light Off
+</gallery>
+|element1           = Cold
+|element2           = Fire
+|element3           = Light
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-11-13
+|release version    = 4.5.2
+|island(s)          = {{IslandsList|Light Island|Magical Nexus|Mirror Light Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Fiddlement|Harmonorb Holder|Cold Globe|Fossil-osaurus}}
+|liked by           = {{LikesList|Sooza|Epic Yelmut}}
+|buying price gem   = 500
+|transpose price gem= 20
+|selling price coin = 375,000
+|selling price shard= '''Nexus:'''<br>6,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Abulb|Amflere|Bloomen|Cone'ohe|Fluorhu|Infrablu|Kel|Spek'thur|Thuuzad|Xiqi}}
+|first discovered   = Vinnie
+|regular version    = {{Imagelink|Fiddlement}}
+}}
+{{Quote|Got a petty crime that needs solving? Rare Fiddlement is on the case! This observant Rare Magical has successfully channeled the [[Light Element]] into a concentrated beam of Ultra-Spy-olet rays that illuminates telltale traces left behind by unwitting [[Monsters]], [[Critters|critters]], and culprits. Slobber from a drooling [[Gob]]? Check. Puffs of [[Wimmzies|Wimmzy]] mist? Noted. [[Flowah]] petal pollen? Achoo- You get it! Whatever your preposterous case or [[Hoola|pesky prankster]], Rare Fiddlement's keen blue gaze is following the trail.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Rare Clavi Gnat]] and [[Epic Floogull]] on November 13th, 2024 during [[version 4.5.2]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 1 hour, and 30 minutes long. As a Rare Monster, {{PAGENAME}} has a rather good Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 20 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 19 hours, and 30 minutes long. Unlike Light Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Fiddlement]]. The following combinations are:
+{{BreedingCombo|Pluckbill|Mammott|Top}}
+{{BreedingCombo/Entry|Boskus|Fluoress}}
+{{BreedingCombo/Entry|Bulbo|Kayna|End}}
+Any kind of breeding attempt which includes a Common Fiddlement may fail, and give a {{PAGENAME}}  as a result instead of the Common Fiddlement. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Fiddlement|Blow't}}
+''(Best choice, very small chance of getting a [[Blow't]]. Can also result in a [[Shhimmer]] if available)''
+{{BreedingCombo|Fiddlement|Mammott}}
+''(Good choice, if [[Mammott]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Fiddlement|9||Harmonorb Holder|18||Cold Globe|16||Fossil-osaurus|17|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|7,939
+|20|25|30|35|40|12,476
+|32|40|48|56|64|19,280
+|42|52|63|73|84|25,518
+|52|65|78|91|104|31,756
+|62|77|93|108|124|37,994
+|72|90|108|126|144|44,232
+|84|105|126|147|168|51,036
+|94|117|141|164|188|57,274
+|104|130|156|182|208|63,512
+|114|142|171|199|228|69,750
+|124|155|186|217|248|75,988
+|136|170|204|238|272|82,792
+|146|182|219|255|292|89,030
+|156|195|234|273|312|95,351
+|164|205|246|287|328|100,119
+|170|212|255|297|340|104,084
+|175|218|262|306|350|107,060
+|179|223|268|313|358|109,244
+|181|226|271|316|362|110,446
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|1|Adult Glaishur|1|Adult Syncopite|1|Adult Scaratar|1|Adult Plixie|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareFiddlementIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareFiddlement.gif|[[Mute]]d Rare Fiddlement
+Rare Fiddlement Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Fiddlement Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Rare Fiddlement Concept Art.png|Concept art
+</gallery>
+
+==Notes==
+*{{PAGENAME}} is the first Rare Magical to have the [[Cold Element]].
+*{{PAGENAME}} and [[Rare Clavi Gnat]] were the first Impure Rare Magicals to release together. However, Rare Clavi Gnat did not become available until after {{PAGENAME}} released.
+*The last line of {{PAGENAME}}'s bio references the [https://www.youtube.com/watch?v=b4EoblnRslo Preposterous Case Of The Pesky Prankster video] and the [[Following the Trail]] series respectively, both of which were trailers on the My Singing Monsters YouTube channel that involve cases being investigated.
+*The three Monsters mentioned in {{PAGENAME}}'s description ([[Gob]], [[Wimmzies]], [[Flowah]]) are all found on Islands with {{PAGENAME}}.
+*Despite not having any limbs, Rare Fiddlement has been shown to be able to grab things as seen in Part one of the [[Feast-Ember]] 2024 trailer, when grabbing the ticket.
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[Category:Light Element]]
+[[Category:Light Island]]
+[[Category:Fire Element]]
+[[Category:Cold Element]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Magical Nexus]]
+[[Category:3 Beds]]
+[[ru:Накаляч#Редкий]]

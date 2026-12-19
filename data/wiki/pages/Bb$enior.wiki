@@ -1,0 +1,117 @@
+{{LowercaseTitle}}
+{{Infobox Monster
+|title                = bb$enior
+|image                = bb$enior.png
+|element1             = Legendary
+|class                = Legendary
+|subclass             = bb$quad
+|egg                  = {{Egg|bb$enior}}
+|msm portrait         = bb$enior
+|release date         = 2026-09-02
+|release version      = 5.7.0
+|island(s)            = {{IslandsList|bbli$zard Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank -->
+|enhanced+boosted time= <!-- intentionally blank -->
+|likes                = {{LikesList|bbjunior$|Cozee Cabin|The Thunker|Mountain Morsel}}
+|liked by             = {{LikesList|bbjunior$}}
+|buying price gem     = 700
+|selling price coin   = 525,000
+|placement xp         = 50,000
+|monster names        = {{List|infobox=True|$ene|$ir|Ali$tr|Attrik$|DoyN|Gaffur|Gerry|Hyp'o$i|Uhnk|Yeldar}}
+|first discovered     = Roaming Flooper
+}}
+{{Quote|Is this a member of the [[bb$quad]] who's advanced to the Elder stage? The bb$enior's appearance and cane would certainly support that theory, but the Monster still seems remarkably spry. Is its raspy, strained singing voice merely a shtick, perhaps to entertain or bamboozle its fellow performers? Then again, that somewhat lackluster puff of smoke it emits could mean that the Monster's best fire-spitting days are behind it. Still, there's no doubt that this wily, wizened wisecracker has one or two tricks-of-the-trade that the others would benefit from, so respect your seniors!|Monster Bio}}
+
+==Description==
+'''bb$enior''' is a member of the [[Legendary Monsters|Legendary]] [[bb$quad]] class of Monsters, and is exclusive to [[bbli$zard Island]]. It was added alongside [[bb$inistr]], [[bb$kinbash]], [[Unklaw]], [[Waxen La]], and [[Queen Re]] on September 2nd, 2026 during [[Version 5.7.0]]. It is best obtained by breeding [[bbli$zard]] and [[Mammott]]. By default, its incubation time is 1 day and 11 hours long. Despite being an elusive Legendary Monster, bb$enior does not have a high Coin production. The [[Goals|Goal]] for placing your first bb$enior rewards the player with 100,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:bb$enior Memory Sample.mp3]]
+
+Voice actor: [https://en.wikipedia.org/wiki/Bbno$ Alex "bbno$" Gumuchian] 
+
+bb$enior's contribution to its island's song is by chanting gibberish lyrics similar to the opening chant of ''two'' by bbno$, they sing with [[bbjunior$]] along with same exact lyrics.
+
+Track One:
+
+''Foo, tore, icks, nay''<br>''Gooble gree-a greexinate''<br>''That's [[bbli$zard]] o grumgy''<br> ''Eezomo-zumplo-zunky''
+
+Track Two:
+
+''Foo Tore Icks Nay''
+
+==Breeding==
+bb$enior is only available for purchase or breeding on [[bbli$zard Island]]. The breeding combination is:
+{{BreedingCombo|bbli$zard|Mammott}}
+
+==Likes==
+{{MonsterLikes|bb$enior|bbjunior$|9||Cozee Cabin|19||The Thunker|30||Mountain Morsel|10|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|bb$enior|bbjunior$|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|4,062
+|20|25|30|35|40|6,383
+|32|40|48|56|64|9,865
+|42|52|63|73|84|13,056
+|52|65|78|91|104|16,248
+|62|77|93|108|124|19,440
+|72|90|108|126|144|22,631
+|84|105|126|147|168|26,113
+|94|117|141|164|188|29,304
+|104|130|156|182|208|32,496
+|114|142|171|199|228|35,688
+|124|155|186|217|248|38,879
+|136|170|204|238|272|42,361
+|146|182|219|255|292|45,552
+|156|195|234|273|312|48,787
+|164|205|246|287|328|51,226
+|170|212|255|297|340|53,255
+|175|218|262|306|350|54,778
+|179|223|268|313|358|55,895
+|181|226|271|316|362|56,510
+}}
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+<gallery>
+bb$eniorIdle.gif|[[Idle Animations|Idle animation]]
+Mutedbb$enior.gif|[[Mute]]d bb$enior
+bb$enior Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+bbli$zard Island Release Promo.png|bbli$zard Island Release Promo including bb$enior among other monsters.
+Sticker 93 (Winter Stickerland).png|Sticker 93 (Winter Stickerland)
+Sticker 100 (Winter Stickerland).png|Sticker 100 (Winter Stickerland)
+Bb$enior (bbli$zard Island Music Video).png|bb$enior, as it appeared in the [[bbli$zard Island]] music video
+</gallery>
+
+==Notes==
+*bb$enior's name is a portmanteau of "'''bb'''no'''$'''" and "s'''enior'''", a term used for older people.
+*bb$enior's contribution to bbli$zard Island serves the same purpose as the kid choir chanting in "two", only here, the age of the singer is reversed.
+**bb$enior's lyrics are somewhat reminiscent of the original lyrics, only being pronounced as gibberish. They mention [[bbli$zard]] in their lyrics similar to the original where they mention bbno$.
+**They sing together with [[bbjunior$]].
+*bb$enior's memory game sound is different than the original tracks.
+**This also happens with [[T-Pirainha]].
+*bb$enior's second track is noticeably quieter than its first track.
+
+{{Navbox Monsters|Legendary|bb$quad}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Collaborations]]
+[[Category:Endemic Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:bbli$zard Island]]
+[[Category:Single Element Monsters]]
+[[Category:Common Monsters]]
+[[ru:bb-$тарший]]

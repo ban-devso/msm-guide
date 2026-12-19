@@ -1,0 +1,120 @@
+{{Infobox Monster
+|title                          = {{PAGENAME}}
+|image                          = {{PAGENAME}}.png
+|element1                       = Plasma
+|element2                       = Shadow
+|element3                       = Mech
+|element4                       = Crystal
+|class                          = Rare
+|subclass                       = Ethereal
+|egg                            = {{Egg|{{PAGENAME}}}}
+|msm portrait                   = {{PAGENAME}}
+|release date                   = 2026-01-28
+|release version                = 5.2.0
+|island(s)                      = {{IslandsList|Ethereal Workshop|Plasma Islet}}
+|available                      = Level 19
+|breeding time                  = {{BreedingTime}}
+|beds required                  = 20
+|size                           = 3 x 3
+|tune up                        = {{SimpleTuneUpCombo|Rare|Plasma|Shadow|Mech|Crystal}}
+|boosted time                   = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                          = {{LikesList|Whaill|Rare Ghazt|Rare Jellbilly|Rare Blarret|Saggle Tree|Floofy Nest|Optiglowbe}}
+|liked by                       = {{LikesList|Oogiddy|Rare Whisp|Rare Sox}} 
+|buying price gem               = 4,500
+|selling price shard            = 800
+|dish-harmonization price shard = 8,000
+|monster names                  = {{List|infobox=True|Ahq'larr|Dotomehck|Fyvdra|I'Fhyv|Mokomo|Nopteez|O'mawto|Teeph|Yillmirr|Zugrahh}}
+|first discovered               = pink_baby
+|placement xp                   = 750,000
+|regular version                = {{Imagelink|Whaill}}
+}}
+{{Quote|Among the ever-evolving experiments in the [[Ethereal Workshop]], several unintended consequences have emerged. The Colossal Zarroë had certainly not planned to submit Monsters to long-term exposure to the Rift, but once a [[Whaill]] starts to wail, there's really not much to be done! The Rare Whaill seems to be the result of over-exposure to the nether energies released when the barrier between the Monster World and the Rift is breached. These mutations, almost polychromatic in nature, have taken the distinct tone and timbre from each appendage and tuned them to some otherwordly frequencies. This change, while delightful to the experimenting Colossal, has been quite an adjustment for the Rare [[Plasma]] Boss itself. The Ethereal's established harmonizing is now refactored by its newfound individuality, competing for ownership of its singular body. Snack time is now a much more complicated affair, having to satisfy six preferences instead of one. It's not all bad though; at least the Monster can better see where it's going now, rather than rely on plasmolocation.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element Rarethereal Monster found on [[Ethereal Workshop]] and [[Plasma Islet]]. It was added alongside [[Illoost]] on January 28th, 2026 during [[version 5.2.0]]. As a Rarethereal on Ethereal Workshop, it is obtained by evolving a [[Whaill|Common Whaill]] by tuning up all of its elements using the Rarefied [[Attunement Structure]]. As a Quad-Element Rarethereal, {{PAGENAME}} has an excellent Shard production compared to [[Ethereal Workshop#Strategy|other Monsters]] on Ethereal Workshop.
+
+On [[Plasma Islet]], it is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. As a Quad-Element Rarethereal, {{PAGENAME}} has an excellent shard production compared to other Monsters on Plasma Islet.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Tuning Up==
+A [[Whaill|Common Whaill]] can be evolved into a {{PAGENAME}} by tuning up all of its Elements using the Rarefied [[Attunement Structure]]. Ethereal Elements can only be tuned up when their corresponding Mirror Islands are farthest away from the Island sync.
+{{TuneUpCombo|Rare|Plasma|Shadow|Mech|Crystal}}
+
+On [[Plasma Islet]], {{PAGENAME}} is only available during short time periods announced in the game. When available, it can be obtained randomly through Dish-Harmonization using the Rarefied [[Dish-Harmonizer]]. You cannot teleport Rare Whaill to Plasma Islet.
+
+===Used in Synthesis===
+{{SeeCommonVersion|Used in Synthesis}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Whaill|19||Rare Ghazt|9|{{LikesIslands|Plasma Islet}}|Rare Jellbilly|9|{{LikesIslands|Plasma Islet}}|Rare Blarret|19|{{LikesIslands|Plasma Islet|mystery=true}}|Saggle Tree|8|{{LikesIslands|Ethereal Workshop}}|Floofy Nest|24|{{LikesIslands|Ethereal Workshop}}|Optiglowbe|10|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes on Plasma Islet (except [[Whaill]]) are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare Whaill|Rare Whisp|{{LikesIslands|Plasma Islet}}|Rare Sox|{{LikesIslands|Plasma Islet}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|9|11|13|15|18|68
+|14|17|21|24|28|107
+|22|27|33|38|44|165
+|29|36|43|50|58|219
+|36|45|54|63|72|272
+|43|53|64|75|86|325
+|50|62|75|87|100|379
+|58|72|87|101|116|437
+|65|81|97|113|130|491
+|72|90|108|126|144|544
+|79|86|103|120|158|597
+|86|107|129|150|172|651
+|94|117|141|164|188|709
+|101|126|151|176|202|763
+|108|135|162|189|216|817
+|113|141|169|197|226|858
+|118|147|177|206|236|892
+|120|150|180|210|242|917
+|124|155|186|217|248|936
+|125|156|187|218|250|946
+}}
+
+===Feeding Monsters===
+{{Feeding|80|shards}}
+
+==Gallery==
+<gallery>
+RareWhaillIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareWhaill.gif|[[Mute]]d Rare Whaill
+RareWhaillEvolution.gif|[[Evolution]] animation
+Rare Whaill Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Whaill Release Promo.png|Release Promo
+Jumpstart January 2026 Tunable Elements Sale Promo.png|All Tunable Elements Promo, teasing Rare Whaill
+</gallery>
+
+==Notes==
+*Rare Whaill is the first Quad-Element Rarethereal to be in the game.
+*Rare Whaill, like all other Rare [[Monster Families#Gaba-ghouls|Gaba-ghouls]], is green in color.
+*Rare Whaill was first teased in the Jumpstart January 2026 [[Login Screen|loading screen]], seen in front of Whaill. It later appeared in the promotion for all Ethereal Elements being available to tune up 2 days before its release. Its bio synopsis was also revealed in the Jumpstart January 2026 Lookahead video.
+
+{{Navbox Monsters|Ethereal|Quad|Rare}}
+[[Category:6 or More Beds]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Crystal Element]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Mech Element]]
+[[Category:Monsters with Families]]
+[[Category:Plasma Element]]
+[[Category:Plasma Islet]]
+[[Category:Rare Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Shadow Element]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Вопля#Редкая]]

@@ -1,0 +1,79 @@
+{{Infobox Monster
+|title                = Superno-Fa
+|image                = <gallery>
+Superno-Fa.png|Normal
+Superno-Fa (Hole).png|Hole
+</gallery>
+|element1             = Dipster
+|class                = Dipster
+|subclass             = Astral
+|door                 = Do
+|msm portrait         = Superno-Fa
+|release date         = 2026-08-05
+|release version      = 5.6.0
+|island(s)            = {{IslandsList|Celestial Island}}
+|available            = Level 10
+|beds required        = N/A
+|size                 = 3 x 3
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|placement xp         = 1,500
+|limit                = 1
+|selling price key   = 21
+|monster names        = {{List|infobox=True|Beidoop|Datasteri|Diphdadee|Diphe|Dipitto|Dippiro|Diptydoo|Laidol|Lalalo|Mirrfa|Obee|Odypssey|Phoddo|Plewdew|Ploh}}
+|tonal version        = {{Imagelink|Fa}}
+|elemental version    = {{Imagelink|Aquatic Fa}}
+|royal version        = {{Imagelink|Knight Fa}}
+|previous dipster     = <!-- placeholder -->
+|next dipster         = {{Imagelink|Sol-stice}}
+}}
+{{Quote|When the condensed stardust from the [[Big Clangor]] was fashioned into [[Keys]], none could have predicted that they would one day be used to open [[Dipsters|Dipster]] doors among the [[Celestials]] themselves! It's unclear at this time how the Astral Dipsters come into being - are they parented to their own esoteric asterisms in the night sky? Also a mystery is how sound emanates from their seemingly quasarian mouths... and do they even have eyes? The Celestials seem unfazed by their new neighbors, and have welcomed them to join in the [[Celestial Island]] song!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an Astral [[Dipsters|Dipster]] exclusive to [[Celestial Island]]. It was added alongside [[Vitreous Ti]], [[King Do]], [[Rare X'rt]], [[Alcordion]], [[Epic Theremind]], and [[Epic Astropod]] on August 5th, 2026, in [[Version 5.6.0]]. Superno-Fa can be unlocked as a reward when completing a level from [[Dipster Digs]]. Unlike young Celestials, Astral Dipsters can produce keys, but only 1 Astral Dipster of each type can be placed on Celestial Island.
+
+==Song==
+[[File:Superno-Fa Memory Sample.mp3]]
+
+{{PAGENAME}} will sing an autotuned "dip" in the pitch of [[Fa]].
+
+==Obtaining==
+{{PAGENAME}}, like all Astral Dipsters, can be obtained by completing a level in the [[Dipster Digs]] mini-game as one of the top prizes.
+
+==Income==
+{{PAGENAME}}, similar to adult Celestials on Celestial Island, will produce Coins ({{Coins}}), Diamonds, ({{Diamonds}}), Treats ({{Treats}}), Shards ({{Shards}}), and Keys ({{Keys}}), but at no specified rate.
+
+==Gallery==
+<gallery>
+Superno-FaIdle.gif|[[Idle Animations|Idle animation]]
+Superno-FaIdle (Hole).gif|Idle animation (Hole)
+Astral Dipster Hole.png|[[Mute]]
+Superno-Fa Discovery Screen.png|[[Discovery Screen]]
+Sticker 180 (Stick(l)er for Detail).png|Sticker 180 (Stick(l)er for Detail)
+</gallery>
+
+==Notes==
+*Superno-Fa's name is a play on the word "Supernova" combined with their name "Fa".
+*Superno-Fa is the first:
+**Astral Dipster out of the 7 [[Dipsters]].
+**Monster to update the song for [[Celestial Island]] since February 28th, 2019 with the release of [[Galvana]].
+**Dipster to appear on Celestial Island.
+**Monster on Celestial Island that isn't obtained through [[Zapping]] eggs.
+**Monster on Celestial Island to produce [[Keys]] without being an [[Celestials#Adult Celestials|Adult Celestial]].
+*It is possible to receive more Superno-Fas as rewards from Dipster Digs, despite only being able to place one on Celestial Island.
+*When Superno-Fa released, it originally sold for 937,500 {{Coins}}. In [[version 5.7.0]], it was changed to sell for 21 {{Keys}} instead, making it the first Monster to sell for a currency other than Coins {{Coins}}, Shards {{Shards}}, or Relics {{Relics}}.
+**This means duplicate Superno-Fas are effectively the same as earning 21 {{Keys}} as the grand prize instead if the player sells their original copy and then re-places the new Superno-Fa in its place.
+*Curiously, Superno-Fa sings two different notes on Celestial Island, being F and B♭. This can be heard in the final verse of the song.
+
+{{Navbox Monsters|Dipster|Astral}}
+
+[[Category:3x3 Sized Monsters]]
+[[Category:Dipsters]]
+[[Category:Celestial Island]]
+[[Category:Monsters with Families]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[ru:Сверхно-Фа]]

@@ -1,0 +1,161 @@
+{{Infobox Monster
+|title                    = Epic Sooza
+|image                    = Epic Sooza.png
+|element1                 = Plant
+|element2                 = Cold
+|element3                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Epic Sooza}}
+|msm portrait             = Epic Sooza
+|release date             = 2024-06-05<br>2024-06-12 (first breedability)
+|release version          = 4.3.0
+|island(s)                = {{IslandsList|Light Island|Amber Island|Mirror Light Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|Epic Sooza|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Sol|Stogg|Tring|PongPing|Tuskski|Star Rocks (Light Island)|Shrini|Givutawai Tree}}
+|buying price gem         = 750
+|unlock price key         = 7
+|unlock price relic       = 24
+|selling price coin       = 562,500
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Aerophelia|Barinetta|Cassoondra|Izzabell|Mareene|Sooval|Stara|Strooza|Tinnor|Valvette}}
+|first discovered         = Scuplin yt
+|regular version          = {{Imagelink|Sooza}}
+|rare version             = {{Imagelink|Rare Sooza}}
+}}
+{{Quote|Epic Sooza may sport a different number of limbs than [[Sooza|its]] [[Rare Sooza|cousins]], but that doesn't stop it from being a star! It finds its confidence through stylish self expression: from its fabulous 'do to its bedazzled tetra-horn, this [[Fire Monsters|Fire]] [[Epic Monsters|Epic]] has no interest in blending in. Epic Sooza warmly encourages every Monster it meets to be themselves and march to the beat of their own drum (or horn, as it were).|Monster Bio}}
+
+==Description==
+'''Epic Sooza''' is a Triple-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Light Island]] and [[Amber Island]]. It was added alongside [[Epic Monculus]] and [[Rare Cherubble]] on June 5th, 2024, during [[version 4.3.0]], though it was first made available on Light Island alongside [[Rare Hyehehe]] and [[Epic Nebulob]] on June 12th, 2024. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[TooToo]] and [[Boskus]]. By default, its breeding time is 1 day and 3 hours long. As a Fire Triple-Elemental, Epic Sooza has a fairly high Coin production, though [[Blow't]] is recommended. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, Epic Sooza can only be obtained by successfully evolving a [[Sooza]] or a [[Rare Sooza]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 3 hours long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Sooza''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an Epic Sooza.
+{{BreedingCombo|TooToo|Boskus}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|Epic Sooza|Sol|10|{{LikesIslands|Light Island}}|Stogg|9|{{LikesIslands|Amber Island}}|Tring|9|{{LikesIslands|Amber Island}}|PongPing|9|{{LikesIslands|Amber Island}}|Tuskski|9|{{LikesIslands|Amber Island|mystery=true}}|Star Rocks|12|{{LikesIslands|Light Island}}|Shrini|17|{{LikesIslands|Light Island}}|Givutawai Tree|9|{{LikesIslands|Light Island|mystery=true}}|starrocks=Light Island}}
+
+''Note: On [[Amber Island]], all of Epic Sooza's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Epic Sooza's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Light Island====
+{{IncomeTable|Coins
+|17|21|25|29|34|10,734
+|27|33|40|47|54|16,868
+|41|51|61|71|82|26,068
+|55|68|82|96|110|34,502
+|68|85|102|119|136|42,936
+|81|101|121|141|162|51,370
+|95|118|142|166|190|59,804
+|109|136|163|190|218|69,004
+|123|153|184|215|246|77,438
+|136|170|204|238|272|85,872
+|149|186|223|260|298|94,306
+|163|203|244|285|326|102,740
+|177|221|265|309|354|111,940
+|191|238|286|334|382|120,374
+|204|255|306|357|408|128,921
+|214|267|321|374|428|135,367
+|223|278|334|390|446|140,727
+|229|286|343|400|458|144,752
+|234|292|351|409|468|147,705 
+|237|296|355|414|474|149,330
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.46|3.08|3.69|4.31|4.92|3
+|2.64|3.30|3.96|4.62|5.28|3
+|2.73|3.42|4.10|4.79|5.46|3
+|2.82|3.53|4.23|4.94|5.64|3
+|2.93|3.66|4.40|5.12|5.85|3
+|3.03|3.80|4.55|5.31|6.06|4
+|3.14|3.92|4.71|5.49|6.27|4
+|3.24|4.05|4.86|5.67|6.48|4
+|3.36|4.20|5.04|5.88|6.72|4
+|3.47|4.34|5.21|6.06|6.93|4
+|3.59|4.49|5.39|6.28|7.18|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|5
+|3.98|4.97|5.97|6.97|7.96|5
+|4.13|5.16|6.2|7.23|8.26|5
+|4.26|5.32|6.39|7.45|8.52|5
+|4.41|5.51|6.61|7.72|8.82|5
+|4.58|5.72|6.87|8.02|9.16|5
+|4.73|5.91|7.09|8.28|9.46|5
+|4.89|6.11|7.34|8.56|9.78|5
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Gheegur|1|Epic Bona-Petite|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicSoozaIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicSooza.gif|[[Mute]]d Epic Sooza
+EpicSoozaEvolution.gif|[[Evolution]] animation
+Epic Sooza Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Sooza Release Promo.png|Release Promo
+Sticker 58 (Summery Stickers).png|Sticker 58 (Summery Stickers)
+</gallery>
+===Concept Art===
+<gallery>
+Epic Sooza Concept Art.jpg|Concept art
+</gallery>
+
+==Notes==
+*Epic Sooza was the last Epic Triple-Element Fire Monster to be on a Magical Island.
+*Epic Sooza is the last Epic Fire Monster to have the [[Cold Element]] (not counting the Fire Expansion Monsters).
+*Epic Sooza, along with [[Rare Hyehehe]] and [[Epic Nebulob]], were added in the [[Book of Monsters]] and [[Memory Game]] when [[Life-Formula]] 2024 first started on June 5th, 2024, although they were not obtainable until June 12th, 2024. However, Epic Sooza was made obtainable on [[Amber Island]] a week earlier than its planned release date, due to Epics being available all the time there.
+*Epic Sooza's mouth used to be missing in its idle animation. This got fixed in update 4.3.1.
+*Epic Sooza is the third Pomily member to require another Pomily member in its breeding combination. The first is [[Hoola]], and the second is [[Rare Hoola]].
+*Despite Epic Sooza's horn being labeled as a "Tetra-Horn," It only has three horns.
+*Epic Sooza is the first Epic to have its concept designs released.
+*When completing the [[Pomily Family Band]] act in the [[Clubbox]], a free Epic Sooza is rewarded that can be placed on any Island. When it is placed on [[Amber Island]], it bypasses evolution entirely. This means that:
+**Epic Sooza can be obtained before the [[Crucible]] is unlocked.
+**Epic Sooza can show up in the Amber Island [[Market]].
+**Epic Sooza can be hatched in the Amber Island [[Nursery]].
+**It is possible to have an Epic Sooza on Amber Island that is lower than level 4.
+
+{{Navbox Monsters|Fire|Triple|Epic}}
+[[Category:Fire Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Plant Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Light Island]]
+[[Category:Epic Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Amber Island]]
+[[Category:3 Beds]]
+[[Category:Monsters with Families]]
+[[ru:Суза#Эпическая]]

@@ -1,0 +1,143 @@
+<includeonly><onlyinclude>{{#switch:{{{1|}}}
+<!--Seasonals-->
+|Viveine            = {{EggList|break_rate={{{break_rate|}}}|Kayna|4|Shrubb|3|Oaktopus|3|Spunge|1|Barrb|2|Scups|2|Bowgart|1|Rootitoot|1|T-Rox|2|Entbrat|1}}
+|Monculus           = {{EggList|break_rate={{{break_rate|}}}|Shellbeat|1|Quarrister|1|Deedge|1|Riff|1|Entbrat|1|Clamble|1|PomPom|1|Thumpies|1|Reedling|1|T-Rox|1}}
+|Rare Monculus      = {{EggList|break_rate={{{break_rate|}}}|Rare Shellbeat|1|Rare Quarrister|1|Rare Deedge|1|Rare Riff|1|Rare Entbrat|1|Rare Clamble|1|Rare PomPom|1|Rare Thumpies|1|Rare Reedling|1|Rare T-Rox|1}}
+|Epic Monculus      = {{EggList|break_rate={{{break_rate|}}}|Epic Shellbeat|1|Epic Quarrister|1|Epic Deedge|1|Epic Riff|1|Epic Entbrat|1|Epic Clamble|1|Epic PomPom|1|Epic Thumpies|1|Epic Reedling|1|Epic T-Rox|1|Epic Kayna|1}}
+<!--Vessels (Non-Fire Expansion)-->
+|Kayna              = {{EggList|break_rate={{{break_rate|}}}|Tweedle|10|Potbelly|10|Noggin|10|Toe Jammer|10|Mammott|10|Dandidoo|8|Cybop|8|Shrubb|8|Oaktopus|8|Furcorn|8|Scups|6|PomPom|6|Clamble|6|T-Rox|6|Shellbeat|2|Quarrister|2|Deedge|2|Riff|2|Entbrat|2}}
+|Glowl              = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Dandidoo|2|Quibble|2|Pango|2|Flowah|2|Boskus|2|Spunge|1|Thumpies|1|Congle|1|Barrb|1|Spytrap|1|Riff|1}}
+|Flowah             = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Shrubb|4|Oaktopus|5|Furcorn|5|Phangler|2|Boskus|2|Bowgart|1|Spunge|2|Reedling|2|Barrb|1|Rooba|1|Entbrat|1}}
+|Stogg              = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Drumpler|4|Shrubb|4|Cybop|4|Flowah|3|Phangler|3|T-Rox|2|Pummel|2|Reedling|2|Repatillo|1|Withur|1|Quarrister|1}}
+|Phangler           = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Fwog|2|Oaktopus|2|Quibble|2|Stogg|1|Boskus|1|Pummel|1|Spunge|1|Whaddle|1|Rootitoot|1|Banjaw|1|Shellbeat|1}}
+|Boskus             = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Fwog|4|Furcorn|4|Pango|4|Stogg|3|Phangler|3|T-Rox|2|Pummel|2|Bowgart|2|Floogull|1|Bridg-it|1|Riff|1}}
+|Barrb              = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Fwog|5|Quibble|6|Phangler|4|Flowah|4|Gob|2|Pummel|3|Clamble|3|Floogull|2|Rootitoot|1|Withur|1|Shellbeat|1}}
+|Floogull           = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Drumpler|3|Cybop|4|Stogg|3|Glowl|3|HippityHop|3|Scups|1|Reedling|2|Repatillo|1|Woolabee|1|Uuduk|1|Entbrat|1}}
+|Whaddle            = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Fwog|6|Maw|6|Glowl|4|Boskus|4|Peckidna|2|Bowgart|5|Scups|5|Floogull|2|Woolabee|1|Sooza|1|Riff|1}}
+|Woolabee           = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Pango|5|Dandidoo|5|Stogg|3|Glowl|3|Squot|1|Congle|4|Thumpies|4|Barrb|1|Uuduk|1|Wynq|1|Deedge|1}}
+|Repatillo          = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Drumpler|7|Maw|7|Stogg|5|Boskus|4|Poppette|2|T-Rox|4|Congle|5|Thrumble|2|Barrb|2|Wynq|1|Deedge|1}}
+|Rootitoot          = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Flowah|4|Furcorn|7|Oaktopus|7|Gob|1|Bowgart|2|Phangler|5|Spunge|4|Tapricorn|1|Barrb|1|Wynq|1|Entbrat|1}}
+|Sooza              = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Drumpler|6|Quibble|6|Flowah|4|Boskus|3|Squot|3|Scups|4|PomPom|5|Floogull|2|Whaddle|1|Rooba|1|Deedge|1}}
+|Thrumble           = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Fwog|6|Drumpler|6|Stogg|3|Phangler|3|HippityHop|1|T-Rox|4|Scups|4|Repatillo|2|Whaddle|1|Withur|1|Shellbeat|1}}
+|Ziggurab           = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Drumpler|4|Shrubb|3|Boskus|3|Phangler|3|Bulbo|3|T-Rox|1|PomPom|2|Wynq|1|Thrumble|1|Cantorell|1|Quarrister|1}}
+|Wynq               = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Maw|6|Quibble|6|Glowl|3|Boskus|3|Squot|1|Pummel|4|Bowgart|4|Floogull|1|Woolabee|1|Tapricorn|1|Deedge|1}}
+|Tring              = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Drumpler|4|Shrubb|4|Flowah|3|Boskus|3|Gob|1|T-Rox|1|Reedling|1|Repatillo|1|Woolabee|1|Bridg-it|1|Blow't|1}}
+|Sneyser            = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Fwog|4|Pango|4|Stogg|3|Phangler|3|Poppette|1|Pummel|1|Congle|1|Repatillo|1|Wynq|1|Periscorp|1|Gloptic|1}}
+<!--Fire Expansion Monsters and other Vessels-->
+|Bisonorus          = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Glowl|3|Oaktopus|7|Furcorn|7|Fwog|7|Bonkers|3|Spunge|3|Thumpies|3|Barrb|2|Whaddle|2|Fiddlement|2|Plinkajou|1}}
+|Yelmut             = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Furcorn|4|Dandidoo|3|Flowah|3|Glowl|3|Wimmzies|3|Clamble|2|Thumpies|2|Ziggurab|2|Sooza|1|Tapricorn|2|Gloptic|1}}
+|Flum Ox            = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Cybop|7|Shrubb|7|Glowl|4|Phangler|4|Yuggler|2|Reedling|4|Congle|4|Woolabee|2|Repatillo|2|Bridg-it|2|Plinkajou|1}}
+|Krillby            = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Dandidoo|8|Cybop|8|Flowah|6|Bonkers|2|Peckidna|2|T-Rox|5|Reedling|6|Floogull|2|Whaddle|2|Clavi Gnat|2|Blow't|1}}
+|Edamimi            = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Shrubb|6|Oaktopus|7|Stogg|5|Flowah|5|Hawlo|2|Clamble|4|PomPom|5|Barrb|2|Wynq|2|TooToo|2|Blow't|1}}
+|PongPing           = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Shrubb|6|Furcorn|6|Flowah|4|Boskus|4|Bulbo|1|Clamble|4|Thumpies|4|Repatillo|2|Woolabee|2|Cantorell|2|Gloptic|1}}
+|Incisaur           = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Maw|6|Dandidoo|6|Stogg|4|Boskus|4|Denchuhs|1|Bowgart|5|Thumpies|5|Repatillo|1|Whaddle|2|Bridg-it|1|Pladdie|1}}
+|Tiawa              = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Maw|7|Quibble|7|Phangler|4|Pluckbill|2|Peckidna|2|Bowgart|5|PomPom|5|Floogull|1|Wynq|2|Spytrap|1|Pladdie|1}}
+|Candelavra         = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Glowl|3|Flowah|3|Stogg|3|Phangler|3|Boskus|3|Pluckbill|1|Yuggler|1|Wimmzies|1|Hawlo|1|Barrb|1|Floogull|1|Whaddle|1|Woolabee|1|Repatillo|1|Rootitoot|1|Sooza|1|Thrumble|1|Ziggurab|1|Wynq|1|Fiddlement|1|TooToo|1|Rooba|1|Periscorp|1|Bridg-it|1|Clavi Gnat|1|Uuduk|1|Banjaw|1|Tring|1|Sneyser|1|Blow't|1|Gloptic|1|Pladdie|1|Plinkajou|1}}
+|Drummidary         = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Drumpler|3|Fwog|3|Shrubb|3|Cybop|3|Stogg|3|HippityHop|2|Peckidna|2|T-Rox|1|Pummel|1|Clamble|1|PomPom|1|Reedling|1|Scups|1|Repatillo|1|Floogull|1|Ziggurab|1|Thrumble|1|Bridg-it|1| Cantorell|1|Withur|1|Uuduk|1|Entbrat|1|Riff|1|Shellbeat|1|Quarrister|2|Tring|1|Pladdie|1|Plinkajou|1}}
+|Bowhead            = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Fwog|3|Maw|3|Oaktopus|3|Quibble|3|Phangler|3|Poppette|2|Denchuhs|2|T-Rox|1|Pummel|1|Bowgart|1|Spunge|1|Congle|1|Scups|1|Wynq|1|Whaddle|1|Rootitoot|1|Thrumble|1|Tapricorn|1| Periscorp|1|Withur|1|Banjaw|1|Entbrat|1|Deedge|1|Riff|1|Shellbeat|2|Sneyser|1|Gloptic|1|Plinkajou|1}}
+|Tuskski            = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Drumpler|3|Maw|3|Furcorn|3|Pango|3|Boskus|3|Bulbo|2|Squot|2|T-Rox|1|Clamble|1|Bowgart|1|Thumpies|1|Congle|1|PomPom|1|Wynq|1|Woolabee|1|Sooza|1|Ziggurab|1|Spytrap|1|Fiddlement|1|Cantorell|1|Clavi Gnat|1|Entbrat|1|Deedge|2|Riff|1|Quarrister|1|Sneyser|1|Blow't|1|Pladdie|1}}
+|Gnarls             = {{EggList|break_rate={{{break_rate|}}}|Kayna|2|Shrubb|3|Furcorn|3|Oaktopus|3|Dandidoo|3|Flowah|3|Gob|2|Bonkers|2|Clamble|1|Pummel|1|Bowgart|1|Reedling|1|Thumpies|1|Spunge|1|Repatillo|1|Sooza|1|Rootitoot|1|Barrb|1|Spytrap|1|TooToo|1|Tapricorn|1|Rooba|1|Entbrat|2|Deedge|1|Shellbeat|1|Quarrister|1|Tring|1|Blow't|1|Gloptic|1}}
+<!--Wublins-->
+|Brump              = {{EggList|break_rate={{{break_rate|}}}|Furcorn|6|Fwog|2}}
+|Zynth              = {{EggList|break_rate={{{break_rate|}}}|Pango|1|Oaktopus|1|Drumpler|1|Maw|1|Congle|1|T-Rox|1}}
+|Poewk              = {{EggList|break_rate={{{break_rate|}}}|Shellbeat|1|Reedling|1|Scups|1|PomPom|1|Clamble|2|Dandidoo|2|Pango|1|Shrubb|1|Oaktopus|1}}
+|Thwok              = {{EggList|break_rate={{{break_rate|}}}|Shellbeat|1|Quarrister|1|Deedge|1|Riff|1|Entbrat|1|Spunge|4|PomPom|4|Bowgart|4|Quibble|4|Furcorn|4}}
+|Dwumrohl           = {{EggList|break_rate={{{break_rate|}}}|Shellbeat|3|Quarrister|3|Deedge|3|Riff|3|Entbrat|3|Reedling|4|Scups|2|Thumpies|2|PomPom|4|Congle|4|Pummel|4|Bowgart|4|Tweedle|4|Potbelly|4|Noggin|8|Toe Jammer|8|Mammott|8}}
+|Zuuker             = {{EggList|break_rate={{{break_rate|}}}|Deedge|2|Entbrat|2|Bowgart|4|T-Rox|6|Oaktopus|6|Furcorn|6|Fwog|4}}
+|Screemu            = {{EggList|break_rate={{{break_rate|}}}|Shellbeat|2|Spunge|6|Quibble|6|Shrubb|6}}
+|Tympa              = {{EggList|break_rate={{{break_rate|}}}|Shellbeat|8|Pummel|12|Clamble|12|T-Rox|12|Drumpler|24}}
+|Dermit             = {{EggList|break_rate={{{break_rate|}}}|Quarrister|3|Entbrat|3|Scups|4|Thumpies|4|Fwog|12}}
+|Gheegur            = {{EggList|break_rate={{{break_rate|}}}|Riff|6|Reedling|6|Scups|4|PomPom|4|Cybop|6}}
+|Whajje             = {{EggList|break_rate={{{break_rate|}}}|Deedge|7|Reedling|10|Dandidoo|10|Cybop|10|Tweedle|6}}
+|Creepuscule        = {{EggList|break_rate={{{break_rate|}}}|Shellbeat|5|Deedge|5|Congle|8|Pummel|6|T-Rox|6|Quibble|10|Noggin|12}}
+|Blipsqueak         = {{EggList|break_rate={{{break_rate|}}}|Deedge|4|PomPom|4|T-Rox|6|Cybop|6|Toe Jammer|4}}
+|Scargo             = {{EggList|break_rate={{{break_rate|}}}|Shellbeat|3|Spunge|2|Pummel|2|Clamble|3|Dandidoo|3|Shrubb|3}}
+|Astropod           = {{EggList|break_rate={{{break_rate|}}}|Shellbeat|5|Deedge|5|Reedling|8|Scups|6|Spunge|8|Toe Jammer|10}}
+|Pixolotl           = {{EggList|break_rate={{{break_rate|}}}|Riff|6|Entbrat|6|Scups|10|Pummel|8|T-Rox|8|Cybop|14|Fwog|10}}
+|Bona-Petite        = {{EggList|break_rate={{{break_rate|}}}|Riff|5|Entbrat|5|PomPom|6|Bowgart|6|T-Rox|6|Fwog|10|Drumpler|10|Maw|10|Mammott|10}}
+|Maulch             = {{EggList|break_rate={{{break_rate|}}}|Quarrister|4|Entbrat|4|Spunge|6|Pummel|6|Clamble|4|Furcorn|8|Noggin|6}}
+|Fleechwurm         = {{EggList|break_rate={{{break_rate|}}}|Shellbeat|3|Quarrister|3|Reedling|3|Spunge|3|Pummel|4|Dandidoo|4|Furcorn|4}}
+|Wubbox             = {{Portrait|Brump}}{{Portrait|Zynth}}{{Portrait|Poewk}}{{Portrait|Thwok}}{{Portrait|Dwumrohl}}<br>{{Portrait|Zuuker}}{{Portrait|Screemu}}{{Portrait|Tympa}}{{Portrait|Dermit}}{{Portrait|Gheegur}}<br>{{Portrait|Whajje}}{{Portrait|Creepuscule}}{{Portrait|Blipsqueak}}{{Portrait|Scargo}}{{Portrait|Astropod}}<br>{{Portrait|Pixolotl}}{{Portrait|Bona-Petite}}{{Portrait|Maulch}}{{Portrait|Fleechwurm}}<br><br>Or<br><br>{{EggList|break_rate={{{break_rate|}}}|Noggin|26|Toe Jammer|22|Mammott|18|Potbelly|4|Tweedle|10|Drumpler|35|Fwog|38|Maw|11|Shrubb|10|Furcorn|28|Oaktopus|8|Cybop|36|Pango|2|Quibble|20|Dandidoo|19|T-Rox|45|Pummel|42|Clamble|21|Bowgart|18|PomPom|23|Scups|29|Congle|13|Reedling|32|Thumpies|6|Spunge|27|Entbrat|24|Deedge|27|Riff|21|Shellbeat|31|Quarrister|14|}}
+<!--Rare Wublins-->
+|Rare Brump         = {{EggList|break_rate={{{break_rate|}}}|Rare Furcorn|3|Rare Fwog|1}}
+|Rare Zynth         = {{EggList|break_rate={{{break_rate|}}}|Rare Pango|1|Rare Oaktopus|1|Rare Drumpler|1|Rare Maw|1|Rare Congle|1|Rare T-Rox|1}}
+|Rare Poewk         = {{EggList|break_rate={{{break_rate|}}}|Rare Shellbeat|1|Rare Reedling|1|Rare Scups|1|Rare PomPom|1|Rare Clamble|1|Rare Dandidoo|1|Rare Pango|1|Rare Shrubb|1|Rare Oaktopus|1}}
+|Rare Thwok         = {{EggList|break_rate={{{break_rate|}}}|Rare Shellbeat|1|Rare Quarrister|1|Rare Deedge|1|Rare Riff|1|Rare Entbrat|1|Rare Spunge|2|Rare PomPom|2|Rare Bowgart|2|Rare Quibble|2|Rare Furcorn|2}}
+|Rare Dwumrohl      = {{EggList|break_rate={{{break_rate|}}}|Rare Shellbeat|1|Rare Quarrister|1|Rare Deedge|1|Rare Riff|1|Rare Entbrat|1|Rare Reedling|2|Rare Scups|1|Rare Thumpies|1|Rare PomPom|2|Rare Congle|2|Rare Pummel|2|Rare Bowgart|2|Rare Tweedle|2|Rare Potbelly|2|Rare Noggin|3|Rare Toe Jammer|3|Rare Mammott|3}}
+|Rare Zuuker        = {{EggList|break_rate={{{break_rate|}}}|Rare Deedge|1|Rare Entbrat|1|Rare Bowgart|2|Rare T-Rox|3|Rare Oaktopus|3|Rare Furcorn|3|Rare Fwog|2}}
+|Rare Screemu       = {{EggList|break_rate={{{break_rate|}}}|Rare Shellbeat|1|Rare Spunge|3|Rare Quibble|3|Rare Shrubb|3}}
+|Rare Tympa         = {{EggList|break_rate={{{break_rate|}}}|Rare Shellbeat|3|Rare T-Rox|4|Rare Pummel|4|Rare Clamble|4|Rare Drumpler|8}}
+|Rare Dermit        = {{EggList|break_rate={{{break_rate|}}}|Rare Quarrister|1|Rare Entbrat|1|Rare Scups|2|Rare Thumpies|2|Rare Fwog|4}}
+|Rare Gheegur       = {{EggList|break_rate={{{break_rate|}}}|Rare Riff|3|Rare Reedling|3|Rare Scups|2|Rare PomPom|2|Rare Cybop|3}}
+|Rare Whajje        = {{EggList|break_rate={{{break_rate|}}}|Rare Deedge|3|Rare Dandidoo|4|Rare Cybop|4|Rare Reedling|4|Rare Tweedle|3}}
+|Rare Creepuscule   = {{EggList|break_rate={{{break_rate|}}}|Rare Shellbeat|2|Rare Deedge|2|Rare T-Rox|3|Rare Pummel|3|Rare Congle|3|Rare Quibble|4|Rare Noggin|4}}
+|Rare Blipsqueak    = {{EggList|break_rate={{{break_rate|}}}|Rare Deedge|2|Rare PomPom|2|Rare T-Rox|3|Rare Cybop|3|Rare Toe Jammer|2}}
+|Rare Scargo        = {{EggList|break_rate={{{break_rate|}}}|Rare Shellbeat|1|Rare Clamble|1|Rare Pummel|1|Rare Spunge|1|Rare Shrubb|1|Rare Dandidoo|1}}
+|Rare Astropod      = {{EggList|break_rate={{{break_rate|}}}|Rare Shellbeat|2|Rare Deedge|2|Rare Reedling|3|Rare Scups|3|Rare Spunge|3|Rare Toe Jammer|4}}
+|Rare Pixolotl      = {{EggList|break_rate={{{break_rate|}}}|Rare Riff|3|Rare Entbrat|3|Rare Scups|4|Rare Pummel|3|Rare T-Rox|3|Rare Cybop|4|Rare Fwog|4}}
+|Rare Bona-Petite   = {{EggList|break_rate={{{break_rate|}}}|Rare Riff|2|Rare Entbrat|2|Rare PomPom|3|Rare Bowgart|3|Rare T-Rox|3|Rare Fwog|4|Rare Drumpler|4|Rare Maw|4|Rare Mammott|4}}
+|Rare Maulch        = {{EggList|break_rate={{{break_rate|}}}|Rare Quarrister|2|Rare Entbrat|2|Rare Spunge|3|Rare Pummel|3|Rare Clamble|2|Rare Furcorn|3|Rare Noggin|3}} 
+|Rare Fleechwurm    = {{EggList|break_rate={{{break_rate|}}}|Rare Shellbeat|1|Rare Quarrister|1|Rare Reedling|1|Rare Spunge|1|Rare Pummel|2|Rare Dandidoo|2|Rare Furcorn|2}}
+|Rare Wubbox        = '''Any 10 of the following:'''<br>{{Portrait|Rare Brump}}{{Portrait|Rare Zynth}}{{Portrait|Rare Poewk}}{{Portrait|Rare Thwok}}{{Portrait|Rare Dwumrohl}}<br>{{Portrait|Rare Zuuker}}{{Portrait|Rare Screemu}}{{Portrait|Rare Tympa}}{{Portrait|Rare Dermit}}{{Portrait|Rare Gheegur}}<br>{{Portrait|Rare Whajje}}{{Portrait|Rare Creepuscule}}{{Portrait|Rare Blipsqueak}}{{Portrait|Rare Scargo}}{{Portrait|Rare Astropod}}<br>{{Portrait|Rare Pixolotl}}{{Portrait|Rare Bona-Petite}}{{Portrait|Rare Maulch}}{{Portrait|Rare Fleechwurm}}
+<!--Epic Wublins-->
+|Epic Brump         = {{EggList|break_rate={{{break_rate|}}}|Epic Furcorn|1|Epic Fwog|1|Epic Stogg|1}}
+|Epic Zynth         = {{EggList|break_rate={{{break_rate|}}}|Epic Pango|1|Epic Oaktopus|1|Epic Drumpler|1|Epic Maw|1|Epic Congle|1|Epic T-Rox|1|Epic Phangler|1}}
+|Epic Poewk         = {{EggList|break_rate={{{break_rate|}}}|Epic Shellbeat|1|Epic Reedling|1|Epic Scups|1|Epic PomPom|1|Epic Clamble|1|Epic Dandidoo|1|Epic Pango|1|Epic Shrubb|1|Epic Oaktopus|1|Epic Glowl|1}}
+|Epic Thwok         = {{EggList|break_rate={{{break_rate|}}}|Epic Shellbeat|1|Epic Quarrister|1|Epic Deedge|1|Epic Riff|1|Epic Entbrat|1|Epic Spunge|1|Epic PomPom|1|Epic Bowgart|1|Epic Quibble|1|Epic Furcorn|1|Epic Boskus|1|Epic Whaddle|1}}
+|Epic Dwumrohl      = {{EggList|break_rate={{{break_rate|}}}|Epic Shellbeat|1|Epic Quarrister|1|Epic Deedge|1|Epic Riff|1|Epic Entbrat|1|Epic Reedling|1|Epic Scups|1|Epic Thumpies|1|Epic PomPom|1|Epic Congle|1|Epic Pummel|1|Epic Bowgart|1|Epic Tweedle|1|Epic Potbelly|1|Epic Noggin|1|Epic Toe Jammer|1|Epic Mammott|1|Epic Repatillo|1|Epic Rootitoot|1|Epic Tring|1}}
+|Epic Zuuker        = {{EggList|break_rate={{{break_rate|}}}|Epic Deedge|1|Epic Entbrat|1|Epic Bowgart|1|Epic T-Rox|1|Epic Oaktopus|1|Epic Furcorn|1|Epic Fwog|1|Epic Floogull|1|Epic Krillby|1}}
+|Epic Screemu       = {{EggList|break_rate={{{break_rate|}}}|Epic Shellbeat|1|Epic Spunge|1|Epic Quibble|1|Epic Shrubb|1}}
+|Epic Tympa         = {{EggList|break_rate={{{break_rate|}}}|Epic Shellbeat|1|Epic Pummel|2|Epic Clamble|2|Epic T-Rox|2|Epic Drumpler|4|Epic Ziggurab|1|Epic Repatillo|1|Epic PongPing|1}}
+|Epic Dermit        ={{EggList|break_rate={{{break_rate|}}}|Epic Quarrister|1|Epic Entbrat|1|Epic Thumpies|1|Epic Scups|1|Epic Fwog|2|Epic Sneyser|1}}
+|Epic Gheegur       = {{EggList|break_rate={{{break_rate|}}}|Epic Riff|1|Epic Reedling|1|Epic Scups|1|Epic PomPom|1|Epic Cybop|1|Epic Sooza|1|Epic Thrumble|1|Epic Sneyser|1}}
+|Epic Whajje        = {{EggList|break_rate={{{break_rate|}}}|Epic Deedge|1|Epic Reedling|1|Epic Dandidoo|1|Epic Cybop|1|Epic Tweedle|1}}
+|Epic Creepuscule   = {{EggList|break_rate={{{break_rate|}}}|Epic Shellbeat|1|Epic Deedge|1|Epic Congle|1|Epic Pummel|1|Epic T-Rox|1|Epic Quibble|1|Epic Noggin|1}}
+|Epic Blipsqueak    = {{EggList|break_rate={{{break_rate|}}}|Epic Deedge|1|Epic PomPom|1|Epic T-Rox|1|Epic Cybop|1|Epic Toe Jammer|1|Epic Glowl|1|Epic Wynq|1}}
+|Epic Scargo        = {{EggList|break_rate={{{break_rate|}}}|Epic Shellbeat|1|Epic Spunge|1|Epic Pummel|1|Epic Clamble|1|Epic Shrubb|1|Epic Dandidoo|1}}
+|Epic Astropod      = {{EggList|break_rate={{{break_rate|}}}|Epic Shellbeat|1|Epic Reedling|1|Epic Spunge|1|Epic Scups|1|Epic Toe Jammer|1|Epic Whaddle|1|Epic Rootitoot|1|Epic Flum Ox|1}}
+|Epic Pixolotl      = {{EggList|break_rate={{{break_rate|}}}|Epic Riff|1|Epic Entbrat|1|Epic Scups|1|Epic Pummel|1|Epic T-Rox|1|Epic Cybop|1|Epic Fwog|1|Epic Barrb|1|Epic Woolabee|1|Epic Tiawa|1}}
+|Epic Bona-Petite   = {{EggList|break_rate={{{break_rate|}}}|Epic Riff|1|Epic Entbrat|1|Epic PomPom|1|Epic Bowgart|1|Epic T-Rox|1|Epic Fwog|1|Epic Drumpler|1|Epic Maw|1|Epic Mammott|1|Epic Sooza|1|Epic Woolabee|1|Epic Bisonorus|1}}
+|Epic Maulch        = {{EggList|break_rate={{{break_rate|}}}|Epic Quarrister|1|Epic Entbrat|1|Epic Spunge|1|Epic Pummel|1|Epic Clamble|1|Epic Furcorn|1|Epic Noggin|1|Epic Flowah|1|Epic Barrb|1|Epic Edamimi|1}}
+|Epic Fleechwurm    = {{EggList|break_rate={{{break_rate|}}}|Epic Shellbeat|1|Epic Quarrister|1|Epic Reedling|1|Epic Spunge|1|Epic Pummel|1|Epic Dandidoo|1|Epic Furcorn|1|Epic Phangler|1}}
+<!--Young Celestials-->
+|Hornacle           = {{EggList|break_rate={{{break_rate|}}}|Shellbeat|3|Pummel|5|Bowgart|4|Scups|4|Congle|3|Spunge|3|Oaktopus|12|Quibble|8|T-Rox|2|Fwog|15|Maw|9|Toe Jammer|50}}
+|Furnoss            = {{EggList|break_rate={{{break_rate|}}}|Tring|2|Floogull|4|Barrb|3|Repatillo|3|Reedling|3|Glowl|7|Flowah|5|Stogg|5|Shrubb|3|Cybop|2|Dandidoo|2|Kayna|15|Tweedle|5|Potbelly|10|Noggin|25}}
+|Glaishur           = {{EggList|break_rate={{{break_rate|}}}|Deedge|4|Bowgart|3|PomPom|3|Thumpies|2|Congle|2|Clamble|1|T-Rox|2|Pango|8|Furcorn|10|Drumpler|7|Maw|5|Mammott|40}}
+|Blasoom            = {{EggList|break_rate={{{break_rate|}}}|Entbrat|3|Clamble|5|Reedling|4|Thumpies|4|Bowgart|3|Pummel|3|Spunge|3|Furcorn|9|Dandidoo|8|Oaktopus|5|Shrubb|5|Potbelly|20}}
+|Syncopite          = {{EggList|break_rate={{{break_rate|}}}|Shellbeat|2|Pummel|4|Spunge|6|Reedling|4|Scups|3|Dandidoo|6|Quibble|6|Cybop|3|Oaktopus|5|Shrubb|2|Fwog|10|Tweedle|6|Potbelly|12|Toe Jammer|30|Noggin|75}}
+|Vhamp              = {{EggList|break_rate={{{break_rate|}}}|Riff|1|Scups|3|Congle|3|PomPom|1|T-Rox|4|Cybop|15|Pango|5|Quibble|5|Drumpler|12|Maw|7|Fwog|5|Tweedle|9|Mammott|35|Toe_Jammer|50|Noggin|40}}
+|Galvana            = {{EggList|break_rate={{{break_rate|}}}|Tring|1|Quarrister|1|Shellbeat|1|Riff|1|Deedge|1|Entbrat|1|Floogull|2|Barrb|2|Repatillo|2|Thumpies|3|Spunge|3|PomPom|3|Reedling|3|Scups|3|Pummel|3|Clamble|3|Bowgart|3|Congle|3|T-Rox|3|Glowl|3|Flowah|3|Stogg|3|Shrubb|4|Oaktopus|4|Pango|4|Quibble|4|Cybop|4|Dandidoo|4|Furcorn|4|Kayna|6|Maw|5|Fwog|5|Drumpler|5|Tweedle|10|Potbelly|10|Mammott|10|Toe_Jammer|10|Noggin|10}}
+|Scaratar           = {{EggList|break_rate={{{break_rate|}}}|Quarrister|2|Thumpies|4|Clamble|3|Reedling|2|PomPom|1|Dandidoo|5|Furcorn|7|Shrubb|6|Cybop|3|Pango|3|Drumpler|4|Tweedle|6|Potbelly|16|Mammott|25|Noggin|36}}
+|Loodvigg           = {{EggList|break_rate={{{break_rate|}}}|Deedge|2|Bowgart|5|Congle|2|Thumpies|2|Spunge|1|Oaktopus|8|Furcorn|6|Dandidoo|5|Quibble|4|Pango|2|Maw|15|Tweedle|8|Potbelly|6|Mammott|25|Toe_Jammer|30}}
+|Torrt              = {{EggList|break_rate={{{break_rate|}}}|Quarrister|1|PomPom|3|Clamble|2|Reedling|2|Pummel|2|Scups|1|T-Rox|6|Shrubb|4|Cybop|6|Drumpler|6|Fwog|4|Noggin|50}}
+|Plixie             = {{EggList|break_rate={{{break_rate|}}}|Entbrat|5|Bowgart|3|Pummel|2|Clamble|2|T-Rox|4|Oaktopus|15|Shrubb|8|Furcorn|7|Maw|35|Fwog|20|Drumpler|12|Potbelly|16|Mammott|25|Toe Jammer|25|Noggin|70}}
+|Attmoz             = {{EggList|break_rate={{{break_rate|}}}|Riff|3|PomPom|3|Congle|2|Scups|2|Spunge|2|Thumpies|2|Reedling|1|Cybop|8|Pango|6|Quibble|6|Dandidoo|5|Tweedle|25}}
+<!--Adult Celestials-->
+|Adult Hornacle     = {{EggList|break_rate={{{break_rate|}}}|Quibble|3|Oaktopus|3|Fwog|3|Maw|3|T-Rox|2|Spunge|2|Scups|2|Congle|2|Pummel|2|Bowgart|2|Deedge|2|Entbrat|2|Riff|2|Shellbeat|2|Carillong|1}}<br>{{Egg|Rare Water Double Flex|2|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Water Triple Flex|1|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Water Quad Flex|1|size=40px|elements=true|smalltext=true}}
+|Adult Furnoss      = {{EggList|break_rate={{{break_rate|}}}|Kayna|3|Dandidoo|3|Cybop|3|Shrubb|3|Glowl|3|Flowah|2|Stogg|2|Reedling|2|Floogull|1|Barrb|1|Repatillo|1|Tring|1|Fluoress|5|Gob|3|Bulbo|3|Pluckbill|3|Spytrap|2|TooToo|2|Fiddlement|2|Blow't|1|Schmoochle|1}}<br>{{Egg|Rare Light Double Flex|2|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Fire Triple Flex|1|size=40px|elements=true|smalltext=true}}
+|Adult Glaishur     = {{EggList|break_rate={{{break_rate|}}}|Drumpler|3|Maw|3|Pango|3|Furcorn|3|T-Rox|2|Thumpies|2|PomPom|2|Congle|2|Clamble|2|Bowgart|2|Deedge|2|Entbrat|2|Riff|2|Quarrister|2|Ffidyll|1}}<br>{{Egg|Rare Cold Double Flex|2|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Cold Triple Flex|1|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Cold Quad Flex|1|size=40px|elements=true|smalltext=true}}
+|Adult Blasoom      = {{EggList|break_rate={{{break_rate|}}}|Furcorn|3|Shrubb|3|Oaktopus|3|Dandidoo|3|Pummel|2|Thumpies|2|Reedling|2|Spunge|2|Clamble|2|Bowgart|2|Deedge|2|Entbrat|2|Shellbeat|2|Quarrister|2|Blabbit|1}}<br>{{Egg|Rare Plant Double Flex|2|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Plant Triple Flex|1|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Plant Quad Flex|1|size=40px|elements=true|smalltext=true}}
+|Adult Syncopite    = {{EggList|break_rate={{{break_rate|}}}|Shrubb|3|Oaktopus|3|Dandidoo|3|Quibble|3|Cybop|3|Fwog|3|Pummel|2|Spunge|2|Scups|2|Reedling|2|Shellbeat|1|Clackula|5|Peckidna|3|Denchuhs|3|Hawlo|3|Withur|2|Uuduk|2|Banjaw|2|Plinkajou|1|Spurrit|1}}<br>{{Egg|Rare Bone Double Flex|2|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Fire Triple Flex|1|size=40px|elements=true|smalltext=true}}
+|Adult Vhamp        = {{EggList|break_rate={{{break_rate|}}}|Cybop|3|Quibble|3|Pango|3|Fwog|3|Drumpler|3|Maw|3|Scups|2|PomPom|2|Congle|2|T-Rox|2|Riff|1|Tring|1|Sneyser|1|Monculus|1}}<br>{{Egg|Mythical Flex|3|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Fire Quad Flex|2|size=40px|elements=true|smalltext=true}}
+|Adult Galvana      = {{EggList|break_rate={{{break_rate|}}}|Reedling|2|Spunge|2|Thumpies|2|Scups|2|PomPom|2|Congle|2|Pummel|2|Clamble|2|Bowgart|2|T-Rox|2|Barrb|2|Floogull|2|Repatillo|2|Whaddle|2|Woolabee|2|Wynq|2|Deedge|1|Entbrat|1|Riff|1|Shellbeat|1|Quarrister|1|Tring|1|Sneyser|1|Hoola|1}}<br>{{Egg|Rare Air Quad Flex|1|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Plant Quad Flex|1|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Earth Quad Flex|1|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Water Quad Flex|1|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Cold Quad Flex|1|size=40px|elements=true|smalltext=true}}
+|Adult Scaratar     = {{EggList|break_rate={{{break_rate|}}}|Dandidoo|3|Cybop|3|Pango|3|Shrubb|3|Furcorn|3|Drumpler|3|Reedling|2|Thumpies|2|PomPom|2|Clamble|2|Quarrister|1|Floot Fly|5|HippityHop|3|Squot|3|Wimmzies|3|Cantorell|2|Bridg-it|2|Clavi Gnat|2|Pladdie|1|Boo'qwurm|1}}<br>{{Egg|Rare Faerie Double Flex|2|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Fire Triple Flex|1|size=40px|elements=true|smalltext=true}}
+|Adult Loodvigg     = {{EggList|break_rate={{{break_rate|}}}|Dandidoo|3|Quibble|3|Pango|3|Oaktopus|3|Furcorn|3|Maw|3|Spunge|2|Thumpies|2|Congle|2|Bowgart|2|Deedge|1|Gloptic|1|Pladdie|1|Plinkajou|1|Blow't|1|Viveine|1|Clavavera|1|Whiz-bang|1}}<br>{{Egg|Rare Psychic Double Flex|1|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Bone Double Flex|1|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Light Double Flex|1|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Faerie Double Flex|1|size=40px|elements=true|smalltext=true}}
+|Adult Torrt        = {{EggList|break_rate={{{break_rate|}}}|Cybop|3|Shrubb|3|Fwog|3|Drumpler|3|Reedling|2|Scups|2|PomPom|2|Pummel|2|Clamble|2|T-Rox|2|Quarrister|2|Entbrat|2|Riff|2|Shellbeat|2|Punkleton|1}}<br>{{Egg|Rare Earth Double Flex|2|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Earth Triple Flex|1|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Earth Quad Flex|1|size=40px|elements=true|smalltext=true}}
+|Adult Plixie       = {{EggList|break_rate={{{break_rate|}}}|Shrubb|3|Oaktopus|3|Furcorn|3|Fwog|3|Drumpler|3|Maw|3|Pummel|2|Clamble|2|Bowgart|2|T-Rox|2|Entbrat|1|Theremind|5|Bonkers|3|Poppette|3|Yuggler|3|Tapricorn|2|Rooba|2|Periscorp|2|Gloptic|1|Gobbleygourd|1}}
+{{Egg|Rare Psychic Double Flex|2|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Fire Triple Flex|1|size=40px|elements=true|smalltext=true}}
+|Adult Attmoz       = {{EggList|break_rate={{{break_rate|}}}|Cybop|3|Dandidoo|3|Pango|3|Quibble|3|Reedling|2|Scups|2|PomPom|2|Congle|2|Thumpies|2|Spunge|2|Deedge|2|Riff|2|Shellbeat|2|Quarrister|2|Yool|1}}<br>{{Egg|Rare Air Double Flex|2|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Air Triple Flex|1|size=40px|elements=true|smalltext=true}}<br><br>{{Egg|Rare Air Quad Flex|1|size=40px|elements=true|smalltext=true}}
+<!--Elder Celestials-->
+|Elder Hornacle     = 
+|Elder Furnoss      = 
+|Elder Glaishur     = 
+|Elder Blasoom      = 
+|Elder Syncopite    = 
+|Elder Vhamp        = 
+|Elder Galvana      = 
+|Elder Scaratar     = 
+|Elder Loodvigg     = 
+|Elder Torrt        = 
+|Elder Plixie       = 
+|Elder Attmoz       = 
+|#default           = 
+}}</onlyinclude></includeonly><noinclude>{{Documentation}}[[Category:Data Recall Templates]]</noinclude>

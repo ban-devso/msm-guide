@@ -1,0 +1,144 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Air
+|element2                 = Earth
+|element3                 = Water
+|element4                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2023-01-11
+|release version          = 3.8.1
+|island(s)                = {{IslandsList|Bone Island|Amber Island|Mirror Bone Island}}
+|available                = Level 9
+|beds required            = 4
+|size                     = 3 x 3
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|boosted time             = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|enhanced+boosted time    = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Flum Ox|Boskus|Edamimi|Barrb|Innertuba|Elmenco Stump|Bingo Bango Bongos}}
+|liked by                 = {{LikesList|Kayna|Sooza|Bowhead|Rare Stogg|Rare Flowah|Rare Floogull|Epic Glowl|Epic Repatillo|Epic Sneyser}}
+|buying price starpower   = 10,000
+|discount price starpower = '''50% Off:'''<br>5,000
+|unlock price key         = 4
+|unlock price relic       = 2-12
+|selling price coin       = 843,750
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 180,000
+|monster names            = {{List|infobox=True|Broyd|Burchell|Dollicho|Greyvee|Koobif|Namad|Potigri|Quagga|Sivale|Walski}}
+|first discovered         = Nick
+|regular version          = {{Imagelink|Flum Ox}}
+|epic version             = {{Imagelink|Epic Flum Ox}}
+}}
+{{Quote|Venturing into colder climates than their [[Flum Ox|Common cousins]], Rare Flum Oxen sport striped, shaggy coats. But what happens when the Quad's normally pliant horns are exposed to extreme cold? They bend and snap! This doesn't appear to harm the Monster in any way, thankfully, but it does expose the secret to the species' ability to reshape its horns at will! A phosphorescent compound (not unlike the acid in muscles) courses through them and initiates a chemical reaction that forms the various gestures for which the Monster is known.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Bone Island]] and [[Amber Island]]. It was added alongside [[Bowhead]] on January 11th, 2023 during [[Version 3.8.1]]. As a Rare Quad-Element Fire Monster, it is only available at select times. On Bone Island, it is obtained by purchasing from the [[StarShop]] using 10,000 {{Starpower}}. By default, its incubation time is 2 days, 4 hours, and 30 minutes long. As a Rare Quad-Element Monster, {{PAGENAME}} has a very high Coin production on Bone Island.
+
+On Amber Island, Rare Flum Ox can only be obtained by successfully evolving a Common [[Flum Ox]] that is at least level 4, via the [[Crucible]]. Its successful evolution time is 2 days, 4 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Flum Ox|9||Boskus|9|{{LikesIslands|Amber Island}}|Edamimi|9|{{LikesIslands|Amber Island}}|Barrb|9|{{LikesIslands|Amber Island|mystery=true}}|Innertuba|20|{{LikesIslands|Bone Island}}|Elmenco Stump|13|{{LikesIslands|Bone Island}}|Bingo Bango Bongos|7|{{LikesIslands|Bone Island|mystery=true}}}}
+
+''Note: On Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Bone Island====
+{{IncomeTable|Coins
+|22|27|33|38|44|28,087
+|35|43|52|61|70|44,137
+|54|67|81|94|108|68,212
+|71|88|106|124|142|90,281
+|88|110|132|154|176|112,350
+|105|131|157|183|210|134,419
+|122|152|183|213|244|156,488
+|141|176|211|246|282|180,563
+|158|197|237|276|316|202,632
+|175|218|262|306|350|224,701
+|192|240|288|336|384|246,770
+|209|261|313|365|418|268,839
+|228|285|342|399|456|292,914
+|245|306|367|428|490|314,983
+|262|327|393|458|524|337,347
+|275|343|412|481|550|354,214
+|286|357|429|500|572|368,241
+|294|367|441|514|588|378,773
+|300|375|450|525|600|386,500
+|303|378|454|530|606|390,752
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|2.45|3.06|3.68|4.29|4.90|3
+|2.63|3.29|3.95|4.60|5.26|3
+|2.71|3.39|4.07|4.74|5.42|3
+|2.81|3.51|4.22|4.92|5.62|3
+|2.91|3.64|4.37|5.09|5.82|3
+|3.01|3.76|4.52|5.27|6.02|4
+|3.11|3.89|4.67|5.44|6.22|4
+|3.23|4.04|4.85|5.65|6.46|4
+|3.34|4.18|5.01|5.85|6.68|4
+|3.45|4.31|5.18|6.04|6.90|4
+|3.58|4.48|5.37|6.27|7.16|4
+|3.70|4.63|5.55|6.48|7.40|4
+|3.84|4.80|5.76|6.72|7.68|4
+|3.96|4.95|5.94|6.93|7.92|5
+|4.10|5.13|6.15|7.18|8.20|5
+|4.25|5.31|6.38|7.44|8.50|5
+|4.40|5.50|6.60|7.70|8.90|5
+|4.55|5.69|6.83|7.96|9.10|5
+|4.71|5.89|7.07|8.24|9.42|5
+|4.88|6.10|7.32|8.54|9.76|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareFlumOxIdle.gif|[[Idle Animations|Idle animation]]
+RareFlumOxEvolution.gif|[[Evolution]] animation
+MutedRareFlumOx.gif|[[Mute]]d Rare Flum Ox
+Rare Flum Ox Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Amber Island Wave 11 Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+National Meditation Day.jpg|National Meditation Day
+</gallery>
+
+==Notes==
+*Rare Flum Ox, along with [[Bowhead]], were the first Monsters to release in 2023.
+**Plus, it is the first [[Rare Monsters|Rare Monster]] to be released in 2023.
+*Rare Flum Ox has the third-longest gap between the release of its Common variant and the release of its Rare variant, with the first being [[Rare Yawstrich]] and the second being [[Rare G'joob]].
+*Before [[version 4.1.1]], Rare Flum Ox's egg was unused in-game and only seen in the fan kit. This was changed in version 4.1.1, as Rare Flum Ox was added to Bone Island.
+
+{{Navbox Monsters|Fire|Quad|Rare}}
+[[Category:Amber Island]]
+[[Category:Fire Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Fire Element]]
+[[Category:Water Element]]
+[[Category:Quad Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Bone Island]]
+[[Category:4 Beds]]
+[[Category:StarShop]]
+[[ru:Медитавр#Редкий]]

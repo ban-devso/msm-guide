@@ -1,0 +1,155 @@
+{{Infobox_Monster
+|title                    = Epic Whaddle
+|image                    = Epic Whaddle.png
+|element1                 = Air
+|element2                 = Water
+|element3                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Epic Whaddle}}
+|msm portrait             = Epic Whaddle
+|release date             = 2021-5-12
+|release version          = 3.1.0
+|island(s)                = {{IslandsList|Fire Oasis|Amber Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|Epic Whaddle|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Ti|Kayna|Stogg|Krillby|Incisaur|PU System|Puffle Tree|Sweetstreamz Tree}}
+|buying price gem         = 750
+|unlock price key         = 7
+|unlock price relic       = 24
+|selling price coin       = 562,500
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Aythin|Dhabb|Eyeder|Merganzer|Olskwa|Pochard|Scopp|Scoter|Tifstayle|Vasbak}}
+|first discovered         = NathanGames YT
+|rare version             = {{Imagelink|Rare Whaddle}}
+|regular version          = {{Imagelink|Whaddle}}
+}}
+{{Quote|Maybe there's something in the humid, maritime air around [[Fire Oasis]] that promotes diversification... because Epic Whaddle has fallen for it hook, line and sinker! The [[Fire Monsters|Fire Monster]], already perfectly suited for aquatic activity, has sprouted new features to support longer stretches of time in the water: sensory antennae for closer inspection of nearby coral reefs; cycloid scales to reduce drag; and most noticeably scuba-like flippers replacing its characteristic palmiped feet. It's said that the four ears of Epic Whaddle have even developed a form of sonar, which can be used both above and below the water to track down the tastiest [[Treats]].|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Fire Oasis]] and [[Amber Island]]. It was added alongside [[Cahoot]] on May 12th, 2021, during [[version 3.1.0]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Congle]] and [[Phangler]]. By default, its breeding time is 1 day and 1 hours long. As a Fire Triple-Elemental, {{PAGENAME}} has a fairly high Coin production, though [[Sneyser]] is recommended. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, Epic Whaddle can only be obtained by successfully evolving a [[Whaddle]] or a [[Rare Whaddle]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 1 hours long.
+
+==Song ==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Whaddle''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an Epic Whaddle. 
+{{BreedingCombo|Congle|Phangler}} 
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Ti|10|{{LikesIslands|Fire Oasis}}|Kayna|9|{{LikesIslands|Amber Island}}|Stogg|9|{{LikesIslands|Amber Island}}|Krillby|9|{{LikesIslands|Amber Island}}|Incisaur|9|{{LikesIslands|Amber Island|mystery=true}}|PU System|26|{{LikesIslands|Fire Oasis}}|Puffle Tree|14|{{LikesIslands|Fire Oasis}}|Sweetstreamz Tree|23|{{LikesIslands|Fire Oasis|mystery=true}}}}
+
+''Note: {{PAGENAME}} only likes [[Kayna]] on Amber Island, and not on Fire Oasis. Also, on Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time, with the exception of [[Kayna]]. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Fire Oasis====
+{{IncomeTable|Coins
+|27|33|40|47|54|10,523
+|42|52|63|73|84|16,536
+|65|81|97|113|130|25,556
+|86|107|129|150|172|33,824
+|107|133|160|187|214|42,092
+|128|160|192|224|256|50,360
+|149|186|223|260|298|58,628
+|172|215|258|301|344|67,648
+|193|241|289|337|386|75,916
+|214|267|321|374|428|84,184
+|235|293|352|411|470|92,452
+|256|320|384|448|512|100,720
+|279|348|418|488|558|109,740
+|300|375|450|525|600|118,008
+|321|401|481|561|642|126,387
+|337|421|505|589|674|132,706
+|350|437|525|612|700|137,961
+|360|450|540|630|720|141,907
+|367|458|550|642|734|144,802
+|371|463|556|649|742|146,395
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.46|3.08|3.69|4.31|4.92|3
+|2.64|3.30|3.96|4.62|5.28|3
+|2.73|3.42|4.10|4.79|5.46|3
+|2.82|3.53|4.23|4.94|5.64|3
+|2.93|3.66|4.40|5.12|5.85|3
+|3.03|3.80|4.55|5.31|6.06|4
+|3.14|3.92|4.71|5.49|6.27|4
+|3.24|4.05|4.86|5.67|6.48|4
+|3.36|4.20|5.04|5.88|6.72|4
+|3.47|4.34|5.21|6.06|6.93|4
+|3.59|4.49|5.39|6.28|7.18|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|5
+|3.98|4.97|5.97|6.97|7.96|5
+|4.13|5.16|6.2|7.23|8.26|5
+|4.26|5.32|6.39|7.45|8.52|5
+|4.41|5.51|6.61|7.72|8.82|5
+|4.58|5.72|6.87|8.02|9.16|5
+|4.73|5.91|7.09|8.28|9.46|5
+|4.89|6.11|7.34|8.56|9.78|5
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Thwok|1|Epic Astropod|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicWhaddleIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicWhaddle.gif|[[Mute]]d Epic Whaddle
+EpicWhaddleEvolution.gif|[[Evolution]] animation
+Epic Whaddle Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Whaddle Release Promo.png|Release Promo
+Epicwhaddle-available.png|Epic Whaddle available when it was released within the first few hours. Note the misleading Monster categorization.
+</gallery>
+
+===Other===
+<gallery>
+Epic Whaddle Teaser.gif|Teaser
+Mimic as whaddle.jpg|[[Mimic]] disguised as Epic Whaddle
+</gallery>
+
+==Notes== 
+*Epic Whaddle was the first Triple-Elemental Epic Fire Monster to be released.
+*When Epic Whaddle first came out on May 12th, 2021, it was listed as an Epic Natural instead of an Epic Fire.
+*Like [[Rare Whaddle]], Epic Whaddle also hops near the end of its singing animation.
+*Epic Whaddle and [[Epic Kayna]] were the first Epic Monsters added to [[Amber Island]].
+
+{{Navbox Monsters|Fire|Triple|Epic}}
+[[Category:Fire Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Air Element]]
+[[Category:Water Element]]
+[[Category:Fire Element]]
+[[Category:Fire Oasis]]
+[[Category:Epic Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[ru:Эпическая Утолапа]]
+[[Category:Vocalist Monsters]]
+[[Category:Amber Island]]
+[[Category:3 Beds]]

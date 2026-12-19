@@ -1,0 +1,212 @@
+{{Infobox_Monster
+|title                = Jam Boree
+|tab1                  = Candleless
+|image                 = Jam Boree.png
+|tab2                  = Candled
+|image2=<gallery>
+Jam Boree (Year 14).png|Year 14 (Current)
+Jam Boree (Year 13).png|Year 13
+Jam Boree (Year 12).png|Year 12
+Jam Boree (Year 11).png|Year 11
+Jam Boree (Year 10).png|Year 10
+Jam Boree (Year 9).png|Year 9
+</gallery>
+|element1             = Anniversary Month
+|class                = Seasonal
+|subclass             = Anniversary Month
+|egg                  = {{Egg|Jam Boree}}
+|msm portrait         = Jam Boree
+|release date         = 2021-09-01
+|release version      = 3.3.0 (254)
+|island(s)            = {{IslandsList|Gold Island|Seasonal Shanty}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 3x3
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank as Seasonal Shanty doesn't have skin boosts. -->
+|enhanced+boosted time= <!-- intentionally blank as Seasonal Shanty doesn't have skin boosts. -->
+|likes                = {{LikesList|Spurrit|Thumpies Totem|Ambered Thing|Dragon Tower}}
+|liked by             = {{LikesList|Spurrit|Rare Jam Boree}}
+|buying price gem     = 500
+|discount price gem   = '''50% Off:'''<br>250
+|costumes             = {{CostumesList|Say Cherry Cheese}}
+|placement xp         = 220,000
+|selling price coin   = 168,750
+|monster names       = {{List|infobox=True|CamHan|Candela|Fieker|Galacan|KiArly|Kindfeep|Mikkwan|Pumtheez|Vasdeldt|Wurdood|ZeeDiner}}
+|first discovered     = LoganPeters756
+|rare version         = {{Imagelink|Rare Jam Boree}}
+|epic version         = {{Imagelink|Epic Jam Boree}}
+}}
+{{Quote|To say that the [[Seasonal Shanty]] is Jam-packed with goodwill and jubilation would be accurate, and that's largely thanks to the presence of the Jam Boree! For many years, the self-styled leader of the Shanty has taken it upon itself to try to organize the [[Decorations#Seasonal_Decorations|Seasonal trappings]] that festoon every corner of the floating hideaway. It's a very patient Monster, who looks forward every year to [[Anniversary Month]] when it throws a huge party for the migratory [[Seasonal Monsters|Seasonals]] coming home to roost! Jam Boree appreciates when [[Treats]] other than Cake are served at such shindigs.|Monster Bio}}
+
+==Description==
+'''Jam Boree''' is a [[Seasonal Monsters|Seasonal Monster]] that is found on [[Seasonal Shanty]] and [[Gold Island]] that celebrates the [[Anniversary Month]] season, which celebrates the game's anniversary. It was added on September 1st, 2021, during [[Version 3.3.0 (254)|version 3.3.0]]. It is best obtained by breeding [[Punkleton]] and [[Hoola]]. By default, its breeding time is 1 day, 16 hours, and 24 minutes long. Jam Boree has a low Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]]. Jam Boree can be placed on [[Gold Island]] once it has been fed to level 15 on Seasonal Shanty. The [[Goals|Goal]] for placing your first Jam Boree rewards the player with 7 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample:  [[File:Jam Boree Memory Sample.mp3]]
+
+Instrument: Synth with Auto-Wah effect
+
+Jam Boree produces a hypnotic, airy synth sound.
+
+{{VSTHeader}}
+;Effect
+VST: Soundtoys - FilterFreak 1
+
+The actual preset used for Jam Boree has yet to be discovered.
+
+==Breeding==
+'''Jam Boree''' can be bred with the following breeding combination. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|Punkleton|Hoola|note=Can also result in an [[Epic Schmoochle]] if available}}
+Jam Boree can also be bred in breeding failures. Some combinations that result in a Jam Boree in a breeding failure include:
+{{BreedingCombo|Jam Boree|Rare Jam Boree}}
+(Best choice, 100% chance of a Jam Boree if [[Rare Jam Boree]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Clavavera|Epic Gobbleygourd}}
+{{UsedInBreeding/Entry|Carillong|Epic Spurrit}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Jam Boree|Spurrit|9||Thumpies Totem|14||Ambered Thing|22||Dragon Tower|20|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Jam Boree|Spurrit||Rare Jam Boree|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Jam Boree|Say Cherry Cheese}}
+|Purchase the Bronze Pack or All Packs<br>50 {{Diamonds}} afterwards
+|91,750 {{Coins}}
+|September 3rd, 2025<br>{{Version|4.9.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|15|18|22|26|30|5,094
+|20|25|30|35|40|8,005
+|28|35|42|49|56|12,371
+|37|46|55|64|74|16,373
+|48|60|72|84|96|20,375
+|60|75|90|105|120|24,377
+|70|87|105|122|140|28,379
+|81|101|121|141|162|32,745
+|91|113|136|159|182|36,747
+|101|126|151|176|202|40,749
+|111|138|166|194|222|44,751
+|121|151|181|211|242|48,753
+|132|165|198|231|264|53,119
+|142|177|213|248|284|57,121
+|152|190|228|266|304|61,177
+|160|200|240|280|320|64,236
+|166|207|249|290|332|66,780
+|171|213|256|299|342|68.690
+|174|217|261|304|348|70,091
+|176|220|264|308|352|70,862
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+JamBoreeIdle (13th Anniversary).gif|[[Idle Animations|Idle animation]] (13th Anniversary)
+JamBoreeIdle (12th Anniversary).gif|Idle animation (12th Anniversary)
+JamBoreeIdle (11th Anniversary).gif|Idle animation (11th Anniversary) 
+JamBoreeIdle (10th Anniversary).gif|Idle animation (10th Anniversary) 
+JamBoreeIdle (9th Anniversary).gif|Idle animation (9th Anniversary) 
+MutedJamBoree.gif|[[Mute]]d Jam Boree (12th Anniversary)
+Jam Boree Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Seasonal Shanty Release Promo.jpg|Release Promo
+Anniversary Month 2022 Promo.png|Anniversary Month starts (2022)
+Anniversary Month 2023 Preparation Promo.jpg|Anniversary Month Preparation (2023)
+Anniversary Month 2023 Promo.jpg|Anniversary Month starts (2023)
+Gold Island Jam Boree Release Promo.jpg|Jam Boree on Gold Island promo
+Anniversary Month 2024 Preparation Promo.jpeg|Anniversary Month Preparation (2024)
+Anniversary Month 2024 Promo.png|Anniversary Month starts (2024)
+Anniversary Month 2025 Preparation Promo.png|Anniversary Month Preparation (2025)
+Anniversary Month 2025 Promo.png|Anniversary Month starts (2025)
+Anniversary Month 2026 Preparation Promo.png|Anniversary Month Preparation (2026)
+Anniversary Month 2026 Promo.png|Anniversary Month starts (2026)
+Sticker 31 (Stick(l)er for Detail).png|Sticker 31 (Stick(l)er for Detail)
+Sticker 36 (Stick(l)er for Detail).png|Sticker 36 (Stick(l)er for Detail)
+Sticker 121 (Stick(l)er for Detail).png|Sticker 121 (Stick(l)er for Detail)
+</gallery>
+
+===Concept Art===
+<gallery>
+Jam Boree Concept Art.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Frankenstein Book Parody.jpg|A ''[[wikipedia:Frankenstein|Frankenstein]]'' parody.
+</gallery>
+===Other===
+<gallery>
+Jam Boree (Say Cherry Cheese) (Year 13).png|Jam Boree's "Say Cherry Cheese" costume on the 13th anniversary
+Jam Boree (Say Cherry Cheese) (Year 14).png|Jam Boree's "Say Cherry Cheese" costume on the 14th anniversary
+Pop Quiz - Jam Boree (9.10.22).jpg|Jam Boree presenting the Monsterple Choice pop quiz
+Monster Mythos S1E5 - Jam Boree Pauses.jpg|Jam Boree cleaning the [[Seasonal Shanty]] in [[Monster Mythos]]
+JamBoreeThinking.png|The :JamBoreeThinking: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Jam Boree's name comes from the word jamboree, which means a large festive gathering. This is due to Jam Boree celebrating the game's anniversary, which is the biggest event of the year. Its name might also come from the word jam, since Jam Boree is a pastry.
+*According to [https://www.tiktok.com/@mysingingmonsters/video/7143254046227385605 this TikTok post], Jam Boree is vanilla flavored, although it might be the [[Monster World]] equivalent of vanilla.
+**According to [https://www.youtube.com/live/D7j36iVgkSc?si=AWqQIT%20lj2nEvxLo&t=4360 the 12th Anniversary MSM Live], Jam Boree's feet are Chokkolit flavored.
+*If Jam Boree is startled, its candles go out.<ref>https://x.com/SingingMonsters/status/1529200534581923841</ref>
+*Jam Boree is the only Seasonal Monster:
+**to take up 3 beds.
+**to have a 3x3 grid size.
+**to not be a limited-time Monster on any of its islands, as it can be bred on Seasonal Shanty or placed on Gold Island at any time.
+**to not be a Core '''or''' Aux. Seasonal.
+**that can only be bred on Seasonal Shanty, despite being on another Island as well.
+**whose permanent home is Seasonal Shanty.
+**that cannot be zapped into any Adult Celestial, since it is only breedable on Seasonal Shanty, and Seasonal Shanty's power generator interferes with the ability to zap eggs from there.
+*Jam Boree has the highest breeding time amongst the Common Seasonal Monsters.
+*A group of Jam Borees is called a "batch" (per Monster-Handler Matt, Extra-Life 2021 Live Stream).
+**Also according to the Extra-Life 2021 Live Stream, Jam Boree has organs.
+*All of Jam Boree's likes, excluding [[Spurrit]], reference other games created by BBB, those being [[Thumpies (2010 game)|Thumpies]], [[Fling a Thing!]], and Finder's Keep respectively.
+*The big candle on top of Jam Boree changes with every Anniversary Month celebration.
+*If counting the candles on its head, Jam Boree is the tallest standing Seasonal in the game. But if ''not'' counting the candles, it shares its height with [[Monculus]] (not including any Monster being biggified and implying that every Monster is the same level).
+*Jam Boree is the fourth Monster whose design has changed after being released. The first was [[Hawlo]], the second was [[Mammott]] (and technically [[Rare Mammott]] as well), and the third was [[G'day]]. 
+**As of the 11th anniversary, Jam Boree is the only Monster to have received a design change more than once.
+*Also, as of the Version 4.0.0 Update of My Singing Monsters, Jam Boree's classification was changed from "Aux. Seasonal" to simply "Seasonal".
+**This was done to ensure that the other Aux. Seasonals on [[Seasonal Shanty]] can’t be placed on Gold Island, but it can. Additionally, while Core Seasonals can also be placed on Gold Island, they can only be placed while residing on a Natural or Mirror Island.
+*The typeface of Jam Boree's candle, as well as its variants, is [https://fonts.adobe.com/fonts/cooper-black Cooper Black]. 
+**According to the Update 4.0 Showcase video, Jam Boree loves the font and does not want to change it.
+*Jam Boree and Viveine have some similarities: 
+**They are both on an Island in the [[Monster World#Higher Plane|Higher Plane]].
+**They are both on an Island with [[Shugabush]].
+**They were both added to an Island along with a Monster(s) with a new sound.
+**The songs on the Islands they celebrate their respective Seasonal Events on ([[Gold Island]] for Jam Boree and [[Amber Island]] for Viveine) got extended with their arrivals.
+*Jam Boree's track on Gold Island used to sound slightly different on mobile compared to Steam. However, with the release of [[Ethereal Workshop]], its sound was updated to match Steam’s version.
+*Jam Boree is the second Seasonal, and fourth overall Monster, to have [[wikipedia:Heterochromia iridum|heterochromia]], since all six of its eyes are different colors. The first Seasonal with this condition was [[Blabbit]], and the three other overall Monsters with this condition are [[Rare Toe Jammer]], [[Barrb]], and [[Adult Scaratar]].
+*The Jam Boree's haphazardly shaped eyes are an ode to the Cake item in the [[Bakery]], which also has haphazardly shaped eyeballs
+*Jam Boree is the first non-Core Seasonal to get a costume.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Seasonal|Aux}}
+[[Category:3 Beds]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Gold Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Common Monsters]]
+[[Category:Single Element Monsters]]
+[[ru:Джем Всборе]]

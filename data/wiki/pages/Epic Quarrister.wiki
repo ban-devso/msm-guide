@@ -1,0 +1,115 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Air
+|element2           = Plant
+|element3           = Earth
+|element4           = Cold
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2019-05-08
+|release version    = 2.2.8
+|island(s)          = {{IslandsList|Earth Island|Gold Island|Mirror Earth Island}}
+|available          = Level 9
+|beds required      = 4
+|size               = 3 x 3
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|breeding           = {{BreedingCombosInfobox}}
+|likes              = {{LikesList|Fossil-osaurus|Boss Monument|Bottomless Pit|Mount Knottshurr}}
+|buying price gem   = 750
+|selling price coin = 562,500
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Bawnzi|Blonyx|Errozhun|Grandpebble|GranGranite|Mantell|Mawss|Pubbul|Shayle|Tektonik}}
+|first discovered   = Chris (#3)
+|regular version    = {{Imagelink|Quarrister}}
+|rare version       = {{Imagelink|Rare Quarrister}}
+}}
+{{Quote|Some Monsters age gracefully, while others age... like this. The seasoned Epic Quarrister has been one with the [[Earth Element|Earth]] for so long that vegetation has begun to take root within its weathered form, changing the landscape of this once-formidable golem forever. Ever the optimists, Epic Quarrister's heads can't help but smile at its new buttercup-yellow blooms and dignified Bawnzi Tree. Well, MOST of its heads.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Epic Monsters|Epic Monster]] found on [[Earth Island]]. It was added alongside [[Epic Oaktopus]] on May 8th, 2019, during [[version 2.2.8]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Clamble]] and [[Dandidoo]]. By default, its breeding time is 1 day and 11 hours long. {{PAGENAME}} has a great Coin production, which is comparable to [[Rare Hoola]] or [[Rare Humbug]] depending on your Coin collection schedule, and is only beaten by Monsters with [[Earth Island#Strategy|higher Coin production]] like [[Epic Hoola]], [[Werdos]], and [[Rare Wubbox]]. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Clamble|Dandidoo}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Fossil-osaurus|17||Boss Monument|18||Bottomless Pit|18||Mount Knottshurr|16|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 18| 22| 27| 31| 36| 19,440
+| 29| 36| 43| 50| 58| 31,104
+| 44| 55| 66| 77| 88| 46,656
+| 57| 71| 85| 99|114| 62,208
+| 72| 90|108|126|144| 77,760
+| 87|108|130|152|174| 93,312
+|101|126|151|176|202|108,864
+|116|145|174|203|232|124,416
+|129|161|193|225|258|139,968
+|144|180|216|252|288|155,520
+|159|198|238|278|318|171,072
+|173|216|259|302|346|186,624
+|188|235|282|329|376|202,176
+|201|251|301|351|402|217,728
+|216|270|324|378|432|233,280
+|227|283|340|397|454|244,944
+|236|295|354|413|472|254,741
+|242|302|363|423|484|262,383
+|248|310|372|434|496|267,632
+|249|311|373|435|498|270,308
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Thwok|1|Epic Dwumrohl|1|Epic Dermit|1|Epic Maulch|1|Epic Fleechwurm|1|Epic Monculus|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicQuarristerIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicQuarrister.gif|[[Mute]]d Epic Quarrister
+Epic Quarrister Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Oaktopus and Epic Quarrister Release Promo.png|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Epic Oaktopus and Quarrister Teaser.gif|Teaser (alongside [[Epic Oaktopus]])
+</gallery>
+
+==Notes==
+*{{PAGENAME}} is one of the two Epic Quad-Element Monsters that does not have a Monster as one of its likes, the other being [[Epic Entbrat]].
+*{{PAGENAME}} currently has the shortest breeding time of any Epic Quad-Element Monster, at 35 hours.
+*The leaves on Epic Quarrister's Bawnzi tree are recycled from Oaktopus: specifically, the latter's right bunch of leaves.
+
+{{Navbox Monsters|Natural|Quad|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Air Element]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Cold Element]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Natural Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:4 Beds]]
+[[ru:Хорамень#Эпический]]

@@ -1,0 +1,160 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Air
+|element2              = Plant
+|element3              = Cold
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2014-10-17
+|release version       = 1.3.0
+|island(s)             = {{IslandsList|Cold Island|Earth Island|Gold Island|Mirror Cold Island|Mirror Earth Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Thumpies|Puffle Tree|Directions to Nowhere|Bass String Bridge}}
+|liked by              = {{LikesList|Oaktopus|Furcorn|Humbug|Yool}}
+|buying price gem      = 65
+|buying price starpower= 2,500
+|discount price starpower= '''50% Off:'''<br>1,250
+|selling price coin    = 48,750
+|costumes              = {{CostumesList|SkwEE and ChesH|FLipPy and TawooO|Gahwg and Anyanka}}
+|placement xp          = 11,000
+|monster names         = {{List|infobox=True|Abutt & Custyllo|Bitey & Pinchy|Bub & Nub|Dooen & Day|Dripple & Bass|Grool & Hool|Groucho & Harpo|Grubb & Stubb|Marty & Billy|Phad & Leens|Phawl & Bownce|Rawt & Reecess|Romero & Dante|Skwerm & Lurnn|Steel & Nuts|Zomb & Gremm}}
+|first discovered      = Emmsid
+|regular version       = {{Imagelink|Thumpies}}
+|epic version          = {{Imagelink|Epic Thumpies}}
+|original version      = [[File:Thumpies Remake App Icon.png|link=Thumpies (game)|80px]]<br>[[Thumpies (game)]]
+|composer version      = {{Imagelink|{{PAGENAME}}|Composer}}
+}}
+{{Quote|While these varieties of [[Thumpies (species)|Thumpies]] can be found in some abundance in their [[Thumpieverse|home dimension]], they very rarely cross over into the [[Monster World]]. The more familiar [[Thumpies|FurFacE and NoObiE]] subspecies are instead replaced by RawT and ReeCEsS, but all share a love for music and mischief!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare Monster]], and was the first Triple-Element Rare to be added. It released on October 17th, 2014, during the {{Version|1.3.0}} 2nd Anniversary Update. As a Rare Monster, it is only available at select times. It is best obtained by breeding or by purchasing from the [[StarShop]]. Its breeding combination is the same as its Common variant. By default, its breeding time is 15 hours and 30 minutes long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as the Common [[Thumpies]], using Monsters that combine to provide all the Elements of [[Air Element|Air]], [[Plant Element|Plant]] and [[Cold Element|Cold]]. Possible combination(s):
+{{BreedingCombo|Dandidoo|Mammott|Top}}
+{{BreedingCombo/Entry|Pango|Potbelly}}
+{{BreedingCombo/Entry|Furcorn|Tweedle|End}}
+Any kind of breeding attempt which includes Common [[Thumpies]] may fail, and give {{PAGENAME}} as a result instead of the Common Thumpies. This includes all of the breeding combinations that can't ever work in the usual way.
+In particular:
+{{BreedingCombo|Thumpies|Deedge|Top}}
+{{BreedingCombo/Entry|Thumpies|Quarrister|End}}
+''(Could result in a [[Grumpyre]]/[[Humbug]])''
+{{BreedingCombo|Mammott|Thumpies}}
+''(Best choice, if [[Mammott]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or [[Celestials|Celestial]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Thumpies|9||Puffle Tree|14||Directions to Nowhere|9||Bass String Bridge|19|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|SkwEE and ChesH|Festival of Yay}}||30 {{Diamonds}}||56,250 {{Coins}}||March 6th, 2024<br>{{Version|4.1.4}}
+|-
+|{{Imagelink|{{PAGENAME}}|FLipPy and TawooO|Season of Love}}||30 {{Diamonds}}||56,250 {{Coins}}||March 6th, 2024<br>{{Version|4.1.4}}
+|-
+|{{Imagelink|{{PAGENAME}}|Gahwg and Anyanka|Eggs-Travaganza}}||30 {{Diamonds}}||56,250 {{Coins}}||March 29th, 2023<bR>{{Version|3.8.4}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|8|10|12|14|16|3,570
+|13|16|19|22|26|5,712
+|21|26|31|36|42|8,567
+|27|33|40|47|54|11,423
+|35|43|52|61|70|14,280
+|42|52|63|73|84|17,136
+|48|60|72|84|96|19,992
+|56|70|84|98|112|22,847
+|62|77|93|108|124|25,703
+|70|87|105|122|140|28,560
+|77|96|115|134|154|31,416
+|83|103|124|145|166|34,272
+|91|113|136|159|182|37,127
+|97|121|145|169|194|39,983
+|105|131|157|183|210|42,840
+|110|137|165|192|220|44,982
+|114|142|171|199|228|46,781
+|118|147|177|206|236|48,184
+|120|150|180|210|240|49,148
+|121|151|181|211|242|49,639
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Dermit|2|Rare Dwumrohl|1|Rare Monculus|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Glaishur|1|Adult Blasoom|1|Adult Attmoz|1}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareThumpiesIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareThumpies.gif|[[Mute]]d Rare Thumpies
+Rare Thumpies Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Thumpies Release Promo.png|Release Promo
+Rare Thumpies (FLipPy and TawooO) (Alternate FLipPy).png|Rare Thumpies' FLipPy and TawooO costume with the alternate face of FLipPy
+Rare Thumpies (Legacy Spooktacle).png|Rare Thumpies' legacy Spooktacle Costume
+Rare Thumpies (Legacy Festival of Yay).png|Rare Thumpies' legacy Yay Costume
+Sticker 107 (Winter Stickerland).png|Sticker 107 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Thumpies.jpg|[[Meet the Monsters]]
+Rare Thumpies Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the second Rare Monster to be added to the game. It was also only available for 72 hours, instead of 96 hours like Rare Furcorn was. This trend would continue throughout the Natural Rare releases.
+*Both RawT and ReeCesS, the two Thumpies of {{PAGENAME}}, can also be found in the [[Thumpies (game)|Thumpies game]].
+*The butterfly [[Critter]] on their stump is the same butterfly in [[Rare PomPom]]'s hair.
+*Like its Common variant, [[{{PAGENAME}}/Composer|{{PAGENAME}}]] also has a different idle animation in the [[My Singing Monsters: Composer]] app.
+*{{PAGENAME}}' [[Eggs-Travaganza]] Costume, Gahwg and Anyanka, was the only Costume to include Thumpies from the [[Thumpies (2010 game)|Thumpies game]] prior to the release of the [[My Singing Monsters Thumpies]] remake, which added all the other Thumpies as Costumes.
+*While Anyanka in {{PAGENAME}}' "Gahwg and Anyanka" Costume has its hair parted to its left, Anyanka in the Thumpies games (both the original ''and'' the remake) has its hair parted to its right.
+*In {{PAGENAME}}' FLipPy and TawooO Costume, FLipPy's front face can change to either orange or yellow every time the game is relaunched.
+
+{{Navbox Monsters|Natural|Triple|Rare}}
+[[ru:Тумпы#Редкие]]
+[[Category:Rare Monsters]]
+[[Category:Plant Element]]
+[[Category:Cold Element]]
+[[Category:Air Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Earth Island]]
+[[Category:Cold Island]]
+[[Category:Gold Island]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:StarShop]]
+[[Category:Thumpies (disambiguation)]]

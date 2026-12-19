@@ -1,0 +1,101 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = Rare Pinghound.png
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2025-04-02<br>2025-04-09 (first availability)
+|release version       = 4.7.2
+|available             = Level 12
+|island(s)             = {{IslandsList|Mythical Island}}
+|beds required         = 4
+|element1              = Dream
+|element2              = Mythical
+|class                 = Rare
+|subclass              = Mythical
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Pinghound|Cozee Cabin|Freed Thing|Dragon Tower}}
+|liked by              = {{LikesList|Anglow|Epic Buzzinga}}
+|buying price gem      = 1,100
+|selling price coin    = 825,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Aulklor|Errbeka|Harknez|Kanich|Marzel|Nazibb|Peawdy|Sholowtt|Tagld|Tebrab}}
+|first discovered      = Anxelz :)
+|regular version       = {{Imagelink|Pinghound}}
+|epic version          = {{Imagelink|Epic Pinghound}}}}
+{{Quote|On the [[Water Island|Water]] [[Anglow|Mythical's]] home planet in the Beyond, [[Pinghound]]s occupy diverse roles in the civilization's society. As such, several "breeds" of Pinghound emerged through selective breeding, each with their own special attributes and personality. This [[Rare Monsters|Rare]] [[Mythical Monsters|Dreamythical]] is specifically inspired by the 'bootle' breed of Pinghound, which itself has a long and storied history. Folklore states that the very first exemplar of the breed was dyed key-lime green in order to make it visually distinct (although this inadvertently led to some targeted fur loss). Over time, this shade of green faded in intensity, and an additional pair of legs sprouted out, distinguishing the breed further. The bootle was known to be highly intelligent and greatly prized as a 'show animal,' although it was imperative to give it lots of attention and keep it stimulated; neglected bootles tended to be quite destructive and "had a marvelous time ruining everything" if not properly cared for.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Mythical Monsters|Dreamythical Monster]] that is found on [[Mythical Island]]. It was added alongside [[Epic Anglow]] and [[Epic Edamimi]] on April 2nd, 2025, during [[version 4.7.2]], though it was first made available on April 9th, 2025. As a Rare Dreamythical Monster, it is only available during select times. When available, it is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 2 days, 4 hours, and 30 minutes long. As a Rare Dreamythical Monster, {{PAGENAME}} has a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Pinghound]]. The combination is:
+{{BreedingCombo|Cataliszt|Anglow|note=Can also result in an [[Epic Buzzinga]] or [[Epic Cranchee]] if any are available.}}
+
+===Availability===
+{{Availability|Rare Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Pinghound|12||Cozee Cabin|19||Freed Thing|14||Dragon Tower|20|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|13,006
+|16|20|24|28|32|20,438
+|24|30|36|42|48|31,586
+|32|40|48|56|64|41,805
+|40|50|60|70|80|52,024
+|48|60|72|84|96|62,243
+|56|70|84|98|112|72,462
+|64|80|96|112|128|83,610
+|72|90|108|126|144|93,829
+|80|100|120|140|160|104,048
+|88|110|132|154|176|114,267
+|96|120|144|168|192|124,486
+|104|130|156|182|208|135,634
+|112|140|168|196|224|145,853
+|120|150|180|210|240|156,209
+|126|157|189|220|252|164,019
+|131|163|196|229|262|170,514
+|135|168|202|236|270|175,391
+|138|172|207|241|276|178,969
+|139|173|208|243|278|180,937
+}}
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+<gallery>
+RarePinghoundIdle.gif|[[Idle Animations|Idle animation]]
+MutedRarePinghound.gif|[[Mute]]d Rare Pinghound
+Rare Pinghound Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Pinghound Release Promo.png|Release Promo
+Eggs-Travaganza 2025 Currency Sale Promo 2.png|Currency promotion, featuring Rare Pinghound
+</gallery>
+
+==Notes==
+*The quote "had a marvellous time ruining everything" in {{PAGENAME}}'s bio references the [[wikipedia:Taylor Swift|Taylor Swift]] song, [[wikipedia:The Last Great American Dynasty|The Last Great American Dynasty]].
+**{{PAGENAME}}'s key-lime green appearance is also a reference to the song's lyric "She stole his dog and dyed it key lime green", also referenced in the bio.
+**Additionally, {{PAGENAME}}'s bio mentions the word "Folklore", a reference to [[wikipedia:Folklore (Taylor Swift album)|the album of the same name]], which is where The Last Great American Dynasty originates from.
+*{{PAGENAME}} is the first Monster released on [[Mythical Island]] to have a default breeding time that exceeds 2 days.
+
+{{Navbox Monsters|Mythical|Double|Rare}}
+[[Category:Mythical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Dream Element]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:4 Beds]]
+[[Category:Instrumental Monsters]]
+[[ru:Звуковая_Гончая#Редкая]]

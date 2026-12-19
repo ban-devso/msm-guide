@@ -1,0 +1,199 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title               = Whisp
+|image               = Whisp.png
+|element1            = Plasma
+|element2            = Shadow
+|class               = Ethereal
+|egg                 = {{Egg|Whisp}}
+|msm portrait        = Whisp
+|release date        = 2013-09-04
+|release version     = 1.2.0
+|island(s)           = {{IslandsList|Ethereal Island|The Colossingum|Plasma Islet|Shadow Islet}}
+|available           = Level 9
+|beds required       = 10
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = '''Ethereal:'''<br>{{BreedingTime}}<br>'''Islets:'''<br>{{BreedingTime|Whisp (Islets)}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Reebro|Whaill|Yooreek|Meebkin|Lowb|Pentumbra|Fandhul|Beeyoot Tree|Ambered Thing|Puffle Tree}}
+|liked by            = {{LikesList|Ghazt|Yooreek|Meebkin|Blarret|X'rt|Rare Whisp}}
+|buying price gem    = '''Ethereal:'''<br>1,250
+|buying price gem 2  = '''Islets:'''<br>2,000
+|buying price gem 3  = '''Colossingum:'''<br>1,350
+|discount price gem  = '''50% Off<br>(Ethereal):'''<br>625
+|discount price gem 2= '''50% Off<br>(Colossingum):'''<br>675
+|dish-harmonization price shard = 4,000
+|selling price shard = '''Ethereal:'''<br>600
+|selling price shard 2 = '''Islets:'''<br>250
+|selling price coin 4= '''Colossingum:'''<br>937,500
+|costumes            = {{CostumesList|Cute Corsair|Flaxen Siren|Fractal Crown|1derland Medusa|Familiar Phase|Blue Balayage}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Bansheena|Chelsea|Eerie|Ekko|Gosland|Kelpie|Morgan|Nono|Ofelia|Rayth|Spekta|Veelo|Whail|Wight|Woolfe}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Whisp}}
+|epic version        = {{Imagelink|Epic Whisp}}
+|composer version    = {{Imagelink|Whisp|Composer}}
+}}
+{{Quote|Even though it may look like the Whisp doesn't get out too often, nothing could be further from the truth. It loves to swoop, glide and careen through the phantasmagorical terrain of [[Ethereal Island]], entertaining other Monsters with its mellifluous voice and charming conversational skills. Whisps don't cast reflections in mirrors, which makes it difficult to preen their stylish hairdos.|Monster Bio}}
+
+==Description==
+'''Whisp''' is a Double-Element [[Ethereal Monsters|Ethereal Monster]] that is found on [[Ethereal Island]], [[Plasma Islet]] and [[Shadow Islet]]. It was added alongside [[Nebulob]] and [[Arackulele]] on September 4th, 2013, during [[version 1.2.0]]. It is best obtained by breeding [[Ghazt]] and [[Grumpyre]]. By default, its breeding time is 1 day and 18 hours long. As a Double-Element Ethereal, Whisp does not have a high Shard production. The [[Goals|Goal]] for placing your first Whisp rewards the player with 100,000 Coins ({{Coins}}).
+
+On [[Plasma Islet]] and [[Shadow Islet]], Whisp can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 20 hours long. As a Double-Element Ethereal Monster, Whisp does not have a high Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Audio sample: [[File:Whisp Memory Sample.mp3]]
+
+Voice actress: [[Maggie Park]] ([[Ethereal Island]]), ”Berk” (wishes to remain anonymous) ([[Plasma Islet]])<ref>https://bsky.app/profile/celestynwav.bsky.social/post/3limwopzlqk2y</ref>, [[Monster-Handlers|Jennifer Iannessa]] ([[Shadow Islet]])<ref>https://bsky.app/profile/celestynwav.bsky.social/post/3m7r6dyyl6k2v</ref>
+
+Whisp's contribution to Ethereal Island's song comes after each time Grumpyre sings. It is a slow, but consistent, "Oh-way-oh-way... oh-way-ohh... oh-way-oh... ohh".
+
+Whisp's contribution to Plasma Islet's song is a slow, but consistent, "Oh-way-oh-way-ohh... Oh-way-oh-wayy... Oh-way-oh-way-ohh... Oh-way-oh-WAYY", with delayed echoes and sounds of calm winds.
+
+On Shadow Islet, Whisp is much more prominent with three different tracks, a much higher pitched voice, and chords. In its first track, it sings, "Oh-wayy-ohh-wayoh... oh-wayyy-ohh-wayy. oh-WAYY-OH-WAYOH." In its second track, Whisp calmly sings a "WAYYYY-OHHHH-way... ohhhhhh-wayyyyy." It then follows this up in its third track with a, "ohhhh-wayyy-ohhhh-wayyy-ohhhh-wayyyy."
+
+==Breeding==
+'''Whisp''' can be bred using a combination of two Single-Element [[Ethereal Monsters]]. The combination is:
+{{BreedingCombo|Ghazt|Grumpyre}}
+
+Whisp can also be bred in breeding failures. Some combinations that result in a Whisp in a breeding failure include:
+{{BreedingCombo|Whisp|Rare Whisp}}
+(Best choice, 100% chance of a Whisp if [[Rare Whisp]] is unavailable)
+
+Whisp can also be bred with a Single-Element Ethereal Monster if you already own it.
+{{BreedingCombo|Whisp|Ghazt|Top}}
+{{BreedingCombo/Entry|Whisp|Grumpyre}}
+{{BreedingCombo/Entry|Whisp|Reebro}}
+{{BreedingCombo/Entry|Whisp|Jeeode}}
+{{BreedingCombo/Entry|Whisp|Humbug|note=Can also result in an [[Epic Monculus]] if available.|End}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Bellowfish|Epic Humbug|island=Ethereal Island}}
+{{UsedInBreeding/Entry|Dragong|Epic Bellowfish}}
+{{UsedInBreeding/Entry|Fung Pray|Epic Dragong}}
+{{UsedInBreeding/Entry|Humbug|Epic Monculus}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Whisp|Reebro|9|{{LikesIslands|Ethereal Island}}|Whaill|19|{{LikesIslands|Plasma Islet}}|Yooreek|19|{{LikesIslands|Plasma Islet|Shadow Islet}}|Meebkin|19|{{LikesIslands|Plasma Islet|Shadow Islet}}|Pentumbra|19|{{LikesIslands|Shadow Islet}}|Lowb|19|{{LikesIslands|Plasma Islet|mystery=true}}|Fandhul|19|{{LikesIslands|Shadow Islet|mystery=true}}|Beeyoot Tree|8|{{LikesIslands|Ethereal Island}}|Ambered Thing|22|{{LikesIslands|Ethereal Island}}|Puffle Tree|14|{{LikesIslands|Ethereal Island|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Whisp|Ghazt|{{LikesIslands|Ethereal Island|Plasma Islet}}|Yooreek|{{LikesIslands|Plasma Islet|Shadow Islet}}|Meebkin|{{LikesIslands|Plasma Islet|Shadow Islet}}|Blarret|{{LikesIslands|Plasma Islet|Shadow Islet}}|X'rt|{{LikesIslands|Shadow Islet}}|Rare Whisp|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Whisp|Cute Corsair}}||'''Full'''<br>75 {{Shards}}<br>200 {{medals}}<br>'''Discounted'''<br>50 {{Shards}}||75,000 {{coins}}<br>8 {{Shards}}||October 11th, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|Whisp|Flaxen Siren}}||'''Full'''<br>45 {{diamonds}}<br>'''Discounted'''<br>30 {{diamonds}}||56,250 {{Coins}}<br>6 {{shards}}||October 11th, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|Whisp|Fractal Crown}}||'''Full'''<br>52 {{diamonds}}<br>'''Discounted'''<br>35 {{diamonds}}||65,625 {{Coins}}<br>7 {{shards}}||December 7th, 2023<br>{{version|4.1.1}}
+|-
+|{{Imagelink|Whisp|1derland Medusa}}||Complete all of [[Sticker Album|Summery Stickers]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}<br>16 {{shards}}||May 28th, 2026<br>{{version|5.4.2}}
+|-
+|{{Imagelink|Whisp|Familiar Phase|Spooktacle}}||40 {{Diamonds}}||75,000 {{coins}}<br>8 {{Shards}}||October 13th, 2021<br>{{version|3.3.1}}
+|-
+|{{Imagelink|Whisp|Blue Balayage|Life-Formula}}||40 {{Diamonds}}||75,000 {{coins}}<br>8 {{Shards}}||June 10th, 2026<br>{{Version|5.4.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|32
+|5|6|7|8|10|51
+|7|8|10|12|14|77
+|10|12|15|17|20|102
+|12|15|18|21|24|128
+|14|17|21|24|28|154
+|17|21|25|29|34|179
+|19|23|28|33|38|205
+|22|27|33|38|44|230
+|24|30|36|42|48|256
+|26|32|39|45|52|282
+|29|36|43|50|58|307
+|31|38|46|54|62|333
+|34|42|51|59|68|358
+|36|45|54|63|72|384
+|37|46|55|64|74|403
+|39|48|58|68|78|419
+|40|50|60|70|80|431
+|41|51|61|71|82|440
+|41|51|61|71|82|444
+}}
+
+===Feeding Monsters===
+{{Feeding|40|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+WhispIdle.gif|[[Idle Animations|Idle animation]]
+MutedWhisp.gif|[[Mute]]d Whisp
+Whisp Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 77 (Sticker Symphony).png|Sticker 77 (Sticker Symphony)
+</gallery>
+===Concept Art===
+<gallery>
+Ethereal Monsters Concept Art 2.png|Concept art
+</gallery>
+===Merchandise===
+<gallery>
+Whisp T-Shirt.jpg|Whisp t-shirt
+Whisp Pendant.jpg|Whisp pendant
+</gallery>
+===Parodies===
+<gallery>
+Rice Krispies Food Parody.jpg|A ''[[wikipedia:Rice Krispies|Rice Krispies]]'' parody: Rice Whisp-ies
+Alice in Wonderland Film Parody (August 2023).jpg|A ''[[wikipedia:Alice in Wonderland (1951 film)|Alice in Wonderland]]'' parody: Whisp in Wonderland
+Corpse Bride Film Parody.jpg|A ''[[wikipedia:Corpse Bride|Corpse Bride]]'' parody: Monster Bride
+Silent Hill Video Game Parody.jpg|A ''[[wikipedia:Silent Hill|Silent Hill]]'' parody: Muted Hill
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Whisp.jpg|[[Meet the Monsters]]
+Monsters Getting Awards (Yelmut Teaser).jpg|Whisp won the "best color palette" award!
+Ethereal Group Photo.png|All stable Ethereals together
+Whisp (Jammer Splash).png|Jammer Splash
+</gallery>
+
+==Notes==
+*Whisp's name may come from "[[wikipedia:Will-o'-the-wisp|Will-o'-the-wisp]]" (or simply Will o'wisp), fantasmagoric lights that appear in marshes or swamps. "Whisp" is an archaic spelling of "wisp", simply meaning something very thin. Furthermore, Whisp sings in a whisper, as with its name.
+*Whisp is the first Ethereal Monster to have a Costume, along with [[Reebro]], who also received a Spooktacle costume in 2015. It was also the only Double-Element Ethereal with a Costume, before the Double Element Ethereals were added to [[the Colossingum]] in [[version 4.1.0]].
+*Whisp was the last Ethereal to get a [[Rare Monsters|Rare]] variant, despite being one of the first three Common Double-Element Ethereals to be released.
+**Coincidentally, it was the first Double-Element Ethereal to get an Epic variant.
+***Similarly, [[Fung Pray]], the final Double-Element Ethereal hybrid, was the FIRST to get a Rare variant and the LAST to get an Epic Variant.
+*Whisp's dress-like body seems to be made of lace, as seen from the bottom part of the dress.
+*Whisp may or may not have legs, as seen in the bio for its [[Rare Whisp|Rare variant]].
+*Whisp has been said to share a spiritual connection with [[Withur]].
+**They were later confirmed (in [https://www.youtube.com/watch?v=x4OSDpQL6uw MSM Live December 2023]) to be related through a new family called the [[Gaba-ghouls]], along with Whaill.
+*In the spin-off "[[Jammer Splash]]", Whisp is referred to as she/her in its avatar description.
+*Whisp's concept art was reused for [[Frondley]]. It was also later used for [[Whaill]].
+*Common Whisp is the only Whisp variant to close its mouth during its idle animation.
+*There is currently a glitch in-game where if the Cute Corsair Costume is equipped on a Whisp on [[Shadow Islet]], its hat disappears during its singing animations. This has yet to be fixed.
+*In the Amazon listings for shirts with a Whisp design<ref>https://www.amazon.com/My-Singing-Monsters-Premium-T-Shirt/dp/B07RW87TD3?th=1&customId=B07536XX75&customizationToken=MC_Assembly_1%23B07536XX75&psc=1</ref>, there appears to be an alternate revision of its bio with different phrasing & words from what can be seen in-game. It reads as follows: ''"The ghostly Whisp appears bashful and delicate, but it is actually quite gregarious, even feisty. It swoops, glides and careens through the phantasmagorical terrain of Ethereal Island, entertaining other monsters with its silvery voice and irresistible charm. Whisps don't cast reflections in mirrors, making it difficult to preen their stylish hairdos, yet somehow they remain perfectly coiffed at all times."''
+
+==References==
+<references/>
+
+{{Navbox Monsters|Ethereal|Double}}
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Island]]
+[[Category:Plasma Element]]
+[[Category:Shadow Element]]
+[[Category:Double Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:6 or More Beds]]
+[[Category:Monsters with Families]]
+[[ru:Шепа]]
+[[Category:Plasma Islet]]
+[[Category:Shadow Islet]]

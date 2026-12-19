@@ -1,0 +1,189 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Flum Ox
+|image                = <gallery>
+Flum Ox.png|Normal
+Flum Ox (Vessel).png|Vessel
+</gallery>
+|element1             = Air
+|element2             = Earth
+|element3             = Water
+|element4             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Flum Ox}}
+|msm portrait         = Flum Ox
+|release date         = 2022-03-16
+|release version      = 3.4.1
+|island(s)            = {{IslandsList|Bone Island|Amber Island|Mirror Bone Island}}
+|available            = Level 9
+|beds required        = 4 
+|size                 = 3 x 3
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Kayna|Whaddle|Sneyser|Wynq|PU System|Freed Thing|Givutawai Tree}}
+|liked by             = {{LikesList|Kayna|Sooza|Bowhead|Rare Flum Ox|Rare Stogg|Rare Flowah|Rare Floogull|Epic Glowl|Epic Repatillo|Epic Sneyser|Epic Gnarl|Epic Drummidary}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 300
+|buying price relics 2= '''Amber:'''<br>30
+|discount price relics= '''50% Off<br>(Bone):'''<br>150
+|fill price gem       = 1,640
+|fill price wildcard  = 66
+|selling price coin   = 675,000<br>'''50% Off:'''<br>337,500
+|selling price relic  = '''Amber:'''<br>15
+|costumes             = {{CostumesList|Bovine Unicorn}}
+|placement xp         = 180,000
+|monster names        = {{List|infobox=True|Alvis|Basir|Frode|Manu|Mystox|Ommox|Orok|Satomi|Taru|Zennak}}
+|first discovered     = jimbo
+|rare version         = {{Imagelink|Rare Flum Ox}}
+|epic version         = {{Imagelink|Epic Flum Ox}}
+|dawn of fire version = {{Imagelink/DoF|Flum Ox|Young}}
+}}
+{{Quote|A great deal of study has gone into understanding how the branched horns of the Flum Ox can bend and flex, seemingly at the Monster's whim. The tines at their tips are solid and sturdy to the touch, but for a moment later, can be observed forming a variety of gestures. Could it be that this [[Fire Monsters|Fire]] [[Quad Element Monsters|Quad]]'s ability to achieve a state of rhythmic bliss is responsible for this phenomenon? Or perhaps it's its deep communion with its [[Elements]], and which additionally allows it to levitate? The mystery endures, but no one could ever argue that being around a Flum Ox is a serene experience, indeed.|Monster Bio}}
+
+==Description==
+'''Flum Ox''' is a Quad-Element [[Fire Monsters|Fire Monster]] that is found on [[Bone Island]] and [[Amber Island]]. It was added on Amber Island on March 16th, 2022 during [[Version 3.4.1]]. As a Quad-Element Fire Monster on a Magical Island, Flum Ox is only available at select times. When available, it is obtained by purchasing in the Market for 300 Relics ({{Relics}}). By default, its incubation time is 1 day and 16 hours long. Flum Ox has a high Coin production on Bone Island, comparable to [[Plinkajou]] and [[Incisaur]]. The [[Goals|Goal]] for placing your first Flum Ox rewards the player with 100,000 Coins ({{Coins}}) and 4 {{Relics}}.
+
+On [[Amber Island]], Flum Ox is only available at select times. When available, it is obtained by purchasing in the Market for 30 {{Relics}} as a Vessel, which then can be revitalized by zapping eggs into it. As a Fire Quad-Elemental, Flum Ox has an excellent Relic production.
+
+Unlike in [[My Singing Monsters: Dawn of Fire]], Flum Ox ''cannot'' be obtained through breeding.
+
+==Song==
+Audio sample: [[File:Flum Ox Memory Sample.mp3]]
+
+Voice actor: [[Matthew Stewart]]
+
+Similar to its [[Flum Ox/DoF|Dawn of Fire counterpart]], Flum Ox sings in a calm and soothing voice.
+
+On Bone Island, it sings; "Kuummba-yo-waaaay, Kuummba-yo-waaayoo, Kuummba-yo-waaaay, Kuummba-yo-waaayoo".
+
+On Amber Island, it sings; "Kuuuumbaa-ya-waaaaayoo, Kuuuumbaa-ya-waaaaayoo-Ooh".
+
+==Likes==
+{{MonsterLikes|Flum Ox|Kayna|9||Whaddle|9|{{LikesIslands|Amber Island}}|Sneyser|9|{{LikesIslands|Amber Island}}|Wynq|9|{{LikesIslands|Amber Island|mystery=true}}|PU System|26|{{LikesIslands|Bone Island}}|Freed Thing|14|{{LikesIslands|Bone Island}}|Givutawai Tree|9|{{LikesIslands|Bone Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Flum Ox's likes are only obtainable for a limited time, with the exception of [[Kayna]]. Amber [[Vessels]] must be revitalized before they count towards Flum Ox's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Flum Ox|Kayna|{{LikesIslands|Amber Island}}|Sooza|{{LikesIslands|Amber Island}}|Bowhead|{{LikesIslands|Amber Island}}|Rare Flum Ox||Rare Stogg|{{LikesIslands|Amber Island}}|Rare Flowah|{{LikesIslands|Amber Island}}|Rare Floogull|{{LikesIslands|Amber Island}}|Epic Glowl|{{LikesIslands|Amber Island}}|Epic Repatillo|{{LikesIslands|Amber Island}}|Epic Sneyser|{{LikesIslands|Amber Island}}|Epic Gnarl||Epic Drummidary|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Flum Ox|Bovine Unicorn|Echoes of Eco}}||30 {{Diamonds}}||56,250 {{Coins}}<br>1 {{Relics}}||April 17th, 2024<br>{{Version|4.2.1}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Plinkajou|1|Reedling|4|Congle|4|Woolabee|2|Repatillo|2|Bridg-it|2|Cybop|7|Shrubb|7|Glowl|4|Phangler|4|Yuggler|2|Kayna|2}}
+{{DiamondFilling|Amber|1,640|66}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Bone Island====
+{{IncomeTable|Coins
+|18|22|27|31|36|22,470
+|28|35|42|49|56|35,310
+|43|53|64|75|86|54,570
+|57|71|85|99|114|72,225
+|71|88|106|124|142|89,880
+|85|106|127|148|170|107,535
+|99|123|148|173|198|125,190
+|114|142|171|199|228|144,450
+|128|160|192|224|256|162,105
+|142|177|213|248|284|179,760
+|156|195|234|273|312|197,415
+|170|212|255|297|340|215,070
+|185|231|277|323|370|234,330
+|199|248|298|348|398|251,985
+|213|266|319|372|426|269,876
+|224|280|336|392|448|283,370
+|233|291|349|407|466|294,591
+|240|300|360|420|480|303,016
+|245|306|367|428|490|309,198
+|248|310|372|434|496|312,599
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|1.96|2.45|2.94|3.43|3.92|2
+|2.10|2.63|3.15|3.68|4.20|2
+|2.17|2.71|3.26|3.80|4.34|3
+|2.25|2.81|3.38|3.94|4.50|3
+|2.33|2.91|3.50|4.08|4.66|3
+|2.41|3.01|3.62|4.22|4.82|3
+|2.49|3.11|3.74|4.36|4.98|3
+|2.58|3.23|3.87|4.52|5.16|3
+|2.67|3.34|4.01|4.67|5.34|3
+|2.76|3.45|4.14|4.83|5.52|3
+|2.86|3.58|4.29|5.01|5.72|3
+|2.96|3.70|4.44|5.18|5.92|3
+|3.07|3.84|4.61|5.37|6.14|4
+|3.17|3.96|4.76|5.55|6.34|4
+|3.28|4.10|4.92|5.74|6.56|4
+|3.40|4.25|5.10|5.95|6.80|4
+|3.52|4.40|5.28|6.16|7.04|4
+|3.64|4.55|5.46|6.37|7.28|4
+|3.77|4.71|5.66|6.60|7.54|4
+|3.90|4.88|5.85|6.83|7.80|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+FlumOxIdle.gif|[[Idle Animations|Idle animation]]
+MutedFlumOx.gif|[[Mute]]d Flum Ox
+Flum Ox Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 71 (Sticker Symphony).png|Sticker 71 (Sticker Symphony)
+Sticker 92 (Sticker Symphony).png|Sticker 92 (Sticker Symphony)
+</gallery>
+
+===Other===
+<gallery>
+National Meditation Day.jpg|National Meditation Day
+</gallery>
+
+==Notes==
+*Flum Ox's name may be a pun derived from the word flummox, which means to perplex (someone). It also comes from an animal called an "ox", which is similar to a cow.
+*Flum Ox was the first 3x3 Monster to be on Amber Island.
+*Flum Ox is the second Quad to be on [[Amber Island]], the first one being [[Yelmut]].
+*Flum Ox's portrait uses its Dawn of Fire design, instead of its MSM design.
+*Flum Ox was planned to be the Quad of Bone Island, back when it was originally a [[Fire Islands|Fire Island]].
+**Flum Ox's four elements are the same as those in the ancient "four element theory" of matter, which claimed that all matter is made from earth, air, fire, and water in various combinations and proportions. An example of this theory used in common media is the TV show [[wikipedia:Avatar: The_Last Airbender (franchise)|Avatar: The Last Airbender]], or the games [https://little-alchemy.fandom.com/wiki/Little_Alchemy_Wiki Little Alchemy 1 and 2], as well as the 2023 Pixar movie, [[wikipedia:Elemental_(2023_film)|Elemental]].
+**Flum Ox's four elements being related to Bone Island is also confirmed in the Beat Hereafter blog.<ref>https://www.bigbluebubble.com/thebeathereafterblog/</ref>
+**Because of this, it was added alongside [[Incisaur]] and [[Gnarls]] on Bone Island, during [[Feast-Ember]] 2023.
+*The plural of Flum Ox is "Flum Oxen", as confirmed in [[Rare Flum Ox]]'s bio.
+*Flum Ox is the first and only monster to have the [[Air Element|Air Element]] on [[Bone Island]].
+*Flum Ox, [[Thrumble]], and [[Incisaur]] all inhabit the same Islands, even in [[Dawn of Fire]].
+**All three also share every Island with [[Phangler]].
+*According to a piece of [[Concept Art#Fire Monsters|concept art]], Flum Ox was originally going to be called Oxmonk.
+*Flum Ox's "Bovine Unicorn" Costume is based off of the Bovine Pegacorn, a character from [[Greatfruit Grove]] that can also be seen on the [[Quaint Outhouse]] Decoration.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Fire|Quad}}
+[[Category:Fire Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Fire Element]]
+[[Category:Amber Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Unbreedable]]
+[[Category:Bone Island]]
+[[Category:4 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Медитавр]]

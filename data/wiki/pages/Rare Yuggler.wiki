@@ -1,0 +1,131 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Fire
+|element2           = Psychic
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2021-10-27
+|release version    = 3.3.1
+|island(s)          = {{IslandsList|Psychic Island|Magical Nexus|Mirror Psychic Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Yuggler|Bingo Bango Bongos|Travelers' Sign|PU System}}
+|liked by           = {{LikesList|Bonkers|Epic Toe Jammer}}
+|transpose price gem= 10
+|buying price gem   = 250
+|selling price coin = 187,500
+|selling price shard= '''Nexus:'''<br>4,000
+|placement xp       = 5,000
+|monster names      = {{List|infobox=True|Azamb|Distall|Hellow|Joowell|Onnett|Petrop|Stenbed|Veira|Wooshki|Zavey}}
+|first discovered   = Lookie
+|regular version    = {{Imagelink|Yuggler}}
+}}
+
+{{Quote|The Rare Yuggler has elevated the med-ding-tational teachings of its [[Yuggler|Common cousin]] to a whole other level... but an unforeseen consequence is a total upheaval of sensory equilibrium! Its senses of smell and touch have been all but neutralized with the removal of its nostrils and the dulling of its nails, but they've been swapped for heightened sight and hearing with an extra eye and droopy ears! The design for its metallic orbs is said to have been drawn from vivid dreams visited upon it during deep med-ding-tation... dreams of a [[My Singing Monsters Playground|virtual world filled with never-ending joy and entertainment]]...|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Clavavera]] on October 27th, 2021 during [[Version 3.3.1]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 12 hours and 30 minutes long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 10 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 6 hours, 30 minutes long. Unlike Psychic Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Yuggler]]. The combination is:
+{{BreedingCombo|Kayna|Theremind}}
+
+Any kind of breeding attempt which includes a Common Yuggler may fail, and give a {{PAGENAME}} as a result instead of the Common Yuggler. This includes all of the breeding combinations that can't ever work in the usual way. In particular:
+{{BreedingCombo|Yuggler|Gloptic}}
+''(Best choice, slight chance of getting a [[Gloptic]]. Can also result in [[Epic Theremind]] if available.)''
+{{BreedingCombo|Yuggler|Toe Jammer}} 
+''(Good choice, if [[Toe Jammer]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or [[Celestials|Celestial]], chance of getting a [[Periscorp]].)''
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Yuggler|9||Bingo Bango Bongos|7|8=Travelers' Sign|9=7|11=PU System|12=26|13={{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|538
+|14|17|21|24|28|845
+|22|27|33|38|44|1,306
+|29|36|43|50|58|1,729
+|36|45|54|63|72|2,152
+|43|53|64|75|86|2,575
+|50|62|75|87|100|2,998
+|58|72|87|101|116|3,459
+|65|81|98|113|130|3,882
+|72|90|108|126|144|4,305
+|79|98|118|138|158|4,728
+|86|107|129|150|172|5,151
+|94|117|141|164|188|5,612
+|101|126|151|176|202|6,035
+|108|135|162|189|216|6,463
+|113|141|169|197|226|6,786
+|117|146|175|204|234|7,055
+|120|150|180|210|240|7,257
+|122|152|183|213|244|7,405
+|123|153|184|215|246|7,486
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Loodvigg|1|Adult Plixie|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareYugglerIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareYuggler.gif|[[Mute]]d Rare Yuggler
+Rare Yuggler Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Yuggler Release Promo.jpg|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Rare Yuggler and Clavavera Teaser.gif|Rare Yuggler and Clavavera teaser
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was first teased in the 2021 Spooktacle Trailer.<ref>https://youtu.be/gVS2diYVQOY?si=ULN0XPA7EDCNVy9t</ref>
+**It was also featured (albeit obscured again) in a teaser for Clavavera, that also revealed the [[Beat Hereafter|Beat Hereafter Element]].
+*{{PAGENAME}}'s metallic spheres are a reference to the Cannon Chaos mini-game from [[My Singing Monsters Playground]].
+**All of its default names reference people who worked on [[My Singing Monsters Playground]].
+*{{PAGENAME}}'s ears were inspired from some of Yuggler's [[Concept Art|concept art]].
+
+==References==
+<references />
+
+{{Navbox Monsters|Magical|Double|Rare}}
+[[Category:Double Element Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Fire Element]]
+[[Category:Psychic Element]]
+[[Category:Psychic Island]]
+[[Category:Magical Nexus]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:2 Beds]]
+[[ru:Йоглер#Редкий]]
+[[Category:Instrumental Monsters]]

@@ -1,0 +1,158 @@
+{{Infobox Monster
+|title                  = Galymph
+|subtitle               = The Ambiguity Paironormal
+|image                  = <gallery>
+Galymph (Major).png|Major
+Galymph (Minor).png|Minor
+</gallery>
+|element1               = Control
+|element2               = Hoax
+|element3               = Depths
+|class                  = Paironormal
+|egg                    = {{Egg|Galymph}}
+|msm portrait           = Galymph (Major)
+|msm portrait 2         = Galymph (Minor)
+|release date           = 2026-03-25
+|release version        = 5.3.2
+|island(s)              = {{IslandsList|Paironormal Carnival}}
+|available              = Level 22
+|beds required          = 6 <small>(Unpaired)</small><br>12<br><small>(Paired)</small>
+|size                   = 3x3
+|breeding               = {{BreedingCombosInfobox}}
+|breeding time          = {{BreedingTime}}
+|enhanced time          = {{EnhancedBreedingTime}}
+|boosted time           = <!-- intentionally blank. -->
+|enhanced+boosted time  = <!-- intentionally blank. -->
+|fuguing time           = {{BreedingTime}}
+|fuguing fail time      = 22h
+|buying price gem       = 4,000
+|fuguing price starpower= 450
+|selling price coin     = 3,000,000 (Unpaired)<br>6,000,000 (Paired)
+|placement xp           = 880,000
+|monster names          = {{List|infobox=True|Allechootall|Bouchette|GeneDene|IgarAnKielli|Loozka|NellAnLoid|Obskere|Rokroy|Skyoor|Yohchelzy}}
+|first discovered       = '''Major:''' Lean<br>'''Minor:''' BigDaddyBman
+}}
+{{Quote|Monstrological taxonomy has been forced to reimagine many well-established methods of classification, thanks in large part to the often confounding nature of the [[Paironormal Monsters|Paironormals]]. Pareidolia is at play when beholding the Galymph, whose Major form presents as a pair of Monsters, or... a pair of a pair. A pair of Paironormals. With its obscuring frills, calcified cladding and matted aetherfronds, the Ambiguity Paironormal obfuscates its true form with a subtle deftness. The sound of its voices singing in unison suggests a cooperation between two beings - with the 'rider' mindfully controlling the 'steed' - but one must be cautious they aren't being taken for a ride. When revealed in its Minor form, the dorsal cladding has ablated, revealing a body packed with plasmonodules. Its aetherfronds, now more sparse, have lost their lushness, exposing that the 'steed and rider' combo is, in fact, a single connected Monster. Observers of both Major and Minor Galymphs share a preternatural understanding of a mysterious truth: that this Paironormal is actually the micro-organism dwelling in the fluid-filled vessels of a gargantuan creature, under the sway of this mysterious force from beyond the [[Paironormal Carnival|Carnival]].|Monster Bio}}
+
+==Description==
+'''Galymph''' is a Triple-Element [[Paironormal Monsters|Paironormal]] Monster found on [[Paironormal Carnival]]. It was added alongside [[Epic Pinghound]] on March 25th, 2026, during [[version 5.3.2]]. It is best obtained by breeding [[Scallyrags]] and [[Shhimmer]]. By default, its breeding time is 2 days and 8 hours long. As a Triple-Element Paironormal, Galymph has a decent [[Starpower]] production. The [[Goals|Goal]] for placing your first Galymph rewards the player with 20 Diamonds ({{Diamonds}}). Galymph can also be Fugued in the [[Centri-Fugue]] for 450 Starpower ({{Starpower}}) to fill its opposite form. Its successful Fuguing time is 2 days and 8 hours.
+
+==Song==
+Audio Sample (Major): [[File:Galymph (Major) Memory Sample.mp3]]
+
+Audio Sample (Minor): [[File:Galymph (Minor) Memory Sample.mp3]]
+
+Voice Actor: [[Tom Meikle]]<ref>According to Celestyn, https://bsky.app/profile/celestynwav.bsky.social/post/3mhyigksjl22p</ref>
+
+Galymph's contribution to the song is a heavily edited bass vocal that goes "Nuna-Nuna" or "Lula-Lula".<!-- Please don't immediately edit the description based on what you hear; "Nuna-Nuna" and "Lula-Lula" are the most widely accepted. -->
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Paironormal Carnival|Major|size=80px}}{{Paironormal Carnival|Minor|size=80px}}<br>[[Paironormal Carnival]]
+|
+*Track 1 (Major): B A, C♯ B, D C♯, B A.
+*Track 2 (Major): G♯ F♯, A G♯, B A, G♯ F♯, F♯ E, G♯ F♯, A G♯, F♯ E.
+*Track 1 (Minor): A F, A C B
+*Track 2 (Minor): A F, C A, F E D C, B G#, B D, F E D C
+|}
+
+==Breeding==
+'''Galymph''' can be bred using a combination of the [[Control Element|Control]], [[Hoax Element|Hoax]] and [[Depths Element|Depths]] elements. Possible combination(s):
+{{BreedingCombo|Scallyrags|Shhimmer|Top}}
+{{BreedingCombo/Entry|eRmA gUrDy|Owlesque}}
+{{BreedingCombo/Entry|The Inflatterer|Hairionette|End}}
+:''Of these, [[Scallyrags]]+[[Shhimmer]] is the best combination, as it has the shortest wait time per failed attempt.''
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Arcorina|STRingmaster}}
+{{UsedInBreeding/End}}
+
+==Statistics==
+{{IncomeHeader|Starpower}}
+====Major Paironormal Carnival====
+{{IncomeTable/Starpower
+|2|6|4
+|2.1|6.2|4
+|2.2|6.6|4
+|2.3|6.9|4
+|2.4|7.2|4
+|2.5|7.5|5
+|2.6|7.8|5
+|2.7|8.1|5
+|2.8|8.4|5
+|2.9|8.7|5
+|3|9|6
+|3.1|9.3|6
+|3.2|9.6|6
+|3.3|9.9|6
+|3.4|10.2|6
+|3.5|10.5|7
+|3.6|10.8|7
+|3.7|11.1|7
+|3.8|11.4|7
+|4|12|8
+}}
+====Minor Paironormal Carnival====
+Minor Galymph, like all other minor Paironormals on [[Paironormal Carnival]] Minor Mode, will produce [[Wildcards]] ({{Wildcards}}), with the chances of producing a Wildcard per day increasing by adding more Triple-Element Monsters to the group.
+{{IncomeTable/Wildcard|2.9|4.2|5.1|5.8|6.3|6.8|7.1|7.5|7.8|8|8.3|8.5|8.7|8.9}}
+
+===Feeding Monsters===
+{{Feeding|88}}
+
+==Gallery==
+===In-Game===
+====Major====
+<gallery>
+GalymphIdle (Major).gif|[[Idle Animations|Idle animation]]
+MutedGalymph (Major).gif|[[Mute]]d Galymph
+Galymph Discovery Screen (Major).png|[[Discovery Screens|Discovery screen]]
+</gallery>
+====Minor====
+<gallery>
+GalymphIdle (Minor).gif|[[Idle Animations|Idle animation]]
+MutedGalymph (Minor).gif|[[Mute]]d Galymph
+Galymph Discovery Screen (Minor).png|Discovery Screen
+Sticker 25 (Winter Stickerland).png|Sticker 25 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Galymph Release Promo.png|Release Promo
+Galymph (Major & Minor).png|Both forms of Galymph together.
+March 2026 Lookahead - Clues from Blabbit.png|Teaser in March 2026 Lookahead
+Galymphdread.png|The :galymphdread: emoji from the My Singing Monsters Official Discord Server.
+Galymphsus.png|The :galymphsus: emoji from the My Singing Monsters Official Discord Server.
+Galymph Discord Sticker.gif|A mind-blown Major Galymph (A sticker from the My Singing Monsters Official Discord Server)
+</gallery>
+
+==Notes==
+*Galymph's name is the combination of the word “galumph”, meaning to move in a heavy or awkward manner with loud thumping (often used to describe the trotting of animals like horses), and the word "lymph", which is a colorless fluid that contains a high amount of white blood cells.
+*When [[Mute]]d on either form, one of its eyes open like [[Tympa]].
+*Galymph's Minor form is foreshadowed by its Major form's sleeping animation. When the "steed" swings its tail, the "rider" moves alongside it alongside a brief glimpse that there is no body for the "rider" behind its frills.
+*The Minor form of Galymph is based on a [https://en.wikipedia.org/wiki/Telescopefish telescopefish].
+*Galymph was teased in the March 2026 Lookahead through a note on Detective Blabbit's cork board listing clues to its appearance.
+**Its sound was teased through the "Analyst & Quantization Reports" section of the [[Department of Monstrous Anomalies|D.O.M.A]] website. The first report has "e4e2" in the URL, hinting to Galymph's vocal range of E2-E4 (bass). The report confirmed its appearance, as it became a specimen for D.O.M.A to experiment on.
+*Galymph is the only Paironormal who has been confirmed to be able to switch forms at will, as described in its [[Department of Monstrous Anomalies|D.O.M.A]] file.
+*Galymph's idle animation on Major Paironormal Carnival does not display the "rider" opening its mouth, but in the Market and Book of Monsters.
+*Galymph eats with its top mouth in its Major form, and with its lower mouth in its Minor form.<ref>https://youtu.be/0zsQAfco_jM?si=J4foGd6V99uNsKyw</ref>
+
+==References==
+<references/>
+{{Navbox Monsters|Paironormal|Triple}}
+[[Category:3x3 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Common Monsters]]
+[[Category:Control Element]]
+[[Category:Depths Element]]
+[[Category:Endemic Monsters]]
+[[Category:Hoax Element]]
+[[Category:Paironormal Carnival]]
+[[Category:Paironormal Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Галимфа]]

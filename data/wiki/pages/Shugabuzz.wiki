@@ -1,0 +1,110 @@
+{{Infobox Monster
+|title                = Shugabuzz
+|image                = Shugabuzz.png
+|element1             = Legendary
+|class                = Legendary
+|subclass             = Shugafam
+|egg                  = {{Egg|Shugabuzz}}
+|msm portrait         = Shugabuzz
+|release date         = 2013-12-10
+|release version      = 1.2.4
+|island(s)            = {{IslandsList|Shugabush Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank as Shugabush Island doesn't have skin boosts. -->
+|enhanced+boosted time= <!-- intentionally blank as Shugabush Island doesn't have skin boosts. -->
+|likes                = {{LikesList|PomPom|Saggle Tree|Digger|Yum Yum Tree}}
+|liked by             = {{LikesList|Deedge|Shugabass}}
+|buying price gem     = 700
+|discount price gem   = '''50% Off:'''<br>350
+|selling price coin   = 525,000
+|placement xp         = 50,000
+|monster names        = {{List|infobox=True|Arsène|Bleek|Boomking|Casseo|Hershel|Jeremiah|Lechku|Linkin|Mortimer|Samedi}}
+|first discovered     = The Handler-Helper Community
+}}
+{{Quote|The Shugabuzz is the most eccentric of the Shugafam, mainly reflected in its unusual choice of instrument. Other peculiar traits include its facial fur stylings, and a diet of almost exclusively [[Saggle Tree|saggle]] nuts (which everyone else says taste like rocks and give its limbs their smoky-purple coloration). |Monster Bio}}
+
+==Description==
+'''Shugabuzz''' is a member of the [[Legendary Monsters|Legendary]] [[Shugafam]] class of Monsters, and is exclusive to [[Shugabush Island]]. It was added on December 10th, 2013 during [[Version 1.2.4]]. It is best obtained by breeding [[Shugabush]] and [[Quibble]]. By default, its incubation time is 1 day and 11 hours long. Despite being an elusive Legendary Monster, Shugabuzz does not have a high Coin production. The [[Goals|Goal]] for placing your first Shugabuzz rewards the player with 100,000 {{Coins}}.
+
+==Song==
+Lead (Memory Sample): [[File:Shugabuzz Memory Sample.mp3]]
+
+Ambient: [[File:Shugabuzz Ambient.mp3]]
+
+Instrument: Electric guitar
+
+This monster's contribution to its Island's song consists mostly of electric buzzing sounds by its metallic guitar. It is likely produced using an electric guitar with an applied fuzz effect. 
+
+==Breeding==
+The Shugabuzz is only available for purchase or breeding on [[Shugabush Island]].
+{{BreedingCombo|Shugabush|Quibble|note=Can also result in an [[Epic Oaktopus]] if available}}
+
+==Likes==
+{{MonsterLikes|Shugabuzz|PomPom|7||Saggle Tree|8||Digger|15||Yum Yum Tree|18|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Shugabuzz|Deedge||Shugabass|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 11| 13| 16| 19| 22| 3,762
+| 18| 22| 27| 31| 36| 6,019
+| 26| 32| 39| 45| 52| 9,029
+| 35| 43| 52| 61| 70|12,038
+| 44| 55| 66| 77| 88|15,048
+| 53| 66| 79| 92|106|18,058
+| 62| 77| 93|108|124|21,067
+| 70| 87|105|122|140|24,077
+| 79| 98|118|138|158|27,086
+| 88|110|132|154|176|30,096
+|100|125|150|175|200|33,105
+|112|140|168|196|224|36,115
+|123|153|184|215|246|39,124
+|134|167|201|234|268|42,134
+|145|181|217|253|290|45,143
+|152|190|228|266|304|47,400
+|158|197|237|276|316|49,296
+|163|203|244|285|326|50,775
+|166|207|249|290|332|51,790
+|168|210|252|294|336|52,308
+}}
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+ShugabuzzIdle.gif|[[Idle Animations|Idle animation]]
+MutedShugabuzz.gif|[[Mute]]d Shugabuzz
+Shugabuzz Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 145 (Summery Stickers).png|Sticker 145 (Summery Stickers)
+Sticker 150 (Summery Stickers).png|Sticker 150 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Shugabuzz.jpg|[[Meet the Monsters]]
+</gallery>
+
+==Notes==
+*The name "'''Shugabuzz'''" is a portmanteau of the band "[http://en.wikipedia.org/wiki/Sugarland Sugarland]" and "buzz", an issue common to electric guitars (such as the one Shugabuzz plays).
+*Shugabuzz and [[Shugabush]] start with the same first seven letters, which is the most letters two monsters share in the game.
+
+{{Navbox Monsters|Legendary|Shugafam}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Collaborations]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Shugabush Island]]
+[[Category:Single Element Monsters]]
+[[ru:Сахажуж]]
+[[Category:Common Monsters]]

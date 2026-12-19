@@ -1,0 +1,156 @@
+{{Infobox Monster
+|title                    = Epic Wynq
+|image                    = Epic Wynq.png
+|element1                 = Water
+|element2                 = Cold
+|element3                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Epic Wynq}}
+|msm portrait             = Epic Wynq
+|release date             = 2024-01-17
+|release version          = 4.1.2
+|island(s)                = {{IslandsList|Fire Oasis|Amber Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|Epic Wynq|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Sol|Repatillo|Edamimi|PongPing|Tuskski|Beeyoot Tree|Hammock|Squeed Statue}}
+|buying price gem         = 750
+|unlock price key         = 7
+|unlock price relic       = 24
+|selling price coin       = 562,500
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Gastared|Goomatu|Gwydion|Jareth|Mokey|Pyreney|Rubyrhod|Samson|Shalott|Skrimjer}}
+|first discovered         = LoganPeters756
+|regular version          = {{Imagelink|Wynq}}
+|rare version             = {{Imagelink|Rare Wynq}}
+}}
+{{Quote|The old adage that a [[Wynq|Wynq's]] eye is larger than its brain has a basis in fact... but that doesn't mean that this Monster isn't self-conscious about it. To overcome this perceived genetic shortcoming, some [[Wynq|Wynqs]] are able to activate latent traits and grow additional eyes and brains, transforming them into Epic Wynqs! Regrettably, Wynq's mathematical proficiency leaves a bit to be desired, and the eye to brain ratio is exactly the same as before. However, having multiple brains leads to some interesting side-effects; namely the consistency and quantity of the Monsters' 'furthers' undergo radical change, and it must constantly trim, bind and style them so they don't overwhelm its whole body.|Monster Bio}}
+
+==Description==
+'''Epic Wynq''' is a Triple-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Fire Oasis]] and [[Amber Island]]. It was added on January 17th, 2024, during [[version 4.1.2]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Congle]] and [[Boskus]]. By default, its breeding time is 1 day and 5 hours long. As a Fire Triple-Elemental, Epic Wynq has a fairly high Coin production, though [[Sneyser]] is recommended. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, Epic Wynq can only be obtained by successfully evolving a [[Wynq]] or a [[Rare Wynq]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 5 hours long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Wynq''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an Epic Wynq.
+{{BreedingCombo|Congle|Boskus}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|Epic Wynq|Sol|10|{{LikesIslands|Fire Oasis}}|Repatillo|9|{{LikesIslands|Amber Island}}|Edamimi|9|{{LikesIslands|Amber Island}}|PongPing|9|{{LikesIslands|Amber Island}}|Tuskski|9|{{LikesIslands|Amber Island|mystery=true}}|Beeyoot Tree|8|{{LikesIslands|Fire Oasis}}|Hammock|10|{{LikesIslands|Fire Oasis}}|Squeed Statue|16|{{LikesIslands|Fire Oasis|mystery=true}}}}
+
+''Note: On [[Amber Island]], all of Epic Wynq's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Epic Wynq's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Fire Oasis====
+{{IncomeTable|Coins
+|24|30|36|42|48|10,677
+|38|47|57|66|76|16,778
+|59|73|88|103|118|25,930
+|78|97|117|136|156|34,319
+|97|121|145|169|194|42,708
+|116|145|174|203|232|51,097
+|135|168|202|236|270|59,486
+|156|195|234|273|312|68,638
+|175|218|262|306|350|77,027
+|194|242|291|339|388|85,416
+|213|266|319|372|426|93,805
+|232|290|348|406|464|102,194
+|253|316|379|442|506|111,346
+|272|340|408|476|544|119,735
+|291|363|436|509|582|128,236
+|306|382|459|535|612|134,648
+|318|397|477|556|636|139,980
+|327|408|490|572|654|143,983
+|334|417|501|584|668|146,920
+|338|422|507|591|676|148,536
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.46|3.08|3.69|4.31|4.92|3
+|2.64|3.30|3.96|4.62|5.28|3
+|2.73|3.42|4.10|4.79|5.46|3
+|2.82|3.53|4.23|4.94|5.64|3
+|2.93|3.66|4.40|5.12|5.85|3
+|3.03|3.80|4.55|5.31|6.06|4
+|3.14|3.92|4.71|5.49|6.27|4
+|3.24|4.05|4.86|5.67|6.48|4
+|3.36|4.20|5.04|5.88|6.72|4
+|3.47|4.34|5.21|6.06|6.93|4
+|3.59|4.49|5.39|6.28|7.18|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|5
+|3.98|4.97|5.97|6.97|7.96|5
+|4.13|5.16|6.2|7.23|8.26|5
+|4.26|5.32|6.39|7.45|8.52|5
+|4.41|5.51|6.61|7.72|8.82|5
+|4.58|5.72|6.87|8.02|9.16|5
+|4.73|5.91|7.09|8.28|9.46|5
+|4.89|6.11|7.34|8.56|9.78|5
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Blipsqueak|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicWynqIdle.gif|[[Idle Animations|Idle animation]]
+EpicWynqEvolution.gif|[[Evolution]] animation
+MutedEpicWynq.gif|[[Mute]]d Epic Wynq
+Epic Wynq Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Wynq Release Promo.png|Release Promo
+Festival of Yay 2023 The More the Merrier Sale Promo.png|Teaser in "The More The Merrier" promotion
+</gallery>
+
+===Other===
+<gallery>
+Epic Wynq Teaser.gif|Teaser
+Pop Quiz - Epic Wynq (1.20.24).jpg|Epic Wynq presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*The tip of Epic Wynq's head could be seen in the 2023 "The More The Merrier" promotion a month before its release, which many fans have believed it to be [[Epic Carillong]].
+**[[Epic Ghazt]], [[Carillong]], [[Rare Bridg-it]], and [[Bowhead]] were also teased in this manner.
+*Epic Wynq's design resembles Chinese firecrackers, which could make sense since it released near [[Crescendo Moon]].
+*Epic Wynq's bio references [[Wynq/DoF|adult Wynq's]] bio from Dawn of Fire.
+*When it was first released, evolving it on Amber Island only needed 3 keys, and not the usual 7. This was later fixed.
+
+{{Navbox Monsters|Fire|Triple|Epic}}
+[[Category:Fire Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Fire Oasis]]
+[[Category:Epic Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Amber Island]]
+[[Category:3 Beds]]
+[[ru:Винкер#Эпический]]

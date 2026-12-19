@@ -1,0 +1,128 @@
+{{Infobox Monster
+|title                   = Rare Pango
+|image                   = Rare Pango.png
+|element1                = Air
+|element2                = Cold
+|class                   = Rare
+|subclass                = Natural
+|egg                     = {{Egg|Rare Pango}}
+|msm portrait            = Rare Pango
+|release date            = 2014-10-31
+|release version         = 1.3.0
+|island(s)               = {{IslandsList|Cold Island|Air Island|Earth Island|Gold Island|Fire Oasis|Mirror Cold Island|Mirror Air Island|Mirror Earth Island}}{{IslandsList|upcoming=True|bbli$zard Island}}
+|available               = Level 7
+|beds required           = 2
+|size                    = 2 x 2
+|breeding                = {{BreedingCombosInfobox}}
+|breeding time           = {{BreedingTime}}
+|enhanced time           = {{EnhancedBreedingTime}}
+|likes                   = {{LikesList|Pango|Tree Forte Tower|Crumpler Tree|Saggle Tree}}
+|liked by                = {{LikesList|Maw|Clamble|Epic Congle}}
+|buying price gem        = 40
+|buying price starpower  = 1,500
+|discount price starpower= '''50% Off:'''<br>750
+|selling price coin      = 30,000
+|placement xp            = 4,000
+|monster names           = {{List|infobox=True|Chivurs|Clakalak|Cobble|Dorphy|Draik|Emppy|Fwaank|Guu|Hyoobi|Lahtroy|Mareena|Meredith|Patt|Pebbul|Rawko}}
+|first discovered        = Singing :)
+|regular version         = {{Imagelink|Pango}}
+|epic version            = {{Imagelink|Epic Pango}}
+|composer version        = {{Imagelink|Rare Pango|Composer}}
+}}
+{{Quote|While still flightless and prone to cold, the Rare Pango is, at the very least, a bit more resourceful than its [[Pango|Common cousin]]. Using its elongated talons, it carves and shapes blocks of ice to create igloos to take refuge in during snowstorms. Its ornate crest and patterned plumage are eye-catching, but they do little to improve the low self-esteem shared by all Pangos.|Monster Bio}}
+
+==Description==
+'''Rare Pango''' is a Double-Element [[Rare Monsters|Rare Monster]]. It was added on October 31st, 2014, during the {{Version|1.3.0}} 2nd Anniversary Update. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Tweedle]] and [[Mammott]], or by purchasing from the [[StarShop]]. By default, its breeding time is 10 hours and 30 minutes long. Although a Rare Monster, Rare Pango does not have a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Pango''' can be bred the same way as a Common [[Pango]]. The combination is:
+{{BreedingCombo|Tweedle|Mammott}}
+
+Any kind of breeding attempt which includes a Common Pango may fail, and give a Rare Pango as a result instead of the Common Pango. This includes all of the breeding combinations that can't ever work in the usual way.
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Pango and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Pango is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|Rare Pango|Pango|7||Tree Forte Tower|17||Crumpler Tree|19||Saggle Tree|8|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|5|6|7|8|10|300
+|7|8|10|12|14|480
+|12|15|18|21|24|720
+|16|20|24|28|32|960
+|20|25|30|35|40|1,200
+|23|28|34|40|46|1,440
+|27|33|40|47|54|1,680
+|32|40|48|56|64|1,920
+|36|45|54|63|72|2,160
+|40|50|60|70|80|2,400
+|43|53|64|75|86|2,640
+|47|58|70|82|94|2,880
+|52|65|78|91|104|3,120
+|56|70|84|98|112|3,360
+|60|75|90|105|120|3,600
+|63|78|94|110|126|3,780
+|65|81|97|113|130|3,931
+|67|83|100|117|134|4,049
+|68|85|102|119|136|4,130
+|69|86|103|120|138|4,171
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Zynth|1|Rare Poewk|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Glaishur|2|Adult Attmoz|2}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Pango is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RarePangoIdle.gif|[[Idle Animations|Idle animation]]
+MutedRarePango.gif|[[Mute]]d Rare Pango
+Rare Pango Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Pango Release Promo.png|Release Promo
+Rare Solo Rare Pango 2018 Sale Promo.png|Rare Pango sculpting an ice statue of Hoola in it's Rare Solo 2018 Promo
+Rare Trio Rare Pango, Pummel, Stogg 2023.png|Rare Trio featuring Rare Pango, Rare Pummel, and Rare Stogg
+Rare Pango (Legacy Festival of Yay).png|Rare Pango's legacy Yay Costume
+</gallery>
+
+===Other===
+<gallery>
+Meet the Monsters Rare Pango.jpg|[[Meet the Monsters]]
+Rare Pango Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*Rare Pangos have the ability to create ornate statues with their talons. This ability is shown in a Rare Solo promotional image in which it carves a statue of [[Hoola]].
+**This is further shown in Rare Pango's ability to create [[Epic Pango|Epic Pangos]] by giving life to ice sculptures it creates.
+
+{{Navbox Monsters|Natural|Double|Rare}}
+[[Category:Air Element]]
+[[Category:Cold Element]]
+[[Category:Double Element Monsters]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Earth Island]]
+[[Category:Fire Oasis]]
+[[Category:Gold Island]]
+[[Category:Rare Monsters]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:2 Beds]]
+[[Category:StarShop]]
+[[ru:Пингван#Редкий]]

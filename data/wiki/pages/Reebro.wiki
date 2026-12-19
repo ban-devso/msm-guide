@@ -1,0 +1,246 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title                 = Reebro
+|image                 = Reebro.png
+|element1              = Mech
+|class                 = Ethereal
+|egg                   = {{Egg|Reebro}}
+|msm portrait          = Reebro
+|release date          = 2013-06-28
+|release version       = 1.1.7
+|island(s)             = {{IslandsList|Air Island|The Colossingum|Ethereal Island|Mirror Air Island|Mech Islet}}
+|available             = Level 9
+|beds required         = 5
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = '''Air:'''<br>{{BreedingTime}}<br>'''Ethereal/<br>Mech:'''<br>{{BreedingTime|Reebro|ethereal}}
+|enhanced time         = '''Air:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Reebro|ethereal+enhanced}}
+|boosted time          = '''Air:'''<br>{{BreedingTime|Reebro|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Reebro|ethereal+boosted}}
+|enhanced+boosted time = '''Air:'''<br>{{BreedingTime|Reebro|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Reebro|ethereal+enhanced+boosted}}
+|likes                 = {{LikesList|Cybop|Nebulob|Nitebear|Teeter-Tauter|Yooreek|Barbloo Statue|Bottomless Pit|Fuzzle Tree}}
+|liked by              = {{LikesList|Whisp|Yooreek|Gaddzooks|Auglur|Nitebear|Piplash|Teeter-Tauter|Vhenshun|Rare Reebro|Epic T-Rox}}
+|buying price gem 3    = '''Colossingum:'''<br>1,050
+|buying price gem      = '''Air/Mech:'''<br>1,000
+|buying price gem 2    = '''Ethereal:'''<br>1,500
+|discount price gem    = '''50% Off<br>(Air):'''<br>500
+|discount price gem 2  = '''50% Off<br>(Ethereal):'''<br>750
+|discount price gem 3  = '''50% Off<br>(Colossingum):'''<br>525
+|dish-harmonization price shard = 4,000
+|selling price coin    = '''Air/<br>Colossingum:'''<br>750,000
+|selling price shard   = '''Ethereal/<br>Mech:'''<br>100
+|costumes              = {{CostumesList|Future So Bright|Chiefly Masterful|1derland Armor|Brain on Plugs|Love Machine|Proof of Concept}}
+|placement xp          = '''Air:'''<br>375,000
+|placement xp 2        = '''Ethereal:'''<br>10,125
+|monster names        = {{List|infobox=True|Bellum|Bray-niac|Craneus|Flonk|Graey|Hed-ayk|Konck|Lee-cia|Myndi|Sapht|Sereeb|Smartee|Steef|Sue-Boo|Sulci}}
+|first discovered      = The Handler-Helper Community
+|rare version          = {{Imagelink|Rare Reebro}}
+|epic version          = {{Imagelink|Epic Reebro}}
+|composer version      = {{Imagelink|Reebro|Composer}}
+}}
+{{Quote|Of all the creatures known in the multiverse, the Reebro is right up there with the strangest. Little more than an oversized brain to begin with, this [[Ethereal Monsters|Ethereal]] beast develops a mechanical body using its instinctual technological know-how. The Reebro, or simply 'Bro' as it is affectionately called by its fellow Monsters, is a laid-back character who lives for fun and has the scoop on all the latest trends. It's always willing to assist others with their '[[Mech Element|Mech]]'-nical difficulties - even if its go-to solution is to 'turn it off and then turn it on again.'|Monster Bio}}
+
+==Description==
+'''Reebro''' (/ɹi.bɹoʊ̯/ ''ree-BRO'') is a Single-Element [[Ethereal Monsters|Ethereal Monster]] with the [[Mech Element]]. It is found on [[Air Island]] and can be [[Teleporting|teleported]] to either [[Ethereal Island]] or [[The Colossingum]] once fed to level 15. It is also found on [[Mech Islet]]. Reebro was added on June 28th, 2013, during [[version 1.1.6]]. It is best obtained by breeding [[Riff]] and [[T-Rox]]. By default, its breeding time is 1 day and 12 hours long. Reebro has a great Coin production on Air Island and is comparable to Riff. Although it is recommended to get other Monsters with [[Air Island#Strategy|higher Coin production]]. The [[Goals|Goal]] for placing your first Reebro rewards the player with 50,000 Coins ({{Coins}}).
+
+Once teleported to Ethereal Island, Reebro takes 10 hours to incubate. You can then breed it with any other Monster to get more. Like all Single-Element Ethereals, Reebro has excellent Shard production, bested only by other Single-Element Rare and Epic Monsters.
+
+On [[Mech Islet]], Reebro can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 10 hours long. As a Single-Element Ethereal Monster, Reebro does not have a high Shard production compared to other Monsters on Mech Islet.
+
+==Song==
+Audio samples:
+
+Electric kick and snare drums (Air Island; Memory Game): [[File:Reebro Memory Sample.mp3]]
+
+Hi-hats (Ethereal Island): [[File:Reebro Hi-Hat.mp3]]
+
+Acoustic drum kit (Ethereal Island): [[File:Reebro Acoustic.mp3]]
+
+Instrument: Electric drum kit (all islands), acoustic drum kit (Ethereal Island)
+
+Reebro's contribution to the song is very similar to [[T-Rox]], but at a much faster pace and higher pitch. It uses its feet to pound the ground and uses its lower and upper exhaust pipes to make an electric snare, bass and hi-hat sound, as in electric drum kits.
+
+On Ethereal Island, Reebro retains its electronic drum beats, but also adds in an acoustic drum kit for its second track.
+
+On Mech Islet, Reebro makes a scratch sound using its feet.
+{{VSTHeader}}
+Loop pack: Rankin Audio - Ultimate Dubstep 3<br/>
+;Kick Drum
+Path: UD3_Drum_Singles > UD3_Drum_Single_Kicks<br/>
+Samples used: UD3_Drum_Single_Kick_1 and UD3_Drum_Single_Kick_2 
+;Snare Drum
+Path: UD3_Drum_Singles > UD3_Drum_Single_Snares<br/>
+Samples used: UD3_Drum_Single_Snare_1 and UD3_Drum_Single_Snare_10
+;Hi-hat
+Path: UD3_Drum_Singles > UD3_Drum_Singles_Hats<br/>
+Samples used: UD3_Drum_Single_Hat_3 and UD3_Drum_Single_Hat_4
+;Drum Loops (Mech Islet only)
+Path: UD3_Drum_Loops<br>
+Samples used: UD3_Drum_Loops_32_Glitch and UD3_Drum_Loops_9
+;Ethereal Island Only
+VST: HALion<br/>
+Sound library: HALion Sonic Factory<br/>
+Preset: Standard Dry Kit
+
+==Breeding==
+'''Reebro''' can be bred using a combination of a [[Riff]] and one Triple-Element Monster. Possible combination(s):
+{{BreedingCombo|Riff|Scups|Top}}
+{{BreedingCombo/Entry|Riff|PomPom}}
+{{BreedingCombo/Entry|Riff|Congle}}
+{{BreedingCombo/Entry|Riff|T-Rox|End}}
+
+There is roughly a 1% chance of breeding this successfully, but out of all of the combinations shown above, '''Riff + T-Rox''' is the best combination out of them all, as T-Rox has a shorter waiting time compared to the other Triples. T-Rox eggs can also be zapped to a [[Zynth]], which is the cheapest Wublin that requires eggs from Air Island Triples. According to statistics, doing 70 attempts gives you a 50% chance of successfully breeding at least one Reebro; and doing 690 attempts gives you a 99.9% chance of successfully breeding at least one Reebro. Note that a Rare Monster could substitute any of the parents. The only exceptions are Ethereal [[Breeding Bonanza|Breeding Bonanzas]].
+{{BreedingCombo|island=Ethereal Island|Reebro|Rare Reebro}}
+(Best choice, 100% chance of a Reebro if [[Rare Reebro]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Ghazt|Nebulob}}
+{{UsedInBreeding/Entry|Ghazt|Rare Nebulob}}
+{{UsedInBreeding/Entry|Grumpyre|Arackulele}}
+{{UsedInBreeding/Entry|Grumpyre|Rare Arackulele}}
+{{UsedInBreeding/Entry|Jeeode|Bellowfish}}
+{{UsedInBreeding/Entry|Jeeode|Rare Bellowfish}}
+{{UsedInBreeding/Entry|Humbug|Dragong}}
+{{UsedInBreeding/Entry|Humbug|Rare Dragong}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Reebro|Cybop|7|{{LikesIslands|Air Island}}|Nebulob|9|{{LikesIslands|Ethereal Island|Mech Islet}}|Nitebear|19|{{LikesIslands|Mech Islet}}|Teeter-Tauter|19|{{LikesIslands|Mech Islet}}|Yooreek|19|{{LikesIslands|Mech Islet|mystery=true}}|Barbloo Statue|13|{{LikesIslands|Air Island|Ethereal Island}}|Bottomless Pit|18|{{LikesIslands|Air Island|Ethereal Island}}|Fuzzle Tree|13|{{LikesIslands|Air Island|Ethereal Island|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Reebro|Whisp|{{LikesIslands|Ethereal Island}}|Yooreek|{{LikesIslands|Mech Islet}}|Gaddzooks|{{LikesIslands|Mech Islet}}|Auglur|{{LikesIslands|Mech Islet}}|Nitebear|{{LikesIslands|Mech Islet}}|Piplash|{{LikesIslands|Mech Islet}}|Teeter-Tauter|{{LikesIslands|Mech Islet}}|Vhenshun|{{LikesIslands|Mech Islet}}|Rare Reebro||Epic T-Rox|{{LikesIslands|Air Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Reebro|Future So Bright}}||'''Full'''<br>131,250 {{Coins}}<br>64 {{Shards}}<br>175 {{Medals}}<br>'''Discounted'''<br>85,500 {{Coins}}<br>43 {{Shards}}||65,625 {{Coins}}<br>7 {{Shards}}||June 21st, 2023<br>{{Version|3.9.3}}
+|-
+|{{Imagelink|Reebro|Chiefly Masterful}}||'''Full'''<br>52 {{Diamonds}}<br>'''Discounted'''<br>35 {{Diamonds}}||65,625 {{Coins}}<br>7 {{Shards}}||June 21st, 2023<br>{{Version|3.9.3}}
+|-
+|{{Imagelink|Reebro|Brain on Plugs|Spooktacle}}||40 {{Diamonds}}||75,000 {{Coins}}<br>8 {{Shards}}||October 13th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|Reebro|Love Machine|Season of Love}}||40 {{Diamonds}}||75,000 {{Coins}}<br>8 {{Shards}}||February 1st, 2023<br>{{Version|3.8.2}}
+|-
+|{{Imagelink|Reebro|Proof of Concept|Life-Formula}}||40 {{Diamonds}}||75,000 {{Coins}}<br>8 {{Shards}}||June 4th, 2025<br>{{Version|4.8.3}}
+|-
+|{{Imagelink|Reebro|1derland Armor}}||Complete all of [[Sticker Album|Stick(l)er for Detail]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}<br>16 {{Shards}}||September 2nd, 2026<br>{{Version|5.7.0}}
+|}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Air Island====
+{{IncomeTable|Coins
+|13|16|19|22|26|25,000
+|20|25|30|35|40|40,000
+|31|38|46|54|62|60,000
+|41|51|61|71|82|80,000
+|52|65|78|91|104|100,000
+|62|77|93|108|124|120,000
+|72|90|108|126|144|140,000
+|83|103|124|145|166|160,000
+|93|116|139|162|186|180,000
+|104|130|156|182|208|200,000
+|114|142|171|199|228|220,000
+|124|155|186|217|248|240,000
+|135|168|202|236|270|260,000
+|145|181|217|253|290|280,000
+|156|195|234|273|312|300,000
+|163|203|244|285|326|315,000
+|170|212|255|297|340|327,600
+|175|218|262|306|350|337,428
+|178|222|267|311|356|344,176
+|180|225|270|315|360|347,618
+}}
+====Ethereal Island and Mech Islet====
+{{IncomeTable|Shards
+|2|2|3|3|4|25
+|3|3|4|5|6|40
+|5|6|7|8|10|60
+|6|7|9|10|12|80
+|8|10|12|14|16|100
+|10|12|15|17|20|120
+|11|13|16|19|22|140
+|13|16|19|22|26|160
+|14|17|21|24|28|180
+|16|20|24|28|32|200
+|18|22|27|31|36|220
+|19|23|28|33|38|240
+|21|26|31|36|42|260
+|22|27|33|38|44|280
+|24|30|36|42|48|300
+|25|31|37|43|50|315
+|26|32|39|45|52|327
+|26|32|39|45|52|337
+|27|33|40|47|54|344
+|27|33|40|47|54|347
+}}
+
+===Feeding Monsters===
+{{Feeding|20|shards}}
+
+'''Note''': As of [[version 1.2.0]], Single-Element Ethereals can be fed to level 15 on the [[Natural Islands]], at which time they can be teleported to [[Ethereal Island]] instead of being placed on [[Gold Island]].
+
+==Gallery==
+===In-Game===
+<gallery>
+ReebroIdle.gif|[[Idle Animations|Idle animation]]
+MutedReebro.gif|[[Mute]]d Reebro
+Reebro Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 89 (Summery Stickers).png|Sticker 89 (Summery Stickers)
+Sticker 69 (Winter Stickerland).png|Sticker 60 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Ethereal Monsters Concept Art 2.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Rudolph the Red-Nosed Reindeer TV Show Parody (December 2021).jpg|A ''[[wikipedia:Rudolph the Red-Nosed Reindeer|Rudolph the Red-Nosed Reindeer]]'' parody.
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Reebro.jpg|[[Meet the Monsters]]
+Ethereal Group Photo.png|All pre-Workshop Ethereals together
+International Astronomy Day.png|International Astronomy Day
+Geek Pride Day.png|Geek Pride Day
+International Wig Day.png|International Wig Day
+Pi Day.png|Pi Day
+Inventors Month.png|Inventors Month
+Reebro Jump Height.jpg|Reebro jumping, jump height comparision and Reebro standing on a podium
+Reebro Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Reebro's name is a portmanteau of "Ce'''rebral'''," a part of the brain, and "'''Bro'''," an affectionate term for a friend and an abbreviation of "brother."
+*Reebro's track on Mech Islet has changed twice. Once to remove the scratching sound effects, and once to add them back (Via DLC on Wednesday, July 23).
+*Reebro was the second Ethereal Monster added to the game, despite [[Cold Island]] coming in between [[Plant Island|Plant]] and [[Air Island]].
+** Similarly, [[Vhenshun]], representing the Mech Element was the second Ethereal Quad to be added to the game, despite Mech being more unstable than Shadow.
+***This trend was continued with the release order of the [[Ethereal Islets|Islets]], as [[Mech Islet]] released before [[Shadow Islet]].
+*Reebro's hi-hat sound is the exact same sound that Wubbox uses as one of its idle sounds.
+*Reebro, [[Ghazt]], and [[Epic Wubbox]] are the only three Monsters that contain more than one track on Ethereal Island: Reebro has more as it has 3 of them.
+*Reebro is the only Single-Element Ethereal Monster that can neither fly nor float.
+*Despite being possible to breed at level 7, Reebro is first unlocked at level 9 instead.
+*Reebro is the Monster with the highest jump.<ref>https://x.com/SingingMonsters/status/1479543483727847430</ref>
+
+==References==
+<references/>
+
+{{Navbox Monsters|Ethereal|Single}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Air Island]]
+[[Category:Ethereal Island]]
+[[Category:Ethereal Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Element]]
+[[Category:Common Monsters]]
+[[Category:Mech Islet]]
+[[Category:Monsters with Costumes]]
+[[Category:Single Element Monsters]]
+[[ru:Церебро]]

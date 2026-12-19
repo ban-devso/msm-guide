@@ -1,0 +1,455 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Hornacle
+|image                 = <gallery>
+Hornacle.png|Reborn
+Hornacle (Dormant).png|Dormant
+</gallery>
+|msm portrait          = Hornacle
+|clubbox portrait      = Hornacle
+|release date          = 2018-06-27
+|release version       = 2.2.1
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|act(s)                = *[[Waveform]]
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|Constellation         = Ocean's Tears
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=12}}
+|buying price keys     = 12
+|discount price keys   = '''60% Off:'''<br>5
+|fill price gem        = 4,720
+|fill price wildcard   = 118
+|selling sleeping      = 72,000
+|selling awake         = 1,168,386
+|placement xp          = 1
+|limit                 = 5<br>(Shared with Adults)
+|monster names         = {{List|infobox=True|Bareef|Choral|Chowwder|Clobbster|Coraletto|Crustacial|Daveejonz|Neptoon|Orchestreef|Pegleg|Searock|Tromp}}
+|first discovered      = MSMPokeGamer
+|costumes              = {{CostumesList|Splashy Sidekick|Flashy Raver|Steamy Skipper}}
+|adult version         = {{Imagelink|Adult Hornacle}}
+|dawn of fire version  = {{Imagelink/DoF|Hornacle}}
+}}
+{{Quote|The reborn Hornacle boasts two barnacle-encrusted legs, unlike its conspicuously peg-legged form of yore. [[Water Element]]als revel in exchanging tales at sea of how the Celestial lost its leg. A tangle with an aquatic beast? An unbreakable curse? Only the deep-sea dweller itself knows the truth; not that it will ever share its story, of course. It's much too embarrassing.|Monster Bio}}
+
+==Description==
+'''Hornacle''' is a [[Celestial Monsters|Celestial Monster]] representing the [[Water Element]] and the month of January. It was added alongside [[Glaishur]], [[Blasoom]], [[Torrt]], and [[Attmoz]] on June 27th, 2018, during [[version 2.2.1]]. Hornacle is obtained by being purchased in the [[Market]] for 12 Keys ({{Keys}}) as an inactive statue, which can be revived by zapping all required Monster eggs into it. It has the same Currency production rate as the other young Celestial Monsters. The [[Goals|Goal]] for placing your first Hornacle rewards the player with 12 Diamonds ({{Diamonds}}).
+
+Hornacle can also be found in the [[Clubbox]], being one of the performers of the [[Waveform]] Act. It is the fifth performer unlocked, obtained after completing the Hype bar on Level 10.
+
+==Song==
+Memory Sample: [[File:Hornacle Memory Sample.mp3]]
+
+Waveform Sample (Splashy): [[File:Hornacle Waveform Sample (Splashy Sidekick).mp3]]
+
+Waveform Sample (Flashy): [[File:Hornacle Waveform Sample (Flashy Raver).mp3]]
+
+Waveform Sample (Steamy): [[File:Hornacle Waveform Sample (Steamy Skipper).mp3]]
+
+Instrument: French horn ensemble (Celestial), Brass ensemble (Waveform)
+
+Like its [[Hornacle/DoF|Dawn of Fire counterpart]], young Hornacle's sound consists of multiple layers of French horns. ''Unlike'' in Dawn of Fire, it plays many short, staccato chords instead of long, legato chords to match the vibrant and upbeat tone of the Celestial Island song.
+
+On the Clubbox headliner Waveform, Hornacle instead plays a loud brass ensemble (mostly consisting of trumpets), which plays very high pitched notes.
+
+To play Hornacle's part, play these notes and repeat:
+
+C C C Db C, C C C Eb C
+
+{{VSTHeader}}
+;Celestial Island
+VST: Kontakt 6<br>
+Sound library: Kontakt Factory Library 1<br>
+Path: Orchestral > 3 - VSL Brass<br>
+Preset: French Horn Ensemble
+;Clubbox Act - Waveform (Main brass)
+VST: Opus<br>
+Sound library: EastWest Hollywood Pop Brass<br>
+'''Stacatto'''<br>
+Path: 2 Short<br>
+Preset: HPB Stac RRx4<br>
+'''Falls'''<br>
+Path: 3 Effects<br>
+Preset: HPB FallsShrt RRx4<br>
+'''Cresendo'''<br>
+Path: 5 MOD Combo<br>
+Preset: HPB Cres Mod<br>
+'''Rips'''<br>
+Path: 3 Effects<br>
+Preset: HPB Rips RRx4
+;Clubbox Act - Waveform (Tuba)
+VST: Opus<br>
+Sound library: EastWest Hollywood Orchestra Brass<br>
+Path: Solo Tuba > 02 Short<br>
+Preset: 1TB StacSs DblTng RRx9
+
+==Reviving==
+The allotted time to fill a Hornacle in order to activate is 12 days. If the inventory is not completed in time, the Hornacle resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Shellbeat|3|Spunge|3|Scups|4|Congle|3|Pummel|5|Bowgart|4|T-Rox|2|Quibble|8|Oaktopus|12|Fwog|15|Maw|9|Toe Jammer|50}}
+{{DiamondFilling|Celestial|4,720|118}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Hornacle|Splashy Sidekick}}
+|Reach Hype level 10 in [[Waveform]]
+|183,500 {{Coins}}
+|April 30th, 2026<br>{{Version|5.4.0}}
+|-
+|{{Imagelink|Hornacle|Flashy Raver}}
+|Reach Hype level 19 in [[Waveform]]
+|183,500 {{Coins}}
+|April 30th, 2026<br>{{Version|5.4.0}}
+|-
+|{{Imagelink|Hornacle|Steamy Skipper}}
+|Reach Hype level 29 in [[Waveform]]
+|183,500 {{Coins}}
+|April 30th, 2026<br>{{Version|5.4.0}}
+|}
+
+==Income==
+Hornacle, like all other Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), and Shards ({{Shards}}), but at no specified rate, although always less than a day. Multiple Hornacles may produce any of these Currencies independently from each other.
+
+==Strategy==
+:''The following section details strategy for powering up Hornacle, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+Hornacle should be powered up with at least Water Island unlocked. It can be powered up faster with more Islands unlocked, with [[Breeding Structure|Bonus Breeding Structures]], or [[Breeding Structure|Enhanced Breeding Structures]]. The first strategy requires zapping eggs twice per day, once in the morning and once at night. Before zapping your first egg, make sure you already have bred your first batch of eggs to zap. On the sixth day, you only need to check in once, and on the seventh day, you need to check in six times. For the last day, you only need to zap [[Toe Jammer]]s, which can all be done in one sitting.
+
+If you have all Islands up to [[Water Island]], breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="10"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+!style="text-align:center"|Day 6
+!style="text-align:center"|Day 7
+!style="text-align:center"|Day 8
+|-
+|{{IslandLink|Plant Island}}
+|{{Egg|Pummel}}<br>[[Pummel]]
+|{{Egg|Pummel}}{{Egg|Pummel}}<br>Pummel x2
+|{{Egg|Pummel}}{{Egg|Pummel}}<br>Pummel x2
+|{{Egg|T-Rox}}{{Egg|T-Rox}}<br>[[T-Rox]] x2
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>[[Oaktopus]] x2
+|{{Egg|Oaktopus}}<br>Oaktopus
+|{{Egg|Oaktopus}}<br>Oaktopus
+|{{Egg|Fwog}}{{Egg|Fwog}}<br>[[Fwog]] x6
+|{{Egg|Toe Jammer}}<br>[[Toe Jammer]] x13
+|-
+|{{IslandLink|Cold Island}}
+|{{Egg|Spunge}}<br>[[Spunge]]
+|{{Egg|Spunge}}{{Egg|Spunge}}<br>Spunge x2
+|{{Egg|Bowgart}}{{Egg|Bowgart}}<br>[[Bowgart]] x2
+|{{Egg|Bowgart}}{{Egg|Bowgart}}<br>Bowgart x2
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>Oaktopus x2
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>[[Quibble]] x2
+|{{Egg|Quibble}}<br>Quibble
+|{{Egg|Maw}}{{Egg|Maw}}<br>[[Maw]] x6
+|{{Egg|Toe Jammer}}<br>Toe Jammer x13
+|-
+|{{IslandLink|Air Island}}
+|{{Egg|Congle}}<br>[[Congle]]
+|{{Egg|Congle}}{{Egg|Congle}}<br>Congle x2
+|{{Egg|Scups}}{{Egg|Scups}}<br>[[Scups]] x2
+|{{Egg|Scups}}{{Egg|Scups}}<br>Scups x2
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>Quibble x2
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>Quibble x2
+|{{Egg|Quibble}}<br>Quibble
+|{{Egg|Fwog}}<br>Fwog x3<br>{{Egg|Maw}}<br>Maw x3
+|{{Egg|Toe Jammer}}<br>Toe Jammer x12
+|-
+|{{IslandLink|Water Island}}
+|{{Egg|Shellbeat}}<br>[[Shellbeat]]
+|{{Egg|Shellbeat}}<br>Shellbeat
+|{{Egg|Shellbeat}}<br>Shellbeat
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>Oaktopus x2
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>Oaktopus x2
+|{{Egg|Oaktopus}}<br>Oaktopus
+|{{Egg|Oaktopus}}<br>Oaktopus
+|{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x6
+|{{Egg|Toe Jammer}}<br>Toe Jammer x12
+|}
+
+If you have all Islands up to [[Bone Island]] unlocked, you can complete Hornacle faster by using this strategy:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="7"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+|-
+|{{IslandLink|Plant Island}}
+|{{Egg|Pummel}}<br>[[Pummel]]
+|{{Egg|Pummel}}{{Egg|Pummel}}<br>Pummel x2
+|{{Egg|Pummel}}{{Egg|Pummel}}<br>Pummel x2
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>[[Oaktopus]] x2
+|{{Egg|Maw}}{{Egg|Maw}}{{Egg|Maw}}<br>[[Maw]] x3
+|{{Egg|Toe Jammer}}<br>[[Toe Jammer]] x9
+|-
+|{{IslandLink|Cold Island}}
+|{{Egg|Spunge}}<br>[[Spunge]]
+|{{Egg|Spunge}}{{Egg|Spunge}}<br>Spunge x2
+|{{Egg|Bowgart}}{{Egg|Bowgart}}<br>[[Bowgart]] x2
+|{{Egg|Bowgart}}{{Egg|Bowgart}}<br>Bowgart x2
+|{{Egg|Maw}}{{Egg|Maw}}{{Egg|Maw}}<br>Maw x3
+|{{Egg|Toe Jammer}}<br>Toe Jammer x9
+|-
+|{{IslandLink|Air Island}}
+|{{Egg|Scups}}<br>[[Scups]]
+|{{Egg|Scups}}{{Egg|Scups}}<br>Scups x2
+|{{Egg|T-Rox}}{{Egg|T-Rox}}<br>[[T-Rox]] x2
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>[[Quibble]] x2
+|{{Egg|Quibble}}<br>Quibble<br>{{Egg|Fwog}}{{Egg|Fwog}}<br>[[Fwog]] x2
+|{{Egg|Toe Jammer}}<br>Toe Jammer x8
+|-
+|{{IslandLink|Water Island}}
+|{{Egg|Shellbeat}}<br>[[Shellbeat]]
+|{{Egg|Shellbeat}}<br>Shellbeat
+|{{Egg|Shellbeat}}<br>Shellbeat
+|{{Egg|Scups}}<br>Scups<br>{{Egg|Oaktopus}}<br>Oaktopus
+|{{Egg|Quibble}}<br>Quibble<br>{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x2
+|{{Egg|Toe Jammer}}<br>Toe Jammer x8
+|-
+|{{IslandLink|Fire Oasis}}
+|{{Egg|Congle}}<br>[[Congle]]
+|{{Egg|Congle}}{{Egg|Congle}}<br>Congle x2
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>Quibble x2
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>Quibble x2
+|{{Egg|Maw}}{{Egg|Maw}}{{Egg|Maw}}<br>Maw x3
+|{{Egg|Toe Jammer}}<br>Toe Jammer x8
+|-
+|{{IslandLink|Psychic Island}}
+|{{Egg|Oaktopus}}<br>[[Oaktopus]]
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>Oaktopus x2
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>Oaktopus x2
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>Oaktopus x2
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>Oaktopus x2
+|{{Egg|Toe Jammer}}<br>Toe Jammer x8
+|-
+|{{IslandLink|Bone Island}}
+|{{Egg|Fwog}}<br>[[Fwog]]
+|{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x2
+|{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x2
+|{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x2
+|{{Egg|Fwog}}{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x3
+|{{Egg|Fwog}}<br>Fwog
+|}
+
+===Advanced Strategy===
+If you have all [[Mirror Islands]] unlocked, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+|-
+|{{IslandLink|Plant Island}}
+|{{Egg|Pummel}}<br>[[Pummel]]
+|{{Egg|Pummel}}{{Egg|Pummel}}<br>Pummel x2
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>[[Oaktopus]] x2
+|{{Egg|Toe Jammer}}<br>[[Toe Jammer]] x4
+|-
+|{{IslandLink|Cold Island}}
+|{{Egg|Spunge}}<br>[[Spunge]]
+|{{Egg|Spunge}}{{Egg|Spunge}}<br>Spunge x2
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>[[Quibble]] x2
+|{{Egg|Toe Jammer}}<br>Toe Jammer x4
+|-
+|{{IslandLink|Air Island}}
+|{{Egg|Scups}}<br>[[Scups]]
+|{{Egg|Scups}}{{Egg|Scups}}<br>Scups x2
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>Quibble x2
+|{{Egg|Toe Jammer}}<br>Toe Jammer x4
+|-
+|{{IslandLink|Water Island}}
+|{{Egg|Shellbeat}}<br>[[Shellbeat]]
+|{{Egg|Shellbeat}}<br>Shellbeat
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>Quibble x2
+|{{Egg|Toe Jammer}}<br>Toe Jammer x4
+|-
+|{{IslandLink|Fire Oasis}}
+|{{Egg|Congle}}<br>[[Congle]]
+|{{Egg|Congle}}{{Egg|Congle}}<br>Congle x2
+|{{Egg|Maw}}{{Egg|Maw}}{{Egg|Maw}}<br>[[Maw]] x3
+|{{Egg|Toe Jammer}}<br>Toe Jammer x4
+|-
+|{{IslandLink|Psychic Island}}
+|{{Egg|Oaktopus}}<br>[[Oaktopus]]
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>Oaktopus x2
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>Oaktopus x2
+|{{Egg|Toe Jammer}}<br>Toe Jammer x4
+|-
+|{{IslandLink|Bone Island}}
+|{{Egg|Fwog}}<br>[[Fwog]]
+|{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x2
+|{{Egg|Fwog}}{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x3
+|{{Egg|Toe Jammer}}<br>Toe Jammer x4
+|-
+|{{IslandLink|Mirror Plant Island}}
+|{{Egg|Pummel}}<br>Pummel
+|{{Egg|Pummel}}<br>Pummel<br>{{Egg|Bowgart}}<br>Bowgart
+|{{Egg|Maw}}{{Egg|Maw}}{{Egg|Maw}}<br>Maw x3
+|{{Egg|Toe Jammer}}<br>Toe Jammer x4
+|-
+|{{IslandLink|Mirror Cold Island}}
+|{{Egg|Bowgart}}<br>[[Bowgart]]
+|{{Egg|Bowgart}}{{Egg|Bowgart}}<br>Bowgart x2
+|{{Egg|Maw}}{{Egg|Maw}}{{Egg|Maw}}<br>Maw x3
+|{{Egg|Toe Jammer}}<br>Toe Jammer x4
+|-
+|{{IslandLink|Mirror Air Island}}
+|{{Egg|Scups}}<br>Scups
+|{{Egg|T-Rox}}{{Egg|T-Rox}}<br>[[T-Rox]] x2
+|{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x2
+|{{Egg|Toe Jammer}}<br>Toe Jammer x4
+|-
+|{{IslandLink|Mirror Water Island}}
+|{{Egg|Shellbeat}}<br>Shellbeat
+|{{Egg|Quibble}}{{Egg|Quibble}}<br>[[Quibble]] x2
+|{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x2
+|{{Egg|Toe Jammer}}<br>Toe Jammer x4
+|-
+|{{IslandLink|Mirror Psychic Island}}
+|{{Egg|Oaktopus}}<br>Oaktopus
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>Oaktopus x2
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>Oaktopus x2
+|{{Egg|Toe Jammer}}<br>Toe Jammer x3
+|-
+|{{IslandLink|Mirror Bone Island}}
+|{{Egg|Fwog}}<br>Fwog
+|{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x2
+|{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x2
+|{{Egg|Toe Jammer}}<br>Toe Jammer x3
+|}
+
+Finally, the fastest way to complete Hornacle is by using Bonus Breeding Structures:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="3"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+|-
+|{{IslandLink|Plant Island}}
+|{{Egg|Pummel}}{{Egg|Pummel}}<br>[[Pummel]] x2
+|{{Egg|Maw}}{{Egg|Maw}}{{Egg|Maw}}{{Egg|Maw}}<br>[[Maw]] x4<br>{{Egg|Toe Jammer}}<br>[[Toe Jammer]] x8
+|-
+|{{IslandLink|Cold Island}}
+|{{Egg|Spunge}}{{Egg|Spunge}}<br>[[Spunge]] x2
+|{{Egg|Spunge}}<br>Spunge<br>{{Egg|Quibble}}{{Egg|Quibble}}<br>[[Quibble]] x2
+|-
+|{{IslandLink|Air Island}}
+|{{Egg|Scups}}{{Egg|Scups}}<br>[[Scups]] x2
+|{{Egg|Maw}}{{Egg|Maw}}{{Egg|Maw}}{{Egg|Maw}}<br>Maw x4<br>{{Egg|Toe Jammer}}<br>Toe Jammer x8
+|-
+|{{IslandLink|Water Island}}
+|{{Egg|Shellbeat}}{{Egg|Shellbeat}}<br>[[Shellbeat]] x2
+|{{Egg|Fwog}}{{Egg|Fwog}}{{Egg|Fwog}}{{Egg|Fwog}}<br>[[Fwog]] x4<br>{{Egg|Toe Jammer}}<br>Toe Jammer x8
+|-
+|{{IslandLink|Fire Oasis}}
+|{{Egg|Congle}}{{Egg|Congle}}<br>[[Congle]] x2
+|{{Egg|Congle}}<br>Congle<br>{{Egg|Quibble}}{{Egg|Quibble}}<br>Quibble x2
+|-
+|{{IslandLink|Psychic Island}}
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>[[Oaktopus]] x2
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>Oaktopus x4
+|-
+|{{IslandLink|Bone Island}}
+|{{Egg|Fwog}}{{Egg|Fwog}}<br>[[Fwog]] x2
+|{{Egg|Fwog}}{{Egg|Fwog}}{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x4<br>{{Egg|Toe Jammer}}<br>Toe Jammer x8
+|-
+|{{IslandLink|Mirror Plant Island}}
+|{{Egg|Pummel}}{{Egg|Pummel}}<br>Pummel x2
+|{{Egg|Fwog}}{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x3<br>{{Egg|Maw}}<br>Maw<br>{{Egg|Toe Jammer}}<br>Toe Jammer x8
+|-
+|{{IslandLink|Mirror Cold Island}}
+|{{Egg|Bowgart}}{{Egg|Bowgart}}<br>[[Bowgart]] x2
+|{{Egg|Bowgart}}{{Egg|Bowgart}}<br>Bowgart x2
+|-
+|{{IslandLink|Mirror Air Island}}
+|{{Egg|Scups}}{{Egg|Scups}}<br>Scups x2
+|{{Egg|T-Rox}}{{Egg|T-Rox}}<br>[[T-Rox]] x2
+|-
+|{{IslandLink|Mirror Water Island}}
+|{{Egg|Shellbeat}}<br>Shellbeat<br>{{Egg|Pummel}}<br>Pummel
+|{{Egg|Quibble}}{{Egg|Quibble}}{{Egg|Quibble}}{{Egg|Quibble}}<br>Quibble x4
+|-
+|{{IslandLink|Mirror Psychic Island}}
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>Oaktopus x2
+|{{Egg|Oaktopus}}{{Egg|Oaktopus}}{{Egg|Oaktopus}}{{Egg|Oaktopus}}<br>Oaktopus x4
+|-
+|{{IslandLink|Mirror Bone Island}}
+|{{Egg|Fwog}}{{Egg|Fwog}}<br>Fwog x2
+|{{Egg|Toe Jammer}}{{Egg|Toe Jammer}}<br>Toe Jammer x10
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+HornacleIdle.gif|[[Idle Animations|Idle animation]]
+HornacleRevival.gif|Revive animation
+MutedHornacle.gif|[[Mute]]d Hornacle
+Hornacle Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Hornacle Discovery Screen (Clubbox).png|Discovery Screen ([[Clubbox]])
+Sticker 60 (Sticker Symphony).png|Sticker 60 (Sticker Symphony)
+Sticker 132 (Sticker Symphony).png|Sticker 132 (Sticker Symphony)
+Sticker 172 (Summery Stickers).png|Sticker 172 (Summery Stickers)
+Sticker 177 (Summery Stickers).png|Sticker 177 (Summery Stickers)
+</gallery>
+====Promotions====
+<gallery>
+Celestial Island Release Promo.png|Release Promo, alongside [[Celestial Island]] and 4 other Celestials
+Hornacle Lucky Star Sale Promo (January 2022).jpg|Lucky Star 2022 Promotion
+Hornacle Lucky Star Sale Promo (January 2023).jpg|Lucky Star 2023 Promotion (Updated Celestial Sigil)
+Hornacle Last Chance Sale Promo (January 2022).jpg|Last Chance 2022 Promotion
+</gallery>
+===Other===
+<gallery>
+Young Hornacle Statue Leg.png|Hornacle checks out the peg leg on its dormant form
+</gallery>
+
+==Notes==
+*Hornacle's name is a portmanteau of "horn," a group of instruments, and "barnacle," an oceanic creature which it appears to be covered in.
+*Hornacle was one of the first 5 Celestials introduced on Celestial Island.
+**Coincidentally, the month that it officially represents is January, which is the ''first'' month of the year.
+*During Hornacle's first release, it was discounted for two weeks at 33% off.
+*Hornacle had been discounted by 20% from July 26th, 2018, to August 6th, 2018, for 30 days, since the day Syncopite was released.
+*Hornacle is the first Celestial in the Dawn of Fire Yearly Star Chart, although in the original game, Hornacle is instead one of the first five available.
+*Hornacle "was said to have been formed from a wave that swelled and crashed across the void (following the Big Bang that disrupted the Primordial Cosmic Hush), and which later formed The [[Living Ocean]]."
+*Hornacle seemingly does not feel pain, seeing as it had nailed a wooden plank to its head in the Celestial Ascension trailer, and how [[adult Hornacle]] has a fish hook and several piercings in its head.
+*Prior to [[Version History#Version 5.0.0|version 5.0.0]], all Celestials cost Diamonds in the Market. Hornacle's price was 120 Diamonds ({{Diamonds}}).
+**The goal reward for placing your first of each Celestial was also a different amount of Diamonds, Hornacle's being 30 Diamonds ({{Diamonds}}).
+
+{{Navbox Monsters|Celestial|Young}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Water Element]]
+[[ru:Трубяпцы]]
+[[Category:Clubbox]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]

@@ -1,0 +1,184 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Blasoom
+|image                 = <gallery>
+Blasoom.png|Reborn
+Blasoom (Dormant).png|Dormant
+</gallery>
+|msm portrait          = Blasoom
+|release date          = 2018-06-27
+|release version       = 2.2.1
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|Constellation         = Growing Green
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=14}}
+|buying price keys     = 14
+|discount price keys   = '''60% Off:'''<br>6
+|fill price gem        = 2,880
+|fill price wildcard   = 72
+|selling sleeping      = 84,000
+|selling awake         = 1,128,507
+|placement xp          = 1
+|limit                 = 5<br>(Shared with Adults)
+|monster names         = {{List|infobox=True|Daffodil|Flourish|Folia|Lily|Quartervine|Saxglove|Zakza|Zeeki}}
+|first discovered      = MSMPokeGamer
+|adult version         = {{Imagelink|Adult Blasoom}}
+|dawn of fire version  = {{Imagelink/DoF|Blasoom}}
+}}
+{{Quote|The Blasoom has emerged from its ancient shell like a flower blossoming in the early days of spring, feeling refreshed and vibrantly alive. A surprising development in the [[Celestials|Celestial's]] renewal was the disappearance of one of its elegantly oaky legs. While countless botanists and horticulturalists of the [[Plant Element]] have researched this loss of limb, the biological explanation behind its late leg growth remains elusive. The Blasoom appears undeterred however, happily hopping from place to place.|Monster Bio}}
+
+==Description==
+'''Blasoom''' is a [[Celestial Monsters|Celestial Monster]] representing the [[Plant Element]] and the month of April. It was added alongside [[Hornacle]], [[Glaishur]], [[Torrt]], and [[Attmoz]] on June 27th, 2018, during [[version 2.2.1]]. Blasoom is obtained by being purchased in the [[Market]] for 14 Keys ({{Keys}}) as an inactive statue, which can be revived by zapping all required Monster eggs into it. It has the same Currency production rate as the other young Celestial Monsters. The [[Goals|Goal]] for placing your first Blasoom rewards the player with 14 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample:
+[[File:Blasoom Memory Sample.mp3]]
+
+Instrument: Bassoon
+
+As its name suggests, Blasoom makes the sound of a bassoon. It plays with Hornacle and Glaishur in the beginning of the song.
+
+{{VSTHeader}}
+
+VST: Kontakt 6<br>
+Sound library: Kontakt Factory Library 1<br>
+Path: Orchestral > 2 - VSL Woodwinds<br>
+Preset: Bassoon
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Celestial Island|size=80px}}<br>[[Celestial Island]]
+|
+*'''Track 1:''' F G F C# Eb C# C C# C A Bb A F G F C# Eb C# C C# C A
+|}
+Commas indicate when a Monster stops singing in the middle of their track.
+
+==Reviving==
+The allotted time to fill a Blasoom in order to activate is 14 days. If the inventory is not completed in the time the Blasoom resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Entbrat|3|Reedling|4|Spunge|3|Thumpies|4|Pummel|3|Clamble|5|Bowgart|3|Dandidoo|8|Shrubb|5|Oaktopus|5|Furcorn|9|Potbelly|20}}
+{{DiamondFilling|Celestial|2,880|72}}
+
+==Income==
+Blasoom, like all other Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), and Shards ({{Shards}}), but at no specified rate, although always less than a day. Multiple Blasooms may produce any of these Currencies independently from each other.
+
+==Strategy==
+Blasoom does not require Monsters on [[Air Island]], [[Fire Oasis]], [[Faerie Island]], and [[Bone Island]].
+
+Players with high level Monsters and permanent [[Wishing Torch]]es should avoid using a breeding combination of a four-Element and a three-Element Monsters to get a Triple-Element Monster egg, because the chances of obtaining an [[Ethereal Monsters|Ethereal Monster]] that will block the Breeding Structure for a long time are high. Unless a respective Rare Monster is available, it is better to breed a Triple-Element Monster with another Single, Double, or Triple-Element Monster required by Blasoom.
+{| class="mw-collapsible mw-collapsed fandom-table"
+|+
+!
+!
+!
+!
+!
+!
+!
+|-
+|Island
+|Prebreeding
+|Day 1
+|Night 1
+|Day 2
+|Night 2
+|Day 3
+|-
+|Plant Island
+|Entbrat x2
+|Plummel x1
+Entbrat x1
+|Bowgart x2
+|Plummel x1
+Shrub x1
+|Bowgart x1
+Furcorn x1
+|Furcorn x2
+|-
+|Cold Island
+|Spunge x2
+|Thumpies x2
+|Thumpies x2
+|Oaktupus x2
+|Furcorn x2
+|
+|-
+|Water Island
+|Plummel x1
+Spunge x1
+|Reedling x2
+|Dandidoo x2
+|Oaktupus x2
+|Oaktupus x1
+Shrub x1
+|
+|-
+|Earth Island
+|Shrub x1
+Clamble x1
+|Clamble x2
+|Clamble x2
+|Furcorn x2
+|Furcorn x2
+|
+|-
+|Fire Haven
+|reedling x2
+|Dandidoo x2
+|Dandidoo x2
+|Dandidoo x2
+|Shrub x2
+|
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+BlasoomIdle.gif|[[Idle Animations|Idle animation]]
+BlasoomRevival.gif|Revive animation
+MutedBlasoom.gif|[[Mute]]d Blasoom
+Blasoom Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 88 (Sticker Symphony).png|Sticker 88 (Sticker Symphony)
+Sticker 132 (Sticker Symphony).png|Sticker 132 (Sticker Symphony)
+</gallery>
+
+====Promotions====
+<gallery>
+Celestial Island Release Promo.png|Release Promo, alongside [[Celestial Island]] and 4 other Celestials
+Blasoom Lucky Star Sale Promo (April 2022).jpg|Lucky Star 2022 Promotion (Updated Celestial Sigil)
+Blasoom Lucky Star Sale Promo (April 2024).png|Lucky Star 2024 Promotion (Sales from this point on are 60% off instead of 20% off)
+Blasoom Last Chance Sale Promo (April 2024).png|Last Chance 2024 Promotion (Sales from this point on are 60% off instead of 20% off and Celestial cost while on sale is excluded)
+</gallery>
+
+===Concept Art===
+<gallery>
+Young Blasoom Concept Art.jpg|Concept Art
+</gallery>
+
+==Notes==
+*Blasoom's name is a portmanteau of "blossom" and "bassoon."
+*When Celestial Island was first released, the young Blasoom seemed like it only needed to take up a 1x1 grid space. However, its statue takes up a 2x2 grid space, and reviving Celestials do not change their size. This was addressed in [[version 4.2.0]] with the addition of [[adult Blasoom]].
+*Prior to [[Version History#Version 5.0.0|version 5.0.0]], all Celestials cost Diamonds in the Market. Blasoom's price was 145 Diamonds ({{Diamonds}}).
+**The goal reward for placing your first of each Celestial was also a different amount of Diamonds, Blasoom's being 40 Diamonds ({{Diamonds}}).
+
+{{Navbox Monsters|Celestial|Young}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Plant Element]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Фагоцвести]]
+[[Category:Common Monsters]]

@@ -1,0 +1,152 @@
+{{Infobox Monster
+|title               = Epic Wubbox
+|subtitle            = Water Island
+|image               = <gallery>
+Epic Wubbox (Water Island).png|Active
+Epic Wubbox Inactive (Water Island).png|Inactive
+</gallery>
+|egg                  = {{Egg|Epic Wubbox|Water Island}}
+|msm portrait         = Epic Wubbox (Water Island)
+|release date         = 2022-08-03
+|release version      = 3.6.0 (288)
+|available            = Level 20
+|island(s)            = {{IslandsList|Water Island|Mirror Water Island}}
+|beds required        = 10
+|element1             = Electricity
+|class                = Epic
+|subclass             = Supernatural
+|size                 = 4 x 4
+|breeding time        = N/A
+|enhanced time        = N/A
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Anglow|Star Rocks (Water Island)|Floofy Nest|Swurlee Tree}}
+|selling price coin   = '''Inactive:''' 2,500
+|placement xp         = 375
+|buying price gem     = 1
+|selling price coin 2 = '''Active:''' 3,490,000
+|monster names        = {{List|infobox=True|Alvin|Ballerd|Chahlunge|Drebbel|Icktineo|Koosteau|Mawnturiol|Notluss|Picard|Shinkai|Tlantis|Trieste|Zizzou|Zralee}}
+|first discovered     = N/A
+|previous             = {{Imagelink|Epic Wubbox|Air Island|island=Air Island}}
+|next                 = {{Imagelink|Epic Wubbox|Earth Island|island=Earth Island}}
+}}
+{{Quote|Could it be? It is! It's the Epic Wubbox! This is what happens when select cubic specimens are allowed to 'ripen' in the underground vault where this species was first discovered. While still preserving its connection with the [[Electricity Element]] and acting like a neuron for its slumbering [[Colossals|Colossal]], the powered down form of this Monster has been affected by extended exposure to the ambient environment of its Island home. We're anxious to discover what it looks and sounds like, but a significant consequence of its elemental transformation is the selection of Monsters required to power it up...
+
+This Monster is the pickiest of them all! Neither Commons nor Rares will suffice - only [[Natural Monsters|Natural]] [[Epic Monsters|Epics]] can be boxed within it.|Inactive Bio}}
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show Active Bio" data-collapsetext="Hide Active Bio">
+<br>
+{{Quote|The Epic Wubbox is the antithesis of the [[Rare Wubbox|Rare]] variant, who traveled abroad and became more in step with the technologies and forms of communication of the human world. Instead, it communes more deeply with its host [[Colossals|Colossal's]] Elemental affiliation than any of its cousins, which is reflected both in its appearance and in its musical performance. The [[Epic Monsters|Epics]] who shrunk down and are now living inside it attest that the virtual world of [[the Playground]] has never been more enjoyable, with a slew of endlessly entertaining Monster games to choose from. Wouldn't it be neat if we could somehow experience the fun and friendly competition of a [[My Singing Monsters Playground|Wubbox's Playground]] ourselves? We wonder...|Active Bio}}
+</div>
+
+==Description==
+The '''Water Island Epic Wubbox''' is a variant of Epic Wubbox obtained on [[Water Island]]. It was added on August 3rd, 2022, during [[version 3.6.0 (288)|version 3.6.0]]. It is purchased in the Market for 1 Diamond ({{Diamonds}}). When placed, it is placed as its Box form, which is activated by boxing all required [[Epic Monsters]].
+
+Epic Wubbox has a decent Coin production, comparable to a [[Ethereal Monsters|Rarethereal]] when collecting once per day, or to a Common Ethereal Monster when collecting twice per day. Its maximum income is the highest of any Monster, taking more than a day to reach at 100% happiness. Due to its large size and increased bed count, it is less efficient compared to its [[Wubbox|Common]] and especially its [[Rare Wubbox|Rare]] counterparts, it is not recommended for farming Coins.
+
+At level 15, the Water Island Epic Wubbox can be placed on [[Gold Island]], where it becomes a [[Epic Wubbox/Gold Island|Gold Island Epic Wubbox]].
+
+==Song==
+Audio Sample: [[File:Epic Wubbox (Water) Memory Sample.mp3]]
+
+Instrument: Distorted baritone saxophone, bubbles, mechanical clacking, radar sounds and bass drums
+
+Like Epic Wubbox's other sounds, Epic Wubbox retains the stomping drums and synth growls, while also emitting bubble sounds, water sloshes, and a radar sound. The synth growls are less rough on this Island compared to the previous three.
+
+{{VSTHeader}}
+;Synth Growl
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library<br>
+Path: Band > Horns<br>
+Preset: Baritone Sax
+
+;Clap
+VST: PLAY/Opus<br>
+Sound library: EastWest Stormdrum 2<br>
+Path: Woods and Shakers<br>
+Preset: Clacks
+
+;Bass Drum
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Drums<br>
+Preset: 32in Gretsch Bass Drum
+
+;Kick Drum
+VST: PLAY<br>
+Sound library: EastWest Goliath<br>
+Path: Acoustic Drumkits<br>
+Preset: Rock Kit 1
+
+;Bubbles SFX 1
+Sample pack: Boom Library - Cinematic Elements: Fire & Water<br>
+Path: Construction Kit<br>
+Sample used: WATER Vase Submersion Bubbles
+
+;Bubbles SFX 2
+Sample pack: Boom Library - Cinematic Elements: Fire & Water<br>
+Path: Designed<br>
+Sample used: Water Impact Deep Small
+
+;Bubbles SFX 3
+Sample pack: Boom Library - Magic<br>
+Path: Construction Kit<br>
+Samples used: Liquid Bubbles Platinum Wire Short, Liquid Bubbles Water Vessel
+
+;Effects (Synth Growl)
+VST: kHs Ring Mod
+
+The samples used for the rest of Water Island Epic Wubbox's sounds have not yet been found.
+
+==Activation==
+:''See [[Epic Wubbox#Activation]].''
+
+==Likes==
+{{MonsterLikes|Epic Wubbox|Anglow|9||Star Rocks|12||Floofy Nest|24||Swurlee Tree|17|{{LikesIslands|mystery=true}}|starrocks=Water Island}}
+
+==Statistics==
+:''See [[Epic Wubbox#Statistics]].''
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicWubboxIdle (Water Island).gif|[[Idle Animations|Idle animation]]
+MutedEpicWubbox (Water Island).gif|[[Mute]]d Epic Wubbox
+EpicWubboxPoweringUp (Water Island).gif|[[Activating|Powering Up]]
+Epic Wubbox Discovery Screen (Water Island).png|[[Discovery Screens|Discovery Screen]]
+Sticker 147 (Sticker Symphony).png|Sticker 147 (Sticker Symphony)
+Water Island and Earth Island Epic Wubbox Release Promo.jpg|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Epic Wubbox Wordmark (Water Island & Earth Island).png|Wordmark
+Water Island Epic Wubbox Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*Water Island Epic Wubbox has a unique Memory Game sound.
+*The Epic Wubbox on Water and Earth Islands have several distinctions from their Plant, Cold, Air, & Gold variants:
+**They are the only designs to reuse the [[Wubbox|Common Wubbox's]] mouth, though Earth Island's has a glow in it.
+**They are the only designs to not use eye glow during any of their playing animations.
+**Their animations are a lot smoother, similar to Common Wubbox.
+**They are the only designs to not take the center spot in the Fabled Book of Monsters, instead both appearing to the right of Common Wubbox.
+**Their synth growls sound smoother and less hoarse.
+**Their percussion track is the same as their first track, but without the synth growls.
+*If a fish was to swim down one of Water Island Epic Wubbox's periscope eyes, it would be transported to [[the Playground]].<ref>https://www.youtube.com/live/skHsOytaYSs?si=VrQbakG89JVDodVy&t=4946</ref>
+*Water Island Epic Wubbox is the first Epic Wubbox to play a note that is impossible to reach if live recorded on a Baritone Saxophone. Without a bell extension or covering the bell, it is impossible to reach a low G sharp. Ethereal Island Epic Wubbox is the second.
+*Along with [[Epic Wubbox/Earth Island|Earth Island Epic Wubbox]], when Water Island Epic Wubbox initially released, it used a placeholder core sprite which was a recolor of Common Wubbox's orb and was much less polished than the current one. This was fixed soon enough.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Supernatural|Epic|Wubbox}}
+[[Category:Electricity Element]]
+[[Category:Epic Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Water Island]]
+[[Category:4x4 Sized Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Instrumental Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Коробас#Эпический]]

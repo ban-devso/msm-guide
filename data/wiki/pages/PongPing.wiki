@@ -1,0 +1,189 @@
+{{MonsterTabs|DoF}}
+{{Infobox_Monster
+|title                = PongPing
+|image                = <gallery>
+PongPing.png|Normal
+PongPing (Playing).png|Playing
+PongPing (Vessel).png|Vessel
+</gallery>
+|element1             = Plant
+|element2             = Earth
+|element3             = Cold
+|element4             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|PongPing}}
+|msm portrait         = PongPing
+|release date         = 2022-06-08
+|release version      = 3.5.0
+|available            = Level 9
+|island(s)            = {{IslandsList|Faerie Island|Amber Island|Mirror Faerie Island}}
+|beds required        = 4 
+|size                 = 3 x 3
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Boskus|Repatillo|Woolabee|Gnarls|Sweetstreamz Tree|Elmenco Stump|Bingo Bango Bongos}}
+|liked by             = {{LikesList|Flowah|Repatillo|Incisaur|Rare PongPing|Rare Kayna|Rare Boskus|Rare Sneyser|Epic Boskus|Epic Wynq|Epic Sooza|Epic Candelavra|Epic Tuskski}}
+|buying price relics  = 300
+|buying price relics 2='''Amber:'''<br>30
+|discount price relics= '''50% Off<br>(Faerie):'''<br>150
+|fill price gem       = 1,520
+|fill price wildcard  = 62
+|selling price coin   = 675,000<br>'''50% Off:'''<br>337,500 
+|selling price relic  = '''Amber:'''<br>15
+|placement xp         = 180,000
+|wublin inventory     = {{EggInventoryInfobox}}
+|costumes             = {{CostumesList|Luck o' the Firish}}
+|monster names        = {{List|infobox=True|Evunn|Flick|Henry|Iccupler|Jambon|Loukus|Miko|Mulmun|Sloprok|Teddy}}
+|first discovered     = Dankillaz
+|rare version         = {{Imagelink|Rare PongPing}}
+|epic version         = {{Imagelink|Epic PongPing}}
+|dawn of fire version = {{Imagelink/DoF|PongPing|Young}}
+}}
+{{Quote|There's a persistent cliché that you can either be a music fan or a sports nut, but not both - and the PongPing proves otherwise! Even though its vermiform body is better suited to standing activities like table tennis, the Monster also loves embarking on cross-island marathons, no matter how long they take. To keep its spirits up on the way, the PongPing uses its paddles to practice a series of rhythmic rudiments on its inflatable cheeks. When intense weather or fatigue threaten to discourage, the Monster likes to remember the optimistic adage its forebears always used to say: "Life is like a music box of [[Chokkolit Fountain|Chokkolits]]... wait, why are there Chokkolits in a music box? What a mess! Oh well, let's get started on clean-up." We know, it's kind of convoluted.|Monster Bio}}
+
+==Description==
+'''PongPing''' is a Quad-Element [[Fire Monsters|Fire Monster]] that is found on [[Faerie Island]] and [[Amber Island]]. It was added on June 8th, 2022, during [[version 3.5.0]]. As a Quad-Element Fire Monster on a Magical Island, PongPing is only available at select times. When available, it is obtained by purchasing in the Market for 300 Relics ({{Relics}}). By default, its incubation time is 1 day and 16 hours long. PongPing has a high Coin production on Faerie Island, comparable to [[Pladdie]] and [[Krillby]]. The [[Goals|Goal]] for placing your first PongPing rewards the player with 100,000 Coins ({{Coins}}) and 4 {{Relics}}.
+
+On [[Amber Island]], PongPing is only available at select times. When available, it is obtained by purchasing in the Market for 30 {{Relics}} as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Fire Quad-Elemental, PongPing has an excellent Relic production.
+
+Unlike in [[My Singing Monsters: Dawn of Fire]], PongPing ''cannot'' be obtained through breeding.
+
+==Song==
+Audio Sample: [[File:PongPing Memory Sample.mp3]]
+
+"Instrument": Throat flicking
+
+Voice actor: Monster-Handler Mike 
+
+PongPing produces a sound which is reminiscent of ping-pong balls being bounced on a table, or throat flicking, and it even changes pitch. It plays quite rapidly, even on Amber Island, where it produces a descending series of notes.
+
+==Likes==
+{{MonsterLikes|PongPing|Boskus|9||Repatillo|9|{{LikesIslands|Amber Island}}|Woolabee|9|{{LikesIslands|Amber Island}}|Gnarls|9|{{LikesIslands|Amber Island|mystery=true}}|Sweetstreamz Tree|23|{{LikesIslands|Faerie Island}}|Elmenco Stump|13|{{LikesIslands|Faerie Island}}|Bingo Bango Bongos|7|{{LikesIslands|Faerie Island|mystery=true}}}}
+
+''Note: On Amber Island, all of PongPing's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards PongPing's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|PongPing|Flowah|{{LikesIslands|Amber Island}}|Repatillo|{{LikesIslands|Amber Island}}|Incisaur|{{LikesIslands|Amber Island}}|Rare PongPing||Rare Kayna|{{LikesIslands|Amber Island}}|Rare Boskus|{{LikesIslands|Amber Island}}|Rare Sneyser|{{LikesIslands|Amber Island}}|Epic Boskus|{{LikesIslands|Amber Island}}|Epic Wynq|{{LikesIslands|Amber Island}}|Epic Sooza|{{LikesIslands|Amber Island}}|Epic Candelavra|{{LikesIslands|Amber Island}}|Epic Tuskski|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|PongPing|Luck o' the Firish|Cloverspell}}||30 {{Diamonds}}||56,250 {{Coins}}<br>1 {{Relics}}||March 13th, 2024<br>{{Version|4.1.4}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Gloptic|1|Thumpies|4|Clamble|4|Woolabee|2|Repatillo|2|Cantorell|2|Shrubb|6|Furcorn|6|Flowah|4|Boskus|4|Bulbo|1|Kayna|2}}
+{{DiamondFilling|Amber|1,520|62}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Faerie Island====
+{{IncomeTable|Coins
+|15|18|22|26|30|23,954
+|24|30|36|42|48|37,642
+|37|46|55|64|74|58,174
+|49|61|73|85|98|76,995
+|61|76|91|106|122|95,816
+|73|91|109|127|146|114,637
+|85|106|127|148|170|133,458
+|98|122|147|171|196|153,990
+|110|137|165|192|220|172,811
+|122|152|183|213|244|191,632
+|134|167|201|234|268|210,453
+|146|182|219|255|292|229,274
+|159|198|238|278|318|249,806
+|171|213|256|299|342|268,627
+|183|228|274|320|366|287,700
+|192|240|288|336|384|302,085
+|200|250|300|350|400|314,048
+|206|257|309|360|412|323,030
+|210|262|315|367|420|329,620
+|212|265|318|371|424|333,246
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.96|2.45|2.94|3.43|3.92|2
+|2.10|2.63|3.15|3.68|4.20|2
+|2.17|2.71|3.26|3.80|4.34|3
+|2.25|2.81|3.38|3.94|4.50|3
+|2.33|2.91|3.50|4.08|4.66|3
+|2.41|3.01|3.62|4.22|4.82|3
+|2.49|3.11|3.74|4.36|4.98|3
+|2.58|3.23|3.87|4.52|5.16|3
+|2.67|3.34|4.01|4.67|5.34|3
+|2.76|3.45|4.14|4.83|5.52|3
+|2.86|3.58|4.29|5.01|5.72|3
+|2.96|3.70|4.44|5.18|5.92|3
+|3.07|3.84|4.61|5.37|6.14|4
+|3.17|3.96|4.76|5.55|6.34|4
+|3.28|4.10|4.92|5.74|6.56|4
+|3.40|4.25|5.10|5.95|6.80|4
+|3.52|4.40|5.28|6.16|7.04|4
+|3.64|4.55|5.46|6.37|7.28|4
+|3.77|4.71|5.66|6.60|7.54|4
+|3.90|4.88|5.85|6.83|7.80|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+PongPingIdle.gif|[[Idle Animations|Idle animation]]
+MutedPongPing.gif|[[Mute]]d PongPing
+PongPing Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 23 (Sticker Symphony).png|Sticker 23 (Sticker Symphony)
+Sticker 51 (Summery Stickers).png|Sticker 51 (Summery Stickers)
+Month of the Mythical 2022 Login Screen.png|Teaser
+</gallery>
+===Other===
+<gallery>
+PongPing Teaser.gif|Teaser
+PongPing Concept Art.png|Concept art, back when it originally had Shellbeat's Elements
+</gallery>
+
+==Notes==
+*PongPing's name comes from the game ping-pong, which is the main design aspect of the Monster.
+*PongPing was originally planned to be the Quad-Element Monster for Water Island, but it was later replaced by [[Shellbeat]]. 
+**Its existence was confirmed during the AwShux Meet and Greet.
+**Its original design was described as "gangly, spherical head, ping-pong paddle hands, and splayed-toed".
+***The design was revealed in a [https://youtu.be/b6_uUtKE2NI?t=802 DeBunker] video by the official YouTube channel.
+*Similarly to [[Floot Fly]], PongPing was a scrapped Natural Quad. However, unlike Floot Fly, PongPing has ''remained'' a Quad, with its [[Air Element|Air]] and [[Water Element|Water]] elements being replaced with [[Cold Element|Cold]] and [[Fire Element|Fire]].
+*PongPing is the only Monster to be released in both [[Dawn of Fire]] ''and'' [[My Singing Monsters (Game)|My Singing Monsters]] on the same day, and this will likely stay true for the forseeable future.
+*A teaser on June 7th, 2022 was released, simply stating, rather randomly, that [[Tyson McGavin|Monster-Handler Tyson]] wanted to play ping-pong. PongPing was then shown in a short video released a day after the teaser, shortly before it came out in-game, where it won the match.
+**This teaser has also been mentioned in other videos on the My Singing Monsters YouTube channel, as it is a prime example of a Monster traveling to the Human World to spend time with the Monster-Handlers.
+*The quote in PongPing's description, "Life is like a music box of Chokkolits... wait, why are there Chokkolits in a music box? What a mess! Oh well, let's get started on clean-up." is a spoof of the iconic "Life is like a box of chocolates" quote from the Comedy Drama film [[wikipedia:Forrest_Gump|Forrest Gump]].
+*PongPing is the first and currently the only Monster to have the [[Plant Element]] on [[Faerie Island]].
+*PongPing, [[Incisaur]], and [[Tuskski]] were available from the start of [[Cloverspell]] 2023 (March 8th) to the start of [[Perplexplore]] 2023 (May 17th). This 70-day-long period was the longest time that a group of [[Vessels]] has ever been available (not counting [[Kayna|Kayna's]] Vessel).
+*[[Monster-Handlers|Monster-Handler Mike]] was the person who originally had the idea for PongPing’s sound.<ref>https://www.youtube.com/watch?v=lZomMJqNxOw&t=1868s</ref>
+
+==References==
+<references/>
+{{Navbox Monsters|Fire|Quad}}
+[[Category:Fire Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Common Monsters]]
+[[Category:Amber Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Unbreedable]]
+[[Category:Faerie Island]]
+[[Category:4 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:ПонгПинг]]
+[[Category:Concepts]]

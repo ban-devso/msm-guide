@@ -1,0 +1,155 @@
+{{Infobox Monster
+|title                = Fandhul
+|image                 = <gallery>
+Fandhul.png|Idle
+Fandhul (Playing).png|Playing
+</gallery>
+|element1primordial   = Cold
+|class                = Primordial
+|egg                  = {{Egg|Fandhul}}
+|msm portrait         = Fandhul
+|release date         = 2025-12-10
+|release version      = 5.2.0
+|island(s)            = {{IslandsList|Shadow Islet}}
+|available            = Level 19
+|beds required        = N/A
+|size                 = 3 x 3
+|breeding time        = {{BreedingTime}}
+|boosted time         = <!-- intentionally blank as Shadow Islet doesn't have skin boosts. -->
+|enhanced+boosted time= <!-- intentionally blank as Shadow Islet doesn't have skin boosts. -->
+|likes                = {{LikesList|Piplash|Nitebear|Meebkin|Blarret}}
+|liked by             = 
+|buying price gem     = 5,000
+|selling price shard  = 1,000
+|placement xp         = 1,000,000
+|limit                = 1
+|monster names        = {{List|infobox=True|Al'xunde|Clowdowzki|Kwakoo|Mazawme|Nombostrozz|Oborromo|O'kintobb|Sirrux|Utekk'al|Zoozz}}
+|first discovered     = RyanCl
+}}
+{{Quote|The following is an excerpt retrieved from the Monster development journals of an unidentified [[Colossals|Colossal]], chronicling some of their earliest recorded efforts in the pocket dimension:
+"Acts of 'Fandhul'-ism (what we're calling work on the Core [[Cold Element|Cold Elemental]]) have been put on ice (couldn't resist). The team agrees that the [[Mammott|final design]] is within reach - attributes like a furry body and oversized hands/feet are popular - but we've reached an impasse when it comes to stabilizing those very hands. Mammoth mitts are needed for optimal snowball fight prowess, but their heftiness necessitates outfitting the Monster's arms with robotic sleeves. "[[Air Island|Z]]" has no objection (they love all that), but it doesn't match the greater vision. Although "[[Air Island|Z]]" still insists that a hexapedal body plan for a Cold Elemental would be, and I quote, "[[Epic Mammott|Epic]]," proposed direction is to simplify greatly and pare back the number of limbs."
+
+Seemingly added much later, another Colossal's notes have been scribbled in the margin:
+
+"Perusing the initial notes, the expression 'within reach' was the inspiration for Fandhul's reimagined form. Why struggle with reinforcing arms to support hands when you can rework the hands entirely? Replicating the Colossal ability to project parts of consciousness into hand form, the updated Fandhul eschews arms entirely and simply crafts cryokinetic extensions of itself that can clap and rub to make its music! When the Cold Primordial needs to bulk up its snowy paws, it need only emit frozen breath. The Fandhul's innate craftiness has only been augmented now that it has no fingerprints, but fortunately, it seems less fixated on underhanded deeds and more on… fantasy sports?"|Monster Bio}}
+
+==Description==
+'''Fandhul''' is a [[Primordial Monsters|Primordial Monster]] of the [[Cold Element]] ({{Cold|Primordial}}) and is exclusive to [[Shadow Islet]]. It was added alongside [[bbli$zard]], [[eRmA gUrDy]], [[Epic Gheegur]], [[Epic Rooba]], and [[Epic Cranchee]] on December 10th, 2025, during [[version 5.2.0]]. As a Primordial Monster, it is obtained by [[Dish-Harmonizing]] after obtaining all other Monsters on Shadow Islet. Its incubation time is 2 days and 2 hours long. Being an elusive Primordial Monster, Fandhul has an excellent Shard production on Shadow Islet. However, only one Fandhul can be placed. The [[Goals|Goal]] for placing your first Fandhul rewards the player with 10 Diamonds ({{Diamonds}}).
+
+Being a Primordial Monster, Fandhul functions like a [[Unity Tree]], with its presence allowing for Common Monsters to be placed anywhere on the Island without affecting the Happiness of other Common Monsters.
+
+==Song==
+Audio Sample: [[File:Fandhul Memory Sample.mp3]]
+
+Instrument(s): Hand clapping, rubbing + Wind and breathing effects, and quiet synth pad
+
+Fandhul's song consists of hands clapping and rubbing. It also has an effect layered to it, described as wind and breathing, alongside other unknown effects.
+
+{{VSTHeader}}
+;Triangle
+VST: Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Metals<br>
+Preset: Triangles
+
+;Choir
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library<br>
+Path: Choir<br>
+Preset: Choir [a]
+
+;Saw Synth
+VST: Serum<br>
+Preset: Init (''adjusted'')
+
+The other samples used for Fandhul have not yet been found, but they might be foley sounds recorded in-house.
+
+==Obtaining==
+Fandhul becomes available once all of the [[Ethereal Monsters]] on Shadow Islet have been collected, and by having at least 3 of each Elemental [[Meebs|Meeb]]. When a Monster is Dish-Harmonized and results in a [[Pentumbra]], there is a chance for this Pentumbra to be "upgraded" into a Fandhul.
+
+==Likes==
+{{MonsterLikes|Fandhul|Piplash|19||Nitebear|19||Meebkin|19||Blarret|19|{{LikesIslands|mystery=true}}}}
+
+''Note: Since Fandhul acts as a [[Unity Tree]], Monsters never need to be placed near it to increase its happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Fandhul|Yooreek||Nitebear||Pentumbra|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Shards
+|5|6|7|8|10|35
+|10|12|15|17|20|70
+|15|18|22|26|30|105
+|20|25|30|35|40|140
+|25|31|37|43|50|175
+|30|37|45|52|60|210
+|35|43|52|61|70|245
+|40|50|60|70|80|280
+|45|56|67|78|90|315
+|50|62|75|87|100|350
+|55|68|82|96|110|385
+|60|75|90|105|120|420
+|65|81|97|113|130|455
+|70|87|105|122|140|490
+|75|93|112|131|150|525
+|80|100|120|140|160|560
+|85|106|127|148|170|595
+|90|112|135|157|180|630
+|95|118|142|166|190|665
+|100|125|150|175|200|700
+}}
+
+===Feeding Monsters===
+{{Feeding|100}}
+
+==Gallery==
+
+=== In-Game ===
+<gallery>
+FandhulIdle.gif|[[Idle Animations|Idle animation]]
+MutedFandhul.gif|[[Mute]]d Fandhul
+Fandhul Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Fandhul Release Promo.png|Release Promo
+Handfuls of Diamonds.png|Fandhul's DoF currency pack
+Fandhul Statue.png|Fandhul's statue from the [[Life-Formula (Island Skin)|Life-Formula Island skin]]
+Cyber Week 2025 Handfuls of Diamonds DoF Sale Promo.png|Teaser in a DoF sale promotion
+Barrel of Coins + Handfuls of Diamonds DoF Sale Promo (May 2026).png|Barrel of Coins and Handfuls of Diamonds sale featuring Fandhul in [[Dawn of Fire]]
+Sticker 91 (Summery Stickers).png|Sticker 91 (Summery Stickers)
+Sticker 96 (Summery Stickers).png|Sticker 96 (Summery Stickers)
+Sticker 97 (Summery Stickers).png|Sticker 97 (Summery Stickers)
+Sticker 90 (Winter Stickerland).png|Sticker 90 (Winter Stickerland)
+</gallery>
+
+=== Other ===
+<gallery>
+Fandhullove.png|The :fandhullove: emoji from the My Singing Monsters Official Discord Server
+Fandhul Wave.gif|Fandhul waving in a sticker from the My Singing Monsters Official Discord Server
+6 7 Fan.gif|Fandhul doing the 67 meme in A sticker from the My Singing Monsters Official Discord Server
+</gallery>
+==Notes==
+*Fandhul's name is an anagram of "handful" in ode to its first depiction as a statue in-game: the '''Handful'''s of Diamonds Currency pack.
+*Fandhul's Bio, like the other Primordial Monsters, involves first person writing, being notes written by two Colossals, the second likely being Zarroë. The Colossal that wrote the first note could be [[Cold Island|Frigil]].
+*In ''[[Dawn of Fire]]'', Fandhul can be seen in the "Handful of Diamonds" [[Market/DoF|Market]] item, as a [[Bubblerite|Bubblerite statue]] holding four piles of Diamonds in its hands, while in ''My Singing Monsters'', the [[Life-Formula (Island Skin)|Life-Formula Island Skin]] features its statue as part of the background. In early versions of Dawn of Fire, the pack used to be called "Sack of Diamonds."
+*All of Fandhul's likes used to have Monsters with the [[Mech Element]], the element that is missing from the [[Shadow Element|Shadow]] Quad, [[Pentumbra]], but for unknown reasons, this was changed and is no longer true.
+*Fandhul's eye was first teased in a Dawn of Fire Cyber Week promotion, featuring its currency pack.
+*The "Z" mentioned in the description may likely be the [[Air Island]] Colossal Zeffree, as they have also been stated to have a love for cybernetics. Furthermore, The [[Air Element|Air element's]] Ethereal counterpart is the Mech Element.
+*"Z"'s remark about a six-limbed Cold Elemental Monster being "Epic" most likely refers to the [[Epic Mammott]], which has six limbs.
+**Supporting this claim is how Epic Mammott's extra arms make it the ultimate snow shoveling machine, mirroring how Fandhul's extra arms are intended for snowball fighting prowess.
+*The unknown colossal's remark about fantasy sports pokes fun at how Fandhul's name has a strong resemblance to the sports betting app known as "FanDuel".
+*Contrary to popular belief, Fandhul actually has three eyes instead of one. During some of its tracks, it opens a smaller pair of eyes placed slightly below the large one.
+*Fandhul is the first (and currently only) Primordial that isn't required to unlock the full length of its song, as [[Yooreek]] unlocks the same part.
+*As seen on Sticker 96 of the Summery Stickers album, both of Fandhul's concept notes from the Colossals translate to '''"Hands tend to get caught without adequate over—stimulation"''' and '''"Too stubby?"'''.
+
+{{Navbox Monsters|Primordial}}
+[[Category:3x3 Sized Monsters]]
+[[Category:Cold Element]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Primordial Monsters]]
+[[Category:Shadow Islet]]
+[[Category:Single Element Monsters]]
+[[ru:Далонь]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Common Monsters]]

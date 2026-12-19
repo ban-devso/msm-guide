@@ -1,0 +1,127 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Water
+|element2           = Fire
+|element3           = Psychic
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2025-08-06<br>2025-08-13 (first availability)
+|release version    = 4.8.6
+|island(s)          = {{IslandsList|Psychic Island|Magical Nexus|Mirror Psychic Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Periscorp|Digger|Flappy Flag|Shrini}}
+|liked by           = {{LikesList|Poppette|Edamimi|Epic Flowah}}
+|buying price gem   = 500
+|transpose price gem= 20
+|selling price coin = 375,000
+|selling price shard= '''Nexus:'''<br>6,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Hawpaluruz|Hoppentoppa|Hy'Aneuz|Krautrot|Periskweeerp|Schaffeatz|Scor-phi|Skatter|Tektohz|Tinnytus}}
+|first discovered   = BHY
+|regular version    = {{Imagelink|Periscorp}}
+}}
+{{Quote|While the Rare Periscorp still shares a connection with [[Psychic Island]]'s eyeball [[critters]], you wouldn't immediately know it to look at it. Yellow orbs have evolved into dark beady eyes, obscuring the true intent and focus of this [[Rare Monsters|Rare]] [[Magical Monsters|Magical]]. It still relays audio soundbites from critter footage - but now, for the first time, there are names associated with the various vibrations the Monster produces! Rumble-rumps is the term to describe the sound of the stingers striking the dorsal sacs; crunch rolls refer to the rattling of its quadruple specialized limbs (two more than the [[Periscorp|Common]] possesses); and finally, the grind-revs are a catch-all for anytime the Monster jumps or skids across the surface of its home island. Where could this information come in handy? Well, it might just come up in a trivia quiz - you never know!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Rare Cahoot]], [[Epic Bisonorus]], and [[Epic Tympa]] on August 6th, 2025, during [[version 4.8.6]], though it was first made available on August 13th, 2025. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 1 hour, and 30 minutes long. As a Rare Monster, {{PAGENAME}} has a rather good Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 20 Diamonds ({{Diamonds}}) once fed to level 18. Its Transposing time is 1 day, 19 hours, and 30 minutes long. Unlike Psychic Island, {{PAGENAME}} does not produce Currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Periscorp]]. The following combinations are:
+{{BreedingCombo|Phangler|Theremind|Top}}
+{{BreedingCombo/Entry|Poppette|Kayna}}
+{{BreedingCombo/Entry|Yuggler|Toe Jammer|End}}
+Any kind of breeding attempt which includes a Common Periscorp may fail, and give a {{PAGENAME}}  as a result instead of the Common Periscorp. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Periscorp|Gloptic}}
+''(Best choice, very small chance of getting a [[Gloptic]], can also result in a [[Hairionette]] if available)''
+{{BreedingCombo|Periscorp|Toe Jammer}}
+''(Good choice, if [[Toe Jammer]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Periscorp|9||Digger|15||Flappy Flag|9||Shrini|17|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|16|20|24|28|32|8,766
+|25|31|37|43|50|13,775
+|39|48|58|68|78|21,289
+|51|63|76|89|102|28,176
+|64|80|96|112|128|35,064
+|77|96|115|134|154|41,952
+|89|111|133|155|178|48,839
+|103|128|154|180|206|56,353
+|115|143|172|201|230|63,240
+|128|160|192|224|256|70,128
+|141|176|211|246|282|77,016
+|153|191|229|267|306|83,903
+|167|208|250|292|334|91,417
+|179|223|268|313|358|98,304
+|192|240|288|336|384|105,284
+|202|252|303|353|404|110,548
+|210|262|315|367|420|114,926
+|216|270|324|378|432|118,213
+|220|275|330|385|440|120,624
+|223|278|334|390|446|121,951
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1|Adult Furnoss|1|Adult Syncopite|1|Adult Scaratar|1|Adult Plixie|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RarePeriscorpIdle.gif|[[Idle Animations|Idle animation]]
+MutedRarePeriscorp.gif|[[Mute]]d Rare Periscorp
+Rare Periscorp Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Periscorp Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Rare Periscorp Concept Art.png|Concept art
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last Rare Triple-Element Magical Monster and the last Rare Impure Magical Monster to be released in the game.
+**It is also the last Rare Magical Monster to be on [[Psychic Island]] and [[Magical Nexus]], and the last one with the [[Water Element|Water]] and [[Fire Element]].
+*Rare Periscorp's bio references the fact that it was revealed on a trivia show in the [[MindBoggle]] 2025 Handler Short.
+
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Fire Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Psychic Element]]
+[[Category:Psychic Island]]
+[[Category:Rare Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Water Element]]
+[[ru:Перискорп#Редкий]]

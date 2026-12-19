@@ -1,0 +1,141 @@
+{{Infobox Monster
+|title             = Epic PomPom
+|image             = Epic PomPom.png
+|element1          = Air
+|element2          = Cold
+|element3          = Earth
+|class             = Epic
+|subclass          = Natural
+|egg               = {{Egg|Epic PomPom}}
+|msm portrait      = Epic PomPom
+|release date      = 2018-09-19
+|release version   = 2.2.2
+|island(s)         = {{IslandsList|Air Island|Earth Island|Shugabush Island|Gold Island|Mirror Air Island|Mirror Earth Island}}
+|available         = Level 9
+|beds required     = 3
+|size              = 2 x 2
+|breeding          = {{BreedingCombosInfobox}}
+|breeding time     = {{BreedingTime}}
+|enhanced time     = {{EnhancedBreedingTime}}
+|likes             = {{LikesList|Rare Cybop|Shugabass|Sweetstreamz Tree|PU System|Hammock}}
+|buying price gem  = 500
+|buying price gem 2= '''Shugabush:'''<br>750
+|selling price coin= 375,000 
+|costumes          = {{CostumesList|Sunshine of My Life}}
+|placement xp      = 11,000
+|monster names     = {{List|infobox=True|Arr-Jee-Bee|Biv|Daeglo|Hugh|Kaleido|Kneeyawn|Pantoe|Prizumm|Rainglow|Roy}}
+|first discovered  = ragestorm435
+|regular version   = {{Imagelink|PomPom}}
+|rare version      = {{Imagelink|Rare PomPom}}
+}}
+
+{{Quote|[[PomPom]]s eat red food, [[Rare PomPom]]s eat indigo food, and Epic PomPoms eat... EVERYTHING! When a group of Commons discovered a shared passion for the culinary arts, their varied and vibrant new diet produced a long list of enviable features. Increased vitamin intake has made the pelt of the Epic PomPom luxuriously fluffy and reverted it to its original white hue. Unexpected side effects include incredible cranial growths and blindingly bright stripes in every shade.}} 
+
+==Description==
+'''Epic PomPom''' is a Triple-Element [[Epic Monsters|Epic Monster]], and was the first Triple-Element Epic to be added. It was added alongside [[Epic Toe Jammer]] on September 19th, 2018, during the {{Version|2.2.2}} 6th Anniversary update. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 1 day and 3 hours long. Although an Epic Monster, Epic PomPom still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic PomPom''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic PomPom is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic PomPom.
+{{BreedingCombo|header=True|island=Air Island|T-Rox|Cybop|Top}}
+{{BreedingCombo/Entry|island=Earth Island|Reedling|Drumpler}}
+{{BreedingCombo/Entry|island=Shugabush Island|Shugabush|Mammott|End|note=May result in a [[Shugarock]].}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|Epic PomPom|Rare Cybop|7|{{LikesIslands|Air Island|Earth Island}}|Shugabass|9|{{LikesIslands|Shugabush Island}}|Sweetstreamz Tree|23||PU System|26||Hammock|10|{{LikesIslands|mystery=true}}}}
+
+''Note: [[Rare Cybop]] is only obtainable for a limited time, and it may not be possible to get Epic PomPom to 100% happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Sunshine of My Life|SummerSong}}||35 {{Diamonds}}||65,625 {{Coins}}||July 15th, 2026<br>{{Version|5.5.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|12|15|18|21|24|5,760
+|20|25|30|35|40|9,216
+|29|36|43|50|58|13,824
+|39|48|58|68|78|18,432
+|48|60|72|84|96|23,040
+|57|71|85|99|114|27,648
+|68|85|102|119|136|32,256
+|77|96|115|134|154|36,864
+|87|108|130|152|174|41,472
+|96|120|144|168|192|46,080
+|105|131|157|183|210|50,668
+|116|145|174|203|232|55,296
+|125|156|187|218|250|59,904
+|135|168|202|236|270|64,512
+|144|180|216|252|288|69,120
+|150|187|225|262|300|72,576
+|156|195|234|273|312|75,478
+|161|201|241|281|322|77,742
+|165|206|247|288|330|79,298
+|167|208|250|292|334|80,090
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Poewk|1|Epic Thwok|1|Epic Dwumrohl|1|Epic Gheegur|1|Epic Blipsqueak|1|Epic Bona-Petite|1|Epic Monculus|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicPomPomIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicPomPom.gif|[[Mute]]d Epic PomPom
+Epic PomPom Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic PomPom and Epic Toe Jammer Release Promo.png|Release Promo
+</gallery>
+===Parodies===
+<gallery>
+Epic Mickey Video Game Parody.png|An ''[[wikipedia:Epic Mickey|Epic Mickey]]'' parody: Epic PomPom
+</gallery>
+===Other===
+<gallery>
+Epic PomPom Reveal
+Ice Cream for Breakfast Day.png|Ice Cream for Breakfast Day
+</gallery>
+
+==Notes==
+*Epic PomPom was originally revealed by the YouTuber MSMPokeGamer as [[Big Blue Bubble Inc.|Big Blue Bubble]] asked him to reveal it on YouTube. It was put across [[My Singing Monsters (franchise)|My Singing Monsters]]' social media pages including Facebook and Twitter, at 12:00 Eastern Time (ET) on Friday (September 14th). It arrived in the game on September 19th, 2018, along with [[Epic Toe Jammer]].
+*The white plumes and rainbow skin is similar to the blending of all colors of light. Blending all colors of light will produce white light, while refracting white light will bring the colors of the rainbow.
+*Epic Pompom and [[Epic Noggin]] are currently the only Epic Monsters that like a Rare Monster.
+
+{{Navbox Monsters|Natural|Triple|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Air Island]]
+[[Category:Gold Island]]
+[[Category:Earth Island]]
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Cold Element]]
+[[Category:Natural Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Shugabush Island]]
+[[Category:3 Beds]]
+[[ru:ПомПом#Эпическая]]

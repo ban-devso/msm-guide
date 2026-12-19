@@ -1,0 +1,178 @@
+{{Infobox Monster
+|title                 = Knurv
+|image                 = <gallery>
+Knurv.png|Idle
+Knurv (Playing).png|Playing
+</gallery>
+|egg                   = {{Egg|Knurv}}
+|msm portrait          = Knurv
+|release date          = 2023-09-06
+|release version       = 4.0.0
+|available             = Level 12
+|island(s)             = {{IslandsList|Mythical Island}}
+|beds required         = 4
+|element1              = Dream
+|element2              = Mythical
+|class                 = Mythical
+|size                  = 2x2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank as Mythical Island doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Mythical Island doesn't have skin boosts. -->
+|likes                 = {{LikesList|Buzzinga|Optiglowbe|Babayag Tower|Cave Crystal Teleporter}}
+|liked by              = {{LikesList|Buzzinga|Rare Knurv|Epic Hyehehe}}
+|buying price gem      = 750
+|discount price gem    = '''50% Off:'''<br>375
+|selling price coin    = 562,500
+|costumes              = {{CostumesList|Cadaverous Cryptid}}
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Babbow|Bodak|Butzee|Connatruna|Cucuy|Gogaul|Gryylo|Ijiraq|Kakushi|Kkullas|Maslukha|Mörkö|Saronko|Shaytan}}
+|first discovered      = Razzli-Dazzler
+|rare version          = {{Imagelink|Rare Knurv}}
+|epic version          = {{Imagelink|Epic Knurv}}
+}}
+{{Quote|Over the course of its multiversal sojourns, the [[Fire Haven]] [[Mythical Monsters|Mythical]] has had the opportunity to observe and partake of various cultures and civilizations. It's particularly interested in folklore, but there's one legend that has gripped its imagination from the first moment it heard it - that of the Knurv. Known by another name in [[Cave Crystal Island|its native dimension]], tales relate that this 'bogeyMon' of sorts extends its elongated optic nerves to spy on others without their knowledge. On [[Mythical Island]], it has been reimagined using dreamcraft as an enthusiastic musical performer; using its optic nerves not for spying, but for creating captivating melodies reminiscent of its [[Buzzinga|Mythical creator]].|Monster Bio}}
+
+==Description==
+'''Knurv''' is a [[Mythical Monsters|Dreamythical]] Monster exclusive to [[Mythical Island]]. It was added alongside [[Buzzinga]], [[Epic Jam Boree]], and [[Gold Island]] [[Epic Wubbox]] on September 6th, 2023, during [[version 4.0.0]]. It is best obtained by breeding [[Cataliszt]] and [[Buzzinga]]. By default, its breeding time is 1 day and 8 hours long. Knurv has a very high Coin production compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island. The [[Goals|Goal]] for placing your first Knurv rewards the player with 10 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio: [[File:Knurv Memory Sample.mp3]]
+
+Instrument: Yaylı tambur
+
+Knurv makes a sound similar to a yaylı tambur, a Turkish long-neck lute.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Mythical Island}}
+|
+*Track 1: A C, B C B A,
+*Track 2: G Bb D, C♯ D F, E F E.
+|}
+{{VSTHeader}}
+VST: PLAY/Opus<br>
+Sound library: EastWest RA<br>
+Path: Mid East > Bowed > Yali Tambur<br>
+Preset: Yali Tambur KS C0-A0
+
+==Breeding==
+To breed Knurv, you need to breed [[Cataliszt]] and [[Buzzinga]]. Note that it is not a 100% success rate, but the chances can be increased with [[Wishing Torch|Wishing torches]].
+{{BreedingCombo|Cataliszt|Buzzinga|note=Can also result in an [[Epic Hyehehe]] or an [[Epic shLep]] if any are available}}
+
+==Likes==
+{{MonsterLikes|Knurv|Buzzinga|9||Optiglowbe|10||Babayag Tower|15||Cave Crystal Teleporter|10|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Knurv|Buzzinga||Rare Knurv||Epic Hyehehe}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Knurv|Cadaverous Cryptid|Creator}}||25,000{{Coins}}||18,750 {{Coins}}||June 4th, 2025<br>{{Version|4.8.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|10,906
+|16|20|24|28|32|17,138
+|25|31|37|43|50|26,486
+|33|41|49|57|66|35,055
+|41|51|61|71|82|43,624
+|49|61|73|85|98|52,193
+|57|71|85|99|114|60,762
+|66|82|99|115|132|70,110
+|74|92|111|129|148|78,679
+|82|102|123|143|164|87,248
+|90|112|135|157|180|95,817
+|98|122|147|171|196|104,386
+|107|133|160|187|214|113,734
+|115|143|172|201|230|122,303
+|123|153|184|215|246|130,987
+|129|161|193|225|258|137,536
+|134|167|201|234|268|142,982
+|138|172|207|241|276|147,071
+|141|176|211|246|282|150,071
+|143|178|214|250|286|151,722
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+KnurvIdle.gif|[[Idle Animations|Idle animation]]
+MutedKnurv.gif|[[Mute]]d Knurv
+Knurv Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Knurv Release Promo.png|Release Promo
+Knurv (Cadaverous Cryptid) (Playing).png|Playing (Cadaverous Cryptid Costume)
+Sticker 75 (Summery Stickers).png|Sticker 75 (Summery Stickers)
+</gallery>
+===Concept Art===
+<gallery>
+Knurv Concept Art.png|Concept art
+Knurv (Cadaverous Cryptid) Concept Art.jpeg|[[Knurv#Costumes|Cadaverous Cryptid]] costume
+Knurv (Cadaverous Cryptid) Concept Art 2.jpeg|Cadaverous Cryptid costume
+Knurv (Cadaverous Cryptid) Concept Art 3.jpeg|Cadaverous Cryptid costume (main reference)
+Knurv (Cadaverous Cryptid) Concept Art 4.jpeg|Cadaverous Cryptid costume (other main reference)
+</gallery>
+===Parodies===
+<gallery>
+Phineas and Ferb TV Show Parody.jpg|A ''[[wikipedia:Phineas and Ferb|Phineas and Ferb]]'' parody: Buzzinga and Knurv
+</gallery>
+===Other===
+<gallery>
+Knurv's real face.png|Knurv's face sprite shown in Monster Mishaps Part 2
+MSM Discord knurv.png|The :knurv: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Knurv's name is derived from the word "nerve".
+**Since the "k" is silent, its name also has the same pronounciation as "nerve".
+**Knurv's name is similar to one of [[Theremind]]'s possible Monster names, that being '''Nurv'''.
+*It is heavily implied that Knurv is the Connatruna from the [[Cave Crystal Teleporter|Cave Crystal dimension]]:
+**Its bio states that it is "known by another name in its native dimension."
+**Its [[Mystery Like]] is the Cave Crystal Teleporter.
+**In the Update 4.0 Showcase video, Monster-Handler Matt placed a Knurv in front of the Cave Crystal Teleporter, and coyly claimed that the action "surely has no significance."<ref>https://www.youtube.com/live/YWuRXwtesrY?si=vSy6xbieLOFyjDdZ</ref>
+**The Cave Crystal Teleporter can be seen faintly overlaid onto the moon with the Mythical sigil, in a release promo for Buzzinga.
+**One of Knurv's [[Monster Names|default names]] is "Connatruna."
+**Conk704 has confirmed that Knurv's Cadaverous Cryptid Costume is based on its appearance as the Connatruna.
+*Knurv was the last Dreamythical to be released during [[Anniversary Year]], and the last Dreamythical to release overall.
+*Like other Dreamythicals, Knurv's income at Level 1, which is 10,906 Coins ({{Coins}}), is a reference to its release date.
+*On release, there was a glitch when breeding Knurv, where breeding it would strangely always be successful without a single chance of failure. This bug was later fixed.
+*As seen in "[https://youtu.be/YrSwJluKEhs My Singing Monsters - "Behind the Trailers I Monster Mishaps Part 2" with Monster-Handler Ben]", Knurv has a face under its mask that is not shown in-game.
+*Knurv, alongside [[Buzzinga]] and [[Epic Jam Boree]], were the first Monsters to be released in Version 4 of ''My Singing Monsters''.
+*Knurv was the first:
+**Dreamythical with a costume.
+**Monster alongside [[Buzzinga]] and [[Epic Jam Boree]] to release in Version 4 of ''My Singing Monsters''.
+*According to Monster-Handler Tyson on an episode of "Quick Questions," if laid out in a straight line, Knurv's optic nerves would measure to about 17 feet each, or 5 meters.<ref>https://www.youtube.com/watch?v=q3nPOAyJuUs&t=72s</ref>
+
+==References==
+<references/>
+{{Navbox Monsters|Mythical|Double}}
+[[Category:Mythical Island]]
+[[Category:Mythical Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Dream Element]]
+[[Category:Double Element Monsters]]
+[[Category:Mythical Element]]
+[[Category:Endemic Monsters]]
+[[Category:Common Monsters]]
+[[Category:4 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Monsters with Costumes]]
+[[ru:Нервидение]]
+[[Category:Collaborations]]

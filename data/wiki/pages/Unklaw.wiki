@@ -1,0 +1,154 @@
+{{Infobox Monster
+|title                  = Unklaw
+|subtitle               = The Superficial Paironormal
+|tab1                  = Major
+|image                 = <gallery>
+Unklaw (Major).png|Idle
+Major Unklaw (Playing).png|Playing
+</gallery>
+|tab2                  = Minor
+|image2                = <gallery>
+Unklaw (Minor).png|Idle
+Minor Unklaw (Playing).png|Playing
+</gallery>
+|element1               = Control
+|element2               = Ruin
+|element3               = Depths
+|class                  = Paironormal
+|egg                    = {{Egg|Unklaw}}
+|msm portrait           = Unklaw (Major)
+|msm portrait 2         = Unklaw (Minor)
+|release date           = 2026-09-02
+|release version        = 5.7.0
+|island(s)              = {{IslandsList|Paironormal Carnival}}
+|available              = Level 22
+|beds required          = 6 <small>(Unpaired)</small><br>12<br><small>(Paired)</small>
+|size                   = 3x3
+|breeding               = {{BreedingCombosInfobox}}
+|breeding time          = {{BreedingTime}}
+|enhanced time          = {{EnhancedBreedingTime}}
+|boosted time           = <!-- intentionally blank. -->
+|enhanced+boosted time  = <!-- intentionally blank. -->
+|fuguing time           = {{BreedingTime}}
+|fuguing fail time      = 22h
+|buying price gem       = 4,000
+|fuguing price starpower= 450
+|selling price coin     = 3,000,000 (Unpaired)<br>6,000,000 (Paired)
+|placement xp           = 880,000
+|monster names          = {{List|infobox=True|Elminidi|Floskal|Hoeldurt|Mortn'Ello|Nottobballa|O'morfa|Peek'Oroko|Schoburt|Siimiimii|Sqwabstor|Tintinna}}
+|first discovered       = '''Major & Minor:''' DangerDeadGamer123
+}}
+{{Quote|Is that ... an [[Epic Anglow]]? You're on the right track, since the [[Mythical Monsters|Mythical]] species originates from a water world in the far-flung Beyond, where the Carnival also resides. Indeed, this unusual life-form began as an Epic Anglow, but was subjected to the carcinizing effects of the Mega Rift in space instead of the living ocean of the Monster World. An Anglow that has been subjected to this mutation is said to have attained "Unk" status, and completes its transformation into an Unklaw. Crabbier than ever (in appearance, not temperament, mind you), a protective integument encloses the soft tissues of the Superficial Paironormal's Major form. This shell is also the secret to its musical mechanism; the bright, twinkling tones contrast emphatically with the low wobbles of its erstwhile identity. Once modulated, the Unklaw is suddenly exposed, and resorts to 'adventitious protection,' covering itself with random objects collected from the Carnival's low orbit. It is pure serendipity that the Minor Unklaw can produce similar music via manipulation of these found instruments. Some have criticized this Monster's fixation on its outward appearance (it is the Superficial Paironormal, after all), but that's not very fair. Performing requires focus and concentration at the best of times, and even more so when one is performing in what effectively amounts to their underwear. |Monster Bio}}
+
+==Description==
+'''Unklaw''' is a Triple-Element [[Paironormal Monsters|Paironormal]] Monster found on [[Paironormal Carnival]]. It was added alongside [[bb$inistr]], [[bb$kinbash]], [[bb$enior]], [[Waxen La]], and [[Queen Re]] on September 2nd, 2026, during [[Version 5.7.0]]. It is best obtained by breeding [[Raqsoun]] and [[Shhimmer]]. By default, its breeding time is 2 days and 8 hours long. As a Triple-Element Paironormal, Unklaw has a decent [[Starpower]] production. The [[Goals|Goal]] for placing your first Unklaw rewards the player with 20 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample (Major): [[File:Unklaw (Major) Memory Sample.mp3]]
+
+Audio Sample (Minor): [[File:Unklaw (Minor) Memory Sample.mp3]]
+
+Instrument: Hand Bells, Synthesized Hand Bells (half of Major and all of Minor)
+
+Unklaw makes the sound of hand bells. On Major, it makes a natural hand bell sound, with an atmosphere overlayed. On Minor, said atmosphere is more apparent.
+
+{{VSTHeader}}
+VST: Splice INSTRUMENT<br>
+Path: Hand Bells<br>
+'''Main'''<br>
+Preset: Ghost Hand Bells<br>
+'''Major Only'''<br>
+Preset: Hand Bells Vibrato (''pitched up an octave'')
+
+==Breeding==
+'''Unklaw''' can be bred using a combination of the [[Control Element|Control]], [[Ruin Element|Ruin]] and [[Depths Element|Depths]] elements.
+{{BreedingCombo|Raqsoun|Shhimmer|Top}}
+{{BreedingCombo/Entry|eRmA gUrDy|Arcorina}}
+{{BreedingCombo/Entry|Vawk|Hairionette|End}}
+:''Of these, [[Raqsoun]]+[[Shhimmer]] is the best combination, as it has the shortest wait time per failed attempt.''
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Owlesque|STRingmaster}}
+{{UsedInBreeding/End}}
+
+==Statistics==
+{{IncomeHeader|Starpower}}
+====Major Paironormal Carnival====
+{{IncomeTable/Starpower
+|2|6|4
+|2.1|6.2|4
+|2.2|6.6|4
+|2.3|6.9|4
+|2.4|7.2|4
+|2.5|7.5|5
+|2.6|7.8|5
+|2.7|8.1|5
+|2.8|8.4|5
+|2.9|8.7|5
+|3|9|6
+|3.1|9.3|6
+|3.2|9.6|6
+|3.3|9.9|6
+|3.4|10.2|6
+|3.5|10.5|7
+|3.6|10.8|7
+|3.7|11.1|7
+|3.8|11.4|7
+|4|12|8
+}}
+====Minor Paironormal Carnival====
+Minor Unklaw, like all other minor Paironormals on [[Paironormal Carnival]] Minor Mode, will produce [[Wildcards]] ({{Wildcards}}), with the chances of producing a Wildcard per day increasing by adding more Triple-Element Monsters to the group.
+{{IncomeTable/Wildcard|2.9|4.2|5.1|5.8|6.3|6.8|7.1|7.5|7.8|8|8.3|8.5|8.7|8.9}}
+
+===Feeding Monsters===
+{{Feeding|88}}
+
+==Gallery==
+===In-Game===
+====Major====
+<gallery>
+UnklawIdle (Major).gif|[[Idle Animations|Idle animation]]
+MutedUnklaw (Major).gif|[[Mute]]d Unklaw
+Unklaw Discovery Screen (Major).png|[[Discovery Screens|Discovery screen]]
+Sticker 28 (Winter Stickerland).png|Sticker 28 (Winter Stickerland)
+</gallery>
+====Minor====
+<gallery>
+UnklawIdle (Minor).gif|[[Idle Animations|Idle animation]]
+MutedUnklaw (Minor).gif|[[Mute]]d Unklaw
+Unklaw Discovery Screen (Minor).png|Discovery Screen
+</gallery>
+===Other===
+<gallery>
+Unklaw Release Promo.png|Release Promo
+Unklaw (Major & Minor).png|Both forms of Unklaw together.
+</gallery>
+
+==Notes==
+*Unklaw's name is a portmanteau of the words "'''un'''cle" (or the modern slang term for it known as "unc") and "'''claw'''". It also sounds like "[[Anglow]]".
+*Unklaw is the first Paironormal Monster to be revealed early before its release on Paironormal Carnival (not including those released before the island's addition).
+*Unklaw's idle animation can't be seen normally as it plays throughout the entire song on both Major and Minor Modes of Paironormal Carnival. However, Unklaw's idle animation is visible in the Book of Monsters and Market. This also happens to [[Loodvigg]], [[Creepuscule]], [[Jerm]] and [[Knucklehead]].
+*Unklaw was the last Triple-Element Paironormal Monster to be released.
+*According to its bio, Unklaw is an evolved relative of Epic Anglow.
+**It being related to Anglow was teased all the way in the March 2026 Live, when Monster-Handler Matt floated the possibility that an upcoming Paironormal (particularly one with the [[Depths Element]]) might be related to Anglow in the future.
+*The spotted patterns on Unklaw's carapace bear resemblance to those seen on [[Epic Jellbilly]]. According to the Monster-Handlers, this is due to the Monsters having evolved in similar environments.<ref name=":0">[https://www.youtube.com/live/pefZCEsQ988?t=1687s MSM Live September 2026]</ref>
+*Unklaw's Minor form was first teased as a silhouette through a promotional image for the Anniversary Month 2026 Kickoff video. Its sound would be teased through the second report on the D.O.M.A. website. The [https://doma.company/report-ma111-232.html 2nd report] has the number "111-232" in the URL. Instruments classified under the Hornbostel-Sachs number 111.232 are sets of percussion tubes, which include the jegog, the tubular bells, and the tubaphone. However, Unklaw plays the hand bells, which is classified under 111.2'''4'''2.
+*Unklaw is inspired by a decorator crab.<ref name=":0" />
+*Unklaw's Minor form features parts from various [[Decorations]]. These include the [[Meldablend]], [[Blueprint Workshop]], [['Monster Rally' Racetrack]], and [['Cannon Chaos' Contraption]].
+
+==References==
+<references/>
+
+{{Navbox Monsters|Paironormal|Triple}}
+[[Category:3x3 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Common Monsters]]
+[[Category:Control Element]]
+[[Category:Depths Element]]
+[[Category:Endemic Monsters]]
+[[Category:Paironormal Carnival]]
+[[Category:Paironormal Monsters]]
+[[Category:Ruin Element]]
+[[Category:Triple Element Monsters]]
+[[ru:Дякоготь]]

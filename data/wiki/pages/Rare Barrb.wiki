@@ -1,0 +1,165 @@
+{{Infobox Monster
+|title                    = Rare Barrb
+|image                    = Rare Barrb.png
+|element1                 = Air
+|element2                 = Plant
+|element3                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Rare Barrb}}
+|msm portrait             = Rare Barrb
+|release date             = 2020-06-03<br>2020-06-05 (first availability)
+|release version          = 2.4.1
+|island(s)                = {{IslandsList|Fire Haven|Amber Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|Rare Barrb|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Barrb|Phangler|Edamimi|Whaddle|Hollow Log|Bottomless Pit|Directions to Nowhere}}
+|liked by                 = {{LikesList|Flowah|Whaddle|Sneyser|Wynq|Gobbleygourd|Viveine|Rare Ziggurab|Rare Flum Ox|Rare Drummidary|Epic Boskus|Epic Edamimi}}
+|buying price gem         = 500
+|buying price starpower   = 5,000
+|discount price starpower = '''50% Off:'''<br>2,500
+|unlock price key         = 3
+|unlock price relic       = 2-12
+|selling price coin       = 375,000
+|selling price relic      = '''Amber:'''<br>15
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Agavay|Broogmansia|Caktika|Cereus|Jazmeene|Nektar|Pitahaya|Shugabarrb|Shuckulent|Ummbruh}}
+|first discovered         = Waffle15
+|regular version          = {{Imagelink|Barrb}}
+|epic version             = {{Imagelink|Epic Barrb}}
+}}
+{{Quote|It is well-documented in tomes of Monster botany that the Common [[Barrb]]'s neck foliage blooms only in the night; but what happens when a Barrb is never exposed to direct sunlight? It blooms uncontrollably! Rare Barrbs have adapted to subterranean living by undergoing umbrasynthesis: the process of converting raw darkness into valuable nutrients. Who would have guessed a life underground would produce such bright blossoms?|Monster Bio}}
+
+==Description==
+'''Rare Barrb''' is a Triple-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Fire Haven]] and [[Amber Island]]. It was added on June 5th, 2020 during [[Version 2.4.1]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Glowl]] and [[Potbelly]]. By default, its breeding time is 1 day, 2 hours, and 30 minutes long. As a Fire Triple-Elemental, Rare Barrb has decent Coin production, though [[Tring]] is recommended.
+
+On [[Amber Island]], Rare Barrb can only be obtained by successfully evolving a Common [[Barrb]] that is at least level 4 via the [[Crucible]]. Its successful evolution time is 1 day, 2 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Barrb''' can be bred the same way as a Common [[Barrb]]. The combinations are:
+{{BreedingCombo|Dandidoo|Kayna|Top}}
+{{BreedingCombo/Entry|Flowah|Tweedle}}
+{{BreedingCombo/Entry|Glowl|Potbelly|End}}
+Any kind of breeding attempt which includes a Common Barrb may fail, and give a Rare Barrb as a result instead of the Common Barrb. This includes all of the breeding combinations that can't ever work in the usual way.
+In particular:
+{{BreedingCombo|Barrb|Tring}}
+''(Best choice, 100% chance of a Barrb)''
+{{BreedingCombo|Barrb|Noggin}}
+''(If [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or [[Celestials|Celestial]], ''chance of getting a [[Tring]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Barrb and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Barrb is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Fire}}
+
+==Likes==
+{{MonsterLikes|Rare Barrb|Barrb|9||Phangler|9|{{LikesIslands|Amber Island}}|Edamimi|9|{{LikesIslands|Amber Island}}|Whaddle|9|{{LikesIslands|Amber Island|mystery=true}}|Hollow Log|12|{{LikesIslands|Fire Haven}}|Bottomless Pit|18|{{LikesIslands|Fire Haven}}|Directions to Nowhere|9|{{LikesIslands|Fire Haven|mystery=true}}}}
+
+''Note: On Amber Island, all of Rare Barrb's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Rare Barrb's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Fire Haven====
+{{IncomeTable|Coins
+| 16| 20| 24| 28| 32|  9,020
+| 25| 31| 37| 43| 50| 14,174
+| 39| 48| 58| 68| 78| 21,905
+| 52| 65| 78| 91|104| 28,992
+| 65| 81| 97|113|130| 36,079
+| 78| 97|117|136|156| 43,166
+| 91|113|136|159|182| 50,253
+|105|131|157|183|210| 57,984
+|118|147|177|206|236| 65,071
+|131|163|196|229|262| 72,158
+|144|180|216|252|288| 79,245
+|157|196|235|274|314| 86,332
+|171|213|256|299|342| 94,063
+|184|230|276|322|368|101,150
+|197|246|295|344|394|108,332
+|207|258|310|362|414|113,749
+|215|268|322|376|430|118,253
+|221|276|331|386|442|121,635
+|226|282|339|395|452|124,116
+|228|285|342|399|456|125,481
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.05|2.56|3.08|3.59|4.10|2
+|2.20|2.75|3.30|3.85|4.40|2
+|2.27|2.84|3.41|3.97|4.54|2
+|2.35|2.94|3.53|4.11|4.70|3
+|2.43|3.04|3.65|4.25|4.86|3
+|2.52|3.15|3.78|4.41|5.04|3
+|2.61|3.26|3.92|4.57|5.22|3
+|2.70|3.38|4.05|4.73|5.40|3
+|2.80|3.50|4.20|4.90|5.60|3
+|2.89|3.61|4.34|5.06|5.78|3
+|3.00|3.75|4.50|5.25|6.00|4
+|3.10|3.88|4.65|5.43|6.20|4
+|3.21|4.01|4.82|5.62|6.42|4
+|3.32|4.15|4.98|5.81|6.64|4
+|3.43|4.29|5.15|6.00|6.86|4
+|3.55|4.44|5.33|6.21|7.10|4
+|3.68|4.60|5.52|6.44|7.36|4
+|3.81|4.76|5.72|6.67|7.62|5
+|3.94|4.93|5.91|6.90|7.88|5
+|4.08|5.10|6.12|7.14|8.16|5
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|1|Adult Blasoom|1|Adult Syncopite|1|Adult Scaratar|1|Adult Plixie|1|Adult Attmoz|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Barrb is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareBarrbIdle.gif|[[Idle Animations|Idle animation]]
+RareBarrbEvolution.gif|[[Evolution]] animation
+MutedRareBarrb.gif|[[Mute]]d Rare Barrb
+Rare Barrb Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Trio Rare Quibble, Clamble, Barrb.png|Rare Trio featuring [[Rare Quibble]], [[Rare Clamble|Clamble]], and Barrb
+Rare Trio Promo (Epic Barrb Teaser).png|Rare Trio featuring Rare Quibble, Clamble, and Barrb ([[Epic Barrb]] teaser)
+Crystalline Castles Login Screen.png|[[Login Screen]] Teaser (In the Castle behind Rare Oaktopus)
+</gallery>
+===Other===
+<gallery>
+Rare Barrb Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*Rare Barrb was initially teased in the Login Screen for [[Version 2.4.1]].
+*Based on their bios, both Rare Barrb and [[Rare Shrubb]] are plant-like Monsters whose colors have a practical purpose for surviving in low-light environments. Although, Rare Barrb utilizes a process known as umbrasynthesis (the process of converting raw darkness into valuable nutrients), it is not known if Rare Shrubb is capable of the same process seeing as it lives in both sunny and low-light environments while Rare Barrb resides only in complete darkness. 
+
+{{Navbox Monsters|Fire|Triple|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Fire Haven]]
+[[Category:Fire Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Air Element]]
+[[Category:Plant Element]]
+[[Category:Fire Element]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Amber Island]]
+[[Category:3 Beds]]
+[[Category:StarShop]]
+[[ru:Колючка#Редкая]]

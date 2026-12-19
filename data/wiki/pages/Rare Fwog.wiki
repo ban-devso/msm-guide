@@ -1,0 +1,125 @@
+{{Infobox Monster
+|title                 = Rare Fwog
+|image                 = Rare Fwog.png
+|element1              = Earth
+|element2              = Water
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|Rare Fwog}}
+|msm portrait          = Rare Fwog
+|release date          = 2014-11-07
+|release version       = 1.3.0
+|island(s)             = {{IslandsList|Plant Island|Air Island|Water Island|Gold Island|Bone Island|Mirror Plant Island|Mirror Air Island|Mirror Water Island|Mirror Bone Island}}{{IslandsList|upcoming=true|bbli$zard Island}}
+|available             = Level 7
+|beds required         = 2
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Fwog|Squeed Statue|Ambered Thing|Zuffle Tree}}
+|liked by              = {{LikesList|Mammott|Oaktopus|PomPom|Banjaw}}
+|buying price gem      = 40
+|buying price starpower= 1,500
+|discount price starpower= '''50% Off:'''<br>750
+|selling price coin    = 30,000
+|placement xp          = 2,125
+|monster names         = {{List|infobox=True|Aerloog|Boh|Bundaa|Dan'l|Grelinda|Jeremiah|Jood|Khermy|Mishig|Opper|Rhybit|Snoodz|Snydz|Whiffin|Wussurr}}
+|first discovered      = kudesnica_88
+|regular version       = {{Imagelink|Fwog}}
+|epic version          = {{Imagelink|Epic Fwog}}
+}}
+{{Quote|Rotten luck for a [[Fwog]] if a [[Rare Monsters|Rare]] specimen surfaces in its territory. Whereas the Common Fwog aspires to attract a mate by song alone, the Rare invariably gets all the attention, with its spiraling horns and resplendently-colored head growths. The absence of the middle eye proves to be quite the hindrance, however; it must compensate with a heightened sense of smell (hence its nose), and of touch (via its hollow, prehensile toes).|Monster Bio}}
+
+==Description==
+'''Rare Fwog''' is a Double-Element [[Rare Monsters|Rare Monster]]. It was added on November 7th, 2014, during the {{Version|1.3.0}} 2nd Anniversary Update. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Noggin]] and [[Toe Jammer]], or by purchasing from the [[StarShop]]. By default, its breeding time is 1 hour and 15 minutes long. Although a Rare Monster, Rare Fwog still does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Fwog''' has the same breeding combination as its Common counterpart:
+{{BreedingCombo|Noggin|Toe Jammer}}
+Any kind of breeding attempt which includes a Common Fwog may fail, and give a Rare Fwog as a result instead of the Common Fwog. This includes all of the breeding combinations that can't ever work in the usual way.
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Fwog and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Fwog is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|Rare Fwog|Fwog|7||Squeed Statue|16||Ambered Thing|22||Zuffle Tree|20|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|6|7|9|10|12|281
+|10|12|15|17|20|450
+|15|18|22|26|30|675
+|20|25|30|35|40|900
+|25|31|37|43|50|1,125
+|30|37|45|52|60|1,350
+|35|43|52|61|70|1,575
+|40|50|60|70|80|1,800
+|45|56|67|78|90|2,025
+|50|62|75|87|100|2,250
+|55|68|82|96|110|2,475
+|60|75|90|105|120|2,700
+|65|81|97|113|130|2,925
+|70|87|105|122|140|3,150
+|75|93|112|131|150|3,375
+|78|97|117|136|156|3,543
+|81|101|121|141|162|3,685
+|84|105|126|147|168|3,796
+|86|107|129|150|172|3,871
+|86|107|129|150|172|3,910
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Dermit|4|Rare Pixolotl|4|Rare Bona-Petite|4|Rare Zuuker|2|Rare Brump|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|2|Adult Torrt|2}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Fwog is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareFwogIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareFwog.gif|[[Mute]]d Rare Fwog
+Rare Fwog Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Fwog Release Promo.png|Release Promo
+Anniversary Month 2024 Island Spotlight 1.png|Anniversary promotion with Rare Fwog and many Rares and Epics and [[Incisaur]]
+</gallery>
+===Other===
+<gallery>
+Rare Fwog (Legacy Spooktacle).png|Rare Fwog's legacy Spooktacle Costume
+Meet the Monsters Rare Fwog.jpg|[[Meet the Monsters]]
+Rare Fwog Portrait (Alternate).png|Alternate portrait
+Frog Jumping Day.png|Frog Jumping Day
+</gallery>
+
+==Notes==
+*There used to be a bug where Rare Fwog's teeth would disappear on Plant Island.
+*Rare Fwog's breeding time is longer than [[Rare Drumpler]]'s and [[Rare Maw]]'s for unknown reasons.
+
+{{Navbox Monsters|Natural|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Plant Island]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Gold Island]]
+[[Category:Double Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:Bone Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Лягашка#Редкая]]
+[[Category:2 Beds]]
+[[Category:StarShop]]

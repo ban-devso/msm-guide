@@ -1,0 +1,245 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Sneyser
+|image                 = <gallery>
+Sneyser.png|Normal
+Sneyser (Playing).png|Playing
+Sneyser (Vessel).png|Vessel
+</gallery>
+|element1              = Air
+|element2              = Water
+|element3              = Cold
+|element4              = Fire
+|class                 = Fire Monsters{{!}}Fire
+|egg                   = {{Egg|Sneyser}}
+|msm portrait          = Sneyser
+|release date          = 2019-06-19
+|release version       = 2.3.0
+|island(s)             = {{IslandsList|Fire Oasis|Amber Island}}
+|available             = Level 9
+|beds required         = 4
+|size                  = 3 x 3
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|breeding              = {{BreedingCombosInfobox}}
+|likes                 = {{LikesList|Glowl|Sooza|Barrb|Tuskski|Fire Bush|Tub Fountain|Toob}}
+|liked by              = {{LikesList|Glowl|Barrb|Flum Ox|Tring|Rare Sneyser|Rare Stogg|Rare Sooza|Rare Rootitoot|Rare Bisonorus|Epic Mammott|Epic Barrb|Epic Ziggurab|Epic Yelmut|Epic Incisaur|Epic Drummidary}}
+|wublin inventory      = {{EggInventoryInfobox}}
+|costumes              = {{CostumesList|Observatoribum}}
+|buying price relics   = 200
+|buying price relics 2 = '''Amber:'''<br>30
+|fill price gem        = 920
+|fill price wildcard   = 39
+|selling price relic   = '''Amber:'''<br>15
+|selling price coin    = 450,000
+|placement xp          = 180,000
+|monster names         = {{List|infobox=True|Gnostril|Schnonk|Snawt Spring|Sniffib|Snooter|Sonorex|Thermur|Whirligig|Yosemite|Zilex}}
+|first discovered      = Thumlander
+|rare version          = {{Imagelink|Rare Sneyser}}
+|epic version          = {{Imagelink|Epic Sneyser}}
+|dawn of fire version  = {{Imagelink/DoF|Sneyser|Young}}
+}}
+{{Quote|The scintillating pool located on the Sneyser's hindquarters casts an enchanting glow on the walls of its crater, but it's best to appreciate this spectacle at a distance. One sneeze from a Sneyser with hay fever, and that serene puddle will burst into an explosive geyser!|Monster Bio}}
+
+==Description==
+'''Sneyser''' (/snaɪ.zɚ/ ''snahy-zer'') is a Quad-Element [[Fire Monsters|Fire Monster]] exclusive to [[Fire Oasis]] and [[Amber Island]]. It was added on June 19th, 2019, during the {{Version|2.3.0}} Fire Oasis Update. It is best obtained by breeding [[Woolabee]] and [[Toe Jammer]]. By default, its breeding time is 1 day and 16 hours long. Sneyser has excellent Coin production, only being surpassed by its [[Rare Sneyser|Rare]] and [[Epic Sneyser|Epic]] variants and [[Mimic]]. The [[Goals|Goal]] for placing your first Sneyser rewards the player with 100,000 Coins ({{Coins}}) and 4 Relics ({{Relics}}).
+
+On [[Amber Island]], Sneyser is only available at select times. When available, it is obtained by purchasing in the Market for 30 {{Relics}} as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Quad-Elemental, Sneyser has an excellent Relic production.
+
+==Song==
+Audio Samples:
+
+Staccato (Memory Game; Fire Oasis):[[File:Sneyser Memory Sample.mp3]]
+
+Held (Amber Island):[[File:Sneyser Amber.mp3]]
+
+Instrument: Synth Bass
+
+Sneyser plays an low pitched bass synth sound. It plays quiet, so it's recommended to use high quality headphones or speakers if one wants to hear it contribute to an Island's song.
+
+On Fire Oasis, Sneyser plays staccato notes that follow the same beat as [[Mammott]]'s singing, but it also plays where [[Tweedle]] and [[Glowl]] sing.
+
+On Amber Island, it plays long, deep notes during [[Yelmut]]'s part.
+
+{{VSTHeader}}
+;Fire Oasis
+VST: HALion<br>
+Sound library: HS SE Basic<br>
+Preset: Bass Synth Sequence
+;Amber Island (Track 1)
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library 1/2<br>
+Path: Vintage > 10 - Mini (Factory 1)/Mini (Factory 2)<br>
+Preset: Mini Lead 13
+;Amber Island (Track 2)
+VST: HALion<br>
+Sound library: HALion Sonic Factory<br>
+Preset: Dark Thump Bass
+
+==Breeding==
+'''Sneyser''' can be bred using monsters that combine to provide all the elements [[Air Element|Air]], [[Water Element|Water]], [[Cold Element|Cold]] and [[Fire Element|Fire]] without repeating any.
+
+The following pairs of Double-Element Monsters can be used to breed a Sneyser:
+{{BreedingCombo|Quibble|Boskus|Top}}
+{{BreedingCombo/Entry|Pango|Phangler}}
+{{BreedingCombo/Entry|Glowl|Maw|End}}
+
+However, the combination of a Triple-Element Monster with a Single-Element Monster has a higher rate of success:
+{{BreedingCombo|Congle|Kayna|Top}}
+{{BreedingCombo/Entry|Whaddle|Mammott}}
+{{BreedingCombo/Entry|Woolabee|Toe Jammer}}
+{{BreedingCombo/Entry|Wynq|Tweedle|End}}
+:''Of these, [[Woolabee]]+[[Toe Jammer]] is the best combination, as failing and breeding a Toe Jammer lets you retry the combo almost instantly. [[Congle]]+[[Kayna]] is a close second, because it has low average times in case of failure.''
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the common version.
+{{BreedingCombo|Sneyser|Phangler}}
+Breeding a Sneyser with a Phangler has an increased chance of getting a Sneyser, due to this also being the combo for [[Epic Kayna]]. In order to make it harder to get Epic Kayna, the combo has a higher chance to give Sneysers as breeding failures. This still happens if Epic Kayna is available or not.
+{{BreedingCombo|Sneyser|Rare Sneyser}}
+(Best choice, 100% chance of a Sneyser if [[Rare Sneyser]] is unavailable)
+
+There is also a small chance of producing a Sneyser from a failed breeding attempt, using Sneyser and [[Kayna]].
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Maw|Epic Tweedle}}
+{{UsedInBreeding/Entry|Quibble|Epic Mammott}}
+{{UsedInBreeding/Entry|Pango|Epic Toe Jammer}}
+{{UsedInBreeding/Entry|Phangler|Epic Kayna}}
+{{UsedInBreeding/Entry|Boskus|Epic Gobbleygourd}}
+{{UsedInBreeding/Entry|Glowl|Epic Spurrit}}
+{{UsedInBreeding/Entry|Boskus|Epic Cherubble}}
+{{UsedInBreeding/Entry|Kayna|Sneyser}}
+{{UsedInBreeding/Entry|Kayna|Rare Sneyser}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Sneyser|Glowl|9||Sooza|9|{{LikesIslands|Amber Island}}|Barrb|9|{{LikesIslands|Amber Island}}|Tuskski|9|{{LikesIslands|Amber Island|mystery=true}}|Fire Bush|5|{{LikesIslands|Fire Oasis}}|Tub Fountain|26|{{LikesIslands|Fire Oasis}}|Toob|10|{{LikesIslands|Fire Oasis|mystery=true}}}}
+
+''Note: On Amber Island, all of Sneyser's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Sneyser's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Sneyser|Glowl||Barrb|{{LikesIslands|Amber Island}}|Flum Ox|{{LikesIslands|Amber Island}}|Tring|{{LikesIslands|Amber Island}}|Rare Sneyser||Rare Stogg|{{LikesIslands|Amber Island}}|Rare Sooza|{{LikesIslands|Amber Island}}|Rare Rootitoot|{{LikesIslands|Amber Island}}|Rare Bisonorus|{{LikesIslands|Amber Island}}|Epic Mammott|{{LikesIslands|Fire Oasis}}|Epic Barrb|{{LikesIslands|Amber Island}}|Epic Ziggurab|{{LikesIslands|Amber Island}}|Epic Yelmut|{{LikesIslands|Amber Island}}|Epic Incisaur|{{LikesIslands|Amber Island}}|Epic Drummidary|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Sneyser|Observatoribum|Perplexplore}}||30 {{Diamonds}}||56,250 {{Coins}}<br>1 {{Relics}}||May 15th, 2024<br>{{Version|4.3.0}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Gloptic|1|Congle|1|Pummel|1|Repatillo|1|Wynq|1|Periscorp|1|Pango|4|Fwog|4|Stogg|3|Phangler|3|Poppette|1|Kayna|2}}
+{{DiamondFilling|Amber|920|39}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire Oasis====
+{{IncomeTable|Coins
+|18|22|27|31|36|21,578
+|28|35|42|49|56|33,908
+|43|53|64|75|86|52,403
+|57|71|85|99|114|69,357
+|71|88|106|124|142|86,311
+|85|106|127|148|170|103,265
+|99|123|148|173|198|120,219
+|114|142|171|199|228|138,714
+|128|160|192|224|256|155,668
+|142|177|213|248|284|172,622
+|156|195|234|273|312|189,567
+|170|212|255|297|340|206,530
+|185|231|277|323|370|225,025
+|199|248|298|348|398|241,979
+|213|266|319|372|426|259,160
+|224|280|336|392|448|272,118
+|233|291|349|407|466|282,894
+|240|300|360|420|480|290,985
+|245|306|367|428|490|296,921
+|248|310|372|434|496|300,187
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.96|2.45|2.94|3.43|3.92|2
+|2.10|2.63|3.15|3.68|4.20|2
+|2.17|2.71|3.26|3.80|4.34|3
+|2.25|2.81|3.38|3.94|4.50|3
+|2.33|2.91|3.50|4.08|4.66|3
+|2.41|3.01|3.62|4.22|4.82|3
+|2.49|3.11|3.74|4.36|4.98|3
+|2.58|3.23|3.87|4.52|5.16|3
+|2.67|3.34|4.01|4.67|5.34|3
+|2.76|3.45|4.14|4.83|5.52|3
+|2.86|3.58|4.29|5.01|5.72|3
+|2.96|3.70|4.44|5.18|5.92|3
+|3.07|3.84|4.61|5.37|6.14|4
+|3.17|3.96|4.76|5.55|6.34|4
+|3.28|4.10|4.92|5.74|6.56|4
+|3.40|4.25|5.10|5.95|6.80|4
+|3.52|4.40|5.28|6.16|7.04|4
+|3.64|4.55|5.46|6.37|7.28|4
+|3.77|4.71|5.66|6.60|7.54|4
+|3.90|4.88|5.85|6.83|7.80|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Egg Consumption==
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Vhamp|1|Adult Galvana|1}}
+{{ZappingEggs|Vessels|end=True|Candelavra|1|Bowhead|1|Tuskski|1}}
+
+==Gallery==
+===In-Game===
+<gallery>
+SneyserIdle.gif|[[Idle Animations|Idle animation]]
+MutedSneyser.gif|[[Mute]]d Sneyser
+Sneyser Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Amber Island Wave 6 Release Promo.jpg|Amber Island Release Promo
+Sticker 7 (Summery Stickers).png|Sticker 7 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Sneyser Creating Whaddle Sculpture.png|Sneyser creating a glass sculpture of [[Whaddle]]
+Rare Sneyser Teaser.gif|A Sneyser turning into its Rare counterpart
+</gallery>
+
+==Notes==
+*Sneyser's name seems to be a portmanteau of the words "'''sne'''eze" and "g'''eyser'''".
+*Sneyser has the same art style as the [[My Singing Monsters: Composer]] eggs, the revived Celestials, and [[Jammer Splash]]. In MSM Live, it was revealed that was because it was re-designed by [[Randy van der Vlag]].
+*Unlike in Dawn of Fire:
+**Sneyser's nose no longer drips lava while idle.
+**Sneyser's cheeks puff up when it plays.
+*When Fire Oasis was first released, Sneyser had some animation errors, notably on its tail and geyser bubbles. Those errors have since been fixed.
+*According to the [[Orangeglass Path]] description, Sneyser has a "leathery hide."
+*Sneyser is one of the only Fire Monsters to have a complete redesign in the main game.
+*Sneyser is the only Quad-Elemental Monster to physically represents all its elements.
+**Air - Steam from the little geyser on its back.
+**Water - Said geyser.
+**Cold - The ice crystals around its neck.
+**Fire - The heat inside its snout.
+*Discluding paths, Sneyser's Fire Oasis visible decoration likes consist of the cheapest decoration (Fire Bush) and the most expensive decoration (Tub Fountain). 
+
+{{Navbox Monsters|Fire|Quad}}
+[[Category:Fire Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Air Element]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Fire Oasis]]
+[[Category:Amber Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:4 Beds]]
+[[ru:Чихарда]]

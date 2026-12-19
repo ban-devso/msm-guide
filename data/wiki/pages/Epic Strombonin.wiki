@@ -1,0 +1,116 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Mythical
+|class                 = Epic
+|subclass              = Mythical
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2024-12-11
+|release version       = 4.6.0
+|island(s)             = {{IslandsList|Cold Island|Mythical Island|Mirror Cold Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 2x2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Re|Bleatnik|Bottomless Pit|Inverdigus Fern|PU System}}
+|buying price gem      = '''Cold:'''<br>1,000
+|buying price gem 2    = '''Mythical:'''<br>1,225
+|selling price coin    = 750,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Bo'nan|Dagnaabit|Izaardo|Jaem'wa|Kalahaeri|Kam'schika|Paschmeen|Sarreioa|Tahtruh|Yeozoh}}
+|first discovered      = Fynn
+|regular version       = {{Imagelink|Strombonin}}
+|rare version          = {{Imagelink|Rare Strombonin}}
+}}
+{{Quote|Epic Strombonins ride upon ice drifts that float so far from shore, the bellowing cries of their molluscan Strombones can no longer be heard. Instead, the Epic opts for a roomier instrument and slightly stranger (but no less vocal) companion: the Fleech! Creepy crawly Fleeches bore tunnels through the glaciers of [[Cold Island]] using their round maws and ice pick-like fangs. The only way to catch a Fleech is to plug its tunnel with a perfectly shaped horn - and Epic Strombonin just so happens to have two atop its head! Once the [[Epic Monsters|Epic]] [[Mythical Monsters|Mythical]] reaches old age, it sheds its gargantuan horns, donating them to younger apprentices to house their very first Fleech and echo its vocalization across vasty distances.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Mythical Monsters|Mythical Monster]] found on [[Cold Island]] and [[Mythical Island]].  It was added alongside [[Hairionette]], [[Rare Drummidary]], [[Rare Bulbo]], and [[Rare Cranchee]] on December 11th, 2024, during [[version 4.6.0]]. As an Epic Mythical Monster, it is only available at certain times across all Islands. It is best obtained by breeding [[Deedge]] and [[Furcorn]]. By default, its breeding time is 1 day, 10 hours, and 30 minutes long. {{PAGENAME}} has a high Coin production compared to [[Cold Island#Strategy|other Monsters]] on Cold Island.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Mythical Island]] once fed to level 15, or bred with [[Cataliszt]] and [[G'joob]]. {{PAGENAME}} has a high Coin production compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Cold Island|Deedge|Furcorn|Top}}
+{{BreedingCombo/Entry|island=Mythical Island|Cataliszt|G'joob|End|note=May result in a [[Bleatnik]]. Can also result in a [[Rare Bleatnik]] or an [[Epic Knurv]] if any are available}}
+
+===Availability===
+{{Availability|Epic Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Re|10|{{LikesIslands|Cold Island}}|Bleatnik|12|{{LikesIslands|Mythical Island}}|Bottomless Pit|18||Inverdigus Fern|25||PU System|26|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|11|13|16|19|22|4,284
+|17|21|25|29|34|6,732
+|27|33|40|47|54|10,404
+|35|43|52|61|70|13,770
+|44|55|66|77|88|17,136
+|53|66|79|92|106|20,502
+|61|76|91|106|122|23,868
+|71|88|106|124|142|27,540
+|79|98|118|138|158|30,906
+|88|110|132|154|176|34,272
+|97|121|145|169|194|37,638
+|105|131|157|183|210|41,004
+|115|143|172|201|230|44,676
+|123|153|184|215|246|48,042
+|132|165|198|231|264|51,453
+|139|173|208|243|278|54,026
+|144|180|216|252|288|56,165
+|148|185|222|259|296|57,771
+|151|188|226|264|302|58,950
+|153|191|229|267|306|59,598
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicStromboninIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicStrombonin.gif|[[Mute]]d Epic Strombonin
+Epic Strombonin Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Strombonin Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Epic Strombonin Concept Art.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+Fleech making tunnels.png|The Fleech using its fang to burrow tunnels in Cold Island
+Paironormal Activity - Extravagant Castle Interior.jpeg|Teaser in the Paironormal Activity [[Trailers|trailer]].
+</gallery>
+
+==Notes==
+*Its instrument resembles curved horns like the [[wikipedia:Buccina|buccina]] and the [[wikipedia:Cornu_(horn)|cornu]], the former being an ancestor to the trombone which the Strombonins play.
+*The way {{PAGENAME}} sheds its horns at old age and donating it to younger apprentices is similar to how [[Bowgart]] sheds its horns to replace its old instrument.
+*{{PAGENAME}} is the last Epic Monster to be released in 2024.
+
+{{Navbox Monsters|Mythical|Single|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Mythical Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Cold Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Monsters with Families]]
+[[Category:3 Beds]]
+[[Category:Instrumental Monsters]]
+[[ru:Стромбонин#Эпический]]

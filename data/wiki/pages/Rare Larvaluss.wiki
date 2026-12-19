@@ -1,0 +1,116 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png 
+|element1           = Psychic
+|element2           = Bone
+|element3           = Faerie
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2025-06-25<br>2025-07-02 (first availability)
+|release version    = 4.8.4
+|island(s)          = {{IslandsList|Magical Sanctum}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2 
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Larvaluss|Toob|Elmenco Stump|Kab's Wax}}
+|liked by           = {{LikesList|Déjà-Jin}}
+|buying price gem   = 600
+|selling price shard= 400
+|placement xp       = 100,000
+|monster names      = {{List|infobox=True|Briszae|Dant'ranh|Gavohski|Gezz'he|Kawchappi|Lowneha|Mahtohgoh|Pinkiun|Pluhkki|Porzlyn|Zeethur}}
+|first discovered   = ELI
+|regular version    = {{Imagelink|Larvaluss}}
+|epic version       = {{Imagelink|Epic Larvaluss}}
+}}
+{{Quote|The nose knows... but with the Rare Larvaluss, nobody knows its nose! As with the [[Larvaluss|Common]] [[Magical Monsters|Magical]], it's nestled underneath a patch of 'furthers' on the back of its head, and only its silken nostril hairs protrude. What really sets the [[Rare Monsters|Rare]] form of this Monster apart is its unique anatomy, drawing heavily from its [[Bone Element|Bone-Element]] genealogy. The majority of Rare Larvaluss's body is hollow - so how does it move around or flex its dorsal finger without any significant musculature? Apparently, it's a combination of hydraulic pressure and sheer willpower that accomplishes these feats.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Bogle]], [[Rare Squot]], and [[Rare Blow't]] on June 25th, 2025, during [[version 4.8.4]], though it was first made available alongside Rare Blow't on July 2nd, 2025. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 13 hours, and 30 minutes long. As a Rare Monster, {{PAGENAME}} has a rather good Shard production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Larvaluss]]. The following combinations are:
+{{BreedingCombo|Osstax|Theremind|Top}}
+{{BreedingCombo/Entry|Xyster|Floot Fly}}
+{{BreedingCombo/Entry|Déjà-Jin|Clackula|End}}
+Any kind of breeding attempt which includes a Common Larvaluss may fail, and give a {{PAGENAME}}  as a result instead of the Common Larvaluss. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Enchantling|Larvaluss}}
+''(Best choice, 100% chance of a Larvaluss)''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Larvaluss|9||Toob|10||Elmenco Stump|13||Kab's Wax|16|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|4|5|6|7|8|41
+|6|7|9|10|12|64
+|10|12|15|17|20|100
+|13|16|19|22|26|132
+|16|20|24|28|32|164
+|19|23|28|33|38|196
+|22|27|33|38|44|228
+|26|32|39|45|52|264
+|29|36|43|50|58|296
+|32|40|48|56|64|328
+|35|43|52|61|70|360
+|38|47|57|66|76|392
+|42|52|63|73|84|428
+|45|56|67|78|90|460
+|48|60|72|84|96|492
+|50|62|75|87|100|517
+|52|65|78|91|104|538
+|54|67|81|94|108|553
+|55|68|82|96|110|564
+|56|70|84|98|112|570
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareLarvalussIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareLarvaluss.gif|[[Mute]]d Rare Larvaluss
+Rare Larvaluss Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Larvaluss Release Promo.png|Release Promo
+SkyPainting 2025 Currency Sale Promo.png|Currency promotion, featuring Rare Larvaluss
+</gallery>
+
+===Other===
+<gallery>
+Rare Larvaluss App Store Promo.png|Promotion in the App Store/Google Play Store
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last Rare Pure Magical without the [[Light Element]].
+
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Psychic Element]]
+[[Category:Faerie Element]]
+[[Category:Bone Element]]
+[[Category:Magical Sanctum]]
+[[Category:Endemic Monsters]]
+[[Category:3 Beds]]
+[[ru:Личинкус#Редкий]]

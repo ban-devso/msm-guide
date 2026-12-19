@@ -1,0 +1,321 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title                = Noggin
+|image                = Noggin.png
+|element1             = Earth
+|class                = Natural
+|egg                  = {{Egg|Noggin}}
+|msm portrait         = Noggin
+|release date         = 2012-09-04
+|release version      = 1.0.0
+|island(s)            = {{IslandsList|Plant Island|Air Island|Water Island|Earth Island|The Colossingum|Gold Island|Fire Haven|Faerie Island|Bone Island|Tribal Island|Composer Island|Mirror Plant Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Mirror Faerie Island|Mirror Bone Island}}
+|available            = Level 1
+|beds required        = 1
+|size                 = 2 x 2
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Drumpler|Shellbeat|Kayna|Travelers' Sign|Trumplite|Fire Bush}}
+|liked by             = {{LikesList|Drumpler|Shellbeat|Hawlo|Rare Noggin|Rare Mammott|Rare Toe Jammer|Rare Potbelly|Rare Tweedle|Rare Kayna}}
+|buying price coin    = 300
+|buying price coin 2  = '''Composer:'''<br>2,000
+|buying price gem 3   = '''Colossingum:'''<br>25
+|selling price coin   = 225
+|selling price coin 2 = '''Composer:'''<br>1,500
+|costumes             = {{CostumesList|Slideshow Intern|Chalk-full|Kinetic Kicks|HELPful Rings|Playground Gamemaker|1derland Ice|Rock Candy|Two to Tango|Ball Bearing}}
+|placement xp         = 150
+|monster names       = {{List|infobox=True|Argus|Boreas|Cephas|Chuck|Chunk|Eben|Granok|Handy|Narms|Numbskull|Roark|Rubble|Shlapp|Thwak|Tongot|Wilma}}
+|first discovered     = The Handler-Helper Community
+|rare version         = {{Imagelink|Rare Noggin}}
+|epic version         = {{Imagelink|Epic Noggin}}
+|dawn of fire version = {{Imagelink/DoF|Noggin|Young}}
+|composer version     = {{Imagelink|Noggin|Composer}}
+}}
+{{Quote|Noggins are basically musical rocks. Deeply in tune with the [[Earth Element|earth]], their simple rhythms echo an island's pulse. The sensation of reverberation produced by a Noggin motivates all other Monsters.|Monster Bio}}
+
+==Description==
+'''Noggin''' is the Single-Element Monster of [[Earth Element|Earth]], and is first available when starting the game. It is obtained by purchasing from the Market for 300 Coins ({{Coins}}). By default, its incubation time is 5 seconds long. As a Single-Elemental, Noggin does not have a high Coin production. The [[Goals|Goal]] for placing your first Noggin rewards the player with 150 Coins ({{Coins}}). Additionally, placing a Noggin on [[Gold Island]] for the first time rewards the player with 1,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio samples:
+
+Cajón/Djembe (Memory Game; [[Plant Island|Plant]]/[[Air Island]]): [[File:Noggin Memory Sample.mp3]]
+
+Bass drum ([[Earth Island]]) [[File:NogEarth.wav]]
+
+Unknown ([[Faerie Island|Faerie]]/[[Bone Island|Bone]]): [[File:Faerie Bone Noggin Demo.mp3]]
+
+Doholla ([[Tribal Island]]): [[File:Noggin Tribal.mp3]]
+
+Instrument(s): Cajón/Bongos/Congas/Doholla/Djembe, and Bass drum
+
+Noggin contributes to its [[Islands|Island's]] song by playing a variety of Latin-based drums (a bass drum on [[Earth Island]]), the exact instrument varying from Island to Island. On [[Faerie Island]], Noggin also creates a lower sound resembling stomping.
+
+{{VSTHeader}}
+;Plant, Air, Water, and Gold Islands
+Sample library: Soundscan Volume 15: Acoustic Percussions<br>
+'''Main'''<br>
+Path: Partition A > 21-DJEMBE<br>
+Program: DJEMBE<br>
+'''Layer (Plant and Air Islands only)'''<br>
+Path: Partition A > 09-CAJON<br>
+Program: CAJON A
+
+;Earth Island
+VST: HALion 5<br>
+Sound library: HALion Sonic Factory<br>
+Preset: Standard Dry Kit
+
+;Fire Haven and second track on Faerie Island
+VST: Kontakt<br>
+Sound library: West Africa<br>
+Path: Single Percussion (16)<br>
+Preset: Djembe 1
+
+;Tribal Island
+DAW: Cubase<br>
+Loops & Samples Set: Loop Mash Factory Library<br>
+Loop: 34_duhalla
+
+The preset used for Noggin's first track on Faerie Island and its sounds on Bone Island have yet to be discovered.
+
+==Breeding==
+{{Main|Breeding}}
+Being a Single-Elemental Natural, Noggin has no specific breeding combination. Instead, it must be purchased in the [[Market]] at level 1 for 300 Coins ({{Coins}}); in the case of [[Plant Island]] though, it is first obtained by hatching an already-present egg from the [[Nursery]] during the tutorial. After a Noggin is owned, another Noggin may be bred as a result of breeding failure while trying to breed a Noggin with another Monster that isn't a Natural Single-Elemental. Although any other Monster may be used, combinations using a Quad-Elemental will result in a Noggin 100% of the time. Examples of this include:
+{{BreedingCombo|Entbrat|Noggin|Top}}
+{{BreedingCombo/Entry|Riff|Noggin}}
+{{BreedingCombo/Entry|Shellbeat|Noggin}}
+{{BreedingCombo/Entry|Quarrister|Noggin}}
+{{BreedingCombo/Entry|Tring|Noggin}}
+{{BreedingCombo/Entry|Pladdie|Noggin}}
+{{BreedingCombo/Entry|Plinkajou|Noggin|End}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant; and much like most Rares, a Noggin can breed with its Rare variant, which will always result in another Noggin. However, it works the same as if using a Quad-Elemental, therefore never resulting in another Rare Noggin.
+{{BreedingCombo|Noggin|Rare Noggin}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Doubles -->
+{{UsedInBreeding/Entry|Mammott|Drumpler}}
+{{UsedInBreeding/Entry|Mammott|Rare Drumpler}}
+{{UsedInBreeding/Entry|Toe Jammer|Fwog}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Fwog}}
+{{UsedInBreeding/Entry|Potbelly|Shrubb}}
+{{UsedInBreeding/Entry|Potbelly|Rare Shrubb}}
+{{UsedInBreeding/Entry|Tweedle|Cybop}}
+{{UsedInBreeding/Entry|Tweedle|Rare Cybop}}
+{{UsedInBreeding/Entry|Kayna|Stogg}}
+{{UsedInBreeding/Entry|Kayna|Rare Stogg}}
+{{UsedInBreeding/Entry|Floot Fly|HippityHop}}
+{{UsedInBreeding/Entry|Floot Fly|Rare HippityHop}}
+{{UsedInBreeding/Entry|Clackula|Peckidna}}
+{{UsedInBreeding/Entry|Clackula|Rare Peckidna}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Maw|T-Rox}}
+{{UsedInBreeding/Entry|Maw|Rare T-Rox}}
+{{UsedInBreeding/Entry|Furcorn|Clamble}}
+{{UsedInBreeding/Entry|Furcorn|Rare Clamble}}
+{{UsedInBreeding/Entry|Oaktopus|Pummel}}
+{{UsedInBreeding/Entry|Oaktopus|Rare Pummel}}
+{{UsedInBreeding/Entry|Pango|PomPom}}
+{{UsedInBreeding/Entry|Pango|Rare PomPom}}
+{{UsedInBreeding/Entry|Quibble|Scups}}
+{{UsedInBreeding/Entry|Quibble|Rare Scups}}
+{{UsedInBreeding/Entry|Dandidoo|Reedling}}
+{{UsedInBreeding/Entry|Dandidoo|Rare Reedling}}
+{{UsedInBreeding/Entry|Flowah|Repatillo}}
+{{UsedInBreeding/Entry|Flowah|Rare Repatillo}}
+{{UsedInBreeding/Entry|Glowl|Floogull}}
+{{UsedInBreeding/Entry|Glowl|Rare Floogull}}
+{{UsedInBreeding/Entry|Boskus|Ziggurab}}
+{{UsedInBreeding/Entry|Boskus|Rare Ziggurab}}
+{{UsedInBreeding/Entry|Squot|Cantorell}}
+{{UsedInBreeding/Entry|Squot|Rare Cantorell}}
+{{UsedInBreeding/Entry|Wimmzies|Bridg-it}}
+{{UsedInBreeding/Entry|Wimmzies|Rare Bridg-it}}
+{{UsedInBreeding/Entry|Phangler|Thrumble}}
+{{UsedInBreeding/Entry|Phangler|Rare Thrumble}}
+{{UsedInBreeding/Entry|Denchuhs|Withur}}
+{{UsedInBreeding/Entry|Denchuhs|Rare Withur}}
+{{UsedInBreeding/Entry|Hawlo|Uuduk}}
+{{UsedInBreeding/Entry|Hawlo|Rare Uuduk}}
+<!-- Quad -->
+{{UsedInBreeding/Entry|Bowgart|Entbrat}}
+{{UsedInBreeding/Entry|Bowgart|Rare Entbrat}}
+{{UsedInBreeding/Entry|Congle|Riff}}
+{{UsedInBreeding/Entry|Congle|Rare Riff}}
+{{UsedInBreeding/Entry|Spunge|Shellbeat}}
+{{UsedInBreeding/Entry|Spunge|Rare Shellbeat}}
+{{UsedInBreeding/Entry|Thumpies|Quarrister}}
+{{UsedInBreeding/Entry|Thumpies|Rare Quarrister}}
+{{UsedInBreeding/Entry|Barrb|Tring}}
+{{UsedInBreeding/Entry|Barrb|Rare Tring}}
+{{UsedInBreeding/Entry|Clavi Gnat|Pladdie}}
+{{UsedInBreeding/Entry|Clavi Gnat|Rare Pladdie}}
+{{UsedInBreeding/Entry|Banjaw|Plinkajou}}
+{{UsedInBreeding/Entry|Banjaw|Rare Plinkajou}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Noggin|Drumpler|7|{{LikesIslands|Plant Island|Air Island|Earth Island|Faerie Island}}|Shellbeat|9|{{LikesIslands|Water Island}}|Kayna|9|{{LikesIslands|Fire Haven|Faerie Island|Bone Island}}|Travelers' Sign|7||Trumplite|11||Fire Bush|5|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Noggin|Drumpler|{{LikesIslands|Plant Island|Air Island|Earth Island|Faerie Island}}|Shellbeat|{{LikesIslands|Water Island}}|Hawlo|{{LikesIslands|Bone Island}}|Rare Noggin||Rare Mammott|{{LikesIslands|Plant Island|Air Island|Earth Island|Faerie Island}}|Rare Toe Jammer|{{LikesIslands|Plant Island|Air Island|Water Island|Bone Island}}|Rare Potbelly|{{LikesIslands|Plant Island|Water Island|Earth Island|Fire Haven}}|Rare Tweedle|{{LikesIslands|Air Island|Water Island|Earth Island|Fire Haven}}|Rare Kayna|{{LikesIslands|Fire Haven|Faerie Island|Bone Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Noggin|Slideshow Intern}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||September 4th, 2020<br>{{Version|3.0.0}}
+|-
+|{{Imagelink|Noggin|Chalk-full}}||'''Full'''<br>30 {{Diamonds}}<br>100 {{Medals}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||September 4th, 2020<br>{{Version|3.0.0}}
+|-
+|{{Imagelink|Noggin|Kinetic Kicks}}||'''Full'''<br>15 {{Diamonds}}<br>'''Discounted'''<br>10 {{Diamonds}}||18,750 {{Coins}}||June 23rd, 2021<br>{{Version|3.2.0}}
+|-
+|{{Imagelink|Noggin|HELPful Rings}}||'''Full'''<br>49 {{Diamonds}}<br>275 {{Medals}}<br>'''Discounted'''<br>33 {{Diamonds}}||61,875 {{Coins}}||October 2nd, 2020<br>{{Version|3.0.1}}
+|-
+|{{Imagelink|Noggin|Playground Gamemaker}}||Redeem from Codes||91,750 {{Coins}}||November 6th, 2025<br>{{Version|5.1.0}}
+|-
+|{{Imagelink|Noggin|1derland Ice}}||Complete "Pin Something" in [[Sticker Album|Sticker Symphony]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Noggin|Rock Candy|Spooktacle}}||20 {{Diamonds}}||37,500 {{Coins}}||October 13th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|Noggin|Two to Tango|Season of Love}}||20 {{Diamonds}}||37,500 {{Coins}}||January 26th, 2022<br>{{Version|3.3.4}}
+|-
+|{{Imagelink|Noggin|Ball Bearing|SummerSong}}||20 {{Diamonds}}||37,500 {{Coins}}||July 12th, 2023<br>{{Version|3.9.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|4|5|6|7|8|18
+|6|7|9|10|12|29
+|10|12|15|17|20|43
+|13|16|19|22|26|58
+|16|20|24|28|32|72
+|19|23|28|33|38|86
+|22|27|33|38|44|101
+|26|32|39|45|52|115
+|29|36|43|50|58|130
+|32|40|48|56|64|144
+|35|43|52|61|70|158
+|38|47|57|66|76|173
+|42|52|63|73|84|187
+|45|56|67|78|90|202
+|48|60|72|84|96|216
+|50|62|75|87|100|226
+|52|65|78|91|104|235
+|53|66|79|92|106|242
+|55|68|82|96|110|247
+|55|68|82|96|110|250
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Creepuscule|12|Dwumrohl|8|Maulch|6}}
+{{ZappingEggs|Celestials|Syncopite|75|Plixie|70|Torrt|50|Vhamp|40|Scaratar|36|Furnoss|25|Galvana|10}}
+{{ZappingEggs|Vessels|end=True|Kayna|10}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+NogginIdle.gif|[[Idle Animations|Idle animation]]
+MutedNoggin.gif|[[Mute]]d Noggin
+Noggin Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Playground Gamemaker Costume Sale Promo.png|Playground Gamemaker Sale Promo
+</gallery>
+===Stickers===
+<gallery>
+Sticker 12 (Sticker Symphony).png|Sticker 12 (Sticker Symphony)
+Sticker 21 (Summery Stickers).png|Sticker 21 (Summery Stickers)
+Sticker 121 (Summery Stickers).png|Sticker 121 (Summery Stickers)
+Sticker 103 (Stick(l)er for Detail).png|Sticker 103 (Stick(l)er for Detail)
+Sticker 41 (Winter Stickerland).png|Sticker 41 (Winter Stickerland)
+Sticker 61 (Winter Stickerland).png|Sticker 61 (Winter Stickerland)
+</gallery>
+
+===Concept Art===
+<gallery>
+Noggin Concept Art.png|Concept art
+Noggin Concept Art 2.jpg|Concept art 2
+Sticker 41 (Winter Stickerland).png|Sticker 41 (Winter Stickerland)
+</gallery>
+===Merchandise===
+<gallery>
+PlayMonster Noggin and Travelers' Sign Figures.jpg|PlayMonster Noggin and Travelers's Sign figures
+Commonwealth Noggin Plush.jpg|Commonwealth plush
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Noggin.jpg|[[Meet the Monsters]]
+Noggin Board Game Promo Card (Surfing).png|Promo Card
+Noggin Board Game Concept Art Promo Card.png|Promo Card with concept art
+Noggin (Furcorn's Jelly Dreams).png|Illustration on [[Furcorn's Jelly Dreams]]
+Noggin Playing (Furcorn's Jelly Dreams).png|Noggin in [[Furcorn's Jelly Dreams]] gameplay
+Noggin iOS sticker.gif|Thumbs Down Noggin(iOS sticker)
+Noggin holding a Tool box.png|Noggin holding a Tool box
+Shocked Noggin.png|Shocked
+Screen Shot 2022-12-30 at 8.47.51 PM.png|Sheet music for Plant/Air Island
+MSM Discord nonoggin.webp|The :nonoggin: emoji from the Official My Singing Monsters Discord Server. It uses the first frame of the Noggin iOS sticker.
+Marching Band Day.png|Marching Band Day
+Noggin's Back.png|Noggin's Back View
+Noggin Sprite Sheet.png|Noggin and [[Rare Noggin]]'s sprite sheet. This is one of the few sprite sheets officially shared by Big Blue Bubble<ref>https://youtu.be/8EUWrPMGzTU?si=M0VbHDkWhkzCEEcN</ref>
+</gallery>
+
+==Notes==
+*Noggin's name is based on another English word that means head, in reference to its method of making sound.
+*Originally, Noggin was called the "BumperStumper" in early designs for the game. This name was likely scrapped when the Monster was redesigned from a wooden log to a stone rock.<ref>https://mysingingmonsters.fandom.com/wiki/Noggin?diff=prev&oldid=4986</ref>
+*[[Knucklehead]] was inspired by Noggin's wooden concept art, as shown in the gallery above.
+*Noggin has the highest rate of income per bed of the Single-Element Natural Monsters.
+*Noggin is the only Single-Element Natural Monster that does not sing. This is similar to how [[Grumpyre]] is the only Single-Element [[Ethereal Monsters|Ethereal Monster]] that ''does'' sing.
+**Coincidentally, [[Stogg]] is the only instrumental Fire Double-Elemental, also featuring the Earth Element.
+*Noggin has the same beat/song on both [[Plant Island]] and [[Air Island]].
+*Noggin takes the shortest amount of time to hatch or breed out of any Monster, only taking 5 seconds.
+**It only takes 3 seconds if using an [[Breeding Structure|Enhanced Breeding Structure]] or [[Nursery|Enhanced Nursery]].
+*Noggin's name in Russian is "Барабамень" (pronounced as "Barabamen'"). This word is a portmanteau of "барабан" (pronounced as "Baraban," English: drum) and "камень" (pronounced as "Kamen'," English: rock/stone).
+**It also makes a reference to Noggin's design, which looks like a Drumstone.
+*Noggin's breeding time on the [[Natural Islands]] was reduced from 15 seconds to 5 seconds, around the time of SummerSong 2019. This was done to improve the Tutorial experience. Noggin's breeding time was then changed on every other Island, specifically [[Fire Haven]], to 5 seconds in [[version 2.3.4]].
+*On [[Faerie Island]] and [[The Continent]], Noggin uses its feet to make part of its sound.
+**Noggin has a second track on Faerie Island, which plays the same rhythm as [[Drumpler]] on said Island. However, while Track 2 ''is'' present in the [[Recording Studio]], it mistakenly uses Track 1's sound and animation instead.
+*Noggin currently plays the same track most times consecutively on a completed Island. It plays the same track through the entirety of [[Bone Island]], playing it 24 times before the song loops.
+**The second Monster to do this is [[Ziggurab]] on [[Amber Island]], playing the same track 12 times.
+*Noggin is the first (and only) Monster to play the same track through an entire song.
+**Prior to Amber Island Wave 2, Ziggurab also played the same track throughout the entire song, before more sections were added.
+*All three Noggin variants like Kayna.
+*Noggin and [[Carillong]] have the same three Decorations as [[Likes]]: the [[Travelers' Sign]], the [[Trumplite]], and the [[Fire Bush]].
+*Noggin on Composer Island has the same VSTs as Noggin on other Islands, such as Water and Gold.
+*With the release of the [[Mirror Earth Island]] song in version 4.4.0, there was an error where Noggin no longer played on the Island. This has since been fixed.
+* In [[Version History|version 5.7.0]], a previously unused track for Noggin was added onto Faerie Island.
+* On the [https://mysingingmonsters.fandom.com/wiki/Costumes#Single_Element HELPful Rings Costume], Noggin's fingers are positioned slightly higher compared to other costumes.
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Single}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Bone Island]]
+[[Category:Common Monsters]]
+[[Category:Composer Island]]
+[[Category:Earth Element]]
+[[Category:Earth Island]]
+[[Category:Faerie Island]]
+[[Category:Fire Haven]]
+[[Category:Gold Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Natural Monsters]]
+[[Category:Plant Island]]
+[[Category:Single Element Monsters]]
+[[Category:Tribal Island]]
+[[Category:Water Island]]
+[[pt-br:Cabeça-dura]]
+[[ru:Барабамень]]

@@ -1,0 +1,160 @@
+{{Infobox Monster
+|title                    = Epic Flowah
+|image                    = Epic Flowah.png
+|element1                 = Plant
+|element2                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Epic Flowah}}
+|msm portrait             = Epic Flowah
+|release date             = 2024-04-10
+|release version          = 4.2.0
+|island(s)                = {{IslandsList|Fire Haven|Light Island|Psychic Island|Amber Island|Mirror Light Island|Mirror Psychic Island}}
+|available                = Level 9
+|beds required            = 2
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|Epic Flowah|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Epic Dandidoo|Bulbo|Periscorp|Ziggurab|Woolabee|Krillby|Gnarls|Macho Monument|The Thunker|PU System}}
+|buying price gem         = 500
+|unlock price key         = 6
+|unlock price relic       = 24
+|selling price coin       = 375,000
+|selling price relic      = '''Amber:'''<br>15
+|placement xp             = 5,000
+|monster names            = {{List|infobox=True|Althumpa|Cacteye|Emaphyst|Howw'ie|Knucculent|Petalent|Rebrutia|Saiwauro|Thornsby|Welton}}
+|first discovered         = ElementalCollector2007
+|regular version          = {{Imagelink|Flowah}}
+|rare version             = {{Imagelink|Rare Flowah}}
+}}
+{{Quote|There's no stronger evidence of [[Flowah]]'s and [[Barrb]]'s family ties than their respective [[Epic Monsters|Epic forms]]. The already thistly Double-Element [[Fire Monsters|Fire Monster's]] arms and torso are covered in assorted succulents reminiscent of the [[Triple Element Monsters|Triple-Elemental's]] body morph. Besides the considerable weight and bulkiness they add to the Epic Flowah's physique, the spiky growths also pose a risk for poking others (and itself) in the eye as it contorts and flexes. What's more, they're incredibly prickly to the touch, so it's not uncommon to, at any given moment, see an Epic Flowah with bandages on its hands and a covered eye while it heals (although the Monster doesn't mind these being confused for it being tough and intimidating).|Monster Bio}}
+
+==Description==
+'''Epic Flowah''' is a Double-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is first unlocked on [[Fire Haven]]. It was added alongside [[Epic Barrb]] and [[Epic Jellbilly]] on April 10th, 2024, during [[version 4.2.0]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 17 hours long. Although an Epic Monster, Epic Flowah still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, Epic Flowah can only be obtained by successfully evolving a [[Flowah]] or a [[Rare Flowah]] that is at least level 4 via the Enhanced [[Crucible]]. Its successful evolution time is 17 hours long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Flowah''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Flowah is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Flowah.
+{{BreedingCombo|header=True|island=Fire Haven|Barrb|Shrubb|Top}}
+{{BreedingCombo/Entry|island=Light Island|Fiddlement|Gob}}
+{{BreedingCombo/Entry|island=Psychic Island|Rooba|Poppette|End}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|Epic Flowah|Epic Dandidoo|9|{{LikesIslands|Fire Haven}}|Bulbo|9|{{LikesIslands|Light Island}}|Periscorp|9|{{LikesIslands|Psychic Island}}|Ziggurab|9|{{LikesIslands|Amber Island}}|Woolabee|9|{{LikesIslands|Amber Island}}|Krillby|9|{{LikesIslands|Amber Island}}|Gnarls|9|{{LikesIslands|Amber Island|mystery=true}}|Macho Monument|23|{{LikesIslands|Fire Haven|Light Island|Psychic Island}}|The Thunker|30|{{LikesIslands|Fire Haven|Light Island|Psychic Island}}|PU System|26|{{LikesIslands|Fire Haven|Light Island|Psychic Island|mystery=true}}}}
+
+''Note: On [[Fire Haven]], [[Epic Dandidoo]] is only obtainable for a limited time, and it may not be possible to get Epic Flowah to 100% happiness. Also, on [[Amber Island]], all of Epic Flowah's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Epic Flowah's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Coins====
+{{IncomeTable|Coins
+|9|11|13|15|18|660
+|14|17|21|24|28|1,037
+|22|27|33|38|44|1,603
+|29|36|43|50|58|2,121
+|36|45|54|63|72|2,640
+|43|53|64|75|86|3,159
+|50|62|75|87|100|3,677
+|58|72|87|101|116|4,243
+|65|81|97|113|130|4,761
+|72|90|108|126|144|5,280
+|79|86|103|120|158|5,799
+|86|107|129|150|172|6,317
+|94|117|141|164|188|6,883
+|101|126|151|176|202|7,401
+|108|135|162|189|216|7,927
+|113|141|169|197|226|8,323
+|118|147|177|206|236|8,653
+|120|150|180|210|242|8,900
+|124|155|186|217|248|9,082
+|125|156|187|218|250|9,182
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|1.98|2.47|2.97|3.46|3.96|2
+|2.16|2.7|3.24|3.78|4.32|2
+|2.19|2.74|3.29|3.83|4.38|2
+|2.27|2.84|3.4|3.97|4.54|3
+|2.36|2.95|3.54|4.13|4.72|3
+|2.43|3.04|3.64|4.25|4.86|3
+|2.52|3.15|3.78|4.41|5.04|3
+|2.61|3.26|3.91|4.57|5.22|3
+|2.7|3.38|4.05|4.72|5.4|3
+|2.79|3.49|4.18|4.88|5.58|3
+|2.9|3.62|4.35|5.07|5.8|4
+|2.99|3.74|4.49|5.23|5.98|4
+|3.09|3.86|4.64|5.41|6.18|4
+|3.21|4.01|4.82|5.62|6.42|4
+|3.32|4.15|4.98|5.81|6.64|4
+|3.44|4.3|5.16|6.02|6.88|4
+|3.56|4.45|5.34|6.23|7.12|4
+|3.68|4.6|5.52|6.44|7.36|4
+|3.81|4.76|5.72|6.67|7.62|5
+|3.95|4.94|5.93|6.91|7.9|5
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Maulch|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicFlowahIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicFlowah.gif|[[Mute]]d Epic Flowah
+EpicFlowahEvolution.gif|[[Evolution]] animation
+Epic Flowah Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Flowah and Epic Barrb Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Epic Flowah (4.13.24).jpg|Epic Flowah presenting the Monsterple Choice pop quiz
+National Burger Day.jpg|National Burger Day
+</gallery>
+
+==Notes==
+*Epic Flowah and [[Epic Barrb]] are the first and only Epic Fire Monsters to release in pairs in a Quintessence.
+**It being released in pairs was first teased in the [[Eggs-Travaganza]] 2024 Monster-Handler Short, where one of the drawings on [[Blabbit]]'s bulletin board says two for one, written in [[Monstrous]].
+*Epic Flowah and Epic Barrb were the first two Epic Monsters from the same class to release together since [[Epic Quarrister]] and [[Epic Oaktopus]].
+**However, Epic Flowah and Epic Barrb were the first two Epic Monsters to release on the same Breeding Island ([[Fire Haven]]) since [[Epic Mammott]] and [[Epic Potbelly]].
+*Epic Flowah, [[Epic Barrb]], and [[Epic Jellbilly]] were the first three Epic Monsters to all release at once.
+*Epic Flowah (on Fire Haven) is the second Epic Monster and third Monster overall to like another Epic, the first being [[Epic Glowl]] and the second being [[Hyehehe]].
+*Epic Flowah is the last Epic Double-Element Monster to be on [[Fire Haven]].
+
+{{Navbox Monsters|Fire|Double|Epic}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Amber Island]]
+[[Category:Double Element Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Fire Element]]
+[[Category:Fire Haven]]
+[[Category:Fire Monsters]]
+[[Category:Light Island]]
+[[Category:Plant Element]]
+[[Category:Psychic Island]]
+[[Category:Vocalist Monsters]]
+[[ru:Цветак#Эпический]]

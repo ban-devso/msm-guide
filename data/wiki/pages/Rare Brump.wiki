@@ -1,0 +1,102 @@
+{{Infobox Monster
+|title                 = Rare Brump
+|image                 = Rare Brump.png
+|element1              = Electricity
+|class                 = Rare
+|subclass              = Supernatural
+|msm portrait          = Rare Brump
+|release date          = 2023-04-05
+|release version       = 3.9.0
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 2 x 2
+|selling price coin    = 175,000 
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox}}
+|negative polarity from= Rare Blipsqueak
+|positive polarity from= Rare Fleechwurm
+|negative polarity to  = Rare Astropod
+|positive polarity to  = Rare Poewk
+|unlock price key      = 2
+|fill price gem        = 400
+|fill price wildcard   = 8
+|limit                 = 3
+|first discovered      = haydenkimmet13
+|monster names         = See [[Brump]]
+|regular version       = {{Imagelink|Brump}}
+|epic version          = {{Imagelink|Epic Brump}}
+}}
+{{Quote|As if [[Brump]] could get any grosser... presenting the Rare Brump! As before, its Zapped egg parentage is evident in its physical manifestation, but additional quirks have developed as well. The skin of the Rare Brump is coated in a noxious venom, and it's believed that this meant to be an aposematic warning, a form of advertising that an animal is not worth eating. Trust us, Rare Brump, no one is trying to eat you.|Monster Bio}}
+
+==Description==
+'''Rare Brump''' is a [[Rare Monsters|Rare]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Anglow]], [[Pinghound]], [[Rare Zynth]], [[Rare Dwumrohl]], [[Rare Poewk]], and [[Rare Thwok]] on April 5th, 2023, during [[version 3.9.0]]. As a Rare Wublin, it is obtained by evolving an awakened Common [[Brump]] by spending 2 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Rare Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+Rare Brump is obtained by evolving its Common variant using 2 Keys ({{Keys}}). Then, you will be able to fill up the Wublin again, using eggs of the Rare variant of the Common Monster. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Rare Furcorn|3|Rare Fwog|1}}
+{{DiamondFilling|Rare Wublin|400|8}}
+
+==Income==
+{{IncomeHeader/Wublin|rare|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Rare Brump is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Rare Brump's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|33.20%
+|31.15%
+|32.95%
+|2.70%
+|1,557
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Rare Blipsqueak|Rare Fleechwurm|Rare Astropod|Rare Poewk}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareBrumpIdle.gif|[[Idle Animations|Idle animation]]
+RareBrumpEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedRareBrump.gif|[[Mute]]d Rare Brump
+Rare Brump Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 136 (Stick(l)er for Detail).png|Sticker 136 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Rare Brump (4.15.23).jpg|Rare Brump presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Like its Common variant, Rare Brump resembles the Monsters required to activate it. Its [[Furcorn]] headstalks now resemble [[Rare Furcorn]]'s, and its lower body is now a yellowish-orange to resemble [[Rare Fwog]].
+**Unlike its Common variant, Rare Brump distinctively has two colors throughout its body, due to Rare Furcorn and Rare Fwog having different colors from one another, unlike Common Furcorn and Fwog which have more similar colors.
+*Rare Brump was the first Rare Wublin to be a vocalist.
+*Rare Brump has the lowest Key cost to be evolved out of all of the Rare Wublins.
+*Rare Brump's coloration and feet could be a reference to a part of the Questions segment in [[List of My Singing Monsters Live Episodes#Episode #052 - Friday November 1st, 2019|My Singing Monsters Live - Episode #052]], in which [[Monster-Handler Matt]] discussed the possibility of variants of the Wublins existing, imagining a hypothetical scenario in which the Wubbox creates a "very unique kind of Brump" that "is orange" and has "Tweedle feet".
+*When [[PongPing]] was teased in the [[Login Screen]], many fans thought it was Rare Brump.
+**Coincidentally, [[Rare PongPing]] was originally going to be released on April 5th, but it was delayed due to the Facebook problem. Instead, the first 5 Rare Wublins released, including Rare Brump.
+
+{{Navbox Monsters|Supernatural|Rare}}
+[[Category:Supernatural Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Брамп#Редкий]]

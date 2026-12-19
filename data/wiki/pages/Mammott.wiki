@@ -1,0 +1,477 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Mammott
+|image               = <gallery>
+Mammott.png|Current Design
+Mammott (Old Design).png|Old Design
+</gallery>
+|element1            = Cold
+|class               = Natural
+|egg                 = {{Egg|Mammott}}
+|msm portrait        = Mammott
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Plant Island|Cold Island|Air Island|Earth Island|Shugabush Island|bbli$zard Island|The Colossingum|Gold Island|Fire Oasis|Light Island|Faerie Island|Tribal Island|Composer Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Earth Island|Mirror Light Island|Mirror Faerie Island}}
+|available           = Level 2
+|beds required       = 1
+|size                = 2 x 2
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Fwog|Quibble|Entbrat|Quarrister|Stogg|Pluckbill|Meldablend|Bottomless Pit|Stritch Skin}}
+|liked by            = {{LikesList|Fwog|Quibble|Entbrat|Quarrister|Stogg|Pluckbill|Shugavox|Rare Mammott|Rare Noggin|Rare Toe Jammer|Rare Potbelly|Rare Tweedle|Rare Kayna}}
+|buying price coin   = 300
+|buying price coin 2 = '''Composer:'''<br>2,000
+|buying price gem 3  = '''Shugabush/bbli$zard:'''<br>250
+|buying price gem 4  = '''Colossingum:'''<br>25
+|selling price coin  = 225
+|selling price coin 2= '''Composer:'''<br>1,500
+|costumes            = {{CostumesList|Belt of Belting|Water Buff-a-low|Off the Cuffs|Bunce Cap|Automammotton|Fandemonium Duds|Playground Sloth|Playground Panda|Stentorian Skeleton|Father Yay|Mam-maillot|Sea Sharp|"Bill"|Clubbox HypeMon|1derland Cotton Candy|Waveform Merch|Pomily Family Band Merch|BlitherPhish Merch|LVX LVMENZ Merch|Rapture in Ruins Merch}}
+|placement xp        = 150
+|monster names       = {{List|infobox=True|Beavum|Chewy|Cuddles|Feets|Fluffy|Fuzzles|Galloch|Garth|Hank|Mondo|Neva|Perdita|Squatch|Stampy|Vern}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Mammott}}
+|epic version        = {{Imagelink|Epic Mammott}}
+|dawn of fire version= {{Imagelink/DoF|Mammott|Young|size=60px}}
+|composer version    = {{Imagelink|Mammott|Composer|size=60px}}
+|playground version  = {{Imagelink|Mammott|Playground|size=60px}}
+|karaoke version     = {{Imagelink|Mammott|Karaoke|size=60px}}
+}}
+{{Quote|Mammotts' luxurious fur ensures that these [[Cold Element|Cold]] elementals are never chilly. Tangles, however, are an ongoing issue. Their resonant anthem celebrates blizzards and frosted windows. Mammotts do not shovel snow.|Monster Bio}}
+
+==Description==
+'''Mammott''' is the Single-Element Monster of [[Cold Element|Cold]], and is first unlocked in the game's tutorial. It is obtained by purchasing in the Market for 300 Coins ({{Coins}}). By default, its incubation time is 2 minutes long. As a Single-Elemental, Mammott does not have a high Coin production. The [[Goals|Goal]] for placing your first Mammott rewards the player with 350 Coins ({{Coins}}) and 150 Experience ({{XP}}). Additionally, placing a Mammott on [[Gold Island]] for the first time rewards the player with 1,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio samples:
+
+Bom (Memory Game; Plant Island): [[File:Mammott Memory Sample.mp3]]
+
+Hey-oh (Air Island): [[File:Mammott Air.mp3]]
+
+Voice actor: [[Matthew Stewart|Matthew J. Stewart]] ({{Cold Island}},{{Earth Island}},{{Shugabush Island}},{{bbli$zard Island}},{{Gold Island}}); [[Dave Kerr]]<ref>[[File:Davedoesvoicemammotonsomeislandshereisyourproof.png|thumb]]
+</ref> ({{Plant Island}},{{Cold Island}},{{Air Island}},{{Earth Island}},{{Fire Oasis}},{{Light Island}},{{Faerie Island}},{{Shugabush Island}},{{Tribal Island}},{{Gold Island}})
+
+Mammott typically sings "bum" or "bom" to the bassline of its Island's song. This is true for every island except [[Air Island]], on which it sings "hey-oh" as a compliment to the bassline. Mammott's vocal range encompasses G1 through G#3, making its voice type bass.
+
+===Note Sheet===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Plant Island}}
+|[[File:Mammot plant island sheet music.png|left|thumb|250px]]
+|-
+|{{IslandLink|Cold Island}}
+|[[File:Mammott cold island sheet music.png|left|thumb|250px]]
+|-
+|{{IslandLink|Air Island}}
+|[[File:Mammott air island sheet music.png|left|thumb|250px]]
+|-
+|{{IslandLink|Earth Island}}
+|[[File:Mammott earth island sheet music.png|left|thumb|250px]]
+|-
+|{{IslandLink|Fire Oasis}}
+|[[File:Mammott fire oasis sheet music.png|left|thumb|250px]]
+|-
+|{{IslandLink|Shugabush Island}}
+|G, A G D, C C
+|-
+|{{IslandLink|bbli$zard Island}}
+|Track 1: E, E, E, D#
+Track 2: E, D#, G#
+|-
+|{{IslandLink|Light Island}}
+|Track 1: B♭, F B♭, B♭, F B♭, B♭, F B♭, B♭, F B♭, F
+Track 2: E♭, G E♭, E♭, G E♭, B♭, F B♭, B♭, F B♭
+Track 3: F, F F C, F, F F C, B♭, F B♭, B♭, F B♭
+|-
+|{{IslandLink|Faerie Island}}
+|Track 1: C, C C C B (x2)
+|-
+|{{IslandLink|Tribal Island}}
+|A♭ A♭ A♭, C C C, B♭ B♭ B♭, B♭ B♭ B♭
+|-
+|{{IslandLink|Gold Island}}
+|D D, D A A, B B, B F♯ F♯, F♯ G G, A A, G D D, D A A
+|}
+
+==Breeding==
+Being a Single-Elemental Natural, Mammott has no specific breeding combination. Instead, it must be purchased in the [[Market]] at level 2 for 300 Coins ({{Coins}}). After a Mammott is owned, another Mammott may be bred as a result of breeding failure while trying to breed a Mammott with another Monster that isn't a Natural Single-Elemental. Although any other Monster may be used, combinations using a Quad-Elemental will result in a Mammott 100% of the time. Examples of this include:
+{{BreedingCombo|Entbrat|Mammott|Top}}
+{{BreedingCombo/Entry|Deedge|Mammott|note=This combination can only be used on [[Cold Island]] and not [[Shugabush Island]].}}
+{{BreedingCombo/Entry|Riff|Mammott|note=This combination can only be used on [[Air Island]] and not [[bbli$zard Island]].}}
+{{BreedingCombo/Entry|Quarrister|Mammott}}
+{{BreedingCombo/Entry|Sneyser|Mammott}}
+{{BreedingCombo/Entry|Blow't|Mammott}}
+{{BreedingCombo/Entry|Pladdie|Mammott|End}}
+
+On [[Shugabush Island]], Mammott must either be purchased with Diamonds or teleported from any of the Natural Islands (It cannot be teleported from the Fire or Magical Islands.) it is found once it reaches level 15. After a Mammott is owned on Shugabush Island, another Mammott may then be bred as a result of breeding failure while trying to breed a [[Shugarock]], which has only one combination:
+{{BreedingCombo|Shugabush|Mammott}}
+
+On [[bbli$zard Island]], Mammott must either be purchased with Diamonds or teleported from any other Natural Island (It cannot be teleported from the Fire or Magical Islands.) once it reaches level 15. After a Mammott is owned on bbli$zard Island, another Mammott may be bred as a result of breeding failure while trying to breed a [[bb$enior]], which has only one combination:
+
+There is one breeding combination on bbli$zard Island if you already have a Mammott:
+{{BreedingCombo|bbli$zard|Mammott}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant; and much like most Rares, a Mammott can be bred with its Rare variant, which will always result in another Mammott. However, it works the same as if using a Quad-Elemental, therefore never resulting in another Rare Mammott.
+{{BreedingCombo|Mammott|Rare Mammott}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Doubles -->
+{{UsedInBreeding/Entry|Noggin|Drumpler}}
+{{UsedInBreeding/Entry|Noggin|Rare Drumpler}}
+{{UsedInBreeding/Entry|Toe Jammer|Maw}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Maw}}
+{{UsedInBreeding/Entry|Potbelly|Furcorn}}
+{{UsedInBreeding/Entry|Potbelly|Rare Furcorn}}
+{{UsedInBreeding/Entry|Tweedle|Pango}}
+{{UsedInBreeding/Entry|Tweedle|Rare Pango}}
+{{UsedInBreeding/Entry|Kayna|Boskus}}
+{{UsedInBreeding/Entry|Kayna|Rare Boskus}}
+{{UsedInBreeding/Entry|Floot Fly|Squot}}
+{{UsedInBreeding/Entry|Floot Fly|Rare Squot}}
+{{UsedInBreeding/Entry|Fluoress|Bulbo}}
+{{UsedInBreeding/Entry|Fluoress|Rare Bulbo}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Fwog|T-Rox}}
+{{UsedInBreeding/Entry|Fwog|Rare T-Rox}}
+{{UsedInBreeding/Entry|Shrubb|Clamble}}
+{{UsedInBreeding/Entry|Shrubb|Rare Clamble}}
+{{UsedInBreeding/Entry|Oaktopus|Bowgart}}
+{{UsedInBreeding/Entry|Oaktopus|Rare Bowgart}}
+{{UsedInBreeding/Entry|Quibble|Congle}}
+{{UsedInBreeding/Entry|Quibble|Rare Congle}}
+{{UsedInBreeding/Entry|Dandidoo|Thumpies}}
+{{UsedInBreeding/Entry|Dandidoo|Rare Thumpies}}
+{{UsedInBreeding/Entry|Cybop|PomPom}}
+{{UsedInBreeding/Entry|Cybop|Rare PomPom}}
+{{UsedInBreeding/Entry|Phangler|Wynq}}
+{{UsedInBreeding/Entry|Phangler|Rare Wynq}}
+{{UsedInBreeding/Entry|Glowl|Woolabee}}
+{{UsedInBreeding/Entry|Glowl|Rare Woolabee}}
+{{UsedInBreeding/Entry|Stogg|Ziggurab}}
+{{UsedInBreeding/Entry|Stogg|Rare Ziggurab}}
+{{UsedInBreeding/Entry|Flowah|Sooza}}
+{{UsedInBreeding/Entry|Flowah|Rare Sooza}}
+{{UsedInBreeding/Entry|Gob|Spytrap}}
+{{UsedInBreeding/Entry|Gob|Rare Spytrap}}
+{{UsedInBreeding/Entry|Pluckbill|Fiddlement}}
+{{UsedInBreeding/Entry|Pluckbill|Rare Fiddlement}}
+{{UsedInBreeding/Entry|HippityHop|Cantorell}}
+{{UsedInBreeding/Entry|HippityHop|Rare Cantorell}}
+{{UsedInBreeding/Entry|Wimmzies|Clavi Gnat}}
+{{UsedInBreeding/Entry|Wimmzies|Rare Clavi Gnat}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Pummel|Entbrat}}
+{{UsedInBreeding/Entry|Pummel|Rare Entbrat}}
+{{UsedInBreeding/Entry|Spunge|Deedge}}
+{{UsedInBreeding/Entry|Spunge|Rare Deedge}}
+{{UsedInBreeding/Entry|Scups|Riff}}
+{{UsedInBreeding/Entry|Scups|Rare Riff}}
+{{UsedInBreeding/Entry|Reedling|Quarrister}}
+{{UsedInBreeding/Entry|Reedling|Rare Quarrister}}
+{{UsedInBreeding/Entry|Whaddle|Sneyser}}
+{{UsedInBreeding/Entry|Whaddle|Rare Sneyser}}
+{{UsedInBreeding/Entry|TooToo|Blow't}}
+{{UsedInBreeding/Entry|TooToo|Rare Blow't}}
+{{UsedInBreeding/Entry|Bridg-it|Pladdie}}
+{{UsedInBreeding/Entry|Bridg-it|Rare Pladdie}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Shugabush|Epic PomPom}}
+{{UsedInBreeding/Entry|Shugabush|Shugarock}}
+{{UsedInBreeding/Entry|Shugabush|Rare Mammott}}
+{{UsedInBreeding/Entry|bbli$zard|bb$enior}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Mammott|Entbrat|9|{{LikesIslands|Plant Island}}|Quibble|7|{{LikesIslands|Cold Island|Air Island|Fire Oasis|Shugabush Island}}|Quarrister|9|{{LikesIslands|Earth Island}}|Fwog|7|{{LikesIslands|Plant Island|Air Island|bbli$zard Island}}|Pluckbill|9|{{LikesIslands|Light Island}}|Stogg|9|{{LikesIslands|Faerie Island}}|Meldablend|5||Bottomless Pit|18||Stritch Skin|6|{{LikesIslands|mystery=true}}|||}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Mammott|Fwog|{{LikesIslands|Plant Island|Air Island|bbli$zard Island}}|Entbrat|{{LikesIslands|Plant Island}}|Quibble|{{LikesIslands|Cold Island|Air Island|Fire Oasis|Shugabush Island}}|Quarrister|{{LikesIslands|Earth Island}}|Pluckbill|{{LikesIslands|Light Island}}|Stogg|{{LikesIslands|Faerie Island}}|Shugavox|{{LikesIslands|Shugabush Island}}|Rare Mammott||Rare Noggin|{{LikesIslands|Plant Island|Air Island|Earth Island|Faerie Island}}|Rare Toe Jammer|{{LikesIslands|Plant Island|Cold Island|Air Island|Fire Oasis}}|Rare Potbelly|{{LikesIslands|Plant Island|Cold Island|Earth Island|Light Island|Shugabush Island}}|Rare Tweedle|{{LikesIslands|Cold Island|Air Island|Earth Island|Fire Oasis}}|Rare Kayna|{{LikesIslands|Fire Oasis|Light Island|Faerie Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Mammott|Water Buff-a-low}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||October 30th, 2020<br>{{Version|3.0.2}}
+|-
+|{{Imagelink|Mammott|Off the Cuffs}}||'''Full'''<br>22 {{Diamonds}}<br>75 {{Medals}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||June 23rd, 2021<br>{{Version|3.2.0}}
+|-
+|{{Imagelink|Mammott|Belt of Belting}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||September 4th, 2020<br>{{Version|3.0.0}}
+|-
+|{{Imagelink|Mammott|Bunce Cap}}||'''Full'''<br>52 {{Diamonds}}<br>'''Discounted'''<br>35 {{Diamonds}}||65,625 {{Coins}}||December 11th, 2020<br>{{Version|3.0.3}}
+|-
+|{{Imagelink|Mammott|Fandemonium Duds}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||March 12th, 2021<br>{{Version|3.0.5}}
+|-
+|{{Imagelink|Mammott|Playground Sloth}}||5 {{Diamonds}}||9,375 {{Coins}}||November 10th, 2021<br>{{Version|3.3.2}}
+|-
+|{{Imagelink|Mammott|Playground Panda}}||10 {{Diamonds}}||18,750 {{Coins}}||September 18th, 2024<br>{{Version|4.4.0}}
+|-
+|{{Imagelink|Mammott|Automammotton|Creator}}||25,000 {{Coins}}||18,750 {{Coins}}||September 1st, 2022<br>{{Version|3.7.0}}
+|-
+|{{Imagelink|Mammott|Stentorian Skeleton|Spooktacle}}||20 {{Diamonds}}||37,500 {{Coins}}||October 13th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|Mammott|Father Yay|Festival of Yay}}||20 {{Diamonds}}||37,500 {{Coins}}||December 8th, 2021<br>{{Version|3.3.3}}
+|-
+|{{Imagelink|Mammott|Mam-maillot|SummerSong}}||20 {{Diamonds}}||37,500 {{Coins}}||July 9th, 2025<br>{{Version|4.8.4}}
+|-
+|{{Imagelink|Mammott|Sea Sharp|Life-Formula}}||20 {{Diamonds}}||37,500 {{Coins}}||June 4th, 2025<br>{{Version|4.8.3}}
+|-
+|{{Imagelink|Mammott|"Bill"}}||Purchase the Deluxe Anniversary Pack<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||September 3rd, 2025<br>{{version|4.9.0}}
+|-
+|{{Imagelink|Mammott|Clubbox HypeMon}}||Purchase the Lyriqal Legendary Bundle Pack<br>50 {{Diamonds}} afterwards||??? {{coins}}||April 30th, 2026<br>{{Version|5.4.0}}
+|-
+|{{Imagelink|Mammott|1derland Cotton Candy}}||Complete "Cloverspell" in [[Sticker Album|Sticker Symphony]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Mammott|Waveform Merch}}||Redeem with Codes<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||September 21st, 2026<br>{{Version|5.7.0}}
+|-
+|{{Imagelink|Mammott|Pomily Family Band Merch}}||Redeem with Codes<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||September 7th, 2026<br>{{Version|5.7.0}}
+|-
+|{{Imagelink|Mammott|BlitherPhish Merch}}||Redeem with Codes<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||September 14th, 2026<br>{{Version|5.7.0}}
+|-
+|{{Imagelink|Mammott|LVX LVMENZ Merch}}||Redeem with Codes<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||July 15th, 2026<br>{{Version|5.5.0}}
+|-
+|{{Imagelink|Mammott|Rapture in Ruins Merch}}||Redeem with Codes<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||October 7th, 2026<br>{{Version|5.7.2}}
+|-
+|{{Imagelink|Mammott|Albuquirky! Merch}}||Redeem with Codes<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||December 9th, 2026<br>{{Version|5.8.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 3| 3| 4| 5| 6| 30
+| 5| 6| 7| 8|10| 48
+| 7| 8|10|12|14| 72
+|10|12|15|17|20| 96
+|12|15|18|21|24|120
+|14|17|21|24|28|144
+|17|21|25|29|34|168
+|19|23|28|33|38|192
+|22|27|33|38|44|216
+|24|30|36|42|48|240
+|26|32|39|45|52|264
+|29|36|43|50|58|288
+|31|38|46|54|62|312
+|34|42|51|59|68|336
+|36|45|54|63|72|360
+|37|46|55|64|74|378
+|39|48|58|68|78|393
+|40|50|60|70|80|404
+|41|51|61|71|82|413
+|41|51|61|71|82|417
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Bona-Petite|10|Dwumrohl|8}}
+{{ZappingEggs|Celestials|Glaishur|40|Vhamp|35|Loodvigg|25|Plixie|25|Scaratar|25|Galvana|10}}
+{{ZappingEggs|Vessels|end=True|Kayna|10}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset.
+
+==Gallery==
+===In-Game===
+<div class="mw-collapsible mw-collapsed custom-button">
+<gallery>
+MammottIdle.gif|[[Idle Animations|Idle animation]]
+MutedMammott.gif|[[Mute]]d Mammott
+Mammott Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+1derland Cotton Candy & Bar Avatar.png|The avatar of Mammott and [[Furcorn]] in their 1derland Costumes.
+bbli$zard Island Release Promo.png|bbli$zard Island Release Promo including Mammott among other monsters.
+Pomily Family Band Merch Costume Release Promo.png|Pomily Family Band Merch Release Promo
+BlitherPhish Merch Costume Release Promo.png|BlitherPhish Merch Release Promo
+Waveform Merch Costume Release Promo.png|Waveform Merch Release Promo
+LVZ LVMENZ Merch Sale Promo.png|LVZ LVMENZ Merch Sale Promo
+</gallery>
+</div>
+
+===Stickers===
+<div class="mw-collapsible mw-collapsed custom-button">
+<gallery>
+Sticker 73 (Summery Stickers).png|Sticker 73 (Summery Stickers)
+Sticker 82 (Summery Stickers).png|Sticker 82 (Summery Stickers)
+Sticker 18 (Stick(l)er for Detail).png|Sticker 18 (Stick(l)er for Detail)
+Sticker 35 (Stick(l)er for Detail).png|Sticker 35 (Stick(l)er for Detail)
+Sticker 40 (Stick(l)er for Detail).png|Sticker 40 (Stick(l)er for Detail)
+Sticker 71 (Stick(l)er for Detail).png|Sticker 71 (Stick(l)er for Detail)
+Sticker 103 (Stick(l)er for Detail).png|Sticker 103 (Stick(l)er for Detail)
+Sticker 104 (Stick(l)er for Detail).png|Sticker 104 (Stick(l)er for Detail)
+Sticker 107 (Stick(l)er for Detail).png|Sticker 107 (Stick(l)er for Detail)
+Sticker 124 (Stick(l)er for Detail).png|Sticker 124 (Stick(l)er for Detail)
+Sticker 3 (Winter Stickerland).png|Sticker 3 (Winter Stickerland)
+Sticker 71 (Winter Stickerland).png|Sticker 71 (Winter Stickerland)
+Sticker 94 (Winter Stickerland).png|Sticker 94 (Winter Stickerland)
+Sticker 113 (Winter Stickerland).png|Sticker 113 (Winter Stickerland)
+Sticker 116 (Winter Stickerland).png|Sticker 116 (Winter Stickerland)
+</gallery>
+</div>
+
+===Concept Art===
+<div class="mw-collapsible mw-collapsed custom-button">
+<gallery>
+Mammott Concept Art.png|Early version of Mammott
+Mammott Concept Art 2.png|Another early version of Mammott
+Mammott Concept Art 3.png|Prototype Mammott, later re-used for the "Sea Sharp" costume
+Mammott (Automammotton) Concept Art.png|Concept art of Automammotton
+</gallery>
+</div>
+===Merchandise===
+<div class="mw-collapsible mw-collapsed custom-button">
+<gallery>
+Mammott Icon T-Shirt.jpg|Mammott App Icon T-Shirt
+Mammott Plush Ad (December 2014).jpg|Discontinued plush promo (version 1)
+Mammott Plush (Discontinued - Version 1).png|Discontinued plush (Version 1)
+Mammott Ugly Holiday T-Shirt.jpg|Mammott Ugly Holiday T-shirt
+Mammott Plush (Discontinued - Version 2).png|Discontinued plush (Version 2)
+FanWraps Mammott Window Decal.jpg|FanWraps window decal
+Mammott Pendant.jpg|Pendant
+Mammott Icon Phone Case.jpg|Mammott phone case
+PlayMonster Mammott and Meldablend Figures.jpg|PlayMonster Mammott and Meldablend figures
+PlayMonster Spooktacle Mammott and Travelers' Sign Figures.jpg|Spooktacle PlayMonster Mammott and Spooktacle Travelers' Sign figures
+Mammott Face Mask.jpg|Face mask
+Mammott Hood.png|Hood
+Monster Hood Merch Promo.png|Hood promo
+Commonwealth Mammott Plush.jpg|Commonwealth plush
+Youtooz Mammott Plush.png|Youtooz plush
+</gallery>
+</div>
+===Parodies===
+<div class="mw-collapsible mw-collapsed custom-button">
+<gallery>
+Cookie Run Video Game Parody.png|A [[wikipedia:Cookie Run|Cookie Run]] parody: Monster Run
+Home Alone Film Parody (December 2022).jpg|A ''[[wikipedia:Home Alone|Home Alone]]'' parody: Bom Alone
+Minecraft Video Game Parody.jpg|A ''[[wikipedia:Minecraft|Minecraft]]'' parody: Moncraft
+Jujutsu Kaisen Book Parody.jpg|A ''[[wikipedia:Jujutsu Kaisen|Jujutsu Kaisen]]'' parody.
+Mario Kart 8 Video Game Parody.jpg|A ''[[wikipedia:Mario Kart 8|Mario Kart 8]]'' parody: My Singing Monsters 8
+</gallery>
+</div>
+===Other===
+<div class="mw-collapsible mw-collapsed custom-button">
+<gallery>
+Mammott (Fan Kit).png|Fan Kit alternate Design with a wider mouth
+Mammott (Old Alternate).png|Fan Kit Alternate Design
+Meet the Monsters Mammott.jpg|[[Meet the Monsters]]
+Mammott (Furcorn's Jelly Dreams).png|[[Furcorn's Jelly Dreams]] artwork
+Mammott (Playground).png|Mammott's appearance in [[My Singing Monsters Playground]]
+Mammott TSM.png|Mammott render for [[Those Singing Monsters]]
+Mammott MSMF.png|Mammott's appearance from [[My Singing Monsters: Fandemonium]]
+Mammott (Pixel Dodgers Game).png|Mammott's appearance in Pixel Dodgers
+Mammott Board Game Promo Card (Maestro).png|Conductor Mammott Card
+Mammott Board Game Promo Card (Water Buff-a-low).png|Mammott Water Buff-a-low Card
+Mammott Board Game Concept Art Promo Card.png|Mammott Concept Art Card
+Mammott Board Game Concept Art Promo Card 2.png|Mammott Concept Art Card 2
+Mammott (My Mammott).png|Mammott's appearance in [[My Mammott]].
+Happy Mammott (My Mammott).jpg|Happy Mammott from My Mammott
+Grimacing Mammott (My Mammott).png|Mammott emoting in My Mammott
+Sad Mammott (My Mammott).png|Upset Mammott in My Mammott
+Mammott Dancing (My Mammott).gif|Mammott doing a dance in [[My Mammott]]
+Monstroglyphics-01-Mammott.png|Mammott [[Monstroglyphics]] 
+Holiday Carols Creative Contest Promo.png|Caroling Mammotts
+Mammott signature.png|Mammott's signature
+Chill Mammott.png|Mammott in Chill Monster Vibes - Monster Beats to Study/Relax
+Chill Mammott Cookie.png.png|A screenshot of Mammott about to eat cookies
+Party Hat Mammott.png|Mammott with a party hat
+Mammott holding a Egg.png|Mammott holding a Egg
+Mammott looking to the left.png|Mammott Side view
+Pluckbill Dental Care.jpg|Monsters flossing with Pluckbill's strings
+Add Me! Friend Code Promo.png|Monsters advertising friend codes
+Mammott Animated iOS Sticker.png|Thumbs up Mammott (iOS sticker)
+Mammott Emoji iOS Sticker.png|Mammott emoji (iOS sticker)
+Pop Quiz - Mammott (4.9.22).jpg|Mammott presenting the Monsterple Choice pop quiz
+Pop Quiz - Father Yay (12.23.23).jpg|Mammott as Father Yay presenting the Monsterple Choice pop quiz
+SnowboardingMammott_Phone.jpg|Snowboarding Mammott wallpaper
+Monster Mythos S1E6 - Stentorian Skeleton.jpg|Skeleton Mammott in [[Monster Mythos]]
+Screen Shot 2021-02-09 at 12.06.34 AM.png|Sheet music
+Mammott and Rare Wynq Abomination.jpeg|Mammott in the MSM WebShop logo, with [[Rare Wynq]]'s hairstyle
+Mammott the ma'am.png|Mammott In the [[Fyre Oasys Festyval]]
+My Mammott Godzilla Parody.png|My Mammott promotional image as a Godzilla parody
+Old and New Comparison Social Media Post.jpeg|The evolution of My Singing Monsters, with Mammott being the first set of Monsters released.
+Confusedmammott.png|The :confusedmammott: emoji from the My Singing Monsters Official Discord Server
+Crymammott.png|The :crymammott: emoji from the My Singing Monsters Official Discord Server
+MSM_Discord_mammottshades.webp|The :mammottshades: emoji from the My Singing Monsters Official Discord Server
+Mammottstare.png|The :mammottstare: emoji from the My Singing Monsters Official Discord Server
+Thumbsupmammott.png|The :thumbsupmammott: emoji from the My Singing Monsters Official Discord Server
+Mammott Griddy.gif|Mammott hitting the griddy (A sticker in the MSM Discord Server)
+Mammott Wave.gif|Mammott waving (A sticker in the MSM Discord Server)
+Peace Out Mammott.gif|Mammott pulling a peace sign and disappearing (A sticker in the MSM Discord Server)
+Opposite Day.png|Opposite Day
+International Dance Day.png|International Dance Day
+Mammott Family Picture.jpg|Mammott in a picture with its young, Rare, and Epic variants
+Uncle Mammott.png|A Mammott posing like [[wikipedia:Uncle Sam|Uncle Sam]]
+Mammott back view.png|Mammott Back view
+Plucks of the Cradle - Mammott Eating Pickles.png|Mammott eating pickles in a dream in [[Community Collaboration|Plucks of the Cradle]]
+Mammott Sprite Sheet.png|Mammott and [[Rare Mammott]]'s sprite sheet. This is one of the few sprite sheets officially shared by Big Blue Bubble<ref>https://youtu.be/8EUWrPMGzTU</ref>
+Mammott (bbli$zard Island Music Video).png|Mammott, as it appeared in the [[bbli$zard Island]] music video
+LinkedIn Art Manager Monsters.jpg|Promotional image from Big Blue Bubble's LinkedIn, featuring Mammott among other Monsters
+</gallery>
+</div>
+
+==Notes==
+*Mammott's name comes from the extinct elephant-like animal, the [[wikipedia:Mammoth|mammoth]], or the genus ''Mammut'', which includes the [[wikipedia:Mastodon|mastodon]]. Like both of these animals, Mammotts have furry coats and an affinity to cold.
+**It, [[Drummidary]], [[Maggpi]], and [[Wheezel]] are the only Monsters that are named after animals they do not resemble, with the latter three respectively being a dromedary camel, a magpie, and a weasel.
+**Coincidentally, the Cold Top Boss [[Tuskski]] is actually based on the mammoth.
+**The name "''Mammott''" was pitched by Amanda, a receptionist at [[Big Blue Bubble Inc.|Big Blue Bubble]].<ref>https://youtu.be/WNlp4hY9RIc?si=nObWO7tabB_ClKeQ&t=706</ref>
+*Mammott, along with [[Furcorn]] and [[PomPom]], serves as a mascot of the [[My Singing Monsters (franchise)|My Singing Monsters franchise]].
+**Coincidentally, they all have the [[Cold Element]], have fur, and can be found on [[Earth Island]], [[Shugabush Island]], and [[Party Island]] in Dawn of Fire.
+*With the iOS app update from [[Version History/1.0|version 1.0.2 to 1.0.3]], the game icon changed from Furcorn to Mammott. However, in the [[version 1.4.0]] update, this was changed back to Furcorn. Starting in 2022, Mammott returned to being the primary game icon once more, occasionally being replaced by an alternate game icon featuring Wubbox.
+*Mammott had its own spin-off game called [[My Mammott]].
+*Mammott's name in the [[Translations/Monsters|French version]] of My Singing Monsters translates to "Mammoth guy."
+*Mammotts do not appear to have noses, therefore they are not able to hum.
+**It should be noted that Mammott's Stentorian Skeleton Costume features a nose in the skeleton, but this may not represent an actual Mammott skeleton.
+*Before Mammott was conceptualized as a yeti-like monster, it was originally designed as a shark-like monster. In various behind the scenes videos, another early Mammott design features the same teeth as the shark prototype.
+**Mammott's Sea Sharp Costume is a reference to this prototype design.
+***The name of Mammott’s Sea Sharp Costume is also a reference to the C# (pronounced as C-Sharp) musical note.
+****Coincidentally, Mammott can never be heard humming the C# note naturally, only doing so on Faerie Island due to the autotune effect layered over its voice.
+*Mammott makes an appearance in MyBox Games' game "Pixel Dodgers," which used to be published by [[Big Blue Bubble Inc.|Big Blue Bubble]].
+*A group of Mammotts is called a "grumble".
+*Mammotts have three stomachs; one for eating cookies, one for cupcakes, and one for other types of dessert<ref>https://www.youtube.com/live/VAz5d1MHZJk?si=ap_8EwZ_OTAmFtCV</ref>, similar to how many ruminants (like cows, sheep, deer, and especially elephants) have four stomachs, or more specifically, four stomach compartments.
+*Mammotts are known to suffer from "binderphobia," the fear of binders.<ref>https://www.youtube.com/live/82bphR-ZKk4?si=c4TZ8CPWOzNA7jYF</ref> It is unknown whether [[Rare Mammott]] or [[Epic Mammott]] share this phobia with the Common counterpart.
+*In the tutorial, when the player is hatching their first Mammott, they can wait out about 30 seconds without speeding up and the text on the screen changes to "Speed up."
+*Mammott's tracks on [[Light Island]] contain remnants of the prototype [[Fire Islands|Fire Island]] that was reworked into Light Island.
+**This is especially audible during Mammott's first track, where [[Dandidoo]] and Furcorn tracks can be heard. However, only Furcorn is ''actually'' on Light Island with Mammott, while Dandidoo isn't.
+**An electric guitar can be heard in the background of Mammott's third track.
+*Mammott's texture was changed in [[version 3.0.4]], making its outlines thinner and its fur pattern smoother.
+**The updated design had previously been used for Mammott and Rare Mammott in the [[My Singing Monsters Official Guide|MSM Official Guide]] app, and for Epic Mammott.
+**Despite this, in the fankit Mammott currently uses its old design with a different face expression.
+*Mammott's favorite ice cream flavor is Halleberry, one of the fruits in [[Big Blue Bubble Inc.|Big Blue Bubble's]] [[Greatfruit Grove]] game.
+*When Mammott's Automammotton Costume was released, there was an error on Shugabush Island where Mammott's normal fingers were present. This was fixed in version 4.1.4.
+* As of [[Version History|version 5.7.0]], Mammott is the Monster with the most [[Costumes]] in the game, with 19 (not including legacy Costumes).
+*Currently, Mammott is one of only four Monsters to get a Youtooz plush, the others being Furcorn, [[Toe Jammer]], and [[Maw]].
+*Mammott is currently the only monster to be on 2 Legendary islands, these being Shugabush and bbli$zard Island. 
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Single}}
+[[Category:Single Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:Cold Element]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Earth Island]]
+[[Category:Common Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Faerie Island]]
+[[Category:Light Island]]
+[[Category:Gold Island]]
+[[Category:Shugabush Island]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Collaborations]]
+[[Category:1 Bed]]
+[[ru:Мамунт]]
+[[pt-br:Mamutinho]]
+[[Category:Bbli$zard Island]]

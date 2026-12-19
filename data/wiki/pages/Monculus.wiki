@@ -1,0 +1,360 @@
+{{Infobox Monster
+|title               = Monculus
+|image               = <gallery>
+Monculus.png|Normal
+Monculus (Inactive).png|Statue
+</gallery>
+|element1            = Life-Formula
+|class               = Aux. Seasonal
+|subclass            = Life-Formula
+|egg                 = {{Egg|Monculus}}
+|msm portrait        = Monculus
+|release date        = 2022-06-01
+|release version     = 3.5.0
+|island(s)           = {{IslandsList|Ethereal Island|Seasonal Shanty|Wublin Island}}
+|act(s)                = *[[Rapture in Ruins]]
+|available           = Level 9
+|beds required       = 1
+|size                = 2 x 2
+|clubbox portrait    = {{PAGENAME}}
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}} 
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Dragong|Gobbleygourd|Barbloo Statue|Meldablend|Mountain Morsel}}
+|liked by            = {{LikesList|Gobbleygourd|Rare Monculus|Epic Wubbox (Ethereal Island)}}
+|wublin inventory    = {{EggInventoryInfobox|time=10}}
+|buying price gem    =  '''Ethereal:'''<br>225
+|buying price gem 2  = '''Seasonal:'''<br>500
+|buying price coin 3 = '''Wublin:'''<br>225,000
+|discount price gem  = '''50% Off<br>(Seasonal):'''<br>250
+|fill price gem      = 300
+|fill price wildcard = 10
+|selling price shard = '''Ethereal:'''<br>150
+|selling price coin 3= '''Seasonal:'''<br>168,750
+|placement xp        = 110,000
+|placement xp 2      = '''Wublin:'''<br>1
+|selling sleeping 2  = '''(Wublin)'''<br>168,750
+|selling awake 2     = '''(Wublin)'''<br>805,001
+|costumes            = {{CostumesList|Fantasy Gladiator|Gothic Ruffian}}
+|monster names       = {{List|infobox=True|Bezalol|Gabiro|Kelm|Mehsh|Phelah|Rava|Speyer|Yahuu|Yetz|Yossel}}
+|first discovered    = MillieCam3
+|rare version        = {{Imagelink|Rare Monculus}}
+|epic version        = {{Imagelink|Epic Monculus}}
+}}
+{{Quote|Back when the [[Monster World]] was new, the [[Colossals]] pioneered a special process called [[Life-Formula]]: the imbuement of vitalizing energies into sculptures of fantastical creatures, plucked right from the giant spirits' imaginations. In this way would the nascent reality be populated, and the Monculus was among the very first prototype [[Monsters|Singing Monsters]] awakened by the so-called 'spark of life.' Fashioned from [[Bubblerite]], the versatile building [[Monster World Minerals|material]] favored most by the Colossals, its moving parts are manipulated by the rare plasmic form of [[Monster World Minerals#Krystillium|Krystillium]], the first-ever [[Crystals|Crystal]] to be created. Initially pocket-sized, it can grow to imposing heights to sputter out its hauntingly beautiful refrain.|Monster Bio}}
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show All Bios" data-collapsetext="Hide Other Bios">
+<br>
+{{Quote|This dilapidated Statue only appears at certain times of the year, when the potent [[Electricity Element|Electricity]] of the great storm that surrounds [[Wublin Island]] reaches unstable levels and breaches interdimensional gateways. Now all that's missing is the spark of life! Instead of sending them to the Nursery, Zap the Monster eggs you've bred on your other islands, and they'll transform into the Electrical energy required to wake up this Monster.|Inactive Bio on Wublin Island}}
+</div>
+
+==Description==
+'''Monculus''' is a [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Life-Formula]] season and is found on [[Ethereal Island]], [[Wublin Island]], and [[Seasonal Shanty]]. It was added on June 1st, 2022, during [[version 3.5.0]]. As a Seasonal Monster, Monculus is only available at certain times. On Ethereal Island, it is best obtained by breeding [[Nebulob]] and [[Jeeode]]. By default, its breeding time is 20 hours and 4 minutes long. Monculus has a high Shard production compared to [[Ethereal Island#Strategy|other Monsters]] on Ethereal Island.
+
+On Wublin Island, Monculus is obtained by being purchased in the [[Market]] for 225,000 Coins ({{Coins}}) as its inactive form, which can be activated by zapping all required Monster Eggs into it. Similarly to [[Vessel|Vessels]], its inactive form can only be purchased for a limited time, but it will remain on the Island forever after it's been purchased. It has a low currency production compared to the Wublins, but it is not affected by [[Polarity]].
+
+Monculus can either be teleported from Ethereal Island to Seasonal Shanty once fed to level 15, or bred with [[Yool]] and [[Hoola]]. Monculus has a low Coin production, but high maximum income compared to [[Seasonal Shanty#Strategy|other Monsters on Seasonal Shanty]]. The [[Goals|Goal]] for placing a Monculus on Seasonal Shanty rewards the player with 5 Diamonds ({{Diamonds}}).
+
+Monculus can also be found in the [[Clubbox]], being one of the performers of the [[Rapture in Ruins]] Act. It is the fourth performer unlocked, obtained after completing the Hype bar on Level 6.
+
+==Song==
+Memory sample: [[File:Monculus Memory Sample.mp3]]
+
+Rapture in Ruins Sample (Fantasy): [[File:Monculus Rapture in Ruins Sample (Fantasy Gladiator).mp3]]
+
+Rapture in Ruins Sample (Gothic): [[File:Monculus Rapture in Ruins Sample (Gothic Ruffian).mp3]]
+
+Voice actor: [[Tom Meikle]]
+
+Monculus produces a breathy whooshing sound before singing to produce a heavily autotuned resounding synth chord, similar to the autotuned singing of [[Rare Wubbox]], the roars of [[Epic Wubbox]], and the mechanically guttural voices of the [[Colossals]].
+
+On [[Seasonal Shanty]], it sings alongside [[Punkleton]] and [[Gobbleygourd]].
+
+On [[Ethereal Island]], it sings with [[Bellowfish]] and [[Reebro]] during the build-up of the song.
+
+On [[Wublin Island]], it sings with [[Whajje]] and [[Maulch]] for the first part of the song. However, it only sings during that part and nowhere else.
+{{VSTHeader}}
+;'''Vocal effects (all Islands)'''
+VSTs: Waves Audio Harmony and kHs Trance Gate
+
+;'''Tremolo effect (Rapture in Ruins)'''
+VST: Soundtoys - Tremolator
+
+;'''Phaser effect (Rapture in Ruins) (Gothic)'''
+VST: kHs Phaser
+
+==Breeding==
+'''Monculus''' can only be bred for a limited time during the [[Life-Formula]] season on [[Ethereal Island]], or anytime on [[Seasonal Shanty]]. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|header=True|island=Ethereal Island|Nebulob|Jeeode|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Yool|Hoola|End}}
+
+Monculus can also be bred in breeding failures on [[Seasonal Shanty]]. Some combinations that result in a Monculus in a breeding failure include:
+{{BreedingCombo|Monculus|Rare Monculus}}
+(Best choice, 100% chance of a Monculus if [[Rare Monculus]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Ffidyll|Epic Viveine}}
+{{UsedInBreeding/Entry|Whiz-bang|Epic Carillong}}
+{{UsedInBreeding/End}}
+
+===Availability===
+{{Availability|Seasonal}}
+
+'''NOTE''': ''Monculus can only be bred or purchased during the available dates. Any Monculi on Ethereal Island or Wublin Island that are obtained during that time will stay unless they are sold. However, as stated before, Monculus can be bought or bred on Seasonal Shanty at any time, though it is discounted when it is available on other islands. Additionally, Monculus can be woken up on Wublin Island at any time once it is purchased.''
+
+==Powering Up==
+The allotted time to fill a Monculus in order to activate is 10 days. If the inventory is not completed in the time the Monculus resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Shellbeat|1|Deedge|1|Quarrister|1|Riff|1|Entbrat|1|Reedling|1|Thumpies|1|PomPom|1|Clamble|1|T-Rox|1}}
+None of the Islands after [[Fire Haven]] have any of the Monsters required to awaken Monculus.
+
+===Filling In===
+Like Wublins, Monculus can instead be filled in with Diamonds. Each egg can be filled in for 30 Diamonds ({{Diamonds}}). Monculus requires a total of 300 Diamonds ({{Diamonds}}) for all eggs to be filled.
+
+Since all eggs have an equal Diamond fill cost, it is best to save your Diamonds for the Monsters that are harder to obtain. And oftentimes, it is cheaper to speed up eggs to [[Zapping|zap]] from the [[Breeding Structure]] instead.
+
+[[Wildcards]] may also be used when filling in a Monculus's inventory with 1 {{Wildcards}} per egg for a total of 10 {{Wildcards}} for all eggs to be filled. Similarly, it's best to save them for harder to obtain Monsters.
+
+==Likes==
+{{MonsterLikes|Monculus|Dragong|9|{{LikesIslands|Ethereal Island}}|Gobbleygourd|9|{{LikesIslands|Seasonal Shanty}}|Barbloo Statue|13||Meldablend|5||Mountain Morsel|10|{{LikesIslands|mystery=true}}}}
+
+''Note: On [[Wublin Island]], Monculus does not have any likes. Placing these Decorations near Monculus will not affect the Currency it generates.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Monculus|Gobbleygourd|{{LikesIslands|Seasonal Shanty}}|Rare Monculus||Epic Wubbox (Ethereal Island)|{{LikesIslands|Ethereal Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Monculus|Fantasy Gladiator}}||Reach Hype level 6 in [[Rapture in Ruins]]||183,500 {{Coins}}||October 7th, 2026<br>{{Version|5.7.2}}
+|-
+|{{Imagelink|Monculus|Gothic Ruffian}}||Reach Hype level 17 in [[Rapture in Ruins]]||183,500 {{Coins}}||October 7th, 2026<br>{{Version|5.7.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Ethereal Island====
+{{IncomeTable|Shards
+|3|3|4|5|6|33
+|5|6|7|8|10|52
+|8|10|12|14|16|80
+|11|13|16|19|22|106
+|14|17|21|24|28|132
+|17|21|25|29|34|158
+|20|25|30|35|40|184
+|23|28|34|40|46|212
+|26|32|39|45|52|238
+|29|36|43|50|58|264
+|32|40|48|56|64|290
+|35|43|52|61|70|316
+|38|47|57|66|76|344
+|41|51|61|71|82|370
+|44|55|66|77|88|396
+|46|57|69|80|92|416
+|48|60|72|84|96|432
+|49|61|73|85|98|444
+|50|62|75|87|100|453
+|51|63|76|89|102|458
+}}
+====Seasonal Shanty====
+{{IncomeTable|Coins
+|8|10|12|14|16|2,004
+|13|16|19|22|26|3,149
+|20|25|30|35|40|4,867
+|26|32|39|45|52|6,442
+|32|40|48|56|64|8,017
+|38|47|57|66|76|9,592
+|44|55|66|77|88|11,167
+|51|63|76|89|102|12,885
+|57|71|85|99|114|14,460
+|63|78|94|110|126|16,035
+|69|86|103|120|138|17,610
+|75|93|112|131|150|19,185
+|82|102|123|143|164|20,903
+|88|110|132|154|176|22,478
+|94|117|141|164|188|24,074
+|99|123|148|173|198|25,278
+|103|128|154|180|206|26,279
+|106|132|159|185|212|27,031
+|108|135|162|189|216|27,582
+|109|136|163|190|218|27,885
+}}
+
+===Wublin Island===
+:''Main article: [[Wublins#Income]]''
+
+Like Wublins, Monculus will produce Coins, Diamonds, Treats, and Shards, but at no specified rate, although always less than a day. Monculus generates a random type of currency every 6 to 12 hours. Unlike Wublins, Monculus is unaffected by Polarity
+
+Currency generation is calculated separately per Monster, so multiple Monculi will receive more currency, and have a higher chance overall to obtain valuable Diamonds. For maximizing income across your Wublin Island, see [[Wublin Island Grid Planning]].
+
+====Currency Distribution====
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Monculus on Wublin Island is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Monculus's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|31.65%
+|31.94%
+|31.56%
+|4.85%
+|13,646
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+===Feeding Monsters===
+{{Feeding|10}}
+Monculus cannot be fed on Wublin Island, and it is already at Level 15 size when activated.
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Vhamp|1}}
+Also note that [[Seasonal Monsters]], like Monculus, cannot be zapped from [[Seasonal Shanty]].
+
+==Strategy==
+:''The following section details strategy for powering up Monculus, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+On Wublin Island, Monculus can be powered up with up to Earth Island unlocked. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s. The following strategy requires zapping Eggs twice per day, once in the morning and once at night.
+
+If you have all Islands up to Earth Island, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="3"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|T-Rox|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Thumpies|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|PomPom|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Reedling|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Clamble|size=50px}}
+|}
+
+===Advanced Strategy===
+If you want to start making a [[Wublin Island Grid Planning|Monculus farm]], utilizing Bonus Breeding Structures and Mirror Islands is a good strategy. The following strategy produces 2 Monculi per day, and only requires the Natural and Mirror Islands.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="2"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|2|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Riff|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|2|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Quarrister|2|size=50px}}
+|-
+|{{IslandLink|Mirror Plant Island}}
+|{{EggLink|T-Rox|2|size=50px}}
+|-
+|{{IslandLink|Mirror Cold Island}}
+|{{EggLink|Thumpies|2|size=50px}}
+|-
+|{{IslandLink|Mirror Air Island}}
+|{{EggLink|PomPom|2|size=50px}}
+|-
+|{{IslandLink|Mirror Water Island}}
+|{{EggLink|Reedling|2|size=50px}}
+|-
+|{{IslandLink|Mirror Earth Island}}
+|{{EggLink|Clamble|2|size=50px}}
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+MonculusIdle.gif|[[Idle Animations|Idle animation]]
+MonculusWakingUp.gif|[[Waking Up]]
+MutedMonculus.gif|[[Mute]]d Monculus
+Monculus Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Monculus Release Promo.png|Release Promo on Seasonal Shanty
+Life-Formula 2023 Promo.png|Release Promo on Ethereal Island
+Life-Formula Out of Season 2023 Sale Promo.png|Monculus Out of Season sale promo, alongside Rare Monculus (2023)
+</gallery>
+===Stickers===
+<gallery>
+Sticker 76 (Sticker Symphony).png|Sticker 76 (Sticker Symphony)
+Sticker 53 (Summery Stickers).png|Sticker 53 (Summery Stickers)
+Sticker 88 (Summery Stickers).png|Sticker 88 (Summery Stickers)
+Sticker 90 (Summery Stickers).png|Sticker 90 (Summery Stickers)
+Sticker 128 (Stick(l)er for Detail).png|Sticker 128 (Stick(l)er for Detail)
+Sticker 132 (Winter Stickerland).png|Sticker 132 (Winter Stickerland)
+Sticker 138 (Winter Stickerland).png|Sticker 138 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Monculus (6.10.23).jpg|Monculus presenting the Monsterple Choice pop quiz
+Pop Quiz - Monculus (6.4.22).jpg|Monculus presenting another Monsterple Choice pop quiz
+Twitter Wallpaper 3.jpg|[[Seasonal Shanty]] wallpaper
+</gallery>
+
+==Notes==
+*Monculus' name is derivative of the word "Homunculus", a humanoid statue, with the prefix "Mon" for Monster.
+*Monculus is the only Seasonal Monster released after Ffidyll to not play at Spurrit's verse.
+[[File:Monculus out of season sale in mailbox.jpg|thumb|The plural form of Monculus displayed in the Out of Season sale.]]
+*The plural form of Monculus is "Monculi", as confirmed by the Out of Season sale.
+*Monculus was the first appearance of [[Monster World Minerals#Krystillium|Krystillium]] in the main game. Krystillium is the crystal naturally found in the [[Pocket Dimension]].
+*Monculus' default breeding time, 20h 4m and its maximum coin income at Level 1 (2,004) are likely a reference to the year [[Big Blue Bubble Inc.]] was founded in 2004.
+*Monculus' internal name is "Golem", as shown on its image name on [https://www.bigbluebubble.com/month-of-the-mythical/ the Big Blue Bubble website].
+*As its bio states, Monculus is one of the first Monsters canonically to be awakened by the Spark of Life. This Spark of Life may also be the same Spark of Life that wakes up the [[Wublins]] and powers [[Wubbox]].
+*Monculus was first teased at the end of the [[My Singing Monsters Live]] of May 2022, where a picture of Monculus' Element was shown, with static overlaid on top of it.
+*When a Monculus eats, the nutrition from the treats is redistributed from the mouth to different parts of its body through plasmic Krystillium that flows over and through it, similar to how a person's bloodstream carries nutrients to different organs in their body.
+*Monculus' dormant form on Wublin Island can be seen in the [https://www.youtube.com/watch?v=gnwlyE1iAQM SummerSong 2022 trailer], 11 months before actually going there.
+*Monculus' Diamond reward on Wublin Island used to be 4 Diamonds ({{Diamonds}}), but it was adjusted down to 2 Diamonds ({{Diamonds}}) on June 14th, 2023 to be in line with the Wublins that take 2x2 grid spaces.
+*Monculus' inventory on [[Wublin Island]] may be a reference to the method of obtaining Ethereal Monsters on the [[Natural Islands]], as it requires one Triple-Elemental and one Quad-Elemental for each Natural Island.
+*Monculus is erroneously referred to as a Wublin by the popup that appears when its inventory is completed (which is shared by all Wublins).
+*Upon the initial release of Monculus' arrival on Wublin Island, upon successfully filling the inventory within the time limit, the menu would erroneously show the "Power Up" button instead of the "Wake Up" button. Doing so plays the sound where a Wubbox would've been powered up.
+**Eventually, it was fixed and now uses the sounds of Wublin awakening instead.
+**Monculus on Wublin Island experienced another glitch on December 25 2024, when an inactive Monculus could be sold then bought back fully awakened. As well as its awakening animation being played in the buy back option in the shop.
+*During the start of [[SkyPainting]] 2023, Monculus' sound on [[Ethereal Island]] and [[Wublin Island]] was made significantly louder.
+**On the opposite end, its Memory Game sound had also been shortened and made quieter.
+*Despite the appearance of [[Rare Blipsqueak]], Monculus does not appear on Wublin Island in [https://youtube.com/watch?v=3YDGiZMaquY1 Chill Monster Vibes - Monster Beats to Study/Relax].
+**This is not the case for other Seasonals appearing on multiple islands, such as [[Viveine]] or [[Hoola]].
+*Monculus is the first, and currently only, Common Monster on [[Wublin Island]] to ''not'' have the [[Electricity Element]].
+**Likewise, it is also the first and only Monster on [[Wublin Island]] to not be a [[Supernatural Monsters|Supernatural Monster]].
+**It is also the only Monster on Wublin Island to not require the same amount of Keys to unlock its evolutionary potential as the number of days of its time limit to fill it up.
+
+{{Navbox Monsters|Seasonal|Aux}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Ethereal Island]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Common Monsters]]
+[[Category:Wublin Island]]
+[[ru:Гомонкул]]
+[[Category:Clubbox]]
+[[Category:Monsters with Costumes]]

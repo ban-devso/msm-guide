@@ -1,0 +1,113 @@
+{{Infobox Monster
+|title                = Shugabass
+|image                = Shugabass.png
+|element1             = Legendary
+|class                = Legendary
+|subclass             = Shugafam
+|egg                  = {{Egg|Shugabass}}
+|msm portrait         = Shugabass
+|release date         = 2013-12-10
+|release version      = 1.2.4
+|island(s)            = {{IslandsList|Shugabush Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank as Shugabush Island doesn't have skin boosts. -->
+|enhanced+boosted time= <!-- intentionally blank as Shugabush Island doesn't have skin boosts. -->
+|likes                = {{LikesList|Oaktopus|Bass String Bridge|Hollow Log|Shugabuzz}}
+|liked by             = {{LikesList|Oaktopus|Epic PomPom}}
+|buying price gem     = 700
+|discount price gem   = '''50% Off:'''<br>350
+|selling price coin   = 525,000
+|placement xp         = 50,000
+|monster names        = {{List|infobox=True|Dean|Eebanez|Epifone|Glibson|Gretsch|Hawfner|Peevey|Phender|Rogue|Yamahaw}}
+|first discovered     = The Handler-Helper Community
+}}
+{{Quote|This cool customer delivers a mean bass line, but that's the only mean thing about it! The Shugabass is steadfastly supportive of its fellow Monsters and can always be relied on to say a kind word or crack a good joke. The slowest moving member of the Shugafam, the Shugabass' pelt is the perfect environment for a special fungus to thrive which gives it its distinctive teal color. |Monster Bio}}
+
+==Description==
+'''Shugabass''' is a member of the [[Legendary Monsters|Legendary]] [[Shugafam]] class of Monsters, and is exclusive to [[Shugabush Island]]. It was added on December 10th, 2013 during [[Version 1.2.4]]. It is best obtained by breeding [[Shugabush]] and [[Potbelly]]. By default, its incubation time is 1 day and 11 hours long. Despite being an elusive Legendary Monster, Shugabass does not have a high Coin production. The [[Goals|Goal]] for placing your first Shugabass rewards the player with 100,000 {{Coins}}.
+
+==Song==
+Audio sample: Used in "Love or Money" by Kristian Bush (This is a quiet sample, so turn your speakers up.) [[File:Shugabass Memory Sample.mp3]]
+
+Instrument: Electric bass
+
+This monster's contribution to its island's song is playing a bass riff on its bass guitar, replacing the role of the [[Castle]].
+
+==Breeding==
+Shugabass is only available for purchase or breeding on [[Shugabush Island]].
+{{BreedingCombo|Shugabush|Potbelly|note=Can also result in an [[Epic Deedge]] if available}}
+
+==Likes==
+{{MonsterLikes|Shugabass|Oaktopus|9||Bass String Bridge|19||Hollow Log|12||Shugabuzz|9|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Shugabass|Oaktopus||Epic PomPom|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 11| 13| 16| 19| 22| 3,762
+| 18| 22| 27| 31| 36| 6,019
+| 26| 32| 39| 45| 52| 9,029
+| 35| 43| 52| 61| 70|12,038
+| 44| 55| 66| 77| 88|15,048
+| 53| 66| 79| 92|106|18,058
+| 62| 77| 93|108|124|21,067
+| 70| 87|105|122|140|24,077
+| 79| 98|118|138|158|27,086
+| 88|110|132|154|176|30,096
+|100|125|150|175|200|33,105
+|112|140|168|196|224|36,115
+|123|153|184|215|246|39,124
+|134|167|201|234|268|42,134
+|145|181|217|253|290|45,143
+|152|190|228|266|304|47,400
+|158|197|237|276|316|49,296
+|163|203|244|285|326|50,775
+|166|207|249|290|332|51,790
+|168|210|252|294|336|52,308
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+ShugabassIdle.gif|[[Idle Animations|Idle animation]]
+MutedShugabass.gif|[[Mute]]d Shugabass
+Shugabass Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 142 (Summery Stickers).png|Sticker 142 (Summery Stickers)
+Sticker 150 (Summery Stickers).png|Sticker 150 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Shugabass.jpg|[[Meet the Monsters]]
+</gallery>
+
+==Notes==
+*Shugabass' name is a portmanteau of the band "[http://en.wikipedia.org/wiki/Sugarland Sugarland]" and the instrument in which it plays, "[http://en.wikipedia.org/wiki/Bass_guitar bass guitar]".
+*On December 9th, 2013, Big Blue Bubble tweeted: "A certain [[Yool|Special Edition Monster]] is arriving on Cold Island very soon… but what else is coming? Find out this week!". This was teasing the release of Shugabass.
+*Shugabass replaces the Castle's bass sound.
+*Shugabass and Yool are the only Monsters to like only two Decorations.
+**Coincidentally, they were both teased in the tweet above.
+*Shugabass' bio stating that its slow movements allow for fungus to grow in its fur may refer to a similar trait in sloths, which can move slowly enough to allow '''algae''' to grow in ''their'' fur.
+
+{{Navbox Monsters|Legendary|Shugafam}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Collaborations]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Shugabush Island]]
+[[Category:Single Element Monsters]]
+[[ru:Сахабас]]
+[[Category:Common Monsters]]

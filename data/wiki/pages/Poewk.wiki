@@ -1,0 +1,277 @@
+{{Infobox Monster
+|title                 = Poewk
+|image                 =<gallery>
+Poewk.png|Active
+Poewk (Inactive).png|Inactive
+</gallery>
+|release date          = 2016-03-24
+|release version       = 1.4.0
+|msm portrait          = Poewk
+|available             = Level 13
+|island(s)             = {{IslandsList|Wublin Island}}
+|act(s)                = *[[Rapture in Ruins]]
+|beds required         = N/A
+|clubbox portrait      = {{PAGENAME}}
+|element1              = Electricity
+|class                 = Supernatural
+|subclass              = Wublin
+|size                  = 3 x 3
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=5}}
+|negative polarity from= Bona-Petite
+|positive polarity from= Brump
+|negative polarity to  = Maulch
+|positive polarity to  = Tympa
+|buying price coin     = 5,000
+|fill price gem        = 330
+|fill price wildcard   = 11
+|selling sleeping      = 3,750
+|selling awake         = 253,251
+|costumes              = {{CostumesList|Fantasy Ranger|Gothic Surgeon}}
+|placement xp          = 1
+|monster names         = {{List|infobox=True|Chreegle|Dawhk|Fluffy|Furry|Gnees|Legz|Phingk|Playgg|Skoog|Stitch|Tappa Tappa|Yuork}}
+|first discovered      = Lilly
+|rare version          = {{Imagelink|Rare Poewk}}
+|epic version          = {{Imagelink|Epic Poewk}}
+}}
+{{Quote|Is that the Poewk's face, or is it a mask procured from parts unknown? If it is indeed a mask... why? Is it bashful? Cold? Ghastly to behold? Or is this [[Wublins|Wublin]] simply into cosplay? That would explain a lot. The Poewk's musical performance is a mesmerizing display of frantic grace and composed frenzy.|Monster Bio}}
+
+==Description==
+'''Poewk''' (/poʊk/ ''pohk'') is a [[Supernatural Monsters|Supernatural Monster]] exclusive to [[Wublin Island]]. It was added alongside [[Zynth]], [[Brump]], [[Thwok]], and [[Dwumrohl]] on March 24th, 2016, during [[version 1.4.0]]. Poewk is obtained by being purchased in the [[Market]] for 5,000 Coins ({{Coins}}) as an inactive statue, which can be woken up by zapping all required Monster Eggs into it. It has a low currency production compared to other Wublins. The [[Goals|Goal]] for placing your first Poewk rewards the player with 5,000 Experience ({{XP}}).
+
+Poewk can also be found in the [[Clubbox]], being one of the performers of the [[Rapture in Ruins]] Act. It is the third performer unlocked, obtained after completing the Hype bar on Level 4.
+
+==Song==
+Memory Sample: [[file:Poewk Memory Sample.mp3]]
+
+Rapture in Ruins Sample (Fantasy Ranger): [[File:Poewk Rapture in Ruins Sample (Fantasy Ranger).mp3]]
+
+Rapture in Ruins Sample (Gothic Surgeon): [[File:Poewk Rapture in Ruins Sample (Gothic Surgeon).mp3]]
+
+Instrument: Electric Pipe Organ/Harpsichord
+
+Poewk's song on Wublin Island is that of an electric sounding [[Wikipedia:Pipe organ|Pipe Organ]], specifically in the [[Wikipedia:Registration (organ)|"organo pleno" registration]]. During the “Rapture in Ruins” act, it also plays a harpsichord while in the “Gothic Surgeon” costume.
+
+{{VSTHeader}}
+;Wublin Island
+VST: HALion<br>
+Sound library: HS SE Artist<br>
+Preset: Reed&Pipe Organ
+
+;Rapture in Ruins (Fantasy Ranger)
+VST: Opus<br>
+Sound library: EastWest Iconic<br>
+Path: 2 Classic Elements<br>
+Folder: Keys<br>
+Preset: Synclav Organ 2
+
+;Rapture in Ruins (Gothic Surgeon)
+VST: Kontakt 6<br>
+Sound library: Kontakt Factory Library 1<br>
+Path: Orchestral<br>
+Folder: 6 - Keyboard Instruments<br>
+Preset: Harpischord
+
+The VSTs used for Poewk’s other instruments in the Rapture in Ruins Act have not yet been found.
+
+==Powering Up==
+The allotted time to fill a Poewk in order to activate is 5 days. If the inventory is not completed in the time the Poewk resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Shellbeat|1|Reedling|1|Scups|1|PomPom|1|Clamble|2|Dandidoo|2|Pango|1|Shrubb|1|Oaktopus|1}}
+{{DiamondFilling|Wublin|330|11}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Poewk|Fantasy Ranger}}||Reach Hype level 4 in [[Rapture in Ruins]]||183,500 {{Coins}}||October 7th, 2026<br>{{Version|5.7.2}}
+|-
+|{{Imagelink|Poewk|Gothic Surgeon}}||Reach Hype level 11 in [[Rapture in Ruins]]||183,500 {{Coins}}||October 7th, 2026<br>{{Version|5.7.2}}
+|}
+
+==Income==
+{{IncomeHeader/Wublin|wublin|3x3}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Poewk is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Poewk's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|32.36%
+|30.99%
+|30.48%
+|6.16%
+|584
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency_Type_Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Bona-Petite|Brump|Maulch|Tympa}}
+
+==Strategy==
+:''The following section details strategy for powering up Poewk, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+Poewk can be powered up with up to Water Island unlocked. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s.
+
+The following strategies require zapping Eggs twice per day, once in the morning and once at night.
+
+===Beginner Strategy===
+If you have only one Breeding Structure on the Natural Islands, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Prebreeding
+!style="text-align:center"|Day 1
+!style="text-align:center"|Evening 1
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Shrubb|size=50px}}
+|{{EggLink|Clamble|size=50px}}
+|{{EggLink|Oaktopus|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Dandidoo|size=50px}}
+|{{EggLink|Dandidoo|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Pango|size=50px}}
+|{{EggLink|Pompom|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Scups|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Clamble|size=50px}}
+|{{EggLink|Reedling|size=50px}}
+|}
+
+===Intermediate Strategy===
+If you have the requirements for the "Beginner" strategy, as well as owning the Legendary, Fire and Magical Islands, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Prebreeding
+!style="text-align:center"|Day 1
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Shrubb|size=50px}}
+|{{EggLink|Clamble|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Dandidoo|size=50px}}
+|{{EggLink|Dandidoo|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Scups|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Clamble|size=50px}}
+|-
+|{{IslandLink|Shugabush Island}}
+|{{EggLink|Pompom|size=50px}}
+|-
+|{{IslandLink|bbli$zard Island}}
+|{{EggLink|Pango|size=50px}}
+|-
+|{{IslandLink|Fire Haven}}
+|{{EggLink|Reedling|size=50px}}
+|-
+|{{IslandLink|Psychic Island}}
+|{{EggLink|Oaktopus|size=50px}}
+|}
+
+Note: [[Pango]] is not currently on [[Bbli$zard Island]], but it is confirmed to be coming to the Island in the [[Upcoming Features|foreseeable future]].
+
+===Advanced Strategy===
+If you have all of the requirements for the previous strategies, as well as owning the Mirror Islands and having Bonus Structures (in this scenario, the former won't be necessary for {{PAGENAME}}), breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Prebreeding
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Shrubb|size=50px}}<br>{{EggLink|Oaktopus|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Pango|size=50px}}<br>{{EggLink|Scups|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|size=50px}}<br>{{EggLink|Reedling|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Clamble|2|size=50px}}
+|-
+|{{IslandLink|Shugabush Island}}
+|{{EggLink|Pompom|size=50px}}
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+PoewkIdle.gif|[[Idle Animations|Idle animation]]
+MutedPoewk.gif|[[Mute]]d Poewk
+PoewkWakingUp.gif|[[Waking Up]]
+Poewk Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Wublin Island Release Promo.jpg|Wublin Island Release Promo featuring Poewk among other Monsters
+</gallery>
+===Stickers===
+<gallery>
+Sticker 121 (Sticker Symphony).png|Sticker 121 (Sticker Symphony)
+Sticker 133 (Winter Stickerland).png|Sticker 133 (Winter Stickerland)
+Sticker 139 (Winter Stickerland).png|Sticker 139 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Wublins Concept Art.png|Concept art
+</gallery>
+===Merchandise===
+<gallery>
+Wake Up The Wublins Poewk T-Shirt.jpg|T-shirt
+</gallery>
+===Parodies===
+<gallery>
+The Invisible Man 1933 Film Parody.jpg|A ''[[wikipedia:The Invisible Man (1933 film)|The Invisible Man]]'' parody: The Invisible Poewk
+</gallery>
+
+==Notes ==
+*Poewk's name is a homophonic portmanteau of the word "poke", the method that the Poewk uses to play its instrument, and the last name of "Edgar Allen ''Poe''". Poe wrote many poems and short stories, one of which being "The Raven", which may be the basis for the Poewk's bird-like mask/face.
+**Alternatively, Poewk’s mask/face may be a reference to plague doctor masks.
+*[[Matt Stewart|Monster-Handler Matt]] in the [[Wublin Island]] tutorial video shows that he pronounces this Monster's name as "poke", just like the English word "poke".
+*Poewk plays a secondary tune during its track that has a very similar note progression to [[Screemu]]'s track.
+*On March 29th, 2016, BBB posted an animated GIF with some [https://m.facebook.com/story.php?story_fbid=760763397358335&id=277649252336421 "more research on the Wublins"], consisting of some trivia about the first set of five Wublins. The facts for Poewk are:
+**Hobbies include competitive keyboarding and embroidery club.
+**Can crotchet a vest in record time (Yet kindly refrains from doing so).
+**It is unwise to challenge Poewk to a dance-off.
+
+{{Navbox Monsters|Supernatural}}
+[[Category:Supernatural Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[ru:Повек]]
+[[Category:Clubbox]]
+[[Category:Monsters with Costumes]]

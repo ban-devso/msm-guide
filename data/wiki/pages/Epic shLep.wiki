@@ -1,0 +1,103 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Dream
+|element2              = Mythical
+|class                 = Epic
+|subclass              = Mythical
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2026-05-13
+|release version       = 5.4.0
+|island(s)             = {{IslandsList|Mythical Island}}
+|available             = Level 12
+|beds required         = 4
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Wheezel|Bloofi Tree|Flappy Flag|Freed Thing}}
+|buying price gem      = 1,600
+|selling price coin    = 1,200,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Ah-muzencab|Cherrie|Grimkyn|Hiveling|Hunnut|Polleen|shLepik|shWeetoro|Troody|Vvespa}}
+|first discovered      = gamma
+|regular version       = {{Imagelink|shLep}}
+|rare version          = {{Imagelink|Rare shLep}}
+}}
+{{Quote|According to all known laws of aviation, there is no way a [[shLep]] should be able to fly; its wings are too small to get its rotund body off the ground. The dreamspace, however, cares not what we think is impossible, so shLeps of all rarities can take wing despite the tremendous amount of [[Treats]] they consume. The [[Epic Monsters|Epic]] [[Mythical Monsters|Dreamythical]] is not merely a consumer, however... it is also a producer, using its "honey stomach" to create food of its own. A result of a crossover reverie between the two [[Buzzinga|Fire]] [[Cherubble|Mythicals]], the papery-shelled Epic shLep is inspired by imagery of a hive queendom at the genesis of the multiverse. In it, countless drones gather glistening nectar from the [[World Tree]] for a bedazzled ruler, their order and efficiency matched only by their prodigious numbers. Expanding, partitioning, consuming, expanding. The swarm grows, but something gnaws at the periphery of this hexiform empire - can uniformity coexist with buzzing-edge fashion sense? Yellow, black. Yellow, black. Yellow, black. Yellow, black. Ooh, black and yellow! Let's shake it up a little.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Mythical Monsters|Dreamythical Monster]] that is found on [[Mythical Island]]. It was added alongside [[Epic Mimic]] and [[Epic Peckidna]] on May 13th, 2026, during [[version 5.4.0]]. As an Epic Dreamythical Monster, it is only available during select times. When available, it is best obtained by breeding [[Cataliszt]] and [[Buzzinga]]. By default, its breeding time is 2 days and 34 minutes long. As an Epic Dreamythical Monster, {{PAGENAME}} has a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Cataliszt|Buzzinga|note=May result in a [[Knurv]]. Can also result in a [[Rare Knurv]] or [[Epic Hyehehe]] if any are available.}}
+
+===Availability===
+{{Availability|Epic Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Wheezel|12||Bloofi Tree|12||Flappy Flag|9||Freed Thing|14|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|14|17|21|24|28|15,185
+|23|28|34|40|46|23,862
+|34|42|51|59|68|36,878
+|45|56|67|78|90|48,809
+|56|70|84|98|112|60,740
+|67|83|100|117|134|72,671
+|78|97|117|136|156|84,602
+|90|112|135|157|180|97,618
+|101|126|151|176|202|109,549
+|112|140|168|196|224|121,480
+|123|153|184|215|246|133,411
+|134|167|201|234|268|145,342
+|146|182|219|255|292|158,358
+|157|196|235|274|314|170,289
+|168|210|252|294|336|182,379
+|177|221|265|309|354|191,498
+|184|230|276|322|368|199,082
+|189|236|283|330|378|204,775
+|193|241|289|337|386|208,953
+|195|243|292|341|390|211,251
+}}
+===Feeding Monsters===
+{{Feeding|30}}
+
+==Gallery==
+<gallery>
+EpicshLepIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicshLep.gif|[[Mute]]d Epic shLep
+Epic shLep Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic shLep Release Promo.png|Release Promo
+May 2026 Lookahead - Epic Monster Moodboard.png|May 2026 Lookahead Moodboard Teaser
+</gallery>
+
+==Notes==
+*Epic shLep's design was first teased in May 2026 Lookahead, through a moodboard that featured various bees, wasps, and honey combs.
+*The first and last lines of Epic shLep's bio are references to the opening scenes of the 2007 film ''[[wikipedia:Bee Movie|Bee Movie]]''.
+*Epic shLep is the first Epic Dreamythical since [[Epic Bleatnik]] not to be based on a sea creature.
+**Though the others are self-explanatory, despite [[Epic Sporerow]] not having an aquatic appearance, and being very mushroom-like, according to its moodboard, its design is partially based off of jellyfish.
+
+{{Navbox Monsters|Mythical|Double|Epic}}
+[[Category:2x2 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Double Element Monsters]]
+[[Category:Dream Element]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Mythical Element]]
+[[Category:Mythical Island]]
+[[Category:Mythical Monsters]]
+[[ru:Шлёптылёк#Эпический]]

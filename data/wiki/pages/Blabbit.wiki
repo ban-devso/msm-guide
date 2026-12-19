@@ -1,0 +1,223 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Blabbit
+|image               = Blabbit.png
+|element1            = Eggs-Travaganza
+|class               = Core Seasonal
+|subclass            = Eggs-Travaganza
+|egg                 = {{Egg|Blabbit}}
+|msm portrait        = Blabbit
+|release date        = 2013-03-14
+|release version     = 1.1.4
+|island(s)           = {{IslandsList|Water Island|The Colossingum|Gold Island|Seasonal Shanty|Mirror Water Island}}
+|available           = Level 9
+|beds required       = 1
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Pummel|Schmoochle|Toob|Tree Forte Tower|Floofy Nest}}
+|liked by            = {{LikesList|Yool|Rare Blabbit}}
+|buying price gem    = '''Water:'''<br>225
+|buying price gem 2  = '''Colossingum:'''<br>250
+|buying price gem 3  = '''Seasonal:'''<br>500
+|discount price gem  = '''50% Off<br>(Seasonal):'''<br>250
+|selling price coin  = 168,750
+|costumes            = {{CostumesList|Big Shell-Out|Pastoral Pounce}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Basil|Boingg|Honeybun|Jeenah|Kauten|Lappers|Morphylag|Peter|Phuzz|Pikaboo|Pookey|Skudd|Thumpah|Weston}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Blabbit}}
+|epic version        = {{Imagelink|Epic Blabbit}}
+|composer version    = {{Imagelink|Blabbit|Composer}}
+|dawn of fire version= {{Imagelink/DoF|Blabbit|Young}}
+}}
+{{Quote|The playful Blabbit shares a [[Monster Families#The Toot-Suite|common ancestor]] with the [[Reedling]], and developed an equally eccentric adaptation for breathing - blowing bubbles! As it releases the bubbles, it makes an adorable trilling sound which endears it to the other Monsters. This is lucky for the Blabbit, because it also has a reputation for being a bit of a nuisance when it 'borrows' [[Eggs|Monster eggs]] to paint and hide all over the place.|Monster Bio}}
+
+==Description==
+'''Blabbit''' is a Seasonal Monster that celebrates the [[Eggs-Travaganza]] season and is found on [[Water Island]], [[Seasonal Shanty]], [[The Colossingum]], and [[Gold Island]]. It was added on March 14th, 2013, during [[version 1.1.4]]. As a Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[Spunge]] and [[Scups]]. By default, its breeding time is 19 hours long. Although Blabbit does not have good Coin production when collecting once per day, when collecting multiple times it can rival [[Water Island#Strategy|other Monsters]] such as [[Ethereal Monsters|Ethereals]] or Quad-Element Monsters.
+
+Blabbit can be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15. It has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty. The [[Goals|Goal]] for placing a Blabbit on Seasonal Shanty rewards the player with 3 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio sample: [[File:Blabbit Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]] ([[Water Island|Water]], [[Gold Island|Gold]]), [[Tom Meikle]] ([[Seasonal Shanty]])
+
+Blabbit makes a soft burbling sound and blows bubbles out of its mouth while doing so.
+
+==Breeding==
+On [[Water Island]], Blabbit can only be bred for a limited time during the [[Eggs-Travaganza]] event or Out of Season promotions. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|Spunge|Scups|note=Can result in a [[Rare Tweedle]] or [[Rare Toe Jammer]] if any are available}}
+
+On [[Seasonal Shanty]], the only way to get a Blabbit without already having another Blabbit on the Island is through [[teleporting]].
+
+Any breeding combinations containing a Blabbit may fail, and give one of the parents as a result. However, breeding a Blabbit with an Aux. Seasonal is preferable, as it has a higher chance of getting another Blabbit than that of getting an Aux.:
+{{BreedingCombo|Blabbit|Gobbleygourd|Top}}
+{{BreedingCombo/Entry|Blabbit|Clavavera}}
+{{BreedingCombo/Entry|Blabbit|Viveine}}
+{{BreedingCombo/Entry|Blabbit|Jam Boree}}
+{{BreedingCombo/Entry|Blabbit|Carillong}}
+{{BreedingCombo/Entry|Blabbit|Whiz-bang}}
+{{BreedingCombo/Entry|Blabbit|Monculus}}
+{{BreedingCombo/Entry|Blabbit|Ffidyll}}
+{{BreedingCombo/Entry|Blabbit|Boo'qwurm}}
+{{BreedingCombo/Entry|Blabbit|Spurrit|End}}
+Out of these, Blabbit + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in another Blabbit. Blabbit + [[Spurrit]] and Blabbit + [[Gobbleygourd]] are also good choices.
+
+The Rare variant of any breeding Monster can be used instead of the Common variant.
+
+However, on Seasonal Shanty, the best way of getting a duplicate Blabbit is by breeding a Common Blabbit with its Rare variant, with 100% chance of getting it if the Rare variant is not available:
+{{BreedingCombo|Blabbit|Rare Blabbit}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Punkleton|Viveine}}
+{{UsedInBreeding/Entry|Punkleton|Rare Viveine}}
+{{UsedInBreeding/Entry|Yool|Whiz-bang}}
+{{UsedInBreeding/Entry|Yool|Rare Whiz-bang}}
+{{UsedInBreeding/Entry|Schmoochle|Ffidyll}}
+{{UsedInBreeding/Entry|Schmoochle|Rare Ffidyll}}
+{{UsedInBreeding/Entry|Schmoochle|Epic Punkleton}}
+{{UsedInBreeding/Entry|Hoola|Spurrit}}
+{{UsedInBreeding/Entry|Hoola|Rare Spurrit}}
+{{UsedInBreeding/Entry|Hoola|Epic Yool}}
+{{UsedInBreeding/End}}
+
+===Availability===
+{{Availability|Seasonal}}
+
+'''''Note:''' Blabbit can only be bred or purchased during the available dates. Any Blabbits on Water Island or The Colossingum that are obtained during that time will stay unless they are sold. However, as stated before, Blabbit can be bought or bred on Seasonal Shanty at any time, though it is discounted when it is available on other islands. Blabbit is also obtainable via weekly [[Scratch Ticket]]s on Water Island or its Mirror Island. Additionally, Blabbit can be placed on Gold Island at any time once it is level 15 on Water Island or its Mirror Island.''
+
+==Likes==
+{{MonsterLikes|Blabbit|Pummel|9|{{LikesIslands|Water Island}}|Schmoochle|9|{{LikesIslands|Seasonal Shanty}}|Toob|10||Tree Forte Tower|17||Floofy Nest|24|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Blabbit|Yool|{{LikesIslands|Seasonal Shanty}}|Rare Blabbit|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Blabbit|Big Shell-Out}}||'''Full'''<br>75 {{Diamonds}}<br>'''Discounted'''<br>50 {{Diamonds}}||93,750 {{Coins}}||March 19th, 2021<br>{{Version|3.0.5}}
+|-
+|{{Imagelink|Blabbit|Pastoral Pounce|Eggs-Travaganza}}||Purchase the Bronze Pack or All Packs<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||April 2nd, 2026<br>{{Version|5.3.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|6|7|9|10|12|2,880
+|10|12|15|17|20|4,608
+|14|17|21|24|28|6,912
+|19|23|28|33|38|9,216
+|24|30|36|42|48|11,520
+|29|36|43|50|58|13,824
+|34|42|51|59|68|16,128
+|38|47|57|66|76|18,432
+|43|53|64|75|86|20,736
+|48|60|72|84|96|23,040
+|53|66|79|92|106|25,344
+|58|72|87|101|116|27,648
+|62|77|93|108|124|29,952
+|67|83|100|117|134|32,256
+|72|90|108|126|144|34,560
+|75|93|112|131|150|36,288
+|78|97|117|136|156|37,739
+|80|100|120|140|160|38,871
+|82|102|123|143|164|39,649
+|83|103|124|145|166|40,045
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Blasoom|1}}
+Also note that [[Seasonal Monsters]], like Blabbit, cannot be zapped from [[Seasonal Shanty]].
+
+==Gallery==
+===In-Game===
+<gallery>
+BlabbitIdle.gif|[[Idle Animations|Idle animation]]
+MutedBlabbit.gif|[[Mute]]d Blabbit
+Blabbit Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 61 (Sticker Symphony).png|Sticker 61 (Sticker Symphony)
+Sticker 64 (Sticker Symphony).png|Sticker 64 (Sticker Symphony)
+Sticker 68 (Sticker Symphony).png|Sticker 68 (Sticker Symphony)
+Sticker 6 (Stick(l)er for Detail).png|Sticker 6 (Stick(l)er for Detail
+Sticker 83 (Winter Stickerland).png|Sticker 83 (Winter Stickerland)
+Eggs-Travaganza 2024 Promo.png|Promotional image (2024)
+Eggs-Travaganza 2025 Promo.jpg|Promotional image (2025)
+Eggs-Travaganza 2017 Promo.jpg|Promotional image (2017)
+Login Screen Mammott and Blabbit Overlap Glitch.png|Mammott and Blabbit [[Login Screen]] overlap glitch
+</gallery>
+
+===Concept Art===
+<gallery>
+Blabbit Concept Art.png|Blabbit concept
+</gallery>
+
+===Parodies===
+<gallery>
+Peter Rabbit Book Parody (April 2023).jpg|A ''[[wikipedia:Peter Rabbit|Peter Rabbit]]'' parody: Peter Blabbit
+Zootopia Film Parody.jpg|A ''[[wikipedia:Zootopia|Zootopia]]'' parody: Monstertopia
+Frankenstein Book Parody.jpg|A ''[[wikipedia:Frankenstein|Frankenstein]]'' parody.
+</gallery>
+
+===Other===
+<gallery>
+Meet the Monsters Blabbit.jpg|[[Meet the Monsters]]
+Blabbit Release Promo.jpg|Release Promo
+Blabbit Teaser.png|Teaser
+Blabbit in a bubble.png|Blabbit in its bubble
+Blabbit With Floofy Basket.png|Blabbit on its way to paint more eggs
+Detective Blabbit.png|Detective Blabbit
+Blabbit Big Fish Games Promo.jpg|Promotional image from the now-discontinued Big Fish Games version's website
+Blabbit Teaser 2016.gif|2016 Blabbit Teaser
+Blabbit Teaser 2017.gif|2017 Blabbit Teaser
+World Water Day.png|World Water Day
+SqueezedBlabbit.png|Blabbit being squeezed by Hoola
+Blabbit watches Rare Wublins.jpg|Blabbit watches as the Rare Wublins are awoken
+Pop Quiz - Blabbit (3.30.24).jpg|Blabbit presenting the Monsterple Choice pop quiz
+Pop Quiz - Blabbit (4.1.23).jpg|Blabbit presenting another Monsterple Choice pop quiz
+Pop Quiz - Blabbit (4.16.22).jpg|Blabbit presenting a third Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Blabbit's name comes from "'''bl'''owing bubbles" and "r'''abbit'''". As well, to "'''blab'''ber" means to talk too much or to talk foolishly.
+*Blabbit was the last Core Seasonal Monster to be used for a breeding combination on Seasonal Shanty for a new Seasonal Monster.
+*The way Blabbit likes stealing and hiding eggs according to the bio is based on the Easter Bunny.
+*Blabbit seems to have [[wikipedia:Heterochromia iridum|heterochromia]]. This makes it the first Monster to have that condition, the second being [[Rare Toe Jammer]], the third being [[Barrb]], the fourth being [[Jam Boree]], the fifth being [[adult Scaratar]], and the sixth being Ethereal Island Epic Wubbox.
+*There was an odd juxtaposition in the opening screen which showed the Eggs-Travaganza background, resulting in the top part of [[Mammott]] being combined with the bottom part of Blabbit. This has been known to happen during other loading screens as well.
+*Blabbit's tail is actually its egg turned left 90°.
+*On March 2016, a contest was held titled [[Blabbit's Scroll]], in which players from around the world received pieces of a map. When put together, the map revealed Wublin Island. Blabbit's Scroll was also teased in a [[Login Screen]].
+*Blabbit's Out of Season typically happens during Anniversary Month in September.
+*Before November 9th, 2022, it was possible to breed Blabbit on Seasonal Shanty using any combination of 2 Aux. Seasonals.
+*On July 30, 2023, Dave Kerr, the creator of [[My Singing Monsters (Game)|My Singing Monsters]], made a behind-the-scenes video about Blabbit's sound.[https://youtu.be/Y_B28kzO--A]
+*According to an [https://www.youtube.com/live/q76PDq4QBEA?t=2078 MSM Live episode streamed on March 6th, 2024], Blabbit is able to hold its breath for 1 hour and 4 minutes.
+*The description for Blabbit shirts on Amazon<ref>https://www.amazon.com/My-Singing-Monsters-Blabbit-T-shirt/dp/B07PHTZLKY?th=1&customId=B075386ZX4&customizationToken=MC_Assembly_1%23B075386ZX4&psc=1</ref> showcase an almost entirely different bio from both [[My Singing Monsters (game)|My Singing Monsters]] and [[My Singing Monsters: Dawn of Fire|Dawn of Fire]]. It reads as follows: ''"The Blabbit gurgles and trills it's way into thee hearts of all who meet it. This is fortunate for the Blabbit, as it has a reputation for bing {{Sic}} a bit of a nuisance when it "borrows" monster eggs to paint and hide all over the place. Blabbits love belly rubs, which is wonderful because they have the softest tummies around."''
+*A group of Blabbits is called a Fluffle.
+*Blabbit's Fan Kit render is missing rendering on the toes.
+
+== References ==
+<references />
+
+{{Navbox Monsters|Seasonal|Core}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Gold Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Пузаяц]]

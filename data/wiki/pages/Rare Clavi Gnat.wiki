@@ -1,0 +1,125 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Cold
+|element2           = Fire
+|element3           = Faerie
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-11-13<br>2024-11-20 (first availability)
+|release version    = 4.5.2
+|island(s)          = {{IslandsList|Faerie Island|Magical Nexus|Mirror Faerie Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Clavi Gnat|Reflecting Pool|Kab's Wax|Beeyoot Tree}}
+|liked by           = {{LikesList|Floot Fly|Epic Stogg}}
+|buying price gem   = 500
+|transpose price gem= 20
+|selling price coin = 375,000
+|selling price shard= '''Nexus:'''<br>6,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Claviceae|Drowzo|Ernst|Gastirr|Germyte|Hitaya|Meylan|Pitaha'ha|Ren'oh|Shooberre}}
+|first discovered   = Ethan
+|regular version    = {{Imagelink|Clavi Gnat}}
+}}
+{{Quote|Rare Clavi Gnats bat at the spiny fruits of the Clavi Cactus to tenderize their fleshy pulp. Once sufficiently softened, these tasty morsels emit a gentle glow signaling that they are ready for consumption. The fruits are then digested by the [[Rare Monsters|Rare]] [[Magical Monsters|Magical's]] highly specialized gastrointestinal system, skin and all! The Monster's own spiky exterior recalls the age-old expression, you are what you beat. Fruit punch, anyone?|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Rare Fiddlement]] and [[Epic Floogull]] on November 13th, 2024 during [[version 4.5.2]], though it was first made available on November 20th, 2024. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 1 hour, and 30 minutes long. As a Rare Monster, {{PAGENAME}} has a rather good Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 20 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 19 hours, and 30 minutes long. Unlike Faerie Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Clavi Gnat]]. The following combinations are:
+{{BreedingCombo|Mammott|Wimmzies|Top}}
+{{BreedingCombo/Entry|Kayna|Squot}}
+{{BreedingCombo/Entry|Floot Fly|Boskus|End}}
+Any kind of breeding attempt which includes a Common Clavi Gnat may fail, and give a {{PAGENAME}}  as a result instead of the Common Clavi Gnat. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Clavi Gnat|Pladdie}}
+''(Best choice, very small chance of getting a [[Pladdie]]. Can also result in an [[Owlesque]] if available)''
+{{BreedingCombo|Clavi Gnat|Mammott}}
+''(Good choice, if [[Mammott]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Clavi Gnat|9||Reflecting Pool|6||Kab's Wax|16||Beeyoot Tree|8|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|18|22|27|31|36|8,109
+|28|35|42|49|56|12,743
+|44|55|66|77|88|19,693
+|58|72|87|101|116|26,065
+|72|90|108|126|144|32,436
+|86|107|129|150|172|38,807
+|100|125|150|175|200|45,179
+|116|145|174|203|232|52,129
+|130|162|195|227|260|58,501
+|144|180|216|252|288|64,872
+|158|197|237|276|316|71,243
+|172|215|258|301|344|77,615
+|188|235|282|329|376|84,565
+|202|252|303|353|404|90,937
+|216|270|324|378|432|97,393
+|227|283|340|397|454|102,263
+|236|295|354|413|472|106,312
+|243|303|364|425|486|109,353
+|248|310|372|434|496|111,584
+|250|312|375|437|500|112,811
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|1|Adult Glaishur|1|Adult Syncopite|1|Adult Scaratar|1|Adult Plixie|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+<gallery>
+RareClaviGnatIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareClaviGnat.gif|[[Mute]]d Rare Clavi Gnat
+Rare Clavi Gnat Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Clavi Gnat Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} and [[Rare Fiddlement]] were the first Rare Magicals to have the Cold Element. However, {{PAGENAME}} did not become available until a week after Rare Fiddlement released.
+*The fruiting bulbs on {{PAGENAME}}'s plant resemble [[wikipedia:Pitaya|red dragon fruit]], while its body resembles both a [[wikipedia:Selenicereus megalanthus|yellow dragon fruit]] and a [[wikipedia:Cucumis metuliferus|kiwano]].
+*There was a [[Known Bugs|bug]] in which {{PAGENAME}}'s maximum [[Coins]] produced at level 10 is displayed as 6,472, instead of 68,472. This was later fixed.
+*{{PAGENAME}} was the first Impure Rare Magical with the [[Faerie Element]] to be added since the release of [[Magical Nexus]].
+*On August 6th, 2026, there was a period where {{PAGENAME}} could be purchased in the Market for 8,000 Shards {{Shards}} on Magical Nexus. This was able to be done through the [[Dipster Digs]] minigame if you ran out of tokens. This was fixed the day after.
+*The line "you are what you beat" at the end of {{PAGENAME}}'s bio is a pun on the phrase "you are what you eat".
+
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[Category:Faerie Element]]
+[[Category:Faerie Island]]
+[[Category:Fire Element]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Cold Element]]
+[[Category:Magical Nexus]]
+[[Category:3 Beds]]
+[[ru:Клавижук#Редкий]]

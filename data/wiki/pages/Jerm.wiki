@@ -1,0 +1,172 @@
+{{Infobox Monster
+|title                 = Jerm
+|subtitle              = The Cycle Paironormal
+|tab1                  = Major
+|image                 = <gallery>
+Jerm (Major).png|Idle
+Jerm (Major) (Playing).png|Playing
+</gallery>
+|tab2                  = Minor
+|image2                = <gallery>
+Jerm (Minor).png|Idle
+Jerm (Minor) (Playing).png|Playing
+</gallery>
+|element1              = Control
+|element2              = Hoax
+|element3              = Ruin
+|class                 = Paironormal
+|egg                   = {{Egg|Jerm}}
+|msm portrait          = Jerm (Major)
+|msm portrait 2        = Jerm (Minor)
+|release date          = 2025-10-01 (Major)<br>2025-10-29 (Minor)
+|release version       = 5.0.0
+|island(s)             = {{IslandsList|Paironormal Carnival}}
+|available             = Level 22
+|beds required         = 6 <small>(Unpaired)</small><br>12 <br><small>(Paired)</small>
+|size                  = 3x3
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|fuguing time          = {{BreedingTime}}
+|fuguing fail time     = 22h
+|buying price gem      = 4,000
+|fuguing price starpower= 450
+|selling price coin    = 3,000,000 (Unpaired)<br>6,000,000 (Paired)
+|placement xp          = 880,000
+|monster names         = {{List|infobox=True|Ardga|Deyaka|Joormah|MurVurb|Nakk|Oaka'noa|Ou'zouki|Qomooz|Xel'turr|Zerrv'n}}
+|first discovered      = '''Major:''' AimeePlaysMSM<br>'''Minor:''' StarCam
+}}
+{{Quote|Each morning, the Jerm reflects on the passage of time… when perfectly on cue, something flits by its ear to remind it that it's not alone. It's never alone, in fact. Ever. The Cycle Paironormal exists in a state of constant genesis, effluxion, consumption, and regenesis. The fruiting bodies pocking the abdomen of Jerm gradually sap vitality from the main body, enervating the Monster, before expelling themselves in a flourish of whirlygigs. This process, while quite unusual, is a natural part of Jerm's lifecycle - and it's a delightful sonic experience to witness! These bodily expulsions germinate, grow, and eventually re-incorporate, or subsume the original Jerm body, forming the Monster anew. Jerm's auto-cultivation serves to harmonize the Monster's form, spirit, fortune and misfortune. Eventually, an ambitious excrescence will latch onto the Jerm's body, robbing it of the control it once had to fly freely. Cycles this Paironormal must continue to undergo in its Minor form lead to its despondent expression, probably due to the fairly uncomfortable process of pushing out soggier fruiting bodies in an ever-hardening abdomen and all over its underside where the 'tree' is attached. The circle of life can be beautiful, and sometimes very, very gloopy.|Current Monster Bio}}<div class="mw-collapsible mw-collapsed" data-expandtext="Show Other Bio" data-collapsetext="Hide Other Bio">
+<br />
+{{Quote|Each morning, the Jerm reflects on the passage of time… when perfectly on cue, something flits by its ear to remind it that it's not alone. It's never alone, in fact. Ever. The Cycle Paironormal exists in a state of constant genesis, effluxion, consumption, and regenesis. The fruiting bodies pocking the abdomen of Jerm gradually sap vitality from the main body, enervating the Monster, before expelling themselves in a flourish of whirlygigs. This process, while quite unusual, is a natural part of Jerm's lifecycle - and it's a delightful sonic experience to witness! These bodily expulsions █████████, ████, ███ ██████████ ██████████████, ██ ███████ ███ original Jerm body, ███████ ███ ███████ ████. [redacted] Jerm's auto-cultivation serves to harmonize the Monster's form, spirit, fortune and misfortune. Eventually, ██ █████████ ███████████ ████ █████ ████ ███ ██████ ████, ███████ ██ ██ ███ ███████ ██ ████ ███ ██ ███ ██████. [redacted] Cycles this Paironormal must continue to undergo ██ ███ █████ ████ ████ ██ ███ ██████████ ██████████, probably due to ███ ██████ █████████████ ███████ ██ ███████ ███ ███████ ████████ ██████ ██ ██ ██████████████ ███████ and all over its underside where ███ ██████ ██ ████████. [redacted] The circle of life can be beautiful, and sometimes very, very ██████. [redacted]|Original Bio (prior to {{Version|5.1.0}})}}
+</div>
+
+==Description==
+'''Jerm''' is a Triple-Element [[Paironormal Monsters|Paironormal]] Monster found on [[Paironormal Carnival]]. It was added alongside [[Shhimmer]], [[Scallyrags]], and [[Dakktyl]] on October 1st, 2025, during [[version 5.0.0]]. It is best obtained by breeding [[Dakktyl]] and [[Hairionette]]. By default, its breeding time is 2 days and 8 hours long. As a Triple-Element Paironormal, Jerm has a decent [[Starpower]] production. The [[Goals|Goal]] for placing your first Jerm rewards the player with 20 Diamonds ({{Diamonds}}). Jerm can also be Fugued in the [[Centri-Fugue]] for 450 Starpower ({{Starpower}}) to fill its opposite form. Its successful Fuguing time is 2 days and 8 hours.
+
+==Song==
+Audio Sample (Major): [[File:Jerm (Major) Memory Sample.mp3]]
+
+Audio Sample (Minor): [[File:Jerm (Minor) Memory Sample.mp3]]
+
+Instrument: Lute
+
+Jerm contributes to the song by playing a lute-like sound. It's Minor form plays solo notes.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Paironormal Carnival|Major|size=80px}}{{Paironormal Carnival|Minor|size=80px}}<br>[[Paironormal Carnival]]
+|
+*<nowiki>Track 1 (Major): A3 C#3 F#3 C#3 E3 | A3 C#3 F#3 C#3 E3 | F#3 A3 F#4 C#3 E3 | E2 G#2 D3 B2 C#3 B2 A2 G#2 E2</nowiki>
+*<nowiki>Track 2 (Major): A3 C#3 F#3 A3 C#3 E3 A3 C#3 | A4 A3 C#3 G#3 A3 C#3 E3 C#3 | F#3 A3 C#3 A3 C#3 D3 C#3 A3 | E2 G#2 B2 G#2 B2 C#3 D3 C#3</nowiki>
+*<nowiki>Track 3 (Major): A3-F#3-A3 D3-A3-D3 F#4-D3-F#4 A4-F#4-A4 | C#4-D4-C#4 A4-F#4-D4 F#4-D4-A3 D4-A3-F#3 | A3-F#3-A3 C#3-F//3-C#3 F#3-C#3-F#3 A4-F#3-C#3 | B3-G#3-B3 E3-B3-E3 G#3-E3-G#3 B4-G#3-E3</nowiki>
+*<nowiki>Track 1 (Minor): A3 C3 A4 E3 G3 | A3 C3 A4 E3 G3 | F3 A3 F4 C3 E3 | E2 A3 E4 F3 A3 C3 B3 G#3 A3 B3</nowiki>
+*<nowiki>Track 2 (Minor): A3 C3 A4 A3 C3 G3 A3 C3 | F#4 A3 C3 F3 A3 C3 E3 F4 | F3 A3 C3 A3 E3 F4 E3 C4 | G#3 E2 B3 C3 D3 E3 C3 B3</nowiki>
+*<nowiki>Track 3 (Minor): A3-F3-A3 C3-A3-C3 E3-C3-E3 F3-E3-F3 | A4-F3-A4 C4-A4-C4 E4-F4-E4 C4-A3-F3 | B3-G#3-B3 D3-B3-D3 F3-D3-F3 G#3-F3-G#3 | B4-G#3-B4 D4-B4-D4 F4-D4-B3 G#3-F3-E3</nowiki>
+|}
+
+{{VSTHeader}}
+VST: Opus<br>
+Sound library: EastWest Hollywood Fantasy Strings<br>
+Path: 3 Lutes<br>
+Preset: 3 Lutes KS Master
+
+==Breeding==
+'''Jerm''' can be bred using a combination of the [[Control Element|Control]], [[Hoax Element|Hoax]] and [[Ruin Element|Ruin]] elements. Possible combination(s):
+{{BreedingCombo|Scallyrags|Arcorina|Top}}
+{{BreedingCombo/Entry|Raqsoun|Owlesque}}
+{{BreedingCombo/Entry|Dakktyl|Hairionette|End}}
+:''Of these, [[Dakktyl]]+[[Hairionette]] is the best combination, as it has the shortest wait time per failed attempt.''
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Shhimmer|STRingmaster}}
+{{UsedInBreeding/End}}
+
+==Statistics==
+{{IncomeHeader|Starpower}}
+====Major Paironormal Carnival====
+{{IncomeTable/Starpower
+|2|6|4
+|2.1|6.3|4
+|2.2|6.6|4
+|2.3|6.9|4
+|2.4|7.2|4
+|2.5|7.5|5
+|2.6|7.8|5
+|2.7|8.1|5
+|2.8|8.4|5
+|2.9|8.7|5
+|3|9|6
+|3.1|9.3|6
+|3.2|9.6|6
+|3.3|9.9|6
+|3.4|10.2|6
+|3.5|10.5|7
+|3.6|10.8|7
+|3.7|11.1|7
+|3.8|11.4|7
+|4|12|8
+}}
+====Minor Paironormal Carnival====
+Minor Jerm, like all other minor Paironormals on [[Paironormal Carnival]] Minor Mode, will produce [[Wildcards]] ({{Wildcards}}), with the chances of producing a Wildcard per day increasing by adding more Triple-Element Monsters to the group.
+{{IncomeTable/Wildcard|2.9|4.2|5.1|5.8|6.3|6.8|7.1|7.5|7.8|8|8.3|8.5|8.7|8.9}}
+
+===Feeding Monsters===
+{{Feeding|88}}
+
+==Gallery==
+===In-Game===
+====Major====
+<gallery>
+JermIdle (Major).gif|[[Idle Animations|Idle animation]]
+MutedJerm (Major).gif|[[Mute]]d Jerm
+Jerm Discovery Screen (Major).png|[[Discovery Screens|Discovery screen]]
+Dakktyl and Jerm Release Promo.png|Release Promo
+Sticker 26 (Winter Stickerland).png|Sticker 26 (Winter Stickerland)
+</gallery>
+====Minor====
+<gallery>
+JermIdle (Minor).gif|[[Idle Animations|Idle animation]]
+MutedJerm (Minor).gif|[[Mute]]d Jerm
+Jerm Discovery Screen (Minor).png|Discovery Screen
+Minor Paironormal Hybrid Monsters Release Promo.png|Release Promo
+Sticker 40 (Sticker Symphony).png|Sticker 40 (Sticker Symphony)
+</gallery>
+===Other===
+<gallery>
+Jerm (Major & Minor).png|Both forms of Jerm together.
+</gallery>
+
+==Notes==
+*Jerm's [[idle]] animation can't be seen normally as it plays throughout the entire song on both Major and Minor Modes of Paironormal Carnival. However, Jerm's idle animation is visible in the [[Book of Monsters]] and [[Market]]. This also happens to [[Loodvigg]], [[Creepuscule]], [[Unklaw]] and [[Knucklehead]].
+*Its name is a shortening and corruption of the word "germination".
+*Jerm's design seems to take inspiration from the seed pods of a lotus.
+**In addition, Jerm's seeds are based on those of a maple tree.
+*Much like [[Rootitoot]], [[Sooza]] and [[Frondley]] on their Breeding Islands, Jerm was the only Triple-Element Monster to be released with [[Paironormal Carnival]].
+*Jerm is the first Monster after [[Wubbox]] to take up 6 Beds.
+*Jerm's [[Book of Monsters]] and promotional renders use a different, more saturated lime color for its seeds than shown in-game, where they're more teal.
+*Jerm has the longest breeding failure time out of any Triple-Element Monster, as all of the Monsters that are used in its combinations take over a day to breed.
+*As the release of Raqsoun, Jerm is the first triple-element Paironormal to have all of it's breeding combinations complete.
+*As mentioned around 52 minutes into the [https://www.youtube.com/watch?v=d60nmYShHjs&t=400s DOMA Handler Hangout], Jerm will naturally switch between Major and Minor forms over its life cycle, with the sole caveat being that the other Jerm in the other timeline is doing the opposite.
+
+{{Navbox Monsters|Paironormal|Triple}}
+[[Category:3x3 Sized Monsters]]
+[[Category:Control Element]]
+[[Category:Endemic Monsters]]
+[[Category:Hoax Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Paironormal Carnival]]
+[[Category:Paironormal Monsters]]
+[[Category:Ruin Element]]
+[[Category:6 or More Beds]]
+[[Category:Triple Element Monsters]]
+[[ru:Шародыш]]
+[[Category:Common Monsters]]

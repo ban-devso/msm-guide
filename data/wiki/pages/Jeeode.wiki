@@ -1,0 +1,227 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title                = Jeeode
+|image                = Jeeode.png
+|element1             = Crystal
+|class                = Ethereal
+|egg                  = {{Egg|Jeeode}}
+|msm portrait         = Jeeode
+|release date         = 2013-09-19
+|release version      = 1.2.0
+|island(s)            = {{IslandsList|Water Island|The Colossingum|Ethereal Island|Mirror Water Island|Crystal Islet}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = '''Water:'''<br>{{BreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Jeeode|ethereal}}
+|enhanced time        = '''Water:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Jeeode|ethereal+enhanced}}
+|boosted time         = '''Water:'''<br>{{BreedingTime|Jeeode|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Jeeode|ethereal+boosted}}
+|enhanced+boosted time= '''Water:'''<br>{{BreedingTime|Jeeode|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Jeeode|ethereal+enhanced+boosted}}
+|likes                = {{LikesList|Tweedle|Boodoo|Flasque|Gaddzooks|X'rt|Reflecting Pool|Digger|Tub Fountain}}
+|liked by             = {{LikesList|Boodoo|Dragong|Meebkin|Gaddzooks|Flasque|X'rt|Teeter-Tauter|Rare Jeeode}}
+|buying price gem     = '''Water/Crystal:'''<br>1,000
+|buying price gem 2   = '''Ethereal:'''<br>1,500
+|buying price gem 3   = '''Colossingum:'''<br>1,050
+|discount price gem   = '''50% Off<br>(Water):'''<br>500
+|discount price gem 2 = '''50% Off<br>(Ethereal):'''<br>750
+|discount price gem 3 = '''50% Off<br>(Colossingum):'''<br>525
+|selling price coin   = '''Water/<br>Colossingum:'''<br>750,000
+|selling price shard  = '''Ethereal/Crystal:'''<br>100
+|costumes             = {{CostumesList|Darlin' Garlands|For Soothsayer|1derland Clown|Arctic Armonica|Tactile Taproot|Krystillium Kouture}}
+|placement xp         = '''Water:'''<br>375,000
+|placement xp 2       = '''Ethereal:'''<br>10,125
+|monster names        = {{List|infobox=True||Ekko|Gandy|Glazz|Lutha|Nodula|Prongla|Renata|Shardly|Sheana|Shinee|Teresa|Vernee|Vooga}}
+|first discovered     = The Handler-Helper Community
+|rare version         = {{Imagelink|Rare Jeeode}}
+|epic version         = {{Imagelink|Epic Jeeode}}
+|composer version     = {{Imagelink|Jeeode|Composer}}
+}}
+{{Quote|The wise Jeeode is renowned for its ability to see all sides of a situation. Harnessing the [[Ethereal Monsters|Ethereal]] power of [[Crystal Element|Crystal]], it pictures each scenario as sitting in the center of a giant prism, looking at each facet one at a time. Then, it somehow creates a solution that leaves everyone smiling. Because of this refined perspective, Jeeodes are first-rate instrumentalists, never missing a note.|Monster Bio}}
+
+==Description==
+'''Jeeode''' is a Single-Element [[Ethereal Monsters|Ethereal Monster]] with the [[Crystal Element]]. It is found on [[Water Island]] and can be [[Teleporting|teleported]] to either [[Ethereal Island]] or [[The Colossingum]] once fed to level 15. It is also found on [[Crystal Islet]]. Jeeode was added alongside [[Boodoo]] on September 19th, 2013, during [[version 1.2.0]]. It is best obtained by breeding [[Shellbeat]] and a Triple-Element Monster. By default, its breeding time is 1 day and 12 hours long. Jeeode has a great Coin production on Water Island and has rates comparable to Shellbeat to [[Epic Shellbeat]] depending on your coin collection schedule. Although it is recommended to get other Monsters with even [[Water Island#Strategy|higher Coin production]]. The [[Goals|Goal]] for placing your first Jeeode rewards the player with 5 Diamonds ({{Diamonds}}).
+
+Once teleported to Ethereal Island, Jeeode takes 10 hours to incubate. You can then breed it with any other Monster to get more. Like all Single-Element Ethereals, Jeeode has excellent Shard production, bested only by other Single-Element Rare and Epic Monsters.
+
+On [[Crystal Islet]], Jeeode can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 10 hours long. As a Single-Element Ethereal Monster, Jeeode does not have a high Shard production compared to other Monsters on Crystal Islet.
+
+==Song==
+Audio sample: [[File:Jeeode Memory Sample.mp3]]
+
+Instrument: Synthesized Bells
+
+Jeeode emits an almost magical-sounding, echoing bell sound similar to that of a [https://en.wikipedia.org/wiki/Glass_harmonica glass harmonica] (AKA "glass armonica") or vibraphone with added reverb.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Water Island}}
+|
+* '''Track 1:''' D# C# B F#, B D# C# B G# F#, D# C# B C# F# F#, B D# C# B C#
+|-
+|{{IslandLink|Ethereal Island}}
+|
+* '''Track 1:''' B B B F#, B B B F#, B B B E, B B B E, A A A E, A A A E, B B B F#, B B B F#
+|-
+|{{IslandLink|Crystal Islet}}
+|
+* '''Track 1:''' D G A C D, D G A C D, D G A C D, F A C D
+* '''Track 2:''' D, A, C, G, A A# A
+|}
+Commas indicate when a monster stops singing in the middle of their track. 
+
+{{VSTHeader}}
+VST: Padshop<br>
+Path: Factory > Chromatic Perc<br>
+Preset: Elementary Bells
+
+==Breeding==
+'''Jeeode''' can be bred using a combination of a [[Shellbeat]] and any Triple-Element Monsters on the Water Island. Possible combination(s):
+{{BreedingCombo|Shellbeat|Reedling|Top}}
+{{BreedingCombo/Entry|Shellbeat|Spunge}}
+{{BreedingCombo/Entry|Shellbeat|Scups}}
+{{BreedingCombo/Entry|Shellbeat|Pummel|End}}
+
+The chance for breeding this monster is about 1% in any of the combinations, but out of all of the combinations shown above, '''Shellbeat + Reedling''' is the best combination out of them all, as Reedling eggs can be zapped to a [[Gheegur]], which is the cheapest Wublin that requires eggs from Water Island Triples. Scups eggs can also be zapped to a Gheegur, but Gheegur requires more Reedling eggs than Scups eggs. According to statistics, doing 70 attempts gives you a 50% chance of successfully breeding at least one Jeeode; and doing 690 attempts gives you a 99.9% chance of successfully breeding at least one Jeeode. The chances are higher during Ethereal [[Breeding Bonanza|Breeding Bonanzas]]. Note that a Rare Monster could substitute any of the parents.
+{{BreedingCombo|island=Ethereal Island|Jeeode|Rare Jeeode}}
+(Best choice, 100% chance of a Jeeode if [[Rare Jeeode]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Ghazt|Sox}}
+{{UsedInBreeding/Entry|Ghazt|Rare Sox}}
+{{UsedInBreeding/Entry|Grumpyre|Boodoo}}
+{{UsedInBreeding/Entry|Grumpyre|Rare Boodoo}}
+{{UsedInBreeding/Entry|Reebro|Bellowfish}}
+{{UsedInBreeding/Entry|Reebro|Rare Bellowfish}}
+{{UsedInBreeding/Entry|Humbug|Fung Pray}}
+{{UsedInBreeding/Entry|Humbug|Rare Fung Pray}}
+{{UsedInBreeding/Entry|Nebulob|Monculus}}
+{{UsedInBreeding/Entry|Nebulob|Rare Monculus}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Jeeode|Tweedle|4|{{LikesIslands|Water Island}}|Boodoo|19|{{LikesIslands|Ethereal Island|Crystal Islet}}|Flasque|19|{{LikesIslands|Crystal Islet}}|Gaddzooks|19|{{LikesIslands|Crystal Islet}}|X'rt|19|{{LikesIslands|Crystal Islet|mystery=true}}|Reflecting Pool|6|{{LikesIslands|Water Island|Ethereal Island}}|Digger|15|{{LikesIslands|Water Island|Ethereal Island}}|Tub Fountain|26|{{LikesIslands|Water Island|Ethereal Island|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Jeeode|Boodoo|{{LikesIslands|Ethereal Island|Crystal Islet}}|Dragong|{{LikesIslands|Ethereal Island}}|Meebkin|{{LikesIslands|Crystal Islet}}|Gaddzooks|{{LikesIslands|Crystal Islet}}|Flasque|{{LikesIslands|Crystal Islet}}|X'rt|{{LikesIslands|Crystal Islet}}|Teeter-Tauter|{{LikesIslands|Crystal Islet}}|Rare Jeeode|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Jeeode|Darlin' Garlands}}||'''Full'''<br>131,250 {{Coins}}<br>64 {{Shards}}<br>175 {{Medals}}<br>'''Discounted'''<br>85,500 {{Coins}}<br>43 {{Shards}}||65,625 {{Coins}}<br>7 {{Shards}}||June 21st, 2023<br>{{Version|3.9.3}}
+|-
+|{{Imagelink|Jeeode|For Soothsayer}}||'''Full'''<br>30 {{Diamonds}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}<br>4 {{Shards}}||June 21st, 2023<br>{{Version|3.9.3}}
+|-
+|{{Imagelink|Jeeode|1derland Clown}}||Complete all of [[Sticker Album|Winter Stickerland]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}<br>16 {{Shards}}||December 9th, 2026<br>{{Version|5.8.0}}
+|-
+|{{Imagelink|Jeeode|Arctic Armonica|Festival of Yay}}||40 {{Diamonds}}||75,000 {{Coins}}<br>8 {{Shards}}||December 11th, 2024<br>{{Version|4.6.0}}
+|-
+|{{Imagelink|Jeeode|Tactile Taproot|Eggs-Travaganza}}||40 {{Diamonds}}||75,000 {{Coins}}<br>8 {{Shards}}||March 30th, 2022<br>{{Version|3.4.1}}
+|-
+|{{Imagelink|Jeeode|Krystillium Kouture|Life-Formula}}||40 {{Diamonds}}||75,000 {{Coins}}<br>8 {{Shards}}||June 5th, 2024<br>{{Version|4.3.0}}
+|}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Water Island====
+{{IncomeTable|Coins
+|13|16|19|22|26|25,000
+|21|26|31|36|42|40,000
+|31|38|46|54|62|60,000
+|42|52|63|73|84|80,000
+|52|65|78|91|104|100,000
+|62|77|93|108|124|120,000
+|73|91|109|127|146|140,000
+|83|103|124|145|166|160,000
+|94|117|141|164|188|180,000
+|104|130|156|182|208|200,000
+|114|142|171|199|228|220,000
+|125|156|187|218|250|240,000
+|135|168|202|236|270|260,000
+|146|182|219|255|292|280,000
+|156|195|234|273|312|300,000
+|163|203|244|285|326|315,000
+|170|212|255|297|340|327,600
+|175|218|262|306|350|337,428
+|178|222|267|311|356|344,176
+|180|225|270|315|360|347,618
+}}
+====Ethereal Island====
+{{IncomeTable|Shards
+|2|2|3|3|4|25
+|3|3|4|5|6|40
+|5|6|7|8|10|60
+|6|7|9|10|12|80
+|8|10|12|14|16|100
+|10|12|15|17|20|120
+|11|13|16|19|22|140
+|13|16|19|22|26|160
+|14|17|21|24|28|180
+|16|20|24|28|32|200
+|18|22|27|31|36|220
+|19|23|28|33|38|240
+|21|26|31|36|42|260
+|22|27|33|38|44|280
+|24|30|36|42|48|300
+|25|31|37|43|50|315
+|26|32|39|45|52|327
+|26|32|39|45|52|337
+|27|33|40|47|54|344
+|27|33|40|47|54|347
+}}
+
+===Feeding Monsters===
+{{Feeding|20|shards}}
+
+'''Note''': As of [[version 1.2.0]], Single-Element Ethereals can be fed to level 15 on the [[Natural Islands]], at which time they can be teleported to [[Ethereal Island]] instead of being placed on [[Gold Island]].
+
+==Gallery==
+===In-Game===
+<gallery>
+JeeodeIdle.gif|[[Idle Animations|Idle animation]]
+MutedJeeode.gif|[[Mute]]d Jeeode
+Jeeode Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 83 (Summery Stickers).png|Sticker 83 (Summery Stickers)
+Sticker 76 (Winter Stickerland).png|Sticker 76 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Jeeode Concept Art.png|Concept art
+Jeeode Concept Art 2.png|Concept art 2
+Jeeode Concept Art 3.png|Concept art 3
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Jeeode.jpg|[[Meet the Monsters]]
+Ethereal Group Photo.png|All pre-Workshop Ethereals together
+Jeeode and Boodoo Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Jeeode's name is a corruption of the word [[wikipedia:Geode|geode]], a natural geological formation of crystals inside of a stone spheroid.
+*Jeeode's [[Ethereal Island]] track can be heard in [[Pentumbra]]'s third [[Ethereal Workshop]] track.
+
+{{Navbox Monsters|Ethereal|Single}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Crystal Element]]
+[[Category:Ethereal Island]]
+[[Category:Ethereal Monsters]]
+[[Category:Common Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Single Element Monsters]]
+[[Category:Water Island]]
+[[ru:Геода]]
+[[Category:Crystal Islet]]

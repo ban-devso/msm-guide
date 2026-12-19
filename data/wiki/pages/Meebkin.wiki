@@ -1,0 +1,193 @@
+{{Infobox Monster
+|title                 = Meebkin
+|image                 = Meebkin.png
+|element1              = Plasma
+|element2              = Shadow
+|element3              = Crystal
+|class                 = Ethereal
+|egg                   = {{Egg|Meebkin}}
+|msm portrait          = Meebkin
+|release date          = 2023-10-11
+|release version       = 4.1.0
+|island(s)             = {{IslandsList|Ethereal Workshop|Plasma Islet|Shadow Islet|Crystal Islet}}
+|available             = Level 19
+|beds required         = 15
+|size                  = 2x2
+|synthesis             = {{SimpleSynthesisCombo|Plasma|Shadow|Crystal}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|breeding time         = {{BreedingTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|Yooreek|Ghazt|Whisp|Sox|Boodoo|Fung Pray|Kazilleon|Jeeode|Miniature Island Complex|Floofy Nest|Barbloo Statue}}
+|liked by              = {{LikesList|Gaddzooks|Whisp|Sox|Boodoo|Fandhul|Rare Meebkin}}
+|buying price gem      = '''Workshop:'''<br>1,600
+|buying price gem 2    = '''Plasma:'''<br>3,000
+|selling price shard   = '''Workshop:'''<br>225
+|selling price shard 2 = '''Plasma:'''<br>500
+|synthesis price shard = 2,500
+|dish-harmonization price shard = 6,000
+|placement xp          = 225,000
+|monster names         = {{List|infobox=True|Amdee|Batonkatonk|Eugly|Goozler|Grohmya|Myxa|Protyus|Rhizzo|Sarcod|Thomasin}}
+|first discovered      = All Star -YT
+|rare version          = {{Imagelink|Rare Meebkin}}
+}}
+{{Quote|The Meebkin gets its name from a greater-than-average affinity for the [[Meebs|Meeb]] [[critters]] essential to the specialized processes of the [[Ethereal Workshop|Workshop]]. Rather than being recruited for [[Attunement Structure|attunement]], a pair is carefully chosen to perch on either end of a special baton made of woven fibers. Deftly and gymnastically twirling the baton over its head, the Meebkin is able to coax otherworldly groans and gargles out of the mouths of [[Meebs]], but don't worry - the critters aren't uncomfortable. Rather the opposite: the [[Triple Element Monsters|Triple-Element]] [[Ethereal Monsters|Ethereal]] is a doting and responsible caretaker.|Monster Bio}}
+
+==Description==
+'''Meebkin''' is a Triple-Element Ethereal Monster that is found on [[Ethereal Workshop]] and the [[Ethereal Islets]]. It was added alongside [[Yooreek]], [[Blarret]], [[Gaddzooks]], and [[Auglur]] on October 11th, 2023, during [[version 4.1.0]]. As a Triple-Element Ethereal on Ethereal Workshop, it is obtained by successfully extracting the energies of a [[Plasma Element|Plasma]] [[Meebs|Meeb]], a [[Shadow Element|Shadow]] Meeb, and a [[Crystal Element|Crystal]] Meeb, using the [[Synthesizer]] by spending 2,500 Shards ({{Shards}}). Its successful synthesis time is 1 day and 6 hours long. As a Triple-Element Ethereal, Meebkin does not have a high Shard production. When the player first enters the Ethereal Workshop, it is already in their [[Synthesizer]] and they can place it down. The [[Goals|Goal]] for placing your first Meebkin rewards the player with 100 Shards ({{Shards}}).
+
+On [[Plasma Islet]], [[Shadow Islet]], and [[Crystal Islet]], Meebkin can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 1 day and 6 hours long. As a Triple-Element Ethereal Monster, Meebkin has a decent Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Audio sample: [[File:Meebkin Memory Sample.mp3]]
+
+Instruments: Modified Rainstick, Gourd Rattle
+
+Meebkin plays a rainstick-like sound using its baton, along with its tail wagging and producing a rattling sound, with effects applied to both sounds.
+
+===Song Table===
+{| class="fandom-table"
+!Islands
+!Notes
+|-
+|{{IslandLink|Ethereal Workshop}}
+|Track 1: B, A, G♯, G, G, F♯, G, A.<br>Track 2: F♯... B...
+|-
+|{{IslandLink|Plasma Islet}}
+|Track 1: D♯... B♯... A♯... F♯...<br>Track 2: ...D♯.<br>Track 3: D♯, D♯ E, A♯, F♯, F♯, E, E, D♯, D♯ E, A♯, F♯, F♯, E, E,
+|-
+|{{IslandLink|Shadow Islet}}
+|Track 1: F♯, A, A♯.<br>Track 2: B...<br>Track 3: ...F♯, ...F♯, ...E, ...B, ...F♯, ...A, ...B.
+|-
+|{{IslandLink|Crystal Islet}}
+|Track 1: ...A, ...D, ...A, ...C, ...A, ...D, ...A, ....G♯
+|}
+...* - When Meebkin plays a long note, or vice versa.
+{{VSTHeader}}
+;Shaker
+VST: PLAY<br>
+Sound library: EastWest Stormdrum 3<br>
+Path: Shakers<br>
+Preset: Small Gourd 2
+
+The other sample used for Meebkin has not yet been found.
+
+'''Effect (Shaker)'''
+
+VST: kHs Trance Gate
+
+==Synthesizing==
+Meebkin is only available for purchase or synthesizing on [[Ethereal Workshop]]. This requires using three [[Meebs]] in the [[Synthesizer]] attuned to the Elements of [[Plasma]], [[Shadow]] and [[Crystal]]. One Meebkin is already pre-incubated and ready to be placed from the Island's Synthesizer when visiting the Island for the first time.
+{{SynthesisCombo|Plasma|Shadow|Crystal}}
+
+===Used in Synthesis===
+{{UsedInSynthesis}}
+{{UsedInSynthesis/Entry|Mech|Whaill}}
+{{UsedInSynthesis/Entry|Poison|Pentumbra|End}}
+
+==Likes==
+{{MonsterLikes|Meebkin|Yooreek|19|{{LikesIslands|Ethereal Workshop|Plasma Islet|Shadow Islet}}|Ghazt|19|{{LikesIslands|Plasma Islet}}|Whisp|19|{{LikesIslands|Plasma Islet|Shadow Islet}}|Sox|19|{{LikesIslands|Plasma Islet|Crystal Islet}}|Boodoo|19|{{LikesIslands|Shadow Islet|Crystal Islet}}|Fung Pray|19|{{LikesIslands|Crystal Islet}}|Kazilleon|19|{{LikesIslands|Shadow Islet|mystery=true}}|Jeeode|19|{{LikesIslands|Crystal Islet|mystery=true}}|Miniature Island Complex|15|{{LikesIslands|Ethereal Workshop}}|Floofy Nest|24|{{LikesIslands|Ethereal Workshop}}|Barbloo Statue|13|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+Mystery Like ({{Mystery Like}}) of '''Meebkin''' varies by Island:
+*[[Barbloo Statue]] on {{Ethereal Workshop}}
+*[[Sox]] on {{Plasma Islet}}
+*[[Kazilleon]] on {{Shadow Islet}}
+*[[Jeeode]] on {{Crystal Islet}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Meebkin|Gaddzooks|{{LikesIslands|Ethereal Workshop|Plasma Islet|Crystal Islet}}|Whisp|{{LikesIslands|Plasma Islet|Shadow Islet}}|Sox|{{LikesIslands|Plasma Islet|Crystal Islet}}|Boodoo|{{LikesIslands|Shadow Islet|Crystal Islet}}|Fandhul|{{LikesIslands|Shadow Islet}}|Rare Meebkin|}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|34
+|8|10|12|14|16|60
+|11|13|16|19|22|86
+|14|17|21|24|28|112
+|17|21|25|29|34|138
+|20|25|30|35|40|164
+|23|28|34|40|46|190
+|26|32|39|45|52|216
+|29|36|43|50|58|242
+|32|40|48|56|64|268
+|35|43|52|61|70|294
+|38|47|57|66|76|320
+|41|51|61|71|82|346
+|44|55|66|77|88|372
+|47|58|70|82|94|398
+|50|62|75|87|100|424
+|53|66|79|92|106|450
+|56|70|84|98|112|476
+|59|73|88|103|118|502
+|62|77|93|108|124|528
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+MeebkinIdle.gif|[[Idle Animations|Idle animation]]
+MutedMeebkin.gif|[[Mute]]d Meebkin
+Meebkin Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Stand Tall May 2026 Sale Promo.jpeg|Meebkin in a Biggify promotion
+Sticker 141 (Stick(l)er for Detail).png|Sticker 141 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Meebkin Concept Art.png|Concept art
+Meebkin Concept Art 2.png|Concept art 2
+Meebkin Concept Art 3.png|Concept art 3
+Meebkin Concept Art 4.png|Concept art 4
+</gallery>
+===Parodies===
+<gallery>
+World of Warcraft The War Within Video Game Parody.jpg|A ''[[wikipedia:World of Warcraft: The War Within|World of Warcraft: The War Within]]'' parody: My Singing Monsters: The Song Within
+The Giraffe and the Pelly and Me Book Parody.webp|A ''[[wikipedia:The Giraffe and the Pelly and Me|The Giraffe and the Pelly and Me]]'' parody: The Blarret and the Yooreek and Me-eb
+</gallery>
+===Other===
+<gallery>
+Meebkin with meeb.png|Meebkin with a Meeb in hand, seen in the promotional material for the Ethereal Workshop in the App Store
+Meebkin (Old Design).png|Initial Design
+Meebkin MayTree Teaser.png|Teaser for Meebkin in a MayTree video
+Awwmeebkin.png|The :awwmeebkin: emoji from the My Singing Monsters Official Discord Server.
+</gallery>
+
+==Notes==
+*Meebkin's name originates from "Meeb," the Critter used to synthesize all Ethereal Workshop Monsters, and "kin," due to it being a caretaker of the Meebs as stated by its bio.
+*Meebkin was teased by [https://www.youtube.com/channel/UC3mY2SKYhPjqImtBBXsR6_Q MayTree] in a video where they made an acapella cover of Plant Island.
+**This teaser was privated on an unknown date for an unknown reason, but re-uploads of the teaser portion exist.<ref>[https://youtu.be/l7lE5skZfSo?t=11 https://youtube.com/shorts/l7lE5skZfSo]</ref>
+*Although Meebkin appears to play a rattling instrument, like an angklung, it 'plays' the Meebs like a [[wikipedia:Whirly_tube|whirly tube]] by spinning and rotating them.
+*Meebkin is the first Ethereal Workshop Monster:
+**who can be obtained for free, the second is [[Whaill]].
+***There is a Meebkin egg that is already incubated in the [[Synthesizer]] upon visiting [[Ethereal Workshop]] for the first time, similar to [[Whaill]] on [[Plasma Islet]] and [[Tweedle]] on all of its [[Natural Islands]].
+****A Meebkin was seen being synthesized in the 4.1 Trailer.
+****Similarly, a Meebkin was also seen being produced from a Dish-Harmonized Whaill along with Nebulob in the 4.7 trailer.
+**to have its actual appearance be revealed, specifically in Ethereal Workshop's reveal trailer. However, its design from the trailer is a bit different than its actual design in-game - specifically its staff, the appendages behind its body and head, the bottom of said head, part of its right arm, and the shine to its design. This design appears in the version 4.7 trailer, at the 0:34-0:39 second mark.
+*Meebkin's portrait has a much darker shadow compared to other Monsters' portraits.
+**Its eyes are also much more transparent in the portrait compared to its actual design.
+*Despite being the first Monster obtained on Ethereal Workshop (being free when the Island is unlocked), Meebkin is ''not'' the least unstable Monster present on the Island. Instead, [[Yooreek]] is the least unstable, while Meebkin is second.
+*If a Meebkin were to lose its baton, it can call the baton back to itself. <ref>https://m.youtube.com/watch?v=l7UhkjacgEU</ref>
+*The December 2026 Episode of My Singing Monsters Live reveals that Meebkin is triple jointed, which is why it is able to move and spin it's wrist that way.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Ethereal|Triple}}
+[[Category:2x2 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Crystal Element]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Plasma Element]]
+[[Category:Plasma Islet]]
+[[Category:Shadow Element]]
+[[Category:Common Monsters]]
+[[Category:Shadow Islet]]
+[[Category:Triple Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Мибекен]]
+[[Category:Crystal Islet]]

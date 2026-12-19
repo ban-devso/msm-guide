@@ -1,0 +1,172 @@
+{{LinkToCategory}}
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = <gallery>
+Supernatural Monsters.png|Common
+Rare Supernatural Monsters.png|Rare
+Epic Wubbox Lineup.png|Epic (Wubbox)
+Epic Wublins.png|Epic (Wublins)
+</gallery>
+|element1              = Electricity
+|island(s)             = '''Supernatural'''<br>{{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Gold Island|Fire Haven|Fire Oasis|Wublin Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island}}<br>''''Superethereal''''<br>{{IslandsList|Ethereal Island}}
+|act(s)                = [[BlitherPhish]]<br>[[Waveform]]<br>[[Rapture in Ruins]]<br>[[Albuquirky!]]
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|available             = Level 13 (Wublins) and Level 20 (Wubboxes)
+|beds required         = N/A to 1 to 25
+}}
+'''Supernatural Monsters''' are class of Monsters unique from most others due to their method of being obtained. They must be awoken or powered up before they are able to sing or produce [[Currency]]. They are divided in two types: [[Wublins]], who are awakened by zapping [[Eggs]], and Wubboxes, who wake up by getting boxed with [[Monsters]] of specific [[Elements#Breeding Classes|Classes]]. Also, unlike most monsters, the Supernatural Monsters have more than one life stage. Wubbox has three life stages: the egg, the "dormant" box, and the active powered-up form. The Wublins have two stages: a "dormant" statue and an active awakened form. A similar system is also used for the [[Celestials]] on [[Celestial Island]].
+
+There are twenty-eight Supernatural Monsters that have been released, the first being [[Wubbox]].
+
+According to My Singing Monsters, Wubbox, Rare Wubbox, and Epic Wubbox are "Base Supernatural" Monsters, and the Wublins are just "Wublins." Wubbox and the Wublins are activated differently, so this may be why. They both have the Supernatural class and the Electricity Element (except for the Ethereal Island Wubbox and its variants, which are in their own 'Superethereal' Class).
+
+==Wubbox==
+{| class="article-table mw-collapsible mw-collapsed" style="text-align: center; white-space:nowrap"
+! colspan="7" |<!--Empty for Collapse Widget-->
+|-
+! scope="col" style="text-align: center" |Monster
+! scope="col" style="text-align: center" |Beds
+! scope="col" style="text-align: center" |Cost
+! scope="col" style="text-align: center" |Sells For
+! scope="col" style="text-align: center" |Source(s)
+! scope="col" style="text-align: center" |Incubation Time
+! scope="col" style="text-align: center" |Island(s)
+|-
+|{{ImagelinkElements|Wubbox|size=120px}}
+|6<br>{{Ethereal Island}} 15
+|75,000,000 {{Coins}}<br>{{Ethereal Island}} 112,500 {{Shards}}
+|'''Inactive:'''<br>56,250,000 {{Coins}}<br>{{Ethereal Island}} 112,500 {{Shards}}<br><br>'''Active:'''<br>[[Wubbox#Selling|Price Varies]]
+|(Non Gold)<br>Purchase from the [[Market]].
+(Gold)<br>Place a Level 15 Natural Common Wubbox on [[Gold Island]].
+|{{TimeLookup|Wubbox}}
+|{{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Gold Island|Ethereal Island|Fire Haven|Fire Oasis|Wublin Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Wubbox|size=120px}}
+|1
+|1 {{Starpower}}
+|'''Inactive:'''<br>0 {{Coins}}/{{Shards}}<br><br>'''Active:'''<br>[[Rare Wubbox#Selling|Price Varies]]
+|(Non Gold)<br>Purchase from the [[StarShop]].
+(Gold)<br>Place a Level 15 Natural Rare Wubbox on [[Gold Island]].
+|{{TimeLookup|Rare Wubbox}}
+|{{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Gold Island|Ethereal Island|Fire Haven|Fire Oasis|Wublin Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Wubbox|size=120px}}
+|10<br>{{Ethereal Island}} 25
+|1 {{Diamonds}}
+|'''Inactive:'''<br>2,500 {{Coins}}<br>{{Ethereal Island}} 0 {{Shards}}<br><br>'''Active:'''<br>Price Varies
+|(Non-Gold)<br>Purchase from the Market.
+(Gold)<br>Place a Level 15 Natural Epic Wubbox on [[Gold Island]].
+|<abbr title="Monsters bought with Diamonds do not have an incubation time, therefore making Epic Wubbox insantly hatch">N/A</abbr>
+|{{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Gold Island|Ethereal Island|Fire Haven|Fire Oasis|Mirror Islands}}
+|}
+
+==Wublins==
+{| class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+|{{ImagelinkElements|Brump|size=120px}}
+|{{ImagelinkElements|Zynth|size=120px}}
+|{{ImagelinkElements|Poewk|size=120px}}
+|{{ImagelinkElements|Thwok|size=120px}}
+|{{ImagelinkElements|Dwumrohl|size=120px}}
+|-
+|{{ImagelinkElements|Zuuker|size=120px}}
+|{{ImagelinkElements|Screemu|size=120px}}
+|{{ImagelinkElements|Tympa|size=120px}}
+|{{ImagelinkElements|Dermit|size=120px}}
+|{{ImagelinkElements|Gheegur|size=120px}}
+|-
+|{{ImagelinkElements|Whajje|size=120px}}
+|{{ImagelinkElements|Creepuscule|size=120px}}
+|{{ImagelinkElements|Blipsqueak|size=120px}}
+|{{ImagelinkElements|Scargo|size=120px}}
+|{{ImagelinkElements|Astropod|size=120px}}
+|-
+|{{ImagelinkElements|Pixolotl|size=120px}}
+|{{ImagelinkElements|Bona-Petite|size=120px}}
+|{{ImagelinkElements|Maulch|size=120px}}
+|{{ImagelinkElements|Fleechwurm|size=120px}}
+|
+|}
+
+==Rare Wublins==
+{| class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+|{{ImagelinkElements|Rare Brump|size=120px}}
+|{{ImagelinkElements|Rare Zynth|size=120px}}
+|{{ImagelinkElements|Rare Poewk|size=120px}}
+|{{ImagelinkElements|Rare Thwok|size=120px}}
+|{{ImagelinkElements|Rare Dwumrohl|size=120px}}
+|-
+|{{ImagelinkElements|Rare Zuuker|size=120px}}
+|{{ImagelinkElements|Rare Screemu|size=120px}}
+|{{ImagelinkElements|Rare Tympa|size=120px}}
+|{{ImagelinkElements|Rare Dermit|size=120px}}
+|{{ImagelinkElements|Rare Gheegur|size=120px}}
+|-
+|{{ImagelinkElements|Rare Whajje|size=120px}}
+|{{ImagelinkElements|Rare Creepuscule|size=120px}}
+|{{ImagelinkElements|Rare Blipsqueak|size=120px}}
+|{{ImagelinkElements|Rare Scargo|size=120px}}
+|{{ImagelinkElements|Rare Astropod|size=120px}}
+|-
+|{{ImagelinkElements|Rare Pixolotl|size=120px}}
+|{{ImagelinkElements|Rare Bona-Petite|size=120px}}
+|{{ImagelinkElements|Rare Maulch|size=120px}}
+|{{ImagelinkElements|Rare Fleechwurm|size=120px}}
+|
+|}
+
+==Epic Wublins==
+{| class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+|{{ImagelinkElements|Epic Brump|size=120px}}
+|{{ImagelinkElements|Epic Zynth|size=120px}}
+|{{ImagelinkElements|Epic Poewk|size=120px}}
+|{{ImagelinkElements|Epic Thwok|size=120px}}
+|{{ImagelinkElements|Epic Dwumrohl|size=120px}}
+|-
+|{{ImagelinkElements|Epic Zuuker|size=120px}}
+|{{ImagelinkElements|Epic Tympa|size=120px}}
+|{{ImagelinkElements|Epic Dermit|size=120px}}
+|{{ImagelinkElements|Epic Gheegur|size=120px}}
+|{{ImagelinkElements|Epic Blipsqueak|size=120px}}
+|-
+|{{ImagelinkElements|Epic Astropod|size=120px}}
+|{{ImagelinkElements|Epic Pixolotl|size=120px}}
+|{{ImagelinkElements|Epic Bona-Petite|size=120px}}
+|{{ImagelinkElements|Epic Maulch|size=120px}}
+|{{ImagelinkElements|Epic Fleechwurm|size=120px}}
+|}
+
+==Feeding Monsters==
+Active Wubboxes (Common, Rare, or Epic) are the only Supernatural Monsters that can be fed (but not on [[Wublin Island]], which currently has Common Wubbox and Rare Wubbox). The Wublins ''cannot'' be fed.
+
+===Common/Rare Wubbox===
+{{Feeding|20}}
+
+===Epic Wubbox===
+{{Feeding|25}}
+
+==Gallery==
+<gallery>
+Wubbox.png|Common Wubbox
+Rare Wubbox.png|Rare Wubbox
+Epic Wubbox Lineup.png|Epic Wubboxes
+Wublins.png|Common Wublins
+Rare Wublins.png|Rare Wublins
+Epic Wublins.png|Epic Wublins
+</gallery>
+
+==Notes==
+*The Supernatural Monsters cannot breed nor ''be'' bred, only purchased at the [[Market]].
+*The Epic Wublins have their own unique animations, much like the [[Seasonal Monsters|Epic Seasonal Monsters]] and the [[Mythical Monsters|Epic Mythical Monsters]].
+
+{{Navbox Classes|Common}}
+[[ru:Сверхъестественные Монстры]]
+[[Category:Supernatural Monsters| ]]
+[[Category:Electricity Element]]
+[[Category:Classes]]

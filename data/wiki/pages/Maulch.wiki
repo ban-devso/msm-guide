@@ -1,0 +1,254 @@
+{{Infobox Monster
+|title                 = Maulch
+|image                 = <gallery>
+Maulch.png|Active
+Maulch (Inactive).png|Inactive
+</gallery>
+|release date          = 2017-06-29
+|release version       = 2.0.7
+|msm portrait          = Maulch
+|available             = Level 13
+|island(s)             = {{IslandsList|Wublin Island}}
+|beds required         = N/A
+|element1              = Electricity
+|class                 = Supernatural
+|subclass              = Wublin
+|size                  = 3 x 3
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=7}}
+|negative polarity from= Poewk
+|positive polarity from= Thwok
+|negative polarity to  = Scargo
+|positive polarity to  = Zuuker
+|buying price coin     = 17,000
+|fill price gem        = 1,140
+|fill price wildcard   = 38
+|selling sleeping      = 12,750
+|selling awake         = 1,196,607
+|placement xp          = 1
+|first discovered      = Cloudy28
+|monster names         = {{List|infobox=True|Blarg|Durrt|Drump|Glomp|Mwump}}
+|rare version          = {{Imagelink|Rare Maulch}}
+|epic version          = {{Imagelink|Epic Maulch}}
+}}
+{{Quote|Sometimes referred to as a 'Clodyawper,' the Maulch is a mound of potting soil with a pronounced underbite. Its vocalizations suggest it gargles with ballast and sandpaper for fun. Its berries - should one be so foolish as to sample them - taste like cinnamon mayonnaise mixed with ham cola and profound regret. The leaf-like appendage atop its noggin acts as a handy parasol, protecting it from inclement weather and some of the more peculiar atmospheric emissions endemic to [[Wublin Island]]. It's easily startled by hiccups and denim hats.|Monster Bio}}
+
+==Description==
+'''Maulch''' is a [[Supernatural Monsters|Supernatural Monster]] exclusive to [[Wublin Island]]. It was added on June 29th, 2017, during [[version 2.0.7]]. Maulch is obtained by being purchased in the [[Market]] for 17,000 Coins ({{Coins}}) as an inactive statue, which can be woken up by zapping all required Monster Eggs into it. It has a decent currency production compared to other Wublins. The [[Goals|Goal]] for placing your first Maulch rewards the player with 17,000 Experience ({{XP}}).
+
+==Song==
+Audio sample: [[File:Maulch Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]]
+
+Maulch sings "Get down, get down! Get down, get down and funky!" in a rather raspy and deep voice, similar to [[Dermit]].
+
+==Powering Up==
+The allotted time to fill a Maulch in order to activate is 7 days. If the inventory is not completed in the time the Maulch resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Quarrister|4|Entbrat|4|Spunge|6|Pummel|6|Clamble|4|Furcorn|8|Noggin|6}}
+{{DiamondFilling|Wublin|1,140|38}}
+
+==Income==
+{{IncomeHeader/Wublin|wublin|3x3}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Maulch is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Maulch's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|30.14%
+|32.27%
+|30.91%
+|6.69%
+|1,032
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Poewk|Thwok|Scargo|Zuuker}}
+
+==Strategy==
+:''The following section details strategy for powering up Maulch, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+Maulch can be powered up with up to Earth Island unlocked. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s. The following strategy requires zapping Eggs twice per day, once in the morning and once at night. 
+
+Note that the tables below don't include the 6 [[Noggin]]s required to power up Maulch. Since Noggin has a 3 second breeding time, it can simply be obtained on one Island after you zap all of the other Monsters
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="6"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Spunge|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Spunge|2|size=50px}}
+|{{EggLink|Spunge|2|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|}
+
+Maulch can be woken up a bit easier with [[Light Island]] unlocked, since you have an extra Island to zap Furcorns.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="6"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Spunge|2|size=50px}}
+|{{EggLink|Spunge|2|size=50px}}
+|{{EggLink|Spunge|2|size=50px}}
+|
+|
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|
+|
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|-
+|{{IslandLink|Light Island}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|
+|}
+
+===Advanced Strategy===
+If you have all Islands and some Mirror Islands unlocked, and Bonus Breeding Structures on every Island, you can complete Maulch even faster using this strategy:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="3"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|2|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Spunge|2|size=50px}}
+|{{EggLink|Spunge|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Quarrister|2|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|-
+|{{IslandLink|Light Island}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|-
+|{{IslandLink|Mirror Plant Island}}
+|{{EggLink|Entbrat|2|size=50px}}
+|
+|-
+|{{IslandLink|Mirror Water Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Spunge|2|size=50px}}
+|-
+|{{IslandLink|Mirror Earth Island}}
+|{{EggLink|Quarrister|2|size=50px}}
+|
+|-
+|{{IslandLink|Mirror Light Island}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+MaulchIdle.gif|[[Idle Animations|Idle animation]]
+MaulchWakingUp.gif|[[Waking Up]]
+MutedMaulch.gif|[[Mute]]d Maulch
+Maulch Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Maulch Release Promo.jpeg|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Maulch Concept Art.jpg|Concept art
+</gallery>
+===Parodies===
+<gallery>
+If You Give a Mouse a Cookie Book Parody.png|An ''[[wikipedia:If You Give a Mouse a Cookie|If You Give a Mouse a Cookie]]'' parody: If You Give a Maulch a Cookie
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Maulch (2.24.24).jpg|Maulch presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Maulch's name seems to come from "mulch", which is decaying organic matter, and "maw", which likely refers to it having a big mouth.
+*Maulch was released without a teaser on Facebook or X (Twitter). It was the only [[Wublin]] to be released like this.
+*When [[Fleechwurm]] was teased, the description read “Could it be?! Another puzzle was found tucked between Maulch‘s teeth this morning!"
+*It is quite possible that [[Wubbox]] used the [[Dipsters]] as inspiration when designing Maulch.
+*Maulch currently has the least possible [[Monster Names]] out of any Monster, with only 5.
+
+{{Navbox Monsters|Supernatural}}
+[[Category:Supernatural Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:Endemic Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Мульча]]

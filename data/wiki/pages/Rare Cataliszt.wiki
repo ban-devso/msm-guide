@@ -1,0 +1,143 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = <gallery>
+Rare Cataliszt.png|Normal
+Rare Cataliszt (Playing).png|Playing
+</gallery>
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2024-08-07
+|release version       = 4.3.3
+|available             = Level 12
+|island(s)             = {{IslandsList|Mythical Island}}
+|beds required         = 2
+|element1              = Dream
+|class                 = Rare
+|subclass              = Mythical
+|size                  = 3x3
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Cataliszt|Tree Forte Tower|Elmenco Stump|Optiglowbe}} 
+|buying price gem      = 500
+|selling price coin    = 375,000
+|placement xp          = 50,000
+|monster names         = {{List|infobox=True|Bambi|Bigglesworth|Dermis|Epidermis|Finkz|Hairloss|Majesty|Nibbles|Oscar|Paloma|Peterbald|Prune|Punkie}}
+|first discovered      = Nathan
+|liked by              = {{LikesList|Strombonin}}
+|regular version       = {{Imagelink|Cataliszt}}
+|epic version          = {{Imagelink|Epic Cataliszt}}
+}}
+{{Quote|When the dreamspace was first formed by its whimsical architect, Dream Crafter, it existed as a vast and empty plain {{Sic}} waiting to be filled with energy and imagination. Beyond Dream Crafter themself, there was but [[Cataliszt|one other lifeform]] strumming in solitude on the newly formed [[Mythical Island]], and their loneliness could only be heard in every plucked note. Unable to bear such a sad sight, Dream Crafter hastily shaped a companion for the lone [[Monsters|Monster]] - and this was Rare Cataliszt born! Rare Cataliszt's velvety skin enables it to manifest the softest and sweetest figments of the imagination, in spite of its somewhat malefic appearance.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Mythical Monsters|Mythical Monster]] found on [[Mythical Island]]. It was added alongside [[Rare Bowhead]], [[Rare Gloptic]], and [[Epic Boo'qwurm]] on August 7th, 2024, during [[version 4.3.3]]. As a Rare Mythical Monster, it is only available during select times. When available, it is bred (through breeding failure) with [[Cataliszt]] and any other [[Mythical Monster|Mythical Monsters]]. By default, its breeding time is 11 hours and 15 minutes long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+There is a small chance to get {{PAGENAME}} in an unsuccessful breeding for any Dreamythicals:
+{{BreedingCombo|Cataliszt|G'joob|note=May result in a [[Bleatnik]]. Can also result in a  [[Rare Bleatnik]], [[Epic Strombonin]] or [[Epic Knurv]] if any are available|Top}}
+{{BreedingCombo/Entry|Cataliszt|Strombonin|note=May result in a [[Cranchee]]. Can also result in a [[Rare Cranchee]], [[Epic Yawstrich]], or [[Epic Pinghound]] if any are available}}
+{{BreedingCombo/Entry|Cataliszt|Yawstrich|note=May result in a [[Sporerow]]. Can also result in a [[Rare Sporerow]], [[Epic G'joob]], or [[Epic Wheezel]] if any are available}}
+{{BreedingCombo/Entry|Cataliszt|Anglow|note=May result in a [[Pinghound]]. Can also result in a [[Rare Pinghound]], [[Epic Buzzinga]], or [[Epic Cranchee]] if any are available}}
+{{BreedingCombo/Entry|Cataliszt|Hyehehe|note=May result in a [[Wheezel]]. Can also result in a [[Rare Wheezel]], [[Epic Cherubble]], or [[Epic Sporerow]] if any are available}}
+{{BreedingCombo/Entry|Cataliszt|Buzzinga|note=May result in a [[Knurv]]. Can also result in a [[Rare Knurv]], [[Epic Hyehehe]], or [[Epic shLep]] if any are available}}
+{{BreedingCombo/Entry|Cataliszt|Cherubble|note=May result in a [[shLep]]. Can also result in a [[Rare shLep]] , [[Epic Anglow]], or [[Epic Bleatnik]] if any are available|End}}
+:''Of these, [[Cataliszt]] + [[G'joob]] and [[Cataliszt]] + [[Cherubble]] are the best combinations, as they have the lowest average breeding times in case of breeding failure.''
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Cataliszt|12||Tree Forte Tower|17||Elmenco Stump|13||Optiglowbe|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|6|7|9|10|12|2,331
+|9|11|13|15|18|3,663
+|15|18|22|26|30|5,661
+|19|23|28|33|38|7,492
+|24|30|36|42|48|9,324
+|29|36|43|50|58|11,155
+|33|41|49|57|66|12,987
+|39|48|58|68|78|14,985
+|43|53|64|75|86|16,816
+|48|60|72|84|96|18,648
+|53|66|79|92|106|20,479
+|57|71|85|99|114|22,311
+|63|78|94|110|126|24,309
+|67|83|100|117|134|26,140
+|72|90|108|126|144|27,996
+|76|95|114|133|152|29,396
+|79|98|118|138|158|30,560
+|81|101|121|141|162|31,434
+|83|103|124|145|166|32,076
+|83|103|124|145|166|32,429
+}}
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareCatalisztIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareCataliszt.gif|[[Mute]]d Rare Cataliszt
+Rare Cataliszt Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Cataliszt Release Promo.jpg|Release Promo
+Anniversary Month 2024 Island Spotlight 1.png|Anniversary promotion with Rare Cataliszt and many Rares and Epics and [[Incisaur]]
+MindBoggle 2024 Currency Sale Promo.jpg|Currency promotion, featuring Rare Cataliszt
+RareCatalisztGridBug.png|Grid bug
+Rare Cataliszt breeding.jpeg|Rare Cataliszt in the Breeding Structure
+Cataliszts Breeding.jpeg|Cataliszt breeding with its Rare
+ElementBug.png|Element bug
+Rare Cataliszt feeding bug.jpeg|Feeding and bed count bug
+</gallery>
+===Concept Art===
+<gallery>
+Rare Cataliszt Concept Art.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+Rare Cataliszt Fyre Oasys Festyval Teaser.png|Teaser in [[Fyre Oasys Festyval]]
+Plucks of the Cradle - Rare and Common Cataliszts.png|Rare Cataliszt meeting Common Cataliszt in [[Community Collaboration|Plucks of the Cradle]]
+</gallery>
+
+==Notes==
+*{{PAGENAME}} is the first Rare Monster with the [[Dream Element]] to be added to the game.
+*{{PAGENAME}} is the last Single-Elemental [[Rare Monsters|Rare]] [[Mythical Monsters|Mythical]].
+*There is a grammatical error in the first sentence of {{PAGENAME}}'s bio, which reads: ''"When the dreamspace was first formed by its whimsical architect, Dream Crafter, it existed as a vast and empty plain waiting to be filled with energy and imagination".'' The word ''plain'' should actually be spelled as ''plane.''
+**This would result in the sentence going like this: ''"When the dreamspace was first formed by its whimsical architect, Dream Crafter, it existed as a vast and empty plane waiting to be filled with energy and imagination"''.
+*Upon initial release, {{PAGENAME}} had its statistics and functionality copied from the Mythical Monsters, rather than the Common Cataliszt. These errors were later fixed a day after its release.
+**Unlike its Common variant, its element in-game was shown to be the {{Mythical}}[[Mythical Element]] instead of the {{Dream}}[[Dream Element]].
+**{{PAGENAME}} took up 3 beds on Mythical Island, while Common Cataliszt only takes up 2.
+**{{PAGENAME}} appeared on the right side of the [[Breeding Structure]] menu, while Common Cataliszt appears on the left side. This means that Cataliszt was able to breed with its Rare form, unlike the other Mythicals, but {{PAGENAME}} was unable to breed with Mythicals besides its Common form. Before this was fixed, {{PAGENAME}} was the only Rare Monster in the entire game to have different breeding capabilities than its Common form.
+**Its feeding stats were the same as the other Mythicals, and not of Common Cataliszt.
+*{{PAGENAME}} is the first Monster variant to be obtainable only through breeding failure.
+*{{PAGENAME}} seems to be based off of a Sphynx cat.
+*{{PAGENAME}} was first teased in the [[Fyre Oasys Festyval]] video, where its silhouette can be seen in the background of Monsters cheering on DJ Epic.<ref>https://www.youtube.com/watch?v=QbjHHBnnb68&t=1798s</ref>
+*{{PAGENAME}} is currently the only known Monster to have been created by the Dream Crafter.
+*The [[Community Collaboration]] short with Raw Zebra, 'Plucks of the Cradle', reveals that the {{PAGENAME}} was created by the Dream Crafter from the second Lunapparatus, which bore the Dream Element's symbol.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Mythical|Single|Rare}}
+[[Category:Mythical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Mythical Island]]
+[[Category:Dream Element]]
+[[Category:Single Element Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:2 Beds]]
+[[Category:Instrumental Monsters]]
+[[ru:Котализатор#Редкий]]

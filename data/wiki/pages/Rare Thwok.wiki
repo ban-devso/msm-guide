@@ -1,0 +1,93 @@
+{{Infobox Monster
+|title                 = Rare Thwok
+|image                 = Rare Thwok.png
+|msm portrait          = Rare Thwok
+|release date          = 2023-04-05
+|release version       = 3.9.0
+|available             = Level 13
+|island(s)             = {{IslandsList|Wublin Island}}
+|beds required         = N/A
+|element1              = Electricity
+|class                 = Rare
+|subclass              = Supernatural
+|size                  = 2 x 2
+|selling price coin    = 2,164,252 
+|unlock price key      = 7
+|fill price gem        = 1,500
+|fill price wildcard   = 46
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox}}
+|negative polarity from= Rare Zuuker
+|positive polarity from= Rare Dermit
+|negative polarity to  = Rare Tympa
+|positive polarity to  = Rare Maulch
+|limit                 = 3
+|monster names         = See [[Thwok]]
+|first discovered      = snake-attack
+|regular version       = {{Imagelink|Thwok}}
+|epic version          = {{Imagelink|Epic Thwok}}
+}}
+{{Quote|Subtlety is out, flashiness is in! Eschewing the more subdued coloration of its [[Thwok|Common incarnation]], the Rare Thwok is the poster-Wublin for 'campy' presentation. A uniformly neon green tongue with taste buds the size of warts is equally well-suited to producing jawsome bass lines, and additional tuning pegs on its head translate to even greater musical prowess.|Monster Bio}}
+
+==Description==
+Rare Thwok is a [[Rare Monsters|Rare]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Anglow]], [[Pinghound]], [[Rare Brump]], [[Rare Zynth]], [[Rare Poewk]], and [[Rare Dwumrohl]] on April 5th, 2023, during [[version 3.9.0]]. As a Rare Wublin, it is obtained by evolving an awakened Common [[Thwok]] by spending 7 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Rare Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+Rare Thwok is obtained by evolving its Common variant using 7 Keys ({{Keys}}). Then, you will be able to fill up the Wublin again, using eggs of the Rare variants of the Common Monster. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Rare Shellbeat|1|Rare Deedge|1|Rare Riff|1|Rare Quarrister|1|Rare Entbrat|1|Rare Spunge|2|Rare PomPom|2|Rare Bowgart|2|Rare Quibble|2|Rare Furcorn|2}}
+{{DiamondFilling|Rare Wublin|1,500|46}}
+
+==Income==
+{{IncomeHeader/Wublin|rare|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Rare Thwok is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Rare Thwok's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|30.27% 
+|32.50%
+|32.30%
+|4.93%
+|1,480
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Rare Zuuker|Rare Dermit|Rare Tympa|Rare Maulch}}
+
+==Gallery==
+<gallery>
+RareThwokIdle.gif|[[Idle Animations|Idle animation]]
+RareThwokEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedRareThwok.gif|[[Mute]]d Rare Thwok
+Rare Thwok Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+
+==Notes==
+*Much like the Common Thwok, the dot on Rare Thwok's hand returns. However, the dot is orange instead of red.
+**This was later fixed in an unknown update, most likely alongside Thwok.
+*Even though the other Rare Wublins halve their inventory, Rare Thwok temporarily doubled the amount of [[Rare Shellbeat]]'s needed. However, this has since been fixed, and Rare Thwok now requires just one Rare Shellbeat.
+*Rare Thwok was the last Rare Wublin to not have either of the Monsters in its polarity released.
+
+{{Navbox Monsters|Supernatural|Rare}}
+[[Category:Supernatural Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[ru:Твок#Редкий]]

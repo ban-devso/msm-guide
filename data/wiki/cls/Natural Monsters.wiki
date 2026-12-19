@@ -1,0 +1,1161 @@
+{{LinkToCategory}}
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title        = Natural Monsters
+|image        = <gallery>
+Natural Monsters.png|Common Naturals
+Rare Natural Monsters.png|Rare Naturals
+Epic Natural Monsters.png|Epic Naturals
+Natural Class Symbol.png|Class Symbol
+</gallery>
+|element1     = Air
+|element2     = Plant
+|element3     = Earth
+|element4     = Water
+|element5     = Cold
+|beds required= 1-5
+|available    = Level 1-9
+|island(s)    = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Shugabush Island|bbli$zard Island|The Colossingum|Gold Island|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Tribal Island|Composer Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|act(s)       = [[Pomily Family Band]]<br>[[BlitherPhish]]<br>[[Rapture in Ruins]]<br>[[Albuquirky!]]
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+}}
+'''Natural Monsters''' are the first [[class]] of [[Monsters]] encountered in [[My Singing Monsters|''My Singing Monsters'']]. There are currently 31 Common Naturals, and 93 including Rares and Epics. They are the cheapest Monsters to [[Market|buy]], the easiest to [[Breeding|breed]], and require the lowest [[Feeding|amount of Treats]]. They are referred to as Natural, due to their combination of Elements being associated with basic aspects of the real world.
+
+Each Natural Monster has one or more of the following [[Elements]]: [[Air Element|Air]], [[Plant Element|Plant]], [[Earth Element|Earth]], [[Water Element|Water]], and [[Cold Element|Cold]], with each Element able to live in at least one of the [[Natural Islands]]. Only four out of five of these Elements will appear on each Natural Island, three out of five on Fire Islands, and two out of five on Magical Islands, meaning that some species of Naturals will not be able to meet unless they are [[Teleporting|teleported]] to another Island, or are placed on [[Gold Island]]. Monster hybrids of Natural and [[Fire Element]]s are not considered Natural Monsters, but a [[Fire Monsters|Fire Monster]] instead. Also, Monster hybrids of Natural and Magical Elements are considered [[Magical Monsters]].
+
+==Obtaining==
+===Breeding===
+In general, Natural Monsters are normally easy to breed due to their high (and in the case of Double Element Naturals, guaranteed) success rate, and their basic breeding mechanism of combining two Monsters that, together, have the Elements required for a certain Monster. For example, a [[Bowgart]] (Plant, Water, Cold) can be bred by breeding [[Oaktopus]] (Plant, Water) + [[Mammott]] (Cold). However, breeding using Monsters with two or more Elements does not guarantee success, and may result in either parent that was used to breed.
+
+[[Mimic]] differs from the other Natural Monsters in that it does not appear on ''any'' of the Natural Islands, and that it also cannot be bred. Instead, it is only available on Fire Oasis, where it must be purchased using Relics.
+
+Breeding Natural Monsters in certain combinations might result in "special", non-Natural offspring, like [[Legendary Monsters]], Single Element [[Ethereal Monsters]] and [[Mythical Monsters]]. [[Seasonal Monsters]], [[Rare Monsters]], and [[Epic Monsters]] are special Monsters that are only available for limited amounts of time.
+
+===Non-Breeding Islands===
+Methods of obtaining Natural Monsters on other Islands vary, but mostly require certain levels to [[Teleporting|teleport]] or place.
+
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Island
+!style="text-align:center"|Requirement
+|-
+|{{Cold Island}}[[Cold Island]]<br>{{Air Island}}[[Air Island]]<br>{{Water Island}}[[Water Island]]<br>{{Earth Island}}[[Earth Island]]
+|[[Tweedle]] can be found in the [[Nursery]] for free.
+|-
+|{{Shugabush Island}}[[Shugabush Island]]<br>{{bbli$zard Island}}[[bbli$zard Island]]
+|Teleport at Level 15.
+|-
+|{{Colossingum}}[[The Colossingum]]
+|Teleport at Level 5.
+|-
+|{{Gold Island}}[[Gold Island]]
+|Place at Level 15.
+|-
+|{{Tribal Island}}[[Tribal Island]]
+|Create or join a tribe and select the Monster to be placed.
+|-
+|{{Composer Island}}[[Composer Island]]
+|Buy from the [[Market]], price varies.
+|}
+
+==Levels==
+Monsters can be leveled up in order to make them grow in size, allow them to be used in Breeding Structures, increase Currency generation, teleport them to new Islands, and collect bonus Currencies. For details on Monster leveling, see the [[Treat]] and [[Feeding]] pages.
+
+==List of Natural Monsters==
+===Single Element===
+These Monsters can be bought with [[Currency#Coins|Coins]] from the [[Market]], and cannot be bred unless one of them is already owned.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Tweedle}}
+|4
+|1
+|{{SizeLookup|Tweedle}}
+|300 {{Coins}}<br>{{bbli$zard Island}} 250 {{Diamonds}}<br>{{Colossingum}} 25 {{Diamonds}}<br>{{Composer Island}} 2,000 {{Coins}}
+|225 {{Coins}}<br>{{Composer Island}} 1,500 {{Coins}}
+|{{TimeLookup|Tweedle}}
+|{{IslandsList|Cold Island|Air Island|Water Island|Earth Island|bbli$zard Island|The Colossingum|Gold Island|Fire Haven|Fire Oasis|Tribal Island|Composer Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Potbelly}}
+|9
+|1
+|{{SizeLookup|Potbelly}}
+|250 {{Coins}}<br>{{Shugabush Island}} 250 {{Diamonds}}<br>{{Colossingum}} 25 {{Diamonds}}<br>{{Composer Island}} 2,000 {{Coins}}
+|187 {{Coins}}<br>{{Composer Island}} 1,500 {{Coins}}
+|{{TimeLookup|Potbelly}}
+|{{IslandsList|Plant Island|Cold Island|Water Island|Earth Island|Shugabush Island|The Colossingum|Gold Island|Fire Haven|Light Island|Psychic Island|Tribal Island|Composer Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Noggin}}
+|1
+|1
+|{{SizeLookup|Noggin}}
+|300 {{Coins}}<br>{{Colossingum}} 25 {{Diamonds}}<br>{{Composer Island}} 2,000 {{Coins}}
+|225 {{Coins}}<br>{{Composer Island}} 1,500 {{Coins}}
+|{{TimeLookup|Noggin}}
+|{{IslandsList|Plant Island|Air Island|Water Island|Earth Island|The Colossingum|Gold Island|Fire Haven|Faerie Island|Bone Island|Tribal Island|Composer Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Toe Jammer}}
+|4
+|1
+|{{SizeLookup|Toe Jammer}}
+|250 {{Coins}}<br>{{Colossingum}} 25 {{Diamonds}}<br>{{Composer Island}} 2,000 {{Coins}}
+|187 {{Coins}}<br>{{Composer Island}} 1,500 {{Coins}}
+|{{TimeLookup|Toe Jammer}}
+|{{IslandsList|Plant Island|Cold Island|Air Island|Water Island|The Colossingum|Gold Island|Fire Oasis|Psychic Island|Bone Island|Tribal Island|Composer Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Mammott}}
+|2
+|1
+|{{SizeLookup|Mammott}}
+|300 {{Coins}}<br>{{Shugabush Island}}{{bbli$zard Island}} 250 {{Diamonds}}<br>{{Colossingum}} 25 {{Diamonds}}<br>{{Composer Island}} 2,000 {{Coins}}
+|225 {{Coins}}<br>{{Composer Island}} 1,500 {{Coins}}
+|{{TimeLookup|Mammott}}
+|{{IslandsList|Plant Island|Cold Island|Air Island|Earth Island|Shugabush Island|bbli$zard Island|The Colossingum|Gold Island|Fire Oasis|Light Island|Faerie Island|Tribal Island|Composer Island|Mirror Islands}}
+|}
+
+===Double Element===
+These Monsters can be bred from two Single-Element Monsters, with a 100% success rate.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Dandidoo}}
+|9
+|2
+|{{SizeLookup|Dandidoo}}
+|30 {{Diamonds}}<br>{{Colossingum}} 35 {{Diamonds}}<br>{{Composer Island}} 4,000 {{Coins}}
+|11,250 {{Coins}}<br>{{Composer Island}} 3,000 {{Coins}}
+|{{ComboLookup|Dandidoo}}
+|{{TimeLookup|Dandidoo}}
+|{{IslandsList|Cold Island|Water Island|Earth Island|The Colossingum|Gold Island|Fire Haven|Tribal Island|Composer Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Cybop}}
+|7
+|2
+|{{SizeLookup|Cybop}}
+|30 {{Diamonds}}<br>{{Colossingum}} 35 {{Diamonds}}<br>{{Composer Island}} 4,000 {{Coins}}
+|11,250 {{Coins}}<br>{{Composer Island}} 3,000 {{Coins}}
+|{{ComboLookup|Cybop}}
+|{{TimeLookup|Cybop}}
+|{{IslandsList|Air Island|Water Island|Earth Island|The Colossingum|Gold Island|Fire Haven|Tribal Island|Composer Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Quibble}}
+|7
+|2
+|{{SizeLookup|Quibble}}
+|30 {{Diamonds}}<br>{{Shugabush Island}} 300 {{Diamonds}}<br>{{Colossingum}} 35 {{Diamonds}}<br>{{Composer Island}} 4,000 {{Coins}}
+|11,250 {{Coins}}<br>{{Composer Island}} 3,000 {{Coins}}
+|{{ComboLookup|Quibble}}
+|{{TimeLookup|Quibble}}
+|{{IslandsList|Cold Island|Air Island|Water Island|Shugabush Island|The Colossingum|Gold Island|Fire Oasis|Tribal Island|Composer Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Pango}} 
+|7
+|2
+|{{SizeLookup|Pango}}
+|30 {{Diamonds}}<br>{{bbli$zard Island}} 300 {{Diamonds}}<br>{{Colossingum}} 35 {{Diamonds}}<br>{{Composer Island}} 4,000 {{Coins}}
+|11,250 {{Coins}}<br>{{Composer Island}} 3,000 {{Coins}}
+|{{ComboLookup|Pango}}
+|{{TimeLookup|Pango}}
+|{{IslandsList|Cold Island|Air Island|Earth Island|bbli$zard Island|The Colossingum|Gold Island|Fire Oasis|Tribal Island|Composer Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Shrubb}}
+|9
+|2
+|{{SizeLookup|Shrubb}}
+|30 {{Diamonds}}<br>{{Colossingum}} 35 {{Diamonds}}<br>{{Composer Island}} 4,000 {{Coins}}
+|7,500 {{Coins}}<br>{{Composer Island}} 3,000 {{Coins}}
+|{{ComboLookup|Shrubb}}
+|{{TimeLookup|Shrubb}}
+|{{IslandsList|Plant Island|Water Island|Earth Island|The Colossingum|Gold Island|Fire Haven|Tribal Island|Composer Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Oaktopus}}
+|9
+|2
+|{{SizeLookup|Oaktopus}}
+|30 {{Diamonds}}<br>{{Shugabush Island}} 300 {{Diamonds}}<br>{{Colossingum}} 35 {{Diamonds}}<br>{{Composer Island}} 4,000 {{Coins}}
+|7,500 {{Coins}}<br>{{Composer Island}} 3,000 {{Coins}}
+|{{ComboLookup|Oaktopus}}
+|{{TimeLookup|Oaktopus}}
+|{{IslandsList|Plant Island|Cold Island|Water Island|Shugabush Island|The Colossingum|Gold Island|Psychic Island|Tribal Island|Composer Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Furcorn}}
+|9
+|2
+|{{SizeLookup|Furcorn}}
+|30 {{Diamonds}}<br>{{Shugabush Island}} 300 {{Diamonds}}<br>{{Colossingum}} 35 {{Diamonds}}<br>{{Composer Island}} 4,000 {{Coins}}
+|7,500 {{Coins}}<br>{{Composer Island}} 3,000 {{Coins}}
+|{{ComboLookup|Furcorn}}
+|{{TimeLookup|Furcorn}}
+|{{IslandsList|Plant Island|Cold Island|Earth Island|Shugabush Island|The Colossingum|Gold Island|Light Island|Tribal Island|Composer Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Fwog}}
+|7
+|2
+|{{SizeLookup|Fwog}}
+|30 {{Diamonds}}<br>{{bbli$zard Island}} 300 {{Diamonds}}<br>{{Colossingum}} 35 {{Diamonds}}<br>{{Composer Island}} 4,000 {{Coins}}
+|4,250 {{Coins}}<br>{{Composer Island}} 3,000 {{Coins}}
+|{{ComboLookup|Fwog}}
+|{{TimeLookup|Fwog}}
+|{{IslandsList|Plant Island|Air Island|Water Island|bbli$zard Island|The Colossingum|Gold Island|Bone Island|Tribal Island|Composer Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Drumpler}}
+|7
+|2
+|{{SizeLookup|Drumpler}}
+|30 {{Diamonds}}<br>{{bbli$zard Island}} 300 {{Diamonds}}<br>{{Colossingum}} 35 {{Diamonds}}<br>{{Composer Island}} 4,000 {{Coins}}
+|4,250 {{Coins}}<br>{{Composer Island}} 3,000 {{Coins}}
+|{{ComboLookup|Drumpler}}
+|{{TimeLookup|Drumpler}}
+|{{IslandsList|Plant Island|Air Island|Earth Island|bbli$zard Island|The Colossingum|Gold Island|Faerie Island|Tribal Island|Composer Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Maw}}
+|7
+|2
+|{{SizeLookup|Maw}}
+|30 {{Diamonds}}<br>{{Colossingum}} 35 {{Diamonds}}<br>{{Composer Island}} 4,000 {{Coins}}
+|4,250 {{Coins}}<br>{{Composer Island}} 3,000 {{Coins}}
+|{{ComboLookup|Maw}}
+|{{TimeLookup|Maw}}
+|{{IslandsList|Plant Island|Cold Island|Air Island|The Colossingum|Gold Island|Fire Oasis|Tribal Island|Composer Island|Mirror Islands}}
+|}
+
+===Triple Element===
+These Monsters can be bred from a Single-Element Monster and a Double-Element Monster, and are more difficult to breed.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Reedling}}
+|9
+|3
+|{{SizeLookup|Reedling}}
+|50 {{Diamonds}}<br>{{Colossingum}} 60 {{Diamonds}}<br>{{Composer Island}} 8,000 {{Coins}}
+|18,750 {{Coins}}<br>{{Composer Island}} 6,000 {{Coins}}
+|{{ComboLookup|Reedling}}
+|{{TimeLookup|Reedling}}
+|{{IslandsList|Water Island|Earth Island|The Colossingum|Gold Island|Fire Haven|Tribal Island|Composer Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Spunge}}
+|9
+|3
+|{{SizeLookup|Spunge}}
+|50 {{Diamonds}}<br>{{bbli$zard Island}} 500 {{Diamonds}}<br>{{Colossingum}} 60 {{Diamonds}}<br>{{Composer Island}} 8,000 {{Coins}}
+|18,750 {{Coins}}<br>{{Composer Island}} 6,000 {{Coins}}
+|{{ComboLookup|Spunge}}
+|{{TimeLookup|Spunge}}
+|{{IslandsList|Cold Island|Water Island|bbli$zard Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Thumpies}}
+|9
+|3
+|{{SizeLookup|Thumpies}}
+|50 {{Diamonds}}<br>{{Colossingum}} 60 {{Diamonds}}<br>{{Composer Island}} 8,000 {{Coins}}
+|18,750 {{Coins}}<br>{{Composer Island}} 6,000 {{Coins}}
+|{{ComboLookup|Thumpies}}
+|{{TimeLookup|Thumpies}}
+|{{IslandsList|Cold Island|Earth Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Scups}}
+|7
+|3
+|{{SizeLookup|Scups}}
+|50 {{Diamonds}}<br>{{Colossingum}} 60 {{Diamonds}}<br>{{Composer Island}} 8,000 {{Coins}}
+|18,750 {{Coins}}<br>{{Composer Island}} 6,000 {{Coins}}
+|{{ComboLookup|Scups}}
+|{{TimeLookup|Scups}}
+|{{IslandsList|Air Island|Water Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Islands}}
+|[[Albuquirky!]]
+|-
+|{{ImagelinkElements|PomPom}}
+|7
+|3
+|{{SizeLookup|PomPom}}
+|50 {{Diamonds}}<br>{{Shugabush Island}} 500 {{Diamonds}}<br>{{Colossingum}} 60 {{Diamonds}}<br>{{Composer Island}} 8,000 {{Coins}}
+|18,750 {{Coins}}<br>{{Composer Island}} 6,000 {{Coins}}
+|{{ComboLookup|PomPom}}
+|{{TimeLookup|PomPom}}
+|{{IslandsList|Air Island|Earth Island|Shugabush Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Islands}}
+|[[Pomily Family Band]]
+|-
+|{{ImagelinkElements|Congle}}
+|7
+|3
+|{{SizeLookup|Congle}}
+|50 {{Diamonds}}<br>{{Colossingum}} 60 {{Diamonds}}<br>{{Composer Island}} 8,000 {{Coins}}
+|18,750 {{Coins}}<br>{{Composer Island}} 6,000 {{Coins}}
+|{{ComboLookup|Congle}}
+|{{TimeLookup|Congle}}
+|{{IslandsList|Cold Island|Air Island|The Colossingum|Gold Island|Fire Oasis|Tribal Island|Composer Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Pummel}}
+|9
+|3
+|{{SizeLookup|Pummel}}
+|50 {{Diamonds}}<br>{{Colossingum}} 60 {{Diamonds}}<br>{{Composer Island}} 8,000 {{Coins}}
+|16,000 {{Coins}}<br>{{Composer Island}} 6,000 {{Coins}}
+|{{ComboLookup|Pummel}}
+|{{TimeLookup|Pummel}}
+|{{IslandsList|Plant Island|Water Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Clamble}}
+|9
+|3
+|{{SizeLookup|Clamble}}
+|50 {{Diamonds}}<br>{{Colossingum}} 60 {{Diamonds}}<br>{{Composer Island}} 8,000 {{Coins}}
+|16,000 {{Coins}}<br>{{Composer Island}} 6,000 {{Coins}}
+|{{ComboLookup|Clamble}}
+|{{TimeLookup|Clamble}}
+|{{IslandsList|Plant Island|Earth Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Bowgart}}
+|9
+|3
+|{{SizeLookup|Bowgart}}
+|50 {{Diamonds}}<br>{{Colossingum}} 60 {{Diamonds}}<br>{{Composer Island}} 8,000 {{Coins}}
+|16,000 {{Coins}}<br>{{Composer Island}} 6,000 {{Coins}}
+|{{ComboLookup|Bowgart}}
+|{{TimeLookup|Bowgart}}
+|{{IslandsList|Plant Island|Cold Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|T-Rox}}
+|7
+|3
+|{{SizeLookup|T-Rox}}
+|50 {{Diamonds}}<br>{{Colossingum}} 60 {{Diamonds}}<br>{{Composer Island}} 8,000 {{Coins}}
+|14,000 {{Coins}}<br>{{Composer Island}} 6,000 {{Coins}}
+|{{ComboLookup|T-Rox}}
+|{{TimeLookup|T-Rox}}
+|{{IslandsList|Plant Island|Air Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Islands}}
+| -
+|}
+
+===Quad Element===
+These Monsters can be bred from one Single-Element Monster and one Triple-Element Monster, and are even harder to breed. They can also be bred from two Double-Element Monsters with a much lower chance.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Shellbeat}}
+|9
+|4
+|{{SizeLookup|Shellbeat}}
+|150 {{Diamonds}}<br>{{Colossingum}} 165 {{Diamonds}}<br>{{Composer Island}} 16,000 {{Coins}}
+|112,500 {{Coins}}<br>{{Composer Island}} 12,000 {{Coins}}
+|{{ComboLookup|Shellbeat}}
+|{{TimeLookup|Shellbeat}}
+|{{IslandsList|Water Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Quarrister}}
+|9
+|4
+|{{SizeLookup|Quarrister}}
+|150 {{Diamonds}}<br>{{Colossingum}} 165 {{Diamonds}}<br>{{Composer Island}} 16,000 {{Coins}}
+|112,500 {{Coins}}<br>{{Composer Island}} 12,000 {{Coins}}
+|{{ComboLookup|Quarrister}}
+|{{TimeLookup|Quarrister}}
+|{{IslandsList|Earth Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Deedge}}
+|9
+|4
+|{{SizeLookup|Deedge}}
+|150 {{Diamonds}}<br>{{Shugabush Island}} 700 {{Diamonds}}<br>{{Colossingum}} 165 {{Diamonds}}<br>{{Composer Island}} 16,000 {{Coins}}
+|112,500 {{Coins}}<br>{{Composer Island}} 12,000 {{Coins}}
+|{{ComboLookup|Deedge}}
+|{{TimeLookup|Deedge}}
+|{{IslandsList|Cold Island|Shugabush Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Riff}}
+|7
+|4
+|{{SizeLookup|Riff}}
+|150 {{Diamonds}}<br>{{bbli$zard Island}} 700 {{Diamonds}}<br>{{Colossingum}} 165 {{Diamonds}}<br>{{Composer Island}} 16,000 {{Coins}}
+|112,500 {{Coins}}<br>{{Composer Island}} 12,000 {{Coins}}
+|{{ComboLookup|Riff}}
+|{{TimeLookup|Riff}}
+|{{IslandsList|Air Island|bbli$zard Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Islands}}
+|[[Rapture in Ruins]]
+|-
+|{{ImagelinkElements|Entbrat}}
+|9
+|4
+|{{SizeLookup|Entbrat}}
+|150 {{Diamonds}}<br>{{Colossingum}} 165 {{Diamonds}}<br>{{Composer Island}} 16,000 {{Coins}}
+|100,000 {{Coins}}<br>{{Composer Island}} 12,000 {{Coins}}
+|{{ComboLookup|Entbrat}}
+|{{TimeLookup|Entbrat}}
+|{{IslandsList|Plant Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Islands}}
+| -
+|}
+
+===Quint Element===
+There is only one Quint-Element Natural Monster, [[Mimic]], but it ''can't'' be bred. Instead, it can only be bought with 500 [[Relics]] from the [[Market]]. 
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Mimic}}
+|9
+|5
+|{{SizeLookup|Mimic}}
+|500 {{Relics}}
+|562,500 {{Coins}}
+|{{TimeLookup|Mimic}}
+|{{IslandsList|Fire Oasis}}
+|[[Albuquirky!]]
+|}
+
+==Rare Naturals==
+'''Note:''' Rare Natural Monsters, aside from Rare Single Elementals, have the same breeding combinations as their Common variation. Additionally, Rare Naturals on [[Shugabush Island]] can be bred by breeding their Common counterpart with [[Shugabush]].
+===Rare Single Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Tweedle}}
+|4
+|1
+|75 {{Diamonds}}<br>1,000 {{Starpower}}
+|56,250 {{Coins}}
+|{{ComboLookup|Rare Tweedle}}
+|{{TimeLookup|Rare Tweedle}}
+|{{IslandsList|Cold Island|Air Island|Water Island|Earth Island|Gold Island|Fire Haven|Fire Oasis|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Potbelly}}
+|9
+|1
+|75 {{Diamonds}}<br>1,000 {{Starpower}}<br><br>{{Shugabush Island}}<br>325 {{Diamonds}}<br>2,000 {{Starpower}}
+|56,250 {{Coins}}
+|{{ComboLookup|Rare Potbelly}}
+|{{TimeLookup|Rare Potbelly}}
+|{{IslandsList|Plant Island|Cold Island|Water Island|Earth Island|Shugabush Island|Gold Island|Fire Haven|Light Island|Psychic Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Noggin}}
+|4
+|1
+|75 {{Diamonds}}<br>1,000 {{Starpower}}
+|56,250 {{Coins}}
+|{{ComboLookup|Rare Noggin}}
+|{{TimeLookup|Rare Noggin}}
+|{{IslandsList|Plant Island|Air Island|Water Island|Earth Island|Gold Island|Fire Haven|Faerie Island|Bone Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Toe Jammer}}
+|4
+|1
+|75 {{Diamonds}}<br>1,000 {{Starpower}}
+|56,250 {{Coins}}
+|{{ComboLookup|Rare Toe Jammer}}
+|{{TimeLookup|Rare Toe Jammer}}
+|{{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Gold Island|Fire Oasis|Psychic Island|Bone Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Mammott}}
+|4
+|1
+|75 {{Diamonds}}<br>1,000 {{Starpower}}<br><br>{{Shugabush Island}}<br>325 {{Diamonds}}<br>2,000 {{Starpower}}
+|56,250 {{Coins}}
+|{{ComboLookup|Rare Mammott}}
+|{{TimeLookup|Rare Mammott}}
+|{{IslandsList|Plant Island|Cold Island|Air Island|Earth Island|Shugabush Island|Gold Island|Fire Oasis|Light Island|Faerie Island|Mirror Islands}}
+|}
+
+===Rare Double Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="7"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Dandidoo}}
+|9
+|2
+|40 {{Diamonds}}<br>1,500 {{Starpower}}
+|30,000 {{Coins}}
+|{{TimeLookup|Rare Dandidoo}}
+|{{IslandsList|Cold Island|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Cybop}}
+|7
+|2
+|40 {{Diamonds}}<br>1,500 {{Starpower}}
+|30,000 {{Coins}}
+|{{TimeLookup|Rare Cybop}}
+|{{IslandsList|Air Island|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Quibble}}
+|7
+|2
+|40 {{Diamonds}}<br>1,500 {{Starpower}}<br><br>{{Shugabush Island}}<br>375 {{Diamonds}}<br>3,000 {{Starpower}}
+|30,000 {{Coins}}
+|{{TimeLookup|Rare Quibble}}
+|{{IslandsList|Cold Island|Air Island|Water Island|Shugabush Island|Gold Island|Fire Oasis|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Pango}}
+|7
+|2
+|40 {{Diamonds}}<br>1,500 {{Starpower}}
+|30,000 {{Coins}}
+|{{TimeLookup|Rare Pango}}
+|{{IslandsList|Cold Island|Air Island|Earth Island|Gold Island|Fire Oasis|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Shrubb}}
+|9
+|2
+|40 {{Diamonds}}<br>1,500 {{Starpower}}
+|30,000 {{Coins}}
+|{{TimeLookup|Rare Shrubb}}
+|{{IslandsList|Plant Island|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Oaktopus}}
+|9
+|2
+|40 {{Diamonds}}<br>1,500 {{Starpower}}<br><br>{{Shugabush Island}}<br>375 {{Diamonds}}<br>3,000 {{Starpower}}
+|30,000 {{Coins}}
+|{{TimeLookup|Rare Oaktopus}}
+|{{IslandsList|Plant Island|Cold Island|Water Island|Shugabush Island|Gold Island|Psychic Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Furcorn}}
+|9
+|2
+|40 {{Diamonds}}<br>1,500 {{Starpower}}<br><br>{{Shugabush Island}}<br>375 {{Diamonds}}<br>3,000 {{Starpower}}
+|30,000 {{Coins}}
+|{{TimeLookup|Rare Furcorn}}
+|{{IslandsList|Plant Island|Cold Island|Earth Island|Shugabush Island|Gold Island|Light Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Fwog}}
+|7
+|2
+|40 {{Diamonds}}<br>1,500 {{Starpower}}
+|30,000 {{Coins}}
+|{{TimeLookup|Rare Fwog}}
+|{{IslandsList|Plant Island|Air Island|Water Island|Gold Island|Bone Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Drumpler}}
+|7
+|2
+|40 {{Diamonds}}<br>1,500 {{Starpower}}
+|30,000 {{Coins}}
+|{{TimeLookup|Rare Drumpler}}
+|{{IslandsList|Plant Island|Air Island|Earth Island|Gold Island|Faerie Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Maw}}
+|7
+|2
+|40 {{Diamonds}}<br>1,500 {{Starpower}}
+|30,000 {{Coins}}
+|{{TimeLookup|Rare Maw}}
+|{{IslandsList|Plant Island|Cold Island|Air Island|Gold Island|Fire Oasis|Mirror Islands}}
+|}
+
+===Rare Triple Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="7"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Reedling}}
+|9
+|3
+|65 {{Diamonds}}<br>2,500 {{Starpower}}
+|48,750 {{Coins}}
+|{{TimeLookup|Rare Reedling}}
+|{{IslandsList|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Spunge}}
+|9
+|3
+|65 {{Diamonds}}<br>2,500 {{Starpower}}
+|48,750 {{Coins}}
+|{{TimeLookup|Rare Spunge}}
+|{{IslandsList|Cold Island|Water Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Thumpies}}
+|9
+|3
+|65 {{Diamonds}}<br>2,500 {{Starpower}}
+|48,750 {{Coins}}
+|{{TimeLookup|Rare Thumpies}}
+|{{IslandsList|Cold Island|Earth Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Scups}}
+|7
+|3
+|65 {{Diamonds}}<br>2,500 {{Starpower}}
+|48,750 {{Coins}}
+|{{TimeLookup|Rare Scups}}
+|{{IslandsList|Air Island|Water Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare PomPom}}
+|7
+|3
+|65 {{Diamonds}}<br>2,500 {{Starpower}}<br><br>{{Shugabush Island}}<br>625 {{Diamonds}}<br>5,000 {{Starpower}}
+|48,750 {{Coins}}
+|{{TimeLookup|Rare PomPom}}
+|{{IslandsList|Air Island|Earth Island|Shugabush Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Congle}}
+|7
+|3
+|65 {{Diamonds}}<br>2,500 {{Starpower}}
+|48,750 {{Coins}}
+|{{TimeLookup|Rare Congle}}
+|{{IslandsList|Cold Island|Air Island|Gold Island|Fire Oasis|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Pummel}}
+|9
+|3
+|65 {{Diamonds}}<br>2,500 {{Starpower}}
+|48,750 {{Coins}}
+|{{TimeLookup|Rare Pummel}}
+|{{IslandsList|Plant Island|Water Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Clamble}}
+|9
+|3
+|65 {{Diamonds}}<br>2,500 {{Starpower}}
+|48,750 {{Coins}}
+|{{TimeLookup|Rare Clamble}}
+|{{IslandsList|Plant Island|Earth Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Bowgart}}
+|9
+|3
+|65 {{Diamonds}}<br>2,500 {{Starpower}}
+|48,750 {{Coins}}
+|{{TimeLookup|Rare Bowgart}}
+|{{IslandsList|Plant Island|Cold Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare T-Rox}}
+|7
+|3
+|65 {{Diamonds}}<br>2,500 {{Starpower}}
+|48,750 {{Coins}}
+|{{TimeLookup|Rare T-Rox}}
+|{{IslandsList|Plant Island|Air Island|Gold Island|Mirror Islands}}
+|}
+
+===Rare Quad Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Rare Shellbeat}}
+|9
+|4
+|200 {{Diamonds}}<br>5,000 {{Starpower}}
+|150,000 {{Coins}}
+|{{TimeLookup|Rare Shellbeat}}
+|{{IslandsList|Water Island|Gold Island|Mirror Islands}}
+|[[BlitherPhish]]
+|-
+|{{ImagelinkElements|Rare Quarrister}}
+|9
+|4
+|200 {{Diamonds}}<br>5,000 {{Starpower}}
+|150,000 {{Coins}}
+|{{TimeLookup|Rare Quarrister}}
+|{{IslandsList|Earth Island|Gold Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Rare Deedge}}
+|9
+|4
+|200 {{Diamonds}}<br>5,000 {{Starpower}}<br><br>{{Shugabush Island}}<br>875 {{Diamonds}}<br>10,000 {{Starpower}}
+|150,000 {{Coins}}
+|{{TimeLookup|Rare Deedge}}
+|{{IslandsList|Cold Island|Shugabush Island|Gold Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Rare Riff}}
+|7
+|4
+|200 {{Diamonds}}<br>5,000 {{Starpower}}
+|150,000 {{Coins}}
+|{{TimeLookup|Rare Riff}}
+|{{IslandsList|Air Island|Gold Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Rare Entbrat}}
+|9
+|4
+|200 {{Diamonds}}<br>5,000 {{Starpower}}
+|150,000 {{Coins}}
+|{{TimeLookup|Rare Entbrat}}
+|{{IslandsList|Plant Island|Gold Island|Mirror Islands}}
+| -
+|}
+
+===Rare Quint Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="7"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Mimic}}
+|9
+|5
+|15,000 {{Starpower}}
+|1,406,250 {{Coins}}
+|{{TimeLookup|Rare Mimic}}
+|{{IslandsList|Fire Oasis}}
+|}
+
+==Epic Naturals==
+===Epic Single Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Tweedle}}
+|4
+|1
+|250 {{Diamonds}}
+|187,500 {{Coins}}
+|{{ComboLookup|Epic Tweedle}}
+|{{TimeLookup|Epic Tweedle}}
+|{{IslandsList|Cold Island|Air Island|Water Island|Earth Island|Gold Island|Fire Haven|Fire Oasis|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Potbelly}}
+|9
+|1
+|250 {{Diamonds}}<br>{{Shugabush Island}} 500 {{Diamonds}}
+|187,500 {{Coins}}
+|{{ComboLookup|Epic Potbelly}}
+|{{TimeLookup|Epic Potbelly}}
+|{{IslandsList|Plant Island|Cold Island|Water Island|Earth Island|Shugabush Island|Gold Island|Fire Haven|Light Island|Psychic Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Noggin}}
+|4
+|1
+|250 {{Diamonds}}
+|187,500 {{Coins}}
+|{{ComboLookup|Epic Noggin}}
+|{{TimeLookup|Epic Noggin}}
+|{{IslandsList|Plant Island|Air Island|Water Island|Earth Island|Gold Island|Fire Haven|Faerie Island|Bone Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Toe Jammer}}
+|4
+|1
+|250 {{Diamonds}}
+|187,500 {{Coins}}
+|{{ComboLookup|Epic Toe Jammer}}
+|{{TimeLookup|Epic Toe Jammer}}
+|{{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Gold Island|Fire Oasis|Psychic Island|Bone Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Mammott}}
+|4
+|1
+|250 {{Diamonds}}<br>{{Shugabush Island}} 500 {{Diamonds}}
+|187,500 {{Coins}}
+|{{ComboLookup|Epic Mammott}}
+|{{TimeLookup|Epic Mammott}}
+|{{IslandsList|Plant Island|Cold Island|Air Island|Earth Island|Shugabush Island|Gold Island|Fire Oasis|Light Island|Faerie Island|Mirror Islands}}
+|}
+
+===Epic Double Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Dandidoo}}
+|9
+|2
+|150 {{Diamonds}}
+|112,500 {{Coins}}
+|{{ComboLookup|Epic Dandidoo}}
+|{{TimeLookup|Epic Dandidoo}}
+|{{IslandsList|Cold Island|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Cybop}}
+|7
+|2
+|150 {{Diamonds}}
+|112,500 {{Coins}}
+|{{ComboLookup|Epic Cybop}}
+|{{TimeLookup|Epic Cybop}}
+|{{IslandsList|Air Island|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Quibble}}
+|7
+|2
+|150 {{Diamonds}}<br>{{Shugabush Island}} 600 {{Diamonds}}
+|112,500 {{Coins}}
+|{{ComboLookup|Epic Quibble}}
+|{{TimeLookup|Epic Quibble}}
+|{{IslandsList|Cold Island|Air Island|Water Island|Shugabush Island|Gold Island|Fire Oasis|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Pango}}
+|7
+|2
+|150 {{Diamonds}}
+|112,500 {{Coins}}
+|{{ComboLookup|Epic Pango}}
+|{{TimeLookup|Epic Pango}}
+|{{IslandsList|Cold Island|Air Island|Earth Island|Gold Island|Fire Oasis|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Shrubb}}
+|9
+|2
+|150 {{Diamonds}}
+|112,500 {{Coins}}
+|{{ComboLookup|Epic Shrubb}}
+|{{TimeLookup|Epic Shrubb}}
+|{{IslandsList|Plant Island|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Oaktopus}}
+|9
+|2
+|150 {{Diamonds}}<br>{{Shugabush Island}} 600 {{Diamonds}}
+|112,500 {{Coins}}
+|{{ComboLookup|Epic Oaktopus}}
+|{{TimeLookup|Epic Oaktopus}}
+|{{IslandsList|Plant Island|Cold Island|Water Island|Shugabush Island|Gold Island|Psychic Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Furcorn}}
+|9
+|2
+|150 {{Diamonds}}<br>{{Shugabush Island}} 600 {{Diamonds}}
+|112,500 {{Coins}}
+|{{ComboLookup|Epic Furcorn}}
+|{{TimeLookup|Epic Furcorn}}
+|{{IslandsList|Plant Island|Cold Island|Earth Island|Shugabush Island|Gold Island|Light Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Fwog}}
+|7
+|2
+|150 {{Diamonds}}
+|112,500 {{Coins}}
+|{{ComboLookup|Epic Fwog}}
+|{{TimeLookup|Epic Fwog}}
+|{{IslandsList|Plant Island|Air Island|Water Island|Gold Island|Bone Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Drumpler}}
+|7
+|2
+|150 {{Diamonds}}
+|112,500 {{Coins}}
+|{{ComboLookup|Epic Drumpler}}
+|{{TimeLookup|Epic Drumpler}}
+|{{IslandsList|Plant Island|Air Island|Earth Island|Gold Island|Faerie Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Maw}}
+|7
+|2
+|150 {{Diamonds}}
+|112,500 {{Coins}}
+|{{ComboLookup|Epic Maw}}
+|{{TimeLookup|Epic Maw}}
+|{{IslandsList|Plant Island|Cold Island|Air Island|Gold Island|Fire Oasis|Mirror Islands}}
+|}
+
+===Epic Triple Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Reedling}}
+|9
+|3
+|500 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Epic Reedling}}
+|{{TimeLookup|Epic Reedling}}
+|{{IslandsList|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Spunge}}
+|9
+|3
+|500 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Epic Spunge}}
+|{{TimeLookup|Epic Spunge}}
+|{{IslandsList|Cold Island|Water Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Thumpies}}
+|9
+|3
+|500 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Epic Thumpies}}
+|{{TimeLookup|Epic Thumpies}}
+|{{IslandsList|Cold Island|Earth Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Scups}}
+|9
+|3
+|500 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Epic Scups}}
+|{{TimeLookup|Epic Scups}}
+|{{IslandsList|Air Island|Water Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic PomPom}}
+|9
+|3
+|500 {{Diamonds}}<br>{{Shugabush Island}} 750 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Epic PomPom}}
+|{{TimeLookup|Epic PomPom}}
+|{{IslandsList|Air Island|Earth Island|Shugabush Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Congle}}
+|7
+|3
+|500 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Epic Congle}}
+|{{TimeLookup|Epic Congle}}
+|{{IslandsList|Cold Island|Air Island|Gold Island|Fire Oasis|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Pummel}}
+|9
+|3
+|500 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Epic Pummel}}
+|{{TimeLookup|Epic Pummel}}
+|{{IslandsList|Plant Island|Water Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Clamble}}
+|9
+|3
+|500 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Epic Clamble}}
+|{{TimeLookup|Epic Clamble}}
+|{{IslandsList|Plant Island|Earth Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Bowgart}}
+|9
+|3
+|500 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Epic Bowgart}}
+|{{TimeLookup|Epic Bowgart}}
+|{{IslandsList|Plant Island|Cold Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic T-Rox}}
+|7
+|3
+|500 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Epic T-Rox}}
+|{{TimeLookup|Epic T-Rox}}
+|{{IslandsList|Plant Island|Air Island|Gold Island|Mirror Islands}}
+|}
+
+===Epic Quad Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Shellbeat}}
+|9
+|4
+|750 {{Diamonds}}
+|562,500 {{Coins}}
+|{{ComboLookup|Epic Shellbeat}}
+|{{TimeLookup|Epic Shellbeat}}
+|{{IslandsList|Water Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Quarrister}}
+|9
+|4
+|750 {{Diamonds}}
+|562,500 {{Coins}}
+|{{ComboLookup|Epic Quarrister}}
+|{{TimeLookup|Epic Quarrister}}
+|{{IslandsList|Earth Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Deedge}}
+|9
+|4
+|750 {{Diamonds}}<br>{{Shugabush Island}} 1,000 {{Diamonds}}
+|562,500 {{Coins}}
+|{{ComboLookup|Epic Deedge}}
+|{{TimeLookup|Epic Deedge}}
+|{{IslandsList|Cold Island|Shugabush Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Riff}}
+|7
+|4
+|750 {{Diamonds}}
+|562,500 {{Coins}}
+|{{ComboLookup|Epic Riff}}
+|{{TimeLookup|Epic Riff}}
+|{{IslandsList|Air Island|Gold Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Entbrat}}
+|9
+|4
+|750 {{Diamonds}}
+|562,500 {{Coins}}
+|{{ComboLookup|Epic Entbrat}}
+|{{TimeLookup|Epic Entbrat}}
+|{{IslandsList|Plant Island|Gold Island|Mirror Islands}}
+|}
+
+===Epic Quint Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Mimic}}
+|9
+|5
+|1,750 {{Diamonds}}
+|1,312,500 {{Coins}}
+|{{ComboLookup|Epic Mimic}}
+|{{TimeLookup|Epic Mimic}}
+|{{IslandsList|Fire Oasis}}
+|}
+
+==Notes== 
+*The only Islands in the original game on which ''all'' Natural Monsters (not including [[Mimic]]) can live are [[Tribal Island]], [[The Colossingum]], [[Composer Island]], and [[Gold Island]].
+*The Natural, [[Fire Monsters|Fire]], [[Magical Monsters|Magical]], [[Ethereal Monsters|Ethereal]], [[Mythical Monsters|Mythical]], and [[Paironormal Monsters|Paironormal]] classes are the only classes that have multi-element Monsters. All other Monsters either have one element or none.
+*The [[Fire Element]] used to be a Natural Element, but on March 24th, 2020, it was reclassified as its own class.
+*The five Natural Elements are most likely based off of Earth's five spheres: Atmosphere for Air, Biosphere for Plant, Geosphere for Earth, Hydrosphere for Water, and Cryosphere for Cold.
+*Coincidentally, all of the 1x1 tile Natural Monsters have the [[Plant Element]].
+*All Natural Quads require 3x3 tiles.
+*Each Natural Island has exactly 15 Natural Monsters. There are 4 that have a Single-Element, 6 Double-Elements, 4 Triple-Elements, and each has its own respective Quad, adding up to 15.
+*The Naturals were the longest running class in My Singing Monsters, as [[Mimic/DoF|Mimic]] was released on [[My Singing Monsters: Dawn of Fire]] several years later after the class' first debut on the series, making the total amount of time of 11 years & 16 days. However, if counting the release date of Mimic in My Singing Monsters, then it would be 11 years, 8 months, & 11 days.
+*The Natural class (currently) has taken the longest of any Monster class in the [[My Singing Monsters (game)|main game]] to be fully completed. With the time from the game's release to the release of [[Mimic]] being 4,271 days
+**If you count Mimic's release in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]], the Natural class comes in second place at 4,033 days. This is behind the Ethereal class, at 4,100 days.
+**If you count variants, with Epic Mimic's release on May 13th 2026, being the last Natural Monster to release, it took 4,990 days.
+*The class symbol of the Naturals is also found in the Natural Nurturer Moniker Avatar.
+
+{{Navbox Classes|Common}}
+[[ru:Природные Монстры]]
+[[Category:Classes]]
+[[Category:Natural Monsters]]
+[[Category:Monsters with Costumes]]

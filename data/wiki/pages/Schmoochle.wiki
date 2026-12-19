@@ -1,0 +1,202 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Schmoochle
+|image               = Schmoochle.png
+|element1            = Season of Love
+|class               = Core Seasonal
+|subclass            = Season of Love
+|egg                 = {{Egg|Schmoochle}}
+|msm portrait        = Schmoochle
+|release date        = 2013-02-05
+|release version     = 1.1.1
+|island(s)           = {{IslandsList|Air Island|The Colossingum|Gold Island|Seasonal Shanty|Mirror Air Island}}
+|available           = Level 9
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|PomPom|Yool|Puffle Tree|Barbloo Statue|Yum Yum Tree}}
+|liked by            = {{LikesList|Blabbit|Rare Schmoochle}}
+|buying price gem    = '''Air:'''<br>225
+|buying price gem 2  = '''Colossingum:'''<br>250
+|buying price gem 3  = '''Seasonal:'''<br>500
+|discount price gem  = '''50% Off<br>(Seasonal):'''<br>250
+|selling price coin  = 168,750
+|costumes            = {{CostumesList|Dashing Suitor|Gonna be Golden}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Amamini|Cinta|Clementine|Freyawinger|Houlihan|Hugalove|Karbooj|Kawii|Monsweet|Naylei|Purrbaci|Romiette|Snuglekis|Sweetums|UandMe}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Schmoochle}}
+|epic version        = {{Imagelink|Epic Schmoochle}}
+|dawn of fire version= {{Imagelink/DoF|Schmoochle|Young}}
+|composer version    = {{Imagelink|Schmoochle|Composer}}
+}}
+{{Quote|No one can agree on how the two-headed Schmoochle came to be. Some say that it began as two individual Monsters who fell so deeply in love with each other that they forfeited their own bodies and decided to live together in just one. Others insist that they are just born that way, arriving in a puff of brightly-colored feathers. In any case, a Schmoochle is always a welcome addition to the [[Air Island]] chorus.|Monster Bio}}
+
+==Description==
+'''Schmoochle''' is a Seasonal Monster that celebrates the [[Season of Love]] holiday and is found on [[Air Island]], [[Seasonal Shanty]], [[The Colossingum]], and [[Gold Island]]. It was added on February 5th, 2013, during [[version 1.1.1]]. As a Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[Riff]] and [[Tweedle]]. By default, its breeding time is 1 day, 7 hours, and 6 minutes long. Schmoochle does not have a high Coin production.
+
+Schmoochle can be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to Level 15. Schmoochle has a low Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty. The [[Goals|Goal]] for placing a Schmoochle on Seasonal Shanty rewards the player with 3 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio sample: [[File:Schmoochle Memory Sample.mp3]]
+
+Voice actors: [[Dave Kerr]] (Pre-Shanty), Amelia Fraser (Shanty), [[Matthew Stewart|Matthew J. Stewart]] (Colossingum/Composer)
+
+The heads sing as a duet, taking turns going "Bum" or "Ba" in a high-pitched voice, and then synchronizing at the end. On most islands, Schmoochle's voice is usually a highly pitched recording of Dave Kerr, while Schmoochle on Seasonal Shanty is just a calm falsetto voice performed by Amelia Fraser. Schmoochle's voice on the Colossingum and on the Composer App is a high-pitched recording of Matthew Stewart.
+
+==Breeding==
+On [[Air Island]], Schmoochle can only be bred for a limited time during the [[Season of Love]] event or Out of Season promotions. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|Riff|Tweedle}}
+
+On [[Seasonal Shanty]], the only way to get a Schmoochle without already having another Schmoochle on the Island is through [[Teleporting|teleporting]].
+
+Any breeding combinations containing a Schmoochle may fail, and give one of the parents as a result. However, breeding a Schmoochle with an Aux Seasonal is preferable, as it has a higher chance of getting another Schmoochle than that of getting an Aux Seasonal:
+{{BreedingCombo|Schmoochle|Gobbleygourd|Top}}
+{{BreedingCombo/Entry|Schmoochle|Clavavera}}
+{{BreedingCombo/Entry|Schmoochle|Viveine}}
+{{BreedingCombo/Entry|Schmoochle|Jam Boree}}
+{{BreedingCombo/Entry|Schmoochle|Carillong}}
+{{BreedingCombo/Entry|Schmoochle|Whiz-bang}}
+{{BreedingCombo/Entry|Schmoochle|Monculus}}
+{{BreedingCombo/Entry|Schmoochle|Ffidyll}}
+{{BreedingCombo/Entry|Schmoochle|Boo'qwurm}}
+{{BreedingCombo/Entry|Schmoochle|Spurrit|End}}
+Out of these, Schmoochle + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in another Schmoochle. Schmoochle + [[Spurrit]] and Schmoochle + [[Gobbleygourd]] are also good choices.
+
+The Rare variant of any breeding Monster can be used instead of the Common variant.
+
+However, on Seasonal Shanty, the best way of getting a duplicate Schmoochle is by breeding a Common Schmoochle with its Rare variant, with 100% chance of getting it if the Rare variant is not available:
+{{BreedingCombo|Schmoochle|Rare Schmoochle}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Punkleton|Clavavera}}
+{{UsedInBreeding/Entry|Punkleton|Rare Clavavera}}
+{{UsedInBreeding/Entry|Yool|Carillong}}
+{{UsedInBreeding/Entry|Yool|Rare Carillong}}
+{{UsedInBreeding/Entry|Yool|Epic Hoola}}
+{{UsedInBreeding/Entry|Blabbit|Ffidyll}}
+{{UsedInBreeding/Entry|Blabbit|Rare Ffidyll}}
+{{UsedInBreeding/Entry|Blabbit|Epic Punkleton}}
+{{UsedInBreeding/Entry|Hoola|Boo'qwurm}}
+{{UsedInBreeding/Entry|Hoola|Rare Boo'qwurm}}
+{{UsedInBreeding/End}}
+
+===Availability===
+{{Availability|Seasonal}}
+
+'''NOTE''': ''Schmoochle can only be bred or purchased during the available dates. Any Schmoochles on Air Island or The Colossingum that are obtained during that time will stay unless they are sold. However, as stated before, Schmoochle can be bought or bred on Seasonal Shanty at any time, though it is discounted when it is available on other Islands. Schmoochle is also obtainable via weekly [[Scratch Ticket|Scratch Tickets]] on Air Island or its Mirror Island. Additionally, Schmoochle can be placed on Gold Island at any time once it is level 15 on Air Island or its Mirror Island.''
+
+==Likes==
+{{MonsterLikes|Schmoochle|PomPom|7|{{LikesIslands|Air Island}}|Yool|9|{{LikesIslands|Seasonal Shanty}}|Puffle Tree|14||Barbloo Statue|13||Yum Yum Tree|18|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Schmoochle|Blabbit|{{LikesIslands|Seasonal Shanty}}|Rare Schmoochle|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Schmoochle|Dashing Suitor}}||'''Full'''<br>75 {{Diamonds}}<br>'''Discounted'''<br>50 {{Diamonds}}||93,750 {{Coins}}||January 29th, 2021<br>{{Version|3.0.3}}
+|-
+|{{Imagelink|Schmoochle|Gonna be Golden|Season of Love}}||Purchase the Bronze Pack or All Packs<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||February 11th, 2026<br>{{Version|5.2.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|7|8|10|12|14|2,856
+|11|13|16|19|22|4,570
+|17|21|25|29|34|6,854
+|22|27|33|38|44|9,139
+|28|35|42|49|56|11,424
+|34|42|51|59|68|13,709
+|39|48|58|68|78|15,994
+|45|56|67|78|90|18,278
+|50|62|75|87|100|20,563
+|56|70|84|98|112|22,848
+|62|77|93|108|124|25,133
+|67|83|100|117|134|27,418
+|73|91|109|127|146|29,702
+|78|97|117|136|156|31,987
+|84|105|126|147|168|34,272
+|88|110|132|154|176|35,985
+|91|113|136|159|182|37,425
+|94|117|141|164|188|38,547
+|96|120|144|168|192|39,318
+|97|121|145|169|194|39,711
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|1}}
+Also note that [[Seasonal Monsters]], like Schmoochle, cannot be zapped from [[Seasonal Shanty]].
+
+==Gallery==
+===In-Game===
+<gallery>
+SchmoochleIdle.gif|[[Idle Animations|Idle animation]]
+MutedSchmoochle.gif|[[Mute]]d Schmoochle
+Schmoochle Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Stickers===
+<gallery>
+Sticker 4 (Stick(l)er for Detail).png|Sticker 4 (Stick(l)er for Detail)
+Sticker 5 (Stick(l)er for Detail).png|Sticker 5 (Stick(l)er for Detail)
+Sticker 68 (Winter Stickerland).png|Sticker 68 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Schmoochle Concept Art.png|Concept art
+Schmoochle Concept Art 2.png|More Schmoochle concept, which has a bigger heart.
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Schmoochle.jpg|[[Meet the Monsters]]
+Schmoochle Release Promo.jpg|Release Promo
+Schmoochle Teaser.png|Teaser
+Schmoochle Name Contest Winners Promo.png|Winners of the Name the Schmoochle Monster contest
+Schmoochle Big Fish Games Banner Promo.jpg|Promotional image from the now-discontinued Big Fish Games version's website
+Pop Quiz - Schmoochle (8.19.23).jpg|Schmoochle presenting the Monsterple Choice pop quiz
+Twitter Wallpaper 3.jpg|[[Seasonal Shanty]] wallpaper
+Schmoochle (Alternate Pose).png|Alternate Pose
+</gallery>
+
+==Notes==
+*The first part of Schmoochle's name comes from the word "smooch", another word for "kiss". The second part of Schmoochle's name may come from "eagle", since the Monster has some traits of a bald eagle.
+*Schmoochle's possible names were decided in a name contest.
+*Its egg is the second least ovoid of all the eggs, the first being [[Wubbox|Wubbox's]] (plus [[Rare Wubbox|its Rare]] and [[Epic Wubbox|Epic]] variants).
+*Schmoochle is one of only two Seasonal Monsters to take up 2 beds (the other being [[Boo'qwurm]]), due to it being two Monsters in one.
+**It is also one of only three Seasonal Monsters overall to occupy more than one bed, with [[Jam Boree]] taking up three beds.
+*Some prototypes of Schmoochle had been released on [https://www.facebook.com/MySingingMonsters/photos/a.282855425149137.49453.277649252336421/833708823397125/?type=3&theater this link].
+*On Air Island, Schmoochle flaps its wings, despite it ironically not flying there. On Seasonal Shanty and Gold Island, it outright flies in the air.
+*Before November 9th, 2022, it was possible to breed Schmoochle on Seasonal Shanty using any combination of 2 Aux. Seasonals.
+*Despite the fact that it, along with [[Hoola]], are both possible to breed at Level 7, they are actually first unlocked at Level 9.
+*Schmoochle's breeding time was changed to just 1 day and 7 hours sometime between Season of Love 2023 and May 4th, 2023. On October 7th, 2023, it was noticed that this change had been reverted (possibly as of October 4th, 2023).
+*When Schmoochle was first released, it mistakenly didn't sing on Gold Island<ref>https://mysingingmonsters.tumblr.com/post/42584917092</ref>.
+*The name of its costume "Gonna Be Golden" is a reference to the song "Golden" from the 2025 animated film ''KPop Demon Hunters''.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Seasonal|Core}}
+[[Category:Seasonal Monsters]]
+[[Category:Gold Island]]
+[[Category:Common Monsters]]
+[[Category:Air Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:2 Beds]]
+[[ru:Поцелщик]]

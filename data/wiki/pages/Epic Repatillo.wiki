@@ -1,0 +1,155 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Plant
+|element2                 = Earth
+|element3                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2024-06-26<br>2024-07-10 (first breedability)
+|release version          = 4.3.2
+|island(s)                = {{IslandsList|Fire Haven|Amber Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Fa|Boskus|Krillby|Flum Ox|Gnarls|Inverdigus Fern|Bingo Bango Bongos|Optiglowbe}}
+|buying price gem         = 750
+|unlock price key         = 7
+|unlock price relic       = 24
+|selling price coin       = 562,500
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Buubchek|Fahrbier|Gartutika|Gnarrf|Grewpel|Kitutraar|Meyrkolen|Rawp|Shagelam|Toveluh}}
+|first discovered         = Evolayersen
+|regular version          = {{Imagelink|Repatillo}}
+|rare version             = {{Imagelink|Rare Repatillo}}
+}}
+{{Quote|Nosey ninnies who love to eavesdrop, Epic Repatillos have eschewed their scutes for vegetal green furthers so as to camouflage themselves in the brush and judge others from a safe distance. Tragically, it is clear to any Monster with eyes that the warm tones of its [[Fire Islands|Fire homelands]] are in stark contrast to this Epic's ineffective "disguise." Its friends can't bear to tell it the truth, so they carry on pretending not to see this foolish [[Fire Monsters|Fire Monster]] ducking conspicuously behind nearby [[Obstacles|Rocks and Trees]].|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Fire Haven]] and [[Amber Island]]. It was added alongside [[Rare Buzzinga]], [[Epic Whiz-bang]], and [[Adult Galvana]] on June 26th, 2024, during [[version 4.3.2]], though it was first made available on Fire Haven on July 10th, 2024. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Floogull]] and [[Flowah]]. By default, its breeding time is 1 day and 9 hours long. As a Fire Triple-Elemental, {{PAGENAME}} has a fairly high Coin production, though [[Tring]] is recommended. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Repatillo]] or a [[Rare Repatillo]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 9 hours long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Floogull|Flowah}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Fa|10|{{LikesIslands|Fire Haven}}|Boskus|9|{{LikesIslands|Amber Island}}|Krillby|9|{{LikesIslands|Amber Island}}|Flum Ox|9|{{LikesIslands|Amber Island}}|Gnarls|9|{{LikesIslands|Amber Island|mystery=true}}|Inverdigus Fern|25|{{LikesIslands|Fire Haven}}|Bingo Bango Bongos|7|{{LikesIslands|Fire Haven}}|Optiglowbe|10|{{LikesIslands|Fire Haven|mystery=true}}}}
+
+''Note: On [[Amber Island]], all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Fire Haven====
+{{IncomeTable|Coins
+|26|32|39|45|52|9,338
+|41|51|61|71|82|14,674
+|63|78|94|110|126|22,678
+|84|105|126|147|168|30,015
+|104|130|156|182|208|37,352 
+|124|155|186|217|248|44,689
+|145|181|217|253|290|52,026
+|167|208|250|292|334|60,030
+|188|235|282|329|376|67,367
+|208|260|312|364|416|74,704
+|228|285|342|399|456|82,041
+|249|311|373|435|498|89,378
+|271|338|406|474|542|97,382
+|292|365|438|511|584|104,719
+|312|390|468|546|624|112,154
+|328|410|492|574|656|117,762
+|341|426|511|596|682|122,425
+|351|438|526|614|702|125,926 
+|358|447|537|626|716|128,495
+|362|452|543|633|724|129,909
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.46|3.08|3.69|4.31|4.92|3
+|2.64|3.30|3.96|4.62|5.28|3
+|2.73|3.42|4.10|4.79|5.46|3
+|2.82|3.53|4.23|4.94|5.64|3
+|2.93|3.66|4.40|5.12|5.85|3
+|3.03|3.80|4.55|5.31|6.06|4
+|3.14|3.92|4.71|5.49|6.27|4
+|3.24|4.05|4.86|5.67|6.48|4
+|3.36|4.20|5.04|5.88|6.72|4
+|3.47|4.34|5.21|6.06|6.93|4
+|3.59|4.49|5.39|6.28|7.18|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|5
+|3.98|4.97|5.97|6.97|7.96|5
+|4.13|5.16|6.2|7.23|8.26|5
+|4.26|5.32|6.39|7.45|8.52|5
+|4.41|5.51|6.61|7.72|8.82|5
+|4.58|5.72|6.87|8.02|9.16|5
+|4.73|5.91|7.09|8.28|9.46|5
+|4.89|6.11|7.34|8.56|9.78|5
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Dwumrohl|1|Epic Tympa|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicRepatilloIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicRepatillo.gif|[[Mute]]d Epic Repatillo
+EpicRepatilloEvolution.gif|[[Evolution]] animation
+Epic Repatillo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Repatillo Release Promo.png|Release Promo
+Currency Sale Promo (July 2024).jpg|Currency promotion, featuring Epic Repatillo
+Sticker 113 (Summery Stickers).png|Sticker 113 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Georges Braque Art Parody (SkyPainting 2024 Short).png|A cubic painting of Epic Repatillo from the SkyPainting 2024 Monster-Handler Short. A parody of the cubic style of painting of Georges Braque.
+</gallery>
+
+==Notes==
+*{{PAGENAME}} is the last Epic Fire Monster to have the [[Plant Element]] (not counting the Fire Expansion Monsters).
+*{{PAGENAME}} is one of the few [[Monsters]] alongside [[Quibble]] to use its surrounding natural objects as instruments.
+**The collection of ambers it's holding in its hands hints that it came from [[Amber Island]].
+*{{PAGENAME}} was the first Epic Fire Monster to be required by multiple [[Epic Monsters|Epic]] [[Wublins]].
+
+{{Navbox Monsters|Fire|Triple|Epic}}
+[[Category:Fire Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Fire Element]]
+[[Category:Fire Haven]]
+[[Category:Epic Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Amber Island]]
+[[Category:3 Beds]]
+[[ru:Репетило#Эпический]]

@@ -1,0 +1,216 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title                = Humbug
+|image                = Humbug.png
+|element1             = Poison
+|class                = Ethereal
+|egg                  = {{Egg|Humbug}}
+|msm portrait         = Humbug
+|release date         = 2014-02-19
+|release version      = 1.2.5
+|island(s)            = {{IslandsList|Earth Island|The Colossingum|Ethereal Island|Mirror Earth Island}}{{IslandsList|upcoming=true|Poison Islet}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = '''Earth:'''<br>{{BreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Humbug|ethereal}}
+|enhanced time        = '''Earth:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Humbug|ethereal+enhanced}}
+|boosted time         = '''Earth:'''<br>{{BreedingTime|Humbug|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Humbug|ethereal+boosted}}
+|enhanced+boosted time= '''Earth:'''<br>{{BreedingTime|Humbug|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Humbug|ethereal+enhanced+boosted}}
+|likes                = {{LikesList|Thumpies|Kazilleon|Floofy Nest|Flappy Flag|Piney Tree}}
+|liked by             = {{LikesList|Kazilleon|Rare Humbug}}
+|buying price gem     = '''Earth:'''<br>1,000
+|buying price gem 2   = '''Ethereal:'''<br>1,500
+|buying price gem 3   = '''Colossingum:'''<br>1,050
+|discount price gem   = '''50% Off<br>(Earth):'''<br>500
+|discount price gem 2 = '''50% Off<br>(Ethereal):'''<br>750
+|discount price gem 3 = '''50% Off<br>(Colossingum):'''<br>525
+|selling price coin   = '''Earth/<br>Colossingum:'''<br>750,000
+|selling price shard  = '''Ethereal:'''<br>100
+|costumes             = {{CostumesList|MailMon Mike|Big Fungus|Kissing Booth|Straw Hat Disguise}}
+|placement xp         = '''Earth:'''<br>375,000
+|placement xp 2       = '''Ethereal:'''<br>10,125
+|monster names        = {{List|infobox=True|Aculea|Bumbles|Buzzwig|Grenz|Gwep|Krachit|Lizter|Mahrly|Noptee|Skrooj|Sympha|Vespah|Zolja}}
+|first discovered     = readersam
+|rare version         = {{Imagelink|Rare Humbug}}
+|epic version         = {{Imagelink|Epic Humbug}}
+|composer version     = {{Imagelink|Humbug|Composer}}
+}}
+{{Quote|The Humbug is the incarnation of the misunderstood [[Ethereal Monsters|Ethereal]] [[Elements|element]] of [[Poison Element|Poison]]. When it buzzes its wings fast enough, it can open up and glide on supersonic dimensional highways from universe to universe. Humbugs naturally enjoy warm weather, and are drawn to [[Earth Island|humid places]] where the hum produced by their wings has the finest tone.|Monster Bio}}
+
+==Description==
+'''Humbug''' is a Single-Element [[Ethereal Monsters|Ethereal Monster]] with the [[Poison Element]]. It is found on [[Earth Island]] and can be [[Teleporting|teleported]] to either [[Ethereal Island]] or [[The Colossingum]] once fed to level 15. In a future update, Humbug will also be discovered on Poison Islet. Humbug was added alongside [[Kazilleon]] on February 19th, 2014, during [[version 1.2.5]]. It is best obtained by breeding [[Quarrister]] and a Triple-Element Monster. By default, its breeding time is 1 day and 12 hours long. Humbug has a great Coin production on Earth Island and has rates comparable to Quarrister to [[Epic Quarrister]] depending on your coin collection schedule. Although it is recommended to get other Monsters with even [[Earth Island#Strategy|higher Coin production]]. The [[Goals|Goal]] for placing your first Humbug rewards the player with 5 Diamonds ({{Diamonds}}).
+
+Once teleported to Ethereal Island, Humbug takes 10 hours to incubate. You can then breed it with any other Monster to get more. Like all Single-Element Ethereals, Humbug has excellent Shard production, bested only by other Single-Element Rare and Epic Monsters. 
+
+==Song==
+Audio sample: [[File:Humbug Memory Sample.mp3]]
+
+Instrument: An electric guitar with added flanger
+
+Performer: [[Dave Kerr]]
+
+Humbug's song is a legato electric guitar sound with a flanger effect added, providing smooth chords to an island's song.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Earth Island|size=80px}}<br>[[Earth Island]]
+|
+*'''Track 1:''' C, E, A#, G x2
+|-
+|{{Ethereal Island|size=80px}}<br>[[Ethereal Island]]
+|
+*'''Track 1:''' B1, C#2 D#2 E2, D#2 C#2 A1, C#2, B1
+|}
+Commas indicate when a Monster stops singing in the middle of their track.
+
+==Breeding==
+'''Humbug''' can be bred using a [[Quarrister]] and one Triple-Element Monster. Possible combination(s):
+{{BreedingCombo|Quarrister|Reedling|Top}}
+{{BreedingCombo/Entry|Quarrister|Thumpies}}
+{{BreedingCombo/Entry|Quarrister|PomPom}}
+{{BreedingCombo/Entry|Quarrister|Clamble|End}}
+
+There is roughly a 1% chance of breeding this successfully, but out of all of the combinations shown above, '''Quarrister + Reedling''' is the best combination out of them all, as Reedling eggs can be zapped to a [[Gheegur]], which is the cheapest Wublin that requires eggs from Earth Island Triples. PomPom eggs can also be zapped to a Gheegur, but Gheegur requires more Reedling eggs than PomPom eggs. According to statistics, doing 70 attempts gives you a 50% chance of successfully breeding at least one Humbug; and doing 690 attempts gives you a 99.9% chance of successfully breeding at least one Humbug. Note that a Rare Monster can substitute any parent. The only exceptions are Ethereal [[Breeding Bonanza|Breeding Bonanzas]]. There is no 'optimal' breeding method, as all Natural Monsters used to breed Humbug result in a 12 hour wait if failure.
+{{BreedingCombo|island=Ethereal Island|Humbug|Rare Humbug}}
+(Best choice, 100% chance of a Humbug if [[Rare Humbug]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Ghazt|Jellbilly}}
+{{UsedInBreeding/Entry|Ghazt|Rare Jellbilly}}
+{{UsedInBreeding/Entry|Grumpyre|Kazilleon}}
+{{UsedInBreeding/Entry|Grumpyre|Rare Kazilleon}}
+{{UsedInBreeding/Entry|Reebro|Dragong}}
+{{UsedInBreeding/Entry|Reebro|Rare Dragong}}
+{{UsedInBreeding/Entry|Jeeode|Fung Pray}}
+{{UsedInBreeding/Entry|Jeeode|Rare Fung Pray}}
+{{UsedInBreeding/Entry|Whisp|Epic Monculus}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Humbug|Thumpies|9|{{LikesIslands|Earth Island}}|Kazilleon|9|{{LikesIslands|Ethereal Island}}|Floofy Nest|24||Flappy Flag|9||Piney Tree|13|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Humbug|Kazilleon|{{LikesIslands|Ethereal Island}}|Rare Humbug|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Humbug|MailMon Mike}}||'''Full'''<br>131,250 {{Coins}}<br>64 {{Shards}}<br>175 {{Medals}}<br>'''Discounted'''<br>85,500 {{Coins}}<br>43 {{Shards}}||65,625 {{Coins}}<br>7 {{Shards}}||June 21st, 2023<br>{{Version|3.9.3}}
+|-
+|{{Imagelink|Humbug|Big Fungus}}||'''Full'''<br>37 {{Diamonds}}<br>'''Discounted'''<br>25 {{Diamonds}}||45,875 {{Coins}}<br>5 {{Shards}}||June 21st, 2023<br>{{Version|3.9.3}}
+|-
+|{{Imagelink|Humbug|Kissing Booth|Season of Love}}||40 {{Diamonds}}||75,000 {{Coins}}<br>8 {{Shards}}||February 11th, 2026<br>{{Version|5.2.0}}
+|-
+|{{Imagelink|Humbug|Straw Hat Disguise|SummerSong}}||40 {{Diamonds}}||75,000 {{Coins}}<br>8 {{Shards}}||July 21st, 2021<br>{{Version|3.2.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Earth Island====
+{{IncomeTable|Coins
+|14|17|21|24|28|25,000
+|22|27|33|38|44|40,000
+|34|42|51|59|68|60,000
+|45|56|67|78|90|80,000
+|56|70|84|98|112|100,000
+|67|83|100|117|134|120,000
+|78|97|117|136|156|140,000
+|90|112|135|157|180|160,000
+|101|126|151|176|202|180,000
+|112|140|168|196|224|200,000
+|123|153|184|215|246|220,000
+|134|167|201|234|268|240,000
+|146|182|219|255|292|260,000
+|157|196|235|274|314|280,000
+|168|210|252|294|336|300,000
+|176|220|264|308|352|315,000
+|183|228|274|320|366|327,600
+|188|235|282|329|376|337,428
+|192|240|288|336|384|344,176
+|194|242|291|339|388|347,618
+}}
+====Ethereal Island====
+{{IncomeTable|Shards
+|2|2|3|3|4|25
+|3|3|4|5|6|40
+|5|6|7|8|10|60
+|6|7|9|10|12|80
+|8|10|12|14|16|100
+|10|12|15|17|20|120
+|11|13|16|19|22|140
+|13|16|19|22|26|160
+|14|17|21|24|28|180
+|16|20|24|28|32|200
+|18|22|27|31|36|220
+|19|23|28|33|38|240
+|21|26|31|36|42|260
+|22|27|33|38|44|280
+|24|30|36|42|48|300
+|25|31|37|43|50|315
+|26|32|39|45|52|327
+|26|32|39|45|52|337
+|27|33|40|47|54|344
+|27|33|40|47|54|347
+}}
+
+===Feeding Monsters===
+{{Feeding|20|shards}}
+
+'''Note''': As of [[version 1.2.0]], Single-Element Ethereals can be fed to level 15 on the [[Natural Islands]], at which time they can be teleported to [[Ethereal Island]] instead of being placed on [[Gold Island]].
+
+==Gallery==
+===In-Game===
+<gallery>
+HumbugIdle.gif|[[Idle Animations|Idle animation]]
+MutedHumbug.gif|[[Mute]]d Humbug
+Humbug Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Humbug Sale Promo (July 2024).jpg|50% off promotion
+Sticker 65 (Winter Stickerland).png|Sticker 65 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Ethereal Monsters Concept Art.gif|Concept art of Humbug with several other Stable Ethereals.
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Humbug.jpg|[[Meet the Monsters]]
+Humbug & Kazilleon Big Fish Games Banner Promo.jpg|Promotional image from the now-discontinued Big Fish Games version's website
+Pop Quiz - Humbug (7.9.22).jpg|Humbug presenting the Monsterple Choice pop quiz
+Ethereal Group Photo.png|All pre-Workshop Ethereals together
+Poison Element Teaser.png|Teaser for the Poison element
+Humbug and Kazilleon Release Promo.png|Release Promo
+Humbug Heart.gif|Humbug in awe with a heart next to them (A sticker from the My Singing Monsters Official Discord Server)
+</gallery>
+
+==Notes==
+*Humbug's name is a portmanteau of "Hum" and "Bug", referring to its hum-like buzzing sound and that it is a bug. It is also a play on the English word of the same name.
+*It is true that some insects are attracted to warm places, as Humbug is to [[Earth Island]].
+*Humbug was the first Ethereal Monster to have a purchasable Costume.
+*The [[Monstrous]] symbol for the number '5' appears on Humbug's head. This is because Humbug was the 5th Single-Element Ethereal to be released in the game.
+*Humbug is the only single common Ethereal to not be [[First Discoveries|first discovered]] by "The Handler-Helper Community" and instead being first discovered by "readersam."
+
+{{Navbox Monsters|Ethereal|Single}}
+[[Category:2x2 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Monsters with Families]]
+[[Category:Earth Island]]
+[[Category:Ethereal Island]]
+[[Category:Ethereal Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Poison Element]]
+[[Category:Single Element Monsters]]
+[[ru:Жужжук]]

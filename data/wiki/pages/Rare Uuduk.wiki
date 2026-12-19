@@ -1,0 +1,126 @@
+{{Infobox Monster
+|title              = Rare Uuduk
+|image              = Rare Uuduk.png
+|element1           = Earth
+|element2           = Fire
+|element3           = Bone
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|Rare Uuduk}}
+|msm portrait       = Rare Uuduk
+|release date       = 2024-10-30<br>2024-11-06 (first availability)
+|release version    = 4.5.0
+|island(s)          = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Uuduk|Optiglowbe|Ockulo Tree|Cave Crystal Teleporter}}
+|liked by           = {{LikesList|Toe Jammer|Clavavera}}
+|buying price gem   = 500
+|transpose price gem= 20
+|selling price coin = 375,000
+|selling price shard= '''Nexus:'''<br>6,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Awzrok|Bogarox|Chorr|Clavarok|Korboruz|Nervass|Ormurak|Ragskar|Ralanx|Thorawk}}
+|first discovered   = Biply
+|regular version    = {{Imagelink|Uuduk}}
+}}
+{{Quote|Rare Uuduk spines stretch not into the soil, but instead worm their way through underground [[Monster World Minerals#Pyrozite|Pyrozite]] deposits. The older this [[Rare Monsters|Rare]] [[Magical Monsters|Magical]] gets, the longer it grows, and the more geodes become encrusted upon its back and within its durable blowhorns. After forcing itself through years of salt crystals the size of [[Quarrister]]s, Rare Uuduk now tastes a salty breeze with each note it plays.|Monster Bio}}
+
+==Description==
+'''Rare Uuduk''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Rare Osstax]] and [[Epic Arackulele]] on October 30th, 2024 during [[version 4.5.0]], though it was first made available on November 6th, 2024. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 1 hour, and 30 minutes long. As a Rare Monster, Rare Uuduk has a rather good Coin production.
+
+On [[Magical Nexus]], Rare Uuduk is obtained by Transposing by spending 20 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 19 hours, and 30 minutes long. Unlike Bone Island, Rare Uuduk does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Uuduk''' can be bred the same way as a Common [[Uuduk]]. The following combinations are:
+{{BreedingCombo|Hawlo|Noggin|Top}}
+{{BreedingCombo/Entry|Peckidna|Kayna}}
+{{BreedingCombo/Entry|Stogg|Clackula|End}}
+Any kind of breeding attempt which includes a Common Uuduk may fail, and give a Rare Uuduk  as a result instead of the Common Uuduk. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Uuduk|Plinkajou}}
+''(Best choice, very small chance of getting a [[Plinkajou]], can also result in an [[Arcorina]] if available)''
+{{BreedingCombo|Uuduk|Noggin}}
+''(Good choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a Rare Uuduk and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Uuduk is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|Rare Uuduk|Uuduk|9||Optiglowbe|10||Ockulo Tree|13||Cave Crystal Teleporter|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|15|18|22|26|30|8,548
+|24|30|36|42|48|13,433
+|36|45|54|63|72|20,759
+|48|60|72|84|96|27,476
+|60|75|90|105|120|34,192
+|72|90|108|126|144|40,908
+|84|105|126|147|168|47,625
+|96|120|144|168|192|54,951
+|108|135|162|189|216|61,668
+|120|150|180|210|240|68,384
+|132|165|198|231|264|75,100
+|144|180|216|252|288|81,817
+|156|195|234|273|312|89,143
+|168|210|252|294|336|95,860
+|180|225|270|315|360|102,666
+|189|236|283|330|378|107,799
+|197|246|295|344|394|112,068
+|202|252|303|353|404|115,273
+|206|257|309|360|412|117,625
+|209|261|313|365|418|118,918
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|1|Adult Syncopite|1|Adult Scaratar|1|Adult Torrt|1|Adult Plixie|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, Rare Uuduk is not required for the Celestial to ascend.
+
+==Gallery==
+<gallery>
+RareUudukIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareUuduk.gif|[[Mute]]d Rare Uuduk
+Rare Uuduk Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Uuduk Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Rare Uuduk was the last [[Rare Monsters|Rare]] Triple-Element Monster to be added to [[Bone Island]].
+*Rare Uuduk was the 18th Rare Monster added to [[Magical Nexus]], an Island frequently associated with the number 18. In the video [[Department of Monster Anomalies#Department_of_Monstrous_Anomalies:_"Subspace_Safe"_(Presentation_01.3)|Department of Monstrous Anomalies: "Subspace Safe"]]<ref>https://www.youtube.com/watch?v=SF0ssgBqbxQ&</ref>, which released a few days before Rare Uuduk was announced, there are some clues which relate to Nexus, such as the safe having the number 18 the Island is often linked with and one of the sound recordings being the sound effect that plays when transposing a Monster. This could have been hinting towards Rare Uuduk's release.
+*Rare Uuduk and [[Rare Osstax]] were the first Rare Magicals to be released in the same update. However, Rare Uuduk did not become available until after Rare Osstax released.
+*Rare Uuduk was the first Triple-Element Rare Magical to be added since the release of [[Magical Nexus]].
+
+==References==
+<references/>
+
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[Category:Bone Element]]
+[[Category:Bone Island]]
+[[Category:Fire Element]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Earth Element]] 
+[[Category:Magical Nexus]]
+[[Category:3 Beds]]
+[[ru:Удудук#Редкий]]

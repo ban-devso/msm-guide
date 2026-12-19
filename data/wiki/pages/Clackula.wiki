@@ -1,0 +1,208 @@
+{{Infobox Monster
+|title                 = Clackula
+|image                 = Clackula.png
+|element1              = Bone
+|class                 = Magical
+|egg                   = {{Egg|Clackula}}
+|msm portrait          = Clackula
+|release date          = 2020-04-08
+|release version       = 2.3.9
+|island(s)             = {{IslandsList|Bone Island|Magical Sanctum|Magical Nexus|Mirror Bone Island}}
+|available             = Level 9
+|beds required         = 1
+|size                  = 1 x 1
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Denchuhs|Xyster|Castanevine|Wubbox Stockpile|Cozee Cabin}}
+|liked by              = {{LikesList|Plinkajou|Xyster|Incisaur|Rare Clackula|Rare Noggin|Rare Toe Jammer|Rare Kayna}}
+|orb incubation time   = {{TransposeTime}}
+|transpose price coin  = 1,000,000
+|buying price coin     = '''Bone:''' 25,000
+|buying price gem      = '''Sanctum:''' 325
+|buying price gem 2    = '''Nexus:''' 1,800
+|discount price gem    = '''18% Off<br>(Nexus):'''<br>1,476
+|selling price coin    = '''Bone:''' 18,750
+|selling price shard   = '''Sanctum:''' 10
+|selling price shard 2 = '''Nexus:''' 1,000
+|costumes              = {{CostumesList|Charming Charro}}
+|placement xp          = 1,000
+|monster names         = {{List|infobox=True|Bonard|Castaneck|Clavicool|Femuriel|HeebyJeeves|Marro|Ossten|Pelvince|Prattler|Scapularry}}
+|rare version          = {{Imagelink|Rare Clackula}}
+|epic version          = {{Imagelink|Epic Clackula}}
+}}
+{{Quote|Dapper Clackula doesn't have a mouth of its own with which to chitter-chatter about its many cultured interests, so the [[Bone Element]]al leaves all the yammering to its loquacious little hands. If only they'd behave! When the lanky gentle-Mon's appendages get too snippy with dinner guests, it delivers the quickest of pin-point pinches to each chatterbox with its dainty fangs. While not enough to cause any pain, it's certainly enough to send a message: keep it classy!|Monster Bio}}
+
+==Description==
+'''Clackula''' is the Single-Element of [[Bone Element|Bone]] and is found on [[Bone Island]], [[Magical Sanctum]], and [[Magical Nexus]]. This [[Magical Monsters|Magical Monster]] was added on April 8th, 2020, during [[version 2.3.9]]. It is best obtained by purchasing from the Market for 25,000 Coins ({{Coins}}). By default, its incubation time is 5 hours long. As a Single-Elemental on Bone Island, Clackula does not have a high Coin production. The [[Goals|Goal]] for placing your first Clackula rewards the player with 5,000 Coins ({{Coins}}) and 1,000 Treats ({{Treats}}).
+
+On [[Magical Sanctum]], Clackula is best obtained by teleporting when reaching level 15. It is the best Shard producer that is always available, only being outmatched by the [[Rare Monsters|Rare]] [[Magical Monsters]] and [[Carillong]].
+
+On [[Magical Nexus]], Clackula is obtained by Transposing from Bone Island by spending 1,000,000 Coins ({{Coins}}) once fed to level 18. Its transposing time is 23 hours long. Unlike Bone Island and Magical Sanctum, Clackula does not produce Currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Clackula Memory Sample.mp3]]
+
+Instrument: Rhythm Bone
+
+Clackula plays a sound similar to rhythm bones, spoons, clacks, or castanets, similar to [[Pango]].
+
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest Stormdrum 3<br>
+Path: Metals<br>
+Preset: Dragon Chasers
+
+==Breeding==
+Being a Single-Elemental, Clackula has no specific breeding combination. Instead, it is purchasable in the [[Market]] at level 9. After a Clackula is owned, another Clackula may be bred as a result of breeding failure while trying to breed a Clackula with another Monster. Although any other Monster may be used, combinations using a Quad-Elemental will result in a Clackula almost every time. However, unlike with Natural Singles, these combinations still have a chance to result in a Quad Elemental. Examples of this include:
+{{BreedingCombo|Plinkajou|Clackula|note=Can also result in an [[Epic Incisaur]] if available|Top}}
+{{BreedingCombo/Entry|Enchantling|Clackula|End}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant; and much like most Rares, a Clackula can breed with [[Rare Clackula|its Rare variant]], which will always result in another Clackula. This combination will never result in another Rare Clackula.
+{{BreedingCombo|Clackula|Rare Clackula}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Noggin|Peckidna}}
+{{UsedInBreeding/Entry|Noggin|Rare Peckidna}}
+{{UsedInBreeding/Entry|Toe Jammer|Denchuhs}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Denchuhs}}
+{{UsedInBreeding/Entry|Kayna|Hawlo}}
+{{UsedInBreeding/Entry|Kayna|Rare Hawlo}}
+{{UsedInBreeding/Entry|Theremind|Xyster}}
+{{UsedInBreeding/Entry|Theremind|Rare Xyster}}
+{{UsedInBreeding/Entry|Fluoress|Roarick}}
+{{UsedInBreeding/Entry|Fluoress|Rare Roarick}}
+{{UsedInBreeding/Entry|Floot Fly|Osstax}}
+{{UsedInBreeding/Entry|Floot Fly|Rare Osstax}}
+{{UsedInBreeding/Entry|Fwog|Withur}}
+{{UsedInBreeding/Entry|Fwog|Rare Withur}}
+{{UsedInBreeding/Entry|Stogg|Uuduk}}
+{{UsedInBreeding/Entry|Stogg|Rare Uuduk}}
+{{UsedInBreeding/Entry|Phangler|Banjaw}}
+{{UsedInBreeding/Entry|Phangler|Rare Banjaw}}
+{{UsedInBreeding/Entry|Cahoot|G'day}}
+{{UsedInBreeding/Entry|Cahoot|Rare G'day}}
+{{UsedInBreeding/Entry|Déjà-Jin|Larvaluss}}
+{{UsedInBreeding/Entry|Déjà-Jin|Rare Larvaluss}}
+{{UsedInBreeding/Entry|Knucklehead|Mushaboom}}
+{{UsedInBreeding/Entry|Knucklehead|Rare Mushaboom}}
+{{UsedInBreeding/Entry|Thrumble|Plinkajou}}
+{{UsedInBreeding/Entry|Thrumble|Rare Plinkajou}}
+{{UsedInBreeding/Entry|Frondley|Enchantling}}
+{{UsedInBreeding/Entry|Frondley|Rare Enchantling}}
+{{UsedInBreeding/Entry|Withur|Clavavera}}
+{{UsedInBreeding/Entry|Withur|Rare Clavavera}}
+{{UsedInBreeding/Entry|Plinkajou|Epic Incisaur}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Clackula|Denchuhs|9|{{LikesIslands|Bone Island}}|Xyster|9|{{LikesIslands|Magical Sanctum}}|Castanevine|18||Wubbox Stockpile|20||Cozee Cabin|19|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Clackula|Plinkajou|{{LikesIslands|Bone Island}}|Xyster|{{LikesIslands|Magical Sanctum}}|Incisaur|{{LikesIslands|Bone Island}}|Rare Clackula||Rare Noggin|{{LikesIslands|Bone Island}}|Rare Toe Jammer|{{LikesIslands|Bone Island}}|Rare Kayna|{{LikesIslands|Bone Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Clackula|Charming Charro|Beat Hereafter}}||20 {{Diamonds}}||37,500 {{Coins}}<br>4 {{Shards}}||October 30th, 2024<br>{{Version|4.5.0}}
+|}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Bone Island====
+{{IncomeTable|Coins
+|4|5|6|7|8|57
+|6|7|9|10|12|90
+|9|11|13|15|18|139
+|12|15|18|21|24|184
+|15|18|22|26|30|229
+|18|22|27|31|36|274
+|21|26|31|36|42|319
+|24|30|36|42|48|368
+|27|33|40|47|54|413
+|30|37|45|52|60|458
+|33|41|49|57|66|503
+|36|45|54|63|72|548
+|39|48|58|68|78|597
+|42|52|63|73|84|642
+|45|56|67|78|90|688
+|47|58|70|82|94|722
+|49|61|73|85|98|751
+|50|62|75|87|100|772
+|51|63|76|89|102|788
+|52|65|78|91|104|797
+}}
+====Magical Sanctum====
+{{IncomeTable|Shards
+|2|2|3|3|4|21
+|3|3|4|5|6|33
+|4|5|6|7|8|51
+|5|6|7|8|10|67
+|7|8|10|12|14|83
+|9|11|13|15|18|99
+|10|12|15|17|20|115
+|12|15|18|21|24|133
+|13|16|19|22|26|149
+|14|17|21|24|28|165
+|15|18|22|26|30|181
+|16|20|24|28|32|197
+|17|21|25|29|34|215
+|18|22|27|31|36|231
+|19|23|28|33|38|247
+|20|25|30|35|40|259
+|21|26|31|36|42|269
+|22|27|33|38|44|277
+|22|27|33|38|44|283
+|22|27|33|38|44|286
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Syncopite|5}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+<gallery>
+ClackulaIdle.gif|[[Idle Animations|Idle animation]]
+MutedClackula.gif|[[Mute]]d Clackula
+Clackula Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 97 (Stick(l)er for Detail).png|Sticker 97 (Stick(l)er for Detail)
+Sticker 111 (Stick(l)er for Detail).png|Sticker 111 (Stick(l)er for Detail)
+</gallery>
+
+==Notes==
+*Clackula's name is a portmanteau of [[Wikipedia:Dracula|Dracula]] and either "clack" or "clatter."
+*[[File:Mammula.jpg|thumb|The "Mammula" in action]]When opening the game for the first time after the version 2.3.9 update, the two loading screens might collide and create a "Mammula" (the name being a combination of [[Mammott]] and Clackula).
+*A group of Clackulas is called an "Osstentation."<ref>https://x.com/SingingMonsters/status/1586432747651874816</ref>
+*[[Matt Stewart|Monster-Hander Matt]] made a mistake as he put Clackula in the in-game announcement of [[Seasonal Shanty]] instead of [[Punkleton]].
+**This was later fixed, with Clackula being replaced by a disappointed Punkleton on the promotional image.
+*Clackula is related to [[Clavavera]], as stated in the latter's bio.
+*According to [https://x.com/SingingMonsters/status/1497300478698442760 this X post], a Clackula's hands take turns eating, each needing to consume an exactly equal amount of nutrients, with no margin of error to stay properly nourished.
+*Clackula is the only Single-Element Magical to take up a different tile space than others, being 1x1.
+*Clackula was the last Single-Element Magical to get a [[Rare Clackula|Rare variant]].
+*At the end of [https://youtube.com/shorts/FkEQihIsyP8 this video by Josh Harmon], there is a new track and animation for Clackula. This was revealed to be a teaser for [[Magical Nexus]].
+
+==References==
+<references/>
+
+{{Navbox Monsters|Magical|Single}}
+[[Category:1 Bed]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Bone Element]]
+[[Category:Bone Island]]
+[[Category:Monsters with Families]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Magical Sanctum]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Single Element Monsters]]
+[[ru:Цокула]]

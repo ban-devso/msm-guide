@@ -1,0 +1,163 @@
+{{Infobox_Monster
+|title               = Boo'qwurm
+|image               = Boo'qwurm.png
+|element1            = MindBoggle
+|class               = Aux. Seasonal
+|subclass            = MindBoggle
+|egg                 = {{Egg|Boo'qwurm}}
+|msm portrait        = Boo'qwurm
+|release date        = 2022-08-17
+|release version     = 3.6.0 (288)
+|island(s)           = {{IslandsList|Psychic Island|Seasonal Shanty|Mirror Psychic Island}}
+|available           = Level 9
+|beds required       = 2
+|size                = 2x2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Poppette|Ffidyll|Zuffle Tree|Fossil-osaurus|Toob}}
+|liked by            = {{LikesList|Viveine|Rare Boo'qwurm}}
+|buying price gem    = '''Psychic:'''<br>225
+|buying price gem 2  = '''Seasonal:'''<br>500
+|discount price gem  = '''50% Off<br>(Seasonal):'''<br>250
+|selling price coin  = 168,750
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Betty|Biston|Caruhl|Geometer|Idaea|Maggie|Noday|Pepper|Ranganathan|Stacey}}
+|first discovered    = g'daymate
+|rare version        = {{Imagelink|Rare Boo'qwurm}}
+|epic version        = {{Imagelink|Epic Boo'qwurm}}
+}}
+{{Quote|Do you have a love of reading and brain teasers, but you're nervous about trying to crack open any of those fearsomely-toothed Bib'leos lyin' around? No sweat for the clever Boo'qwurm, who has a special way with the rambunctious creatures. Exceptionally well-read and stuffed to the brim with wit and wordplay, this Seasonal simply recites a favorite passage from memory or solves a particularly challenging word puzzle, and the Bib'leos immediately become docile. So docile, in fact, that a Boo'qwurm is able to use special pads in its hands to drum upon their covers and absorb all of the knowledge contained therein. It's supposedly much faster that way - makes studying for tests a breeze.|Monster Bio}}
+
+==Description==
+'''Boo'qwurm''' is a [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[MindBoggle]] season and is found on [[Psychic Island]] and [[Seasonal Shanty]]. It was added on August 17th, 2022, during [[version 3.6.0]]. As a Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[Periscorp]] and [[Bonkers]]. By default, its breeding time is 1 day, 6 minutes and 24 seconds long. Boo'qwurm has a low Coin production compared to [[Psychic Island#Strategy|other Monsters]] on Psychic Island.
+
+Boo'qwurm can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Schmoochle]] and [[Hoola]]. Boo'qwurm has a low Coin production when compared to [[Seasonal Shanty#Strategy|other Monsters]]. The [[Goals|Goal]] for placing a Boo'qwurm on Seasonal Shanty rewards the player with 5 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample: [[File:Boo'qwurm Memory Sample.mp3]]
+
+Instrument: Bombo drum
+
+Boo'qwurm's contribution to the song is a sound similar to a Chilean Bombo drum.
+
+{{VSTHeader}}
+
+VST: PLAY<br>
+Sound library: EastWest Stormdrum 2<br>
+Path: Best of SD 1 > Large Percussion<br>
+Preset: Chilean Bombo
+
+==Breeding==
+'''Boo'qwurm''' can only be bred for a limited time during the [[MindBoggle]] season on [[Psychic Island]], or anytime on [[Seasonal Shanty]]. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|header=True|island=Psychic Island|Periscorp|Bonkers|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Schmoochle|Hoola|End}}
+Boo'qwurm can also be bred in breeding failures on [[Seasonal Shanty]]. Some combinations that result in a Boo'qwurm in a breeding failure include:
+{{BreedingCombo|Boo'qwurm|Rare Boo'qwurm}}
+(Best choice, 100% chance of a Boo'qwurm if [[Rare Boo'qwurm]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Gobbleygourd|Epic Jam Boree}}
+{{UsedInBreeding/Entry|Spurrit|Epic Whiz-bang}}
+{{UsedInBreeding/End}}
+
+===Availability===
+{{Availability|Seasonal}}
+
+'''NOTE''': ''Boo'qwurm can only be bred or purchased on [[Psychic Island]] during the available dates. Any Boo'qwurms on Psychic Island that are obtained during that time will stay unless they are sold. However, as stated before, Boo'qwurm can be bought or bred on [[Seasonal Shanty]] at any time, though it is discounted when it is available on other Islands. Boo'qwurm is also obtainable via weekly [[Scratch Ticket]]s on Psychic Island.''
+
+==Likes==
+{{MonsterLikes|Boo'qwurm|Poppette|9|{{LikesIslands|Psychic Island}}|Ffidyll|9|{{LikesIslands|Seasonal Shanty}}|Zuffle Tree|20||Fossil-osaurus|17||Toob|10|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Boo'qwurm|Viveine|{{LikesIslands|Seasonal Shanty}}|Rare Boo'qwurm|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|7|8|10|12|14|2,883
+|11|13|16|19|22|4,530
+|17|21|25|29|34|7,001
+|22|27|33|38|44|9,266
+|27|33|40|47|54|11,531
+|32|40|48|56|64|13,796
+|37|46|55|64|74|16,061
+|43|53|64|75|86|18,532
+|48|60|72|84|96|20,797
+|53|66|79|92|106|23,062
+|58|72|87|101|116|25,327
+|63|78|94|110|126|27,592
+|69|86|103|120|138|30,063
+|74|92|111|129|148|32,328
+|79|98|118|138|158|34,623
+|83|103|124|145|166|36,354
+|86|107|129|150|172|37,794
+|88|110|132|154|176|38,875
+|90|112|135|157|180|39,668
+|91|113|136|159|182|40,104
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Scaratar|1}}
+Also note that [[Seasonal Monsters]], like Boo'qwurm, cannot be zapped from [[Seasonal Shanty]].
+
+==Gallery==
+===In-Game===
+<gallery>
+Boo'qwurmIdle.gif|[[Idle Animations|Idle animation]]
+MutedBoo'qwurm.gif|[[Mute]]d Boo'qwurm
+Boo'qwurm Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Boo'qwurm Release Promo.jpg|Release Promo on Seasonal Shanty
+MindBoggle 2023 Promo.png|Release Promo on Psychic Island
+Sticker 160 (Summery Stickers).png|Sticker 160 (Summery Stickers)
+Sticker 130 (Stick(l)er for Detail).png|Sticker 130 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Boo'qwurm Teaser.gif|Teaser
+Rylek.png|Rylek Du’Brom, a notable Boo'qwurm literary figure
+Pop Quiz - Boo'qwurm (8.12.23).jpg|Boo'qwurm presenting the Monsterple Choice pop quiz
+Pop Quiz - Boo'qwurm (8.20.22).jpg|Boo'qwurm presenting another Monsterple Choice pop quiz
+National Book Lover’s Day.png|National Book Lover's Day
+A Real Page-Turner - Boo'qwurm Drumming.png|Boo'qwurm drumming on a grey book instead of a red one in the MindBoggle 2023 [[Trailers|trailer]]
+</gallery>
+
+==Notes==
+*Boo'qwurm's name is a malaprop of the word bookworm, a term for a person who is devoted to reading.
+*Both of the Monsters used to breed Boo'qwurm on [[Seasonal Shanty]] can be bred on [[Air Island]]. Despite this, Boo'qwurm itself is unavailable on Air Island.
+*Boo'qwurm is the last Aux. Seasonal Monster to be released on Seasonal Shanty.
+*Boo'qwurm appears to have a hair bun that looks very similar to [[Maw]] on its head.
+**However, in the second episode of Quick Questions with Monster-Handler Tyson, Tyson confirmed that it is actually a second mouth for Boo'qwurm to consume food without staining its Bib'leos.
+***The idea that Boo'qwurm uses this "second" mouth for eating without staining its Bib'leos is a possible reference to the Japanese yokai, [[wikipedia:Futakuchi-onna|Futakuchi-onna]], in which said yokai feasts on food by using a hidden second mouth located in its hair, without having the ''actual'' mouth located on the face needing to chew.
+**In the sixth episode of [[Quick Questions]] with [[Tyson McGavin|Monster-Handler Tyson]], Tyson also confirmed that there is no known evolutionary link between Maw and Boo'qwurm.
+*The way Boo'qwurm can absorb knowledge from Bib'leos by piling and "scanning" them is similar to some library scanning machines in real life that can scan piled books' barcodes.
+**It achieves this by projecting quick, low-grade x-rays down into the book, which is paired with its eidetic (photographic) memory, allowing it to recall and preserve that information cleanly.
+*Boo'qwurm is one of only two Seasonal Monsters to occupy two beds, the other being [[Schmoochle]].
+**It is one of ''three'' Seasonal Monsters overall to occupy more than one bed, with [[Jam Boree]] taking up three beds.
+*"Bib'leos" may derive from "Bibliothèque," which means library in French.
+**Their name also seems to be related to the prefix "biblio-," which refers to books as a whole.
+**Their name in the German version of the game is "Bibliöwen," the "Löwen" part of which means "lions." It is therefore likely that the "leo" part of their name refers to the Latin word "leo," which means lion.
+*Boo'qwurm's sound could first be heard in [https://x.com/singingmonsters/status/1518303944845717505 this teaser] on Twitter, four months before its official release.
+*The Bib'leo that Boo'qwurm is reading is likely based on the Necronomicon ex Mortis from Evil Dead.
+*Boo'qwurm is the first Seasonal Monster that is part of an inventory of a Monster.
+**This was formerly the case for [[Gobbleygourd]], who mistakenly used to be part of the inventory for [[Barrb]]'s [[Vessel]], before it was replaced by [[Gob]].
+*The "book worm" pronunciation is the casual, vernacular way of saying its name while the official, correct pronunciation is "[https://youtu.be/vIa2o10jCp4?t=213 book rr-urm]," the double-r representing a rolled r.
+**This is similar to the pronunciation of [[Cruv'laapht]], the Titan host of Psychic Island.
+*At some point during early December, there was a bug that caused Boo'qwurm to not play at all on Psychic Island. This was fixed with the release of version 4.6.0.
+**In version 5.3.0, this bug somewhat returned as its animations did not play but its sound did. This was fixed in [[Eggs-Travaganza]] 2026.
+
+{{Navbox Monsters|Seasonal|Aux}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Common Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Psychic Island]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[ru:Червнига]]

@@ -1,0 +1,143 @@
+{{Infobox Monster
+|title                 = Rare Pummel
+|image                 = Rare Pummel.png
+|element1              = Plant
+|element2              = Earth
+|element3              = Water
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|Rare Pummel}}
+|msm portrait          = Rare Pummel
+|release date          = 2014-10-24
+|release version       = 1.3.0
+|island(s)             = {{IslandsList|Plant Island|Water Island|Gold Island|Mirror Plant Island|Mirror Water Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Pummel|Pipes of Cicado|Bass String Bridge|Barbloo Statue}}
+|liked by              = {{LikesList|Toe Jammer|Maw|Blabbit}}
+|buying price gem      = 65
+|buying price starpower= 2,500
+|discount price starpower= '''50% Off:'''<br>1,250
+|selling price coin    = 48,750
+|placement xp          = 8,000
+|monster names         = {{List|infobox=True|Beezt|Belly|Gazz|Holz|Icktheo|Jawol|Liz|Loog|Phiing|Scrumblo|Swaulo|Thrudd|Timbee|Vraab|Vvinn}}
+|first discovered      = tofek.aram
+|regular version       = {{Imagelink|Pummel}}
+|epic version          = {{Imagelink|Epic Pummel}}
+|composer version      = {{Imagelink|Rare Pummel|Composer}}
+}}
+{{Quote|It's amazing what some extra appendages and fins can do! You wouldn't know it to look at it, but the Rare Pummel is exceptionally aerodynamic and uses its extra arms to perform spectacular acrobatic feats. In addition to its two dorsal fins, the tiny growths that cover its body are actually small 'drag-fins' that can open and close to help it maneuver while flipping and flopping about.|Monster Bio}}
+
+==Description==
+'''Rare Pummel''' is a Triple-Element [[Rare Monsters|Rare Monster]]. It was added on October 24th, 2014, during the {{Version|1.3.0}} 2nd Anniversary Update. As a Rare Monster, it is only available at select times. It is best obtained by breeding or by purchasing from the [[StarShop]]. Its breeding combination is the same as its Common variant. By default, its breeding time is 15 hours and 30 minutes long. Although a Rare Monster, Rare Pummel still does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Pummel''' can be bred the same as a Common [[Pummel]]. The possible combinations are:
+{{BreedingCombo|Fwog|Potbelly|Top}}
+{{BreedingCombo/Entry|Oaktopus|Noggin}}
+{{BreedingCombo/Entry|Shrubb|Toe Jammer|End}}
+Any kind of breeding attempt which includes a Common [[Pummel]] may fail, and give a Rare Pummel as a result instead of the Common Pummel. This includes all of the breeding combinations that can't ever work in the usual way.
+In particular:
+{{BreedingCombo|Pummel|Entbrat|Top}}
+{{BreedingCombo/Entry|Pummel|Shellbeat|End}}
+''(Could result in a [[Ghazt]]/[[Jeeode]])''
+{{BreedingCombo|Noggin|Pummel}}
+''(Best choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or [[Celestials|Celestial]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Pummel and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Pummel is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|Rare Pummel|Pummel|9||Pipes of Cicado|10||Bass String Bridge|19||Barbloo Statue|13|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|2,340
+|16|20|24|28|32|3,743
+|23|28|34|40|46|5,616
+|32|40|48|56|64|7,487
+|40|50|60|70|80|9,360
+|47|58|70|82|94|11,232
+|56|70|84|98|112|13,103
+|63|78|94|110|126|14,976
+|72|90|108|126|144|16,847
+|80|100|120|140|160|18,720
+|87|108|130|152|174|20,592
+|96|120|144|168|192|22,463
+|103|128|154|180|206|24,336
+|112|140|168|196|224|26,207
+|120|150|180|210|240|28,080
+|126|157|189|220|252|29,484
+|131|163|196|229|262|30,663
+|134|167|201|234|268|31,583
+|137|171|205|239|274|32,214
+|139|173|208|243|278|32,537
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Tympa|4|Rare Creepuscule|3|Rare Pixolotl|3|Rare Maulch|3|Rare Dwumrohl|2|Rare Fleechwurm|2|Rare Scargo|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1|Adult Blasoom|1|Adult Torrt|1}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Pummel is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RarePummelIdle.gif|[[Idle Animations|Idle animation]]
+MutedRarePummel.gif|[[Mute]]d Rare Pummel
+Rare Pummel Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Pummel Release Promo.png|Release Promo
+Rare Trio Rare Pango, Pummel, Stogg 2023.png|Rare Trio featuring Rare Pango, Rare Pummel, and Rare Stogg
+Rare Pummel (Legacy Spooktacle).png|Rare Pummel's legacy Spooktacle Costume
+Rare Pummel (Legacy Festival of Yay).png|Rare Pummel's legacy Yay Costume
+</gallery>
+
+===Parodies===
+<gallery>
+Rango Film Parody.jpg|A ''[[wikipedia:Rango (2011 film)|Rango]]'' parody: Pango
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Pummel.jpg|[[Meet the Monsters]]
+Rare Pummel Being Tossed.png|Entbrat throwing Rare Pummel in a Pummel throwing contest
+Rare Pummel Portrait (Alternate).png|Alternate portrait
+RarePummelIdle (Official Guide).gif|Idle animation in the official guide.
+</gallery>
+
+==Notes==
+*The "Rares Research" for Rare Pummel resulted in the teaser of [[Rare Ghazt]].
+*Rare Pummels are apparently more aerodynamic than Pummels when thrown, despite its appendages actually making it less aerodynamic.
+*According to [[Rare Anglow]]'s bio, the Rare Pummel is created when a Common Pummel becomes inflicted by a substance known as [[Monstronium]].
+*In [[My Singing Monsters Official Guide]], Rare Pummel's upper arms move more erratically.
+
+{{Navbox Monsters|Natural|Triple|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Earth Element]]
+[[Category:Plant Element]]
+[[Category:Water Element]]
+[[Category:Gold Island]]
+[[Category:Plant Island]]
+[[Category:Water Island]]
+[[Category:Triple Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:StarShop]]
+[[ru:Маракастук#Редкий]]

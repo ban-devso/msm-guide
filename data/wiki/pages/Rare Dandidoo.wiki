@@ -1,0 +1,151 @@
+{{Infobox Monster
+|title                   = {{PAGENAME}}
+|image                   = {{PAGENAME}}.png
+|element1                = Air
+|element2                = Plant
+|class                   = Rare
+|subclass                = Natural
+|egg                     = {{Egg|{{PAGENAME}}}}
+|msm portrait            = {{PAGENAME}}
+|release date            = 2015-02-06
+|release version         = 1.3.2
+|island(s)               = {{IslandsList|Cold Island|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Cold Island|Mirror Water Island|Mirror Earth Island}}
+|available               = Level 9
+|beds required           = 2
+|size                    = 1 x 1
+|breeding                = {{BreedingCombosInfobox}}
+|breeding time           = {{BreedingTime}}
+|enhanced time           = {{EnhancedBreedingTime}}
+|likes                   = {{LikesList|Dandidoo|Fire Bush|Ambered Thing|Piney Tree}}
+|liked by                = {{LikesList|Spunge|PomPom|Glowl}}
+|buying price gem        = 40
+|buying price starpower  = 1,500
+|discount price starpower= '''50% Off:'''<br>750
+|selling price coin      = 30,000
+|costumes                = {{CostumesList|Onesie Twosie}}
+|placement xp            = 3,250
+|monster names = {{List|infobox=True|ArryFroo|BetteDot|BrockColie|ConJoand|DukeBreia|EhgzHamm|FlimmFlamm|GuyZell|HooberFloob|HortonHoo|HydeHeckle|LoreAcks|SallyForth|SoooSe|YepNope|YertTurt}}
+|first discovered        = mblase
+|regular version         = {{Imagelink|Dandidoo}}
+|epic version            = {{Imagelink|Epic Dandidoo}}
+}}
+{{Quote|Unlike the two minds of its distant [[Quibble]] relative, the Rare Dandidoo is only governed by a single intelligence, albeit split between two heads. If one peers closely enough, ideas and thoughts can actually be witnessed hopping between the Monster's cerulean Dandiflorets. Rare Dandidoos are said to have the most boundless imaginations in all Monsterdom... although they're particularly fixated on the idea of [[Ghazt]]s in [[Ghazt#Costumes|hats]], for some reason.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Rare Monsters|Rare Monster]]. It was added on February 6th, 2015, during [[version 1.3.2]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Tweedle]] and [[Potbelly]], or by purchasing from the [[StarShop]]. By default, its breeding time is 10 hours and 30 minutes long. Although a Rare Monster, {{PAGENAME}} does not have a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Dandidoo]]. The combination is:
+{{BreedingCombo|Tweedle|Potbelly}}
+
+Any kind of breeding attempt which includes a Common Dandidoo may fail, and give a {{PAGENAME}} as a result instead of the Common Dandidoo. This includes all of the breeding combinations that can't ever work in the usual way.
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Dandidoo|9||Fire Bush|5||Ambered Thing|22||Piney Tree|13|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Onesie Twosie|Season of Love}}||25 {{Diamonds}}||45,875 {{Coins}}||February 1st, 2023<br>{{version|3.8.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|5|6|7|8|10|375
+|7|8|10|12|14|600
+|12|15|18|21|24|900
+|16|20|24|28|32|1,200
+|20|25|30|35|40|1,500
+|23|28|34|40|46|1,800
+|27|33|40|47|54|2,100
+|32|40|48|56|64|2,400
+|36|45|54|63|72|2,700
+|40|50|60|70|80|3,000
+|43|53|64|75|86|3,300
+|47|58|70|82|94|3,600
+|52|65|78|91|104|3,900
+|56|70|84|98|112|4,200
+|60|75|90|105|120|4,500
+|63|78|94|110|126|4,725
+|65|81|97|113|130|4,914
+|67|83|100|117|134|5,061
+|68|85|102|119|136|5,162
+|69|86|103|120|138|5,214
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Whajje|4|Rare Fleechwurm|2|Rare Poewk|1|Rare Scargo|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Blasoom|2|Adult Attmoz|2}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareDandidooIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareDandidoo.gif|[[Mute]]d Rare Dandidoo
+Rare Dandidoo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Dandidoo Release Promo.png|Release Promo
+Rare Dandidoo (Legacy Festival of Yay).png|Rare Dandidoo's legacy Yay Costume
+Sticker 158 (Stick(l)er for Detail).png|Sticker 158 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Dandidoo.jpg|[[Meet the Monsters]]
+Rare Rerun Winner Promo (Late January 2015).jpg|Weekend Sale image that teases Rare Dandidoo
+Rare Dandidoo Teaser.png|Rare Dandidoo teaser
+Rare Dandidoo Teaser - Desktop.jpg|Wallpaper featuring Rare Dandidoo painting
+TwoHeadedRare.png|Animation at Cold Island when singing; the two heads take turns
+Card Game (In the Surely You Jest trailer).png|Rare Dandidoo, [[Quarrister]], and [[Clamble]] playing a card game
+Rares Research Rare Dandidoo.png|Social media image depicting a "Ghazt in a Hat."
+Rare Dandidoo Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*On [[Cold Island]], [[Water Island]] and [[Earth Island]], the two heads take turns singing. On [[Gold Island]] and [[Fire Haven]], both heads sing together.
+*{{PAGENAME}} features many different references to [https://en.wikipedia.org/wiki/Dr._Seuss Dr. Seuss].
+**The "Ghazts in hats" mentioned in its bio is a reference to [[wikipedia:The Cat in the Hat|''The Cat in the Hat'']], since [[Ghazt]] resembles a cat. There is also a Rares Research image featuring an actual "Ghazt in a Hat."
+**Its design is reminiscent of Things One and Two from the aforementioned book.
+**Its [[Season of Love]] Costume is based off of [[wikipedia:The Sneetches and Other Stories|''The Sneetches and Other Stories'']], and the name of the Costume is referencing Seuss' book, [https://en.wikipedia.org/wiki/One_Fish,_Two_Fish,_Red_Fish,_Blue_Fish ''One Fish, Two Fish, Red Fish, Blue Fish''].
+**Moreover, {{PAGENAME}} has names that are named after other Dr. Seuss books and characters, such as "LoreAcks" for [[Wikipedia:The Lorax|''The Lorax'']] or "HortonHoo" for [[Wikipedia:Horton Hears a Who|''Horton Hears a Who'']], along with the names "GuyZell" and "SoooSe" being references to Dr. Seuss himself.
+*{{PAGENAME}} and [[Quarrister]] are the only Monsters that are not on [[Air Island]] to have a [[Season of Love]] Costume.
+*{{PAGENAME}} is currently missing its leg ruffles in the official [[Fan Kit]] render.
+
+{{Navbox Monsters|Natural|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Plant Element]]
+[[Category:Air Element]]
+[[Category:Cold Island]]
+[[Category:Earth Island]]
+[[Category:Water Island]]
+[[Category:Gold Island]]
+[[Category:Double Element Monsters]]
+[[Category:Fire Haven]]
+[[Category:Natural Monsters]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:2 Beds]]
+[[Category:StarShop]]
+[[ru:Дендиптица#Редкая]]
+[[Category:Monsters with Families]]

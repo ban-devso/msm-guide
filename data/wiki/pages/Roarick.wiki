@@ -1,0 +1,172 @@
+{{Infobox Monster
+|title               = Roarick
+|image               = Roarick.png
+|element1            = Bone
+|element2            = Light
+|class               = Magical
+|egg                 = {{Egg|Roarick}}
+|msm portrait        = Roarick
+|release date        = 2021-07-07
+|release version     = 3.2.1
+|island(s)           = {{IslandsList|Magical Sanctum}}
+|available           = Level 9
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Enchantling|Wubbox Stockpile|Puffle Tree|Leafy Sea Dragon}}
+|liked by            = {{LikesList|Enchantling|Rare Roarick}}
+|buying price gem    = 200
+|selling price shard = 100
+|placement xp        = 50,000
+|monster names       = {{List|infobox=True|Bacmeth|Bellowmeo|Crantz|Crylock|Gyldenn|Klodiyus|Layairteez|Leer|Ofeelea|Othyello}}
+|first discovered    = Koop
+|rare version        = {{Imagelink|Rare Roarick}}
+}}
+{{Quote|Alas, poor Roarick! We know it; a monster of infinite breath, of most excellent Monstromancy; it hath borne a gleaming eye on its body a thousand times; and now, how adored in our imagination it is! Our spirits rise at it. Here hang those magical trinkets that cast spells we know not how oft. How be its vibes now? Its rambles? Its skull? The flashes of its Elements, that were wont to set the [[Magical Sanctum|Sanctum]] on a roar? To sing or not to sing? No question - Sing!|Monster Bio}}
+
+==Description==
+'''Roarick''' is a Double-Element [[Magical Monsters|Magical Monster]] exclusive to [[Magical Sanctum]]. It was added alongside [[Rare Gob]] on July 7th, 2021, during [[version 3.2.1]]. It is best obtained by breeding [[Clackula]] and [[Fluoress]]. By default, its breeding time is 20 hours long. As a Double-Elemental, Roarick does not have a high Shard production. The [[Goals|Goal]] for placing your first Roarick rewards the player with 3 Diamonds ({{Diamonds}}).
+
+==Song==
+Sample: [[File:Roarick Memory Sample.mp3]]
+
+Voice actress:  Úyanga Bold
+
+Roarick contributes to the song by singing in a similar way to [[Glowl]] and [[Yelmut]], unlike any other Magical Monster. Roarick's song also sounds similar to [https://en.wikipedia.org/wiki/Joik joik], or throat singing.
+
+The articulations it uses in its preset are listed as follows:
+
+"Gor, Stra, Gor, Som, Dez, Djan"
+
+Additionally, as listed ''below'', its skull hums a soft, low background harmony.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Magical Sanctum}}
+|Track 1:  E, G A, B, C, C C C, B.
+|}
+
+{{VSTHeader}}
+VST: PLAY<br/>
+Sound library: EastWest Voices of the Empire<br/>
+Path: 6 Keyswitch<br/>
+Preset: VOTE Words KS A-1_C#2<br/>
+Preset vocal performer: Úyanga Bold
+
+'''Effects'''
+
+VST: Waves Audio SoundShifter
+
+==Breeding==
+'''Roarick''' can be bred with the elements [[Bone]] ({{Bone|size=25px}}) and [[Light]] ({{Light|size=25px}}). Possible combination includes:
+{{BreedingCombo|Clackula|Fluoress}}
+Attempting to breed a Double-Element Magical Monster cannot guarantee the desired Monster. Occasionally, its parents may be the result instead.
+
+Roarick can also be bred in a breeding failures. Some combinations that result in a Roarick in a breeding failure include:
+{{BreedingCombo|Roarick|Enchantling|Top}}
+{{BreedingCombo/Entry|Roarick|Rare Roarick|End}}
+(Best choices, 100% chance of a Roarick if [[Rare Roarick]] or [[Epic Carillong]] are unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Theremind|G'day}}
+{{UsedInBreeding/Entry|Theremind|Rare G'day}}
+{{UsedInBreeding/Entry|Floot Fly|Mushaboom}}
+{{UsedInBreeding/Entry|Floot Fly|Rare Mushaboom}}
+{{UsedInBreeding/Entry|Déjà-Jin|Enchantling}}
+{{UsedInBreeding/Entry|Déjà-Jin|Rare Enchantling}}
+{{UsedInBreeding/Entry|Mushaboom|Carillong}}
+{{UsedInBreeding/Entry|Mushaboom|Rare Carillong}}
+{{UsedInBreeding/Entry|Enchantling|Epic Carillong}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Roarick|Enchantling|9||Wubbox Stockpile|20||Puffle Tree|14||Leafy Sea Dragon|20|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Roarick|Enchantling||Rare Roarick|}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|24
+|4|5|6|7|8|38
+|6|7|9|10|12|59
+|8|10|12|14|16|78
+|10|12|15|17|20|97
+|13|16|19|22|26|116
+|15|18|22|26|30|135
+|17|21|25|29|34|156
+|19|23|28|33|38|175
+|21|26|31|36|42|194
+|23|28|34|40|46|213
+|25|31|37|43|50|232
+|27|33|40|47|54|253
+|29|36|43|50|58|272
+|31|38|46|54|62|291
+|33|41|49|57|66|306
+|34|42|51|59|68|318
+|35|43|52|61|70|327
+|36|45|54|63|72|334
+|36|45|54|63|72|338}}
+
+===Feeding Monsters===
+{{Feeding|10}}	
+
+==Gallery==
+===In-Game===
+<gallery>
+RoarickIdle.gif|[[Idle Animations|Idle animation]]
+MutedRoarick.gif|[[Mute]]d Roarick
+Roarick Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Roarick Release Promo.jpg|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Roarick Concept Art.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Monsters, Inc. Film Parody (July 2021).jpg|A ''[[wikipedia:Monsters, Inc.|Monsters, Inc.]]'' parody: Roarick.
+</gallery>
+
+=== Other ===
+<gallery>
+Roaricklaugh.png|The :roaricklaugh: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+==Notes==
+*Roarick's name is a portmanteau of "Roar" and the character Yorick from Shakespeare's ''Hamlet''.
+*Roarick is the last Double-Element Monster to be released on Magical Sanctum.
+**It is also the penultimate common Magical Monster to be released on Magical Sanctum. The ''very'' last one would be [[Enchantling]].
+*Roarick is a reference to the Shakespeare play ''Hamlet''. It is named after Yorick, a deceased character whose skull is held by Hamlet in the same way Roarick holds a skull, and its bio is a parody of the "Alas, Poor Yorick" speech, ended with a parody of the famous "To be or not to be" quote.
+*Roarick is currently the only Monster on Magical Sanctum to play only in the "secret verse."
+* Roarick shares many traits with [[Vawk]].
+** Their elements are counterparts to each other (Light to Depth, Bone to Ruin).
+** Both were the second-to-last Monsters released in their respective islands, and the final Doubles.
+** Both share a red and black color scheme with glowing accents.
+** Both are powerful vocalists.
+** Both have feminine sounding vocals.
+** Both use skull imagery in their designs.
+*Upon close examination, Roarick and its skull actually sing together, with the skull singing a soft, low background harmony to Roarick's loud, high shout{{cite}}. This is shown to be accomplished with the bone Roarick holds, which it sings into like a microphone, or with its blue gems, as all three items (skull, bone, and gems) glow in unison.
+*The upper half of Roarick's skull is from the [[Concept Art|concept art]] of a Bone Island Monster.
+*Roarick is one of three "vocal" Monsters to not actually use a voice actor. The others are [[Quarrister]] (except on [[Tribal Island]]) and [[Candelavra]] (except on the [[LVX LVMENZ]] Clubbox Act).
+
+{{Navbox Monsters|Magical|Double}}
+[[Category:Magical Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Double Element Monsters]]
+[[Category:Bone Element]]
+[[Category:Common Monsters]]
+[[Category:Light Element]]
+[[Category:Vocalist Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:2 Beds]]
+[[ru:Рорик]]

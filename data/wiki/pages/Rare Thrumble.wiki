@@ -1,0 +1,168 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Earth
+|element2                 = Water
+|element3                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2020-07-24
+|release version          = 2.4.2
+|island(s)                = {{IslandsList|Bone Island|Amber Island|Mirror Bone Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Thrumble|Boskus|Woolabee|Tiawa|Yum Yum Tree|Guitree|Bass String Bridge}}
+|liked by                 = {{LikesList|Phangler|Floogull|Repatillo|Krillby|Bisonorus|Drummidary|Rare Whaddle|Rare Tiawa|Rare Bowhead|Epic Kayna|Epic Glowl|Epic Tiawa}}
+|buying price gem         = 500
+|buying price starpower   = 5,000
+|discount price starpower = '''50% Off:'''<br>2,500
+|unlock price key         = 3
+|unlock price relic       = 2-12
+|selling price coin       = 375,000
+|selling price relic      = '''Amber:'''<br>15
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Augusteen|Hidruh|Jörmoon|Levi|Mereen|Midgard|Scylla|Seatuss|Swimble|Teeamat}}
+|first discovered         = Arhont
+|regular version          = {{Imagelink|Thrumble}}
+|epic version             = {{Imagelink|Epic Thrumble}}
+}}
+
+{{Quote|Countless accounts in Monster history describe sightings of strange sea creatures - no, we're not talking about [[Glubber Lagoon|Glubbers]]! In fact, many describe the [[Thrumble]], often mistaken for beasts of the deep. So just what happens when a Thrumble embraces its [[Water|Watery]] side instead of trudging about the [[Earth]] for centuries? It adapts. Rare Thrumbles are built for hydrodynamics, with sleek fins that grant it increased grace and speed. To maintain peak performance and prevent accidental snagging of Ocean-dwelling vegetation, these [[Rare Monsters|Rares]] file their horns thrice daily.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Bone Island]] and [[Amber Island]]. It was added on July 24th, 2020 during [[Version 2.4.2]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Phangler]] and [[Noggin]]. By default, its breeding time is 1 day, 2 hours, and 30 minutes long. As a Fire Triple-Elemental, {{PAGENAME}} has decent Coin production, though [[Plinkajou]] is recommended.
+
+On [[Amber Island]], {{PAGENAME}} can only be obtained by successfully evolving a Common [[Thrumble]] that is at least level 4 via the [[Crucible]]. Its successful evolution time is 1 day, 2 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Thrumble]]. The combinations are:
+{{BreedingCombo|Fwog|Kayna|Top}}
+{{BreedingCombo/Entry|Stogg|Toe Jammer}}
+{{BreedingCombo/Entry|Phangler|Noggin|End}}
+Any kind of breeding attempt which includes a Common Thrumble may fail, and give a {{PAGENAME}} as a result instead of the Common Thrumble. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Thrumble|Plinkajou}}
+''(Best choice, 100% chance of Thrumble if [[Arcorina]] is unavailable)''
+{{BreedingCombo|Thrumble|Noggin}}
+''(Good choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or [[Celestials|Celestial]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Fire}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Thrumble|9||Boskus|9|{{LikesIslands|Amber Island}}|Woolabee|9|{{LikesIslands|Amber Island}}|Tiawa|9|{{LikesIslands|Amber Island|mystery=true}}|Yum Yum Tree|18|{{LikesIslands|Bone Island}}|Guitree|16|{{LikesIslands|Bone Island}}|Bass String Bridge|19|{{LikesIslands|Bone Island|mystery=true}}}}
+
+''Note: On Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Bone Island====
+{{IncomeTable|Coins
+| 15| 18| 22| 26| 30|  7,756
+| 24| 30| 36| 42| 48| 12,188
+| 37| 46| 55| 64| 74| 18,836
+| 49| 61| 73| 85| 98| 24,930
+| 61| 76| 91|106|122| 31,024
+| 73| 91|109|127|146| 37,118
+| 85|106|127|148|170| 43,212
+| 98|122|147|171|196| 49,860
+|110|137|165|192|220| 55,954
+|122|152|183|213|244| 62,048
+|134|167|201|234|268| 68,142
+|146|182|219|255|292| 74,236
+|159|198|238|278|318| 80,884
+|171|213|256|299|342| 86,978
+|183|228|274|320|366| 93,153
+|192|240|288|336|384| 97,811
+|200|250|300|350|400|101,684
+|206|257|309|360|412|104,592
+|210|262|315|367|420|106,726
+|212|265|318|371|424|107,900
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.05|2.56|3.08|3.59|4.10|2
+|2.20|2.75|3.30|3.85|4.40|2
+|2.27|2.84|3.41|3.97|4.54|2
+|2.35|2.94|3.53|4.11|4.70|3
+|2.43|3.04|3.65|4.25|4.86|3
+|2.52|3.15|3.78|4.41|5.04|3
+|2.61|3.26|3.92|4.57|5.22|3
+|2.70|3.38|4.05|4.73|5.40|3
+|2.80|3.50|4.20|4.90|5.60|3
+|2.89|3.61|4.34|5.06|5.78|3
+|3.00|3.75|4.50|5.25|6.00|4
+|3.10|3.88|4.65|5.43|6.20|4
+|3.21|4.01|4.82|5.62|6.42|4
+|3.32|4.15|4.98|5.81|6.64|4
+|3.43|4.29|5.15|6.00|6.86|4
+|3.55|4.44|5.33|6.21|7.10|4
+|3.68|4.60|5.52|6.44|7.36|4
+|3.81|4.76|5.72|6.67|7.62|5
+|3.94|4.93|5.91|6.90|7.88|5
+|4.08|5.10|6.12|7.14|8.16|5
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1|Adult Furnoss|1|Adult Syncopite|1|Adult Scaratar|1|Adult Torrt|1|Adult Plixie|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareThrumbleIdle.gif|[[Idle Animations|Idle animation]]
+RareThrumbleEvolution.gif|[[Evolution]] animation
+MutedRareThrumble.gif|[[Mute]]d Rare Thrumble
+Rare Thrumble Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Thrumble Release Promo.png|Release Promo
+Rare Trio Rare Tweedle, Entbrat, Thrumble 2024.png|Rare Trio featuring Rare Tweedle, Rare Entbrat, and Rare Thrumble
+SummerSong 2020 Login Screen.png|[[Login Screen]] Teaser (Top of Logo)
+</gallery>
+
+===Other===
+<gallery>
+Rare Thrumble Trailer Teaser.gif|Teaser in the SummerSong 2020 trailer
+Rare Thrumble Teaser.gif|Social Media teaser
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was teased in the loading screen for [[SummerSong]] 2020. 
+**It was also teased in [https://www.youtube.com/watch?v=IM2jQl3bKSs&ab the trailer for SummerSong 2020], one of its fins could be seen in the ocean when the other monsters were gazing upon [[The Colossingum]].
+*{{PAGENAME}}'s design, notably its coloration and fins, is similar to Titanosaurus, a ''[[wikipedia:Godzilla_(franchise)|Godzilla]]'' kaiju who first appeared in ''[[wikipedia:Terror_of_Mechagodzilla|Terror of Mechagodzilla]]''.
+
+{{Navbox Monsters|Fire|Triple|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Fire Element]]
+[[Category:Water Element]]
+[[Category:Earth Element]]
+[[Category:Bone Island]]
+[[Category:Triple Element Monsters]]
+[[Category:Fire Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Amber Island]]
+[[Category:3 Beds]]
+[[Category:StarShop]]
+[[ru:Напевец#Редкий]]

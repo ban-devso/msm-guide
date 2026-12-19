@@ -1,0 +1,207 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Drummidary
+|image                = <gallery>
+Drummidary.png|Normal
+Drummidary (Vessel).png|Vessel
+</gallery>
+|element1             = Air
+|element2             = Plant
+|element3             = Earth
+|element4             = Cold
+|element5             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Drummidary}}
+|msm portrait         = Drummidary
+|release date         = 2023-02-08
+|release version      = 3.8.2
+|island(s)            = {{IslandsList|Light Island|Amber Island|Mirror Light Island}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 3 x 3
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Blow't|Phangler|Ziggurab|Thrumble|Tuskski|Bingo Bango Bongos|Smunkit|Sweetstreamz Tree}}
+|liked by             = {{LikesList|Stogg|Boskus|Glowl|Tring|Bowhead|Rare Drummidary|Rare Phangler|Rare Wynq|Rare Bisonorus|Epic Stogg|Epic Woolabee|Epic Sneyser|Epic Flum Ox|Epic Candelavra}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 500
+|buying price relics 2= '''Amber:'''<br>40
+|discount price relics= '''50% Off<br>(Light):'''<br>250
+|fill price gem       = 1,720
+|fill price wildcard  = 75
+|selling price coin   =  1,125,000<br>'''50% Off'''<br>562,500
+|selling price relic  = '''Amber:'''<br>20
+|costumes             = {{CostumesList|Get the Hook|Becoming Bijou}}
+|placement xp         = 360,000
+|monster names        = {{List|infobox=True|Boom Boom|Brackeeya|Decca|Jambae|Malaco|Piston|Pleo|Trykee|Wylson}}
+|first discovered     = Ryan Wilson
+|rare version         = {{Imagelink|Rare Drummidary}}
+|epic version         = {{imagelink|Epic Drummidary}}
+|dawn of fire version = {{Imagelink/DoF|Drummidary|Young}}
+}}
+{{Quote|Even from afar, the rhythmic booms of the Drummidary can be heard. The [[Earth Element|Earth]] Top Boss is perfectly adapted to thrive in the harshest climates imaginable, because it's able to safeguard any supplies or food it may need in its four hump-drums. Over the course of its lifetime, the Drummidary never stops growing, and some specimens in the contemporary era have grown to considerable size - even though the [[:Category:Quint Element Monsters|Quint-Element Monster]] can be sentimental and hold on to keepsakes of its humble upbringing, like its training wheels. Sometimes, it'll gather other percussion Monsters around, and whirl on those same wheels to perform impressive breakdance routines, all while cranking out beastly beats!|Monster Bio}}
+
+==Description==
+'''Drummidary''' is a Quint-Element [[Fire Monsters|Fire Monster]] that is found on [[Light Island]] and [[Amber Island]]. It was added alongside [[Rare Krillby]] on February 8th, 2023, during [[version 3.8.2]]. As a Quint-Element Fire Monster on a Magical Island, Drummidary is only available at select times. When available, it is obtained by purchasing in the Market for 500 Relics ({{Relics}}). By default, its incubation time is 3 days and 8 hours long. As a Quint-Elemental, Drummidary has excellent Coin production on Light Island, although Quads and their variants are more efficient in maximum income per bed. The [[Goals|Goal]] for placing your first Drummidary rewards the player with 250,000 Coins ({{Coins}}) and 5 Relics ({{Relics}}).
+
+On [[Amber Island]], Drummidary is only available at select times. When available, it is obtained by purchasing in the Market for 40 Relics ({{Relics}}) as a Vessel, which then can be revitalized by zapping eggs into it. As a Fire Quint-Elemental, Drummidary has a superb Relic production.
+
+Unlike in [[My Singing Monsters: Dawn of Fire]], Drummidary can ''not'' be obtained through breeding.
+
+==Song==
+Sample: [[File:Drummidary Memory Sample.mp3]]
+
+Instrument: Nagadō-daiko (Taiko Drum)
+
+Drummidary plays the taiko drums, using both sounds for hitting the face (''don'') and the rim (''ka'').
+
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest Stormdrum 3<br>
+Path: Taiko Family<br>
+
+;Amber Island/Clacks on Light Island
+Preset: 38in Nagado Daiko
+
+;Light Island
+Preset: 46in 800lb Nagado Daiko
+
+==Likes==
+{{MonsterLikes|Drummidary|Blow't|9|{{LikesIslands|Light Island}}|Bingo Bango Bongos|7|{{LikesIslands|Light Island}}|Smunkit|11|{{LikesIslands|Light Island}}|Sweetstreamz Tree|23|{{LikesIslands|Light Island|mystery=true}}|Phangler|9|{{LikesIslands|Amber Island}}|Ziggurab|9|{{LikesIslands|Amber Island}}|Thrumble|9|{{LikesIslands|Amber Island}}|Tuskski|9|{{LikesIslands|Amber Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Drummidary's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Drummidary's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Drummidary|Stogg|{{LikesIslands|Amber Island}}|Boskus|{{LikesIslands|Amber Island}}|Glowl|{{LikesIslands|Amber Island}}|Tring|{{LikesIslands|Amber Island}}|Bowhead|{{LikesIslands|Amber Island}}|Rare Drummidary||Rare Phangler|{{LikesIslands|Amber Island}}|Rare Wynq|{{LikesIslands|Amber Island}}|Rare Bisonorus|{{LikesIslands|Amber Island}}|Epic Stogg|{{LikesIslands|Amber Island}}|Epic Woolabee|{{LikesIslands|Amber Island}}|Epic Sneyser|{{LikesIslands|Amber Island}}|Epic Flum Ox|{{LikesIslands|Amber Island}}|Epic Candelavra|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Drummidary|Get the Hook|Creator}}||25,000 {{Coins}}||18,750 {{Coins}}<br>1 {{Relics}}||June 4th, 2025<br>{{Version|4.8.3}}
+|-
+|{{Imagelink|Drummidary|Becoming Bijou|SkyPainting}}||35 {{Diamonds}}||65,625 {{Coins}}<br>1 {{Relics}}||June 25th, 2026<br>{{Version|5.4.2}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Shellbeat|1|Quarrister|2|Riff|1|Entbrat|1|Tring|1|Plinkajou|1|Pladdie|1|Reedling|1|Scups|1|PomPom|1|Pummel|1|Clamble|1|T-Rox|1|Floogull|1|Repatillo|1|Thrumble|1|Ziggurab|1|Withur|1|Cantorell|1|Uuduk|1|Bridg-it|1|Cybop|3|Shrubb|3|Fwog|3|Drumpler|3|Stogg|3|Peckidna|2|HippityHop|2|Kayna|2}}
+{{DiamondFilling|Amber|1,720|75}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Light Island====
+{{IncomeTable|Coins
+|23|28|34|40|46|23,456
+|36|45|54|63|72|36,859
+|56|70|84|98|112|56,964
+|74|92|111|129|148|75,394
+|92|115|138|161|184|93,824
+|110|137|165|192|220|112,254
+|128|160|192|224|256|130,684
+|148|185|222|259|296|150,789
+|166|207|249|290|332|169,219
+|184|230|276|322|368|187,649
+|202|252|303|353|404|206,079
+|220|275|330|385|440|224,509
+|240|300|360|420|480|244,614
+|258|322|387|451|516|263,044
+|276|345|414|483|552|281,720
+|290|362|435|507|580|295,806
+|301|376|451|526|602|307,520
+|310|387|465|542|620|316,315
+|316|395|474|553|632|322,768
+|319|398|478|558|638|326,318
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|2.16|2.70|3.24|3.78|4.32|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.74|3.43|4.11|4.80|5.48|3
+|2.84|3.55|4.26|4.97|5.68|4
+|2.94|3.68|4.41|5.15|5.88|4
+|3.04|3.80|4.56|5.32|6.08|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+|3.38|4.23|5.07|5.92|6.76|4
+|3.49|4.36|5.24|6.11|6.98|4
+|3.61|4.51|5.42|6.32|7.22|4
+|3.74|4.68|5.61|6.55|7.48|5
+|3.87|4.84|5.81|6.77|7.74|5
+|4.00|5.00|6.00|7.00|8.00|5
+|4.15|5.19|6.23|7.26|8.30|5
+|4.29|5.36|6.44|7.51|8.58|5
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+DrummidaryIdle.gif|[[Idle Animations|Idle animation]]
+MutedDrummidary.gif|[[Mute]]d Drummidary
+Drummidary Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 14 (Sticker Symphony).png|Sticker 14 (Sticker Symphony)
+Amber Island Wave 12 Release Promo.png|Release Promo
+Season of Love 2023 Login Screen.png|[[Login Screen]] Teaser (Behind Logo)
+Sticker 74 (Summery Stickers).png|Sticker 74 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Drummidary Amber Island Teaser.gif|Amber Island teaser
+Pop Quiz - Drummidary (2.11.23).jpg|Drummidary presenting the Monsterple Choice pop quiz
+Drummidary Backside View.png|Backside view of Drummidary
+</gallery>
+
+==Notes==
+*Drummidary's name is a portmanteau of "drum," its instrument, and "dromedary," a type of camel.
+**Ironically, despite the name, the only thing Drummidary has in common with the camel are its humps and probably head. The overall body of Drummidary has more in common with a crustacean, with its pincers and arthropod-styled legs.
+***Drummidary, [[Mammott]], [[Maggpi]], and [[Wheezel]] are the only Monsters that are named after animals they are not designed to resemble, with the latter three respectively being a mammoth, a magpie, and a weasel.
+*Drummidary's design has resemblance to a [[wikipedia:Coconut_crab|Coconut crab]].
+*Drummidary was the last Fire Monster returning from Dawn of Fire to be added to Amber Island.
+*Its grid size is 3x3, unlike in Dawn of Fire, where its grid size is 2x2.
+**There is a possible reference to this change in its bio, stating that ''"some specimens in the contemporary era have grown to considerable size."''
+**Drummidary and [[Wynq]] are the only two Monsters to change their adult grid sizes between games.
+*Drummidary and Gnarls are the only Quints to match the Elements of their native Islands, as Bowhead has the Elements of Cold Island, Tuskski has the Elements of Air Island, and Candelavra has the Elements of Water Island.
+*Similarly to the other Quint-Element Monsters, Drummidary requires the egg of every Monster with a specific Element. In this case, it requires the egg of every breedable Monster with the [[Earth Element]]. This excludes [[Noggin]], however.
+**[[Torrt]] ''also'' requires only Monsters with the Earth Element, but it does '''not''' require the other Natural Quads with the Earth Element, Fire Monsters, or Magical Monsters.
+*Drummidary's sound could first be heard in a [https://www.youtube.com/shorts/jBv2mg7ztxY YouTube short] posted on the official channel, which featured [[Rare Yelmut]].
+*Unlike in Dawn of Fire, it's missing the green swirls on its rock shell. Also, its rock shell has less cracks.
+**Strangely, despite this, the swirls can still be seen in that location on its egg.
+*Drummidary is the third Monster to take up a different amount of space in Dawn of Fire compared to My Singing Monsters. The second was [[Wynq]], and the first was [[Furnoss]] (though Furnoss' size was changed to match its DoF size).
+*Drummidary's MSM styled design was first seen in a loading screen, hiding under the N from Monsters.
+*It is one of only two Monsters to have the [[Earth Element]] on [[Light Island]], the other being [[Tiawa]]. It is ''also'' one of only two Monsters to have the [[Air Element]] on [[Light Island]], the other being [[Yelmut]].
+*Even though Drummidary is the Earth Quint and the Earth Element is the most prominent in its appearance, it is ''not'' and can't be on [[Earth Island]].
+*Drummidary is the only Fire Expansion Quint to go to a Magical Island that is NOT the equivalent of the Outer Island it goes to in [[Dawn of Fire]]. Drummidary isn't on [[Party Island]] in Dawn of Fire, despite being on its equivalent [[Light Island]] in the original game, while Drummidary isn't on [[Faerie Island]] in the original game, despite being on its equivalent [[Cloud Island]] in Dawn of Fire.
+
+{{Navbox Monsters|Fire|Quint}}
+[[Category:3x3 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Air Element]]
+[[Category:Amber Island]]
+[[Category:Cold Element]]
+[[Category:Collaborations]]
+[[Category:Earth Element]]
+[[Category:Fire Element]]
+[[Category:Fire Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Light Island]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Plant Element]]
+[[Category:Quint Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Друммидан]]

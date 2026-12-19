@@ -1,0 +1,136 @@
+{{Infobox Monster
+|title              = Epic Pummel
+|image              = Epic Pummel.png
+|element1           = Plant
+|element2           = Earth
+|element3           = Water
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|Epic Pummel}}
+|msm portrait       = Epic Pummel
+|release date       = 2019-11-13
+|release version    = 2.3.3
+|island(s)          = {{IslandsList|Plant Island|Water Island|Gold Island|Mirror Plant Island|Mirror Water Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|La|Bingo Bango Bongos|Digger|Thumpies Totem, Too}}
+|buying price gem   = 500
+|selling price coin = 375,000
+|costumes           = {{CostumesList|Bonnethead}}
+|placement xp       = 10,000
+|monster names      = {{List|infobox=True|Blochii|Bohnnet|Cephalo|Chondrich|Clammerhead|Hammurr|Lorenzini|Sphyrna|Tiburo|Walleye}}
+|first discovered   = brab
+|regular version    = {{Imagelink|Pummel}}
+|rare version       = {{Imagelink|Rare Pummel}}
+}}
+{{Quote|Epic Pummel's wide set eyes are each able to focus on separate pages of its favorite book, allowing this bookworm to read in record time! Tragically, the information they take in is rarely retained thanks to their broad heads carrying more water than brains. How do you even wear bonnets with that kind of head, anyway!? Nonetheless, their well-read nature does grant them with an impressive vocabulary.|Monster Bio}}
+
+==Description==
+'''Epic Pummel''' is a Triple-Element [[Epic Monsters|Epic Monster]]. It was added on November 13th, 2019, during [[version 2.3.3]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 1 day and 7 hours long. Although an Epic Monster, Epic Pummel still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Pummel''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Pummel is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Pummel.
+{{BreedingCombo|header=True|island=Plant Island|Bowgart|Fwog|Top}}
+{{BreedingCombo/Entry|island=Water Island|Scups|Shrubb|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|Epic Pummel|La|10||Bingo Bango Bongos|7||Digger|15||Thumpies Totem, Too|10|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic Pummel|Bonnethead|Eggs-Travaganza}}||35 {{Diamonds}}||65,625 {{Coins}}||April 2nd, 2025<br>{{Version|4.7.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 12| 15| 18| 21| 24| 3,744
+| 20| 25| 30| 35| 40| 5,990
+| 29| 36| 43| 50| 58| 8,986
+| 39| 48| 58| 68| 78|11,980
+| 48| 60| 72| 84| 96|14,976
+| 57| 71| 85| 99|114|17,972
+| 68| 85|102|119|136|20,966
+| 77| 96|115|134|154|23,962
+| 87|108|130|152|174|26,956
+| 96|120|144|168|192|29,952
+|105|131|157|183|210|32,948
+|116|145|174|203|232|35,942
+|125|156|187|218|250|38,938
+|135|168|202|236|270|41,932
+|144|180|216|252|288|44,928
+|150|187|225|262|300|47,174
+|156|195|234|273|312|49,060
+|161|201|241|281|322|50,532
+|165|206|247|288|330|51,542
+|167|208|250|292|334|52,058
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Tympa|2|Epic Dwumrohl|1|Epic Pixolotl|1|Epic Maulch|1|Epic Fleechwurm|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicPummelIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicPummel.gif|[[Mute]]d Epic Pummel
+Epic Pummel Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Pummel Release Promo.png|Release Promo
+Epic Pummel Spooktacle 2021.png|A glitched Epic Pummel, from when Spooktacle 2021 started
+Crescendo Moon 2025 First Water Sale Promo.png|Front-facing Epic Pummel in the First Water promotion.
+</gallery>
+===Parodies===
+<gallery>
+Jaws Film Parody (November 2019).jpg|A [[wikipedia:Jaws (film)|Jaws]] parody: Pummel
+Finding Nemo Film Parody (November 2019).jpg|A ''[[wikipedia:Finding Nemo (franchise)|Finding Nemo]]'' parody: Finding Phangler
+</gallery>
+===Other===
+<gallery>
+Epic Pummel Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*Epic Pummel's membrane is marked with a symbol that resembles the [[Runic Path]], which represents the [[Magical Monsters]].
+*During the start of [[Spooktacle]] in 2021, Epic Pummel's textures were glitched with [[Pummel]] and [[Rare Pummel]] sprites. This was shortly fixed.
+*The "Bonnet" references in Epic Pummel's bio reference Bonnethead sharks, which are related to [[wikipedia:Hammerhead_shark|hammerhead sharks]], which inspired its design.
+
+{{Navbox Monsters|Natural|Triple|Epic}}
+[[Category:Triple Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Plant Island]]
+[[Category:Water Island]]
+[[Category:Epic Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Gold Island]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Маракастук#Эпический]]

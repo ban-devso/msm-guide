@@ -1,0 +1,335 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Vhamp
+|image                 = <gallery>
+Vhamp.png|Reborn
+Vhamp (Dormant).png|Dormant
+</gallery>
+|msm portrait          = Vhamp
+|release date          = 2019-01-24
+|release version       = 2.2.5
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=8}}
+|buying price keys     = 8
+|discount price keys   = '''60% Off:'''<br>3
+|fill price gem        = 7,800
+|fill price wildcard   = 195
+|selling sleeping      = 80,000
+|selling awake         = 911,282
+|placement xp          = 1
+|limit                 = 5<br>(Shared with Adults)
+|monster names         = {{List|infobox=True|Barokk|Gormiss|Goron|Harmoni|Khord|Organater|Skeletari|Skiliton|Vorb|Zimbelstern}}
+|first discovered      = Youri
+|adult version         = {{Imagelink|Adult Vhamp}}
+|dawn of fire version  = {{Imagelink/DoF|Vhamp}}
+}}
+{{Quote|There’s nothing like a good tune-up for the [[Mech Element|Mech]] [[Celestials|Celestial]]! Vhamp's revival was like a cosmic car wash, removing centuries of rust and rubble to reveal a shining new Monster beneath. Movin' and shakin' like a well-oiled machine, Vhamp now spends its days making repairs to the broken down Island it calls home, collecting shiny scraps all the while.|Monster Bio}}
+
+==Description==
+'''Vhamp''' is a [[Celestial Monsters|Celestial Monster]] representing the [[Mech Element]] and the month of June. It was added on January 24th, 2019, during [[version 2.2.5]]. Vhamp is obtained by being purchased in the [[Market]] for 8 Keys ({{Keys}}) as an inactive statue, which can be revived by zapping all required Monster eggs into it. It has the same Currency production rate as the other young Celestial Monsters. The [[Goals|Goal]] for placing your first Vhamp rewards the player with 8 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample:
+[[File:Vhamp Memory Sample.mp3]]
+
+Instrument: Electric organ
+
+Vhamp's sound is similar to that of an electronic organ. It retracts the keys while it blows the air through the pitched organ pipes.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!'''Island'''
+!'''Notes'''
+|-
+|{{IslandLink|Celestial Island}}
+|Track 1: F, C, C C, A♯, G G, G♯, G♯ G♯, F, D♯ F.
+|}
+{{VSTHeader}}
+
+VST: HALion<br>
+Sound library: HALion Sonic Factory Content<br>
+Preset: Percussive Child
+
+==Reviving==
+The allotted time to fill a Vhamp in order to activate is 8 days. If the inventory is not completed in that time, the Vhamp resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Riff|1|Scups|3|PomPom|1|Congle|3|T-Rox|4|Cybop|15|Quibble|5|Pango|5|Fwog|5|Drumpler|12|Maw|7|Tweedle|9|Noggin|40|Toe Jammer|50|Mammott|35}}
+{{DiamondFilling|Celestial|7,800|195}}
+
+==Income==
+Vhamp, like all other Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), and Shards ({{Shards}}), but at no specified rate, although always less than a day. Multiple Vhamps may produce any of these Currencies independently from each other.
+
+==Strategy==
+''Strategy by [[User:MistofMists|MistofMists]]:''
+*This strategy fills one [[Plixie]], one Vhamp, and one [[Loodvigg]] at the same time. This is done because Plixie has an overreliance on Plant Island.
+*This requires all 5 Natural Islands and Mirror Islands, and 2 Breeding Structures on each.
+*All or no Breeding Structures are assumed to be Enhanced in order to synchronize new breeding starts.
+*Each column is 4 hours (or 3 with Enhanced Breeding Structures).
+*Each row is one designated Breeding Structure.
+*For Monsters with a breeding time shorter than one column, multiples are listed.
+*It takes slightly more than 70 hours (52 hours with Enhanced Breeding Structures), much less than the time limit of any of the Celestials.
+*After having done everything in the Breeding Table, just zip through the remaining [[Noggin]], [[Toe Jammer]], and [[Mammott]] eggs (can be done in a bit over an hour).
+*All eggs required to power up Vhamp can be found on Air Island.
+<div style="overflow:auto">
+{|class="article-table mw-collapsible mw-collapsed center" border="2"
+!colspan="18"|Breeding Table
+|-
+!colspan="18"|Plant Island
+|-
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+!colspan="18"|Cold Island
+|-
+|colspan="6"|{{Image|Deedge|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="6"|{{Image|Deedge|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+!colspan="18"|Air Island
+|-
+|colspan="6"|{{Image|Riff|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="3"|{{Image|PomPom|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|-
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|-
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|-
+!colspan="18"|Water Island
+|-
+|colspan="3"|{{Image|Scups|size=40px}}
+|colspan="3"|{{Image|Scups|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Fwog|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Fwog|size=40px}}
+|-
+|colspan="3"|{{Image|Scups|size=40px}}
+|colspan="3"|{{Image|Spunge|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Fwog|size=40px}}<sub>x6</sub>
+|-
+|colspan="3"|{{Image|Pummel|size=40px}}
+|colspan="3"|{{Image|Pummel|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Fwog|size=40px}}<sub>x6</sub>
+|-
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Fwog|size=40px}}<sub>x6</sub>
+|-
+!colspan="18"|Earth Island
+|-
+|colspan="3"|{{Image|Thumpies|size=40px}}
+|colspan="3"|{{Image|Clamble|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="1"|{{Image|Drumpler|size=40px}}<sub>x6</sub>
+|-
+|colspan="3"|{{Image|Thumpies|size=40px}}
+|colspan="3"|{{Image|Clamble|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="1"|{{Image|Drumpler|size=40px}}<sub>x6</sub>
+|-
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="1"|{{Image|Drumpler|size=40px}}<sub>x6</sub>
+|-
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="1"|{{Image|Drumpler|size=40px}}<sub>x6</sub>
+|}
+</div>
+
+==Gallery==
+===In-Game===
+<gallery>
+VhampIdle.gif|[[Idle Animations|Idle animation]]
+VhampRevival.gif|Revive animation
+MutedVhamp.gif|[[Mute]]d Vhamp
+Vhamp Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 123 (Sticker Symphony).png|Sticker 123 (Sticker Symphony)
+</gallery>
+====Promotions====
+<gallery>
+Vhamp Lucky Star Sale Promo (June 2022).jpg|Lucky Star 2022 Promotion (Updated Celestial Sigil)
+Vhamp Lucky Star Sale Promo (June 2024).png|Lucky Star 2024 Promotion (Sales from this point on are 60% off instead of 20% off)
+Vhamp Last Chance Sale Promo (June 2021).jpg|Last Chance 2021 Promotion
+Vhamp Last Chance Sale Promo (June 2022).jpg|Last Chance 2022 Promotion (Updated Celestial Sigil)
+Vhamp Last Chance Sale Promo (June 2024).png|Last Chance 2024 Promotion (Sales from this point on are 60% off instead of 20% off and Celestial cost while on sale is excluded)
+</gallery>
+===Concept Art===
+<gallery>
+Young Vhamp Concept Art.png|Concept Art
+</gallery>
+===Other===
+<gallery>
+Lady and the Tramp Film Parody (March 2019).jpg|A ''[[Wikipedia:Lady and the Tramp|Lady and the Tramp]]'' parody.
+Inventors Month.png|Inventors Month
+</gallery>
+
+==Notes==
+*Vhamp's name is inspired by the musical term "[[wikipedia:Ostinato#Vamp|vamp]]," a musical part that is played over and over. It also comes from the word "revamp" because of its ability to build and design things.
+*[[Attmoz]] was the Monster who discovered Vhamp amidst the wreckage.
+*Vhamp, like all Celestials that represent an Ethereal Element, requires all of the Natural Monsters from its respective Ethereal's Island - in this case being [[Air Island]].
+*Prior to [[Version History#Version 5.0.0|version 5.0.0]], all Celestials cost Diamonds in the Market. Vhamp's price was 140 Diamonds ({{Diamonds}}).
+**The goal reward for placing your first of each Celestial was also a different amount of Diamonds, Vhamp's being 35 Diamonds ({{Diamonds}}).
+
+{{Navbox Monsters|Celestial|Young}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Element]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Латальщик]]
+[[Category:Common Monsters]]

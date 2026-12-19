@@ -1,0 +1,83 @@
+:''For the elder Celestial found in Dawn of Fire, see: [[Furnoss/DoF]]''
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|msm portrait          = {{PAGENAME}}
+|release date          = 2024-01-30<br>2024-02-01 (first availability)
+|release version       = 4.1.3
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=28/29}}
+|unlock price key      = 10
+|fill price gem        = 4,250
+|fill price wildcard   = 100
+|selling price coin    = 10,394,250
+|limit                 = 5<br>(Shared with Young)
+|monster names         = See [[Furnoss]]
+|first discovered      = JTS
+|young version         = {{Imagelink|Furnoss}}
+|dawn of fire version  = {{Imagelink/DoF|Furnoss}}
+}}
+{{Quote|Most Celestials grow in size as they mature, but even though it's the oldest among the twelve, Furnoss remains mostly the same as an adult - a 'slow burn', if you will. Fittingly, the adult Furnoss is obsessed with music of all genres, but fixates especially on 'marching band' drumlines (whatever those are). The Fire Celestial's 'band geek' aesthetic is enough to convince any onlookers that it is not, in fact, a punk.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Celestials#Adult Celestials|adult Celestial Monster]] representing the [[Fire Element]] and the month of February. It was added alongside [[Rare Fleechwurm]] and [[Rare Knucklehead]] on January 30th, 2024, during [[version 4.1.3]], though it was not obtainable until February 1st, 2024. It is obtained by ascending an awakened [[Furnoss|young Furnoss]] during the month of February by zapping all of the required eggs and then using 10 [[Keys]] ({{Keys}}). Unlike young Celestials, adults can earn Keys as well.
+
+==Song==
+:''See [[Furnoss#Song|Furnoss]]''
+
+==Ascending==
+'''{{PAGENAME}}''' is obtained by zapping all of the required eggs into a [[Furnoss]] and then using 10 [[Keys]] ({{Keys}}) for it to ascend. It is only available for the month of February (28 or 29 days). If the inventory is not completed by that time, Furnoss will remain as a young Monster and all eggs inside are lost. Unlike [[Rare Monsters|Rare]] and [[Epic Monsters|Epic]] [[Wublins]], who are obtained in a similar method, the Furnoss remains awake and playing as its inventory is filled. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Kayna|3|Dandidoo|3|Cybop|3|Shrubb|3|Glowl|2|Flowah|2|Stogg|2|Reedling|2|Floogull|1|Barrb|1|Repatillo|1|Tring|1|Fluoress|5|Gob|3|Bulbo|3|Pluckbill|3|Spytrap|2|TooToo|2|Fiddlement|2|Blow't|1|Schmoochle|1|Rare Light Double Flex|2|Rare Fire Triple Flex|1}}
+{{DiamondFilling|Adult Celestial|4,250|100}}
+
+==Income==
+{{PAGENAME}}, like all other adult Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), Shards ({{Shards}}), and Keys ({{Keys}}), but at no specified rate, although always less than a day. Multiple adult Furnoss may produce any of these Currencies independently from each other.
+
+==Strategy==
+Before the start of February, breed as many Monsters in advance as you can. Start with [[Blow't]] (Best obtained by Breeding Blow't + [[Furcorn]] or [[TooToo]] + [[Mammott]] if you don't have one yet) and [[Tring]], as they have the longest breeding times. Then, simply breed the rest of the Monsters. It's recommended to breed [[Flowah]] on [[Psychic Island]], [[Stogg]] on [[Faerie Island|Faerie]] or [[Bone Island]], [[Shrubb]] on [[Plant Island]], [[Dandidoo]] on [[Cold Island]], [[Cybop]] on [[Air Island]], and [[Reedling]] on [[Earth Island]], as to leave [[Fire Haven]] open for Tring and the Triple-Element [[Fire Monsters]], or any other Monster you might need because most of the Monsters adult Furnoss needs comes from there. This covers all of the Monsters from Fire Haven that adult Furnoss needs.
+
+The other half of the Monsters adult Furnoss needs are the full Magical cast of [[Light Island]], so be sure to have that completed before the month begins and work your way down. [[Fluoress]] can also be bred on [[Magical Sanctum]]. Having [[Mirror Light Island]] lets you breed the other Light Elementals on two Islands instead of one, making it especially useful, but not required.
+
+[[Schmoochle]] is arguably the most challenging Monster to obtain in the inventory, since it is only available to obtain on Air Island, and you cannot zap eggs from [[Seasonal Shanty]]. {{PAGENAME}} does need some eggs from Air Island other than Schmoochle, so you should try as hard as you can to get one.
+
+The [[Rare Monsters|Rares]] are a tough case as there is no concrete telling as to when a Rare Monster could be available. And unlike Rare [[Wublins]], the Rares are lost after the timer ends. The promotion "Glow Up" will likely occur every February, so for candidates for the Flex Eggs, consider [[Rare Gob]] and [[Rare Knucklehead]] (which you may obtain by accident while filling in the other inventory slots). The promotion "Over the Moon" will also likely occur every end of January or early February during [[Crescendo Moon]], which features Rare Knucklehead. The Rare Fire Triple-Elements may also be available during the [[Long Distance]] promotions during [[Season of Love]] and the "Warm Hearts" promotion during the end of Season of Love.
+
+==Gallery==
+===In-Game===
+<gallery>
+AdultFurnossIdle.gif|[[Idle Animations|Idle animation]]
+MutedAdultFurnoss.gif|[[Mute]]d adult Furnoss
+Adult Furnoss Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Adult Furnoss Release Promo.png|Release Promo
+Glow Up 2025 Sale Promo.png|Adult Furnoss' eyes in a "Glow Up" promotion 
+</gallery>
+===Other===
+<gallery>
+Adult Furnoss Teaser.png|Teaser in the Crescendo Moon 2024 Monster-Handler Short
+</gallery>
+
+==Notes==
+*{{PAGENAME}} is the first adult Celestial to be added to the [[Book of Monsters]] on a Tuesday, instead of the usual Wednesday, the second being [[adult Blasoom]].
+*{{PAGENAME}} is the only Monster with an inventory whose available time to fill varies, as February either has 28 or 29 days depending on if it's a leap year or not.
+*{{PAGENAME}} requires most of the Monsters from [[Fire Haven]] and [[Light Island]].
+**This is because [[Party Island]] is related to the Core Aflame constellation, and Light Island later took Party Island's place; and the Core Aflame constellation is related to the [[Fire Element]], which is connected to Fire Haven.
+**Oddly enough, despite years after the release of [[Fire Oasis]], [[Light Island]], [[Psychic Island]], [[Faerie Island]], and [[Bone Island]], adult Furnoss still doesn't require [[Phangler]], [[Boskus]], [[Sooza]], [[Rootitoot]], [[Ziggurab]], [[Thrumble]], [[Whaddle]], [[Wynq]], [[Woolabee]], and [[Sneyser]]. However, any Rare Triple Fire Elemental could work for the Flex Egg, meaning that the Rare forms of the Triples mentioned can work.
+
+{{Navbox Monsters|Celestial|Adult}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Fire Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Камелёг#Взрослый]]
+[[Category:Rare Monsters]]

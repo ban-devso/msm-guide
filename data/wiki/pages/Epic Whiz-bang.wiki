@@ -1,0 +1,127 @@
+{{Infobox Monster 
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = SkyPainting
+|class              = Epic
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-06-26<br>2024-07-03 (first availability)
+|release version    = 4.3.2
+|island(s)          = {{IslandsList|Light Island|Seasonal Shanty|Mirror Light Island}}
+|available          = Level 9
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Fireworks Stand|Prism Gate Replica|Glowbe Guise|Kaleidoscope}}
+|buying price gem   = '''Light:'''<br>1,000
+|buying price gem 2 = '''Seasonal:'''<br>1,225
+|selling price coin = 750,000
+|placement xp       = 220,000
+|monster names      = {{List|infobox=True|Aireoblu|Arkleps|Ketsirah|Mowtlee|O'payke|Pashteel|Renbaug'ha|Scheeke|Selaite|Whajna}}
+|first discovered   = King2Wither
+|regular version    = {{Imagelink|Whiz-bang}}
+|rare version       = {{Imagelink|Rare Whiz-bang}}
+}}
+{{Quote|The stellar Epic Whiz-bang is known to showcase more sophisticated artistic sensibilities than its [[Whiz-bang|Common]] and [[Rare Whiz-bang|Rare relatives]], favoring moody shades and impressionistic strokes for its [[SkyPainting]] displays. These stylistic selections are linked to the synesthetic properties of its mythical third eye, which interprets light, color and sound into indescribable spectacles beyond human imagination. Produced by the revered artist Whiz-whent Bang-gogh, the most influential oeuvre ever created by an Epic Whiz-bang is titled Starry Flight. It hangs to this day in the impressive Museum of Monster Art.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[SkyPainting]] season and is found on [[Light Island]]. It was added alongside [[Rare Buzzinga]], [[Epic Repatillo]], and [[Adult Galvana]] on June 26th, 2024, during [[version 4.3.2]], though it was first made available on July 3rd, 2024. As an Epic Seasonal Monster, it is only available at certain times across all Islands. It is best obtained by breeding [[Blow't]] and [[Bulbo]]. By default, its breeding time is 1 day, 6 hours, and 30 minutes long. {{PAGENAME}} has a high Coin production compared to [[Light Island#Strategy|other Monsters]] on Light Island.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Spurrit]] and [[Boo'qwurm]]. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Light Island|Blow't|Bulbo|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Spurrit|Boo'qwurm|End}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+===Availability===
+{{Availability|Epic Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Fireworks Stand|9||Prism Gate Replica|9||Glowbe Guise|9||Kaleidoscope|9|{{LikesIslands|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|14|17|21|24|28|2,955
+|22|27|33|38|44|4,644
+|34|42|51|59|68|7,176
+|45|56|67|78|90|9,498
+|56|70|84|98|112|11,820
+|67|83|100|117|134|14,142
+|78|95|117|136|156|16,464
+|90|112|135|157|180|18,996
+|101|126|151|176|202|21,318
+|112|140|168|196|224|23,640
+|123|153|184|215|246|25,962
+|134|167|201|234|268|28,284
+|146|182|219|255|292|30,816
+|157|196|235|274|314|33,138
+|168|210|252|294|336|35,491
+|177|221|265|309|354|37,266
+|184|230|276|322|368|38,741
+|189|236|283|330|378|39,849
+|193|241|289|337|386|40,661
+|195|243|292|341|390|41,110
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicWhiz-bangIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicWhiz-bang.gif|[[Mute]]d Epic Whiz-bang
+Epic Whiz-bang Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Whiz-bang Release Promo.png|Release Promo
+Epic Whiz-bang (Firework 1).png|Firework 1, representing the LGBT flag.
+Epic Whiz-bang (Firework 2).png|Firework 2, representing the maverique flag.
+Epic Whiz-bang (Firework 3).png|Firework 3, representing the MLM flag.
+Epic Whiz-bang (Firework 4).png|Firework 4, representing the lesbian flag.
+Epic Whiz-bang (Firework 5).png|Firework 5, representing the aromantic flag.
+Epic Whiz-bang (Firework 6).png|Firework 6, representing the bisexual flag.
+Sticker 110 (Summery Stickers).png|Sticker 110 (Summery Stickers)
+</gallery>
+
+===Concept Art===
+<gallery>
+Epic Whiz-bang Concept Art.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+The Starry Night Art Parody (SkyPainting 2024 Short).png|The "Starry Flight" painting that is mentioned in Epic Whiz-bang's bio. A parody of the painting ''[[wikipedia:The Starry Night|The Starry Night]]''.
+Epic Whiz-bang Backside View.png|Backside view of Epic Whiz-bang
+</gallery>
+
+==Notes== 
+*"Whiz-whent Bang-gogh" in {{PAGENAME}}'s bio is a reference to the artist [[wikipedia:Vincent_van_Gogh|Vincent van Gogh]].
+**Additionally, "Starry Flight" in its bio is a reference to one of van Gogh's famous paintings, [[wikipedia:The_Starry_Night|The Starry Night]].
+*The fireworks that {{PAGENAME}} explodes into are references to six different pride flags: [[wikipedia:Rainbow_flag_(LGBT)|LGBT]], [[wikipedia:Bisexual_flag|Bisexual]], [[wikipedia:Gay_men%27s_flags|MLM]], [[wikipedia:Lesbian_flags|lesbian]], maverique, and [[wikipedia:Aromantic_flag|aromantic]].
+*{{PAGENAME}} has the same breeding/incubation time as the Rare Quad-Element Natural Monsters.
+
+{{Navbox Monsters|Seasonal|Aux|Epic}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Light Island]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[ru:Вжух-Бах#Эпический]]

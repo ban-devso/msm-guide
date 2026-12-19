@@ -1,0 +1,232 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Fwog
+|image               = Fwog.png
+|element1            = Earth
+|element2            = Water
+|class               = Natural
+|egg                 = {{Egg|Fwog}}
+|msm portrait        = Fwog
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Plant Island|Air Island|Water Island|bbli$zard Island|The Colossingum|Gold Island|Bone Island|Tribal Island|Composer Island|Mirror Plant Island|Mirror Air Island|Mirror Water Island|Mirror Bone Island}}
+|available           = Level 7
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Mammott|Oaktopus|PomPom|Banjaw|Reflecting Pool|Fire Bush|Spurrit Statue}}
+|liked by            = {{LikesList|Mammott|Oaktopus|PomPom|Banjaw|Rare Fwog}}
+|buying price gem    = 30
+|buying price gem 2  = '''bbli$zard:'''<br>300
+|buying price gem 3  = '''Colossingum:'''<br>35
+|buying price coin 4 = '''Composer:'''<br>4,000
+|selling price coin  = 4,250
+|selling price coin 2= '''Composer:'''<br>3,000
+|costumes            = {{CostumesList|Narwhaaa?|Ironclad Claws|Mer-Meridian|All Squashed Up|Lovestruck|Bunny Slippers|Calaca Coiffure}}
+|placement xp        = 2,125
+|monster names       = {{List|infobox=True|Croak|Flumper|Fwub|Gool|Gribbit|Herbert|Mooper|Newlin|Oddila|Phibian|Platt|Tribbit|Trog|Walden|Warty|Wowng}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Fwog}}
+|epic version        = {{Imagelink|Epic Fwog}}
+|dawn of fire version= {{Imagelink/DoF|Fwog|Young}}
+|composer version    = {{Imagelink|Fwog|Composer}}
+}}
+{{Quote|Emerging from its muddy birthplace, the Fwog sings passionately in the hope of attracting a companion. Its hypnotic call fills the air, stirring the most primal feelings of excitement in all Monsters.|Monster Bio}}
+
+==Description==
+'''Fwog''' is a Double-Element Monster that is first unlocked on [[Plant Island]]. It is best obtained by breeding [[Toe Jammer]] and [[Noggin]]. By default, its breeding time is 30 minutes long. As a Double-Elemental, Fwog does not have a high Coin production. The [[Goals|Goal]] for placing your first Fwog rewards the player with 2,500 Coins ({{Coins}}) and 50 Treats ({{Treats}}). Additionally, placing a Fwog on [[Gold Island]] for the first time rewards the player with 1,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:Fwog Memory Sample.mp3]]
+
+Voice actor: [[Matthew Stewart|Matthew J. Stewart]]
+
+Fwog's contribution to an Island's song is a tenor voice that usually has variations of "waw" or "wow." Its voice on Plant Island is much higher than it is on any other Islands.
+
+==Breeding==
+'''Fwog''' can be produced by breeding Monsters with the Elements of [[Earth]] and [[Water]].
+{{BreedingCombo|Noggin|Toe Jammer}}
+
+On bbli$zard Island, Fwog must either be purchased with Diamonds or teleported from any other Natural Island (It cannot be teleported from Bone Island) once it reaches level 15. After a Fwog is owned on bbli$zard Island, another Fwog may be bred as a result of breeding failure while trying to breed a bb$kinbash, which has only one combination:
+
+There is one breeding combination on bbli$zard Island if you already have a Fwog:
+{{BreedingCombo|bbli$zard|Fwog}}
+(May result in a [[bb$kinbash]].)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Mammott|T-Rox}}
+{{UsedInBreeding/Entry|Mammott|Rare T-Rox}}
+{{UsedInBreeding/Entry|Potbelly|Pummel}}
+{{UsedInBreeding/Entry|Potbelly|Rare Pummel}}
+{{UsedInBreeding/Entry|Tweedle|Scups}}
+{{UsedInBreeding/Entry|Tweedle|Rare Scups}}
+{{UsedInBreeding/Entry|Kayna|Thrumble}}
+{{UsedInBreeding/Entry|Kayna|Rare Thrumble}}
+{{UsedInBreeding/Entry|Clackula|Withur}}
+{{UsedInBreeding/Entry|Clackula|Rare Withur}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Furcorn|Entbrat}}
+{{UsedInBreeding/Entry|Furcorn|Rare Entbrat}}
+{{UsedInBreeding/Entry|Pango|Riff}}
+{{UsedInBreeding/Entry|Pango|Rare Riff}}
+{{UsedInBreeding/Entry|Dandidoo|Shellbeat}}
+{{UsedInBreeding/Entry|Dandidoo|Rare Shellbeat}}
+{{UsedInBreeding/Entry|Hawlo|Plinkajou}}
+{{UsedInBreeding/Entry|Hawlo|Rare Plinkajou}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Entbrat|Epic Noggin}}
+{{UsedInBreeding/Entry|Shellbeat|Epic Toe Jammer}}
+{{UsedInBreeding/Entry|Plinkajou|Epic Kayna}}
+{{UsedInBreeding/Entry|Clamble|Epic Furcorn}}
+{{UsedInBreeding/Entry|Reedling|Epic Oaktopus}}
+{{UsedInBreeding/Entry|Congle|Epic T-Rox}}
+{{UsedInBreeding/Entry|Bowgart|Epic Pummel}}
+{{UsedInBreeding/Entry|Spunge|Epic Reedling}}
+{{UsedInBreeding/Entry|PomPom|Epic Drumpler}}
+{{UsedInBreeding/Entry|Riff|Epic Hoola}}
+{{UsedInBreeding/Entry|Riff|Epic Yawstrich}}
+{{UsedInBreeding/Entry|Uuduk|Epic Peckidna}}
+<!-- Others -->
+{{UsedInBreeding/Entry|bbli$zard|bb$kinbash}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Fwog|Mammott|2|{{LikesIslands|Plant Island|Air Island|bbli$zard Island}}|Oaktopus|9|{{LikesIslands|Plant Island|Water Island}}|PomPom|7|{{LikesIslands|Air Island|mystery=true}}|Banjaw|9|{{LikesIslands|Bone Island}}|Reflecting Pool|6||Fire Bush|5||Spurrit Statue|15|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Fwog|Mammott|{{LikesIslands|Plant Island|Air Island|bbli$zard Island}}|Oaktopus|{{LikesIslands|Plant Island|Water Island}}|PomPom|{{LikesIslands|Air Island}}|Banjaw|{{LikesIslands|Bone Island}}|Rare Fwog|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Fwog|Ironclad Claws}}||'''Full'''<br>30 {{Diamonds}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||September 3rd, 2020<br>{{Version|3.0.0}}
+|-
+|{{Imagelink|Fwog|Mer-Meridian}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||September 11th, 2020<br>{{Version|3.0.0}}
+|-
+|{{Imagelink|Fwog|Narwhaaa?}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||September 3rd, 2020<br>{{Version|3.0.0}}
+|-
+|{{Imagelink|Fwog|All Squashed Up|Spooktacle}}||20 {{Diamonds}}||37,500 {{Coins}}||October 13th, 2021<bR>{{version|3.3.1}}
+|-
+|{{Imagelink|Fwog|Lovestruck|Season of Love}}||20 {{Diamonds}}||37,500 {{Coins}}||January 26th, 2022<br>{{version|3.3.4}}
+|-
+|{{Imagelink|Fwog|Bunny Slippers|Eggs-Travaganza}}||20 {{Diamonds}}||37,500 {{Coins}}||March 27th, 2024<br>{{version|4.2.0}}
+|-
+|{{Imagelink|Fwog|Calaca Coiffure|Beat Hereafter}}||20 {{Diamonds}}||37,500 {{Coins}}||October 30th, 2024<br>{{version|4.5.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 5| 6|  7|  8| 10|  225
+| 8|10| 12| 14| 16|  360
+|12|15| 18| 21| 24|  540
+|16|20| 24| 28| 32|  720
+|20|25| 30| 35| 40|  900
+|24|30| 36| 42| 48|1,080
+|28|35| 42| 49| 56|1,260
+|32|40| 48| 56| 64|1,440
+|36|45| 54| 63| 72|1,620
+|40|50| 60| 70| 80|1,800
+|44|55| 66| 77| 88|1,980
+|48|60| 72| 84| 96|2,160
+|52|65| 78| 91|104|2,340
+|56|70| 84| 98|112|2,520
+|60|75| 90|105|120|2,700
+|63|78| 94|110|126|2,835
+|65|81| 97|113|130|2,948
+|67|83|100|117|134|3,036
+|68|85|102|119|136|3,097
+|69|86|103|120|138|3,128
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Dermit|12|Bona-Petite|10|Pixolotl|10|Zuuker|4|Brump|2}}
+{{ZappingEggs|Celestials|Plixie|20|Hornacle|15|Syncopite|10|Galvana|5|Vhamp|5|Torrt|4}}
+{{ZappingEggs|Adult Celestials|Adult Hornacle|3|Adult Syncopite|3|Adult Vhamp|3|Adult Torrt|3|Adult Plixie|3}}
+{{ZappingEggs|Vessels|end=True|Boskus|4|Phangler|2|Thrumble|6|Whaddle|6|Barrb|5|Bisonorus|7|Sneyser|4|Bowhead|3|Drummidary|3}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+FwogIdle.gif|[[Idle Animations|Idle animation]]
+MutedFwog.gif|[[Mute]]d Fwog
+Fwog Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+bbli$zard Island Release Promo.png|bbli$zard Island Release Promo including Fwog among other monsters.
+</gallery>
+===Stickers===
+<gallery>
+Sticker 64 (Sticker Symphony).png|Sticker 64 (Sticker Symphony)
+Sticker 104 (Stick(l)er for Detail).png|Sticker 104 (Stick(l)er for Detail)
+Sticker 112 (Stick(l)er for Detail).png|Sticker 112 (Stick(l)er for Detail)
+Sticker 73 (Winter Stickerland).png|Sticker 73 (Winter Stickerland)
+Sticker 96 (Winter Stickerland).png|Sticker 96 (Winter Stickerland)
+</gallery>
+===Parodies===
+<gallery>
+The Princess and the Frog Film Parody (July 2019).jpg|A ''[[wikipedia:The Princess and the Frog|The Princess and the Frog]]'' parody.
+The Princess and the Frog Film Parody (April 2023).jpg|Another ''The Princess and the Frog'' parody: Fluoress and the Fwog
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Fwog.jpg|[[Meet the Monsters]]
+Meet the Monsters Obscured 6.jpg|Meet the Monsters silhouette
+Fwog Board Game Concept Art Promo Card.png|Promo Card with concept art
+Fwog Board Game Promo Card (At the Pond).png|Promo Card
+Fwog Board Game Promo Card (Ironclad Claws).png|Promo Card 2
+Eggs-Travaganza 2024 Deep Dive Sale Promo.jpg|Fwog's Bunny Slippers Eggstravaganza Costume teaser
+Fwog iOS sticker.gif|Shocked Fwog (iOS sticker)
+Sheetmusic Fwog Plant1.png|Sheet music for Plant Island
+Sadfwog.png|The :sadfwog: emoji from the My Singing Monsters Official Discord Server
+MSM Discord scaredfwog.webp|The :scaredfwog: emoji from the My Singing Monsters Official Discord Server
+Fwog Go Round.gif|Fwog spinning (A sticker from the My Singing Monsters Official Discord Server)
+Frog Jumping Day.png|Frog Jumping Day
+PlayMonster Fwog Figure.png|Unreleased PlayMonster figure
+Fwog (bbli$zard Island Music Video).png|Fwog, as it appeared in the [[bbli$zard Island]] music video
+Fwog (bbli$zard Island Music Video) (Jeans).png|Fwog dancing while wearing jeans in the bbli$zard Island music video
+</gallery>
+
+==Notes==
+*Fwog's name is a corruption of the word "frog."
+**It could also be a partial play on the onomatopoeia "wah", which can mean "a cry of fright, distress, etc."<ref>https://en.wiktionary.org/wiki/wah</ref>
+
+* A group of Fwogs is called a "swoon".<ref>https://twitter.com/SingingMonsters/status/1420096728406151177</ref>
+* The crystals of a fwog grow upward as the fwog ages. Some of the crystals can also reach up to 20 inches long.<ref>https://www.facebook.com/MySingingMonsters/photos/factoid-friday-did-you-know-that-fwogs-head-crystals-grow-upwards-as-it-ages-its/4393951590706146/</ref>
+* As seen in the [[bbli$zard Island]] music video, Fwog has human-length legs.
+* Fwog is the only monster on [[bbli$zard Island]] to only have one track.
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Double}}
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Double Element Monsters]]
+[[Category:Plant Island]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Gold Island]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:Natural Monsters]]
+[[Category:Bone Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Common Monsters]]
+[[Category:2 Beds]]
+[[ru:Лягашка]]
+[[Category:Bbli$zard Island]]

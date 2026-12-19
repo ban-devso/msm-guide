@@ -1,0 +1,186 @@
+{{Infobox Monster
+|title              = Gloptic
+|image              = <gallery>
+Gloptic.png|Normal
+Gloptic (Playing).png|Playing
+</gallery>
+|element1           = Plant
+|element2           = Water
+|element3           = Fire
+|element4           = Psychic
+|class              = Magical
+|egg                = {{Egg|Gloptic}}
+|msm portrait       = Gloptic
+|release date       = 2019-09-25
+|release version    = 2.3.2
+|island(s)          = {{IslandsList|Psychic Island|Magical Nexus|Mirror Psychic Island}}
+|available          = Level 9
+|beds required      = 4
+|size               = 3 x 3
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|breeding           = {{BreedingCombosInfobox}}
+|likes              = {{LikesList|Tapricorn|Jarhead|Harpsitree|Travelers' Sign}}
+|liked by           = {{LikesList|Rooba|Bowhead|Rare Gloptic|Epic Oaktopus}}
+|orb incubation time= {{TransposeTime}}
+|transpose price coin= 8,000,000
+|buying price gem   = 600
+|selling price coin = 337,500
+|selling price shard= '''Nexus:'''<br>8,000
+|costumes           = {{CostumesList|Lang'strump}}
+|placement xp       = 180,000
+|monster names      = {{List|infobox=True|Dulslymer|Glarp|Goopert|Hypnooze|Myookus|Noooodle|Oculyre|Slither|Strummuck|Tentapull}}
+|first discovered   = CloudyGang
+|rare version       = {{Imagelink|Rare Gloptic}}
+}}
+{{Quote|Gazing into the chromatic depths of Gloptic's eye will hypnotize suggestible Monsters in a harp-beat! Once under the mucky Monster's spell, their target begins to experience a wide range of delightful visions known as Gloptical Illoozions. While harmless, Gloptical Illoozions are infamous for causing chronic brain-itch.|Monster Bio}}
+
+==Description==
+'''Gloptic''' is a Quad-Element [[Magical Monsters|Magical Monster]] that is found on [[Psychic Island]] and [[Magical Nexus]]. It was added on September 25th, 2019, during the {{Version|2.3.2}} 7th Anniversary Update. It is best obtained by breeding [[Rooba]] and [[Toe Jammer]]. By default, its breeding time is 1 day and 8 hours long. Gloptic has a high Coin production on Psychic Island, comparable to [[Edamimi]] and [[Bisonorus]]. The [[Goals|Goal]] for placing your first Gloptic rewards the player with 100,000 Coins ({{Coins}}) and 2 Diamonds ({{Diamonds}}).
+
+On [[Magical Nexus]], Gloptic is obtained by Transposing by spending 8,000,000 {{Coins}} once fed to level 18. Its Transposing time is 2 days, 2 hours long. Unlike Psychic Island, Gloptic does not produce currency on Magical Nexus.
+
+==Song==
+Audio: [[File:Gloptic Memory Sample.mp3]]
+
+Instrument: Dulcimer and synth pad
+
+Gloptic plays a sound similar to that of a processed dulcimer. A synth pad can also be heard in its sound.
+
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest Goliath<br>
+'''Dulcimer'''<br>
+Path: Ethnic Pitched<br>
+Preset: Dulcimer<br>
+'''Ambience (Psychic Island only)'''<br>
+Path: New Age Ensembles<br>
+Preset: Andreus Kugelschreiber
+
+==Breeding==
+'''Gloptic''' can be bred using Monsters that combine to provide the following elements, [[Plant]] ({{Plant}}), [[Water]] ({{Water}}), [[Fire]] ({{Fire}}), and [[Psychic]] ({{Psychic}}) without repeating any.
+
+The following pairs of Double-Element Monsters can be used to breed a Gloptic:
+{{BreedingCombo|Oaktopus|Yuggler|Top}}
+{{BreedingCombo/Entry|Flowah|Poppette}}
+{{BreedingCombo/Entry|Phangler|Bonkers|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success for getting a Gloptic instead of one of the parents as the outcome:
+{{BreedingCombo|Rootitoot|Theremind|Top}}
+{{BreedingCombo/Entry|Tapricorn|Kayna}}
+{{BreedingCombo/Entry|Rooba|Toe Jammer}}
+{{BreedingCombo/Entry|Periscorp|Potbelly|End}} 
+:''Of these, [[Rooba]]+[[Toe Jammer]] is the best combination, as failing and breeding a Toe Jammer lets you retry the combo almost instantly.''
+{{BreedingCombo|Gloptic|Oaktopus}}
+Breeding a Gloptic with an Oaktopus has an increased chance of getting a Gloptic, due to this also being the breeding combination for [[Epic Kayna]]. In order to make it harder to get Epic Kayna, the breeding combination has a higher chance to give Gloptics as breeding failures. This still happens if Epic Kayna is available or not.
+{{BreedingCombo|Gloptic|Rare Gloptic}}
+(Best choice, 100% chance of a Gloptic if [[Rare Gloptic]] is unavailable)
+
+There is also a small chance of producing a Gloptic from a failed breeding attempt, using Gloptic and any other Magical Monster.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Flowah|Epic Toe Jammer}}
+{{UsedInBreeding/Entry|Phangler|Epic Potbelly}}
+{{UsedInBreeding/Entry|Oaktopus|Epic Kayna}}
+{{UsedInBreeding/Entry|Rootitoot|Hairionette}}
+{{UsedInBreeding/Entry|Tapricorn|Hairionette}}
+{{UsedInBreeding/Entry|Rooba|Hairionette}}
+{{UsedInBreeding/Entry|Periscorp|Hairionette}}
+{{UsedInBreeding/Entry|Bonkers|Epic Boo'qwurm}}
+{{UsedInBreeding/Entry|Potbelly|Epic Edamimi}}
+{{UsedInBreeding/Entry|Kayna|Epic Bisonorus}}
+{{UsedInBreeding/Entry|Poppette|Epic Bowhead}}
+{{UsedInBreeding/Entry|Yuggler|Epic Theremind}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Gloptic|Tapricorn|9||Jarhead|21||Harpsitree|14||Travelers' Sign|7|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Gloptic|Rooba||Bowhead||Rare Gloptic||Epic Oaktopus|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Gloptic|Lang'strump|MindBoggle}}||30 {{Diamonds}}||56,250 {{Coins}}<br>6 {{Shards}}||August 6th, 2025<br>{{Version|4.8.6}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 16| 20| 24| 28| 32| 23,316
+| 25| 31| 37| 43| 50| 36,639
+| 43| 53| 64| 75| 86| 56,624
+| 52| 65| 78| 91|104| 74,944
+| 65| 81| 97|113|130| 93,264
+| 78| 97|117|136|156|111,584
+| 91|113|136|159|182|129,904
+|105|131|157|183|210|149,889
+|118|147|177|206|236|168,209
+|131|163|196|229|262|186,529
+|144|180|216|252|288|204,849
+|157|196|235|274|314|223,169
+|171|213|256|299|342|243,154
+|184|230|276|322|368|261,474
+|197|246|295|344|394|280,039
+|207|258|310|362|414|294,041
+|215|268|322|376|430|305,685
+|221|276|331|386|442|314,428
+|226|282|339|395|452|320,842
+|228|285|342|399|456|324,371
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Loodvigg|1|Adult Plixie|1}}
+{{ZappingEggs|Vessels|end=True|Yelmut|1|PongPing|1|Sneyser|1|Candelavra|1|Bowhead|1|Gnarls|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+GlopticIdle.gif|[[Idle Animations|Idle animation]]
+MutedGloptic.gif|[[Mute]]d Gloptic
+Gloptic Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 38 (Sticker Symphony).png|Sticker 38 (Sticker Symphony)
+Sticker 157 (Summery Stickers).png|Sticker 157 (Summery Stickers)
+</gallery>
+===Concept Art===
+<gallery>
+Gloptic Concept.png|Concept art
+</gallery>
+
+==Notes==
+*Gloptic's name is a portmanteau of the words "glop," or "glob," referring to the slime it produces, and "optic," referring to its singular eye and its ability to hypnotize other monsters. It could also have something to do with the words "cycloptic", referring to its singular eye, or, "hypnotic", referring to how it has the ability to hypnotize other monsters.
+*The way Gloptic hypnotizes Monsters is very similar to how the character Kaa from ''The Jungle Book'' hypnotizes people by having the victim look into their colorful ring eyes.
+*[[Cataliszt]]'s design is based on concept art for Gloptic.
+*According to [[Monster-Handlers|Monster-Handler Matt]], a Gloptical Illoozion feels like when all of the victim's senses are swapped. It is comparable to synesthesia.
+**Also according to Matt, a chronic brain-itch is when the part of the brain with the ridges develops so many new synaptic connections that it makes your brain itchy.
+*As shown in the trailer for [[Magical Sanctum]] and [[Magical Nexus]], Gloptic can make objects levitate with its eye.
+*According to the [https://www.youtube.com/live/x4OSDpQL6uw?t=1768s MSM Live streamed on December 13th, 2023], Gloptic would be a contender for the best "Rock, Paper, Scissors" player due to its hypnotic abilities.
+*Gloptic's "Lang'strump" costume appears to be based off of Pippi Longstocking from the 1945 novel ''[[wikipedia:Pippi Longstocking|Pippi Longstocking]]''.
+
+{{Navbox Monsters|Magical|Quad}}
+[[Category:3x3 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Fire Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Monsters with Costumes]]
+[[Category:Plant Element]]
+[[Category:Common Monsters]]
+[[Category:Psychic Element]]
+[[Category:Psychic Island]]
+[[Category:Quad Element Monsters]]
+[[Category:Water Element]]
+[[ru:Клейкоглаз]]

@@ -1,0 +1,227 @@
+{{Infobox Monster
+|title               = Epic Wubbox
+|image               = <gallery>
+Epic Wubbox Slideshow.gif|Slideshow
+Epic Wubbox Lineup.png|Lineup
+</gallery>
+|release date         = 2021-09-22
+|release version      = 3.3.0 (256)
+|available            = Level 20
+|island(s)            = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Gold Island|Ethereal Island|Fire Haven|Fire Oasis|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island}}{{IslandsList|upcoming=true|Wublin Island}}
+|beds required        = 10 (<small>non-{{Ethereal Island}}</small>) or<br>25 ({{Ethereal Island}})
+|element1             = Electricity
+|class                = Epic
+|subclass             = Supernatural
+|alt. class           = <br>{{Class|Epic Superethereal}} ({{Ethereal Island}})
+|size                 = 4 x 4
+|breeding time        = N/A
+|enhanced time        = N/A
+|selling price coin   = '''Inactive:''' 2,500
+|placement xp         = 375
+|buying price gem     = 1
+|selling price coin 2 = '''Active:''' 3,490,000
+|selling price shard  = '''Active:''' 3,852
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|first discovered     = '''Plant:''' DimlitBeverage<br>'''Gold:''' MSM Maxx
+|regular version      = {{Imagelink|Wubbox}}
+|rare version         = {{Imagelink|Rare Wubbox}}
+}}
+{{Quote|Could it be? It is! It's the Epic Wubbox! This is what happens when select cubic specimens are allowed to 'ripen' in the underground vault where this species was first discovered. While still preserving its connection with the [[Electricity Element]] and acting like a neuron for its slumbering [[Colossals|Colossal]], the powered down form of this Monster has been affected by extended exposure to the ambient environment of its Island home. We're anxious to discover what it looks and sounds like, but a significant consequence of its elemental transformation is the selection of Monsters required to power it up...
+
+This Monster is the pickiest of them all! Neither Commons nor Rares will suffice - only [[Natural Monsters|Natural]] [[Epic Monsters|Epics]] can be boxed within it.|Inactive Bio on the [[Natural Islands]]}}
+
+==Description==
+'''Epic Wubbox''' is a [[Supernatural Monsters|Supernatural Monster]] available on all [[Natural Islands]], [[Fire Islands]], [[Gold Island]], and [[Ethereal Island]]. It was added alongside [[Epic Reebro]] on September 22nd, 2021, during [[version 3.3.0 (256)]], although it has been added to each Island on [[Epic Wubbox#Version History|separate dates]]. Epic Wubbox is obtained in a way unlike other Monsters. It is purchased in the [[Market]] for 1 Diamond ({{Diamonds}}). When placed, it is placed as its Box form, which is activated by boxing all required Monsters. Unlike [[Wubbox|Common Wubbox]], Epic Wubbox requires [[Epic Monsters]].
+
+Epic Wubbox has a decent Coin/Shard production, comparable to a [[Ethereal Monsters|Rarethereal]] when collecting once per day, or to a Common Ethereal Monster when collecting twice per day. Due to its large size, and its increased bed count making it less efficient compared to its [[Wubbox|Common]] and especially its [[Rare Wubbox|Rare]] counterparts, it is not recommended for farming Coins.
+
+==Variants==
+Epic Wubbox changes appearance depending on the Island it is on, with the sound and animations it uses changing as well.
+
+{|class="article-table" style="text-align:center"
+!colspan="5"|Variants
+|-
+|{{Imagelink|Epic Wubbox|Plant Island|island=Plant Island}}
+|{{Imagelink|Epic Wubbox|Cold Island|island=Cold Island}}
+|{{Imagelink|Epic Wubbox|Air Island|island=Air Island}}
+|{{Imagelink|Epic Wubbox|Water Island|island=Water Island}}
+|{{Imagelink|Epic Wubbox|Earth Island|island=Earth Island}}
+|-
+|{{Imagelink|Epic Wubbox|Gold Island|island=Gold Island}}
+|{{Imagelink|Epic Wubbox|Ethereal Island|island=Ethereal Island}}
+|{{Imagelink|Epic Wubbox|Fire Haven|island=Fire Haven}}
+|{{Imagelink|Epic Wubbox|Fire Oasis|island=Fire Oasis}}
+|
+|}
+
+==Activation==
+Epic Wubbox is activated the same way as the Common or Rare Wubbox. The only difference is that it only accepts [[Epic Monsters]]. On the Natural Islands, it requires all 15 Natural Epics, on Ethereal Island it requires all 15 Ethereal Epics, and on the Fire Islands, it needs all 15 Natural and Fire Epics except Fire Expansion Monsters ([[Candelavra]], [[Mimic]] and their variants). See [[Epic Wubbox/Gold Island]] for how to power up an Epic Wubbox on Gold Island.
+
+===Using Diamonds / Wildcards===
+Just like its Common and Rare counterparts, Epic Wubbox can use [[Diamonds]] or [[Wildcards]] instead of boxing Monsters. These can be used while having no Monsters boxed, or while already having some. Each Monster boxed reduces the price. Each Monster equals the same amount of Diamonds, despite some being harder to obtain. Due to Epic Wubbox's high Diamond cost, it is recommended to use this method sparingly.
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Island
+!style="text-align:center"|Total Cost
+!style="text-align:center"|Cost per Monster
+|-
+|[[Natural Islands]]
+|750 {{Diamonds}}<br><hr>64{{Wildcards}}
+|50 {{Diamonds}} each<br><hr>2{{Wildcards}} per Element
+|-
+|[[Fire Islands]]
+|1,125 {{Diamonds}}<br><hr>84{{Wildcards}}
+|75 {{Diamonds}} each<br><hr>2{{Wildcards}} per Element (Natural)<br>3{{Wildcards}} per Element (Fire)
+|-
+|[[Gold Island]]
+|15,000 {{Diamonds}} (3000 {{Diamonds}} per phase)<br><hr>150{{Wildcards}} (30{{Wildcards}} per phase)
+|500 {{Diamonds}} each<br><hr>2{{Wildcards}} per Element
+|-
+|[[Ethereal Island]]
+|27,000 {{Diamonds}}<br><hr>300{{Wildcards}}
+|1,800 {{Diamonds}} each<br><hr>12{{Wildcards}} per Element
+|}
+
+==Statistics==
+{{IncomeHeader}}
+====Coins====
+{{IncomeTable|Coins
+|22|27|33|38|44|64,800
+|29|36|43|50|58|101,829
+|41|51|61|71|82|157,372
+|55|68|82|96|110|208,286
+|72|90|108|126|144|259,200
+|90|112|135|157|180|310,114
+|105|131|157|183|210|361,028
+|121|151|181|211|242|416,571
+|136|170|204|238|272|467,485
+|151|188|226|264|302|518,399
+|166|207|249|290|332|569,313
+|181|226|271|316|362|620,227
+|197|246|295|344|394|675,770
+|212|265|318|371|424|726,684
+|227|283|340|397|454|778,279
+|238|297|357|416|476|817,193
+|247|308|370|432|494|849,554
+|253|317|381|444|508|873,851
+|259|323|388|453|518|891,678
+|263|327|393|458|524|901,486
+}}
+====Shards====
+{{IncomeTable|Shards
+|6|7|9|10|12|65
+|9|11|13|15|18|102
+|15|18|22|26|30|158
+|19|23|28|33|38|209
+|21|26|31|42|48|260
+|29|36|43|50|58|311
+|33|41|49|57|66|362
+|39|48|58|68|78|418
+|43|53|64|75|86|469
+|48|60|72|84|96|520
+|53|66|79|92|106|571
+|57|71|85|99|114|622
+|63|78|94|110|126|678
+|67|83|100|117|134|729
+|72|90|108|126|144|781
+|76|95|114|133|152|820
+|79|98|118|138|158|852
+|81|101|121|141|162|877
+|83|103|124|145|166|894
+|83|103|124|145|166|904
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Version History==
+Epic Wubbox was originally only available on Plant Island, but it has since been made available on 9 Islands.
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Date
+!style="text-align:center"|Version
+|-
+|{{Plant Island}} [[Plant Island]]
+|September 22nd, 2021
+|{{Version|3.3.0 (256)}}
+|-
+|{{Cold Island}} [[Cold Island]]
+|December 8th, 2021
+|{{Version |3.3.3}}
+|-
+|{{Air Island}} [[Air Island]]
+|March 16th, 2022
+|{{Version|3.4.1}}
+|-
+|{{Water Island}} [[Water Island]]<br>{{Earth Island}} [[Earth Island]]
+|August 3rd, 2022
+|{{Version|3.6.0 (288)}}
+|-
+|{{Gold Island}} [[Gold Island]]
+|September 6th, 2023
+|{{Version|4.0.0}}
+|-
+|{{Fire Haven}} [[Fire Haven]]<br>{{Fire Oasis}} [[Fire Oasis]]
+|November 27th, 2024
+|{{Version|4.5.2}}
+|-
+|{{Ethereal Island}} [[Ethereal Island]]
+|April 16th, 2025
+|{{Version|4.8.0}}
+|}
+
+==Gallery==
+<gallery>
+Epic Wubbox Youth Tee.png|Youth Tee
+Epic Wubbox Tee.png|Tee
+Sticker 163 (Stick(l)er for Detail).png|Sticker 163 (Stick(l)er for Detail)
+</gallery>
+
+==Notes==
+*The sell price of Epic Wubbox increases with each additional Monster boxed, although not exactly by an amount equal to the sell price of the boxed Monster.
+*On release, Epic Wubbox was not present in the [[Recording Studio]], hence its tracks could not be recorded over. This was later fixed during Update 3.3.1.
+*It was revealed during the [https://www.youtube.com/watch?v=S05Mdrq-MHg HandlerCam Maintenance] livestream that Epic Wubbox would eventually go to more Islands other than the [[Natural Islands]] and [[Gold Island]]. This has since come to fruition with its release on [[Fire Haven]], [[Fire Oasis]], and [[Ethereal Island]].
+*Epic Wubbox costs the fewest amount of Diamonds out of anything in the Market, being priced at only one Diamond.
+**This means that, unlike the other Wubbox variations, Epic Wubbox does ''not'' have a unique hatching time, as Monsters bought with Diamonds do not require incubation.
+***If an Epic Wubbox egg is bought during the "Hatching Hubbub" [[Encore Events|Encore Event]], it can be observed that it gives absolutely no Encore points, meaning it truly does not have an incubation time.
+**Currently, Epic Wubbox is the only Monster obtained solely through spending [[Diamonds]] ({{Diamonds}}) and has no other way to acquire it.
+*Epic Wubbox released with some bugs that were fixed shortly after its release. It didn't have a unique [[Memory Game]] sound, using its Common counterpart's sound instead, and its final animation on Plant Island was incorrect, in that it kept using the second animation, instead of switching back to the first one.
+*The Inactive forms of Epic Wubbox's variants resemble a tree house, a [https://mobile.twitter.com/singingmonsters/status/1468628463544418309?s=21 chalet], a hangar, a submarine, a steam shovel, a Greek temple, a laboratory, an ancient temple, and an annealing kiln respectively.
+**All of these inactive forms have the word "WUB" incorporated in their design, and are either a building or a machine.
+*The energy cores of Epic Wubbox on all its Islands match the colors of the [[Crystals]] of the [[Castle|Crystalline Castles]], which belonged to each Island when they were part of the [[Continent]].
+*Epic Wubbox, and a few of the Monsters on [[Shugabush Island]] ([[Oaktopus]], [[Deedge]], [[Furcorn]], and [[Quibble]]), are the only Monsters to have unique appearances varying by Island.
+**Epic Wubbox is the only Monster to have more than one Island-specific appearance.
+*Epic Wubbox is the second Monster whose model extends beyond its box in the Market and in the [[Fabled Book of Monsters|Book of Monsters]], the first being [[Epic Dandidoo]], and the third being [[Rare Bowhead|Rare Bowhead]]. This is only true after activation, however, with the exceptions of Plant Island and Air Island's variants.
+*Epic Wubbox has the highest maximum income (over 900,000 Coins ({{Coins}}) and, when powered up, the second highest sell price (just under 3,500,000 Coins ({{Coins}}), compared to Common Wubbox's roughly 56,250,000 Coins ({{Coins}}) plus anything boxed) in the game.
+*Similar to [[Rare Wubbox]], Epic Wubbox was released on both [[Water Island]] and [[Earth Island]] at the same time.
+**However, unlike the Rare Wubbox release on those Islands, this was not done in error, as Water Island's variant had been teased both the day before release, and in the [[SummerSong|SummerSong 2022]]'s loading screen/trailer.
+**According to a [https://www.youtube.com/post/UgkxK8cyu0SrKH2t4gvGDj8O1xMFq2hYmzoS?lc=UgznrTn4SSSXyYnXVEp4AaABAg&si=PGbVqBPxuFMXxi4u YouTube Comment] by Ultimate Creator ErikTheCleric, this was done as an intentional reference.
+*On every Island where Epic Wubbox shares an Island with a [[Mythical Monsters|Mythical Monster]], that Monster is a like of Epic Wubbox.
+**Before their islands' respective Mythicals were released, Epic Wubbox's Cold, Water and Earth Island placeholder likes were the [[Blue Bubblerite Path]], [[Green Bubblerite Path]] and [[Black Bubblerite Path]] respectively. Furthermore, if you had an Epic Wubbox on Water or Earth Island before the Mythical properly released on either Island, it would still like the Paths along with the Mythical after powering it up.
+**[[Ethereal Island]] has no Mythical, so Epic Wubbox likes the Seasonal [[Monculus]] instead.
+*Epic Wubbox (except for the Water one) had their activation animations updated to fit their inactive forms more.
+*At one point there was a bug where upon hatching an Epic Wubbox "egg" from the nursery, the Wubbox would be added to the [[Book of Monsters]] like with any other Monster, despite the fact that it was only intended to be added after powering up the Wubbox. This bug also happened with the Rare and Common variants. This has since been fixed.
+*It is likely that Epic Wubbox will get added to [[Wublin Island]] at some point in the future, since Epic Wublins have come to fruition.
+**If/when Epic Wubbox arrives on Wublin Island, it will be the only Monster on the Island that costs [[Diamonds]].
+*Before October 14, 2026, filling an Epic Wubbox on Ethereal Island cost 100 Wildcards.
+**As of October 14, 2026, the cost has increased to 300 Wildcards, tripling the amount it used to require.
+
+{{Navbox Monsters|Supernatural|Epic|Wubbox}}
+[[Category:Electricity Element]]
+[[Category:Epic Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Earth Island]]
+[[Category:Fire Haven]]
+[[Category:Gold Island]]
+[[Category:Fire Oasis]]
+[[Category:Ethereal Island]]
+[[Category:4x4 Sized Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Instrumental Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Коробас#Эпический]]

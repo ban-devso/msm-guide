@@ -1,0 +1,216 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title                = Grumpyre
+|image                = <gallery>
+Grumpyre.png|Normal
+Grumpyre (Angry).png|Angry
+</gallery>
+|element1             = Shadow
+|class                = Ethereal
+|egg                  = {{Egg|Grumpyre}}
+|msm portrait         = Grumpyre
+|release date         = 2013-08-19
+|release version      = 1.1.7
+|island(s)            = {{IslandsList|Cold Island|The Colossingum|Ethereal Island|Mirror Cold Island|Shadow Islet}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = '''Cold:'''<br>{{BreedingTime}}<br>'''Ethereal/<br>Shadow:'''<br>{{BreedingTime|Grumpyre|ethereal}}
+|enhanced time        = '''Cold:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Grumpyre|ethereal+enhanced}}
+|boosted time         = '''Cold:'''<br>{{BreedingTime|Grumpyre|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Grumpyre|ethereal+boosted}}
+|enhanced+boosted time= '''Cold:'''<br>{{BreedingTime|Grumpyre|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Grumpyre|ethereal+enhanced+boosted}}
+|likes                = {{LikesList|Maw|Arackulele|Yooreek|Nitebear|Piplash|Saggle Tree|Dragon Tower|Bass String Bridge}}
+|liked by             = {{LikesList|Nebulob|Sox|Yooreek|Blarret|Nitebear|Piplash|Pentumbra|Rare Grumpyre}}
+|buying price gem 3   = '''Colossingum:'''<br>1,050
+|buying price gem     = '''Cold/Shadow:'''<br>1,000
+|buying price gem 2   = '''Ethereal:'''<br>1,500
+|discount price gem   = '''50% Off<br>(Cold):'''<br>500
+|discount price gem 2 = '''50% Off<br>(Ethereal):'''<br>750
+|discount price gem 3 = '''50% Off<br>(Colossingum):'''<br>525
+|selling price coin   = '''Cold/<br>Colossingum:'''<br>750,000
+|selling price shard  = '''Ethereal:'''<br>100
+|costumes             = {{CostumesList|Dungeon Master|Garbed in Goth|1derland Dynamo|Holly-lujah|I'm Not the Sun}}
+|placement xp         = '''Cold:'''<br>375,000
+|placement xp 2       = '''Ethereal:'''<br>10,125
+|monster names        = {{List|infobox=True|Ahhtch|Darr|Deemy|Gritt|Huvvar|Kirox|Mylo|Nibbz|Phlapp|Picasso|Quadtrop|Shiek|Soar|Soot}}
+|first discovered     = The Handler-Helper Community
+|rare version         = {{Imagelink|Rare Grumpyre}}
+|epic version         = {{Imagelink|Epic Grumpyre}}
+|composer version     = {{Imagelink|Grumpyre|Composer}}
+}}
+{{Quote|Another of the mysterious [[Ethereal Monsters|Ethereals]], you can never fully tell what kind of mood the Grumpyre is in. Thanks to its shifting eyes and mouth as it gurgles forth its song, it might appear sad when really it's happy, or afraid when it's actually having a blast. This makes sense, since it embodies the essence of [[Shadow Element|Shadow]] - always a bit obscured, and able to unnerve even the most intrepid of Monsters.|Monster Bio}}
+
+==Description==
+'''Grumpyre''' is a Single-Element [[Ethereal Monsters|Ethereal Monster]] with the [[Shadow Element]]. It is first available on [[Cold Island]] and can be [[Teleporting|teleported]] to either [[Ethereal Island]] or [[The Colossingum]] once fed to level 15. It is also found on [[Shadow Islet]]. Grumpyre was added on August 19th, 2013 during [[Version 1.1.7]]. It is best obtained by breeding [[Deedge]] and a Triple-Element Monster. By default, its breeding time is 1 day and 12 hours long. Grumpyre has a decent Coin production on [[Cold Island]] and is comparable to [[Deedge]]. Although useful for beginners, it is recommended to get other Monsters with [[Cold Island#Strategy|higher Coin production]]. The [[Goals|Goal]] for placing your first Grumpyre rewards the player with 50,000 {{Coins}}.
+
+Once teleported to Ethereal Island, Grumpyre takes 10 hours to incubate. You can then breed it with any other Monster to get more. Like all Single-Element Ethereals, Grumpyre has excellent Shard production, bested only by other Single-Element [[Rare Monsters|Rare]] and [[Epic Monsters]]. Note that Grumpyre has a slightly lower rate than [[Reebro]], [[Jeeode]], and [[Humbug]].
+
+On [[Shadow Islet]], Grumpyre can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 10 hours long. As a Single-Element Ethereal Monster, Grumpyre does not have a high Shard production compared to other Monsters on Shadow Islet.
+
+==Song==
+Audio sample: [[File:Grumpyre Memory Sample.mp3]]
+
+Voice actor: [[Christopher Elliott]]
+
+Grumpyre repeatedly sings "Boom-shika-la-shika, boom-shika-la-shika" in a harsh whispering voice. In the [[Cold Island]] song, it plays in the part with [[Yool]] and the part with [[Toe Jammer]]. On [[Mirror Cold Island]], it plays at the very beginning and stops when Toe Jammer comes in.
+
+On [[Ethereal Island]], it sings "Boom-shika-la, boom-shika-la-la-la-la boom-shika-la, boom-shika-la-la, boom-shika-la, boom-shika-la-la-la-la Boom-shika-la, Boom-shika-la-la." It plays alongside [[Whisp]] and [[Arackulele]].
+
+On [[Shadow Islet]], it sings "Boom-shaka-laka-la, boom-shaka-laka-da, shaka-laka-la, la-la-la-la-la-laaa." Its voice has a delay effect.
+
+On [[Colossingum]], it sings with a combination of "La!" and "Boya!".
+
+==Breeding==
+'''Grumpyre''' can be bred using a combination of a [[Deedge]] and one Triple-Element Monster. Possible combination(s):
+{{BreedingCombo|Deedge|Spunge|Top}}
+{{BreedingCombo/Entry|Deedge|Thumpies}}
+{{BreedingCombo/Entry|Deedge|Congle}}
+{{BreedingCombo/Entry|Deedge|Bowgart|End}}
+
+There is roughly a 1% chance of breeding this successfully, but out of all of the combinations shown above, '''Deedge + Congle''' is the best combination out of them all, as Congle eggs can be zapped to a [[Zynth]], which is the cheapest Wublin that requires eggs from Cold Island Triples. According to statistics, doing 70 attempts gives you a 50% chance of successfully breeding at least one Grumpyre; and doing 690 attempts gives you a 99.9% chance of successfully breeding at least one Grumpyre. Note that a [[Rare Monsters|Rare Monster]] could substitute any of the parents. The only exceptions are Ethereal [[Breeding Bonanza|Breeding Bonanzas]].
+{{BreedingCombo|island=Ethereal Island|Grumpyre|Rare Grumpyre}}
+(Best choice, 100% chance of a Grumpyre if [[Rare Grumpyre]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Ghazt|Whisp}}
+{{UsedInBreeding/Entry|Ghazt|Rare Whisp}}
+{{UsedInBreeding/Entry|Reebro|Arackulele}}
+{{UsedInBreeding/Entry|Reebro|Rare Arackulele}}
+{{UsedInBreeding/Entry|Jeeode|Boodoo}}
+{{UsedInBreeding/Entry|Jeeode|Rare Boodoo}}
+{{UsedInBreeding/Entry|Humbug|Kazilleon}}
+{{UsedInBreeding/Entry|Humbug|Rare Kazilleon}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Grumpyre|Maw|7|{{LikesIslands|Cold Island}}|Arackulele|9|{{LikesIslands|Ethereal Island|Shadow Islet}}|Yooreek|19|{{LikesIslands|Shadow Islet}}|Nitebear|19|{{LikesIslands|Shadow Islet}}|Piplash|19|{{LikesIslands|Shadow Islet|mystery=true}}|Saggle Tree|8|{{LikesIslands|Cold Island|Ethereal Island}}|Dragon Tower|20|{{LikesIslands|Cold Island|Ethereal Island}}|Bass String Bridge|19|{{LikesIslands|mystery=true|Cold Island|Ethereal Island}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Grumpyre|Nebulob|{{LikesIslands|Ethereal Island}}|Sox|{{LikesIslands|Ethereal Island}}|Yooreek|{{LikesIslands|Shadow Islet}}|Blarret|{{LikesIslands|Shadow Islet}}|Nitebear|{{LikesIslands|Shadow Islet}}|Piplash|{{LikesIslands|Shadow Islet}}|Pentumbra|{{LikesIslands|Shadow Islet}}|Rare Grumpyre|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Grumpyre|Dungeon Master}}||'''Full'''<br>131,250 {{Coins}}<br>64 {{Shards}}<br>175 {{Medals}}<br>'''Discounted'''<br>85,500 {{Coins}}<br>43 {{Shards}}||65,625 {{Coins}}<br>7 {{Shards}}||June 21st, 2023<br>{{Version|3.9.3}}
+|-
+|{{Imagelink|Grumpyre|Garbed in Goth}}||'''Full'''<br>45 {{Diamonds}}<br>'''Discounted'''<br>30 {{Diamonds}}||56,250 {{Coins}}<br>6 {{Shards}}||June 21st, 2023<br>{{Version|3.9.3}}
+|-
+|{{Imagelink|Grumpyre|1derland Dynamo}}||Complete "Waveform" in [[Sticker Album|Summery Stickers]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}<br>16 {{Shards}}||May 28th, 2026<br>{{Version|5.4.2}}
+|-
+|{{Imagelink|Grumpyre|Holly-lujah|Festival of Yay}}||40 {{Diamonds}}||75,000 {{Coins}}<br>8 {{Shards}}||December 14th, 2022<br>{{Version|3.8.0}}
+|-
+|{{Imagelink|Grumpyre|I'm Not the Sun|SummerSong}}||40 {{Diamonds}}||75,000 {{Coins}}<br>8 {{Shards}}||July 15th, 2026<br>{{Version|5.5.0}}
+|}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Cold Island====
+{{IncomeTable|Coins
+|14|17|21|24|28|23,000
+|22|27|33|38|44|36,800
+|34|42|51|59|68|55,200
+|45|56|67|78|90|73,600
+|56|70|84|98|112|92,000
+|67|83|100|117|134|110,400
+|78|97|117|136|156|128,800
+|90|112|135|157|180|147,200
+|101|126|151|176|202|165,600
+|112|140|168|196|224|184,000
+|123|153|184|215|246|202,400
+|134|167|201|234|268|220,800
+|146|182|219|255|292|239,200
+|157|196|235|274|314|257,600
+|168|210|252|294|336|276,000
+|176|220|264|308|352|289,800
+|183|228|274|320|366|301,392
+|188|235|282|329|376|310,433
+|192|240|288|336|384|316,642
+|194|242|291|339|388|319,808
+}}
+====Ethereal Island and Shadow Islet====
+{{IncomeTable|Shards
+|2|2|3|3|4|23
+|3|3|4|5|6|37
+|5|6|7|8|10|55
+|6|7|9|10|12|74
+|8|10|12|14|16|92
+|10|12|15|17|20|110
+|11|13|16|19|22|129
+|13|16|19|22|26|147
+|14|17|21|24|28|166
+|16|20|24|28|32|184
+|18|22|27|31|36|202
+|19|23|28|33|38|221
+|21|26|31|36|42|239
+|22|27|33|38|44|258
+|24|30|36|42|48|276
+|25|31|37|43|50|289
+|26|32|39|45|52|301
+|26|32|39|45|52|310
+|27|33|40|47|54|316
+|27|33|40|47|54|319
+}}
+
+===Feeding Monsters===
+{{Feeding|20|shards}}
+
+'''Note''': As of [[version 1.2.0]], Single-Element Ethereals can be fed to level 15 on the [[Natural Islands]], at which time they can be teleported to [[Ethereal Island]] instead of being placed on [[Gold Island]].
+
+==Gallery==
+===In-Game===
+<gallery>
+GrumpyreIdle.gif|[[Idle Animations|Idle animation]]
+MutedGrumpyre.gif|[[Mute]]d Grumpyre
+Grumpyre Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Cloverspell 2024 Grumpyre Sale Promo.jpg|Cloverspell seasonal sale
+Sticker 9 (Winter Stickerland).png|Sticker 9 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Ethereal Monsters Concept Art 2.png|Concept art
+Tweedle, Grumpyre, and Cybop Concept Art.png|Concept art for [[Tweedle]], Grumpyre, and [[Cybop]]
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Grumpyre.jpg|[[Meet the Monsters]]
+Grumpyre Release Promo.png|Release Promo
+Pop Quiz - Grumpyre (3.4.23).jpg|Grumpyre presenting the Monsterple Choice pop quiz
+Pop Quiz - Grumpyre (7.16.22).jpg|Grumpyre presenting another Monsterple Choice pop quiz
+Ethereal Group Photo.png|All pre-Workshop Ethereals together
+MSM Discord grumpyregrump.webp|The :grumpyregrump: emoji from the My Singing Monsters Official Discord Server
+SusGrump.png|The :SusGrump: emoji from the My Singing Monsters Official Discord Server.
+</gallery>
+
+==Notes==
+*Grumpyre's name may be a portmanteau of "'''Grumpy'''" and "Vam'''pire'''", due to the ambiguous facial expressions that the Monster makes, and its bat-like traits.
+*One of the Breeding combinations for Grumpyre ([[Thumpies]] and [[Deedge]]) was also the combination for [[Yool]]. Big Blue Bubble eventually realized the confusion, and changed Yool's breeding combination on September 13th, 2014, when the Time of the Season event was started during [[Anniversary Month]].
+*It was revealed in the [[version 4.3.0]] trailer that Grumpyre is the Monster singing at the start of the loading screen with backgrounds of Mammott.
+*Even though there are holes in Grumpyre's wings, it still flies without any problem.
+*In the info menu, Grumpyre's eyebrows never emerge, similarly to its pre-1.3.1 appearance.
+*Grumpyre is the only Single-Element Ethereal to be a vocalist. This is similar to [[Noggin]] being the only Single-Element Natural Monster to ''not'' be a vocalist.
+*Before the introduction of Ethereal Island, Grumpyre temporarily maxed out at level 10. If you tried to feed past Level 10 beforehand, you would receive a message saying "This Monster is satisfied for now, and will not eat any more food."
+*Grumpyre was the first non-Legendary and second at all Monster to be based on a real person, being based on [[Monster-Handler Chris]].
+*Similarly to [[Wubbox]], [[Fluoress]], and [[Whaill]], Grumpyre's Monster portrait actually shows its early design, rather than its final design.
+*Grumpyre is currently tied with Boodoo for taking the longest time to get new sounds and singing animations, with 12 years passing in the time between its respective additions to Ethereal Island and Shadow Islet.
+
+{{Navbox Monsters|Ethereal|Single}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Cold Island]]
+[[Category:Ethereal Island]]
+[[Category:Common Monsters]]
+[[Category:Shadow Islet]]
+[[Category:Ethereal Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Shadow Element]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Сварливир]]

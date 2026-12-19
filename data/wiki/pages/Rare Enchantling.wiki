@@ -1,0 +1,125 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image               = <gallery>
+Rare Enchantling.png|Normal
+Rare Enchantling (Playing).png|Playing
+</gallery>
+|element1           = Psychic
+|element2           = Bone
+|element3           = Light
+|element4           = Faerie
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2025-09-17
+|release version    = 4.9.1
+|island(s)          = {{IslandsList|Magical Sanctum}}
+|available          = Level 9
+|beds required      = 4
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Enchantling|Boss Monument|Tub Fountain|Englobulated F.U.M.}}
+|liked by           = {{LikesList|Roarick}}
+|buying price gem   = 1,750
+|selling price shard= 800
+|placement xp       = 200,000
+|first discovered   = Klinker
+|monster names      = {{List|infobox=True|Freh'Naete|Malfurr|Mawlorn|Oldaah'vyt|Rhy'oberyl|Vezuvan|Yul'den|Yzopraz|Zinaraez|Zor'Kin}}
+|regular version    = {{Imagelink|Enchantling}}
+}}
+{{Quote|It's hard to put one's nosy little finger on why exactly, but something about the Rare Enchantling leads Monster World experts to surmise that this is actually the 'original' form of the [[Magical Monsters|Magical]] Quad. The arms tugging on the Monster's antlers, the brown coat dotted with spots, the cloven feet - all of these characteristics evoke distant, early memories of what came before... or what might have been. There are those who object to that conclusion, of course; it can't be denied that the [[Enchantling|Common Enchantling]] is a closer visual match for the [[Magical Sanctum|Enchantler]] [[Titans|Titan]] whose landscape they both call home. The closest example we have of a comparable relationship is that of the [[Magical Islands|Magical Titans]] and their respective [[Titansouls]]... but the Enchantling species was discovered long before they flourished in the main dimension. So what exactly is going on here? No one's sure, but what's known is that the Rare Enchantling's skill in Monstromancy is just as strong as its cousin's. Drawing energy from the unrefined crystals that dangle to and fro, screaming forth its captivating cry: a must-see in any tour of the pocket dimension.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added on September 17th, 2025, during [[version 4.9.1]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 2 days, 14 hours, and 30 minutes long. As a Rare Monster, {{PAGENAME}} has excellent Shard production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Enchantling]].
+
+The following pairs of Double-Element Monsters that can be used to breed {{PAGENAME}} are:
+{{BreedingCombo|Déjà-Jin|Roarick|Top}}
+{{BreedingCombo/Entry|Xyster|Knucklehead}}
+{{BreedingCombo/Entry|Cahoot|Osstax|End}}
+
+However, the combination of a Triple-Element with a Single-Element Monster has a higher rate of success:
+{{BreedingCombo|Mushaboom|Theremind|Top}}
+{{BreedingCombo/Entry|G'day|Floot Fly}}
+{{BreedingCombo/Entry|Frondley|Clackula}}
+{{BreedingCombo/Entry|Larvaluss|Fluoress|End}}
+:''Of these, [[Larvaluss]] + [[Fluoress]] are the best combinations, as they have the lowest average breeding times in case of breeding failure.''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common Enchantling together. The outcome will always be an Enchantling and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Enchantling|9||Boss Monument|18||Tub Fountain|26||Englobulated F.U.M.|24|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Shards
+|6|7|9|10|12|56
+|9|11|13|15|18|88
+|15|18|22|26|30|136
+|19|23|28|33|38|180
+|24|30|36|42|48|224
+|29|36|43|50|58|268
+|33|41|49|57|66|312
+|39|48|58|68|78|360
+|43|53|64|75|86|404
+|48|60|72|84|96|448
+|53|66|79|92|106|492
+|57|71|85|99|114|536
+|63|78|94|110|126|584
+|67|83|100|117|134|628
+|72|90|108|126|144|673
+|76|95|114|133|152|706
+|79|98|118|138|158|734
+|81|101|121|141|162|755
+|83|103|124|145|166|771
+|83|103|124|145|166|779
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+<gallery>
+RareEnchantlingIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareEnchantling.gif|[[Mute]]d Rare Enchantling
+Rare Enchantling Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Enchantling Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last Rare Magical Monster:
+**to be released in the game.
+**to be on [[Magical Sanctum]].
+*{{PAGENAME}} has the longest breeding time out of any Rare Monster, at 2 days, 14 hours, and 30 minutes.
+*Rare Enchantling's bio mentions how its appearance is familiar and evokes distant memories of what could've been. This could reference some concept art of other Monsters, such as [[Entbrat]] (one concept art shows it tugging on its horns), or [[Boskus]] (Boskus was brown and had similar hooves for feet).
+*{{PAGENAME}} is the only Rare Magical Quad that cannot be zapped to any [[adult Celestial]] as none of them require any Rare Quad Flex Egg that has a Magical Element.
+*{{PAGENAME}}'s bio originally claimed that it was the "'original' form of the Rare Magical Quad," which would make {{PAGENAME}} the original form of itself. This was fixed in [[Version History#Version 5.0.0|Version 5.0]].
+
+{{Navbox Monsters|Magical|Quad|Rare}}
+[[Category:3x3 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Bone Element]]
+[[Category:Endemic Monsters]]
+[[Category:Faerie Element]]
+[[Category:Light Element]]
+[[Category:Magical Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Psychic Element]]
+[[Category:Quad Element Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Чародейчик#Редкий]]

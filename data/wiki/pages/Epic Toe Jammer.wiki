@@ -1,0 +1,144 @@
+{{Infobox_Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Water
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2018-09-19
+|release version    = 2.2.2
+|island(s)          = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Gold Island|Fire Oasis|Psychic Island|Bone Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Psychic Island|Mirror Bone Island}}
+|available          = Level 4
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Do|Ockulo Tree|The Thunker|Sweetstreamz Tree}}
+|buying price gem   = 250
+|selling price coin = 187,500
+|costumes           = {{CostumesList|Medusa Doozy}}
+|placement xp       = 125
+|monster names      = {{List|infobox=True|Bristlewurm|Crawbad|Cuke|Dorree|Groopurr|Koral|Marlynne|Neemoh|Phyto|Wanduh}}
+|first discovered   = Tatta_key 4 KEVIN:)))))))
+|rare version       = {{Imagelink|Rare Toe Jammer}}
+|regular version    = {{Imagelink|Toe Jammer}}
+}}
+{{Quote|Epic Toe Jammers are descendants of a small stubbing of [[Toe Jammer|Commons]] that preferred to dwell in the unexplored sea floor of the living ocean. Slowly these bottomfeeders adapted to the murky depths, growing long claws to anchor themselves to the sand below. The surrounding darkness has made the Epic Toe Jammer less reliant on its vision - Instead, it has grown a crown of anemone to camouflage itself from unwanted guests that lurk out of sight.}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Epic Monsters|Epic Monster]]. It was added alongside [[Epic PomPom]] on September 19th, 2018, during the {{Version|2.2.2}} 6th Anniversary update. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 3 hours long. Although an Epic Monster, {{PAGENAME}} does not have a high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Plant Island|Entbrat|Oaktopus|Top}}
+{{BreedingCombo/Entry|island=Cold Island|Deedge|Quibble}}
+{{BreedingCombo/Entry|island=Air Island|Riff|Maw}}
+{{BreedingCombo/Entry|island=Water Island|Shellbeat|Fwog}}
+{{BreedingCombo/Entry|island=Fire Oasis|Sneyser|Pango}}
+{{BreedingCombo/Entry|island=Psychic Island|Gloptic|Flowah}}
+{{BreedingCombo/Entry|island=Bone Island|Plinkajou|Stogg|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Do|10||Ockulo Tree|13||The Thunker|30||Sweetstreamz Tree|23|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Medusa Doozy|Spooktacle}}||30 {{Diamonds}}||56,250 {{Coins}}||October 13th, 2021<br>{{version|3.3.1}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|3|3|4|5|6|600
+|5|6|7|8|10|960
+|8|10|12|14|16|1,440
+|9|11|13|15|18|1,920
+|12|15|18|21|24|2,400
+|15|18|22|26|30|2,880
+|17|21|25|29|34|3,360
+|20|25|30|35|40|3,840
+|21|26|31|36|42|4,320
+|24|30|36|42|48|4,800
+|27|33|40|47|54|5,280
+|29|36|43|50|58|5,760
+|32|40|48|56|64|6,240
+|33|41|49|57|66|6,720
+|36|45|54|63|72|7,200
+|38|47|57|66|76|7,560
+|39|48|58|68|78|7,860
+|39|48|58|68|78|8,080
+|41|51|61|71|82|8,260
+|41|51|61|71|82|9,420
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Dwumrohl|1|Epic Blipsqueak|1|Epic Astropod|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicToeJammerIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicToeJammer.gif|[[Mute]]d Epic Toe Jammer
+Epic Toe Jammer Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic PomPom and Epic Toe Jammer Release Promo.png|Release Promo
+Glitch 2.jpeg|Epic Toe Jammer glitch when it was first released on Bone Island
+</gallery>
+===Parodies===
+<gallery>
+Slime Rancher Video Game Parody.png|A ''[[wikipedia:Slime Rancher|Slime Rancher]]'' parody: Slime Jammer
+</gallery>
+===Other===
+<gallery>
+Epic Toe Jammer Reveal
+Good Hair Day.png|Good Hair Day
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was originally revealed by the YouTuber PrimalKev as Big Blue Bubble asked him to reveal it on YouTube. It was put across [[My Singing Monsters (franchise)|My Singing Monsters]]' social media pages including Facebook and Twitter, at 12:00 Eastern Time (ET) on Monday (September 17th, 2018). It was scheduled to arrive in game on Wednesday, September 19th, 2018, along with [[Epic PomPom]].
+*The color of {{PAGENAME}} is based off of one of Toe Jammer's cut concepts.
+*{{PAGENAME}} is the first Monster to like a Dipster.
+*[[Rare Toe Jammer]] and {{PAGENAME}}'s animations were unfinished on [[Bone Island]], causing them to stand up for short periods at a time. They were fixed on 20th January 2021.
+*If counting the snakes on the Medusa Doozy Costume, it has the most eyes beating [[Rare Quarrister]], [[Jam Boree]], and [[Rare Jam Boree]] (Including the eyes of the candles) with 39 eyes in total, and is the second with the most creatures behind [[Hornacle/DoF|Hornacle]].
+*Before the release of the [[Dipsters]] on Bone Island, {{PAGENAME}} liked [[Banjaw]] as a placeholder like.
+
+{{Navbox Monsters|Natural|Single|Epic}}[[Category:Epic Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Water Element]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Gold Island]]
+[[Category:Natural Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Psychic Island]]
+[[Category:Bone Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Палезатор#Эпический]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:1 Bed]]

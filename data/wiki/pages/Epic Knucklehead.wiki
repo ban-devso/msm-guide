@@ -1,0 +1,106 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = <gallery>
+Epic Knucklehead.png|Idle
+Epic Knucklehead (Playing).png|Playing
+</gallery> 
+|element1           = Light
+|element2           = Faerie
+|class              = Epic
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2026-04-30
+|release version    = 5.4.0
+|island(s)          = {{IslandsList|Magical Sanctum}}
+|available          = Level 9
+|beds required      = 2
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Fa|Bloofi Tree|The Thunker|Orb of Aklino}}
+|buying price gem   = 600
+|selling price shard= 400
+|placement xp       = 50,000
+|monster names      = {{List|infobox=True|Alobsi|Dumur|Kiidch|Mortin|Oretie|Siet'ka|Sorozi|Tanzan|Thourna|Zoisoi}}
+|first discovered   = E
+|regular version    = {{Imagelink|Knucklehead}}
+|rare version       = {{Imagelink|Rare Knucklehead}}
+}}
+{{Quote|The trees of the pocket dimension are tall and stately, but none approach the majesty of the golden Aerudtree of legend. Modeled after Stablo Mjehurica, the [[World Tree]] of the multiverse, its grandeur and significance cannot be understated. It should come as no surprise to learn that it figures prominently in many high fantasy tabletop campaigns, and the Epic Knucklehead enthusiastically paints its own branches to look the part during role-play. Collaborating with a dungeon master from another Island, the Epic Magical has journeyed far and wide and triumphed in many daring adventures (all imaginary exploits, of course). Switching from fictive to frictive: of equal interest are the hunks of [[Monster World Minerals#Kystillium|Krystillium]] used instead of its fists to make its pounding music. One can plainly observe the start of the alchemical process that shifts the [[Ethereal Monsters|Ethereal]] [[Crystals|Crystal]] into [[Monster World Minerals#Pyrozite|Pyrozite]], [[Fire Element|Fire]]'s own gem, and the promise of prosperity this transformation carried in the early days of the Monster World.|Monster Bio}} 
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Epic Monsters|Epic]] [[Magical Monsters|Magical Monster]]. It was added alongside [[T-Pirainha]] on April 30th, 2026, during [[Version 5.4.0]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Larvaluss]] and [[Cahoot]]. By default, its breeding time is 2 days, 3 hours, and 49 minutes long. Although an Epic Monster, {{PAGENAME}} still does not have high Shard production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Larvaluss|Cahoot}}
+
+===Availability===
+{{Availability|Epic Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Fa|10||Bloofi Tree|12||The Thunker|30||Orb of Aklino|20|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Shards
+|4|5|6|7|8|36
+|6|7|9|10|12|57
+|10|12|15|17|20|87
+|13|16|19|22|26|116
+|16|20|24|28|32|144
+|19|23|28|33|38|172
+|22|27|33|38|44|201
+|26|32|39|45|52|231
+|29|36|43|50|58|260
+|32|40|48|56|64|288
+|35|43|52|61|70|316
+|38|47|57|66|76|345
+|42|52|63|73|84|375
+|45|56|67|78|90|404
+|48|60|72|84|96|432
+|50|62|75|87|100|454
+|52|65|78|91|104|472
+|54|67|81|94|108|485
+|55|68|82|96|110|495
+|56|70|84|98|112|501
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+<gallery>
+EpicKnuckleheadIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicKnucklehead.gif|[[Mute]]d Epic Knucklehead
+Epic Knucklehead Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Knucklehead Release Promo.png|Release Promo
+April 2026 Lookahead - Epic Monster Moodboard.png|Moodboard from April 2026 Lookahead, teasing Epic Knucklehead's design
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the first [[Epic Monsters|Epic Monster]] to be a:
+**Double-Element Magical Monster. 
+**Pure [[Magical Monsters|Magical]] hybrid.
+*{{PAGENAME}}'s design was first teased in the April 2026 Lookahead video, through a mood board which featured various gemstones and charred wood.
+*Epic Knucklehead's association with the [[Fire Element]] may be a reference to the common form originally being a Fire Elemental.
+
+{{Navbox Monsters|Magical|Double|Epic}}
+[[Category:2 Beds]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Faerie Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Light Element]]
+[[Category:Magical Monsters]]
+[[Category:Magical Sanctum]]
+[[ru:Тыдыщ#Эпический]]

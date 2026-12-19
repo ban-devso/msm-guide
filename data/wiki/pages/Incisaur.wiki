@@ -1,0 +1,191 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Incisaur
+|image                = <gallery>
+Incisaur.png|Normal
+Incisaur (Vessel).png|Vessel
+</gallery>
+|msm portrait         = Incisaur
+|release date         = 2022-12-07
+|release version      = 3.7.2
+|element1             = Plant
+|element2             = Water
+|element3             = Cold
+|element4             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Incisaur}}
+|available            = Level 9
+|island(s)            = {{IslandsList|Bone Island|Amber Island|Mirror Bone Island}}
+|beds required        = 4 
+|size                 = 2 x 2
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Clackula|Floogull|Boskus|Edamimi|PongPing|Cold Globe|Thumpies Totem, Too|Star Rocks (Bone Island)}}
+|liked by             = {{LikesList|Boskus|Floogull|Tring|Tuskski|Rare Incisaur|Rare Flowah|Rare Repatillo|Rare Drummidary|Epic Whaddle|Epic Woolabee|Epic Flum Ox|Epic PongPing|Epic Tiawa}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 300
+|buying price relics 2='''Amber:'''<br>30
+|discount price relics= '''50% Off<br>(Bone):'''<br>150
+|fill price gem       = 1,520
+|fill price wildcard  = 58
+|selling price coin   = 675,000<br>'''50% Off:'''<br>337,500
+|selling price relic  = '''Amber:'''<br>15
+|costumes             = {{CostumesList|Amiable Alebrije}}
+|placement xp         = 180,000
+|monster names        = {{List|infobox=True|Denchur|Enamyl|Flossiraptor|Jawz|Maia|Pyrodactyl|Randall|Roary|Rutcanayle|Teeth-Rex}}
+|first discovered     = A Man MSM
+|rare version         = {{Imagelink|Rare Incisaur}}
+|epic version         = {{Imagelink|Epic Incisaur}}
+|dawn of fire version = {{Imagelink/DoF|Incisaur|Young}}
+}}
+
+{{Quote|With a smile only a Monster mother could love, the charming Incisaur loves to munch on cold [[Treats]] like [[Ice Cream]] and [[Apple Ice Pop|popsicles]] day and night - lucky! Like all Monsters, its metabolism is designed to derive maximum nutrition from foods that humans might consider junk food, but its ability to bypass Ice Cream headaches and actually improve its focus with its frigid diet seems to be unique to this species. While this Quad might have aspired to be a beatboxer at one point, the Incisaur's wiggly teeth make that difficult (but still manage to produce a whole lot of spittle in the process).|Monster Bio}}
+
+==Description==
+'''Incisaur''' (/ɪnˈsaɪ.soɹ, ɪnˈsɪ-/ ''in-SAHY-sawr, IN-sih-'') is a Quad-Element [[Fire Monsters|Fire Monster]] that is found on [[Bone Island]] and [[Amber Island]]. It was added alongside [[Rare Yelmut]] on December 7th, 2022, during [[version 3.7.2]]. As a Quad-Element Fire Monster on a Magical Island, Incisaur is only available at select times. When available, it is obtained by purchasing in the Market for 300 relics ({{Relics}}). By default, its incubation time is 1 day and 16 hours long. Incisaur has a high Coin production on Bone Island, comparable to [[Plinkajou]] and [[Flum Ox]]. The [[Goals|Goal]] for placing your first Incisaur rewards the player with 100,000 Coins ({{Coins}}) and 4 {{Relics}}.
+
+On [[Amber Island]], Incisaur is only available at select times. When available, it is obtained by purchasing in the Market for 30 {{Relics}} as a Vessel, which then can be revitalized by zapping eggs into it. As a Fire Quad-Elemental, Incisaur has an excellent Relic production.
+
+Unlike in [[My Singing Monsters: Dawn of Fire]], Incisaur ''cannot'' be obtained through breeding.
+
+==Song==
+Audio Sample: [[File:Incisaur Memory Sample.mp3]]
+
+Instrument: Vibraslap 
+
+Incisaur's contribution to the song is making the sound of a vibraslap, which is produced with its teeth. It plays its sound four times in the [[PongPing]] verse and the [[Repatillo]] verse on Amber Island. On Bone Island, it plays alongside [[Phangler]] and the [[Denchuhs]], as well as the [[Dipsters]].
+
+{{VSTHeader}}
+;Bone Island
+VST: HALion<br>
+Sound library: HALion Symphonic Orchestra<br>
+Preset: Vibraslap Combi Key
+;Amber Island
+DAW: Cubase<br>
+Loops & Samples Set: Groove Agent ONE Beat Boxes<br>
+Sample: Vibraslap01bb28
+
+==Likes==
+{{MonsterLikes|Incisaur|Clackula|9|{{LikesIslands|Bone Island}}|Floogull|9|{{LikesIslands|Amber Island}}|Boskus|9|{{LikesIslands|Amber Island}}|Edamimi|9|{{LikesIslands|Amber Island}}|PongPing|9|{{LikesIslands|Amber Island|mystery=true}}|Cold Globe|16|{{LikesIslands|Bone Island}}|Thumpies Totem, Too|10|{{LikesIslands|Bone Island}}|Star Rocks|12|{{LikesIslands|Bone Island|mystery=true}}|starrocks=Bone Island}}
+
+''Note: On Amber Island, all of Incisaur's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Incisaur's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Incisaur|Floogull|{{LikesIslands|Amber Island}}|Boskus|{{LikesIslands|Amber Island}}|Tring|{{LikesIslands|Amber Island}}|Tuskski|{{LikesIslands|Amber Island}}|Rare Incisaur||Rare Flowah|{{LikesIslands|Amber Island}}|Rare Repatillo|{{LikesIslands|Amber Island}}|Rare Drummidary|{{LikesIslands|Amber Island}}|Epic Whaddle|{{LikesIslands|Amber Island}}|Epic Woolabee|{{LikesIslands|Amber Island}}|Epic Flum Ox||Epic PongPing|{{LikesIslands|Amber Island}}|Epic Tiawa|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Incisaur|Amiable Alebrije|Beat Hereafter}}||30 {{Diamonds}}||56,250 {{Coins}}<br>1 {{Relics}}||October 30th, 2024<br>{{Version|4.5.0}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Pladdie|1|Thumpies|5|Bowgart|5|Whaddle|2|Repatillo|1|Bridg-it|1|Dandidoo|6|Maw|6|Stogg|4|Boskus|4|Denchuhs|1|Kayna|2}}
+{{DiamondFilling|Amber|1,520|58}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Bone Island====
+{{IncomeTable|Coins
+|20|25|30|35|40|21,850
+|31|38|46|54|62|34,336
+|48|60|72|84|96|53,065
+|64|80|96|112|128|70,233
+|80|100|120|140|160|87,401
+|96|120|144|168|192|104,569
+|112|140|168|196|224|121,737
+|129|161|193|225|258|140,466
+|145|181|217|253|290|157,634
+|161|201|241|281|322|174,802
+|177|221|265|309|354|191,970
+|193|241|289|337|386|209,138
+|210|262|315|367|420|227,867
+|226|282|339|395|452|245,035
+|242|302|363|423|484|262,432
+|254|317|381|444|508|275,554
+|264|330|396|462|528|286,466
+|272|340|408|476|544|294,659
+|278|347|417|486|556|300,670
+|281|351|421|491|562|303,977
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.96|2.45|2.94|3.43|3.92|2
+|2.10|2.63|3.15|3.68|4.20|2
+|2.17|2.71|3.26|3.80|4.34|3
+|2.25|2.81|3.38|3.94|4.50|3
+|2.33|2.91|3.50|4.08|4.66|3
+|2.41|3.01|3.62|4.22|4.82|3
+|2.49|3.11|3.74|4.36|4.98|3
+|2.58|3.23|3.87|4.52|5.16|3
+|2.67|3.34|4.01|4.67|5.34|3
+|2.76|3.45|4.14|4.83|5.52|3
+|2.86|3.58|4.29|5.01|5.72|3
+|2.96|3.70|4.44|5.18|5.92|3
+|3.07|3.84|4.61|5.37|6.14|4
+|3.17|3.96|4.76|5.55|6.34|4
+|3.28|4.10|4.92|5.74|6.56|4
+|3.40|4.25|5.10|5.95|6.80|4
+|3.52|4.40|5.28|6.16|7.04|4
+|3.64|4.55|5.46|6.37|7.28|4
+|3.77|4.71|5.66|6.60|7.54|4
+|3.90|4.88|5.85|6.83|7.80|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+<gallery>
+IncisaurIdle.gif|[[Idle Animations|Idle animation]]
+MutedIncisaur.gif|[[Mute]]d Incisaur
+Incisaur Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Amber Island Wave 10 Release Promo.png|Release Promo
+Sticker 114 (Stick(l)er for Detail).png|Sticker 114 (Stick(l)er for Detail)
+</gallery>
+
+==Notes==
+*Incisaur's name is derived from incisor (a tooth) and the suffix "-saur" as in dinosaur.
+*Incisaur was the last Fire Quad-Element Monster to be added to the original game.
+*Despite Incisaurs being reptilian, their front teeth resemble the teeth that rodents have.
+*Incisaur's saliva acts as natural toothpaste, meaning that whenever Incisaur bites its teeth, it's also brushing them, so Incisaur has the most healthy teeth in the Monster World.
+*When Incisaur initially released, there were no Monsters that liked it. This was fixed with the release of Wave 12.
+*On Incisaur's initial release, its back legs would disappear whenever it played its sound on Amber Island.
+*Incisaur is one of only two Monsters to have both the [[Plant Element]] and the [[Cold Element|Cold Element]] on [[Bone Island|Bone Island]]. The other is [[Gnarls]].
+*Incisaur has the least complex musical score of any Monster (aside from maybe [[Tring]]), not including the [[Glowbes]], which do not make ''any'' sound at ''all''.
+*Incisaur, [[Thrumble]], and [[Flum Ox]] all inhabit the same Islands, even in [[Dawn of Fire]].
+**All three also share every Island with [[Phangler]].
+*Incisaur, [[Bisonorus]], and [[Sneyser]] had the most design changes between My Singing Monsters and Dawn of Fire out of the game's returning [[Fire Monsters]].
+*Incisaur, [[PongPing]], and [[Tuskski]] were available from the start of [[Cloverspell]] 2023 (March 8th) to the start of [[Perplexplore]] 2023 (May 17th). This 70-day-long period was the longest time that a group of [[Vessels]] has ever been available (not counting [[Kayna|Kayna's]] Vessel).
+*Incisaur is the third Monster to be based on a non-avian dinosaur, with the first being [[T-Rox]] and the second being [[Stogg]].
+*Incisaur has broken three patterns:
+**The Amber Island Quint Mystery Like pattern, where every Amber Island Quint's Mystery Like would be the Quint released after it. Candelavra's Mystery Like is Bowhead, Bowhead's Mystery Like is Drummidary, and Drummidary's Mystery Like is Tuskski. However, Tuskski's Mystery Like is Incisaur.
+**The Amber Island Rare Quad pattern, where every Amber Island Quad would get its Rare variant in the same order they were added to Amber Island. The pattern applied to Rare Yelmut, Rare Flum Ox, Rare Krillby, Rare Edamimi, Rare PongPing, and Rare Tiawa. However, Rare Incisaur was released before Rare Bisonorus, even though Bisonorus was added to Amber Island before Incisaur.
+**The Magical Island Fire Expansion pattern, where every Fire Expansion Monster on a Magical Island would have all the non-Magical base Elements of their respective Island. This pattern applies to every Magical Island Fire Expansion Monster besides Incisaur and Tiawa, as Incisaur lacks the Earth Element despite being on Bone Island, and Tiawa lacks the Plant Element despite being on Light Island. If Incisaur and Tiawa switched Magical Islands, this pattern could continue.
+
+{{Navbox Monsters|Fire|Quad}}
+[[Category:Fire Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Plant Element]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Common Monsters]]
+[[Category:Amber Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Unbreedable]]
+[[Category:Bone Island]]
+[[Category:4 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Зубозавр]]

@@ -1,0 +1,108 @@
+{{Infobox Monster
+|title              = Epic Boodoo
+|image              = Epic Boodoo.png
+|element1           = Shadow
+|element2           = Crystal
+|class              = Epic
+|subclass           = Ethereal
+|egg                = {{Egg|Epic Boodoo}}
+|msm portrait       = Epic Boodoo
+|release date       = 2023-10-25
+|release version    = 4.1.0
+|island(s)          = {{IslandsList|Ethereal Island}}{{IslandsList|upcoming=true|Shadow Islet|Crystal Islet}}
+|available          = Level 9
+|beds required      = 10
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Fung Pray|The Thunker|Floofy Nest|Bingo Bango Bongos}}
+|buying price gem   = 3,500
+|placement xp       = 110,000
+|selling price shard= 2,400
+|monster names      = {{List|infobox=True|Alh'az|Cast'aigne|Derle'th|Diggian|D'unwich|Nyarla|Ph'aï|Quab'bin|Th'oth|Zadok}}
+|first discovered   = StarUp
+|regular version    = {{Imagelink|Boodoo}}
+|rare version       = {{Imagelink|Rare Boodoo}}
+}}
+{{Quote|Remember how we said that a [[Boodoo|Boodoo's]] uncanny appearance is actually at odds with its gentle disposition? Well, forget all that as far as the Epic Boodoo is concerned - it's every bit as frightening as its exterior would suggest. This Monster is able to gaze at the starscape and be granted visions of deep space horrors, and which in turn lead to mutations of its own attributes. One of the most distressing aspects of this [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal]] is its 'spacesuit' - it's not actually a suit at all, but a form of mimetic camouflage that is meant to disorient and disguise its true form.|Monster Bio}}
+
+==Description==
+'''Epic Boodoo''' is a Double-Element [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal Monster]] that is found on [[Ethereal Island]]. It was added alongside [[Rare Viveine]] on October 25th, 2023, during [[version 4.1.0]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Kazilleon]] and [[Bellowfish]]. By default, its breeding time is 1 day and 18 hours long. Like all Epic Ethereals, Epic Boodoo has a high Shard production. Also note, that unlike their Common and Rare variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Boodoo''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an Epic Boodoo.
+{{BreedingCombo|Kazilleon|Bellowfish|note=Epic Boodoo's [[Breeding Times|breeding time]] is the same as both Kazilleon and Bellowfish}}
+
+===Availability===
+{{Availability|Epic Ethereal}}
+
+==Likes==
+{{MonsterLikes|Epic Boodoo|Fung Pray|9||The Thunker|30||Floofy Nest|24||Bingo Bango Bongos|7|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|48
+|8|10|12|14|16|75
+|12|15|18|21|24|116
+|16|20|24|28|32|154
+|20|25|30|35|40|192
+|24|30|36|42|48|230
+|28|35|42|49|56|268
+|32|40|48|56|64|309
+|36|45|54|63|72|347
+|40|50|60|70|80|385
+|44|55|66|77|88|423
+|48|60|72|84|96|461
+|52|65|78|91|104|502
+|56|70|84|98|112|540
+|60|75|90|105|120|578
+|63|78|94|110|126|607
+|65|81|97|113|130|631
+|67|83|100|117|134|649
+|68|85|102|119|136|662
+|69|86|103|120|138|669
+}}
+
+===Feeding Monsters===
+{{Feeding|40}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicBoodooIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicBoodoo.gif|[[Mute]]d Epic Boodoo
+Epic Boodoo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Boodoo Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+Rare Viveine and Epic Boodoo Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*Epic Boodoo was teased in the Spooktacle 2023 [[Login Screen|loading screen]] a week before its release.
+*Epic Boodoo references and takes inspiration from [[wikipedia:Lovecraftian_horror|Lovecraftian horror]], which is sometimes referred to as cosmic horror. More specifically it seems to be based on [[wikipedia:Cthulhu|Cthulhu]], judging by the tentacles and dragon wings, both features the creature possesses.
+*Epic Boodoo may also be a reference to the titular alien from the movie [[wikipedia:Predator_(franchise)|Predator]], due to both possessing huge mandibles, both having a cosmic background, and both being able to mimic others in order to disorient and disguise.
+*Epic Boodoo is the only Epic Monster to have the same breeding time as its Common variant.
+**It is also the only Epic Monster to have the same breeding time as both of its breeding parents on an Island, making it impossible to tell if an Epic Boodoo breeding attempt is successful until the Breeding Structure is finished breeding.
+***This is because of its mimetic camouflage and its ability to disguise itself among the other Ethereals.
+
+{{Navbox Monsters|Ethereal|Double|Epic}} 
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Shadow Element]]
+[[Category:Crystal Element]]
+[[Category:Ethereal Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Буду#Эпический]]

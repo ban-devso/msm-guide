@@ -1,0 +1,133 @@
+{{Infobox Monster
+|title                 = Sporerow
+|image                 = Sporerow.png
+|element1              = Dream
+|element2              = Mythical
+|class                 = Mythical
+|egg                   = {{Egg|Sporerow}}
+|msm portrait          = Sporerow
+|release date          = 2022-09-28
+|release version       = 3.7.1
+|island(s)             = {{IslandsList|Mythical Island}}
+|available             = Level 12
+|beds required         = 4
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Yawstrich|Inverdigus Fern|Orb of Aklino|Optiglowbe}}
+|liked by              = {{LikesList|Rare Sporerow|Epic G'joob|Epic Pinghound}}
+|buying price gem      = 750
+|discount price gem    = '''50% Off:'''<br>375
+|selling price coin    = 562,500
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Abert|Baird|Brewer|Cassin|Flavig|Oreo|Rufous|Springus|Tacaruna|Tocuyo|Tumbes|Vesper|Worthen|Zapata}}
+|first discovered      = <nowiki>#</nowiki>FV brunorzm
+|rare version          = {{imagelink|Rare Sporerow}}
+|epic version          = {{imagelink|Epic Sporerow}}
+}}
+{{Quote|Plucked from the [[Air Island|Air]] [[Yawstrich|Mythical's]] bird-brained imagination, the Sporerow manifested from an imaginative mist into a thumping force. This [[Mythical Monsters|Dreamythical]] will 'caw to arms' fungal hangers-on dubbed Shroomites to come together in an instinctive anthem that feels almost primal. As host to many other creatures and with room to spore... ahem, spare... this generous monster is the gift that keeps on giving.|Monster Bio}}
+==Description==
+'''Sporerow''' is a Dreamythical Monster exclusive to [[Mythical Island]]. It was added alongside [[Cataliszt]] on September 28th, 2022, during [[version 3.7.1]]. It is best obtained by breeding [[Cataliszt]] and [[Yawstrich]]. By default, its breeding time is 1 day and 13 hours long. Sporerow has a low Coin production compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island. The [[Goals|Goal]] for placing your first Sporerow rewards the player with 10 {{Diamonds}}.
+
+==Song==
+Audio Samples:
+
+Main instrument (Memory Game): [[File:Sporerow Memory Sample.mp3]]
+
+Taiko Drum: [[File:Sporerow Slam.mp3]]
+
+Instrument: Darbuka Drum or Tabla (unknown but assumed), Taiko Drum
+
+The instrument used to create Sporerow's rapid percussion is currently unknown. The deep hits in its third and fourth tracks, however, are done with taiko drums.
+
+{{VSTHeader}}
+;Taiko Drum (Track 3)
+VST: PLAY/Opus<br>
+Sound library: EastWest Stormdrum 2<br>
+Path: Sound Design Percussion<br>
+Preset: Godzilla Hits
+
+;Taiko Drum (Track 4)
+VST: PLAY/Opus<br>
+Sound library: EastWest Stormdrum 3<br>
+Path: Taiko Family<br>
+Preset: 60in Hira Daiko
+
+;Effects
+Effects: kHs Distortion and kHs Comb Filter
+
+The actual presets used for Sporerow's rhythm tracks has yet to be discovered.
+
+==Breeding==
+To breed Sporerow, you need to breed [[Cataliszt]] and [[Yawstrich]]. Note that it is not a 100% success rate, but the chances can be increased with [[Wishing Torch|Wishing Torches]].
+{{BreedingCombo|Cataliszt|Yawstrich|note=Can also result in an [[Epic G'joob]] or an [[Epic Wheezel]] if available}}
+
+==Likes==
+{{MonsterLikes|Sporerow|Yawstrich|9||Inverdigus Fern|25||Orb of Aklino|20||Optiglowbe|10|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Sporerow|Rare Sporerow||Epic G'joob||Epic Pinghound}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|9,028
+|14|17|21|24|28|14,187
+|22|27|33|38|44|21,925
+|29|36|43|50|58|29,018
+|36|45|54|63|72|36,111
+|43|53|64|75|86|43,204
+|50|62|75|87|100|50,297
+|58|72|87|101|116|58,035
+|65|81|97|113|130|65,128
+|72|90|108|126|144|72,221
+|79|98|118|138|158|79,314
+|86|107|129|150|172|86,407
+|94|117|141|164|188|94,145
+|101|126|151|176|202|101,238
+|108|135|162|189|216|108,426
+|113|141|169|197|226|113,847
+|117|146|175|204|234|118,355
+|120|150|180|210|240|121,740
+|122|152|183|213|244|124,223
+|123|153|184|215|246|125,589
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+SporerowIdle.gif|[[Idle Animations|Idle animation]]
+MutedSporerow.gif|[[Mute]]d Sporerow
+Sporerow Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+
+===Other===
+<gallery>
+National Mushroom Day.png|National Mushroom Day
+</gallery>
+
+==Notes==
+*Sporerow's name seems to be derived from the words "spore" and "sparrow."
+*Sporerow was the first [[Dream Element|Dreamythical]] Monster added to the game.
+*Like other Dreamythicals, Sporerow's income at level 1 is 9,028 Coins ({{Coins}}), which is a reference to its release date.
+*Episode 1 of [[Quick Questions]] with [[Tyson McGavin|Monster-Handler Tyson]] reveals that the Sporerow and its Shroomites come into being at the same time and never separate due to their symbiotic relationship.
+*Unlike other Dreamythical biographies, Sporerow's does not explain the origin or reasoning of its appearance. This is also the case with [[Bleatnik]].
+
+{{Navbox Monsters|Mythical|Double}}
+[[Category:Mythical Island]]
+[[Category:Mythical Monsters]]
+[[Category:Dream Element]]
+[[Category:Double Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Mythical Element]]
+[[Category:Endemic Monsters]]
+[[Category:4 Beds]]
+[[ru:Споробей]]

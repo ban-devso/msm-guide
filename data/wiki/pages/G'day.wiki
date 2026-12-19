@@ -1,0 +1,160 @@
+{{Infobox_Monster
+|title               = G'day
+|image               = <gallery>
+G'day.png|Current
+G'day (Old).png|Old
+</gallery>
+|element1            = Psychic
+|element2            = Bone
+|element3            = Light
+|class               = Magical
+|egg                 = {{Egg|G'day}}
+|msm portrait        = G'day
+|release date        = 2021-06-23
+|release version     = 3.2.0
+|island(s)           = {{IslandsList|Magical Sanctum}}
+|available           = Level 9
+|beds required       = 3
+|size                = 3 x 3
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Osstax|Mountain Morsel|Thumpies Totem|Inverdigus Fern}}
+|liked by            = {{LikesList|Osstax|Rare G'day|Epic Clackula}}
+|buying price gem    = 400
+|selling price shard = 200
+|placement xp        = 100,000
+|monster names       = {{List|infobox=True|Arnham|Blana|Dakky|Darga|Gurruw|Kakadou|Kermer|Manda|Mayko|Yawlngu}}
+|first discovered    = skipper7777
+|rare version        = {{Imagelink|Rare G'day}}
+}}
+{{Quote|Crikey! No one can argue that G'day is a supremely cool Monster, but its origin is hotly debated. Could it be that forebears of [[Plant Island|Plant Island's]] [[G'joob]] got swept up in an [[Ethereal Monsters|Ethereal]] interdimensional portal and landed in the [[Pocket Dimension|pocket dimension]]? Or maybe it's the other way around, and G'day came first and somehow migrated to the main dimension at an unspecified time. So which is it? [[Mythical Monsters|Mythical]] or [[Magical Monsters|Magical]]? G'day is definitively Magical... but with just a hint of Mythical for good measure!|Monster Bio}}
+
+==Description==
+'''G'day''' is a Triple-Element [[Magical Monsters|Magical Monster]] exclusive to [[Magical Sanctum]]. It was added alongside [[Epic Stogg]] on June 23rd, 2021, during [[version 3.2.0]]. It is best obtained by breeding [[Xyster]] and [[Fluoress]]. By default, its breeding time is 1 day and 6 hours hours long. As a Triple-Elemental, G'day does not have a high Shard production. The [[Goals|Goal]] for placing your first G'day rewards the player with 5 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample:[[File:G'day Memory Sample.mp3]]
+
+Instrument: Didgeridoo
+
+G'day produces a didgeridoo sound.
+
+===Note Sheet===
+{| class="fandom-table"
+!Island
+!Notes
+|-
+|{{IslandLink|Magical Sanctum}}
+|Track 1: E3... E3...'''.'''
+Track 2: E3, D3 E3... E3, D3 C3, D3.
+|}
+'''...''' - When G'day plays a sustained note.
+{{VSTHeader}}
+VST: PLAY<br/>
+Sound library: EastWest Goliath<br/>
+Path: Ethnic Pitched<br/>
+Preset: Didgeridoo
+
+==Breeding==
+G'day can be bred using a combination of the [[Psychic Element|Psychic]] ({{Psychic}}), [[Bone Element|Bone]] ({{Bone}}), and [[Light Element|Light]] ({{Light}}) Elements. Possible combination(s):
+{{BreedingCombo|Roarick|Theremind|Top}}
+{{BreedingCombo/Entry|Cahoot|Clackula}}
+{{BreedingCombo/Entry|Xyster|Fluoress|End}}
+:''Of these, [[Xyster]]+[[Fluoress]] is the best combination, as it has the shortest wait time per failed attempt.''
+
+G'day can also be bred in a breeding failure. Some combinations that result in a G'day in a breeding failure include:
+{{BreedingCombo|G'day|Enchantling|Top}}
+{{BreedingCombo/Entry|G'day|Rare G'day|End}}
+(Best choices, 100% chance of a G'day if [[Rare G'day]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Floot Fly|Enchantling}}
+{{UsedInBreeding/Entry|Floot Fly|Rare Enchantling}}
+{{UsedInBreeding/Entry|Larvaluss|Rare Theremind}}
+{{UsedInBreeding/Entry|Larvaluss|Rare Clackula}}
+{{UsedInBreeding/Entry|Frondley|Rare Fluoress}}
+{{UsedInBreeding/Entry|Frondley|Rare Theremind}}
+{{UsedInBreeding/Entry|Mushaboom|Rare Fluoress}}
+{{UsedInBreeding/Entry|Mushaboom|Rare Clackula}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|G'day|Osstax|9||Mountain Morsel|10||Thumpies Totem|14||Inverdigus Fern|25|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|G'day|Osstax||Rare G'day||Epic Clackula}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|4|5|6|7|8|29
+|5|6|7|8|10|46
+|7|8|10|12|14|71
+|9|11|13|15|18|94
+|12|15|18|21|24|117
+|15|18|22|26|30|140
+|17|21|25|29|34|163
+|20|25|30|35|40|188
+|22|27|33|38|44|211
+|24|30|36|42|48|234
+|26|32|39|45|52|257
+|28|35|42|49|56|280
+|31|38|46|54|62|305
+|33|41|49|57|66|328
+|35|43|52|61|70|351
+|37|46|55|64|74|369
+|38|47|57|66|76|384
+|39|48|58|68|78|395
+|40|50|60|70|80|403
+|40|50|60|70|80|407
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+===In-Game===
+<gallery>
+G'dayIdle.gif|[[Idle Animations|Idle animation]]
+MutedG'day.gif|[[Mute]]d G'day
+G'day Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+G'day Discovery Screen (Old).png|Discovery Screen (Old design)
+Sticker 89 (Sticker Symphony).png|Sticker 89 (Sticker Symphony)
+G'day Release Promo.jpg|Release Promo
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - G'day (6.24.23).jpg|G'day presenting the Monsterple Choice pop quiz
+T-Day.png|T-Day, replacing T-Pain in the [[Fyre Oasys Festyval]].
+</gallery>
+
+==Notes==
+*G'day’s name comes from the Australian greeting "g'day", a shortened form of "good day", and also nods to [[G'joob]].
+**In addition to this, the instrument G'day plays, the didgeridoo, is of Aboriginal Australian origin, and the predominately Australian expression "Crikey" is used in its bio.
+*G'day was the last Triple-Element Monster released on [[Magical Sanctum]].
+**Ironically, it is the first Triple-Element Monster on Magical Sanctum to receive a [[Rare G'day|Rare Variant]].
+*G'day is the second monster to extend the song (the first being [[Cahoot]]), as well as the first to gain access to the formerly known "secret verse".
+*G'day was hinted at in Episode 6 of [[My Singing Monsters: Fandemonium]]. When [[Mammott]] was asked about the future of the Mythical Monsters, it said that "a future undiscovered Monster on a certain recently-discovered Island might hold a clue." Mammott is shown to be referring to G'day, due to its resemblance to G'joob.
+*G'day and G'joob have the same Decorations as likes: the [[Thumpies Totem]], the [[Mountain Morsel]], and the [[Inverdigus Fern]]. This also occurs with [[Quarrister]] and [[Floot Fly]].
+**G'day is with G'joob in the [[Version_History/3.0#Version_3.2.0|3.2]] loading screen, further referencing their relation.
+*While Monsters with complex elemental configurations don't always represent each of their elements, G'day is oddly the only [[Light Element]] Monster to not produce light in any way, shape, or form.
+*G'day is the very first brass-instrument Monster to make its series debut in the [[My Singing Monsters (game)|original My Singing Monsters]], as [[Floogull]], [[Sooza]], and [[Hornacle]] all made their series debut in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]].
+**Additionally, since [[Tuskski]] and [[Strombonin]] were later added to Dawn of Fire after their debut in the original game, G'day is the only brass-instrument Monster to ''not'' appear in Dawn of Fire.
+*When G'day was first released on mobile, it had a slightly different appearance. Its hair was less detailed, its mouth had no boils, the spots on its arms were orange, and more of its mouth was orange.
+
+{{Navbox Monsters|Magical|Triple}}
+[[Category:Magical Sanctum]]
+[[Category:Magical Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Bone Element]]
+[[Category:Light Element]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Psychic Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:3 Beds]]
+[[ru:Гу-Дэй]]

@@ -1,0 +1,125 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Cloverspell
+|class              = Rare
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2023-09-13
+|release version    = 4.0.0
+|island(s)          = {{IslandsList|Faerie Island|Seasonal Shanty|Mirror Faerie Island}}
+|available          = Level 9
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Ffidyll|Squeed Statue|Tub Fountain|Wild Bagpipe}}
+|buying price gem   = '''Faerie:'''<br>500
+|buying price gem 2 = '''Seasonal:'''<br>625
+|selling price coin = 375,000
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Bacmeth|Blakkat|Infaustus|Laddund|Marbea|Mirrbeak|Shuutab|Spilsalt|Steplyn|Umbrins}}
+|first discovered   = heir
+|regular version    = {{Imagelink|Ffidyll}}
+|epic version       = {{Imagelink|Epic Ffidyll}}
+}}
+{{Quote|Monsters are naturally superstitious creatures, and perhaps none moreso than the Rare Ffidyll. In a departure from the carefree, fun-loving disposition of its [[Ffidyll|Common cousin]], this Monster is on the skittish side, and constantly on the lookout for any bad luck that may befall it. It's also a believer in the power of 'opposites' holding sway over one's fortunes - so while it can be coaxed out of hiding during [[Cloverspell]], the Rare Ffidyll is actually most at ease at the [[Out of Season Events|opposite end of the calendar]] around the autumnal equinox.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Cloverspell]] season and is found on [[Faerie Island]] and [[Seasonal Shanty]]. It was added on September 13th, 2023, during [[version 4.0.0]]. As a Rare Seasonal Monster, it is only available at certain times across all Islands. On Faerie Island, it is best obtained by breeding [[Pladdie]] and [[Floot Fly]]. By default, its breeding time is 1 day, 7 hours, and 45 minutes long. {{PAGENAME}} has a high Coin production.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to Seasonal Shanty once fed to level 15, or bred with the same combination as its Common counterpart. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}}, like all [[Seasonals]], is only available for breeding during short time periods announced in the game. It can be bred in the same way as a Common [[Ffidyll]]. The combinations are:
+{{BreedingCombo|header=True|island=Faerie Island|Pladdie|Floot Fly|Top|note=Can also result in an [[Epic PongPing]] if available.}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Schmoochle|Blabbit|End|note=Can also result in an [[Epic Punkleton]] if available.}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+Additionally, on [[Seasonal Shanty]], breeding [[Ffidyll]] with any other Monster can result in a {{PAGENAME}}. In particular:
+{{BreedingCombo|Ffidyll|Monculus}}
+*''Best choice, higher chance to produce Ffidyll, may result in an [[Epic Viveine]] if available''
+{{BreedingCombo|Ffidyll|Spurrit}}
+*''Best choice if Epic Viveine is available''
+{{BreedingCombo|Ffidyll|Punkleton}}
+*''Lowest breeding time, lower chance to produce Ffidyll''
+
+Ffidyll + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in a {{PAGENAME}}. Ffidyll + [[Spurrit]] and Ffidyll + [[Gobbleygourd]] are also good combinations, but they have slightly longer waiting times compared to Ffidyll + Monculus.
+
+Once a {{PAGENAME}} is obtained, breeding it with a Common Ffidyll can make it easier to breed another {{PAGENAME}}.
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Ffidyll|9||Squeed Statue|16||Tub Fountain|26||Wild Bagpipe|7|{{LikesIslands|mystery=true}}}}
+
+''Note: On Faerie Island, [[Ffidyll]] is only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|12|15|18|21|24|2,304 
+|19|23|28|50|38|3,621
+|29|36|43|50|58|5,596
+|38|47|57|66|76|7,406
+|47|58|70|82|94|9,216
+|56|70|84|98|112|11,026
+|65|81|97|113|130|12,836
+|75|93|112|131|150|14,811
+|84|105|126|147|168|16,621
+|93|116|139|162|186|18,431
+|102|127|153|178|204|20,241
+|111|138|166|194|222|22,051
+|121|151|181|211|242|24,026
+|130|162|195|227|260|25,836
+|139|173|208|243|278|27,670
+|146|182|219|255|292|29,054
+|152|190|228|266|304|30,205
+|156|195|234|273|312|31,069
+|159|198|238|278|318|31,703
+|161|201|241|281|322|32,052
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareFfidyllIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareFfidyll.gif|[[Mute]]d Rare Ffidyll
+Rare Ffidyll Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 21 (Sticker Symphony).png|Sticker 21 (Sticker Symphony)
+Rare Ffidyll Release Promo.png|Release Promo
+Cloverspell 2024 A Rare Fortune Sale Promo.png|"A Rare Fortune" Sale Promo
+</gallery>
+
+===Other===
+<gallery>
+Rare Ffidyll Teaser.gif|Teaser
+The Exploratory Compendium of Monstrology S1E5|[[The Exploratory Compendium of Monstrology]]
+Pop Quiz - Rare Ffidyll (9.16.23).jpg|Rare Ffidyll presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Like all Rare Aux. Seasonals, {{PAGENAME}} was released 6 months after its Seasonal Event.
+*Rare Ffidyll's bio states that, as opposed to Ffidyll appearing around the vernal equinox, it appears around the autumnal equinox, which is a day in autumn where the day and night are of equal length. This is a reference to its release, as mentioned above.
+*Its fiddle is based on celtic knots.
+
+{{Navbox Monsters|Seasonal|Aux|Rare}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Faerie Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[ru:Склеверипка#Редкий]]

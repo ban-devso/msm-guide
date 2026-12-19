@@ -1,0 +1,334 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = PomPom
+|image               = PomPom.png
+|element1            = Air
+|element2            = Earth
+|element3            = Cold
+|class               = Natural
+|egg                 = {{Egg|PomPom}}
+|msm portrait        = PomPom
+|clubbox portrait    = PomPom
+|release date        = 2012-09-12
+|release version     = 1.0.2
+|island(s)           = {{IslandsList|Air Island|Earth Island|Shugabush Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Air Island|Mirror Earth Island}}
+|available           = Level 7
+|beds required       = 3
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Fwog|Dandidoo|Shugarock|Directions to Nowhere|Bottomless Pit|Toob}}
+|liked by            = {{LikesList|Fwog|Dandidoo|Schmoochle|Shugabuzz|Rare PomPom|Rare Mammott}}
+|buying price gem    = 50
+|buying price gem 2  = '''Shugabush:'''<br>500
+|buying price coin 4 = '''Composer:'''<br>8,000
+|buying price gem 3  = '''Colossingum:'''<br>60
+|selling price coin  = 18,750
+|selling price coin 2= '''Composer:'''<br>6,000
+|costumes            = {{CostumesList|Pom-Mohawk|Fantasy Wings|'Borg Booties|1derland Rabbit|On the Bleachers|Fandemonium Uniform|Playground Moody|Playground Candy Cane|Offworld Outfit|Homecoming Queen|Not So Mid Summer|Drop-Dead Gorg|M-Pop Leader|Flower Tie-dye|Bubblegum Lollipop}}
+|placement xp        = 11,000
+|monster names       = {{List|infobox=True|Abra|Beulah|Buffy|Cheery|Flossy|Giselle|Hressa|Kimmy|Lovey|Nicci|Pinky|Shelby|Smooch|Tilden|Toorie}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare PomPom}}
+|epic version        = {{Imagelink|Epic PomPom}}
+|dawn of fire version= {{Imagelink/DoF|PomPom|Young|size=60px}}
+|composer version    = {{Imagelink|PomPom|Composer|size=60px}}
+|playground version  = {{Imagelink|PomPom|Playground|size=60px}}
+|karaoke version     = {{Imagelink|PomPom|Karaoke|size=60px}}
+|act(s)=* [[Pomily Family Band]]}}
+{{Quote|The PomPom grows brilliant pink plumes by eating only foods that are red. The pelt may grow to be very long. While dancing and emitting its strident cry, the PomPom is an arresting sight.|Monster Bio}}
+
+==Description==
+'''PomPom''' is a Triple-Element Monster that is first unlocked on [[Air Island]]. It was added alongside [[Cybop]], [[Scups]], and [[Riff]] on September 12th, 2012, during [[version 1.0.2]]. It is best obtained by breeding two Monsters that have the combined Elements of [[Earth Element|Earth]], [[Cold Element|Cold]], and [[Air Element|Air]]. By default, its breeding time is 12 hours long. As a Triple-Elemental, PomPom does not have a high Coin production. The [[Goals|Goal]] for placing your first PomPom rewards the player with 75,000 Coins ({{Coins}}). Additionally, placing a PomPom on [[Gold Island]] for the first time rewards the player with 2,000,000 Coins ({{Coins}}).
+
+PomPom can also be found in the [[Clubbox]], being one of the performers of the [[Pomily Family Band]] Act. It will already be present on the stage when first starting the Act.
+
+==Song==
+Memory sample: [[File:PomPom Memory Sample.mp3]]
+
+Pomily Family Band Sample (M-Pop): [[File:PomPom Pomily Family Band Sample (M-Pop Leader).mp3]]
+
+Pomily Family Band Sample (Flower): [[File:PomPom Pomily Family Band Sample (Flower Tie-dye).mp3]]
+
+Pomily Family Band Sample (Bubblegum): [[File:PomPom Pomily Family Band Sample (Bubblegum Lollipop).mp3]]
+
+Voice actress: [[Maggie Park]] (Natural, Gold, Shugabush and Tribal Islands), Anonymous (Pomily Family Band)
+
+PomPom's contribution to an Island's song is a high-spirited vocal cheer that adds to the melody, and differs by Island:
+*Air Island — Hey Nana, Hey Nana, Hey Nana, Hey Na, Hey, Low!
+*Earth Island — Yippee Yay, Yippee Yo, Yippee Yay Yippee Yay Yippee Yo Do.
+*Gold Island — Yippitie Yay, Yippitie Yay, Yippitie Yay; Yippitie Yay, Yippitie Yay, Yippitie Yo / Yo yo yo yo nana, yo yo yo yo yay.
+*Shugabush Island - Gimmie Wop, Gimmie Wop, Gimmie Wop Gimmie Wop Gimmie Wop Wop.
+*Composer Island - Hey! (in varying pitch)
+*Tribal Island - Come on, let's go!
+*Pomily Family Band - Hey Nana, Hey Nana. / Yippitie Yippitie Yippitie Yay; Yippitie Yippitie Yippitie Yo Do. / Come on, let's go! Come on, come on, come on, let's go!
+On [[Air Island]], PomPom plays in the verse with [[Toe Jammer]] and [[Tweedle]], and then in the parts with [[Yawstrich]] and [[Riff]] track 3.
+
+On [[Earth Island]], PomPom plays in the Tweedle verse and duets with [[Hoola]].
+
+On [[Gold Island]], PomPom plays its first track Tweedle and [[Oaktopus]], and then plays its second track at the very end with [[Cybop]].
+
+On [[Shugabush Island]], PomPom does call and response with [[Shugavox]] near the beginning. It also plays in the verse before the percussion cuts out, along with [[Potbelly]] and [[Oaktopus]].
+
+On [[Tribal Island]], PomPom plays small parts throughout most of the song. It duets with [[Congle]].
+
+On [[Mirror Air Island]], PomPom plays in the verse with Yawstrich and at the end of the song with Riff track 3.
+
+On [[Mirror Earth Island]], PomPom plays its second track in the first verse of the song and stops playing when [[Reedling]] comes in. It plays its first track after Reedling cuts out. In the last verse of the song, it plays its second track again.
+
+==Breeding==
+'''PomPom''' can be bred using Monsters that combine to provide all the Elements of [[Air Element|Air]], [[Earth Element|Earth]] and [[Cold Element|Cold]]. Possible combinations:
+{{BreedingCombo|Drumpler|Tweedle|Top}}
+{{BreedingCombo/Entry|Pango|Noggin}}
+{{BreedingCombo/Entry|Cybop|Mammott|End}}
+:''Of these, [[Pango]] + [[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly. [[Drumpler]]+[[Tweedle]] is a close second, because it has low average times in case of failure.''
+
+PomPom can also be bred in breeding failures. Some combinations that result in a PomPom in a breeding failure include:
+{{BreedingCombo|PomPom|Rare PomPom}}
+(Best choice, 100% chance of a PomPom if Rare PomPom is unavailable)
+{{BreedingCombo|PomPom|Riff|Top}}
+{{BreedingCombo/Entry|PomPom|Quarrister|End}}
+(Good choice, 1% chance of a [[Reebro]]/[[Humbug]])
+{{BreedingCombo|PomPom|Noggin}}
+(Good choice, slight chance of PomPom, but Noggin takes 5 seconds)
+
+On [[Shugabush Island]], PomPom must either be purchased with Diamonds or teleported from a Natural Island once it reaches level 15.
+
+There is one breeding combination on Shugabush Island if you already have a PomPom:
+{{BreedingCombo|Shugabush|PomPom}}
+(May result in a [[Shugabush]] or [[Shugitar]]. Can also result in an [[Epic Quibble]] or [[Epic Viveine]] if available)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Toe Jammer|Riff}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Riff}}
+{{UsedInBreeding/Entry|Potbelly|Quarrister}}
+{{UsedInBreeding/Entry|Potbelly|Rare Quarrister}}
+<!-- Ethereals -->
+{{UsedInBreeding/Entry|Riff|Reebro}}
+{{UsedInBreeding/Entry|Riff|Rare Reebro}}
+{{UsedInBreeding/Entry|Quarrister|Humbug}}
+{{UsedInBreeding/Entry|Quarrister|Rare Humbug}}
+<!-- Rare Singles -->
+{{UsedInBreeding/Entry|T-Rox|Rare Noggin}}
+{{UsedInBreeding/Entry|T-Rox|Rare Mammott}}
+{{UsedInBreeding/Entry|Congle|Rare Mammott}}
+{{UsedInBreeding/Entry|Congle|Rare Tweedle}}
+{{UsedInBreeding/Entry|Scups|Rare Tweedle}}
+{{UsedInBreeding/Entry|Scups|Rare Noggin}}
+{{UsedInBreeding/Entry|Clamble|Rare Noggin}}
+{{UsedInBreeding/Entry|Clamble|Rare Mammott}}
+{{UsedInBreeding/Entry|Thumpies|Rare Tweedle}}
+{{UsedInBreeding/Entry|Thumpies|Rare Mammott}}
+{{UsedInBreeding/Entry|Reedling|Rare Tweedle}}
+{{UsedInBreeding/Entry|Reedling|Rare Noggin}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Dandidoo|Epic Shrubb}}
+{{UsedInBreeding/Entry|Shrubb|Epic Cybop}}
+{{UsedInBreeding/Entry|Maw|Epic Scups}}
+{{UsedInBreeding/Entry|Quibble|Epic Riff}}
+{{UsedInBreeding/Entry|Furcorn|Epic Clamble}}
+{{UsedInBreeding/Entry|Fwog|Epic Drumpler}}
+{{UsedInBreeding/Entry|Shugabush|Epic Quibble}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Pango|Hoola}}
+{{UsedInBreeding/Entry|Pango|Rare Hoola}}
+{{UsedInBreeding/Entry|Shugabush|Epic Viveine}}
+{{UsedInBreeding/Entry|Thumpies|Hyehehe}}
+{{UsedInBreeding/Entry|Thumpies|Rare Hyehehe}}
+{{UsedInBreeding/Entry|Shugabush|Shugitar}}
+{{UsedInBreeding/Entry|Scups|Alcordion}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|PomPom|Fwog|7|{{LikesIslands|Air Island}}|Dandidoo|9|{{LikesIslands|Earth Island}}|Shugarock|9|{{LikesIslands|Shugabush Island}}|Directions to Nowhere|9||Bottomless Pit|18||Toob|10|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|PomPom|Fwog|{{LikesIslands|Air Island}}|Dandidoo|{{LikesIslands|Earth Island}}|Shugabuzz|{{LikesIslands|Shugabush Island}}|Schmoochle|{{LikesIslands|Air Island}}|Rare PomPom||Rare Mammott|{{LikesIslands|Shugabush Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|PomPom|Pom-Mohawk}}||'''Full'''<br>56,250 {{Coins}}<br>75 {{Medals}}<br>'''Discounted'''<br>37,500 {{Coins}}||28,125 {{Coins}}||November 9th, 2020<br>{{Version|3.0.2}}
+|-
+|{{Imagelink|PomPom|Fantasy Wings}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||September 21st, 2020<br>{{Version|3.0.0}}
+|-
+|{{Imagelink|PomPom|On the Bleachers}}||'''Full'''<br>37 {{Diamonds}}<br>'''Discounted'''<br>25 {{Diamonds}}||18,750 {{Coins}}||July 10th, 2025<br>{{Version|4.8.4}}
+|-
+|{{Imagelink|PomPom|'Borg Booties}}||'''Full'''<br>45 {{Diamonds}}<br>'''Discounted'''<br>30 {{Diamonds}}||56,250 {{Coins}}||October 23rd, 2020<br>{{Version|3.0.2}}
+|-
+|{{Imagelink|PomPom|Fandemonium Uniform}}||'''Full'''<br>56,250 {{Coins}}<br>75 {{Medals}}<br>'''Discounted'''<br>37,500 {{Coins}}||18,750 {{Coins}}||March 26th, 2021<br>{{Version|3.0.5}}
+|-
+|{{Imagelink|PomPom|Playground Moody}}||10 {{Diamonds}}||18,750 {{Coins}}||November 10th, 2021<br>{{version|3.3.2}}
+|-
+|{{Imagelink|PomPom|Playground Candy Cane}}||15 {{Diamonds}}||28,125 {{Coins}}||September 18th, 2024<br>{{Version|4.4.0}}
+|-
+|{{Imagelink|PomPom|1derland Rabbit}}||Complete "Feast-Ember" in [[Sticker Album|Stick(l)er for Detail]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||September 2nd, 2026<br>{{Version|5.7.0}}
+|-
+|{{Imagelink|PomPom|Offworld Outfit|Spooktacle}}||25 {{Diamonds}}||45,875 {{Coins}}||October 13th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|PomPom|Homecoming Queen|Season of Love}}||25 {{Diamonds}}||45,875 {{Coins}}||February 1st, 2023<br>{{Version|3.8.2}}
+|-
+|{{Imagelink|PomPom|Not So Mid Summer|SummerSong}}||25 {{Diamonds}}||45,875 {{Coins}}||July 9th, 2025<br>{{version|4.8.4}}
+|-
+|{{Imagelink|PomPom|Drop-Dead Gorg|Beat Hereafter}}||25 {{Diamonds}}||45,875 {{Coins}}||November 1st, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|PomPom|M-Pop Leader}}||Reach Hype level 2 in [[Pomily Family Band]]||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|PomPom|Flower Tie-dye}}||Reach Hype level 18 in [[Pomily Family Band]]||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|PomPom|Bubblegum Lollipop}}||Reach Hype level 20 in [[Pomily Family Band]]||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|  8| 10| 12| 14| 16| 2,880
+| 13| 16| 19| 22| 26| 4,608
+| 19| 23| 28| 33| 38| 6,912
+| 26| 32| 39| 45| 52| 9,216
+| 32| 40| 48| 56| 64|11,520
+| 38| 47| 57| 66| 76|13,824
+| 45| 56| 67| 78| 90|16,128
+| 51| 63| 76| 89|102|18,432
+| 58| 72| 87|101|116|20,736
+| 64| 80| 96|112|128|23,040
+| 70| 87|105|122|140|25,344
+| 77| 96|115|134|154|27,648
+| 83|103|124|145|166|29,952
+| 90|112|135|157|180|32,256
+| 96|120|144|168|192|34,560
+|100|125|150|175|200|36,288
+|104|130|156|182|208|37,739
+|107|133|160|187|214|38,871
+|110|137|165|192|220|39,649
+|111|138|166|194|222|40,045
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Bona-Petite|6|Blipsqueak|4|Dwumrohl|4|Gheegur|4|Thwok|4|Poewk|1|Monculus|1}}
+{{ZappingEggs|Celestials|Attmoz|3|Glaishur|3|Torrt|3|Galvana|3|Scaratar|1|Vhamp|1}}
+{{ZappingEggs|Adult Celestials|Adult Glaishur|2|Adult Vhamp|2|Adult Galvana|2|Adult Scaratar|2|Adult Torrt|2|Adult Attmoz|2}}
+{{ZappingEggs|Vessels|end=True|Kayna|6|Sooza|5|Ziggurab|2|Edamimi|5|Tiawa|5|Drummidary|1|Tuskski|1}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+PomPomIdle.gif|[[Idle Animations|Idle animation]]
+MutedPomPom.gif|[[Mute]]d PomPom
+PomPom Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+PomPom Costume Egg.gif|A PomPom egg with a costume
+System Message Colossingum Hiatus (August 2022).png|PomPom in Colossingum hiatus notice
+PosePomPom.png|A Pose Pompom hits on the [[Clubbox|Clubbox]]
+</gallery>
+===Stickers===
+<gallery>
+Sticker 1 (Sticker Symphony).png|Sticker 1 (Sticker Symphony)
+Sticker 7 (Sticker Symphony).png|Sticker 7 (Sticker Symphony)
+Sticker 75 (Sticker Symphony).png|Sticker 75 (Sticker Symphony)
+Sticker 137 (Summery Stickers).png|Sticker 137 (Summery Stickers)
+Sticker 115 (Stick(l)er for Detail).png|Sticker 115 (Stick(l)er for Detail)
+Sticker 50 (Winter Stickerland).png|Sticker 50 (Winter Stickerland)
+Sticker 66 (Winter Stickerland).png|Sticker 66 (Winter Stickerland)
+Sticker 73 (Winter Stickerland).png|Sticker 73 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+PomPom, Fwog, and Thumpies Concept Art.png|Concept art #2
+</gallery>
+===Merchandise===
+<gallery>
+PomPom Plush (Discontinued).jpg|Discontinued plush
+</gallery>
+===Parodies===
+<gallery>
+Barbie Film Parody (July 2023).jpg|A ''[[wikipedia:Barbie (film)|Barbie]]'' parody: PomPom
+Mean Girls Film Parody.webp|A ''[[wikipedia:Mean Girls|Mean Girls]]'' parody: Nice Pomily
+Ponyo Film Parody.jpg|A ''[[wikipedia:Ponyo|Ponyo]]'' parody: Pomyo
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters PomPom.jpg|[[Meet the Monsters]]
+Meet the Monsters Obscured 14.jpg|Meet the Monsters silhouette
+PomPom TSM.png|PomPom render for [[Those Singing Monsters]]
+PomPom MSMF.png|PomPom's appearance from [[My Singing Monsters: Fandemonium]]
+PomPom Board Game Promo Card (Fantasy Wings).png|Promo Card
+PomPom Board Game Concept Art Promo Card.png|Promo Card with concept art
+PomPom (Jammer Splash).png|Jammer Splash
+PomPom iOS sticker.gif|Happy PomPom (iOS sticker)
+PomPom Flip.gif|PomPom's Discord sticker
+PomPom no pompoms.png|PomPom without its pom poms
+My PomPom Gameplay Screenshot 2.png|My PomPom sleeping
+My PomPom Gameplay Screenshot 1.png|My PomPom yawning
+Randy-van-der-vlag-hoola-and-pompom-small.jpg|Artwork of PomPom and Hoola by Monster-Handler Randy
+Monstroglyphics-03-PomPom.png|PomPom appearing in Monstroglyphics
+My PomPom PomPom Mouth Glitch.gif|Mouth glitch in [[My PomPom]]
+Sisters Day.png|Sisters Day
+Twitter Wallpaper 6.jpg|PomPom wallpaper
+</gallery>
+
+==Notes== 
+*PomPom's name comes from the pompoms it holds in its hands.
+*PomPom's liking of red food is probably a reference to the South American bird [[wikipedia:Scarlet Ibis|Scarlet Ibis]], which gets its bright red color from the red shrimps that compose its diet. 
+**This is true for flamingos.
+*PomPom was shown in the game [[My PomPom]], released on November 12th, 2014.
+*PomPom was the first Triple-Element Monster which can be brought to more than six Islands.
+**Others now include [[Reedling]] (Fire Haven), Spunge (bbli$zard Island) and [[Congle]] (Fire Oasis).
+**It is also the only [[Earth Element]] Monster that can teleport to [[Shugabush Island]].
+***Additionally, it is the only Natural Monster that can teleport to [[Shugabush Island]] that is not found on [[Cold Island]].
+*PomPom is the first ever Monster to speak English phrases.
+**PomPom uses English words on [[Tribal Island]] ("Come on, let's go!"), rather than its normally obscure vocalizations on other Islands. 
+**In [[My Singing Monsters: Dawn of Fire]], it uses English words on the [[The Continent|Continent]] ("Hey, everybody, hey, let's go!") and on [[Cloud Island]] ("Shake it to the left, shake it to the right" etc.).
+*Previously, it was unknown whether or not if PomPom's pompoms were attached to its hands, but this question was later answered by online sources:
+**In [https://www.facebook.com/MySingingMonsters/photos/a.282855425149137.49453.277649252336421/513622738739070/?type=3&theater this Facebook link], it shows a PomPom carrying a letter from [[Hoola]], showing PomPom with a pompom as it holds the letter. 
+***However, in the game [[My PomPom]], the juggling mini-game shows PomPom with bare hands. 
+****During the Extra-Life 2021 Live Stream, Monster-Handler Matt confirmed that the pompoms are separate and that they have hands, which can be seen in the [[My Singing Monsters: Playground]] game. The pompoms are actually cushions used to keep PomPoms warm while their eggs are incubating. Once a PomPom is born, it repurposes these cushions.<ref>https://www.youtube.com/watch?v=sqRuXBO3pKs</ref> 
+*PomPom is one of only two natural Triple-Elemental Monsters to sing. The other is [[Congle]], though it only does so on [[Tribal Island]].
+*A group of PomPoms is called a squad, which makes sense given the fact that PomPom is based on a cheerleader.
+*In the discontinued spin-off "[[Jammer Splash]]," PomPom is referred to with she/her in its avatar description, although all Monsters are canonically referred to with it/its. 
+**The same thing occured with [[Whisp]] and [[Dandidoo]].
+*PomPom was the first member of [[The Pomily]] to be added to the game.
+*PomPom's favorite foods include red velvet cake, vegan pepperoni pizza, and Bulba fruit pie.
+**The Bulba is a type of tree and berry from the [[Greatfruit Grove]] game.
+*PomPom is the only mascot that cannot be first found on [[Plant Island]], the very first Island in the game.
+*In [https://www.youtube.com/watch?v=RKuD01lwBL8 MSMPokeGamer's online video call with Dave Kerr and Maggie Park], Maggie Park, PomPom's voice actor, has stated that PomPom is her favorite Monster she has voiced.
+**Similar to cheering, Maggie uses her "loudest outdoor shouting" voice to voice PomPom. In order to record for it or do it live with a mic, she either has to turn down the gain on the mic and/or step far away from it. Her husband, [[Dave Kerr]], says that Maggie just uses her natural voice for PomPom.
+*PomPom's third and fourth Tribal Island tracks have 40 beats when counting in 4/4 time, making them one of the few tracks with an amount of beats that is not a power of 2.
+*PomPom is the only mascot to ''not'' get a Youtooz plush.
+*Following the release of Fire Oasis, the Monster Handlers planned 4 more islands (now the [[Magical Islands]]) for Monsters of the [[Fire Element|Fire Element.]] Had these Fire Islands come to fruition, PomPom would have been the Triple Element Monster with the most appearances, at 7.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Natural|Triple}}
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Cold Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Gold Island]]
+[[Category:Shugabush Island]]
+[[Category:Air Island]]
+[[Category:Earth Island]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:Natural Monsters]]
+[[Category:Monsters with Families]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Common Monsters]]
+[[Category:3 Beds]]
+[[ru:ПомПом]]
+[[Category:Clubbox]]

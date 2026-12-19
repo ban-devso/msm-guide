@@ -1,0 +1,101 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2024-10-16
+|release version       = 4.5.0
+|available             = Level 12
+|island(s)             = {{IslandsList|Mythical Island}}
+|beds required         = 4
+|element1              = Dream
+|element2              = Mythical
+|class                 = Rare
+|subclass              = Mythical
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Bleatnik|The Thunker|Star Rocks (Mythical Island)|Swurlee Tree}}
+|liked by              = {{LikesList|Epic Strombonin}}
+|buying price gem      = 1,100
+|selling price coin    = 825,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|GHalter|Krebbz|Maynerb|Mintawn|Muriorti|Neak|O'Harrah|Pepphar|Qoffman|Sal}}
+|first discovered      = dorbital
+|regular version       = {{Imagelink|Bleatnik}}
+|epic version          = {{Imagelink|Epic Bleatnik}}
+}}
+{{Quote|Don't you think you're better suited to [[Cold Island]]? This phrase has echoed in the eardrums of the [[Plant Island|Plant]] [[G'joob|Mythical]] so often that the sentiment has even weaseled its way into its dreams, molding its [[Rare Monsters|Rare]] [[Mythical Monsters|Dreamythical]] counterpart into a frostier, fluffier form. Rare Bleatnik's plush pelt is more befitting a blizzard than a stroll through the Halleberry fields, and beware its icy beak - touching it will fill you with a bone-chilling shiver colder than the depths of the abyss. Torn between its true Elemental ancestry and the rumors that encircle it, Rare Bleatnik has chosen to rebel against the ties that bind. Now, it's a real nowhere Mon, sitting in its nowhere land, making all its nowhere plans for nobody.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Mythical Monsters|Dreamythical Monster]] that is found on [[Mythical Island]]. It was added alongside [[Rare Gnarls]] on October 16th, 2024, during [[version 4.5.0]]. As a Rare Dreamythical Monster, it is only available during select times. When available, it is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 9 hours, and 45 minutes long. As a Rare Dreamythical Monster, {{PAGENAME}} has a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Bleatnik]]. The combination is:
+{{BreedingCombo|Cataliszt|G'joob|note=Can also result in a [[Epic Strombonin]] or [[Epic Knurv]] if any are available.}}
+
+===Availability===
+{{Availability|Rare Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Bleatnik|12||The Thunker|30||Star Rocks|12||Swurlee Tree|17|{{LikesIslands|mystery=true}}|starrocks=Mythical Island}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|12,506
+|20|25|30|35|40|19,652
+|32|40|48|56|64|30,372
+|42|52|63|73|84|40,198
+|52|65|78|91|104|50,024
+|62|77|93|108|124|59,850
+|72|90|108|126|144|69,676
+|84|105|126|147|168|80,396
+|94|117|141|164|188|90,222
+|104|130|156|182|208|100,048
+|114|142|171|199|228|109,874
+|124|155|186|217|248|119,700
+|136|170|204|238|272|130,420
+|146|182|219|255|292|140,246
+|156|195|234|273|312|150,203
+|164|205|246|287|328|157,713
+|170|212|255|297|340|163,959
+|175|218|262|306|350|168,648
+|179|223|268|313|358|172,089
+|181|226|271|316|362|173,982
+}}
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+<gallery>
+RareBleatnikIdle.gif|Idle animation
+MutedRareBleatnik.gif|[[Mute]]d Rare Bleatnik
+Rare Bleatnik Discovery Screen.png|Discovery Screen
+Rare Bleatnik Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} is the first [[Rare Monsters|Rare]] [[Mythical Monsters|Dreamythical Monster]] to be added to the game. 
+*The first sentence of {{PAGENAME}}'s bio "Don't you think you're better suited to [[Cold Island]]?" is a reference to how many fans think that G'joob looks more like a Cold Island Mythical than a [[Plant Island]] Mythical.
+*The last sentence in its bio is a reference to the song "[[wikipedia:Nowhere Man (song)|Nowhere Man]]" by [[wikipedia:The Beatles|The Beatles]].
+*{{PAGENAME}}'s in-game design was glitched to where the overhang of its lower beak is absent. However, the shadow of it still exists. This was later fixed.
+
+{{Navbox Monsters|Mythical|Double|Rare}}
+[[Category:Mythical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Dream Element]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:4 Beds]]
+[[Category:Vocalist Monsters]]
+[[ru:Блеяник#Редкий]]

@@ -1,0 +1,156 @@
+{{Infobox Monster
+|title                = Rare Humbug
+|image                = Rare Humbug.png
+|element1             = Poison
+|class                = Rare
+|subclass             = Ethereal
+|egg                  = {{Egg|Rare Humbug}}
+|msm portrait         = Rare Humbug
+|release date         = 2016-05-14
+|release version      = 1.4.1
+|island(s)            = {{IslandsList|Earth Island|Ethereal Island|Mirror Earth Island}}{{IslandsList|upcoming=true|Poison Islet}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = '''Earth:'''<br>{{BreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Humbug|ethereal}}
+|enhanced time        = '''Earth:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Humbug|ethereal+enhanced}}
+|boosted time         = '''Earth:'''<br>{{BreedingTime|Rare Humbug|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Humbug|ethereal+boosted}}
+|enhanced+boosted time= '''Earth:'''<br>{{BreedingTime|Rare Humbug|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Humbug|ethereal+enhanced+boosted}}
+|likes                = {{LikesList|Humbug|Pipes of Cicado|Trumplite|Yum Yum Tree}}
+|buying price gem     = '''Earth:'''<br>1,500
+|buying price gem 2   = '''Ethereal:'''<br>1,900
+|selling price coin   = '''Earth:'''<br>1,125,000
+|selling price shard  = '''Ethereal:'''<br>200 
+|placement xp         = 375,000
+|monster names        = {{List|infobox=True|Anthomy|Brundle|Evrina|Gub|Landa|Skeeeter|Stang|Thoax|Zaard|Zhreeg}}
+|first discovered     = fortal friend
+|regular version      = {{Imagelink|Humbug}}
+|epic version         = {{Imagelink|Epic Humbug}}
+}}
+{{Quote|If the Element of [[Poison Element|Poison]] has a bit of a questionable reputation, this could be traced back to Rare Humbugs. Eschewing the typically amicable attitude of the [[Humbug|Common]] [[Ethereal Monsters|Ethereal]], they seem to delight in injecting their venom into poor [[Obstacles|Torchle Trees]]. The joke's on them, though - the trees actually lap it up and grow stronger as a result!|Monster Bio}}
+
+==Description==
+'''Rare Humbug''' is a Single-Element [[Rarethereal|Rarethereal Monster]]. It was added on May 14th, 2016, during [[version 1.4.1]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding [[Quarrister]] and a Triple-Element Monster. By default, its breeding time is 1 day, 21 hours, and 30 minutes long. Rare Humbug has a great Coin production on Earth Island that is bested by [[Earth Island#Strategy|very few Monsters]]. It has Coin rates comparable with [[Rare Quarrister]] to [[Epic Quarrister]] depending on your Coin collection schedule.
+
+Rare Humbug can either be [[Teleporting|teleported]] to [[Ethereal Island]] when fed to level 15, or bred there with any combination that would result in a Humbug. It will take 12 hours, 38 minutes, and 20 seconds to breed. Like all Rare Single-Element Ethereals, Rare Humbug has excellent Shard production, bested only by other Single-Element Rare and Epic Monsters. 
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+Like all other Rares, '''Rare Humbug''' is only available for breeding during short time periods announced in the game.
+
+===Breeding on Earth Island===
+Like its Common variant, Rare Humbug can be bred on [[Earth Island]] using a combination of [[Quarrister]] and a Triple-Element Monster. Possible combinations:
+{{BreedingCombo|Quarrister|Reedling|Top}}
+{{BreedingCombo/Entry|Quarrister|Thumpies}}
+{{BreedingCombo/Entry|Quarrister|PomPom}}
+{{BreedingCombo/Entry|Quarrister|Clamble|End}}
+
+Failed breeding results are one of the parent Monsters, or a normal Humbug. Rare Humbug's chances of breeding are less than the Common Humbug's. Wishing Torches will increase the chance of success, and so will using high level Monsters. The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. 
+
+===Breeding on Ethereal Island===
+On [[Ethereal Island]], breeding a [[Humbug]] with any other Monster can result in a Rare Humbug instead of a Common [[Humbug]]. Note that it is better to breed Humbug with another Single-Element Ethereal rather than a Double-Element Ethereal, as this gives less chance of getting a Double-Element Ethereal, which takes a long time to breed and incubate. Possible combinations:
+{{BreedingCombo|Humbug|Ghazt|Top}}
+{{BreedingCombo/Entry|Humbug|Grumpyre}}
+{{BreedingCombo/Entry|Humbug|Reebro}}
+{{BreedingCombo/Entry|Humbug|Jeeode|End}}
+
+Once a Rare Humbug is obtained, breeding it with a regular Humbug to get more Rare Humbugs will avoid getting Single-Element or Double-Element Ethereals in the way, as long as Rare Humbug is still available.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|Rare Humbug|Humbug|9||Pipes of Cicado|10||Trumplite|11||Yum Yum Tree|18|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Earth Island====
+{{IncomeTable|Coins
+|18|22|27|31|36|31,250
+|28|35|42|49|56|50,000
+|43|53|64|75|86|75,000
+|56|70|84|98|112|100,000
+|70|87|105|122|140|125,000
+|84|105|126|147|168|150,000
+|98|122|147|171|196|175,000
+|113|141|169|197|226|200,000
+|126|157|189|220|252|225,000
+|140|175|210|245|280|250,000
+|154|192|231|269|308|275,000
+|168|210|252|294|336|300,000
+|183|228|274|320|366|325,000
+|196|245|294|343|392|350,000
+|210|262|315|367|420|375,000
+|220|275|330|385|440|393,750
+|229|286|343|400|458|409,500
+|236|295|354|413|472|421,785
+|240|300|360|420|480|430,220
+|243|303|364|425|486|434,522
+}}
+===Ethereal Island===
+{{IncomeTable|Shards
+|3|3|4|5|6|31
+|4|5|6|7|8|50
+|6|7|9|10|12|75
+|8|10|12|14|16|100
+|10|12|15|17|20|125
+|13|16|19|22|26|150
+|14|17|21|24|28|175
+|16|20|24|28|32|200
+|18|22|27|31|36|225
+|20|25|30|35|40|250
+|23|28|34|40|46|275
+|24|30|36|42|48|300
+|26|32|39|45|52|325
+|28|35|42|49|56|350
+|30|37|45|52|60|375
+|31|38|46|54|62|393
+|32|40|48|56|64|409
+|33|41|49|57|66|421
+|34|42|51|59|68|430
+|34|42|51|59|68|434
+}}
+
+===Feeding Monsters===
+{{Feeding|20|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareHumbugIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareHumbug.gif|[[Mute]]d Rare Humbug
+Rare Humbug Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Humbug Release Promo.png|Release Promo
+Rare Humbug Teaser.png|Teaser 2
+Perplexplore 2024 Winging It Sale Promo.png|"Winging It" promotion
+</gallery>
+
+===Other===
+<gallery>
+Rare Humbug Teaser 2.gif|Teaser
+Rarethereal Research Rare Humbug.png|Rarethereal Research
+</gallery>
+
+==Notes==
+*Rare Humbug's bio revealed the name of the Large Trees on Earth Island.
+*The Torchle Tree in Rare Humbug's teaser has a gooey green substance on it. This is the poison it injects into them as mentioned in its bio.
+**The [[Monstrous]] text in its teaser reads "Don't bug me." This is a pun on Rare Humbug resembling a bug.
+*Rare Humbug is the only monster in the entire game where all of its sprites are visible at all times. This means that all of Rare Humbug's sprites are always in use, no matter what animation it is playing.
+
+{{Navbox Monsters|Ethereal|Single|Rare}}[[ru:Жужжук#Редкий]]
+[[Category:Rare Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Poison Element]]
+[[Category:Earth Island]]
+[[Category:Ethereal Island]]
+[[Category:Single Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:5 Beds]]
+[[Category:Monsters with Families]]

@@ -1,0 +1,143 @@
+{{Infobox Monster
+|title                   = Rare PomPom
+|image                   = Rare PomPom.png
+|element1                = Air
+|element2                = Earth
+|element3                = Cold
+|class                   = Rare
+|subclass                = Natural
+|egg                     = {{Egg|Rare PomPom}}
+|msm portrait            = Rare PomPom
+|release date            = 2014-11-14
+|release version         = 1.3.0
+|island(s)               = {{IslandsList|Air Island|Earth Island|Shugabush Island|Gold Island|Mirror Air Island|Mirror Earth Island}}
+|available               = Level 7
+|beds required           = 3
+|size                    = 2 x 2
+|breeding                = {{BreedingCombosInfobox}}
+|breeding time           = {{BreedingTime}}
+|enhanced time           = {{EnhancedBreedingTime}}
+|likes                   = {{LikesList|PomPom|Beeyoot Tree|Dragon Tower|Guitree}}
+|liked by                = {{LikesList|Fwog|Dandidoo|Schmoochle|Shugabuzz|Rare Mammott}}
+|buying price gem        = 65
+|buying price gem 2      = '''Shugabush:'''<br>625
+|buying price starpower 3= 2,500
+|buying price starpower 4= '''Shugabush:'''<br>5,000
+|discount price starpower= '''50% Off:'''<br>1,250
+|discount price starpower 2= '''50% Off<br>(Shugabush):'''<br>2,500
+|selling price coin      = 48,750
+|placement xp            = 11,000
+|monster names           = {{List|infobox=True|Caira|Flo|Ginelle|GoGo|Grimuss|Kupie|Leela|Purpz|Regina|Rin|Sallee|Seffin|Tor|Twizz|Wrush|Yaylow|Yeedle}}
+|first discovered        = andrea.salmaso
+|regular version         = {{Imagelink|PomPom}}
+|epic version            = {{Imagelink|Epic PomPom}}
+|karaoke version         = {{Imagelink|Rare PomPom|Karaoke}}
+}}
+{{Quote|There's no greater living proof that 'You are what you eat' than the Rare PomPom. Although sometimes confused for a separate Monster entirely, like the [[Hoola]], this Rare is actually just a Common [[PomPom]] on a diet consisting entirely of indigo foods! The change isn't just reflected in its appearance, though - Rare PomPoms develop a heightened fashion sense, and coif their plumes in radical styles - with some blue highlights for good measure.|Monster Bio}}
+
+==Description==
+'''Rare PomPom''' is a Triple-Element [[Rare Monsters|Rare Monster]]. It was added on November 14th, 2014, during the {{Version|1.3.0}} 2nd Anniversary Update. As a Rare Monster, it is only available at select times. It is best obtained by breeding or by purchasing from the [[StarShop]]. Its breeding combination is the same as its Common variant. By default, its breeding time is 15 hours and 30 minutes long. Although a Rare Monster, Rare PomPom still does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare PomPom''' can be bred the same way as a Common [[PomPom]]. Possible combinations are:
+{{BreedingCombo|Drumpler|Tweedle|Top}}
+{{BreedingCombo/Entry|Pango|Noggin}}
+{{BreedingCombo/Entry|Cybop|Mammott|End}}
+Any kind of breeding attempt which includes a regular [[PomPom]] may fail, and give a Rare PomPom as a result instead of the regular PomPom. This includes all of the breeding combinations that can't ever work in the usual way.
+In particular:
+{{BreedingCombo|PomPom|Riff|Top}}
+{{BreedingCombo/Entry|PomPom|Quarrister|End}}
+''(Could result in a [[Reebro]]/[[Humbug]])''
+{{BreedingCombo|Noggin|PomPom}}
+''(Best choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or an [[Celestials|Celestial]])''
+
+On Shugabush Island, Rare PomPom can be purchased with Diamonds or Starpower, bred with Shugabush and PomPom, or teleported from any other Island it is found on once it reaches level 15.
+{{BreedingCombo|Shugabush|PomPom|note=May result in a [[Shugitar]]. Can also result in an [[Epic Quibble]] or [[Epic Viveine]] if any are available}}
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare PomPom and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare PomPom is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|Rare PomPom|PomPom|7||Beeyoot Tree|8||Dragon Tower|20||Guitree|16|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|3,600
+|16|20|24|28|32|5,760
+|23|28|34|40|46|8,640
+|32|40|48|56|64|11,520
+|40|50|60|70|80|14,400
+|47|58|70|82|94|17,280
+|56|70|84|98|112|20,160
+|63|78|94|110|126|23,040
+|72|90|108|126|144|25,920
+|80|100|120|140|160|28,800
+|87|108|130|152|174|31,680
+|96|120|144|168|192|34,560
+|103|128|154|180|206|37,440
+|112|140|168|196|224|40,320
+|120|150|180|210|240|43,200
+|126|157|189|220|252|45,360
+|131|163|196|229|262|47,174
+|134|167|201|234|268|48,589
+|137|171|205|239|274|49,561
+|139|173|208|243|278|50,057
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Bona-Petite|3|Rare Thwok|2|Rare Dwumrohl|2|Rare Gheegur|2|Rare Blipsqueak|2|Rare Poewk|1|Rare Monculus|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Glaishur|1|Adult Torrt|1|Adult Attmoz|1}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare PomPom is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RarePomPomIdle.gif|[[Idle Animations|Idle animation]]
+MutedRarePomPom.gif|[[Mute]]d Rare PomPom
+Rare PomPom Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare PomPom Release Promo.png|Release Promo
+Rare Trio Rare Oaktopus, PomPom, Glowl 2024.png|Rare Trio featuring Rare Oaktopus, Rare PomPom, and Rare Glowl
+Rare PomPom (Legacy Spooktacle).png|Rare PomPom's legacy Spooktacle Costume
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare PomPom.jpg|[[Meet the Monsters]]
+Rare PomPom Portrait (Alternate).png|Alternate portrait
+Rare PomPom With Butterflies.jpg|Rare PomPom with butterflies.
+</gallery>
+
+==Notes==
+*The butterfly [[Critter]] in Rare PomPom's hair can also be seen on the tree stump that the [[Rare Thumpies]] bounce on.
+*Rare PomPom was released a day after the [[My PomPom]] app released.
+*In [[My Singing Monsters Karaoke]], their butterfly has a face and sings along with Rare PomPom.
+
+{{Navbox Monsters|Natural|Triple|Rare}}
+[[ru:ПомПом#Редкая]]
+[[Category:Rare Monsters]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Air Element]]
+[[Category:Air Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Shugabush Island]]
+[[Category:Triple Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:Monsters with Families]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:3 Beds]]
+[[Category:StarShop]]

@@ -1,0 +1,96 @@
+{{Infobox Monster
+|title                 = Epic Tympa
+|image                 = Epic Tympa.png
+|element1              = Electricity
+|class                 = Epic
+|subclass              = Supernatural
+|msm portrait          = Epic Tympa
+|release date          = 2025-08-06
+|release version       = 4.8.6
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|negative polarity from= Epic Thwok
+|positive polarity from= Epic Poewk
+|negative polarity to  = Epic Blipsqueak
+|positive polarity to  = Epic Gheegur
+|wublin inventory      = {{EggInventoryInfobox}}
+|unlock price key      = 14
+|fill price gem        = 2,800
+|fill price wildcard   = 90
+|selling price coin    = 2,648,523
+|limit                 = 1
+|monster names         = See [[Tympa]]
+|first discovered      = G1I7CH3D
+|regular version       = {{Imagelink|Tympa}}
+|rare version          = {{Imagelink|Rare Tympa}}
+}}
+{{Quote|The concept of a 'mind palace' is familiar to those in need of a mnemonic device for recalling specific information. For better or worse, the Epic Tympa takes the expression literally and was designed to construct an actual physical palace. Unclear if this helps with memory recall in any substantial way, but the Epic Wublin continues to rat-tat-tap away, nevertheless.|Monster Bio}}
+
+==Description==
+'''Epic Tympa''' is an [[Epic Monsters|Epic]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Rare Cahoot]], [[Rare Periscorp]], and [[Epic Bisonorus]] on August 6th, 2025, during [[version 4.8.6]]. As an Epic Wublin, it is obtained by evolving a [[Rare Tympa]] by spending 14 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Epic Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+Epic Tympa is obtained by evolving its [[Rare Tympa|Rare variant]] using 14 Keys ({{Keys}}). Then, you will be able to fill up the Rare Wublin again, using eggs of the Epic variant of the Common Monster, plus some Epic Fire Monster eggs. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Epic Drumpler|4|Epic Pummel|2|Epic Clamble|2|Epic T-Rox|2|Epic Shellbeat|1|Epic Ziggurab|1|Epic Repatillo|1|Epic PongPing|1}}
+{{DiamondFilling|Epic Wublin|2,800|90}}
+
+==Income==
+{{IncomeHeader/Wublin|epic|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Epic Tympa is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Epic Tympa's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|TBD%
+|TBD%
+|TBD%
+|TBD%
+|TBD
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Epic Thwok|Epic Poewk|Epic Blipsqueak|Epic Gheegur}}
+
+==Gallery==
+<gallery>
+EpicTympaIdle.gif|[[Idle Animations|Idle animation]]
+EpicTympaEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedEpicTympa.gif|[[Mute]]d Epic Tympa
+Epic Tympa Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Tympa Release Promo.png|Release Promo
+Secret Sauce 2025 Sale Promo (Epic Tympa).png|"Secret Sauce" Promo
+</gallery>
+
+==Notes==
+*Epic Tympa's design is likely a reference to the character [[:w:c:half-life:Dog|Dog]] from the [[wikipedia:Half-Life (series)|Half-Life Series]], containing a similar color scheme, facial design, and scrap metal aesthetic.
+*Epic Tympa is likely a direct reference to the show [[wikipedia:Fireball (TV series)|Fireball]], due to its heavy resemblance to the character Gedächtnis, and its bio mentioning memory and "recalling specific information". (Gedächtnis is the German word for memory, and something that is mentioned many times within the original series.)
+*Epic Tympa is the first Epic Wublin to have both of its polarities available in the game upon release.
+*Epic Tympa is the first Epic Wublin to require more than one egg of a specific Epic in its inventory, requiring 4 [[Epic Drumpler]]s, 2 [[Epic Pummel]]s, 2 [[Epic Clamble]]s, and 2 [[Epic T-Rox]]es instead of one of each.
+*Epic Tympa was the 50th Monster added to Wublin Island, unlocking the fourth stage of the [[Polarity Amplifier]].
+
+{{Navbox Monsters|Supernatural|Epic|Wublin}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Electricity Element]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Unbreedable]]
+[[Category:Wublin Island]]
+[[ru:Литавр#Эпический]]

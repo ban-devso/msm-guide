@@ -1,0 +1,147 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Earth
+|element2           = Water
+|element3           = Fire
+|element4           = Bone
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2025-04-30
+|release version    = 4.8.1
+|island(s)          = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|available          = Level 9
+|beds required      = 4
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Plinkajou|Piney Tree|Stritch Skin|Harmonorb Holder}}
+|liked by           = {{LikesList|Denchuhs}}
+|buying price gem   = 750
+|transpose price gem= 40
+|selling price coin = 562,500
+|selling price shard= '''Nexus:'''<br>10,000
+|placement xp       = 180,000
+|monster names      = {{List|infobox=True|Bahghera|Fawbien|Fuuli|Harkkoa|Jahvaan|Loque|Lucci|Makkucha|Nahak|SuWu|Tai}}
+|first discovered   = SuperCart9
+|regular version    = {{Imagelink|Plinkajou}}
+}}
+{{Quote|Monsters will often adapt their appearance to match their surroundings, but less frequently, they will adapt themselves to another Monstrous denizen of their habitat. The Rare Plinkajou is a prime example of this - it has evolved multiple traits to resemble the [[Rare Gnarls]] that share its subterranean ecosystem. The dense white-grey fur that covers the [[Rare Monsters|Rare]] [[Magical Monsters|Magical's]] body is reminiscent of the texture of the [[Fire Monsters|Fire]] [[Rare Monsters|Rare's]] arboreal host of choice, and also recedes to a dark sooty grey as it reaches the extremities. Additionally, the many eyespots that cover its body call to mind the knots in the birch-Like texture of Rare Gnarls. Why the Rare Plinkajou evolved to appear this way remains unsolved, but some have suggested it's so that the Monster can disappear into the trees at a moment's notice should its collection of precious minerals be discovered.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Rare Mushaboom]] on April 30th, 2025 during [[version 4.8.1]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 18 hours, and 30 minutes long. As a Rare Quad-Element Monster, {{PAGENAME}} has excellent Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 40 Diamonds ({{Diamonds}}) once fed to level 18. Its Transposing time is 2 days, 12 hours, and 30 minutes long. Unlike Bone Island, {{PAGENAME}} does not produce Currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Plinkajou]].
+
+The following pairs of Double-Element Monsters that can be used to breed {{PAGENAME}} are:
+{{BreedingCombo|Fwog|Hawlo|Top}}
+{{BreedingCombo/Entry|Stogg|Denchuhs}}
+{{BreedingCombo/Entry|Phangler|Peckidna|End}}
+
+However, the combination of a Triple-Element with a Single-Element Monster has a higher rate of success:
+{{BreedingCombo|Banjaw|Noggin|Top}}
+{{BreedingCombo/Entry|Uuduk|Toe Jammer}}
+{{BreedingCombo/Entry|Withur|Kayna}}
+{{BreedingCombo/Entry|Thrumble|Clackula|End}}
+:''Of these, [[Banjaw]]+[[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly.''
+
+Any kind of breeding attempt which includes a Common Plinkajou may fail, and give a {{PAGENAME}} as a result instead of the Common Plinkajou. In particular:
+{{BreedingCombo|Plinkajou|Fwog}}
+Breeding a Plinkajou with a Fwog has an increased chance of getting a Plinkajou, due to being the breeding combo for [[Epic Kayna]], thus having a higher chance of getting {{PAGENAME}}. However, this combination may also result in an Epic Kayna if it is available.
+
+There is also a small chance of producing a Plinkajou or {{PAGENAME}} from a failed breeding attempt, using a Plinkajou and a non-Natural Single-Element Monster.
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Plinkajou|9||Piney Tree|13||Stritch Skin|6||Harmonorb Holder|18|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|19|23|28|33|38|31,509
+|30|37|45|52|60|49,514
+|46|57|69|80|92|76,522
+|61|76|91|106|122|101,279
+|76|95|114|133|152|126,036
+|91|113|136|159|182|150,793
+|106|132|159|185|212|175,550
+|122|152|183|213|244|202,558
+|137|171|205|239|274|227,315
+|152|190|228|266|304|252,072
+|167|208|250|292|334|276,829
+|182|227|273|318|364|301,586
+|198|247|297|346|396|328,594
+|213|266|319|372|426|353,351
+|228|285|342|399|456|378,439
+|240|300|360|420|480|397,361
+|249|311|373|435|498|413,096
+|256|320|384|448|512|424,911
+|261|326|391|456|522|433,579
+|264|330|396|462|528|438,348
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1|Adult Vhamp|2|Adult Galvana|2|Adult Torrt|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RarePlinkajouIdle.gif|[[Idle Animations|Idle animation]]
+MutedRarePlinkajou.gif|[[Mute]]d Rare Plinkajou
+Rare Plinkajou Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Plinkajou Release Promo.png|Release Promo
+Echoes of Eco 2025 Currency Sale Promo.png|Currency promotion, featuring Rare Plinkajou
+</gallery>
+===Concept Art===
+<gallery>
+Rare Plinkajou Concept Art.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+Rare Plinkajou App Store Promo.png|Promotion in the App Store/Google Play Store
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s design has [[Quarritz Crystal|Quarritz Crystals]] and mushrooms from the [[Dank Dwelling]] in Dawn of Fire.
+**Its design as a whole is a reference to [[Mirror Bone Island]].
+*{{PAGENAME}} is the first Rare Quad-Element Magical to be released outside of its corresponding Island's Seasonal Event.
+**It instead was released during [[Beat Hereafter|Beat Hereafter's]] [[Out of Season Events|Out of Season Event]].
+*{{PAGENAME}} and [[Rare Mushaboom]] were the first Rare Magicals to release on the same day.
+
+{{Navbox Monsters|Magical|Quad|Rare}}
+[[Category:Bone Island]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Water Element]]
+[[Category:Earth Element]]
+[[Category:Fire Element]]
+[[Category:Bone Element]]
+[[Category:Quad Element Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]] 
+[[Category:Magical Nexus]]
+[[Category:4 Beds]]
+[[ru:Трынькажу#Редкий]]

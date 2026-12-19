@@ -1,0 +1,220 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Repatillo
+|image                 = <gallery>
+Repatillo.png|Normal
+Repatillo (Vessel).png|Vessel
+</gallery>
+|element1              = Plant
+|element2              = Earth
+|element3              = Fire
+|class                 = Fire Monsters{{!}}Fire
+|egg                   = {{Egg|Repatillo}}
+|msm portrait          = Repatillo
+|release date          = 2018-11-21
+|release version       = 2.2.4
+|island(s)             = {{IslandsList|Fire Haven|Amber Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Kayna|Thrumble|PongPing|Tiawa|Castanevine|Dragon Tower|Leafy Sea Dragon}}
+|liked by              = {{LikesList|Floogull|PongPing|Candelavra|Rare Repatillo|Rare Sooza|Rare Tiawa|Rare Gnarls|Epic Kayna|Epic Phangler|Epic Wynq|Epic Bisonorus|Epic Drummidary}}
+|wublin inventory      = {{EggInventoryInfobox}}
+|buying price relics   = 100
+|buying price relics 2 = '''Amber:'''<br>20
+|fill price gem        = 1,680
+|fill price wildcard   = 63
+|selling price coin    = 225,000
+|selling price relic   = '''Amber:'''<br>10
+|costumes              = {{CostumesList|Gobbley Homage}}
+|placement xp          = 18,000
+|monster names         = {{List|infobox=True|Armin|Picadillo|Pikoliz|Purplejam|Rock-N-Raptor|Rupert|Scalar|Shelldon|Staccato|Zilla}}
+|first discovered      = x.jakov_chir.x
+|rare version          = {{Imagelink|Rare Repatillo}}
+|epic version          = {{Imagelink|Epic Repatillo}}
+|dawn of fire version  = {{Imagelink/DoF|Repatillo|Young}}
+}}
+{{Quote|The Repatillo is capable of rolling into a tight, armoured ball, ideal for barrelling down steep hills and valleys. It is a mystery how Repatillos managed to tuck away their many limbs, though their fellow Monsters have a few theories.|Monster Bio}}
+
+==Description==
+'''Repatillo''' is a Triple-Element [[Fire Monsters|Fire Monster]] on [[Fire Haven]] and [[Amber Island]]. It was added on November 21st, 2018 during the {{Version|2.2.4}} Fire Haven update. It is best obtained by breeding [[Flowah]] and [[Noggin]]. By default, its breeding time is 20 hours long. As a Fire-Triple Elemental, Repatillo has decent Coin production, though [[Tring]] is recommended. The [[Goals|Goal]] for placing your first Repatillo rewards the player with 50,000 Coins ({{Coins}}) and 3 Relics ({{Relics}}).
+
+On [[Amber Island]], Repatillo is only available at select times. When available, it is obtained by purchasing in the Market for 20 {{Relics}} as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Fire-Triple Elemental, Repatillo has decent Relic production
+
+==Song==
+Audio Samples:
+
+Fire Haven (Memory Game): [[File:Repatillo Memory Sample.mp3]]
+
+Amber Island: [[File:Repatillo Amber.mp3]]
+
+Instrument: Synthesized drum kit
+
+Its song is the same as [[Repatillo/DoF|in Dawn of Fire]], as it plays in almost every part of [[Fire Haven]].
+
+A faint bell jingle can also be heard in the first part of its song.
+
+{{VSTHeader}}
+;Fire Haven
+VST: HALion 6<br>
+Sound library: B-Box<br>
+Preset(s): Chart Pop 06 - 128, Chart Pop 13 - 120
+
+;Amber Island
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library 1/2<br>
+Path: Vintage > 3 - Drum Machines (Factory 1)/Drum Machines (Factory 2)<br>
+Preset: 909 Kit
+
+==Breeding==
+Repatillo can be bred with the elements of [[Earth Element|Earth]], [[Plant Element|Plant]] and [[Fire Element|Fire]]. The usable combinations are:
+{{BreedingCombo|Shrubb|Kayna|Top}}
+{{BreedingCombo/Entry|Stogg|Potbelly}}
+{{BreedingCombo/Entry|Flowah|Noggin|End}}
+:''Of these, [[Flowah]]+[[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly.''
+
+Repatillo can also be bred in a breeding failures. Some combinations that result in a Repatillo in a breeding failure include:
+{{BreedingCombo|Repatillo|Tring|Top}}
+{{BreedingCombo/Entry|Repatillo|Rare Repatillo|End}}
+(Best choices, 100% chance of a Repatillo if [[Rare Repatillo]] is unavailable)
+{{BreedingCombo|Repatillo|Noggin}}
+(Good choice, slight chance of Repatillo but Noggin takes 5 seconds)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Tweedle|Tring}}
+{{UsedInBreeding/Entry|Tweedle|Rare Tring}}
+{{UsedInBreeding/Entry|Barrb|Rare Potbelly}}
+{{UsedInBreeding/Entry|Barrb|Rare Kayna}}
+{{UsedInBreeding/Entry|Floogull|Rare Noggin}}
+{{UsedInBreeding/Entry|Floogull|Rare Kayna}}
+{{UsedInBreeding/Entry|Reedling|Rare Noggin}}
+{{UsedInBreeding/Entry|Reedling|Rare Potbelly}}
+{{UsedInBreeding/Entry|Cybop|Epic Reedling}}
+{{UsedInBreeding/Entry|Glowl|Epic Stogg}}
+{{UsedInBreeding/Entry|Dandidoo|Epic Candelavra}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Repatillo|Kayna|9||Thrumble|9|{{LikesIslands|Amber Island}}|PongPing|9|{{LikesIslands|Amber Island}}|Tiawa|9|{{LikesIslands|Amber Island|mystery=true}}|Castanevine|18|{{LikesIslands|Fire Haven}}|Dragon Tower|20|{{LikesIslands|Fire Haven}}|Leafy Sea Dragon|20|{{LikesIslands|Fire Haven|mystery=true}}}}
+
+''Note: On Amber Island, all of Repatillo's likes are only obtainable for a limited time, with the exception of [[Kayna]]. Amber [[Vessels]] must be revitalized before they count towards Repatillo's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Repatillo|Floogull||Candelavra||PongPing|{{LikesIslands|Amber Island}}|Rare Repatillo||Rare Sooza|{{LikesIslands|Amber Island}}|Rare Tiawa|{{LikesIslands|Amber Island}}|Rare Gnarls|{{LikesIslands|Amber Island}}|Epic Kayna||Epic Phangler|{{LikesIslands|Amber Island}}|Epic Wynq|{{LikesIslands|Amber Island}}|Epic Bisonorus|{{LikesIslands|Amber Island}}|Epic Drummidary|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Repatillo|Gobbley Homage|Feast-Ember}}||25 {{Diamonds}}||45,875 {{Coins}}<br>1 {{Relics}}||November 10th, 2021<br>{{Version|3.3.2}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Deedge|1|Congle|5|T-Rox|4|Barrb|2|Wynq|1|Thrumble|2|Drumpler|7|Maw|7|Stogg|5|Boskus|4|Poppette|2|Kayna|2}}
+{{DiamondFilling|Amber|1,680|63}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire Haven====
+{{IncomeTable|Coins
+|17|21|25|29|34|6,225
+|27|33|40|47|54|9,782
+|42|52|63|73|84|15,118
+|56|70|84|98|112|20,009
+|70|87|105|122|140|24,900
+|84|105|126|147|168|29,791
+|98|122|147|171|196|34,682
+|113|141|169|197|226|40,018
+|127|158|190|222|254|44,909
+|141|176|211|246|282|49,800
+|155|193|232|271|310|54,691
+|169|211|253|295|338|59,582
+|184|230|276|322|368|64,918
+|198|247|297|346|396|69,809
+|212|265|318|371|424|74,765
+|223|278|334|390|446|78,503
+|232|290|348|406|464|81,612
+|239|298|358|418|478|83,946
+|244|305|366|427|488|85,658
+|247|308|370|432|494|86,600
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|1.64|2.05|2.46|2.87|3.28|2
+|1.76|2.20|2.64|3.08|3.52|2
+|1.82|2.28|2.73|3.19|3.64|2
+|1.88|2.35|2.82|3.29|3.76|2
+|1.95|2.44|2.93|3.41|3.90|2
+|2.02|2.53|3.03|3.54|4.04|2
+|2.09|2.61|3.14|3.66|4.18|2
+|2.16|2.70|3.24|3.78|4.32|3
+|2.24|2.80|3.36|3.92|4.48|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.75|3.44|4.13|4.81|5.50|3
+|2.84|3.55|4.26|4.97|5.68|3
+|2.94|3.68|4.41|5.15|5.88|3
+|3.05|3.81|4.58|5.34|6.10|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Celestials|Furnoss|3|Galvana|2}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|1|Adult Galvana|2}}
+{{ZappingEggs|Vessels|end=True|Stogg|1|Thrumble|2|Floogull|1|Flum Ox|2|PongPing|2|Sneyser|1|Tring|1|Incisaur|1|Candelavra|1|Drummidary|1|Gnarls|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+RepatilloIdle.gif|[[Idle Animations|Idle animation]]
+MutedRepatillo.gif|[[Mute]]d Repatillo
+Repatillo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+
+===Concept Art===
+<gallery>
+Repatillo Concept Art.png|Concept art
+</gallery>
+
+==Notes==
+*Repatillo's name seems to be a portmanteau of repetition, reptile, and armadillo.
+*A group of Repatillos is called a rollounge (from a group of lizards 'lounge' and a group of armadillos 'roll'), as mentioned by Monster-Handler Matt on MSM Live #103.
+*It was confirmed in [[Quick Questions]] Episode 1 that Repatillo is related to [[Strombonin]], in a [[Monster Families|Monster family]] named Armor-Clade.
+*Repatillo and [[Tring]] both inhabit the same islands, even in [[Dawn of Fire]].
+*The method in which Repatillo produces its sound is similar to that of a percussive [https://en.wikipedia.org/wiki/Stylophone stylophone], tapping on different plates to produce synthesized sounds, in this case a drum set.
+{{Navbox Monsters|Fire|Triple}}
+[[Category:Fire Monsters]]
+[[Category:Fire Element]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Fire Haven]]
+[[Category:Triple Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Instrumental Monsters]]
+[[Category:Amber Island]]
+[[Category:Monsters with Families]]
+[[Category:3 Beds]]
+[[ru:Репетило]]

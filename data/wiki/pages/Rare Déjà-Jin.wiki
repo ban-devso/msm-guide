@@ -1,0 +1,115 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png 
+|element1           = Psychic
+|element2           = Faerie
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2025-06-04<br>2025-06-11 (first availability)
+|release version    = 4.8.3
+|island(s)          = {{IslandsList|Magical Sanctum}}
+|available          = Level 9 
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Déjà-Jin|Ambered Thing|Innertuba|Optiglowbe}}
+|liked by           = {{LikesList|Larvaluss}}
+|buying price gem   = 300
+|selling price shard= 200
+|placement xp       = 50,000
+|monster names      = {{List|infobox=True|Aroyt|Ichti|Kalceet|Kunzi|Nokriz|Purpuur|Rhowdow|Soogil|Urmahlin|Tanzaan}}
+|first discovered   = Fynn
+|regular version    = {{Imagelink|Déjà-Jin}}
+}}
+{{Quote|There's no shortage of [[Crystal Element|Crystal Elemental]] resonance in the pocket dimension, and the Rare Déjà-Jin's piezoelectric potential is just as potent. You may observe that the crystals on this [[Rare Monsters|Rare]] [[Magical Monsters|Magical]]'s array are less clear-cut than the [[Déjà-Jin|Common's]]; their growth pattern is more chaotic, as if they're overtaking the Monster bit by bit. In fact, the Monster must file down these crystals with its claws (themselves infested), lest they grow unchecked and form an impenetrable cocoon encasing it. For some reason, the Rare Déjà-Jin contends that were it to be trapped in this way, it would be forced to grant wishes in exchange for its freedom - maybe it's the mysterious third eye coming up with these ideas?|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Epic Zuuker]] and [[Epic Tiawa]] on June 4th, 2025, during [[version 4.8.3]], though it was first made available alongside Epic Tiawa on [[Light Island]] on June 11th, 2025. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 2 hours, and 30 minutes long. Although a Rare Monster, {{PAGENAME}} still does not have high Shard production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Déjà-Jin]]. The combination is:
+{{BreedingCombo|Theremind|Floot Fly}}
+
+Any kind of breeding attempt which includes a Common Déjà-Jin may fail, and give a {{PAGENAME}} as a result instead of the Common Déjà-Jin. This includes all of the breeding combinations that cannot ever work in the usual way.
+In particular:
+{{BreedingCombo|Déjà-Jin|Enchantling}}
+''(Best choice, 100% chance of a Déjà-Jin if [[Epic Theremind]] is unavailable.)''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Déjà-Jin|9||Ambered Thing|22||Innertuba|20||Optiglowbe|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|33
+|5|6|7|8|10|52
+|7|8|10|12|14|80
+|10|12|15|17|20|106
+|12|15|18|21|24|132
+|14|17|21|24|28|158
+|17|21|25|29|34|184
+|19|23|28|33|38|212
+|22|27|33|38|44|238
+|24|30|36|42|48|264
+|26|32|39|45|52|290
+|29|36|43|50|58|316
+|31|38|46|54|62|344
+|34|42|51|59|68|370
+|36|45|54|63|72|396
+|38|47|57|66|76|416
+|39|48|58|68|78|433
+|40|50|60|70|80|445
+|41|51|61|71|82|454
+|42|52|63|73|84|459
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Scaratar|2|Adult Loodvigg|2|Adult Plixie|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+<gallery>
+RareDéjà-JinIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareDéjà-Jin.gif|[[Mute]]d Rare Déjà-Jin
+Rare Déjà-Jin Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Déjà-Jin Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+Rare Déjà-Jin App Store Promo.png|Promotion in the App Store/Google Play Store
+</gallery>
+
+==Notes==
+*When {{PAGENAME}} was first added to the game, it and [[Epic Tiawa]] were accidentally made available a week before their first availability day. This was fixed an hour later.
+
+{{Navbox Monsters|Magical|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Psychic Element]]
+[[Category:Faerie Element]]
+[[Category:Magical Sanctum]]
+[[Category:Endemic Monsters]]
+[[Category:2 Beds]]
+[[ru:Дежа_Джинн#Редкий]]

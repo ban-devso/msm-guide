@@ -1,0 +1,223 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Boskus
+|image                 = <gallery>
+Boskus.png|Normal
+Boskus (Vessel).png|Vessel
+</gallery>
+|element1              = Cold
+|element2              = Fire
+|class                 = Fire Monsters{{!}}Fire
+|egg                   = {{Egg|Boskus}}
+|msm portrait          = Boskus
+|release date          = 2019-06-19
+|release version       = 2.3.0
+|island(s)             = {{IslandsList|Fire Oasis|Light Island|Faerie Island|Amber Island|Mirror Light Island|Mirror Faerie Island}}
+|available             = Level 9
+|beds required         = 2
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Furcorn|Phangler|Bridg-it|Edamimi|Incisaur|Drummidary|Puffle Tree|Flappy Flag|Digger}} 
+|liked by              = {{LikesList|Furcorn|Congle|Bridg-it|Barrb|PongPing|Incisaur|Candelavra|Rare Boskus|Rare Thrumble|Rare Flum Ox|Epic Pango|Epic Repatillo|Epic Tring|Epic Edamimi|Epic Tiawa}}
+|wublin inventory      = {{EggInventoryInfobox}}
+|buying price relics   = 50
+|buying price relics 2 = '''Amber:'''<br>10
+|fill price gem        = 1,160
+|fill price wildcard   = 39
+|selling price coin    = 112,500
+|selling price relic   = '''Amber:'''<br>5
+|costumes              = {{CostumesList|Trample On}}
+|placement xp          = 5,000
+|monster names         = {{List|infobox=True|Bambuzzel|Bloppity|Cameron|Courtney|Lamya|Mani-furr|Shnawz|Snoot|Tronck|Zzberrt}}
+|first discovered      = Oeromilk
+|rare version          = {{Imagelink|Rare Boskus}}
+|epic version          = {{Imagelink|Epic Boskus}}
+|dawn of fire version  = {{Imagelink/DoF|Boskus|Young}}
+}}
+{{Quote|If you value your dignity, never challenge a Boskus to a thumb war! Years of lip-flubbering with its nasal digit have given this silly Monster a finger strong enough to lift broken-down [[Digger]]s and uproot even the most stubborn of stumps.|Monster Bio}}
+
+==Description==
+'''Boskus''' is a Double-Element [[Fire Monsters|Fire Monster]] that is first unlocked on either [[Fire Oasis]], [[Light Island]], or [[Faerie Island]]. It was added on June 19th, 2019, during the {{Version|2.3.0}} Fire Oasis update. It is best obtained by breeding [[Mammott]] and [[Kayna]]. By default, its breeding time is 10 hours long. As a Double-Elemental, Boskus does not have a high Coin production. The [[Goals|Goal]] for placing your first Boskus rewards the player with 25,000 Coins ({{Coins}}) and 2 Relics ({{Relics}}).
+
+On [[Amber Island]], Boskus is only available at select times. When available, it is obtained by purchasing in the Market for 10 Relics ({{Relics}}) as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Double-Elemental, Boskus does not have a high Relic production.
+
+==Song==
+Audio Sample:
+[[File:Boskus Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]] ([[Fire Oasis]], [[Light Island]], [[Faerie Island]]), [[Matthew Stewart]] ([[Amber Island]])
+
+Boskus' voice on Fire Oasis is slightly more brassy than [[Boskus/DoF|in Dawn of Fire]]. On Faerie Island, it sounds closer to its Dawn of Fire counterpart. It sings "hub-bub-bub-bub-bub-bub, bub-bub-bub" on Fire Oasis and "om-biddly-bom-biddly-bummm" on Faerie Island. On Light Island, it sings "bub-bub-bub-bububububub." On Amber Island, it sings "blblblblum, blblblblum-bum-bum-bum" and then "blblblblum-blblblblum-bum-bum-bum-bum."
+
+==Breeding==
+'''Boskus''' is bred with the Elements [[Cold Element|Cold]] and [[Fire Element|Fire]].
+{{BreedingCombo|Mammott|Kayna}}
+Note that unlike [[My Singing Monsters: Dawn of Fire|Dawn of Fire]], breeding Double-Element Fire Monsters is not a guaranteed success.
+
+If you already have a Boskus, these breeding combinations are more efficient.
+{{BreedingCombo|Boskus|Sneyser|Top}}
+{{BreedingCombo/Entry|Boskus|Blow't}}
+{{BreedingCombo/Entry|Boskus|Pladdie}}
+{{BreedingCombo/Entry|Boskus|Rare Boskus|End}}
+(Best choices, 100% chance of a Boskus if [[Rare Boskus]], [[Epic Gobbleygourd]], [[Epic Cherubble]], [[Epic Potbelly]], and [[Epic Noggin]] are unavailable)
+{{BreedingCombo|Boskus|Mammott}}
+(Good choice, if [[Mammott]] eggs can be safely disposed of to a [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Toe Jammer|Wynq}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Wynq}}
+{{UsedInBreeding/Entry|Tweedle|Woolabee}}
+{{UsedInBreeding/Entry|Tweedle|Rare Woolabee}}
+{{UsedInBreeding/Entry|Noggin|Ziggurab}}
+{{UsedInBreeding/Entry|Noggin|Rare Ziggurab}}
+{{UsedInBreeding/Entry|Potbelly|Sooza}}
+{{UsedInBreeding/Entry|Potbelly|Rare Sooza}}
+{{UsedInBreeding/Entry|Floot Fly|Clavi Gnat}}
+{{UsedInBreeding/Entry|Floot Fly|Rare Clavi Gnat}}
+{{UsedInBreeding/Entry|Fluoress|Fiddlement}}
+{{UsedInBreeding/Entry|Fluoress|Rare Fiddlement}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Quibble|Sneyser}}
+{{UsedInBreeding/Entry|Quibble|Rare Sneyser}}
+{{UsedInBreeding/Entry|HippityHop|Pladdie}}
+{{UsedInBreeding/Entry|HippityHop|Rare Pladdie}}
+{{UsedInBreeding/Entry|Gob|Blow't}}
+{{UsedInBreeding/Entry|Gob|Rare Blow't}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Blow't|Epic Potbelly}}
+{{UsedInBreeding/Entry|Pladdie|Epic Noggin}}
+{{UsedInBreeding/Entry|Congle|Epic Wynq}}
+{{UsedInBreeding/Entry|Whaddle|Epic Woolabee}}
+{{UsedInBreeding/Entry|TooToo|Epic Sooza}}
+{{UsedInBreeding/Entry|Sneyser|Epic Gobbleygourd}}
+{{UsedInBreeding/Entry|Sneyser|Epic Cherubble}}
+{{UsedInBreeding/Entry|Bridg-it|Epic Wimmzies}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Boskus|Furcorn|9|{{LikesIslands|Light Island}}|Phangler|9|{{LikesIslands|Fire Oasis|Amber Island}}|Bridg-it|9|{{LikesIslands|Faerie Island}}|Edamimi|9|{{LikesIslands|Amber Island}}|Incisaur|9|{{LikesIslands|Amber Island}}|Drummidary|9|{{LikesIslands|Amber Island|mystery=true}}|Puffle Tree|14|{{LikesIslands|Fire Oasis|Light Island|Faerie Island}}|Flappy Flag|9|{{LikesIslands|Fire Oasis|Light Island|Faerie Island}}|Digger|15|{{LikesIslands|Fire Oasis|Light Island|Faerie Island|mystery=true}}}}
+
+''Note: Boskus only likes [[Drummidary]] on Amber Island, and not on Light Island. Also, on Amber Island, all of Boskus's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Boskus's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Boskus|Congle|{{LikesIslands|Fire Oasis}}|Furcorn|{{LikesIslands|Light Island}}|Bridg-it|{{LikesIslands|Faerie Island}}|Barrb|{{LikesIslands|Amber Island}}|PongPing|{{LikesIslands|Faerie Island|Amber Island}}|Incisaur|{{LikesIslands|Amber Island}}|Candelavra|{{LikesIslands|Amber Island}}|Rare Boskus||Rare Thrumble|{{LikesIslands|Amber Island}}|Rare Flum Ox|{{LikesIslands|Amber Island}}|Epic Pango|{{LikesIslands|Fire Oasis}}|Epic Repatillo|{{LikesIslands|Amber Island}}|Epic Tring|{{LikesIslands|Amber Island}}|Epic Edamimi|{{LikesIslands|Amber Island}}|Epic Tiawa|{{LikesIslands|Light Island|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Boskus|Trample On|Feast-Ember}}||20 {{Diamonds}}||37,500 {{Coins}}<br>1 {{Relics}}||November 16th, 2022<br>{{Version|3.7.2}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Riff|1|Pummel|2|Bowgart|2|T-Rox|2|Floogull|1|Bridg-it|1|Furcorn|4|Pango|4|Fwog|4|Stogg|3|Phangler|3|Kayna|2}}
+{{DiamondFilling|Amber|1,160|39}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire/Magical Islands====
+{{IncomeTable|Coins
+|7|8|10|12|14|450
+|11|13|16|19|22|707
+|17|21|25|29|34|1,093
+|22|27|33|38|44|1,447
+|27|33|40|47|54|1,801
+|32|40|48|56|64|2,155
+|37|46|55|64|74|2,509
+|43|53|64|75|86|2,895
+|48|60|72|84|96|3,249
+|53|66|79|92|106|3,603
+|58|72|87|101|116|3,957
+|63|78|94|110|126|4,311
+|69|86|103|120|138|4,697
+|74|92|111|129|148|5,051
+|79|98|118|138|158|5,410
+|83|103|124|145|166|5,681
+|86|107|129|150|172|5,906
+|88|110|132|154|176|6,075
+|90|112|135|157|180|6,199
+|91|113|136|159|182|6,267
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.32|1.65|1.98|2.31|2.64|2
+|1.41|1.76|2.12|2.47|2.82|2
+|1.46|1.83|2.19|2.56|2.92|2
+|1.51|1.89|2.27|2.64|3.02|2
+|1.57|1.96|2.36|2.75|3.14|2
+|1.62|2.03|2.43|2.84|3.24|2
+|1.68|2.10|2.52|2.94|3.36|2
+|1.74|2.18|2.61|3.05|3.48|2
+|1.80|2.25|2.70|3.15|3.60|2
+|1.86|2.33|2.79|3.26|3.72|2
+|1.93|2.41|2.90|3.38|3.86|2
+|1.99|2.49|2.99|3.48|3.98|2
+|2.06|2.58|3.09|3.61|4.12|2
+|2.14|2.68|3.21|3.75|4.28|3
+|2.21|2.76|3.32|3.87|4.42|3
+|2.29|2.86|3.44|4.01|4.58|3
+|2.37|2.96|3.56|4.15|4.74|3
+|2.45|3.06|3.68|4.29|4.90|3
+|2.54|3.18|3.81|4.45|5.08|3
+|2.63|3.29|3.95|4.60|5.26|3
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Vessels|end=True|Glowl|2|Flowah|2|Phangler|1|Repatillo|4|Whaddle|4|Ziggurab|3|Sooza|3|Wynq|3|PongPing|4|Incisaur|4|Tring|3|Candelavra|3|Tuskski|3}}
+
+==Gallery==
+===In-Game===
+<gallery>
+BoskusIdle.gif|[[Idle Animations|Idle animation]]
+MutedBoskus.gif|[[Mute]]d Boskus
+Boskus Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 155 (Stick(l)er for Detail).png|Sticker 155 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Mimic as boskus.jpg|[[Mimic]] disguised as Boskus
+Fairy Tale Day.png|Fairy Tale Day
+Sadboskus.png|The :sadboskus: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Boskus' name is derived from the word pro'''boscis''', the nose of a mammal, especially if it's long and mobile. Also, '''bos''' is the Latin name for cattle.
+*Boskus was revealed to be reintroduced in the [[Fire Oasis]] reveal.
+*On November 9th, 2022, Boskus' [[Amber Island]] animation was updated. In Boskus' 2nd track, its front feet now jump along with its back feet.
+*On [[Light Island]], during Boskus' tracks, a scrapped [[Woolabee]] sound and a scrapped [[Dandidoo]] sound can be heard if you listen very closely. This can be proven that Light Island was once a Fire Island (like Fire Haven and Oasis), but was scrapped to make way for the Magicals.
+*According to [https://www.facebook.com/MySingingMonsters/photos/a.282855425149137/4298800310221275/?type=3 a Facebook post], Boskus is the third fastest Monster, following [[Sox]] and [[Whajje]].
+*Unlike every other Double-Element Monster on Amber Island, rather than requiring an egg of the Boss Monster of its respective Natural Element, [[Deedge]], Boskus instead requires [[Riff]], the [[Air Element|Air]] Boss.
+*Boskus cannot smell.
+
+{{Navbox Monsters|Fire|Double}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Amber Island]]
+[[Category:Cold Element]]
+[[Category:Double Element Monsters]]
+[[Category:Faerie Island]]
+[[Category:Fire Element]]
+[[Category:Common Monsters]]
+[[Category:Fire Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Light Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Vocalist Monsters]]
+[[ru:Шнобель]]

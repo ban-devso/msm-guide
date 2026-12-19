@@ -1,0 +1,272 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Mimic 
+|image                 = Mimic.png
+|element1              = Air
+|element2              = Plant
+|element3              = Earth
+|element4              = Water
+|element5              = Cold
+|class                 = Natural
+|egg                   = {{Egg|Mimic}}
+|act(s)                = [[Albuquirky!]]
+|msm portrait          = Mimic
+|release date          = 2024-05-15
+|release version       = 4.3.0
+|clubbox portrait      = {{PAGENAME}}
+|island(s)             = {{IslandsList|Fire Oasis}}
+|available             = Level 9
+|beds required         = 5
+|size                  = 2 x 2
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Gobbleygourd|Smunkit|Spurrit Statue|Mountain Morsel}}
+|liked by              = {{LikesList|Rare Mimic}}
+|buying price relics   = 500
+|discount price relics = '''50% Off:'''<br>250
+|selling price coin    = 1,125,000<br>'''50% Off'''<br>562,500
+|placement xp          = 360,000
+|monster names         = {{List|infobox=True|Baites|Brower|Dodson|Emsley|Gilbert|Merten|Muller|Vavilov|Wasmann}}
+|first discovered      = The Handler-Helper Community
+|rare version          = {{Imagelink|Rare Mimic}}
+|epic version          = {{Imagelink|Epic Mimic}}
+|costumes              = {{CostumesList|Festyvalgoer|In Between Evolution|Oompah Parrotist|Wired Verbalizer|Clubhouse Copycat}}
+|dawn of fire version  = {{Imagelink/DoF|Mimic|Young}}
+}}
+{{Quote|Mimic?! What are you doing here? We now have substantial evidence that the shapeshifting [[Air Element|Air]] Top Boss has been laying low in the [[Monster World]] ever since the [[My Singing Monsters: Dawn of Fire|Dawn of Fire]], masquerading as its fellow Monsters. Previously, these imitations have extended only to appearance and sound, but now it seems like the Mimic is upping the ante and trying to pass itself off as a [[Relics|Relic]]-seeking [[Fire Monsters|Fire Monster]]. Those in the know are wise to its chicanery, but the rabble has been successfully duped - the trick has something to do with the mysterious atmosphere the Mimic can generate around itself, and the way light bends around it. That voice, though… there’s no mistaking that voice.|Monster Bio}}
+
+==Description==
+'''Mimic''' is a Quint-Element [[Natural Monsters|Natural Monster]] that is found exclusively on [[Fire Oasis]]. It was added alongside [[Epic Spurrit]], [[Epic Phangler]], and [[Wubbox]] on Fire Oasis on May 15th, 2024, during [[version 4.3.0]]. As a Quint-Element Natural Monster on Fire Oasis, Mimic is only available at select times. When available, it is obtained by purchasing in the [[Market]] for 500 Relics ({{Relics}}).  By default, its incubation time is 3 days and 8 hours long. As a Quint-Elemental, Mimic has excellent Coin production, comparable to [[Rare Sneyser]]. The [[Goals|Goal]] for placing your first Mimic rewards the player with 10 Diamonds ({{Diamonds}}) and 5 Relics ({{Relics}}).
+
+Unlike in [[My Singing Monsters: Dawn of Fire]], Mimic ''cannot'' be obtained through breeding.
+
+{{PAGENAME}} can also be found in the [[Clubbox]], being one of the performers of the [[Albuquirky!]] Act. It is the fourth performer unlocked, obtained after completing the Hype bar on Level 4.
+
+==Song==
+Audio sample: [[File:Mimic_Memory_Sample.mp3]]
+
+Albuquirky! Sample (Oompah): [[File:Mimic Albuquirky! Sample (Oompah Parrotist).mp3]]
+
+Albuquirky! Sample (Wired): [[File:Mimic Albuquirky! Sample (Wired Verbalizer).mp3]]
+
+Albuquirky! Sample (Clubhouse): [[File:Mimic Albuquirky! Sample (Clubhouse Copycat).mp3]]
+
+Voice actor: [[Dave Kerr]] (Oasis), Unknown (presumably "Weird Al" Yankovic himself), [[Tyson McGavin]], Yana Irodenko, Jade Startek, Stephanie Richardson, Andrew van der Voort, Sara Jankowski, [https://en.wikipedia.org/wiki/Software_Automatic_Mouth Software Automatic Mouth], [https://en.wikipedia.org/wiki/PlainTalk PlainTalk] (Albuquirky!)<ref>https://youtube.com/shorts/2QrZmOtmSo0</ref><ref>[[File:Confirmation of Dave Kerr not Voicing Mimic in Albuquirky!.jpg|thumb]]
+</ref>
+
+Mimic contributes by trying to imitate, in a mimicking manner, the sounds of one or more specific Monsters on the Island it is on.
+
+On [[Fire Oasis]], it first attempts to imitate [[Spurrit]] in [[Toe Jammer]]'s verse, but it instead makes bird-like tones (specifically a crow) for the rest of its first track, followed by some laughter near the end. In its second track, it tries to imitate [[Gobbleygourd]], only to make more bird-like tones, along with minor "Gloo, hoo" sounds.
+
+On [[Albuquirky!]], Mimic sings the lyrics of [[Stoowarb]] on [[Earth Island]], [[BeMeebEth]] on [[Ethereal Workshop]], and [[Maggpi]] and [[bbli$zard]] on [[Cold Island]].
+
+===Albuquirky! Lyrics===
+====Verse One ([[Earth Island]])====
+Just keep your feet on the ground<br>
+And move your head all around<br>
+You put your hands in the air, and move with the sound<br>
+Do the Earthquake! (x2)
+
+Do the Earthquake (Hey!)
+
+===Verse Two ([[Ethereal Workshop]])===
+Creations of a mastermind<br>We are the workshop!<br>Monstrosities to monster kind, stay here!<br>Our song is simply too unstable!
+
+===Verse Three ([[Cold Island]])===
+Is it cold outside?
+
+Nobody likes me, everyone's afraid of me!<br>
+It's because I am...<br>
+
+Look at the stars in the big black ink<br>
+Tell me what you feel, oh, tell me what you think<br>
+Is it cold outside?<br>
+Is it cold out?
+
+Is it cold outside?<br>
+Yes, it's cold outside (x2)<br>
+Yezzir, it's cold outside!
+
+==Likes==
+{{MonsterLikes|Mimic|Gobbleygourd|9||Smunkit|11||Spurrit Statue|15||Mountain Morsel|10|{{LikesIslands|mystery=true}}}}
+
+''Note: [[Gobbleygourd]] is only obtainable for a limited time, and it may not always be possible to get Mimic to 100% happiness, besides the [[Scratch Ticket]].''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Mimic|Rare Mimic|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Mimic|Festyvalgoer|SummerSong}}||35 {{Diamonds}}||65,625 {{Coins}}||July 31st, 2024<br>{{Version|4.3.3}}
+|-
+|{{Imagelink|Mimic|In Between Evolution|Perplexplore}}||35 {{Diamonds}}||65,625 {{Coins}}||May 13th, 2026<br>{{Version|5.4.0}}
+|-
+|{{Imagelink|Mimic|Oompah Parrotist}}||Reach Hype level 10 in Albuquirky!||183,500 {{Coins}}||December 9th, 2026<br>{{Version|5.8.0}}
+|-
+|{{Imagelink|Mimic|Wired Verbalizer}}||Reach Hype level 19 in Albuquirky!||183,500 {{Coins}}||December 9th, 2026<br>{{Version|5.8.0}}
+|-
+|{{Imagelink|Mimic|Clubhouse Copycat}}||Reach Hype level 27 in Albuquirky!||183,500 {{Coins}}||December 9th, 2026<br>{{Version|5.8.0}}
+|}
+
+===Costume Giveaways===
+The Festyvalgoer Costume has been given away multiple times. The redeem code YNDGQ9JSAX was valid for approximately 24 hours from July 31st, 2024, at 7:25 PM ET when it was revealed in the [https://www.youtube.com/watch?v=QbjHHBnnb68|DJ Epic Presents: Fyre Oasis Festyval] live stream, until August 1st, 2024, at 7:00 PM ET.
+
+It became available to claim again with the redeem code ​​R4QMXTHREU. Those who had used the first redeem code could also redeem this code, and thus own two copies this Costume. This redeem code was valid for approximately 24 hours from November 27th, 2024, at 5:37 PM ET when it was dropped in the [https://www.youtube.com/watch?v=QMddXPk2x3s|My Singing Monsters Live: November 2024] stream, until November 28th, 2024, at 5:00 PM ET.
+
+As of July 9th, 2025, Festyvalgoer has been added to the Market as a purchasable Costume during SummerSong.
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|27|33|40|47|54|25,367
+|42|52|63|73|84|39,862
+|65|78|97|113|130|61,605
+|86|107|129|150|172|81,536
+|107|133|160|187|214|101,467
+|128|160|192|224|256|121,398
+|149|186|223|260|298|141,329
+|172|215|258|301|344|163,072
+|193|241|289|337|386|183,003
+|214|267|321|374|428|202,934
+|235|293|352|411|470|222,865
+|256|320|384|448|512|242,796
+|279|348|418|488|558|264,539
+|300|375|450|525|600|284,470
+|321|401|481|561|642|304,667
+|337|421|505|589|674|319,900
+|350|437|525|612|700|332,568
+|360|450|540|630|720|342,079
+|367|458|550|642|734|349,057
+|371|463|556|649|742|352,897
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+MimicIdle.gif|[[Idle Animations|Idle animation]]
+MutedMimic.gif|[[Mute]]d Mimic
+Mimic Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Mimic Discovery Screen (Festyvalgoer).png|Discovery Screen (Festyvalgoer)
+Mimic Release Promo.png|Release Promo
+</gallery>
+===Stickers===
+<gallery>
+Sticker 4 (Summery Stickers).png|Sticker 4 (Summery Stickers)
+Sticker 120 (Summery Stickers).png|Sticker 120 (Summery Stickers)
+Sticker 129 (Summery Stickers).png|Sticker 129 (Summery Stickers)
+Sticker 142 (Winter Stickerland).png|Sticker 142 (Winter Stickerland)
+Sticker 145 (Winter Stickerland).png|Sticker 145 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Mimic Concept Art.png|Concept art of Mimic
+Mimic Concept Art 2.png|More concept art of Mimic, showing its original bio and nicknames
+</gallery>
+===Mimic Mimicking===
+See also: [[Mimic/DoF#Mimic Mimicking|Dawn of Fire]]
+<gallery>
+Mimic (Spurrit).png|Mimic disguised as [[Spurrit]]
+Wild Fires Sale Promo (May 2024).png|Mimic disguised as [[Candelavra]]
+Mimic as glowl.jpg|Mimic disguised as [[Glowl]]
+Tweedle mimic.jpg|Mimic disguised as [[Tweedle]]
+Mimic as whaddle.jpg|Mimic disguised as [[Epic Whaddle]]
+Mimic as boskus.jpg|Mimic disguised as [[Boskus]]
+DJ Epic Mimic Reveal.png|Mimic disguised as [[DJ Epic]]
+</gallery>
+===Other===
+<gallery>
+Mimic Wordmark.png|Wordmark
+Screenshot 20240515 163946 YouTube.jpg|Mimicked Spurrit in a box
+Mimicked Spurrit Drooling.png|Mimicked Spurrit drooling
+Pop Quiz - Mimic (5.25.24).jpg|Mimic presenting the Monsterple Choice pop quiz
+Portrait de l'artiste Art Parody (SkyPainting 2024 Short).png|Artwork of Mimic in the SkyPainting 2024 Monster-Handler Short, as a spoof of [[wikipedia:Joseph_Ducreux|Joseph Ducreux's]] self portrait.
+Science Fair Surprises - A Study of Gobbleygourdification.png|A study showing how Mimics evolved into Gobbleygourds
+Common Monsters Icon (Mimic).png|The common monsters icon used exclusively for Mimic promos
+Mimic Spin.gif|Mimic spinning in a sticker from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Mimic is the only [[Natural Monsters|Natural Monster]]:
+**to not be on any [[Natural Islands|Natural Island]].
+**to be introduced in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]] ''before'' being added to the original game.
+**to be a part of the [[Fire Monsters|Fire Expansion]].
+**to be purchasable with [[Relics]] {{Relics}}.
+**that cannot [[Breeding|breed]] or ''be'' bred in the original game.
+**to not be on any Islands where all other Naturals are found ([[Tribal Island]], [[The Colossingum]], [[Composer Island]], or [[Gold Island]]).
+**to be on only one Island in the main game.
+**to not be released in 2012 among the Common Monsters.
+**to not have a [[Stickers|Sticker]] from the first batch that released in February 2026.
+**to be facing to the left in Monster Portraits, as all other Natural Monsters face to the right.
+**to be formerly [[Scrapped Features|scrapped]] before being released again.
+**to have its own wordmark.
+**where their [[Rare]] variant is released in the 2020s instead of the 2010s.
+**along with [[Pompom|PomPom]] and [[Congle]] to sing English lyrics on a certain [[island]]/[[Clubbox]].
+*On release, it states in the [[Book of Monsters]] that Mimic can be both bought or bred. This is most likely an oversight.
+*Mimic's name means "to imitate or copy someone".<ref>https://www.merriam-webster.com/dictionary/mimic</ref>
+**This also references its old sound, which would've had to been recorded by the player, henceforth copying them. This original iteration of Mimic was first revealed in the Extra Life 2018 livestream on November 4th, initially being scrapped as it wasn't considered good enough for the game. Eventually, the concept was later tweaked and turned into the [[Recording Studio]].
+*In the Version 4.3 Update Showcase, Monster-Handler Matt hinted that [[Fire Oasis]] may not be the only Island that Mimic will be available on in the original game, suggesting that it will appear on ''another'' Island in the future.<ref>https://www.youtube.com/live/KvvpShJsyRc?si=umXG0ebEw7WPJoZj&t=607</ref>
+**It was also noted that Mimic's incubation time matches that of the Fire Quints, since it is attempting to blend in with them. Matt also suggested that this won't be the ''only'' incubation time Mimic will have, also implying that the Island that Mimic could appear on requires Monsters to be incubated.<ref>https://www.youtube.com/live/KvvpShJsyRc?si=_iTrAAvUsAxbVGFq&t=689</ref>
+*According to Dave Kerr<ref>[[File:Mimic outtake.png.png|279x279px]]Discord message from Dave Kerr in regards to Mimic's sound</ref> and Monster-Handler Matt<ref>https://www.youtube.com/live/KvvpShJsyRc?si=8RpTCEWesLRbEHCw&t=670</ref>, the sounds for Mimic on [[Fire Oasis]] are actually outtakes. Therefore, it is unknown what Mimic's actual Fire Oasis tracks sound like.
+*The feathers from Mimic's concept art were later reused for [[Rare Clamble]].
+*The concept bio of Mimic reads: "The Mimic monster is an extremely unique monster among the rabble. They have three legs and they are surrounded by mysterious atmosphere. They contain luminous substance, so when they {{Sic}} is danger, those substance lightens to protect Mimic."
+**The concept bio is written in broken English because it was never finalized.
+**This early bio is referenced in Mimic's ''actual'' bio, specifically the word "rabble,' Mimic's 'mysterious atmosphere' and its ability to bend the light around it.<ref>https://www.youtube.com/live/KvvpShJsyRc?si=LEexuRNn_LozxmGL&t=637</ref>
+*Some of Mimic's original concept nicknames were Mocky, Ekko, and Coppy, originating from the terms "mock", "echo", and "copy" respectively.
+*Mimic appears in the Wild Fires/Fire with Fire promotion, despite it ''not'' being a [[Fire Element|Fire Elemental]]. In its promotional image, it is shown to mimic [[Candelavra]] and act as a [[Fire Monsters|Fire Monster]].
+**This could also mean when Monsters such as [[Tring]] and [[Sneyser]] (the only two fire quads that aren't part of Fire Expansion) are in the Quintessence sale, Mimic would be available in the Wild Fires promotion instead.
+*Mimic is the last remaining [[Natural Monsters|Natural Monster]] to be added to the game.
+**Not counting alternative forms, it is also the final Monster originally exclusive to Dawn of Fire to be added to the game.
+*Mimic is one of the three Natural Monsters, the other two being [[Dandidoo]] and [[T-Rox]], that is not on ''any'' of the Islands their Elements represent.
+*Mimic has the best Coin Production out of every Quint. This is because it has (and presumably copies) the same Coin Rate as [[Gnarls]] (the highest Coin Rate) and the same Max Income as [[Tuskski]] (the highest Max Income).
+*The [[Perplexplore]] [https://www.youtube.com/watch?v=Cm1gf0DIYnw 2024 Trailer] is currently the only time where Mimic has been seen perfectly copying another Monster, however, once its disguise was busted, its sclerae turned green and it puked out feathers.
+*Upon closer inspection, Mimic "taps" its middle foot by stretching its foot slightly.
+*Unlike in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]], Mimic:
+**doesn't harmonize in either of its Fire Oasis tracks, though it does harmonize a little in the [[Clubbox]] act [[Albuquirky!]].
+**has a noticeably smaller size.
+**has moving pupil reflections in its eyes, whereas in Dawn of Fire, they are locked in place.
+**sings English lyrics, but only in the Clubbox act Albuquirky!.
+*In the first part of Mimic's first track on Fire Oasis] you can hear a mouse click.
+*Despite the implication that Mimic copies other Monsters' sounds, if the player lacks Spurrit or Gobbleygourd yet they still have Mimic, the latter still plays its two tracks despite the former two being absent.
+*The 4,187-day gap between [[Quarrister]] and Mimic is the longest gap between releases of two Monsters in a class.
+**The previous record was held by the gap between [[Fung Pray]] and [[Ethereal Workshop]] Wave 1, at 3,345 days.
+*Mimic was the second Quint-Element Monster to receive a Costume, with the first being [[Gnarls]].
+*Mimic's Festyvalgoer Costume was the first Costume that has the ability to be obtained via redeem codes.
+**As of [[SummerSong]] 2025, Mimic's Festyvalgoer Costume is able to be purchased in the shop, similarly to [[Epic Thumpies]]' MacE and KarrTooF Costume.
+*Mimic and [[BeMeebEth]] are the only Quint-Element Monsters that are not part of the [[Fire Monsters|Fire]] class.
+*According to the Monster-Handlers, Mimic is able to imitate the sounds of instruments, albeit not very accurately.{{Cite}}
+*Mimic's design and mimicry attribute are based on parrots, more specifically [[wikipedia:Blue-and-yellow_macaw|blue-and-gold macaws]].
+*Mimic's "In Between Evolution" costume removes one of its legs. Due to this, in the part of its Fire Oasis animation where it'd normally stand on that leg, it appears to "float" mid-air.
+*If Mimic were to mimic a Wubbox, it wouldn't have its own Playground. This also means that its transformations are only surface-level and cannot acquire the abilities of the monsters it mimics.  
+*Mimic's promos use a special variant of the Common Monsters icon ({{Common}}) with green eyes similar to Mimic's.
+
+==References==
+<references />
+{{Navbox Monsters|Natural|Quint}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Air Element]]
+[[Category:Cold Element]]
+[[Category:Common Monsters]]
+[[Category:Concepts]]
+[[Category:Earth Element]]
+[[Category:Endemic Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Monsters with Costumes]]
+[[Category:Natural Monsters]]
+[[Category:Plant Element]]
+[[Category:Quint Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Element]]
+[[ru:Мимик]]
+[[Category:Clubbox]]

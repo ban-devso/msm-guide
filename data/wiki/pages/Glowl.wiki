@@ -1,0 +1,252 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Glowl
+|image                 = <gallery>
+Glowl.png|Normal
+Glowl (Vessel).png|Vessel
+</gallery>
+|element1              = Air
+|element2              = Fire
+|class                 = Fire Monsters{{!}}Fire
+|egg                   = {{Egg|Glowl}}
+|msm portrait          = Glowl
+|release date          = 2018-11-21
+|release version       = 2.2.4
+|island(s)             = {{IslandsList|Fire Haven|Fire Oasis|Amber Island}}
+|available             = Level 9
+|beds required         = 2
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Dandidoo|Sneyser|Ziggurab|Rootitoot|Drummidary|Dragon Tower|Smunkin Patch|Tree Hut}}
+|liked by              = {{LikesList|Dandidoo|Sneyser|Ziggurab|Edamimi|Gnarls|Rare Glowl|Rare Sooza|Rare Yelmut|Rare Krillby|Rare Incisaur|Epic Cybop|Epic Floogull|Epic Woolabee|Epic Ziggurab|Epic Candelavra}}
+|wublin inventory      = {{EggInventoryInfobox}}
+|buying price relics   = 50
+|selling price coin    = 112,500
+|selling price relic   = '''Amber:'''<br>5
+|buying price relics 2 = '''Amber:'''<br>10
+|fill price gem        = 720
+|fill price wildcard   = 26
+|costumes              = {{CostumesList|Gobbley Tribute|Airhart}}
+|placement xp          = 5,000
+|monster names         = {{List|infobox=True|Circe|Embrel|Hotwing|Sarika|Scindra|Skorch|Theena|Zipporah}}
+|first discovered      = Wondering Winccino
+|rare version          = {{Imagelink|Rare Glowl}}
+|epic version          = {{Imagelink|Epic Glowl}}
+|dawn of fire version  = {{Imagelink/DoF|Glowl|Young}}
+}}
+{{Quote|A Glowl would seemingly make an excellent spy, soaring high above its flightless companions, but its fire-bright tail feathers make it easy to spot. Nevertheless, this Monster maintains a bird's eye view of the world below and is always up-to-date on the latest happenings.|Monster Bio}}
+
+==Description==
+'''Glowl''' is a Double-Element [[Fire Monsters|Fire Monster]] that is first unlocked on [[Fire Haven]]. It was added on November 21st, 2018, during the {{Version|2.2.4}} Fire Haven update. It is best obtained by breeding [[Tweedle]] and [[Kayna]]. By default, its breeding time is 10 hours long. As a Double-Elemental, Glowl does not have a high Coin production. The [[Goals|Goal]] for placing your first Glowl rewards the player with 25,000 Coins ({{Coins}}) and 2 Relics ({{Relics}}).
+
+On [[Amber Island]], Glowl is only available at select times. When available, it is obtained by purchasing in the Market for 10 Relics ({{Relics}}) as a vessel, which then can be revitalized by zapping eggs into it. As a Double-Elemental, Glowl does not have a high Relic production.
+
+==Song==
+Audio Samples:
+
+Ooh (Memory Game; Fire Haven): [[File:Glowl Memory Sample.mp3]]
+
+Haay (Fire Oasis): [[File:Glowl Layy.mp3]]
+
+Ahhh (Amber Island): [[File:Glowl Haah.mp3]]
+
+Voice actress: [[Sarah Parsons]]
+
+*Fire Haven - Ooo, ooo-ooo-ooo
+*Fire Oasis - Haaaaaay-ooo-waaaay ooo-waaaay-aaaay-ay
+*Amber Island - Ahhhh! Ahhhh!
+
+On [[Fire Haven]], Glowl plays alongside [[Kayna]] and [[Floogull]].
+
+On [[Fire Oasis]], Glowl plays alongside [[Tweedle]].
+
+On [[Amber Island]], Glowl plays at the start of the song with [[Bowhead]]. It continues to play throughout the [[Tuskski]] verse and both [[Yelmut]] verses, doing call and response with [[Phangler]]. It duets with [[Krillby]] and [[Sneyser]] in the final verse.
+
+==Breeding==
+Glowl is bred with the Elements [[Air Element|Air]] and [[Fire Element|Fire]].
+{{BreedingCombo|Tweedle|Kayna}}
+Note that unlike [[My Singing Monsters: Dawn of Fire|Dawn of Fire]], breeding Double Element Fire Monsters is not a guaranteed success.
+
+If you already have a Glowl, these breeding combinations are more efficient.
+{{BreedingCombo|Glowl|Tring|Top}}
+{{BreedingCombo/Entry|Glowl|Sneyser}}
+{{BreedingCombo/Entry|Glowl|Rare Glowl|End}}
+(Best choice, 100% chance of a Glowl if [[Rare Glowl]], [[Epic Spurrit]], and [[Epic Buzzinga]] are unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Noggin|Floogull}}
+{{UsedInBreeding/Entry|Noggin|Rare Floogull}}
+{{UsedInBreeding/Entry|Potbelly|Barrb}}
+{{UsedInBreeding/Entry|Potbelly|Rare Barrb}}
+{{UsedInBreeding/Entry|Toe Jammer|Whaddle}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Whaddle}}
+{{UsedInBreeding/Entry|Mammott|Woolabee}}
+{{UsedInBreeding/Entry|Mammott|Rare Woolabee}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Shrubb|Tring}}
+{{UsedInBreeding/Entry|Shrubb|Rare Tring}}
+{{UsedInBreeding/Entry|Maw|Sneyser}}
+{{UsedInBreeding/Entry|Maw|Rare Sneyser}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Kayna|Gobbleygourd}}
+{{UsedInBreeding/Entry|Kayna|Rare Gobbleygourd}}
+{{UsedInBreeding/Entry|Repatillo|Epic Stogg}}
+{{UsedInBreeding/Entry|Congle|Epic Phangler}}
+{{UsedInBreeding/Entry|Reedling|Epic Floogull}}
+{{UsedInBreeding/Entry|Sneyser|Epic Spurrit}}
+{{UsedInBreeding/Entry|Tring|Epic Buzzinga}}
+{{UsedInBreeding/Entry|Wynq|Epic Mimic}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Glowl|Dandidoo|9|{{LikesIslands|Fire Haven}}|Sneyser|9|{{LikesIslands|Fire Oasis|Amber Island}}|Ziggurab|9|{{LikesIslands|Amber Island}}|Rootitoot|9|{{LikesIslands|Amber Island}}|Drummidary|9|{{LikesIslands|Amber Island|mystery=true}}|Dragon Tower|20|{{LikesIslands|Fire Haven|Fire Oasis}}|Smunkin Patch|11|{{LikesIslands|Fire Haven|Fire Oasis}}|Tree Hut|17|{{LikesIslands|Fire Haven|Fire Oasis|mystery=true}}}}
+
+''Note: On Amber Island, all of Glowl's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Glowl's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Glowl|Dandidoo|{{LikesIslands|Fire Haven}}|Sneyser|{{LikesIslands|Fire Oasis|Amber Island}}|Ziggurab|{{LikesIslands|Amber Island}}|Edamimi|{{LikesIslands|Amber Island}}|Gnarls|{{LikesIslands|Amber Island}}|Rare Glowl||Rare Sooza|{{LikesIslands|Amber Island}}|Rare Yelmut|{{LikesIslands|Amber Island}}|Rare Krillby|{{LikesIslands|Amber Island}}|Rare Incisaur|{{LikesIslands|Amber Island}}|Epic Cybop|{{LikesIslands|Fire Haven}}|Epic Floogull|{{LikesIslands|Fire Haven|Amber Island}}|Epic Woolabee|{{LikesIslands|Fire Oasis|Amber Island}}|Epic Ziggurab|{{LikesIslands|Amber Island}}|Epic Candelavra|{{LikesIslands|Fire Haven|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Glowl|Gobbley Tribute|Feast-Ember}}||20 {{Diamonds}}||37,500 {{Coins}}<br>1 {{Relics}}||November 10th, 2021<br>{{Version|3.3.2}}
+|-
+|{{Imagelink|Glowl|Airhart|Perplexplore}}||20 {{Diamonds}}||37,500 {{Coins}}<br>1 {{Relics}}||May 14th, 2025<br>{{Version|4.8.2}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Riff|1|Spunge|1|Thumpies|1|Barrb|1|Congle|1|Spytrap|1|Dandidoo|2|Quibble|2|Pango|2|Flowah|2|Boskus|2|Kayna|2}}
+{{DiamondFilling|Amber|720|26}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire Islands====
+{{IncomeTable|Coins
+|6|7|9|10|12|500
+|9|11|13|15|18|786
+|14|17|21|24|28|1,215
+|19|23|28|33|38|1,608
+|24|30|36|42|48|2,001
+|29|36|43|50|58|2,394
+|34|42|51|59|68|2,787
+|39|48|58|68|78|3,216
+|44|55|66|77|88|3,609
+|49|61|73|85|98|4,002
+|54|67|81|94|108|4,395
+|59|73|88|103|118|4,788
+|64|80|96|112|128|5,217
+|69|86|103|120|138|5,610
+|74|92|111|129|148|6,008
+|78|97|117|136|156|6,308
+|81|101|121|141|162|6,558
+|83|103|124|145|166|6,746
+|85|106|127|148|170|6,884
+|86|107|129|150|172|6,960
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.32|1.65|1.98|2.31|2.64|2
+|1.41|1.76|2.12|2.47|2.82|2
+|1.46|1.83|2.19|2.56|2.92|2
+|1.51|1.89|2.27|2.64|3.02|2
+|1.57|1.96|2.36|2.75|3.14|2
+|1.62|2.03|2.43|2.84|3.24|2
+|1.68|2.10|2.52|2.94|3.36|2
+|1.74|2.18|2.61|3.05|3.48|2
+|1.80|2.25|2.70|3.15|3.60|2
+|1.86|2.33|2.79|3.26|3.72|2
+|1.93|2.41|2.90|3.38|3.86|2
+|1.99|2.49|2.99|3.48|3.98|2
+|2.06|2.58|3.09|3.61|4.12|2
+|2.14|2.68|3.21|3.75|4.28|3
+|2.21|2.76|3.32|3.87|4.42|3
+|2.29|2.86|3.44|4.01|4.58|3
+|2.37|2.96|3.56|4.15|4.74|3
+|2.45|3.06|3.68|4.29|4.90|3
+|2.54|3.18|3.81|4.45|5.08|3
+|2.63|3.29|3.95|4.60|5.26|3
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Celestials|Furnoss|7|Galvana|3}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|2}}
+{{ZappingEggs|Vessels|end=True|Whaddle|4|Floogull|3|Woolabee|3|Wynq|3|Flum Ox|4|Yelmut|3|Bisonorus|3|Candelavra|3}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+GlowlIdle.gif|[[Idle Animations|Idle animation]]
+MutedGlowl.gif|[[Mute]]d Glowl
+Glowl Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 2 (Summery Stickers).png|Sticker 2 (Summery Stickers)
+Sticker 84 (Stick(l)er for Detail).png|Sticker 84 (Stick(l)er for Detail)
+Sticker 152 (Stick(l)er for Detail).png|Sticker 152 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Glowl Concept Art.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Distracted Boyfriend Meme Parody.jpg|A parody of the "[https://knowyourmeme.com/memes/distracted-boyfriend Distracted Boyfriend]" meme.
+</gallery>
+===Other===
+<gallery>
+GlowlFireHaven.png|Glowl on top of [[Fire Haven]]
+Monster Mythos S2E2 - Glowl Flying with Stogg.jpg|Glowl carrying a [[Stogg]] in Monster Mythos
+Mimic as glowl.jpg|[[Mimic]] disguised as Glowl
+Twitter Wallpaper 4.jpg|[[Amber Island]] wallpaper
+</gallery>
+
+==Notes==
+*Glowl's name is a portmanteau of "glow" and "owl."
+*Glowl is the only Double-Element Fire Monster to not appear on a Magical Island, since the [[Air Element]] is not a breedable element on the Magical Islands.
+**Because of this, Glowl is the only Double-Element Fire Monster to not appear in the [[Mirror Islands|mirror timeline]].
+*Glowl and [[Phangler]] are the first Double-Element Monsters to be released on [[Amber Island]].
+*Glowl was the one responsible for reuniting [[Kayna]] with the [[Fire]] Monsters on Fire Haven, and for finding the construction site for Fire Oasis as well.
+**Because of this, Glowl is responsible for most of the Fire [[Classes|Class]]'s existence in [[My Singing Monsters (game)|My Singing Monsters]].
+*A group of Glowls is called a "flare" of Glowls (My Singing Monsters Live, Ep. 86).
+*Glowl's tracks on [[Amber Island]] had swapped animations and sounds in the [[Recording Studio]]. This was later fixed.
+*According to a piece of [[Concept Art#Fire Monsters|concept art]], Glowl was originally going to be called Skowl.
+**This would've been a combination of the words "scorch", "owl" and “scowl”.
+*Following the release of Fire Oasis, the Monster Handlers planned 4 more islands (now the [[Magical Islands]]) for Monsters of the [[Fire Element|Fire Element.]] Had these Fire Islands come to fruition, Glowl would have been the Fire Double with the most appearances (5), going to go to more than 4 islands.
+**Stogg would have been a close contender at 4 islands; what makes this unique is that Glowl and Stogg would have been the only Fire Doubles to increase their number of appearances, the other 3 staying at 3.
+*According to a Discord message from [[Dave Kerr]], the sound for Glowl on [[Light Island]] (back when it was planned to be a Fire Island) was going to resemble its sound on [[The Continent]], but the sound itself hasn't been revealed.<ref>https://discord.com/channels/@me/1327299228917301300/1379990979989213375</ref>
+**With this context in mind, we can assume that [[Pluckbill]] is what would’ve been Glowl on Light Island.
+
+==Refrences==
+<references />
+
+{{Navbox Monsters|Fire|Double}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Air Element]]
+[[Category:Amber Island]]
+[[Category:Double Element Monsters]]
+[[Category:Fire Element]]
+[[Category:Fire Haven]]
+[[Category:Fire Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Vocalist Monsters]]
+[[ru:Совеникс]]

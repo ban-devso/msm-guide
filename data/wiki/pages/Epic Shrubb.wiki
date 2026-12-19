@@ -1,0 +1,137 @@
+{{Infobox Monster
+|title              = Epic Shrubb
+|image              = Epic Shrubb.png
+|element1           = Plant
+|element2           = Earth
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|Epic Shrubb}}
+|msm portrait       = Epic Shrubb
+|release date       = 2019-10-09
+|release version    = 2.3.2
+|island(s)          = {{IslandsList|Plant Island|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Plant Island|Mirror Water Island|Mirror Earth Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Ti|PU System|Flappy Flag|Bottomless Pit}}
+|buying price gem   = 150
+|selling price coin = 112,500
+|costumes           = {{CostumesList|Mage's Cackleberry}}
+|placement xp       = 4,000
+|monster names      = {{List|infobox=True|Arbadacarba|BipitiBopitiBu|Grimm|Hohkus Pohkus|Hexa|Illoozia|Slobberfield|Sorcerio|Wharlocc|WhoDeeNee}}
+|first discovered   = ehsweep
+|regular version    = {{Imagelink|Shrubb}}
+|rare version       = {{Imagelink|Rare Shrubb}}
+}}
+{{Quote|Who conjures illusions and casts enchantments? Who can summon the bellow of a [[Quad Element Monsters|Boss]] from the wee gullet of a [[Dipsters|Dipster]]? The wickedly whimsical, magically mystical Epic Shrubb! These Monsters are imbued with a substantial spellcasting capacity ideal for bewitching unwitting beings. The Epic Shrubb must wear wooly socks to prevent its power from leaking through its spindly feet in its sleep. If only it could lie on its back!|Monster Bio}}
+
+==Description==
+'''Epic Shrubb''' is a Double-Element [[Epic Monsters|Epic Monster]]. It was added on October 9th, 2019, during [[version 2.3.2]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 19 hours long. Although an Epic Monster, Epic Shrubb does not have a high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Shrubb''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Shrubb is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Shrubb.
+{{BreedingCombo|header=True|island=Plant Island|T-Rox|Oaktopus|Top}}
+{{BreedingCombo/Entry|island=Water Island|Reedling|Quibble}}
+{{BreedingCombo/Entry|island=Earth Island|PomPom|Dandidoo}}
+{{BreedingCombo/Entry|island=Fire Haven|Barrb|Cybop|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|Epic Shrubb|Ti|10||PU System|26||Flappy Flag|9||Bottomless Pit|18|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic Shrubb|Mage's Cackleberry|Eggs-Travaganza}}||30 {{Diamonds}}||56,250 {{Coins}}||March 29th, 2023<br>{{version|3.8.4}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|  9| 11| 13| 15| 18|  480
+| 15| 18| 22| 26| 30|  768
+| 21| 26| 31| 36| 42|1,152
+| 29| 36| 43| 50| 58|1,536
+| 36| 45| 54| 63| 72|1,920
+| 44| 55| 66| 77| 88|2,304
+| 51| 63| 76| 89|102|2,688
+| 57| 71| 85| 99|114|3,072
+| 65| 81| 97|113|130|3,456
+| 72| 90|108|126|144|3,840
+| 80|100|120|140|160|4,224
+| 87|108|130|152|174|4,608
+| 93|116|139|162|186|4,992
+|101|126|151|176|202|5,376
+|108|135|162|189|216|5,760
+|113|141|169|197|226|6,048
+|117|146|175|204|234|6,288
+|120|150|180|210|240|6,476
+|123|153|184|215|246|6,608
+|125|156|187|218|250|6,672
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Poewk|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicShrubbIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicShrubb.gif|[[Mute]]d Epic Shrubb
+Epic Shrubb Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Shrubb Release Promo.png|Release Promo
+Epic Shrubb Social Spotlight Teaser.png|Epic Shrubb teaser in the News
+Epic Shrubb (Legacy Festival of Yay).png|Epic Shrubb's legacy Yay Costume
+</gallery>
+
+===Other===
+<gallery>
+Epic Shrubb Teaser.gif|Teaser
+Pop Quiz - Epic Shrubb (9.24.22).jpg|Epic Shrubb presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Epic Shrubb was teased on October 8th, 2019, and released the day after on October 9th.
+**Epic Shrubb teaser involved [[Rare Potbelly]] lifting weights while Epic Shrubb's arms somewhat showed in the foreground.
+*Epic Shrubb was the first Epic Monster to be released with a unique egg design. All Rares and Epics previously got theirs on September 25th, 2019.
+*There was a bug where Epic Shrubb received [[Rare Shrubb]]'s [[Monster Names|default names]]. This was fixed a few days later.
+*Out of all the [[Feeding#Natural_Single_and_Doubles|other Monsters that take the same amount of Treats to feed]], Epic Shrubb and [[Epic Drumpler]] have the highest Coin earning rate at level 20 and 100% happiness, although Epic Drumpler has a higher Max Income.
+
+{{Navbox Monsters|Natural|Double|Epic}}
+[[Category:Natural Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Plant Island]]
+[[Category:Water Island]]
+[[Category:Earth Island]]
+[[Category:Fire Haven]]
+[[Category:Gold Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:2 Beds]]
+[[ru:Кустива#Эпическая]]

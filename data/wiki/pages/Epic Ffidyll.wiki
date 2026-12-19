@@ -1,0 +1,115 @@
+{{Infobox Monster 
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Cloverspell
+|class              = Epic
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-03-13
+|release version    = 4.1.4
+|island(s)          = {{IslandsList|Faerie Island|Seasonal Shanty|Mirror Faerie Island}}
+|available          = Level 9
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Clover Contraption|Pot of Enchanted Coins|Gigantic Metal Shoe|Green Cupcakes}}
+|buying price gem   = '''Faerie:'''<br>1,000
+|buying price gem 2 = '''Seasonal:'''<br>1,225
+|selling price coin = 750,000
+|placement xp       = 220,000
+|monster names      = {{List|infobox=True|Aleyf|Aos'sia|Cloverbell|Cornelia|Falaunaah|Feyreliss|Fyonnbharr|Muesa|Stellaam|Teykna}}
+|first discovered   = Zephan
+|regular version    = {{Imagelink|Ffidyll}}
+|rare version       = {{Imagelink|Rare Ffidyll}}
+}}
+{{Quote|If ever there was any doubt that [[Ffidyll]] belonged on [[Faerie Island]], one needn't look any further than the form its Epic takes when it manifests on that Magical Island. Between those gossamer wings, miraculous white locks and fiddlehead antennae, it has all the markings of a true Fae: the Tou'a-day of local legend! The fable recounts that the [[Titan]] [[Faesodd]] once dwelled among crystal clear skies, but this all changed with the arrival of dark clouds and heavy mist. These clouds blotted out the sun and it was during this time of uncertainity that the Tou'a-day first manifested. The debate of whether or not this storied figure and Epic Ffidyll are one and the same continues to this day.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Cloverspell]] season and is found on [[Faerie Island]] and [[Seasonal Shanty]]. It was added alongside [[Rare Bonkers]] and [[Rare Tuskski]] on March 13th, 2024, during [[version 4.1.4]]. As an Epic Seasonal Monster, it is only available at certain times across all Islands. It is best obtained by breeding [[Pladdie]] and [[HippityHop]]. By default, its breeding time is 1 day, 6 hours, and 17 minutes long. {{PAGENAME}} has a high Coin production compared to [[Faerie Island#Strategy|other Monsters]] on Faerie Island.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Viveine]] and [[Spurrit]]. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Faerie Island|Pladdie|HippityHop|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Viveine|Spurrit|End}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+===Availability===
+{{Availability|Epic Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Clover Contraption|9||Pot of Enchanted Coins|9||Gigantic Metal Shoe|9||Green Cupcakes|9|{{LikesIslands|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|14|17|21|24|28|2,600
+|22|27|33|38|44|4,086
+|34|42|51|59|68|6,314
+|45|56|67|78|90|8,357
+|56|70|84|98|112|10,400
+|67|83|110|117|134|12,443
+|78|97|117|136|156|14,486
+|90|112|135|157|180|16,714
+|101|126|151|176|202|18,757
+|112|140|168|196|224|20,800
+|123|153|184|215|246|22,843
+|134|167|201|234|268|24,886
+|146|182|219|255|292|27,114
+|157|196|235|274|314|29,157
+|168|210|252|294|336|31,227
+|177|221|265|309|354|32,789
+|184|230|276|322|368|34,087
+|189|236|283|330|378|35,062
+|193|241|289|337|386|35,777
+|195|243|292|341|390|36,171
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicFfidyllIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicFfidyll.gif|[[Mute]]d Epic Ffidyll
+Epic Ffidyll Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 21 (Sticker Symphony).png|Sticker 21 (Sticker Symphony)
+Epic Ffidyll Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Epic Ffidyll Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Epic Ffidyll (3.23.24).jpg|Epic Ffidyll presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Out of all the [[Epic Monsters|Epic]] [[Seasonal Monsters|Seasonals]], Epic Ffidyll has the least maximum [[Coins|Coins]] it can hold at a given time, which also makes it the fastest Epic Seasonal to fill up its entire Coin amount.
+*Epic Ffidyll is the first Epic Seasonal to release with a [[Rare Monsters|Rare]] Quint on the same Island.
+
+{{Navbox Monsters|Seasonal|Aux|Epic}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Faerie Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[ru:Склеверипка#Эпический]]

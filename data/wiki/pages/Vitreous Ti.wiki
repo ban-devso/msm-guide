@@ -1,0 +1,156 @@
+{{Infobox Monster
+|title                = Vitreous Ti
+|image                = <gallery>
+Vitreous Ti.png|Normal
+Vitreous Ti (Hole).png|Hole
+</gallery>
+|element1             = Dipster
+|class                = Dipster
+|subclass             = Elemental
+|door                 = Do
+|msm portrait         = Vitreous Ti
+|release date         = 2026-08-05
+|release version      = 5.6.0
+|island(s)            = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Ethereal Island|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Magical Sanctum|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|available            = Level 10
+|beds required        = Zero
+|size                 = 1 x 1
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|King Do|Englobulated F.U.M.|Orb of Aklino|Jarhead}}
+|liked by             = {{LikesList|King Do}}
+|placement xp         = 1,500
+|limit                = 5
+|prize requirement    = 4
+|buying price keys    = {{DipsterPrice|Elemental}}
+|selling price coin   = 37,500
+|selling price shard  = 300
+|monster names        = {{List|infobox=True|Adapio|Borro|Derrbill|Disdigg|Doppod|Dipadoo|Dipdip|Diplorp|Diprato|Marzi|Mizzo|Mree|Odoe|Tibber|Tinnir}}
+|tonal version        = {{Imagelink|Ti}}
+|royal version        = <!-- placeholder -->
+|astral version       = <!-- placeholder -->
+|previous dipster     = {{Imagelink|Waxen La}}
+|next dipster         = <!-- placeholder -->
+}}
+{{Quote|Following the perplexing-but-pleasing reveal that [[Dipsters]] were [[Life-Formula|Life-Formulated]] at the hands of a group of ambitious [[Titans]], you might've expected the story to end there. But as is so often the case with the [[Monster World]], there was more to discover. [[Plant Island#Titan Skin|Harvherd]], the keenest of the group to see their venture succeed, continued to study the scroll and later brought about a new race of Dipsters that exhibited undeniable connections to the [[Natural Islands|Natural]] and [[Fire Islands]]. These so-called Elemental Dipsters were still able to thrive in a multitude of environments, but there's no denying that each subspecies looked unmistakeably at home on a [[Fire Oasis|particular Island]]!|Monster Bio}}
+
+==Description==
+'''Vitreous Ti''' is an Elemental [[Dipsters|Dipster]]. It was added alongside [[King Do]], [[Superno-Fa]], [[Rare X'rt]], [[Alcordion]], [[Epic Theremind]] and [[Epic Astropod]] on August 5th, 2026, in [[Version 5.6.0]]. Vitreous Ti can be unlocked as a reward when completing a level from [[Dipster Digs]]. Unlike other Monsters, the Dipsters take up no beds, but only 5 Elemental Dipsters of each type can be placed per island.
+
+==Song==
+:''See [[Ti#Song|Ti]].''
+
+==Obtaining==
+{{PAGENAME}}, like all Elemental Dipsters, can be obtained by completing a level in the [[Dipster Digs]] mini-game as one of the top prizes. After getting Vitreous Ti as a prize 4 times, it can be purchased with [[Keys]] in the [[Market]] while Dipster Digs is active.
+
+The price depends on the Island it is on.
+*16 {{Keys}} on [[Plant Island]]
+*17 {{Keys}} on [[Cold Island]]
+*18 {{Keys}} on [[Air Island]], [[Fire Haven]], and [[Fire Oasis]]
+*19 {{Keys}} on [[Water Island]]
+*20 {{Keys}} on [[Earth Island]]
+*21 {{Keys}} on [[Light Island]], [[Psychic Island]], [[Faerie Island]], and [[Bone Island]]
+*22 {{Keys}} on [[Ethereal Island]] and [[Magical Sanctum]]
+
+==Likes==
+{{MonsterLikes|Vitreous Ti|King Do|10||Englobulated F.U.M.|24||Orb of Aklino|20||Jarhead|21|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Vitreous Ti|King Do|}}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Coins====
+{{IncomeTable|Coins 
+|6|7|9|10|12|1,688
+|9|11|13|15|18|2,653
+|15|18|22|26|30|4,099
+|19|23|28|33|38|5,426
+|24|30|36|42|48|6,752
+|29|36|43|50|58|8,078
+|33|41|49|57|66|9,405
+|39|48|58|68|78|10,851
+|43|53|64|75|86|12,178
+|48|60|72|84|96|13,504
+|53|66|79|92|106|14,830
+|57|71|85|99|114|16,157
+|63|78|94|110|126|17,603
+|67|83|100|117|134|18,930
+|72|90|108|126|144|20,274
+|76|95|114|133|152|21,287
+|79|98|118|138|158|22,130
+|81|101|121|141|162|22,763
+|83|103|124|145|166|23,228
+|83|103|124|145|166|23,483
+}}
+
+====Shards====
+{{IncomeTable|Shards 
+|2|2|3|3|4|15
+|2|2|3|3|4|18
+|2|2|3|3|4|21
+|2|2|3|3|4|24
+|2|2|3|3|4|28
+|3|3|4|5|6|30
+|3|3|4|5|6|33
+|3|3|4|5|6|36
+|3|3|4|5|6|39
+|3|3|4|5|6|43
+|4|5|6|7|8|45
+|4|5|6|7|8|48
+|4|5|6|7|8|51
+|4|5|6|7|8|54
+|4|5|6|7|8|58
+|5|6|7|8|10|60
+|5|6|7|8|10|63
+|5|6|7|8|10|66
+|5|6|7|8|10|69
+|5|6|7|8|10|73
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+<gallery>
+VitreousTiIdle.gif|[[Idle Animations|Idle animation]]
+Dipster Hole.png|[[Mute]]
+Vitreous Ti Discovery Screen.png|[[Discovery Screen]]
+Sticker 180 (Stick(l)er for Detail).png|Sticker 180 (Stick(l)er for Detail)
+</gallery>
+
+==Notes==
+*{{PAGENAME}} is based around [[Fire Oasis]]. The "Vitreous" adjective in its name means resembling glass in appearance.
+**All of {{PAGENAME}}'s Decoration likes revolve around glass in some way.
+**Ti is the seventh [[Dipsters|Dipster]] in the Tonal scale, which coincides with [[Fire Oasis]] being the seventh island. This may serve as a hint for the designs of upcoming Elemental Dipsters, with Do (Elemental) being based around [[Plant Island]], and so on.
+***This is seemingly confirmed by the release of [[Waxen La]], who is the sixth Dipster in the Tonal scale and is based on [[Fire Haven]].
+*With Vitreous Ti and [[King Do]] both being considered a [[Rare Monsters|Rare]] and [[Epic Monsters|Epic Monster]] respectively, this technically makes [[Ti]] and [[Do]] the first Dipsters to receive a Rare and Epic. The class was previously considered ineligible.
+*Vitreous Ti is the first:
+**[[Rare Monsters|Rare Monster]] since [[Rare Wubbox]] to not have its Common counterpart as a Like. It's also currently the only Rare Monster to like an Epic.
+**Variant Monster whose name does not begin with its variant name, alongside [[King Do]].
+**and one of the first [[Dipsters]] (tied with [[King Do]]) to like another [[Monsters|monster]], that being each other.
+*Vitreous Ti is tied with King Do for being on the most islands at once upon release (13 islands, 22 including the [[Mirror Islands]]). The same is to be said for future Elemental and Royal Dipsters.
+
+{{Navbox Monsters|Dipster|Elemental}}
+
+[[Category:1x1 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Bone Island]]
+[[Category:Cold Island]]
+[[Category:Dipsters]]
+[[Category:Earth Island]]
+[[Category:Ethereal Island]]
+[[Category:Faerie Island]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Light Island]]
+[[Category:Magical Sanctum]]
+[[Category:Monsters with Families]]
+[[Category:Plant Island]]
+[[Category:Psychic Island]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[Category:Rare Monsters]]
+[[ru:Си#Элементальный]]

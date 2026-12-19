@@ -1,0 +1,204 @@
+{{Infobox Monster
+|title                 = Scargo
+|image                 = <gallery>
+Scargo.png|Active
+Scargo (Inactive).png|Inactive
+</gallery>
+|release date          = 2016-12-16
+|release version       = 2.0.3
+|msm portrait          = Scargo
+|available             = Level 13
+|island(s)             = {{IslandsList|Wublin Island}}
+|beds required         = N/A
+|element1              = Electricity
+|class                 = Supernatural
+|subclass              = Wublin
+|size                  = 3 x 3
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=3}}
+|negative polarity from= Maulch
+|positive polarity from= Blipsqueak
+|negative polarity to  = Dermit
+|positive polarity to  = Pixolotl
+|buying price coin     = 3,000
+|fill price gem        = 480
+|fill price wildcard   = 16
+|selling sleeping      = 2,250
+|selling awake         = 513,502
+|placement xp          = 1
+|monster names         = {{List|infobox=True|Gazz|Gary|Heelicks|Hesiod|Keong|Lumpit|Murry|Podtro|Pomm|Quimper|Sctualus|Tecciz|Tyrian}}
+|first discovered      = Joe Kennedy
+|rare version          = {{Imagelink|Rare Scargo}}
+}}
+{{Quote|Nobody is sure whether the constant collision of the Scargo's clash cymbal-tipped eye-stalks causes it any discomfort, or if the [[Wublins|Wublin]] has just gotten used to it. What is sure is that this Monster's technique is near-perfection - many new percussionists can't seem to get a handle on the proper grip. Then again, if the cymbals were attached to you, you might figure it out quicker than most, too.|Monster Bio}}
+
+==Description==
+'''Scargo''' is a [[Supernatural Monsters|Supernatural Monster]] exclusive to [[Wublin Island]]. It was added on December 16th, 2016, during [[version 2.0.3]]. Scargo is obtained by being purchased in the [[Market]] for 3,000 Coins ({{Coins}}) as an inactive statue, which can be woken up by zapping all required Monster Eggs into it. It has a low currency production compared to other Wublins. The [[Goals|Goal]] for placing your first Scargo rewards the player with 3,000 Experience ({{XP}}).
+==Song==
+[[File:Scargo Memory Sample.mp3]]
+
+Instrument: Crash cymbals
+
+Scargo plays crash cymbals during the 5th verse of the song.
+
+{{VSTHeader}}
+VST: HALion<br>
+Sound library: HALion Symphonic Orchestra<br>
+Preset: Cymbal Large Combi Key
+
+==Powering Up==
+The allotted time to fill a Scargo in order to activate is 3 days. If the inventory is not completed in the time the Scargo resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Shellbeat|3|Spunge|2|Pummel|2|Clamble|3|Dandidoo|3|Shrubb|3}}
+{{DiamondFilling|Wublin|480|16}}
+
+==Income==
+{{IncomeHeader/Wublin|wublin|3x3}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Scargo is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Scargo's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|31.39%
+|31.63%
+|31.55%
+|5.43%
+|1,271
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Maulch|Blipsqueak|Dermit|Pixolotl}}
+
+==Strategy==
+:''The following section details strategy for powering up Scargo, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+It is recommended to have at least Earth Island unlocked, but Scargo can be powered up to Water Island. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s. The following strategy require zapping Eggs twice per day, once in the morning and once at night. 
+
+If you have all Islands up to Earth Island, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Shrubb|2|size=50px}}
+|{{EggLink|Shrubb|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Spunge|2|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Clamble|2|size=50px}}
+|{{EggLink|Clamble|size=50px}}<br>{{EggLink|Dandidoo|size=50px}}
+|
+|}
+
+===Advanced Strategy===
+If you have all Islands and Mirror Islands, and Bonus Breeding Structures on some Islands, you can complete Scargo with only prebreeding using this strategy:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="2"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Spunge|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|2|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Clamble|2|size=50px}}
+|-
+|{{IslandLink|Fire Haven}}
+|{{EggLink|Shrubb|2|size=50px}}
+|-
+|{{IslandLink|Mirror Plant Island}}
+|{{EggLink|Clamble|size=50px}}<br>{{EggLink|Shrubb|size=50px}}
+|-
+|{{IslandLink|Mirror Cold Island}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|-
+|{{IslandLink|Mirror Water Island}}
+|{{EggLink|Shellbeat|size=50px}}
+|-
+|{{IslandLink|Mirror Earth Island}}
+|{{EggLink|Dandidoo|size=50px}}
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+Scargo Release Promo.jpg|Release Promo
+ScargoIdle.gif|[[Idle Animations|Idle animation]]
+ScargoWakingUp.gif|[[Waking Up]]
+MutedScargo.gif|[[Mute]]d Scargo
+Scargo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+
+===Concept Art===
+<gallery>
+Wublins Concept Art.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+SpongeBob SquarePants TV Show Parody (May 2020).jpg|A ''[[wikipedia:SpongeBob SquarePants|SpongeBob SquarePants]]'' parody.
+Lilo & Stitch Film Parody (May 2025).png|A ''[[wikipedia:Lilo & Stitch|Lilo & Stitch]]'' parody: Scargo & Zynth
+</gallery>
+===Other===
+<gallery>
+Scargo Puzzle Teaser.gif|Scargo's name teaser. The names of each [[Treats|Treat]] spelled out its name.
+</gallery>
+
+==Notes==
+*Scargo's name is a shortened version of "escargot," the French word for snail (and the name of a dish consisting of cooked land snails).
+*Scargo's teaser was released considerably early into the month. This is probably because [[Big Blue Bubble Inc.|Big Blue Bubble]] wanted to take some days off for the Christmas holidays.
+*Scargo's teaser is the second to include a silhouette gif of the Monster in the background. The first one is [[Creepuscule]].
+*All the Monsters zapped into this Wublin have the [[Plant Element]].
+**The same thing is true with [[Fleechwurm]].
+*Scargo is the last Wublin (and the last of all Monsters in general) to be released in 2016.
+*Scargo shows up on the default loading screen.
+*Scargo used to be the only Wublin to only play in one verse of the song. However, since its animation begins at the end of the verse before it makes its sound, it could be argued that it does play in multiple verses like every other Wublin. With the addition of [[Monculus]], Scargo is no longer the only monster in general to play in only one verse.
+*Scargo makes an animation during the end of the fourth verse where it prepares itself to make its sound in the fifth verse.
+**This means that Scargo "plays" with [[Poewk]], [[Screemu]], [[Blipsqueak]], and [[Creepuscule]].
+*On February 26th, 2017, BBB posted an animated GIF with some [https://www.facebook.com/MySingingMonsters/posts/988433237924682 "more research on the Wublins"], consisting of some trivia about the third set of five Wublins. The facts for Scargo are:
+**Deathly afraid of garlic and butter.
+***Garlic and butter are eaten with escargot, hence being Scargo's deathly fears.
+**Likes big shells and it cannot lie.
+***This may be a reference to the song "Baby Got Back" by Sir Mix-a-Lot.
+**Farms the mold that grows in its fur for various issues.
+*Scargo has the longest track on Wublin Island.
+*Scargo's track has 48 beats when counting in 4/4 time, making it one of the few tracks with an amount of beats that is not a power of 2.
+
+{{Navbox Monsters|Supernatural}}
+[[Category:Supernatural Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Common Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[ru:Литка]]

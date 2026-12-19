@@ -1,0 +1,213 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Whaddle
+|image                 = <gallery>
+Whaddle.png|Normal
+Whaddle (Vessel).png|Vessel
+</gallery>
+|element1              = Air
+|element2              = Water
+|element3              = Fire
+|class                 = Fire Monsters{{!}}Fire
+|egg                   = {{Egg|Whaddle}}
+|msm portrait          = Whaddle
+|release date          = 2019-06-19
+|release version       = 2.3.0
+|island(s)             = {{IslandsList|Fire Oasis|Amber Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Kayna|Sooza|Barrb|Bowhead|Beeyoot Tree|Yum Yum Tree|Cozee Cabin}}
+|liked by              = {{LikesList|Toe Jammer|Flum Ox|Edamimi|Tiawa|Gobbleygourd|Rare Whaddle|Rare Rootitoot|Rare Barrb|Rare Incisaur|Rare Candelavra|Epic Stogg|Epic Barrb|Epic Floogull|Epic Bowhead}}
+|wublin inventory      = {{EggInventoryInfobox}}
+|buying price relics   = 100
+|buying price relics 2 = '''Amber:'''<br>20
+|fill price gem        = 1,560
+|fill price wildcard   = 57
+|selling price coin    = 225,000
+|selling price relic   = '''Amber:'''<br>10
+|costumes              = {{CostumesList|Great Scaup!}}
+|placement xp          = 18,000
+|monster names         = {{List|infobox=True|Bora|Nanabohzo|Pembe|Porfiro|Queedra|Snugglefluff|Sweetums|Vevot|Webbster|Zooth}}
+|first discovered      = Eva
+|rare version          = {{Imagelink|Rare Whaddle}}
+|epic version          = {{Imagelink|Epic Whaddle}}
+|dawn of fire version  = {{Imagelink/DoF|Whaddle|Young}}
+}}
+{{Quote|It is scientifically impossible to become vexed with the sweet-natured Whaddle. Not that this demure little Monster would ever do something vexing! One flutter of its fluffy lashes or gentle giggle is all that's needed to soothe the spirit of a troubled Monster.|Monster Bio}}
+
+==Description==
+'''Whaddle''' is a Triple-Element [[Fire Monsters|Fire Monster]] that is unlocked on [[Fire Oasis]]. It was added on June 19th, 2019, during the {{Version|2.3.0}} Fire Oasis update. It is best obtained by breeding [[Glowl]] and [[Toe Jammer]]. By default, its breeding time is 20 hours long. As a [[Fire Element|Fire]] Triple-Elemental, Whaddle has decent Coin production, though [[Sneyser]] is recommended. The [[Goals|Goal]] for placing your first Whaddle rewards the player with 50,000 Coins ({{Coins}}) and 3 Relics ({{Relics}}).
+
+On [[Amber Island]], Whaddle is only available at select times. When available, it is obtained by purchasing in the Market for 20 {{Relics}} as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it.  As a Fire Triple-Elemental, Whaddle has decent Relic production
+
+==Song==
+Audio Samples:
+
+Lower Pitch (Memory Game; Fire Oasis): [[File:Whaddle Memory Sample.mp3]]
+
+Higher Pitch (Amber Island): [[File:Whaddle Amber.mp3]]
+
+Voice actress: [[Maggie Park]]
+
+Whaddle's voice is deeper than in Dawn of Fire. It sings "No. Na-na-la now now no. Na-na-la now now no. Na-na-la now now no. Na-na-la now now no. Na-na-la now now no. Na-na-la now now now." It plays alongside [[Phangler]], the [[Dipsters]], and [[Woolabee]]. On Amber Island, its voice is higher in tone, sounding more similar to its counterpart in Dawn of Fire. It plays alongside [[Glowl]] and [[Thrumble]].
+
+==Breeding==
+'''Whaddle''' requires the elements of [[Air Element|Air]], [[Water Element|Water]], and [[Fire Element|Fire]]. Breeding combinations are as follows:
+{{BreedingCombo|Quibble|Kayna|Top}}
+{{BreedingCombo/Entry|Phangler|Tweedle}}
+{{BreedingCombo/Entry|Glowl|Toe Jammer|End}}
+:''Of these, [[Glowl]] + [[Toe Jammer]] is the best combination, as it has the shortest wait time per failed attempt.''
+
+Whaddle can also be bred in a breeding failures. Some combinations that result in a Whaddle in a breeding failure include:
+{{BreedingCombo|Whaddle|Sneyser|Top}}
+{{BreedingCombo/Entry|Whaddle|Rare Whaddle|End}}
+(Best choices, 100% chance of a Whaddle if [[Rare Whaddle]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Mammott|Sneyser}}
+{{UsedInBreeding/Entry|Mammott|Rare Sneyser}}
+<!-- Rare Singles -->
+{{UsedInBreeding/Entry|Woolabee|Rare Tweedle}}
+{{UsedInBreeding/Entry|Woolabee|Rare Kayna}}
+{{UsedInBreeding/Entry|Congle|Rare Tweedle}}
+{{UsedInBreeding/Entry|Congle|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Wynq|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Wynq|Rare Kayna}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Pango|Epic Maw}}
+{{UsedInBreeding/Entry|Maw|Epic Pango}}
+{{UsedInBreeding/Entry|Boskus|Epic Woolabee}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Whaddle|Kayna|9||Sooza|9|{{LikesIslands|Amber Island}}|Barrb|9|{{LikesIslands|Amber Island}}|Bowhead|9|{{LikesIslands|Amber Island|mystery=true}}|Beeyoot Tree|8|{{LikesIslands|Fire Oasis}}|Yum Yum Tree|18|{{LikesIslands|Fire Oasis}}|Cozee Cabin|19|{{LikesIslands|Fire Oasis|mystery=true}}}}
+
+''Note: On Amber Island, all of Whaddle's likes are only obtainable for a limited time, with the exception of [[Kayna]]. Amber [[Vessels]] must be revitalized before they count towards Whaddle's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Whaddle|Toe Jammer|{{LikesIslands|Fire Oasis}}|Flum Ox|{{LikesIslands|Amber Island}}|Edamimi|{{LikesIslands|Amber Island}}|Tiawa|{{LikesIslands|Amber Island}}|Gobbleygourd|{{LikesIslands|Fire Oasis}}|Rare Whaddle||Rare Rootitoot|{{LikesIslands|Amber Island}}|Rare Barrb|{{LikesIslands|Amber Island}}|Rare Incisaur|{{LikesIslands|Amber Island}}|Rare Candelavra|{{LikesIslands|Amber Island}}|Epic Stogg|{{LikesIslands|Amber Island}}|Epic Barrb|{{LikesIslands|Amber Island}}|Epic Floogull|{{LikesIslands|Amber Island}}|Epic Bowhead|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Whaddle|Great Scaup!|Perplexplore}}||25 {{Diamonds}}||45,875 {{Coins}}<br>1 {{Relics}}||May 14th, 2025<br>{{Version|4.8.2}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Riff|1|Scups|5|Bowgart|5|Floogull|2|Woolabee|1|Sooza|1|Fwog|6|Maw|6|Glowl|4|Boskus|4|Peckidna|2|Kayna|2}}
+{{DiamondFilling|Amber|1,560|57}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire Oasis====
+{{IncomeTable|Coins
+|18|22|27|31|36|7,017
+|28|35|42|49|56|11,027
+|43|53|64|75|86|17,042
+|57|71|85|99|114|22,556
+|71|88|106|124|142|28,070
+|85|106|127|148|170|33,584
+|99|123|148|173|198|39,098
+|114|142|171|199|228|45,113
+|128|160|192|224|256|50,627
+|142|177|213|248|284|56,141
+|156|195|234|273|312|61,655
+|170|212|255|297|340|67,169
+|185|231|277|323|370|73,184
+|199|248|298|348|398|78,698
+|213|266|319|372|426|84,286
+|224|280|336|392|448|88,500
+|233|291|349|407|466|92,005
+|240|300|360|420|480|94,636
+|245|306|367|428|490|96,567
+|248|310|372|434|496|97,629
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|1.64|2.05|2.46|2.87|3.28|2
+|1.76|2.20|2.64|3.08|3.52|2
+|1.82|2.28|2.73|3.19|3.64|2
+|1.88|2.35|2.82|3.29|3.76|2
+|1.95|2.44|2.93|3.41|3.90|2
+|2.02|2.53|3.03|3.54|4.04|2
+|2.09|2.61|3.14|3.66|4.18|2
+|2.16|2.70|3.24|3.78|4.32|3
+|2.24|2.80|3.36|3.92|4.48|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.75|3.44|4.13|4.81|5.50|3
+|2.84|3.55|4.26|4.97|5.68|3
+|2.94|3.68|4.41|5.15|5.88|3
+|3.05|3.81|4.58|5.34|6.10|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Galvana|2}}
+{{ZappingEggs|Vessels|end=True|Phangler|1|Sooza|1|Thrumble|1|Krillby|2|Bisonorus|2|Incisaur|2|Candelavra|1|Bowhead|1}}
+
+==Gallery==
+===In-Game===
+<gallery>
+WhaddleIdle.gif|[[Idle Animations|Idle animation]]
+MutedWhaddle.gif|[[Mute]]d Whaddle
+Whaddle Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 3 (Summery Stickers).png|Sticker 3 (Summery Stickers)
+</gallery>
+===Parodies===
+<gallery>
+Luca Film Parody.jpg|A ''[[wikipedia:Luca (2021 film)|Luca]]'' parody: Whaddle
+Steamboat Willie Parody.jpg|A ''[[wikipedia:Steamboat Willie|Steamboat Willie]]'' parody: Steamboat Whaddle
+</gallery>
+===Other===
+<gallery>
+Epic Whaddle Teaser.gif|A group of Whaddles doing synchronized swimming in a teaser for [[Epic Whaddle|its Epic variant]] 
+Pop Quiz - Whaddle (6.11.22).jpg|Whaddle presenting the Monsterple Choice pop quiz
+Evolving Epics.png|Kayna and Whaddle evolving into their Epic counterparts
+</gallery>
+
+==Notes==
+*Whaddle's name comes from the word waddle, which means to walk with short steps in a clumsy swaying motion. This is because its feet resemble that of a duck, which is notorious for waddling.
+*Whaddle was revealed to be reintroduced in the [[Fire Oasis]] reveal.
+*Despite having a deeper voice on Fire Oasis, Whaddle is still voiced by Maggie Park like in Dawn of Fire, according to the Monster-Handlers in the 33rd episode of My Singing Monsters Live.
+*Whaddle's Fire Oasis song is one of the few Monsters that keeps its vocals, but changes pitch; for example, Tweedle.
+*On Amber Island, Whaddle's song uses a repurposed sound from when [[Bone Island]] was [[Flum Ox]]'s Fire Island (Fire Bastion), as Whaddle's original voice actor had since left the team. This has been officially confirmed by a discord reply from Dave Kerr who initially composed Bone Island back when it was still Fire Bastion. Whaddle was replaced by [[Banjaw]], due to the similarity in their tracks.
+**If the [[Fire Oasis]] coincidence is an actual fact, then that would make ''all'' of Whaddle's tracks either repurposed tracks or tracks that were redone with a new voice.
+*Whaddle and [[Woolabee]] inhabit the same Islands, even in [[Dawn of Fire]].
+
+{{Navbox Monsters|Fire|Triple}}
+[[Category:Fire Monsters]]
+[[Category:Air Element]]
+[[Category:Water Element]]
+[[Category:Fire Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Amber Island]]
+[[Category:Common Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Утолапа]]

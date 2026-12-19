@@ -1,0 +1,161 @@
+{{Infobox Monster
+|title              = Stoowarb
+|image              = Stoowarb.png
+|element1           = Legendary
+|class              = Legendary
+|subclass           = Werdo
+|egg                = {{Egg|Stoowarb}}
+|msm portrait       = Stoowarb
+|release date       = 2019-02-14
+|release version    = 2.2.6
+|island(s)          = {{IslandsList|Air Island|Earth Island|Mirror Air Island|Mirror Earth Island}}
+|available          = Level 8
+|beds required      = 1
+|size               = 2 x 2
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Parlsona|Tawkerr|Freed Thing|Star Rocks (Air Island)|Spurrit Statue}}
+|liked by           = {{LikesList|Parlsona|Tawkerr|Alcordion}}
+|buying price relics= 100
+|discount price relics= '''50% Off:'''<br>50
+|selling price coin = 1,000,000<br>'''50% Off:'''<br>500,000
+|costumes           = {{CostumesList|Nutcracker Sweetie|Adorpheus}}
+|placement xp       = 500,000
+|monster names      = {{List|infobox=True|Beepeebee|Diasaph|Jefff|Mattrigal|Schteen|Skewgie|Spuwirt|Tyuh|Vanndin}}
+}}
+{{Quote|The Stoowarb is a good-natured goofball that uses its glorious gift of gab to bring merriment to Monsters. Impressions, one-liners, wisecracks, and general tomfoolery have earned this jovial jokester a reputation as the life of the party! While many assume the Stoowarb's third eye is imbued with clairvoyant powers, its friends know the truth: it simply serves to distract from this wily Werdo's formidable forehead.|Monster Bio}}
+
+==Description==
+'''Stoowarb''' is a Werdo available on [[Air Island|Air]] and [[Earth Island]]. It was added on February 14th, 2019 during [[Version 2.2.6]]. Stoowarb is obtained by purchasing in the Market for 100 {{Relics}}. By default, its incubation time is 8 hours long. The [[Goals]] for placing your first Stoowarb on each Island it is on reward the player with 100,000 {{Coins}} and 3 {{Relics}} each.
+
+Werdos are one of the best Coin producers on all Islands they inhabit, only being surpassed by [[Rare Wubbox]]. Though Werdos have the advantage of taking up significantly less space.
+
+==Song==
+'''Voice Actor:''' [[Matt Stewart|Matthew Stewart]]
+
+Like the other Werdos, Stoowarb's contribution to the island song is it singing in cohesive sentences.
+
+===[[Air Island]] {{Air Island}}===
+Audio Sample:
+[[File:Stoowarb Memory Sample.mp3]]
+
+'''Verse One'''
+:"They say that we are Monsters.
+:But I don't really care.
+:Just elementary Monsters.
+:It's all up in the Air!"
+
+'''Chorus'''
+:"You can see me in the sky and yet you don't know how to fly.
+:And I don't want to be here alone.
+:Take a chance, just take a step, and take a leap of faith with me.
+:Can't you feel it? It's in the Air!"
+:
+:
+
+===[[Earth Island]] {{Earth Island}}===
+Audio Sample:
+[[File:Stoowarb Memory Sample Earth.mp3]]
+
+'''Verse One'''
+
+"Just keep your feet on the ground... and move your head all around! You put your hands in the air and move with the sound! Do the earthquake!"
+
+'''Verse Two'''
+
+"I can be mighty and you can be strong! We build the foundation of where it all comes from, Do the earthquake!"
+
+==Likes==
+{{MonsterLikes|Stoowarb|Parlsona|8|{{LikesIslands|Air Island}}|Tawkerr|8|{{LikesIslands|Earth Island}}|Freed Thing|14||Star Rocks|12||Spurrit Statue|15|{{LikesIslands|mystery=true}}|starrocks=Air Island}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Stoowarb|Parlsona|{{LikesIslands|Air Island}}|Tawkerr|{{LikesIslands|Earth Island}}|Alcordion|{{LikesIslands|Air Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Stoowarb|Nutcracker Sweetie|Festival of Yay}}||25 {{Diamonds}}||45,875 {{Coins}}||December 8th, 2021<br>{{Version|3.3.3}}
+|-
+|{{Imagelink|Stoowarb|Adorpheus|Season of Love}}||25 {{Diamonds}}||45,875 {{Coins}}||February 1st, 2023<br>{{Version|3.8.2}}
+|}
+
+Since Stoowarb cannot be bred, the only way of obtaining its permanent costumes is by buying them. Since it cannot be teleported to [[The Colossingum]], its costumes are purely cosmetic.
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|16|20|24|28|32|29,400
+|26|32|39|45|52|47,040
+|39|48|58|68|78|70,560
+|52|65|78|91|104|94,080
+|65|81|97|113|130|117,600
+|78|97|117|136|156|141,120
+|91|113|136|159|182|164,640
+|104|130|156|182|208|188,160
+|117|146|175|204|234|211,680
+|130|162|195|227|260|235,200
+|143|178|214|250|286|258,720
+|156|195|234|273|312|282,240
+|169|211|253|295|338|305,760
+|182|227|273|318|364|329,280
+|196|245|294|343|392|352,800
+|205|256|307|358|410|370,440
+|214|267|321|374|428|385,257
+|220|275|330|385|440|396,815
+|224|280|336|392|448|404,751
+|227|283|340|397|454|408,799
+}}
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+StoowarbIdle.gif|[[Idle Animations|Idle animation]]
+MutedStoowarb.gif|[[Mute]]d Stoowarb
+Stoowarb Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Stickers===
+<gallery>
+Sticker 73 (Sticker Symphony).png|Sticker 73 (Sticker Symphony)
+Sticker 85 (Stick(l)er for Detail).png|Sticker 85 (Stick(l)er for Detail)
+Sticker 100 (Stick(l)er for Detail).png|Sticker 100 (Stick(l)er for Detail)
+Sticker 64 (Winter Stickerland).png|Sticker 64 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Stoowarb Concept Art.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Austin Powers Film Parody.jpg|An ''[[wikipedia:Austin Powers|Austin Powers]]'' parody.
+</gallery>
+
+==Notes==
+*Stoowarb's name comes from "Stewart", [[Matthew Stewart|Monster-Handler Matt]]'s surname, and "warble."
+*Back in BBB's now-deleted Jackbox Livestream from November 2018, a version of Air Island could be heard featuring the then unrevealed Werdos. Most notably however, Stoowarb sang "And now that you have landed" and "A carefree life for Monsters" instead of Parlsona, and Parlsona sung "They say that we are Monsters" and "Just elementary Monsters" instead of Stoowarb.
+**Some of these sounds can be heard a bit clearer in the 2021 SummerSong trailer.
+*It was first teased on the 2019 Season of Love loading screen, where its horns and spikes can be seen in the background.
+*At one point in-game, Stoowarb's elbow was also covered with its blue spots. Around March 14th 2019, this was fixed.
+*Currently, Stoowarb does not have a unique [[Memory Game]] sound for Earth Island.
+*Stoowarb is currently the only Monster species to make its series debut on [[Mirror Air Island]], as every other Air Island Monster species had been released before [[Mirror Islands]] were introduced.
+*Stoowarb is the first (and the only, at that) Werdo to have more than 2 eyes.
+
+{{Navbox Monsters|Legendary|Werdo}}
+[[Category:Legendary Monsters]]
+[[Category:Air Island]]
+[[Category:Earth Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:1 Bed]]
+[[ru:Стуарб]]
+[[Category:Common Monsters]]

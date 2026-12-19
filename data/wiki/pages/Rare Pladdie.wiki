@@ -1,0 +1,147 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = <gallery>
+Rare Pladdie.png|Idle
+Rare Pladdie (Playing).png|Playing
+</gallery>
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2025-03-12<br>2025-03-19 (first availability)
+|release version    = 4.7.1
+|available          = Level 9
+|island(s)          = {{IslandsList|Faerie Island|Magical Nexus|Mirror Faerie Island}}
+|beds required      = 4
+|element1           = Earth
+|element2           = Cold
+|element3           = Fire
+|element4           = Faerie
+|class              = Rare
+|subclass           = Magical
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Pladdie|Bingo Bango Bongos|Castanevine|Macho Monument}}
+|liked by           = {{LikesList|Kayna|Ffidyll}}
+|buying price gem   = 750
+|transpose price gem= 40
+|selling price coin = 562,500
+|selling price shard= '''Nexus:'''<br>10,000
+|placement xp       = 180,000
+|monster names      = {{List|infobox=True|Beenio|Doette|Gajdah|Gartan|Illian|Kabaggah|Ladawl|Purot|Sutelle|Trawets|Zwadd}}
+|first discovered   = MonstyrSlayr
+|regular version    = {{Imagelink|Pladdie}}
+}}
+{{Quote|Already respected leaders among their [[Faerie Element|Faerie]] kin, Rare Pladdies are highly revered for their spiritual connection to the [[Magical Monsters|Magical]] world around them. Through their ancient tradition of kything with the spirits of auld, Rare Pladdie can spin grander, rarer yarns than have ever been heard - as evidenced by the impressive fankle of wooly locks that crown its wee head. This bonnie Boss keeps near-lost histories alive by recounting riveting epics and carrying on the memories of those who came before.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Owlesque]] on March 12th, 2025 during [[version 4.7.1]], though it was first made available on March 19th, 2025. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 18 hours, and 30 minutes long. As a Rare Quad-Element Monster, {{PAGENAME}} has excellent Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 40 {{Diamonds}} once fed to level 18. Its Transposing time is 2 days, 12 hours, and 30 minutes long. Unlike Faerie Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Pladdie]].
+
+The following pairs of Double-Element Monsters that can be used to breed {{PAGENAME}} are:
+{{BreedingCombo|Drumpler|Wimmzies|Top}}
+{{BreedingCombo/Entry|Stogg|Squot}}
+{{BreedingCombo/Entry|Boskus|HippityHop|End}}
+
+However, the combination of a Triple-Element with a Single-Element Monster has a higher rate of success:
+{{BreedingCombo|Clavi Gnat|Noggin|Top}}
+{{BreedingCombo/Entry|Bridg-it|Mammott}}
+{{BreedingCombo/Entry|Cantorell|Kayna}}
+{{BreedingCombo/Entry|Ziggurab|Floot Fly|End}}
+:''Of these, [[Clavi Gnat]]+[[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly.''
+
+Any kind of breeding attempt which includes a Common Pladdie may fail, and give a Rare Pladdie as a result instead of the Common Pladdie. In particular:
+{{BreedingCombo|Pladdie|Drumpler}}
+Breeding a Pladdie with a Drumpler has an increased chance of getting a Pladdie, due to being the breeding combo for [[Epic Kayna]], thus having a higher chance of getting {{PAGENAME}}. However, this combination may also result in an Epic Kayna if it is available.
+
+There is also a small chance of producing a Pladdie or {{PAGENAME}} from a failed breeding attempt, using a Pladdie and a non-Natural Single-Element Monster.
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Pladdie|9||Bingo Bango Bongos|7||Castanevine|18||Macho Monument|23|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|18|22|27|31|36|30,195
+|28|35|42|49|56|47,449
+|44|55|66|77|88|73,331
+|58|72|87|101|116|97,055
+|72|90|108|126|144|120,780
+|86|107|129|150|172|144,505
+|100|125|150|175|200|168,229
+|116|145|174|203|232|194,111
+|130|162|195|227|260|217,835
+|144|180|216|252|288|241,560
+|158|197|237|276|316|265,285
+|172|215|258|301|344|289,009
+|188|235|282|329|376|314,891
+|202|252|303|353|404|338,615
+|216|270|324|378|432|362,657
+|227|283|340|397|454|380,790
+|236|295|354|413|472|395,869
+|243|303|364|425|486|407,191
+|248|310|372|434|496|415,498
+|250|312|375|437|500|420,068
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Glaishur|1|Adult Vhamp|2|Adult Galvana|2|Adult Torrt|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RarePladdieIdle.gif|[[Idle Animations|Idle animation]]
+MutedRarePladdie.gif|[[Mute]]d Rare Pladdie
+Rare Pladdie Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Pladdie Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+Magical March All Rare Magicals Promo.png|Teaser in Magical March Contest 2025 video
+Rare Pladdie App Store Promo.jpeg|App Store promotion
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was first teased in the [[Contests#Magical March Contest (2025)|Magical March Contest]] 2025 video in the Rare Magical Monsters promotion.
+*The pattern on Rare Pladdie was inspired by [https://en.wikipedia.org/wiki/Scotch_tape Scotch Tape].<ref>[https://www.youtube.com/live/F8kC0MedoxM?si=FQjVlU96Jrpvm48U&t=738 https://www.youtube.com/live/F8kC0MedoxMFQjVlU96Jrpvm48U&t=738]</ref>
+**It being green may also be a nod to the Saint Patrick's Day tradition of wearing green clothing, and those who don't get pinched.
+*To “spin a yarn” means to tell an imaginative yet far-fetched tale about something; based off of its design and its bio, this is something Rare Pladdie does both literally and figuratively.
+*Rare Pladdie's bio contains five words derived from Scottish: "kythe" meaning to communicate with spirits, "auld" meaning old, "fankle" meaning a tangle, "wee" meaning little, and "bonnie" meaning beautiful.
+
+== References ==
+<references />
+{{Navbox Monsters|Magical|Quad|Rare}}
+[[Category:Faerie Island]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Fire Element]]
+[[Category:Faerie Element]]
+[[Category:Quad Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]] 
+[[Category:Magical Nexus]]
+[[Category:4 Beds]]
+[[ru:Пледень#Редкий]]

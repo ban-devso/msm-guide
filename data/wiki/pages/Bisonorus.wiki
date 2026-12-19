@@ -1,0 +1,187 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Bisonorus
+|image                = <gallery>
+Bisonorus.png|Normal
+Bisonorus (Vessel).png|Vessel
+</gallery>
+|element1             = Air
+|element2             = Plant
+|element3             = Water
+|element4             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Bisonorus}}
+|msm portrait         = Bisonorus
+|release date         = 2022-11-09
+|release version      = 3.7.2
+|island(s)            = {{IslandsList|Psychic Island|Amber Island|Mirror Psychic Island}}
+|available            = Level 9
+|beds required        = 4 
+|size                 = 3 x 3
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Tapricorn|Sooza|Thrumble|Krillby|Gnarls|Givutawai Tree|Star Rocks (Psychic Island)|Innertuba}}
+|liked by             = {{LikesList|Ziggurab|Thrumble|Woolabee|Krillby|Rare Bisonorus|Rare Stogg|Rare Repatillo|Rare Yelmut|Rare Gnarls|Epic Boskus|Epic Floogull|Epic PongPing}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 300
+|buying price relics 2='''Amber:'''<br>30
+|discount price relics= '''50% Off<br>(Psychic):'''<br>150
+|fill price gem       = 1,680
+|fill price wildcard  = 63
+|selling price coin   = 675,000<br>'''50% Off:'''<br>337,500 
+|selling price relic  = '''Amber:'''<br>15
+|costumes             = {{CostumesList|Candy Smorgasbord}}
+|placement xp         = 180,000
+|monster names        = {{List|infobox=True|Biggy & Smol|Bumboris|Bumple & Bracket|Dubble & Trubble|Garrf & Unkel|Grumbletooth|Hornslo|Mith & Fabyll|Quaddhorn|Snorpodon}}
+|first discovered     = Ryan Wilson
+|rare version         = {{Imagelink|Rare Bisonorus}}
+|epic version         = {{Imagelink|Epic Bisonorus}}
+|dawn of fire version = {{Imagelink/DoF|Bisonorus|Young}}
+|selling price coin 2=}}
+{{Quote|It takes TWO to tango, and in this case it takes TWO to sing as well. Together since birth, these [[Fire Monsters]] have a great knack for communication (usually one telling the other what TWO do). With the diminutive Emperor Bisonorus atop the burly Standard Bisonorus, they are unstoppably fearless - except that one time when the latter had to crisis-manage the former's dignity after an unusual wardrobe malfunction involving some possibly imaginary clothes. With each supporting the other, they always seem to have can-TWO attitudes.|Monster Bio}}
+
+==Description==
+'''Bisonorus''' (/baɪˈsɑːn.ɚ.ɹəs/ ''bahy-SON-er-uhs'') is a Quad-Element [[Fire Monsters|Fire Monster]] that is found on [[Psychic Island]] and [[Amber Island]]. It was added on November 9th, 2022, during [[version 3.7.2]]. As a Quad-Element Fire Monster on a Magical Island, Bisonorus is only available at select times. When available, it is obtained by purchasing in the Market for 300 Relics ({{Relics}}). By default, its incubation time is 1 day and 16 hours long. Bisonorus has a high Coin production on Psychic Island, comparable to [[Gloptic]] and [[Edamimi]]. The [[Goals|Goal]] for placing your first Bisonorus rewards the player with 100,000 Coins ({{Coins}}) and 4 Relics ({{Relics}}).
+
+On [[Amber Island]], Bisonorus is only available at select times. When available, it is obtained by purchasing in the Market for 30 Relics ({{Relics}}) as a Vessel, which then can be revitalized by zapping eggs into it. As a Fire Quad-Elemental, Bisonorus has an excellent Relic production.
+
+Unlike in [[My Singing Monsters: Dawn of Fire]], Bisonorus ''cannot'' be obtained through breeding.
+
+==Song==
+Voice Sample: [[File:Bisonorus Memory Sample.mp3]]
+
+Voice actor: [[Tom Meikle]]<ref>Information provided to QuinnQwerty upon their visit to BBB headquarters for the board game Kickstarter creator experience.</ref>
+
+Bisonorus sings "dum diddly dum dum" with a deep, whispery voice, like it does in Dawn of Fire, with the smaller "Emperor" Bisonorus providing an echo.
+
+On [[Amber Island]], Bisonorus sings in the first half of the first [[PongPing]] verse, in a call and response with [[Wynq]] during the B-section with [[Drummidary]]. On [[Psychic Island]], it provides supporting vocals during the initial A-section with [[Theremind]] and [[Bowhead]]. On [[Mirror Psychic Island]], it plays at the very end of the song with Theremind and [[Hairionette]].
+
+==Likes==
+{{MonsterLikes|Bisonorus|Tapricorn|9|{{LikesIslands|Psychic Island}}|Givutawai Tree|9|{{LikesIslands|Psychic Island}}|Star Rocks|12|{{LikesIslands|Psychic Island}}|starrocks=Psychic Island|Innertuba|20|{{LikesIslands|Psychic Island|mystery=true}}|Sooza|9|{{LikesIslands|Amber Island}}|Thrumble|9|{{LikesIslands|Amber Island}}|Krillby|9|{{LikesIslands|Amber Island}}|Gnarls|9|{{LikesIslands|Amber Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Bisonorus' likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Bisonorus' happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Bisonorus|Ziggurab|{{LikesIslands|Amber Island}}|Thrumble|{{LikesIslands|Amber Island}}|Woolabee|{{LikesIslands|Amber Island}}|Krillby|{{LikesIslands|Amber Island}}|Rare Bisonorus||Rare Stogg|{{LikesIslands|Amber Island}}|Rare Repatillo|{{LikesIslands|Amber Island}}|Rare Yelmut|{{LikesIslands|Amber Island}}|Rare Gnarls|{{LikesIslands|Amber Island}}|Epic Boskus|{{LikesIslands|Amber Island}}|Epic Floogull|{{LikesIslands|Amber Island}}|Epic PongPing|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Bisonorus|Candy Smorgasbord|Season of Love}}||30 {{Diamonds}}||56,250 {{Coins}}<br>1 {{Relics}}||February 7th, 2024<br>{{Version|4.1.3}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Plinkajou|1|Spunge|3|Thumpies|3|Barrb|2|Whaddle|2|Fiddlement|2|Oaktopus|7|Furcorn|7|Fwog|7|Glowl|3|Bonkers|3|Kayna|2}}
+{{DiamondFilling|Amber|1,680|63}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Psychic Island====
+{{IncomeTable|Coins
+|17|21|25|29|34|23,009
+|27|33|40|47|54|36,157
+|42|52|63|73|84|55,879
+|56|70|84|98|112|73,957
+|70|87|105|122|140|92,035
+|84|105|126|147|168|110,113
+|98|122|147|171|196|128,191
+|113|141|169|197|226|147,913
+|127|158|190|222|254|165,991
+|141|188|226|264|282|184,069
+|155|193|232|271|310|202,147
+|169|211|253|295|338|220,225
+|184|230|276|322|368|239,947
+|198|247|297|346|396|258,025
+|212|265|318|371|424|276,345
+|223|278|334|390|446|290,162
+|232|290|348|406|464|301,652
+|239|298|358|418|478|310,279
+|244|305|366|427|488|316,609
+|247|308|370|432|494|320,092
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.96|2.45|2.94|3.43|3.92|2
+|2.10|2.63|3.15|3.68|4.20|2
+|2.17|2.71|3.26|3.80|4.34|3
+|2.25|2.81|3.38|3.94|4.50|3
+|2.33|2.91|3.50|4.08|4.66|3
+|2.41|3.01|3.62|4.22|4.82|3
+|2.49|3.11|3.74|4.36|4.98|3
+|2.58|3.23|3.87|4.52|5.16|3
+|2.67|3.34|4.01|4.67|5.34|3
+|2.76|3.45|4.14|4.83|5.52|3
+|2.86|3.58|4.29|5.01|5.72|3
+|2.96|3.70|4.44|5.18|5.92|3
+|3.07|3.84|4.61|5.37|6.14|4
+|3.17|3.96|4.76|5.55|6.34|4
+|3.28|4.10|4.92|5.74|6.56|4
+|3.40|4.25|5.10|5.95|6.80|4
+|3.52|4.40|5.28|6.16|7.04|4
+|3.64|4.55|5.46|6.37|7.28|4
+|3.77|4.71|5.66|6.60|7.54|4
+|3.90|4.88|5.85|6.83|7.80|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+BisonorusIdle.gif|[[Idle Animations|Idle animation]]
+MutedBisonorus.gif|[[Mute]]d Bisonorus
+Bisonorus Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Amber Island Wave 9 Release Promo.jpg|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Bisonorus Concept Art.png|Concept Art
+Bisonorus Concept Art 2.png|More Concept Art
+</gallery>
+
+===Other===
+<gallery>
+Pop Quiz - Bisonorus (11.12.22).jpg|Bisonorus presenting the Monsterple Choice pop quiz
+Bisonorus reveal.jpg|Reveal
+Moo Deng Parody.jpg|A parody featuring Bisonorus as [[wikipedia:Moo Deng|Moo Deng]].
+</gallery>
+
+==Notes==
+*Bisonorus' name is a portmanteau of ''bison'', a horned mammal which Bisonorus vaguely resembles, and ''sonorous'', meaning full in sound or impressive in style. It is also somewhat derived from ''rhinoceros'', another horned mammal. 
+*Bisonorus' bio references the story "[[wikipedia:The Emperor's New Clothes|The Emperor's New Clothes]]."
+*Bisonorus is one of the only two Monsters to have the [[Air Element]] on [[Psychic Island]], the other being [[Bowhead]].
+*Although Bisonorus is on Psychic Island, it did have a chance of becoming the Quad of Fire Frontier (before Psychic Island), as it was representing Team Air.
+**If Bisonorus was to have its own Island, it would have the most vocalist Monsters of all Quads at 12 (13 if Spunge is counted as one). The only ones who are not vocalists at all are [[Quibble]] and [[Rootitoot]].
+*There used to be an error in the Fan Kit at release where Bisonorus' avatar was missing. This was fixed when [[Rare Bisonorus]]' avatar was added.
+*[[bb$inistr]] and [[bbdek$tr]]'s lyrics say " Bisonorus", a nod to the monster.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Fire|Quad}}
+[[Category:3x3 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Air Element]]
+[[Category:Amber Island]]
+[[Category:Fire Element]]
+[[Category:Fire Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Common Monsters]]
+[[Category:Plant Element]]
+[[Category:Psychic Island]]
+[[Category:Quad Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Element]]
+[[ru:Бизонор]]

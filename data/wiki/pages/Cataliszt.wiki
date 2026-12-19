@@ -1,0 +1,204 @@
+{{Infobox Monster
+|title                 = Cataliszt
+|image                 = <gallery>
+Cataliszt.png|Normal
+Cataliszt (Playing).png|Playing 
+</gallery>
+|element1              = Dream
+|class                 = Mythical
+|egg                   = {{Egg|Cataliszt}}
+|msm portrait          = Cataliszt
+|release date          = 2022-09-28
+|release version       = 3.7.1
+|island(s)             = {{IslandsList|Mythical Island}}
+|available             = Level 12
+|beds required         = 2
+|size                  = 3 x 3
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Strombonin|Odd-o-Mobile|Miniature Island Complex|Harmonorb Holder}}
+|buying price coin     = 100,000
+|discount price coin   = '''50% Off:'''<br>50,000
+|selling price coin    = 75,000
+|placement xp          = 50,000
+|monster names         = {{List|infobox=True|Avi|Azrael|Bajeera|Beast Boy|Blinker|Bob|Booker|Boots|Bubba|Chaos|Charlie|Chester|Chloe|Chobie|Cleo|Cringer|Dolly|Dudu|Felice|Gabby|Gizmo|Hank|Izit}}<br><br>See [[Monster Names/Mythical Monsters#Single Element|Monster Names]] for the rest of the Default Names
+|first discovered      = cupric
+|liked by              = {{LikesList|Strombonin|Rare Cataliszt|Epic Wheezel}}
+|rare version          = {{Imagelink|Rare Cataliszt}}
+|epic version          = {{Imagelink|Epic Cataliszt}}
+}}
+{{Quote|If questioned where it came from, the Cataliszt will reply that it has always existed in the reveries of other [[Monsters]]. The reclining feline [[Dream Element]]al is the pioneer and most prominent practitioner of dreamcraft, a special branch of summoning magic that permits somnolent [[Teleporting|teleportation]] AND makes manifest the wildest and wackiest figments of the imagination. To accomplish this, the Cataliszt focuses its attention on the 'Cradle,' a tangle of threads strung between its stocky limbs. It will playfully strum and swat at the Cradle to accumulate enough dream energy to cough up a hairball [[Eggs|spore]], which will react opposite the eggs of the [[Mythical Monsters|Mythicals]] to produce exotic 'Dreamythicals' for all to enjoy.|Monster Bio}}
+
+==Description==
+'''Cataliszt''' (/ˈkæt.ə.lɪst/ ''kat-l-ist'') is a [[Mythical Monsters|Mythical Monster]] that is the Single-Element Monster of [[Dream Element|Dream]], exclusive to [[Mythical Island]]. It was added on September 28th, 2022, during [[version 3.7.1]]. It is obtained by purchasing in the Market for 100,000 Coins ({{Coins}}). By default, its incubation time is 9 hours long. Despite being a Mythical Monster, Cataliszt does not have a high Coin production. The [[Goals|Goal]] for placing your first Cataliszt rewards the player with 50,000 Treats ({{Treats}}).
+
+==Song==
+Audio sample: [[File:Cataliszt Memory Sample.mp3]]
+
+Instrument: Harp with granular delay effect
+
+Cataliszt makes a sound akin to a harp with a granular delay effect.
+
+{{VSTHeader}}
+;Main instrument
+VST: Opus<br>
+Sound library: EastWest Hollywood Orchestral Harp Diamond<br>
+Path: 01 Mastero Patches<br>
+Presets: Harp Angels Harmonics, Harp Angels Bisbigliando MOD
+;Effects
+VSTs: Soundtoys Crystallizer, kHs Delay and kHs Trance Gate
+
+==Breeding==
+There is not a specific breeding combination to obtain Cataliszt, so it instead needs to be purchased in the [[Market]] for 100,000 Coins ({{Coins}}). Once a Cataliszt is owned, another Cataliszt may be bred as a result of a breeding failure while trying to breed a Dreamythical. Examples of this are:
+{{BreedingCombo|Cataliszt|G'joob|note=May result in a [[Bleatnik]]. Can also result in a [[Rare Bleatnik]], [[Epic Strombonin]], or [[Epic Knurv]] if any are available|Top}}
+{{BreedingCombo/Entry|Cataliszt|Strombonin|note=May result in a [[Cranchee]]. Can also result in a [[Rare Cranchee]], [[Epic Yawstrich]], or [[Epic Pinghound]] if any are available}}
+{{BreedingCombo/Entry|Cataliszt|Yawstrich|note=May result in a [[Sporerow]]. Can also result in a [[Rare Sporerow]], [[Epic G'joob]], or [[Epic Wheezel]] if any are available}}
+{{BreedingCombo/Entry|Cataliszt|Anglow|note=May result in a [[Pinghound]]. Can also result in a [[Rare Pinghound]], [[Epic Buzzinga]], or [[Epic Cranchee]] if any are available}}
+{{BreedingCombo/Entry|Cataliszt|Hyehehe|note=May result in a [[Wheezel]]. Can also result in a [[Rare Wheezel]], [[Epic Cherubble]], or [[Epic Sporerow]] if any are available}}
+{{BreedingCombo/Entry|Cataliszt|Buzzinga|note=May result in a [[Knurv]]. Can also result in a [[Rare Knurv]], [[Epic Hyehehe]], or [[Epic shLep]] if any are available}}
+{{BreedingCombo/Entry|Cataliszt|Cherubble|note=May result in a [[shLep]]. Can also result in a [[Rare shLep]], [[Epic Anglow]], or [[Epic Bleatnik]] if any are available|End}}
+
+Out of these, Cataliszt + [[G'joob]] and Cataliszt + [[Cherubble]] are the best combinations, as they have the lowest waiting time in case of not resulting in another Cataliszt. Also note that both G'joob and Cherubble have the same breeding time, so whichever one of them is used makes no difference.
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|G'joob|Bleatnik}}
+{{UsedInBreeding/Entry|G'joob|Rare Bleatnik}}
+{{UsedInBreeding/Entry|Strombonin|Cranchee}}
+{{UsedInBreeding/Entry|Strombonin|Rare Cranchee}}
+{{UsedInBreeding/Entry|Yawstrich|Sporerow}}
+{{UsedInBreeding/Entry|Yawstrich|Rare Sporerow}}
+{{UsedInBreeding/Entry|Anglow|Pinghound}}
+{{UsedInBreeding/Entry|Anglow|Rare Pinghound}}
+{{UsedInBreeding/Entry|Hyehehe|Wheezel}}
+{{UsedInBreeding/Entry|Hyehehe|Rare Wheezel}}
+{{UsedInBreeding/Entry|Buzzinga|Knurv}}
+{{UsedInBreeding/Entry|Buzzinga|Rare Knurv}}
+{{UsedInBreeding/Entry|Cherubble|shLep}}
+{{UsedInBreeding/Entry|Cherubble|Rare shLep}}
+{{UsedInBreeding/Entry|Yawstrich|Epic G'joob}}
+{{UsedInBreeding/Entry|G'joob|Epic Strombonin}}
+{{UsedInBreeding/Entry|Strombonin|Epic Yawstrich}}
+{{UsedInBreeding/Entry|Cherubble|Epic Anglow}}
+{{UsedInBreeding/Entry|Buzzinga|Epic Hyehehe}}
+{{UsedInBreeding/Entry|Anglow|Epic Buzzinga}}
+{{UsedInBreeding/Entry|Hyehehe|Epic Cherubble}}
+{{UsedInBreeding/Entry|Cherubble|Epic Bleatnik}}
+{{UsedInBreeding/Entry|Anglow|Epic Cranchee}}
+{{UsedInBreeding/Entry|Hyehehe|Epic Sporerow}}
+{{UsedInBreeding/Entry|Strombonin|Epic Pinghound}}
+{{UsedInBreeding/Entry|Yawstrich|Epic Wheezel}}
+{{UsedInBreeding/Entry|G'joob|Epic Knurv}}
+{{UsedInBreeding/Entry|Buzzinga|Epic shLep}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Cataliszt|Strombonin|9||Odd-o-Mobile|15||Miniature Island Complex|15||Harmonorb Holder|18|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Cataliszt|Strombonin||Rare Cataliszt||Epic Wheezel}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|5|6|7|8|10|1,865
+|8|10|12|14|16|2,931
+|12|15|18|21|24|4,530
+|16|20|24|28|32|5,996
+|20|25|30|35|40|7,462
+|24|30|36|42|48|8,928
+|28|35|42|49|56|10,394
+|32|40|48|56|64|11,993
+|36|45|54|63|72|13,459
+|40|50|60|70|80|14,925
+|44|55|66|77|88|16,391
+|48|60|72|84|96|17,857
+|52|65|78|91|104|19,456
+|56|70|84|98|112|20,922
+|60|75|90|105|120|22,407
+|63|78|94|110|126|23,527
+|65|81|97|113|130|24,459
+|67|83|100|117|134|25,159
+|68|85|102|119|136|25,672
+|69|86|103|120|138|25,954
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+===In-Game===
+<gallery>
+CatalisztIdle.gif|[[Idle Animations|Idle animation]]
+MutedCataliszt.gif|[[Mute]]d Cataliszt
+Cataliszt Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 31 (Sticker Symphony).png|Sticker 31 (Sticker Symphony)
+</gallery>
+===Concept Art===
+<gallery>
+Cataliszt Concept Art.png|[[Gloptic]]'s [[Concept Art]] that inspired Cataliszt's design
+</gallery>
+
+===Merchandise===
+<gallery>
+Cataliszt Hang In There Sticker.jpg|Cataliszt Hang in There! sticker
+Cataliszt Hang In There Pillow.jpg|Cataliszt Hang In There! pillow
+Cataliszt Hang In There Phone Case.jpg|Cataliszt Hang In There! phone case
+Cataliszt Hang In There T-Shirt.jpg|Cataliszt Hang In There! T-shirt
+</gallery>
+===Parodies===
+<gallery>
+Puss in Boots Film Parody.jpg|A ''[[wikipedia:Puss in Boots (2011 film)|Puss in Boots]]'' parody: Cataliszt in Boots
+The Cat in the Hat Book Parody.png|A ''[[wikipedia:The Cat in the Hat|The Cat in the Hat]]'' parody: Cataliszt in the Hat
+</gallery>
+===Other===
+<gallery>
+Doja Cat-alizst.png|Doja Cat-alizst, replacing Doja Cat in the [[Fyre Oasys Festyval]].
+Plucks of the Cradle - Cataliszt Dream Traveling.png|Cataliszt traveling through dreams in [[Community Collaboration|Plucks of the Cradle]]
+Plucks of the Cradle - Cataliszt Eye Close-Up.png|An eye close-up showing the Dream Crafter in Plucks of the Cradle
+Plucks of the Cradle - Rare and Common Cataliszts.png|Cataliszt meeting Rare Cataliszt in Plucks of the Cradle
+Catalyzstgrab.png|The :catalyzstgrab: emoji from the My Singing Monsters Official Discord Server.
+Cata-mouth.gif|Cataliszt parodying the popcat meme (a sticker from the My Singing Monsters Official Discord Server)
+</gallery>
+
+==Notes==
+*Cataliszt's name seems to be a combination of the words "cat," "catalyst," and "Liszt," the surname of Hungarian composer Franz Liszt.
+*Like [[Strombonin]], all of Cataliszt's Decoration likes are [[Creator Experience]] Decorations.
+**Strombonin is also the Monster it likes.
+*The Cradle is based on "Cat's cradle," a game about making various shapes with string.
+*Episode 1 of Quick Questions with Monster-Handler Tyson revealed that it is currently unknown what material the Cradle is made from.
+*Cataliszt is:
+**Largely based off of [[Gloptic|Gloptic's]] [[Concept Art]].
+**The only Monster in the Mythical class to not have the [[Mythical Element]].
+**The only Mythical Monster to not be a Core Mythical or a Dreamythical.
+**The second breedable Single-Elemental to take up a 3x3 area of space, with the first one being [[Jam Boree]], the third being [[Anglow]], and the fourth being [[Buzzinga]].
+*Cataliszt currently has the most default Monster names out of any Monster, most of them likely being the names of Big Blue Bubble employees' pet cats.
+**Monster-Handler Jenn has a cat named Pickles<ref>https://www.youtube.com/live/QMddXPk2x3s?si=ZnzxXzYvM1T41TSL</ref>, which is not one of Cataliszt's default Monster names, although this is likely an outlier.
+*According to Episode 6 of Quick Questions with Monster-Handler Tyson, Cataliszt just butt scootches to get around.
+**It was also stated by Monster-Handler Tyson that Cataliszt probably has the ability to walk and float, but it chooses not to.
+**In the July 2024 Handler Hangout, it was stated that Cataliszt probably takes the string off of its legs and walks on them.
+**In the [[Community Collaboration#Plucks of the Cradle|Plucks of the Cradle Community Collaboration]], Cataliszt is seen walking on its two legs prior to it gaining its Cradle, implying it butt scootches only if it still wants to play its instrument.
+*Cataliszt plays with every single Monster on [[Mythical Island]] except [[Cranchee]].
+*A group of Cataliszts is called a skein despite a group of cats being called a clowder.
+*The form Cataliszt takes is inspired by influences from the Human World.<ref>https://www.youtube.com/live/vhssGiUiJJo?si=3yOXr7dWIVWXdJAm&t=24272</ref>
+*Cataliszt was originally intended to be a piano/string sounding Monster on Wublin Island, before being scrapped/replaced and shelved until it was brought back to be the intended Psychic Island Quad, it got scrapped again but finally made its way in the game on Mythical Island, meaning it took over 7 years since its conception to be a official Monster.
+*Out of any monster in the game, Cataliszt shares the most [[Monster Names|randomized nicknames]] with others with 10. It shares 'Bubba' with [[Spunge]], 'Hank' with [[Mammott]], 'Izit' with [[Reedling]] and [[Rare Mammott]], 'Mittens' with [[Rare Furcorn]], 'Molly' with [[Shellbeat]], 'Picasso' with [[Grumpyre]], 'Spike' with [[Barrb]], [[Rare Hoola]] and [[Rare T-Rox]], 'Teddy' with [[PongPing]] and [[Rare G'joob]], 'Willow' with [[Shrubb]] and 'Yoyo' with [[Rare Mimic]].
+
+==References==
+<references/>
+
+{{Navbox Monsters|Mythical|Single}}
+[[Category:2 Beds]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Common Monsters]]
+[[Category:Dream Element]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Mythical Island]]
+[[Category:Mythical Monsters]]
+[[Category:Single Element Monsters]]
+[[ru:Котализатор]]

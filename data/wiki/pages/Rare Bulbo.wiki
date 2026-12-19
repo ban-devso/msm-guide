@@ -1,0 +1,133 @@
+{{Infobox Monster
+|title              = Rare Bulbo
+|image               = <gallery>
+Rare Bulbo.png|Playing
+Rare Bulbo (Idle).png|Idle
+</gallery>
+|element1           = Cold
+|element2           = Light
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|Rare Bulbo}}
+|msm portrait       = Rare Bulbo
+|release date       = 2024-12-11<br>2024-12-18 (first availability)
+|release version    = 4.6.1
+|island(s)          = {{IslandsList|Light Island|Magical Nexus|Mirror Light Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Bulbo|Optiglowbe|Stritch Skin|Babayag Tower}}
+|liked by           = {{LikesList|TooToo|Epic Flowah}}
+|buying price gem   = 250
+|transpose price gem= 10
+|selling price coin = 187,500
+|selling price shard= '''Nexus:'''<br>4,000
+|placement xp       = 5,000
+|monster names      = {{List|infobox=True|Akayscha|Buhk'eet|Bulbunya|Buloforuz|Ka'labash|Luzerne|Manookuh|Myrmeko|Razkador|Tubelbo}}
+|first discovered   = G1I7CH3D
+|regular version    = {{Imagelink|Bulbo}}
+}}
+{{Quote|Conventional wisdom tells us not to pick at our dermatological imperfections. From skin tags to scabs, boils to warts, and ingrown hairs to zits, Rare Bulbo is unfortunately cursed with the most pickable dermis of all time. So much itching has rubbed the poor [[Rare Monsters|Rare]] raw! Now it stands before you, bare and bumpy, popping both its peepers and its pimples. And yet, there is something disarmingly beautiful in the [[Light Element|Light]] hybrid's vulnerability. After all, hasn't puberty made us all feel a little like Rare Bulbo sometimes?|Monster Bio}} 
+
+==Description==
+'''Rare Bulbo''' is a Double-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Hairionette]], [[Rare Drummidary]], [[Epic Strombonin]], and [[Rare Cranchee]] on December 11th, 2024 during [[version 4.6.0]], though it was first made available on December 18th, 2024 during [[version 4.6.1]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 12 hours and 30 minutes long. Although a Rare Monster, Rare Bulbo still does not have high Coin production.
+
+On [[Magical Nexus]], Rare Bulbo is obtained by Transposing by spending 10 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 6 hours, and 30 minutes long. Unlike Light Island, Rare Bulbo does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Bulbo''' can be bred the same way as a Common [[Bulbo]]. The combination is:
+{{BreedingCombo|Mammott|Fluoress}}
+
+Any kind of breeding attempt which includes a Common Bulbo may fail, and give a Rare Bulbo as a result instead of the Common Bulbo. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Bulbo|Blow't}}
+''(Best choice, slight chance of getting a [[Blow't]], may result in an [[Epic Whiz-bang]] if available.)''
+{{BreedingCombo|Bulbo|Mammott}} 
+''(Good choice, if [[Mammott]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a Rare Bulbo and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Bulbo is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|Rare Bulbo|Bulbo|9||Optiglowbe|10||Stritch Skin|6||Babayag Tower|15|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|5|6|7|8|10|546
+|8|10|12|14|16|858
+|12|15|18|21|24|1,326
+|16|20|24|28|32|1,755
+|20|25|30|35|40|2,184
+|24|30|36|42|48|2,613
+|28|35|42|49|56|3,042
+|32|40|48|56|64|3,510
+|36|45|54|63|72|3,939
+|40|50|60|70|80|4,368
+|44|55|66|77|88|4,797
+|48|60|72|84|96|5,226
+|52|65|78|91|104|5,694
+|56|70|84|98|112|6,123
+|60|75|90|105|120|6,558
+|63|78|94|100|126|6,886
+|66|82|99|115|132|7,158
+|67|83|100|117|134|7,363
+|69|86|103|120|138|7,513
+|70|87|105|122|140|7,596
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|2|Adult Glaishur|2|Adult Loodvigg|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, Rare Bulbo is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareBulboIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareBulbo.gif|[[Mute]]d Rare Bulbo
+Rare Bulbo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Bulbo Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Rare Bulbo Concept Art.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+Paironormal Activity - Extravagant Castle Interior.jpeg|Teaser in the Paironormal Activity [[Trailers|trailer]].
+</gallery>
+
+==Notes==
+*Rare Bulbo was the last Rare Double-Element Monster to be added to [[Light Island]].
+*There's an animation change in its idle animation, where instead of its cross-eyed eyes fixating upwards, they fixate downwards in opposite directions (with its third eye being an exception), unlike its Common variant.
+*Rare Bulbo's design is based on a [[wikipedia:Honeypot_ant|Honeypot Ant]], as their abdomens swell upon consumption of food, just like the appearance of its bulb.
+*Rare Bulbo and [[Rare Cranchee]] are the last Monsters to be released in 2024.
+
+{{Navbox Monsters|Magical|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Light Island]]
+[[Category:Cold Element]]
+[[Category:Light Element]]
+[[Category:Double Element Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Nexus]]
+[[Category:2 Beds]]
+[[ru:Скрецоколь#Редкий]]

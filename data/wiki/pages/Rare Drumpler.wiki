@@ -1,0 +1,132 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Earth
+|element2              = Cold
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2015-05-22
+|release version       = 1.3.3
+|island(s)             = {{IslandsList|Plant Island|Air Island|Earth Island|Gold Island|Faerie Island|Mirror Plant Island|Mirror Air Island|Mirror Earth Island|Mirror Faerie Island}}{{IslandsList|upcoming=true|bbli$zard Island}}
+|available             = Level 7
+|beds required         = 2
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Drumpler|Puffle Tree|Floofy Nest|Bloofi Tree}}
+|liked by              = {{LikesList|Noggin}}
+|buying price gem      = 40
+|buying price starpower= 1,500
+|discount price starpower= '''50% Off:'''<br>750
+|selling price coin    = 30,000
+|placement xp          = 2,125
+|monster names         = {{List|infobox=True|Boogui|Dorophee|Eyerene|Fieree|Froglip|Heebies|Lunnch|Maktonald|Maurimototo|Murrn|Ooob|Sceece|Spork|Wulfgang|Yunny}}
+|first discovered      = AJ light um up
+|regular version       = {{Imagelink|Drumpler}}
+|epic version          = {{Imagelink|Epic Drumpler}}
+|composer version      = {{Imagelink|{{PAGENAME}}|Composer}}
+}}
+{{Quote|Endowed with a tall, sloping forehead, it would have been easy for the Rare Drumpler to feel insecure about its hairline, especially when compared to the full-bodied mane of the [[Drumpler|Common Monster]]. Unfazed, this positive percussionist instead decided to make the most of the situation and grew two extra sets of eyes! Its appetite is notorious, since its eyes are now truly bigger than its stomach.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Rare Monsters|Rare Monster]]. It was added on May 22nd, 2015, during [[version 1.3.3]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Noggin]] and [[Mammott]], or by purchasing from the [[StarShop]]. By default, its breeding time is 1 hour, 7 minutes, and 30 seconds long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' has the same breeding combination as its Common variant:
+{{BreedingCombo|Noggin|Mammott}}
+Any kind of breeding attempt which includes a Common Drumpler may fail, and give a {{PAGENAME}} as a result instead of the Common Drumpler. This includes all of the breeding combinations that can't ever work in the usual way.
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Drumpler|7||Puffle Tree|14||Floofy Nest|24||Bloofi Tree|12|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|7|8|10|12|14|225
+|12|15|18|21|24|360
+|17|21|25|29|34|540
+|23|28|34|40|46|720
+|30|37|45|52|60|900
+|36|45|54|63|72|1,080
+|42|52|63|73|84|1,260
+|47|58|70|82|94|1,440
+|53|66|79|92|106|1,620
+|60|75|90|105|120|1,800
+|66|82|99|115|132|1,980
+|72|90|108|126|144|2,160
+|77|96|115|134|154|2,340
+|83|103|124|145|166|2,520
+|90|112|135|157|180|2,700
+|94|117|141|164|188|2,835
+|98|122|147|171|196|2,948
+|101|126|151|176|202|3,036
+|103|128|154|180|206|3,097
+|104|130|156|182|208|3,128
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Tympa|8|Rare Bona-Petite|4|Rare Zynth|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Glaishur|2|Adult Torrt|2}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareDrumplerIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareDrumpler.gif|[[Mute]]d Rare Drumpler
+Rare Drumpler Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Drumpler Release Promo.png|Release Promo
+Rare Trio Rare Drumpler, Spunge, Flowah.jpg|Rare Trio featuring Rare Spunge, Drumpler, and Flowah
+</gallery>
+===Other===
+<gallery>
+Rare Drumpler Teaser.png|Teaser for Rare Drumpler
+Meet the Monsters Rare Drumpler.jpg|[[Meet the Monsters]]
+Rare Rerun Winner Promo (Early May 2015).jpg|Weekend Special image that teases Rare Drumpler
+Rare Drumpler Portrait (Alternate).png|Alternate portrait
+Ice Cream Month 2.png|Ice Cream Month
+MSM Discord raredrum.png|The :raredrum: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last Double-Element Natural Rare Monster to be added.
+**Similarly, [[Epic Drumpler]] was the last Natural Double-Elemental Epic Monster to be added.
+*{{PAGENAME}}'s receding hairline is a homage to [[Matt Stewart|Monster-Handler Matt]].<ref>https://www.youtube.com/live/hPxl4-mdpn4?t=1280s</ref>
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Earth Element]]
+[[Category:Cold Element]]
+[[Category:Plant Island]]
+[[Category:Air Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Double Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:Faerie Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:2 Beds]]
+[[Category:StarShop]]
+[[ru:Ударнщик#Редкий]]

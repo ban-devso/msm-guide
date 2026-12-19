@@ -1,0 +1,122 @@
+{{LinkToCategory}}
+
+{{Infobox Monster
+|title                 = Primordial Monsters
+|image                 = <gallery>
+Primordial Monsters.png|Common Primordials
+Primordial Monsters Icon.png|Icon
+</gallery>
+|class                 = Primordial 
+|beds required         = No
+|available             = Level 19
+|island(s)             = {{IslandsList|Plasma Islet|Mech Islet|Shadow Islet|Crystal Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|element1primordial    = Plant
+|element2primordial    = Cold
+|element3primordial    = Air
+|element4primordial    = Water
+|element5primordial    = Earth
+}}
+'''Primordial Monsters''', or '''Primordials''' for short, are a [[class]] of [[Monsters]] in [[My Singing Monsters|''My Singing Monsters'']]. They are available to be bought or created on the [[Ethereal Islets]]. Only four Primordial Monsters have been discovered thus far, those being [[Lowb]], [[Fandhul]], [[Bogle]], and [[Droah]].
+
+Primordials can project [[Happiness]] to all Monsters of the same rarity from anywhere on the Islet, similarly to the [[Unity Tree]]. Only one of each Primordial can be obtained at a time.
+
+==Obtaining==
+Primordial Monsters become available once all of the Ethereal Monsters on an Islet have been collected, and by having at least 3 of each elemental [[Meeb]]. When a Monster is [[Dish-Harmonizer|Dish-Harmonized]] and results in the Quad-Element Monster of the Islet, there is a chance for this Quad to be "upgraded" into a Primordial. Alternatively, they can be bought from the [[Shop]] for 5,000 {{Diamonds}} at any time.
+
+==List of Primordial Monsters==
+{| class="article-table" style="text-align:center; white-space:nowrap"
+! style="text-align:center" |Monster
+! style="text-align:center" |Level
+! style="text-align:center" |Size
+! style="text-align:center" |Cost
+! style="text-align:center" |Sells for
+! style="text-align:center" |Incubation Time
+! style="text-align:center" |Island(s)
+|-
+|{{ImagelinkElements|Lowb}}
+|19
+|{{SizeLookup|Lowb}}
+|5,000 {{Diamonds}}
+|1,000 {{Shards}}
+|{{Incubation}} 2d 2h
+|{{IslandsList|Plasma Islet}}
+|-
+|{{ImagelinkElements|Bogle}}
+|19
+|{{SizeLookup|Bogle}}
+|5,000 {{Diamonds}}
+|1,000 {{Shards}}
+|{{Incubation}} 2d 2h
+|{{IslandsList|Mech Islet}}
+|-
+|{{ImagelinkElements|Fandhul}}
+|19
+|{{SizeLookup|Fandhul}}
+|5,000 {{Diamonds}}
+|1,000 {{Shards}}
+|{{Incubation}} 2d 2h
+|{{IslandsList|Shadow Islet}}
+|-
+|{{ImagelinkElements|Droah}}
+|19
+|{{SizeLookup|Droah}}
+|5,000 {{Diamonds}}
+|1,000 {{Shards}}
+|{{Incubation}} 2d 2h
+|{{IslandsList|Crystal Islet}}
+|}
+
+==Upcoming Primordial Monsters ==
+{{Main|Upcoming Features}}
+With the releases of Lowb, Fandhul, Bogle, and Droah, Tunefor, the only Primordial left, will follow suit and arrive on Poison Islet in a future update.
+<gallery>
+Big Rock (Ethereal Island - Life-Formula).png|Tunefor
+</gallery>
+
+Additionally, [[Matt Stewart|Monster-Handler Matt]] suggested that the Primordial Monsters will also receive [[Rare Monsters|Rare]] and [[Epic Monsters|Epic forms]] at some point in the future. They will seemingly affect the happiness for all Monsters of their rarity, akin to how the common forms affect that of common Monsters<ref>[https://www.youtube.com/live/pV1But-OhiA?si=i6Vsn3sOOaXEhydM&t=2199 https://www.youtube.com/live/pV1But-OhiAi6Vsn3sOOaXEhydM&t=2199]</ref>. However, it is unknown whether if the Primordials will get their own Island, being a unique class to the Naturals despite sharing the same elemental themes.
+
+==Gallery==
+===General===
+<gallery>
+Primordials Wordmark.png|Wordmark
+Primordial Monsters Release Promo.png|Release Promo
+</gallery>
+===Primordium Stickers===
+<gallery>
+Sticker 91 (Summery Stickers).png|Sticker 91
+Sticker 92 (Summery Stickers).png|Sticker 92
+Sticker 93 (Summery Stickers).png|Sticker 93
+Sticker 94 (Summery Stickers).png|Sticker 94
+Sticker 95 (Summery Stickers).png|Sticker 95
+Sticker 96 (Summery Stickers).png|Sticker 96
+Sticker 97 (Summery Stickers).png|Sticker 97
+Sticker 98 (Summery Stickers).png|Sticker 98
+Sticker 99 (Summery Stickers).png|Sticker 99
+Sticker 100 (Summery Stickers).png|Sticker 100
+</gallery>
+
+==Notes== 
+*Primordial Monsters have appeared before Version 4.7.0 as statues, first appearing in ''[[My Singing Monsters: Dawn of Fire|Dawn of Fire]]'' to promote Diamond packs, then appearing in the original game as part of the [[Life-Formula (Island Skin)|Life-Formula]] Island Skin.
+*Primordial Monsters' names are anagrams of the description of their respective ''Dawn of Fire'' Diamond pack.
+**Lowb is an anagram of ''bowl'', with the letters B and L swapped.
+**Fandhul is an anagram of ''handful'', with the letters H and F swapped.
+**Bogle is an anagram of ''globe'', with the letters "GL" and B swapped.
+**Droah is an anagram of ''hoard'', with the letters reversed (except O and A).
+**Tunefor is an anagram of ''fortune'', with the syllables swapped.
+*The increasing values of each Primordial's ''Dawn of Fire'' Diamond pack coincide with their [[Natural Islands|Natural Island]] Element order.
+*The Primordial Sigils are the only sigils where the frame appears to be made of something other than wood; all the rest of the sigils use the same frame texturing, sometimes in different shapes and/or colors. They appear to be made out of [[Bubblerite]] and a tarp like that of the [[Stritch Skin]].
+*As seen in the Mech Islet trailer, it's implied that [[Ethereal Island|Zarroë]] is the Colossal who gave the Primordial Monsters a new lease on life, as it managed to turn a statue of Bogle into a living being by dunking it into the [[Dish-Harmonizer]].
+*The Primordial Monsters are the second class to have a unique design for the sigil for its elements, rather than being the same as previous ones with only a color difference, with the first class to have this being the [[Titansouls]].
+*As of now, every Primordial is 3 x 3 in size. This may or may not change when [[Upcoming Features#More Ethereal Islets|Poison Islet]] comes out.
+*The Primordials and the Minor [[Paironormals]] are the only Monsters that are exclusive to the [[Mirror Timeline]].
+*Because [[Droah]] got revealed as the Water Primordial, the Monster-Handlers have confirmed that Tunefor will be the Earth Primordial.
+
+==References==
+<references />
+
+{{Navbox Classes|Common}}
+[[Category:Classes]]
+[[Category:Primordial Monsters| ]]
+[[ru:Первичные Монстры]]

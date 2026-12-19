@@ -1,0 +1,150 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Air
+|element2                 = Plant
+|element3                 = Earth
+|element4                 = Water
+|element5                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2025-11-19
+|release version          = 5.1.1
+|island(s)                = {{IslandsList|Fire Haven|Amber Island}}
+|available                = Level 9
+|beds required            = 5
+|size                     = 2 x 2
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|breeding                 = {{BreedingCombosInfobox}}
+|likes                    = {{LikesList|Glowl|Thrumble|PongPing|Drummidary|Boss Monument|Shrini|Jarhead}}
+|buying price gem         = 1,750
+|unlock price key         = 10
+|unlock price relic       = 24
+|selling price coin       = 1,312,500
+|selling price relic      = '''Amber:'''<br>30
+|placement xp             = 360,000
+|monster names            = {{List|infobox=True|Eniserre|Hyrasinj|Ithyne|Kaburyz|Nawbaw|Niraet|Ploomae|Pyraffen|Zokaryte|Zoukou}}
+|first discovered         = quagsire
+|regular version          = {{Imagelink|Candelavra}}
+|rare version             = {{Imagelink|Rare Candelavra}}
+}}
+{{Quote|"Rest here, weary traveller, for the journey is long and full of wonders.<br>Take succor and repose by the terrible glow of the Arcane Fire, and let the flitting embers<br>guide thy path.<br>In the creeping dark, may its light<br>give you purpose.<br>In the depths of the world, may its warmth keep you hale.<br>Among communion and friendship, may its gentle crackle bring your spirit song."<br>- Ode to the Arcane Fire
+
+Generation upon generation of Monsters pass down tales, songs, and refrains from ages long past, and among the more comforting would be the wish of a weary traveller, also known as the Ode to the Arcane Fire. In the long journey to the depths of the living core, the Fire Monsters would rest and recuperate at outcroppings, conveniently marked with glowing pits of ember. These perpetual flames warmed their spirits and encouraged them onward in their journey with a softly intense blue glow. Ever a guide for lost and wandering Monsters, Epic Candelavra embodies the primal nature of its forebears, manifesting the crackling blue flame from its ancient roots. Gracefully weaving its Natural affinities into an ever-burning hearth, the Epic Monster smolders as it serenades.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quint-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Fire Haven]] and [[Amber Island]]. It was added alongside [[Rare Nitebear]] and [[Epic Knurv]] on November 19th, 2025, during [[version 5.1.1]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Repatillo]] and [[Dandidoo]]. By default, its breeding time is 2 days and 5 hours long. As an Epic Quint-Element Monster, {{PAGENAME}} has the best Coin production on [[Fire Haven]]. Also note that Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Candelavra]] or a [[Rare Candelavra]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 2 days and 5 hours. Epic Candelavra has a high Relic production compared to other Monsters on Amber Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Repatillo|Dandidoo}}
+
+===Availability===
+{{Availability|Fire Expansion}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Glowl|9||Thrumble|9|{{LikesIslands|Amber Island}}|PongPing|9|{{LikesIslands|Amber Island}}|Drummidary|9|{{LikesIslands|Amber Island|mystery=true}}|Boss Monument|18|{{LikesIslands|Fire Haven}}|Shrini|17|{{LikesIslands|Fire Haven}}|Jarhead|21|{{LikesIslands|Fire Haven|mystery=true}}}}
+
+''Note: On [[Amber Island]], all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Fire Haven====
+{{IncomeTable|Coins
+|38|47|57|66|76|34,685
+|60|75|90|105|120|54,505
+|92|115|138|161|184|84,235
+|122|152|183|213|244|111,487
+|152|190|228|266|304|138,740
+|182|227|273|318|364|165,992
+|212|265|318|371|424|193,245
+|244|305|366|427|488|222,975
+|274|342|411|479|548|250,227
+|304|380|456|532|608|277,480
+|334|417|501|584|668|304,732
+|364|455|546|637|728|331,985
+|396|495|594|693|792|361,715
+|426|532|639|745|852|388,967
+|456|570|684|798|912|416,584
+|479|598|718|838|958|437,413
+|498|622|747|871|996|454,735
+|512|640|768|896|1,024|467,740
+|523|653|784|915|1,046|477,282
+|529|661|793|925|1,058|482,532
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|3.24|4.05|4.86|5.67|6.48|4
+|3.46|4.33|5.21|6.06|6.93|4
+|3.58|4.49|5.38|6.27|7.17|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|4
+|3.97|4.96|5.97|6.96|7.95|4
+|4.11|5.15|6.17|7.20|8.22|5
+|4.26|5.32|6.39|7.46|8.52|5
+|4.41|5.52|6.62|7.73|8.82|5
+|4.56|5.70|6.84|7.98|9.12|5
+|4.72|5.91|7.10|8.27|9.45|5
+|4.89|6.12|7.33|8.56|9.78|5
+|5.07|6.35|7.61|8.88|10.14|6
+|5.24|6.54|7.86|9.17|10.47|6
+|5.42|6.76|8.13|9.48|10.83|6
+|5.61|7.02|8.42|9.82|11.22|6
+|5.80|7.26|8.71|10.15|11.61|6
+|6.00|7.50|9.00|10.50|12.00|6
+|6.23|7.79|9.35|10.89|12.46|7
+|6.44|8.04|9.66|11.27|12.87|7
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+<gallery>
+EpicCandelavraIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicCandelavra.gif|[[Mute]]d Epic Candelavra
+EpicCandelavraEvolution.gif|[[Evolution]] animation
+Epic Candelavra Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Candelavra Release Promo.png|Release Promo
+Epic Candelavra Teaser Promo.png|Teaser Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the first Epic Quint-Element Monster to be added to the game.
+**It is also the first Quint in general to be able to be bred in the main game. 
+*{{PAGENAME}} was the first Fire Expansion Monster variant to not be released alongside its own Quintessence promotion.
+*{{PAGENAME}} was the first Monster to have a Coin Production Rate above 1,000.
+
+{{Navbox Monsters|Fire|Quint|Epic}}
+[[Category:2x2 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Air Element]]
+[[Category:Amber Island]]
+[[Category:Earth Element]]
+[[Category:Epic Monsters]]
+[[Category:Fire Element]]
+[[Category:Fire Haven]]
+[[Category:Fire Monsters]]
+[[Category:Plant Element]]
+[[Category:Quint Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Element]]
+[[ru:Канделявра#Эпическая]]

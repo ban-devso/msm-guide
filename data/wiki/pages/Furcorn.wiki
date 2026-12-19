@@ -1,0 +1,345 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title                = Furcorn
+|image                = <gallery>
+Furcorn.png|Normal
+Furcorn (Shugabush Island).png|Shugabush Island
+</gallery>
+|element1             = Plant
+|element2             = Cold
+|class                = Natural
+|egg                  = {{Egg|Furcorn}}
+|msm portrait         = Furcorn
+|release date         = 2012-09-04
+|release version      = 1.0.0
+|available            = Level 9
+|island(s)            = {{IslandsList|Plant Island|Cold Island|Earth Island|Shugabush Island|The Colossingum|Gold Island|Light Island|Tribal Island|Composer Island|Mirror Plant Island|Mirror Cold Island|Mirror Earth Island|Mirror Light Island}}
+|beds required        = 2
+|size                 = 1x1
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Toe Jammer|Thumpies|Boskus|Shugavox|Eerie Remains|Leafy Sea Dragon|Smunkin Patch}}
+|liked by              = {{LikesList|Toe Jammer|Thumpies|Boskus|Shugabush|Shugitar|Rare Furcorn|Rare Potbelly}}
+|buying price gem     = 30
+|buying price gem 2   = '''Shugabush:'''<br>300
+|buying price coin 4  = '''Composer:'''<br>4,000
+|buying price gem 3   = '''Colosingum:'''<br>35
+|selling price coin   = 7,500
+|selling price coin 2 = '''Composer:'''<br>3,000
+|costumes             = {{CostumesList|Fashion Forward|Lucky Thirteen|Freshener-Faced|Canuck Stalk|Voidcorn|Fandemonium Frock|Playground Strawberry|Playground Pourge|Spritely Sheet|Festive Socks|'Chaun Job|Clubbox Swagger|1derland Bar|Ananastic}}
+|placement xp         = 4,000
+|monster names        = {{List|infobox=True|Bokshil|Boodul|Budd|Cooty|Edlyn|Ersilia|Faedd|Fern|Leef|Moss|Ocarina|Shookin|Sprigg|Twiglit|Tyke}}
+|first discovered     = The Handler-Helper Community
+|rare version         = {{Imagelink|Rare Furcorn}}
+|epic version         = {{Imagelink|Epic Furcorn}}
+|dawn of fire version = {{Imagelink/DoF|Furcorn|Young|size=60px}}
+|composer version     = {{Imagelink|Furcorn|Composer|size=60px}}
+|playground version   = {{Imagelink|Furcorn|Playground|size=60px}}
+|karaoke version      = {{Imagelink|Furcorn|Karaoke|size=60px}}
+}}
+{{Quote|This tiny, delicate creature maintains a steady internal temperature by fluffing or flattening its silky green pelt. Furcorns are special. Protect them.|Monster Bio}}
+
+==Description==
+'''Furcorn''' is a Double-Element Monster that is first unlocked on [[Plant Island]]. It is best obtained by breeding [[Potbelly]] and [[Mammott]]. By default, its breeding time is 8 hours long. As a Double Elemental, Furcorn does not have a high Coin production. The [[Goals|Goal]] for placing your first Furcorn rewards the player with 2,500 Coins ({{Coins}}) and 50 Treats ({{Treats}}). Additionally, placing a Furcorn on [[Gold Island]] for the first time rewards the player with 1,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:Furcorn Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]]
+
+Furcorn's contribution to an Island's song is a melodic falsetto warble. On [[Shugabush Island]], Furcorn sings the same song as it does on [[Plant Island]], but faster and at a different key signature. On [[Earth Island]], it harmonizes with [[Dandidoo]]. On [[Light Island]], it plays a falsetto similar to that of [[Yawstrich]].
+
+==Breeding==
+'''Furcorn''' can be produced by breeding Monsters with the Elements of [[Plant Element|Plant]] and [[Cold Element|Cold]].
+{{BreedingCombo|Potbelly|Mammott}}
+
+On [[Shugabush Island]], Furcorn must either be purchased with [[Diamonds]] or teleported from any other Natural Island (It cannot be teleported from [[Light Island]]) once it reaches level 15. You cannot breed Furcorn with Mammott and Potbelly on Shugabush Island, as the breeding combinations must include [[Shugabush]] itself. After a Furcorn is owned on Shugabush Island, another Furcorn may be bred as a result of breeding failure while trying to breed a [[Shugabeats]], which has only one combination:
+{{BreedingCombo|Shugabush|Furcorn}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Noggin|Clamble}}
+{{UsedInBreeding/Entry|Noggin|Rare Clamble}}
+{{UsedInBreeding/Entry|Toe Jammer|Bowgart}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Bowgart}}
+{{UsedInBreeding/Entry|Tweedle|Thumpies}}
+{{UsedInBreeding/Entry|Tweedle|Rare Thumpies}}
+{{UsedInBreeding/Entry|Kayna|Sooza}}
+{{UsedInBreeding/Entry|Kayna|Rare Sooza}}
+{{UsedInBreeding/Entry|Fluoress|Spytrap}}
+{{UsedInBreeding/Entry|Fluoress|Rare Spytrap}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Fwog|Entbrat}}
+{{UsedInBreeding/Entry|Fwog|Rare Entbrat}}
+{{UsedInBreeding/Entry|Quibble|Deedge}}
+{{UsedInBreeding/Entry|Quibble|Rare Deedge}}
+{{UsedInBreeding/Entry|Cybop|Quarrister}}
+{{UsedInBreeding/Entry|Cybop|Rare Quarrister}}
+{{UsedInBreeding/Entry|Pluckbill|Blow't}}
+{{UsedInBreeding/Entry|Pluckbill|Rare Blow't}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Entbrat|Epic Mammott}}
+{{UsedInBreeding/Entry|Quarrister|Epic Potbelly}}
+{{UsedInBreeding/Entry|Blow't|Epic Kayna}}
+{{UsedInBreeding/Entry|Pummel|Epic Fwog}}
+{{UsedInBreeding/Entry|Spunge|Epic Maw}}
+{{UsedInBreeding/Entry|Reedling|Epic Pango}}
+{{UsedInBreeding/Entry|Congle|Epic Bowgart}}
+{{UsedInBreeding/Entry|PomPom|Epic Clamble}}
+{{UsedInBreeding/Entry|T-Rox|Epic Ghazt}}
+{{UsedInBreeding/Entry|Shugabush|Epic Potbelly}}
+{{UsedInBreeding/Entry|Deedge|Epic Strombonin}}
+{{UsedInBreeding/Entry|Fiddlement|Epic Gob}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Shugabush|Shugabeats}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Furcorn|Toe Jammer|4|{{LikesIslands|Plant Island|Cold Island}}|Thumpies|9|{{LikesIslands|Earth Island}}|Boskus|9|{{LikesIslands|Light Island}}|Shugavox|9|{{LikesIslands|Shugabush Island}}|Eerie Remains|14||Leafy Sea Dragon|20||Smunkin Patch|11|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Furcorn|Toe Jammer|{{LikesIslands|Plant Island|Cold Island}}|Thumpies|{{LikesIslands|Cold Island|Earth Island}}|Boskus|{{LikesIslands|Light Island}}|Shugabush|{{LikesIslands|Plant Island|Shugabush Island}}|Shugitar|{{LikesIslands|Shugabush Island}}|Rare Furcorn||Rare Potbelly|{{LikesIslands|Shugabush Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Furcorn|Fashion Forward}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||September 3rd, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Furcorn|Canuck Stalk}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||February 5th, 2021<br>{{version|3.0.3}}
+|-
+|{{Imagelink|Furcorn|Lucky Thirteen}}||'''Full'''<br>30 {{Diamonds}}<br>100 {{Medals}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||September 4th, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Furcorn|Freshener-Faced}}||'''Full'''<br>22 {{Diamonds}}<br>50 {{medals}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||July 10th, 2025<br>{{version|4.8.4}}
+|-
+|{{Imagelink|Furcorn|Fandemonium Frock}}||'''Full'''<br>37,500 {{Coins}}<br>100 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||March 19th, 2021<br>{{version|3.0.5}}
+|-
+|{{Imagelink|Furcorn|Playground Strawberry}}||5 {{Diamonds}}||9,375 {{Coins}}||November 10th, 2021<br>{{Version|3.3.2}}
+|-
+|{{Imagelink|Furcorn|Playground Pourge}}||10 {{Diamonds}}||18,750 {{Coins}}||September 18th, 2024<br>{{Version|4.4.0}}
+|-
+|{{Imagelink|Furcorn|Spritely Sheet|Spooktacle}}||20 {{Diamonds}}||37,500 {{Coins}}||October 13th, 2021<br>{{version|3.3.1}}
+|-
+|{{Imagelink|Furcorn|Festive Socks|Festival of Yay}}||20 {{Diamonds}}||37,500 {{Coins}}||December 8th, 2021<br>{{version|3.3.3}}
+|-
+|{{Imagelink|Furcorn|'Chaun Job|Cloverspell}}||20 {{Diamonds}}||37,500 {{Coins}}||March 13th, 2024<br>{{version|4.1.4}}
+|-
+|{{Imagelink|Furcorn|Ananastic|SummerSong}}||20 {{Diamonds}}||37,500 {{Coins}}||July 15th, 2026<br>{{version|5.5.0}}
+|-
+|{{Imagelink|Furcorn|Voidcorn}}||Purchase an Anniversary Month pack with Voidcorn<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||September 4th, 2024<br>{{version|4.4.0}}
+|-
+|{{Imagelink|Furcorn|Clubbox Swagger}}||Purchase the Lyriqal Legendary Bundle Pack<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||April 30th, 2026<br>{{version|5.4.0}}
+|-
+|{{Imagelink|Furcorn|1derland Bar}}||Complete "SkyPainting" in [[Sticker Album|Summery Stickers]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||May 28th, 2026<br>{{version|5.4.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 5| 6|  7|  8| 10|  225
+| 8|10| 12| 14| 16|  360
+|12|15| 18| 21| 24|  540
+|16|20| 24| 28| 32|  720
+|20|25| 30| 35| 40|  900
+|24|30| 36| 42| 48|1,080
+|28|35| 42| 49| 56|1,260
+|32|40| 48| 56| 64|1,440
+|36|45| 54| 63| 72|1,620
+|40|50| 60| 70| 80|1,800
+|44|55| 66| 77| 88|1,980
+|48|60| 72| 84| 96|2,160
+|52|65| 78| 91|104|2,340
+|56|70| 84| 98|112|2,520
+|60|75| 90|105|120|2,700
+|63|78| 94|110|126|2,835
+|65|81| 97|113|130|2,948
+|67|83|100|117|134|3,036
+|68|85|102|119|136|3,097
+|69|86|103|120|138|3,128
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Maulch|8|Brump|6|Zuuker|6|Fleechwurm|4|Thwok|4}}
+{{ZappingEggs|Celestials|Glaishur|10|Blasoom|9|Plixie|7|Scaratar|7|Loodvigg|6|Galvana|4}}
+{{ZappingEggs|Adult Celestials|Adult Glaishur|3|Adult Blasoom|3|Adult Scaratar|3|Adult Loodvigg|3|Adult Plixie|3}}
+{{ZappingEggs|Vessels|end=True|Kayna|8|Flowah|5|Boskus|4|Rootitoot|7|Bisonorus|7|PongPing|6|Yelmut|4|Tuskski|3|Gnarls|3}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<div class="mw-collapsible mw-collapsed custom-button">
+<gallery>
+FurcornIdle.gif|[[Idle Animations|Idle animation]]
+MutedFurcorn.gif|[[Mute]]d Furcorn
+Furcorn Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Furcorn Frame.png|The Furcorn Profile Frame
+1derland Cotton Candy & Bar Avatar.png|The avatar of Furcorn and [[Mammott]] in their 1derland Costumes.
+</gallery>
+</div>
+===Stickers===
+<div class="mw-collapsible mw-collapsed custom-button">
+<gallery>
+Sticker 27 (Sticker Symphony).png|Sticker 27 (Sticker Symphony)
+Sticker 117 (Summery Stickers).png|Sticker 117 (Summery Stickers)
+Sticker 33 (Stick(l)er for Detail).png|Sticker 33 (Stick(l)er for Detail)
+Sticker 54 (Stick(l)er for Detail).png|Sticker 54 (Stick(l)er for Detail)
+Sticker 107 (Stick(l)er for Detail).png|Sticker 107 (Stick(l)er for Detail)
+Sticker 75 (Winter Stickerland).png|Sticker 75 (Winter Stickerland)
+</gallery>
+</div>
+
+===Concept Art===
+<div class="mw-collapsible mw-collapsed custom-button">
+<gallery>
+Furcorn Board Game Concept Art Promo Card.png|Promo Card with concept art
+Furcorn Walk Cycle Concept Art.gif|Early Furcorn walk cycle
+</gallery>
+</div>
+===Merchandise===
+<div class="mw-collapsible mw-collapsed custom-button">
+<gallery>
+Furcorn Give Me Strength Bottle.jpg|Furcorn Give Me Strength bottle
+Furcorn Give Me Strength Phone Case.jpg|Furcorn Give Me Strength phone case
+FanWraps Furcorn Phone Case.jpg|FanWraps phone case
+Furcorn Holiday Sweater.jpg|Furcorn Holiday sweater
+Furcorn Give Me Strength T-Shirt.jpg|Furcorn Give Me Strength T-shirt
+Furcorn Icon T-Shirt.jpg|Furcorn Icon T-shirt
+Furcorn Pop Art T-Shirt.jpg|Furcorn Pop Art T-shirt
+PlayMonster Furcorn and Smunkin Patch Figures.jpg|PlayMonster Furcorn and Smunkin Patch figures
+Furcorn Plush (Discontinued).png|Discontinued plush
+Commonwealth Furcorn Plush.jpg|Commonwealth plush
+Youtooz Furcorn Plush.png|Youtooz plush
+</gallery>
+</div>
+===Parodies===
+<div class="mw-collapsible mw-collapsed custom-button">
+<gallery>
+Evil Kermit Meme Parody.jpg|A parody of the "[https://knowyourmeme.com/memes/evil-kermit Evil Kermit]" meme.
+Five Nights at Freddy's Video Game Parody (April 2023).jpg|A ''[[wikipedia:Five Nights at Freddy's|Five Nights at Freddy's]]'' parody.
+Corn Pops Food Parody.jpg|A ''[[wikipedia:Corn Pops|Corn Pops]]'' parody: Fur-Corn Pops
+LittleBigPlanet Video Game Parody.jpg|A ''[[wikipedia:LittleBigPlanet  (2008 video game)|LittleBigPlanet]]'' parody: LittleBigMonster
+Star Wars Film Parody (May 2024).jpg|A ''[[wikipedia:Star Wars|Star Wars]]'' parody for Star Wars Day 2024.
+A Minecraft Movie Film Parody.jpg|A ''[[wikipedia:A Minecraft Movie|A Minecraft Movie]]'' parody.
+</gallery>
+</div>
+===Other===
+<div class="mw-collapsible mw-collapsed custom-button">
+<gallery>
+Furcorn Fan Kit.png|Furcorn's fan kit render with a different leaf
+Furcorn's Jelly Dreams Title Screen.png|Furcorn's Jelly Dreams title screen
+Furcorn's Jelly Dreams Goal Icon.png|Furcorn's egg from Furcorn's Jelly Dreams
+Furcorn's Jelly Dreams Gameplay Screenshot 1.png|Gameplay of Furcorn's Jelly Dreams
+Furcorn Playing (Furcorn's Jelly Dreams).png|Furcorn singing on Plant Island in Furcorn's Jelly Dreams
+Furcorn (Furcorn's Jelly Dreams).png|Furcorn in Furcorn's Jelly Dreams
+Meet the Monsters Furcorn.jpg|[[Meet the Monsters]]
+Furcorn TSM.png|Furcorn render for [[Those Singing Monsters]]
+Furcorn MSMF.png|Furcorn's appearance from [[My Singing Monsters: Fandemonium]]
+Furcorn Board Game Promo Card (Sunsoaked).png|Promo Card
+Furcorn Board Game Promo Card (Canuck Stalk).png|Promo Card #2
+Furcorn's Jelly Dreams App Icon.png|Furcorn's Jelly Dreams icon
+Monstroglyphics-02-Furcorn.png|Furcorn appearing in [[Monstroglyphics]]
+Pluckbill Dental Care.jpg|Monsters flossing with Pluckbill's strings
+Monsters Relaxing around a Campfire.png|Shugitar by a campfire with Mammott and Furcorn
+Furcorn Animated iOS Sticker.png|Furcorn holding a heart (iOS sticker)
+Furcorn Emoji iOS Sticker.png|Furcorn emoji (iOS sticker)
+Mech-nical difficulties, please stand by.png|Furcorn in the Mech-nical difficulties picture
+Furcorn Sprite Sheet.png|Furcorn and [[Rare Furcorn]]'s sprite sheet. This is one of the few sprite sheets officially shared by Big Blue Bubble<ref>https://www.youtube.com/watch?v=YrSwJluKEhs</ref>
+Monster Mythos S1E3 - DJ Furcorn.jpg|Furcorn as a DJ in [[Monster Mythos]]
+Monster Mythos S1E6 - Spritely Sheet.jpg|Furcorn as a ghost near a campfire in Monster Mythos
+Furcorn Signature.png|Furcorn's Signature
+Sheetmusic Furcorn Plant1.png|Sheet music
+Smiling Furcorn.png|Smiling Furcorn
+Happy Furcorn.png|Overjoyed Furcorn
+Furcorn (Headphones).png|Furcorn on the Cover Contest
+Bowgart Lab Coat.png
+Sad Furcorn.png|Sad Furcorn as seen in [[The Colossingum]] fail screen
+Old Furcorn My Singing Monsters logo.png|Furcorn in the old game icon
+Furcorn shocked by Playground.jpg|Furcorn being shocked by My Singing Monsters: Playground
+Chris Pratt as Furcorn.png|Chris Pratt as Furcorn
+Baddayfurcorn.png|The :baddayfurcorn: emoji from the My Singing Monsters Official Discord Server
+MSM Discord comfyfurcorn.webp|The :comfyfurcorn: emoji from the My Singing Monsters Official Discord Server
+Furcornlaugh.png|The :furcornlaugh: emoji from the My Singing Monsters Official Discord Server
+FurcornMan.png|The :FurcornMan: emoji from the My Singing Monsters Official Discord Server
+MSM Discord furcornscreech.webp|The :furcornscreech: emoji from the My Singing Monsters Official Discord Server
+Furcornscreech~1.png|The :furcornscreech~1: emoji from the My Singing Monsters Official Discord Server
+Furcornsmile.png|The :furcornsmile: emoji from the My Singing Monsters Official Discord Server
+Furcornthumbsup.png|The :furcornthumbsup: emoji from the My Singing Monsters Official Discord Server
+ImposterFurcorn.png|The :ImposterFurcorn: emoji from the My Singing Monsters Official Discord Server
+Furcorn Wave.gif|Furcorn using its leaf to wave as it has no hands (a GIF from the My Singing Monsters Official Discord Server)
+Furcorn Puff.gif|another GIF from the My Singing Monsters Official Discord Server
+Plant Power Day.png|Plant Power Day
+Marching Band Day.png|Marching Band Day
+Twitter Wallpaper 10.jpg|Furcorn and [[Hawlo]] wallpaper
+Plucks of the Cradle - Cataliszt Watching Furcorn Fall.png|Furcorn falling in a dream in [[Community Collaboration|Plucks of the Cradle]]
+Furcorn Crossing Cold Island (MoMA 2025).png|Artwork of Furcorn riding Dandidoo in Museum of Monster Art Audio Tour: Part 2. A spoof on [[wikipedia:Napoleon Crossing the Alps|Napoleon Crossing the Alps]].
+</gallery>
+</div>
+
+==Notes==
+*Furcorn's name appears to be a combination of "fur" or "furry" and either "corn" or "acorn," which is appropriate since it is a tiny, furry plant creature. "Corn" is an old word originally meaning "a single grain of a cereal plant."
+**It is also possibly a pun on "fir cone."
+*Furcorn was originally going to be a pure/single [[Plant Element]] Monster, but this was changed in the final release. Instead, [[Potbelly]] takes the role.
+*Furcorn can be heard in the loading screen song in the same tune as Plant Island's, but at a slightly lower tone.
+*Furcorn is the smallest Monster, even when compared to [[Potbelly]].
+*Furcorn is one of the game's main mascots, along with [[Mammott]] (and to a lesser extent, [[PomPom]]). It was added to the game's icon in 2014.
+*A smiling Furcorn, a sad Furcorn, and an overjoyed Furcorn can be seen since Version 2.0.0 after seeing a message box asking for customer feedback to the [[Monster-Handlers]].
+**The overjoyed Furcorn can also be seen after paying for an in-app purchase, by winning a battle in [[The Colossingum]], or by reporting an Island.
+**The sad Furcorn can also be seen when you lose a battle in The Colossingum.
+*Furcorn and its [[Rare Furcorn|Rare variant]] dressed up on April 13th, 2018, because of [https://www.facebook.com/MySingingMonsters/posts/1366115020156500 Furcorn the 13th], which was celebrated every Friday the 13th since, up until the 13th of April, 2022.
+*Furcorn is one of the few Monsters that sing in English lyrics.
+*According to [[Screemu]]'s bio, a group of Furcorns is called a "cache". This is likely a reference to a term used for nuts, such as acorns, that an animal stores for the winter.
+*Furcorn is the only Natural or Fire Monster to not play at the end of the song on [[Light Island]].
+*According to [[My Singing Monsters: Fandemonium|Fandemonium]], the reason why Furcorn's teeth are sharp is so it can eat [[Smunkin Patch|Smunkins]].
+*Also according to Fandemonium, Furcorn has a special talent where they can speak without opening their jaws.
+*Furcorn has the shortest Monster Biography in the game.
+*Furcorn was the first ever Monster to:
+**be designed and have concept art.
+**be animated.
+**be added to My Singing Monsters.
+**have a [[Rare Monsters|Rare]] variant.
+***It was also one of the first Monsters to have an [[Epic Monsters|Epic]] variant, alongside [[Noggin]].
+*In the concept art for [[Those Singing Monsters (Canceled Series)|Those Singing Monsters]], Furcorn had arms.
+*It received the [[Cold Island]] [[Critters|Critter]] on [[Shugabush Island]] during [[Echoes of Eco|Echoes of Eco 2023]].
+**There is a bug where the Critter disappears when the Playground Strawberry Costume is on.
+*Dave Kerr, the voice actor of Furcorn, has stated that Furcorn is his favorite Monster he has voiced and, coincidentally, his favorite Monster in general.<ref>https://www.youtube.com/watch?v=RKuD01lwBL8&t=41s</ref>
+**The hardest Furcorn song for him to do was on [[Light Island]].<ref>https://www.youtube.com/watch?v=AD-Q-SPe20c&lc=UgzErDgOhOMBAsOhwZF4AaABAg.9ljYkQAsmh49lrKOtUMjNT</ref>
+*Prior to update 4.2.0, Furcorn technically appeared on every Island in the original game, if you count the [[Phoni-Mine]] Decoration.
+**As of the release of [[Magical Nexus]], this is no longer the case, as neither Furcorn nor the Phoni-Mine appear on that Island.
+*Furcorn was originally going to have voicelines for the tutorial, but they were later scrapped due to it being controversial to add a voice to it.<ref>https://www.youtube.com/watch?v=RKuD01lwBL8&t=890s</ref>
+*Currently, Furcorn is one of only four Monsters to get a Youtooz plush, the others being [[Mammott]], [[Toe Jammer]] and [[Maw]].
+*The design of the Voidcorn Costume is based on a Fail-safe newsflash that can appear if the supposed newsflash cannot load properly. The Furcorn that appears in the Fail-safe is completely grey, has crossed pupils and made out of dots, hence the Costume's almost disco-ball-like texture.
+*The Playground Pourge Costume has a few inaccuracies from its original My Singing Monsters Playground version, like it having the same eyeball color as normal Furcorn as opposed to them being white, or having white teeth as opposed to having the same teeth as normal Furcorn.
+*The stem on a Furcorn's head has the same tensile strength as a human arm. It would take 1124 pounds of force to rip one off; this is painless and the stem grows back.<ref>https://youtu.be/0zsQAfco_jM?si=DN3ugnwpAdUHKBWD&t=190</ref>
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Double}}
+[[Category:Plant Element]]
+[[Category:Cold Element]]
+[[Category:Double Element Monsters]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Shugabush Island]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:Natural Monsters]]
+[[Category:Light Island]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:2 Beds]]
+[[ru:Зерномех]]

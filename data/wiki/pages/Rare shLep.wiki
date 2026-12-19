@@ -1,0 +1,113 @@
+{{Infobox Monster
+|title                 = Rare shLep
+|image                 = Rare shLep.png
+|element1              = Dream
+|element2              = Mythical
+|class                 = Rare
+|subclass              = Mythical
+|egg                   = {{Egg|Rare shLep}}
+|msm portrait          = Rare shLep
+|release date          = 2025-05-14<br>2025-05-21 (first available)
+|release version       = 4.8.3
+|available             = Level 12
+|island(s)             = {{IslandsList|Mythical Island}}
+|beds required         = 4
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|shLep|Hollow Log|Striking Bulbs|Yum Yum Tree}}
+|liked by              = {{LikesList|Epic Anglow}}
+|buying price gem      = 1,100
+|selling price coin    = 825,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Amma|Anneez|ButterschLop|Cyrrhiz|Lorell|Lykriish|MaryMane|Patymynt|Tweezlirr|Willey}}
+|first discovered      = Void Monsters
+|regular version       = {{Imagelink|shLep}}
+|epic version          = {{Imagelink|Epic shLep}}
+}}
+{{Quote|shUgar and shPice and everything nice... that's what Rare shLeps are made of! This [[Rare Monsters|Rare]] [[Mythical Monsters|Dreamythical]] would appear to be the result of the [[Fire Oasis|Oasis]] [[Cherubble|Mythical]] practicing lucid dreaming techniques, in which the dreamer maintains awareness of their dreaming state and can influence the dream environment. Recalling the first time that the being that inspired [[shLep]] was encountered, the Oasis Mythical has refocused and reframed that memory as a more relaxing experience, morphing the unusual Monster into a (slightly) more graceful version of itself. Curlers, bows, makeup and mouthwatering bonbons have been integrated into this visual presentation, but when the time comes to begin performing - well, that abdomen-shaking is just as clamorous and emphatic as ever.|Monster Bio}}
+
+==Description==
+'''Rare shLep''' is a [[Rare Monsters|Rare]] [[Mythical Monsters|Dreamythical Monster]] that is found on [[Mythical Island]]. It was added alongside [[Cruv'laaphtian Crocus]], [[Epic Cherubble]], [[Rare Mimic]], and [[Rare Tapricorn]] on May 14th, 2025, during [[version 4.8.2]], though it was first made available on May 21st, 2025, during [[version 4.8.3]]. As a Rare Dreamythical Monster, it is only available during select times. When available, it is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 9 hours, and 45 minutes long. As a Rare Dreamythical Monster, Rare shLep has a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare shLep''' can be bred the same way as a Common [[shLep]]. The combination is:
+{{BreedingCombo|Cataliszt|Cherubble|note=Can also result in an [[Epic Anglow]] or [[Epic Bleatnik]] if any are available.}}
+
+===Availability===
+{{Availability|Rare Mythical}}
+
+==Likes==
+{{MonsterLikes|Rare shLep|shLep|12||Hollow Log|12||Striking Bulbs|25||Yum Yum Tree|18|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|11|13|16|19|22|12,654
+|17|21|25|29|34|19,885
+|27|33|40|47|54|30,731
+|35|43|52|61|70|40,674
+|44|55|66|77|88|50,616
+|53|66|79|92|106|60,558
+|61|76|91|106|122|70,501
+|71|88|106|124|142|81,347
+|79|98|118|138|158|91,290
+|88|110|132|154|176|101,232
+|97|121|145|169|194|111,174
+|105|131|157|183|210|121,117
+|115|143|172|201|230|131,963
+|123|153|184|215|246|141,906
+|132|165|198|231|264|151,981
+|139|173|208|243|278|159,580
+|144|180|216|252|288|165,899
+|148|185|222|259|296|170,644
+|151|188|226|264|302|174,125
+|153|191|229|269|306|176,041
+}}
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareshLepIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareshLep.gif|[[Mute]]d Rare shLep
+Rare shLep Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare shLep Release Promo.png|Release Promo
+Perplexplore 2025 Currency Sale Promo 2.png|Currency promotion, featuring Rare shLep
+</gallery>
+===Concept Art===
+<gallery>
+Rare shLep Concept Art.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+Rare shLep App Store Promo.png|Promotion in the App Store/Google Play Store
+</gallery>
+
+==Notes==
+*The first sentence of Rare shLep's bio is a reference to the nursery rhyme, ''[[wikipedia:What Are Little Boys Made Of?|What Are Little Boys Made Of?]]''.
+*Rare shLep's bonbons are not real bonbons. They are based off of colorful rocks [[Cherubble]] saw underwater.<ref>https://www.youtube.com/watch?v=v4YplnciCtU&t=70s</ref>
+
+==References==
+<references/>
+
+{{Navbox Monsters|Mythical|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Mythical Monsters]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Dream Element]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:4 Beds]]
+[[Category:Instrumental Monsters]]
+[[ru:Шлёптылёк#Редкий]]

@@ -1,0 +1,131 @@
+{{LowercaseTitle}}
+{{Infobox Monster
+|title                = bbjunior$
+|image                = bbjunior$.png
+|element1             = Legendary
+|class                = Legendary
+|subclass             = bb$quad
+|egg                  = {{Egg|bbjunior$}}
+|msm portrait         = bbjunior$
+|release date         = 2026-10-07
+|release version      = 5.7.2
+|island(s)            = {{IslandsList|bbli$zard Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank -->
+|enhanced+boosted time= <!-- intentionally blank -->
+|likes                = {{LikesList|bb$enior|Tree Hut|Sweetstreamz Tree|Dragon Tower}}
+|liked by             = {{LikesList|bb$enior}}
+|buying price gem     = 700
+|selling price coin   = 525,000
+|placement xp         = 50,000
+|monster names        = {{List|infobox=True|Amm & Eelia|Arree & Yah|Dee & Orr|Ello & Eez|Fil & Lil|Klee & Aaa|Li & Yam|Thee & Yo|Yipper & Yaybelle}}
+|first discovered     = bongle
+}}
+{{Quote|Since everyone in the [[bb$quad]] are technically Mon-drakes, it's possible that the bbjunior$ share the [[Seasonal Monsters|Seasonal]] [[Carillong|Carillong's]] ability to remain in perpetual youth. Enamored of more simplistic '[[Nursery]]' rhymes at this stage, the inseperable pair has already adopted the habit of  wearing the genius genus's exotic trousers. When you have so many older siblings around busting a move, it's hard not to pick up some of the choreography yourselves!|Monster Bio}}
+
+==Description==
+'''bbjunior$''' is a member of the [[Legendary Monsters|Legendary]] [[bb$quad]] class of Monsters, and is exclusive to [[bbli$zard Island]]. It was added alongside [[AnomaLee]], [[Epic Pixolotl]], and [[Epic Larvaluss]] on October 7th, 2026 during [[Version 5.7.2]]. It is best obtained by breeding [[bbli$zard]] and [[Tweedle]]. By default, its incubation time is 1 day and 11 hours long. Despite being an elusive Legendary Monster, bbjunior$ does not have a high Coin production. The [[Goals|Goal]] for placing your first bbjunior$ rewards the player with 100,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:bbjunior$ Memory Sample.mp3]]
+
+Like [[bb$enior]], bbjunior$'s contribution to their island's song is by chanting gibberish lyrics similar to the opening chant of ''two'' by bbno$: Unlike bb$enior, as in ''two'', bbjunior$ have child-sounding vocals.
+
+Voice Actors: The children of some Monster-Handlers{{Cite}}, and Theo (teamtheo37)<ref>https://www.youtube.com/watch?v=C_rMW1ZaYTs&t=1083s</ref>
+
+Track One:
+
+''Foo Tore Icks Nay''<br>''Gooble gree a greexinate''<br>''That's [[bbli$zard]] o grumgy''<br> ''Eezomo zumplo zunky''
+
+Track Two:
+
+''Foo Tore Icks Nay''
+
+==Breeding==
+bbjunior$ is only available for purchase or breeding on [[bbli$zard Island]]. The breeding combination is:
+{{BreedingCombo|bbli$zard|Tweedle}}
+
+==Likes==
+{{MonsterLikes|bbjunior$|bb$enior|9||Tree Hut|17||Sweetstreamz Tree|23||Dragon Tower|20|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|bbjunior$|bb$enior|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|4,062
+|20|25|30|35|40|6,383
+|32|40|48|56|64|9,865
+|42|52|63|73|84|13,056
+|52|65|78|91|104|16,248
+|62|77|93|108|124|19,440
+|72|90|108|126|144|22,631
+|84|105|126|147|168|26,113
+|94|117|141|164|188|29,304
+|104|130|156|182|208|32,496
+|114|142|171|199|228|35,688
+|124|155|186|217|248|38,879
+|136|170|204|238|272|42,361
+|146|182|219|255|292|45,552
+|156|195|234|273|312|48,787
+|164|205|246|287|328|51,226
+|170|212|255|297|340|53,255
+|175|218|262|306|350|54,778
+|179|223|268|313|358|55,895
+|181|226|271|316|362|56,510
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+bbjunior$Idle.gif|[[Idle Animations|Idle animation]]
+Mutedbbjunior$.gif|[[Mute]]d bbjunior$
+bbjunior$ Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+bbli$zard Island Wave 3 Promo.png|bbli$zard Island Wave 3 Promo featuring bbjunior$ and Tweedle.
+Sticker 93 (Winter Stickerland).png|Sticker 93 (Winter Stickerland)
+Sticker 100 (Winter Stickerland).png|Sticker 100 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+bbjunior$ (bbli$zard Island Music Video).png|bbjunior$, as they appear in the [[bbli$zard Island]] music video
+bbjunior$-egg (Fan Kit).png|Fan Kit Egg
+bbjunior$ Portrait (Fan Kit).png|Fan Kit [[Portraits|Portrait]]
+</gallery>
+
+==Notes==
+*bbjunior$'s name is a portmanteau of "'''bb'''no'''$'''" and "'''junior'''s", a term used for younger people.
+*According to the October 2026 Livestream, the individual names of bbjunior$ are Alex (bottom) and Olen (top).<ref>https://www.youtube.com/watch?v=C_rMW1ZaYTs&t=1841s</ref>
+**Alex's name is the same as bbno$'s first name, and Olen is an anagram of his middle name, Leon.
+*bbjunior$'s bio confirms that the bb$quad and [[Carillong]] are somewhat related.
+*In bbjunior$'s idle animation, Alex copies [[bbli$zard]]'s idle playfully.
+*In their second track, Alex quickly catches Olen as the latter falls off its head and almost hurts itself.
+*bbjunior$ is the only bb$quad member with their name ending with a dollar sign ($).
+*Unlike other [[bb$quad]] members, bbjunior$'s bio starts with "Featuring bbno$ and Friends" instead of "Featuring bbno$".
+*It is also the first monster in the entire game's history to feature childrens' voices.
+**However, it is the ''second'' in the overall ''franchise'', with the first being [[Thumpies (species)|Gooie]].
+*The [[Fan Kit]] images for bbjunior$' [[Portraits|portrait]] and [[Eggs|egg]] appear very different from the ones used in the game.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Legendary|bb$quad}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:bbli$zard Island]]
+[[Category:Collaborations]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Single Element Monsters]]
+[[ru:bb-молодё$ь]]

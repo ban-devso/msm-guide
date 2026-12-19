@@ -1,0 +1,116 @@
+{{Infobox Monster
+|title                 = Epic G'joob
+|image                 = Epic G'joob.png
+|element1              = Mythical
+|class                 = Epic
+|subclass              = Mythical
+|egg                   = {{Egg|Epic G'joob}}
+|msm portrait          = Epic G'joob
+|release date          = 2024-09-04
+|release version       = 4.4.0
+|island(s)             = {{IslandsList|Plant Island|Mythical Island|Mirror Plant Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 2x2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Do|Sporerow|Ockulo Tree|Floofy Nest|Trumplite}}
+|buying price gem      = '''Plant:'''<br>1,000
+|buying price gem 2    = '''Mythical:'''<br>1,225
+|selling price coin    = 750,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Archemund|Finnorn|G'thuju|Gulfaan|J'hanthly|Laizal|Nagzuun|Nerzool|Shoshor|Toobsmoff}}
+|first discovered      = qo
+|regular version       = {{Imagelink|G'joob}}
+|rare version          = {{Imagelink|Rare G'joob}}
+}}
+{{Quote|In search of musical inspiration, uninspired [[G'joob|G'joobs]] sometimes take to a section of the living ocean called the Sea of G'reen, diving deep in their yellow submarines. There, in the tepid darkness, they finally slip into a slumber of [[Epic Monsters|Epic]] proportions. Once Common, these G'joobs awaken as newly enlightened Epics capable of seeing the [[Monster World]] through a fresh eye. The Epic [[Mythical Monsters|Mythical's]] flowing beard is grown during its long repose. Each silky strand represents a sweet dream long forgotten, yet the warm and fuzzy feelings of these golden slumbers still linger.|Monster Bio}}
+
+==Description==
+Epic G'joob is an [[Epic Monsters|Epic]] [[Mythical Monsters|Mythical Monster]] found on [[Plant Island]] and [[Mythical Island]].  It was added alongside [[BeMeebEth]], [[Epic Yawstrich]], and [[Rare Wubbox]] on [[Wublin Island]] on September 4th 2024, during [[version 4.4.0]]. As an Epic Mythical Monster, it is only available at certain times across all Islands. It is best obtained by breeding [[Entbrat]] and [[Maw]]. By default, its breeding time is 1 day, 9 hours, and 10 minutes long. Epic G'joob has a high Coin production compared to [[Plant Island#Strategy|other Monsters]] on Plant Island.
+
+Epic G'joob can either be [[Teleporting|teleported]] to [[Mythical Island]] once fed to level 15, or bred with [[Cataliszt]] and [[Yawstrich]]. Epic G'joob has a high Coin production compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic G'joob''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic G'joob is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic G'joob.
+{{BreedingCombo|header=True|island=Plant Island|Entbrat|Maw|Top}}
+{{BreedingCombo/Entry|island=Mythical Island|Cataliszt|Yawstrich|End|note=May result in a [[Sporerow]]. Can also result in a [[Rare Sporerow]] or an [[Epic Wheezel]] if available.}}
+
+===Availability===
+{{Availability|Epic Mythical}}
+
+==Likes==
+{{MonsterLikes|Epic G'joob|Do|10|{{LikesIslands|Plant Island}}|Sporerow|12|{{LikesIslands|Mythical Island}}|Ockulo Tree|13||Floofy Nest|24||Trumplite|11|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|11|13|16|19|22|4,284
+|17|21|25|29|34|6,732
+|27|33|40|47|54|10,404
+|35|43|52|61|70|13,770
+|44|55|66|77|88|17,136
+|53|66|79|92|106|20,502
+|61|76|91|106|122|23,868
+|71|88|106|124|142|27,540
+|79|98|118|138|158|30,906
+|88|110|132|154|176|34,272
+|97|121|145|169|194|37,638
+|105|131|157|183|210|41,004
+|115|143|172|201|230|44,676
+|123|153|184|215|246|48,042
+|132|165|198|231|264|51,453
+|139|173|208|243|278|54,026
+|144|180|216|252|288|56,165
+|148|185|222|259|296|57,771
+|151|188|226|264|302|58,950
+|153|191|229|267|306|59,598
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicG'joobIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicG'joob.gif|[[Mute]]d Epic G'joob
+Epic G'joob Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic G'joob and Epic Yawstrich Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Epic G'joob Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+Epic Mythicals Reveal.jpeg|Epic Mythicals reveal
+</gallery>
+
+==Notes==
+*Epic G'joob and [[Epic Yawstrich]] are the first [[Epic Monsters|Epic]] [[Mythical Monsters|Mythicals]] to be released in game.
+*The "Sea of G'reen" and "yellow submarines" in Epic G'joob's bio is a reference to the song [[wikipedia:Yellow_Submarine_(song)|Yellow Submarine]] by [[wikipedia:The_Beatles|the Beatles]].
+**The "golden slumbers" in Epic G'joob's bio is a reference to the song [[wikipedia:Golden_Slumbers|Golden Slumbers]], also by the Beatles.
+*Epic G'joob's egg faces left, while the eggs of the [[G'joob|common]] and [[Rare G'joob|rare]] face right.
+**This trait is also shown with [[Epic Krillby]] and [[Epic Rooba]].
+
+{{Navbox Monsters|Mythical|Single|Epic}}
+[[ru:Гу-Джуб#Эпический]]
+[[Category:Epic Monsters]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Mythical Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Plant Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Monsters with Families]]
+[[Category:3 Beds]]
+[[Category:Instrumental Monsters]]

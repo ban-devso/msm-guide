@@ -1,0 +1,213 @@
+{{MonsterTabs|DoF}}{{Infobox Monster
+|title                = Gnarls
+|image                = <gallery>
+Gnarls.png|Normal
+Gnarls (Vessel).png|Vessel
+</gallery>
+|element1             = Plant
+|element2             = Earth
+|element3             = Water
+|element4             = Cold
+|element5             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Gnarls}}
+|msm portrait         = Gnarls
+|release date         = 2023-04-19
+|release version      = 3.9.0
+|island(s)            = {{IslandsList|Bone Island|Amber Island|Mirror Bone Island}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 2 x 2
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Kayna|Glowl|Tiawa|Tring|Ockulo Tree|Hammock|Striking Bulbs}}
+|liked by             = {{LikesList|Stogg|Barrb|Woolabee|Thrumble|Bisonorus|PongPing|Tiawa|Viveine|Rare Gnarls|Rare Bowhead|Epic Flowah|Epic Ziggurab|Epic Repatillo|Epic Tuskski}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 500
+|buying price relics 2= '''Amber:'''<br>40
+|discount price relics= '''50% Off<br>(Bone):'''<br>250
+|fill price gem       = 1,720
+|fill price wildcard  = 75
+|selling price coin   = 1,125,000<br>'''50% Off'''<br>562,500
+|selling price relic  = '''Amber:'''<br>20
+|costumes             = {{CostumesList|Teddiberry Trim|Tree of Life}}
+|placement xp         = 360,000
+|monster names        = {{List|infobox=True|Barklee|Blow'ter|Cordy|Djole|Drukmon|Elly|Knotty|Klickar|Maizein|Stawkaa}}
+|first discovered     = Ryan Wilson
+|rare version         = {{Imagelink|Rare Gnarls}}
+|epic version         = {{Imagelink|Epic Gnarl}}
+|dawn of fire version = {{Imagelink/DoF|Gnarls|Young}}
+}}
+{{Quote|Depending on how you look at it, Gnarls are both bigger and smaller than any of the other [[Quint Element Monsters|Quint-Element Monsters]]. Bigger in the sense that each 'being' is actually comprised of multiple organisms instead of just one; and smaller because the Gnarls themselves are actually quite minuscule! Some might say they are little more than parasitic vines that attach themselves to a tree and coordinate to hijack the plant's latent motor functions. Then it's a simple matter of working together to 'animate' the tree's trunk and branches to give it a full range of motion. Each Gnarl operates the opposite side of the tree, and synchronously conjoin their tendrils to form a 'mouth' through which wind can blow to produce sound. Mercifully, the tree doesn't perceive this transformation as troublesome - instead, it delights in the opportunity to explore the Monster World and make music! Another mercy is that the [[Plant Element|Plant]] Top Boss's dual intelligences are satisfied to stick to one tree - no need to 'infect' anyone else.|Monster Bio}}
+
+==Description==
+'''Gnarls''' (/ˈnjɑː(ɹ)lz/ ''nyahrls'') is a Quint-Element [[Fire Monsters|Fire Monster]] that is found on [[Bone Island]] and [[Amber Island]]. It was added alongside [[Rare PongPing]] on April 19th, 2023, during [[version 3.9.0]]. As a Quint-Element Fire Monster on a Magical Island, Gnarls is only available at select times. When available, it is obtained by purchasing in the Market for 500 Relics ({{Relics}}). By default, its incubation time is 3 days and 8 hours long. As a Quint-Elemental, Gnarls has excellent Coin production on Bone Island, with a high income rate per bed, although it has a lower max income than the Quad-element Monsters. The [[Goals|Goal]] for placing your first Gnarls rewards the player with 250,000 Coins ({{Coins}}) and 5 {{Relics}}.
+
+On [[Amber Island]], Gnarls is only available at select times. When available, it is obtained by purchasing in the Market for 40 {{Relics}} as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Fire Quint-Elemental, Gnarls has a superb relic production.
+
+Unlike in [[My Singing Monsters: Dawn of Fire]], Gnarls ''cannot'' be obtained through breeding.
+
+==Song==
+Audio: [[File:Gnarls Memory Sample.mp3]]
+
+Voice actors: [[Tyson McGavin]], [[Monster-Handlers#Jenn lannessa|Jenn Iannessa]], and [[Monster-Handlers#Charlie Conlon|Charlie Conlon]]
+
+Gnarls does a choir-like sound, similar to that of [[Quarrister]]. 
+On Bone Island, it sings "Nya nya nya Nyaaaaaaaa-aaaaaaaah, Nya nya nya nyaaaaaaaa-aaaaaaaah, Nya nya nya Nyaaaa-Nyaaaa-Nyaaaa-Nyaaaa-Nyaaaaaaaa-Aaaaaaaah..."
+
+On Amber Island, it sings "Nya nya nya Nyaaaaaaaooooooh, Nyaaaaa Aaaaaaaaahhh... Nya nya nya Nyaaaaaaaah Nyaa-nyaaaaaa-Aaaaaa-Aaaaaahh..." during [[Flum Ox]]'s verse, as well as during a new verse that was added during its release.
+
+==Likes==
+{{MonsterLikes|Gnarls|Kayna|9||Glowl|9|{{LikesIslands|Amber Island}}|Tiawa|9|{{LikesIslands|Amber Island}}|Tring|9|{{LikesIslands|Amber Island|mystery=true}}|Ockulo Tree|13|{{LikesIslands|Bone Island}}|Hammock|10|{{LikesIslands|Bone Island}}|Striking Bulbs|25|{{LikesIslands|Bone Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Gnarls' likes are only obtainable for a limited time, with the exception of [[Kayna]]. Amber [[Vessels]] must be revitalized before they count towards Gnarls' happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Gnarls|Stogg|{{LikesIslands|Amber Island}}|Barrb|{{LikesIslands|Amber Island}}|Woolabee|{{LikesIslands|Amber Island}}|Thrumble|{{LikesIslands|Amber Island}}|Bisonorus|{{LikesIslands|Amber Island}}|PongPing|{{LikesIslands|Amber Island}}|Tiawa|{{LikesIslands|Amber Island}}|Viveine|{{LikesIslands|Amber Island}}|Rare Gnarls||Rare Bowhead|{{LikesIslands|Amber Island}}|Epic Flowah|{{LikesIslands|Amber Island}}|Epic Repatillo|{{LikesIslands|Amber Island}}|Epic Ziggurab|{{LikesIslands|Amber Island}}|Epic Tuskski|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Gnarls|Teddiberry Trim|Echoes of Eco}}||35 {{Diamonds}}||65,625 {{Coins}}<br>1 {{Relics}}||April 17th, 2024<br>{{Version|4.2.1}}
+|-
+|{{Imagelink|Gnarls|Tree of Life|Beat Hereafter}}||35 {{Diamonds}}||65,625 {{Coins}}<br>1 {{Relics}}||October 29th, 2025<br>{{Version|5.1.0}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Shellbeat|1|Deedge|1|Quarrister|1|Entbrat|2|Tring|1|Gloptic|1|Blow't|1|Reedling|1|Spunge|1|Thumpies|1|Pummel|1|Clamble|1|Bowgart|1|Barrb|1|Repatillo|1|Rootitoot|1|Sooza|1|Tapricorn|1|Spytrap|1|Rooba|1|TooToo|1|Dandidoo|3|Shrubb|3|Oaktopus|3|Furcorn|3|Flowah|3|Bonkers|2|Gob|2|Kayna|2}}
+{{DiamondFilling|Amber|1,720|75}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Bone Island====
+{{IncomeTable|Coins
+|27|33|40|47|54|20,439
+|42|52|63|73|84|32,118
+|65|78|97|113|130|49,637
+|86|107|129|150|172|65,696
+|107|133|160|187|214|81,755
+|128|160|192|224|256|97,814
+|149|186|223|260|298|113,873
+|172|215|258|301|344|131,392
+|193|241|289|337|386|147,451
+|214|267|321|374|428|163,510
+|235|293|352|411|470|179,569
+|256|320|384|448|512|195,628
+|279|348|418|488|558|213,147
+|300|375|450|525|600|229,206
+|321|401|481|561|642|245,480
+|337|421|505|589|674|257,754
+|350|437|525|612|700|267,961
+|360|450|540|630|720|275,625
+|367|458|550|642|734|281,248
+|371|463|556|649|742|284,342
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|2.16|2.70|3.24|3.78|4.32|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.74|3.43|4.11|4.80|5.48|3
+|2.84|3.55|4.26|4.97|5.68|4
+|2.94|3.68|4.41|5.15|5.88|4
+|3.04|3.80|4.56|5.32|6.08|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+|3.38|4.23|5.07|5.92|6.76|4
+|3.49|4.36|5.24|6.11|6.98|4
+|3.61|4.51|5.42|6.32|7.22|4
+|3.74|4.68|5.61|6.55|7.48|5
+|3.87|4.84|5.81|6.77|7.74|5
+|4.00|5.00|6.00|7.00|8.00|5
+|4.15|5.19|6.23|7.26|8.30|5
+|4.29|5.36|6.44|7.51|8.58|5
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+GnarlsIdle.gif|[[Idle Animations|Idle animation]]
+MutedGnarls.gif|[[Mute]]d Gnarls
+Gnarls Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Amber Island Wave 14 Release Promo.png|Release Promo
+Sticker 93 (Sticker Symphony).png|Sticker 93 (Sticker Symphony)
+Sticker 118 (Stick(l)er for Detail).png|Sticker 118 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Gnarls Concept Art.jpg|An incomplete drawing of Gnarls
+Gnarls Concept Art 2.png|Concept art
+Gnarls Concept Art 3.png|Concept art 2
+Gnarls Concept Art 4.png|Concept art 3
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Gnarls (4.22.23).jpg|Gnarls presenting the Monsterple Choice pop quiz
+Gnarls Cave Painting.png|Gnarls looking at a cave painting of its Young form
+Gnarl.png|Gnarls with only one organism
+</gallery>
+
+==Notes==
+*Gnarls' name comes from the word "gnarls," a rough, knotty protuberance, especially on a tree.
+**Its name may be a reference to American soul duo Gnarls Barkley. The monster is comprised of ''two'' entities, and the body of the tree is made of ''bark''.
+**Gnarls' name itself is pronounced “nyarls”.
+*Gnarls is the fourth and final Fire Monster to be released in My Singing Monsters before being released in [[My Singing Monsters: Dawn of Fire]]. The first is [[Kayna]], the second is [[Bowhead]], and the third is [[Tuskski]].
+*Each Gnarl controlling the opposite side of the tree may be a reference to the way each hemisphere of the brain controls the opposite side of the body.
+*Gnarls is the last:
+**Common Monster to release on Amber Island.
+**Fire Monster to be added to the base game.
+**Quint-Element Monster to be introduced in Dawn of Fire.
+*Similarly to the other Quint-Element Monsters, it requires the egg of every Monster with a specific element. In this case, it requires the egg of every Monster with the [[Plant Element]]. This excludes [[Potbelly]].
+**[[Blasoom]] ''also'' requires only Monsters with the Plant Element, but it does ''not'' require the other Natural Quads with the Plant Element, [[Fire Monsters]], or [[Magical Monsters]]. This is mainly because the [[Celestials]] were released in 2018, and the Magical Islands were released in 2019-2021.
+*Gnarls was released in the month of April, which is the month of the Growing Green constellation according to [[Starhenge]].
+*Its Vessel was teased in a promotional image for the third Amber Reprise, which was behind a [[Critters|Wingaling]] at the top right corner.
+*Upon Gnarls' release, Amber Island's song was extended.
+*Before incubating, the [[Plant Element|Plant]] sigil is over the [[Earth Element|Earth]] sigil on Gnarls' vessel. However, once the animation to move the egg to the [[Nursery]] starts, they swap places.
+*Gnarls is the only Quint to not like or ''be'' liked by another Quint.
+*If you listen carefully at the end of Gnarls' second Amber Island track, a faint [[Krillby]] sound can be heard in the background.
+*Every Monster that likes Gnarls has it as its Mystery Like.
+*According to its bio, due to it being composed of multiple organisms, Gnarls can technically be considered the “biggest” Quint, however, it is actually tied with [[Candelavra]] and [[Mimic]] for the ''smallest'' Quint in terms of grid size, at 2x2.
+*Gnarls is one of only two Monsters to have both the [[Plant Element]] and the [[Cold Element]] on [[Bone Island]], the other being [[Incisaur]].
+*Gnarls' bio stating that wind passes through its combined mouth breaks the lore on Amber Island. It has been stated that wind doesn't blow in the Higher Plane, which is why neither [[Gold Island]]'s castle nor [[Amber Island]]'s castle makes a bass sound.
+*According to the February 2024 episode of MSM Live, Gnarls eats by 'absorbing' its food.
+*Gnarls is the first:
+**Quint-Element Monster to get a costume and two in general.
+**and currently only Monster to be voiced by Monster-Handlers Tyson and Charlie.
+*Being parasitic creatures, a Gnarl must attach itself to a living thing in order to survive. Gnarls ''can'' attach themselves to other Monsters if they so choose, but they refrain from doing so as it would be considered rude.<ref>https://www.youtube.com/watch?v=q3nPOAyJuUs</ref>
+
+==References==
+<references/>
+
+{{Navbox Monsters|Fire|Quint}}
+[[Category:Common Monsters]]
+[[Category:Fire Monsters]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Amber Island]]
+[[Category:Quint Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Bone Island]]
+[[Category:Vocalist Monsters]]
+[[Category:5 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Ньарлы]]

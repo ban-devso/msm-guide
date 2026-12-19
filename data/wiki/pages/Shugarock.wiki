@@ -1,0 +1,113 @@
+{{Infobox Monster
+|title                = Shugarock
+|image                = Shugarock.png
+|element1             = Legendary
+|class                = Legendary
+|subclass             = Shugafam
+|egg                  = {{Egg|Shugarock}}
+|msm portrait         = Shugarock
+|release date         = 2013-12-10
+|release version      = 1.2.4
+|island(s)            = {{IslandsList|Shugabush Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank as Shugabush Island doesn't have skin boosts. -->
+|enhanced+boosted time= <!-- intentionally blank as Shugabush Island doesn't have skin boosts. -->
+|likes                = {{LikesList|Shugabeats|Beeyoot Tree|Guitree|Cozee Cabin}}
+|buying price gem     = 700
+|discount price gem   = '''50% Off:'''<br />350
+|selling price coin   = 525,000
+|placement xp         = 50,000
+|liked by             = {{LikesList|Potbelly|PomPom}}
+|monster names        = {{List|infobox=True|Godin|Hamer|Hendriks|Jaksun|Klaptun|Klein|Knopfler|Schred|Strumma|Sumlin|Vonn|Zappa|Zeegul}}
+|first discovered     = The Handler-Helper Community
+}}
+{{Quote|When it's not strumming away on its electric guitar, the Shugarock enjoys nothing more than to kick back and relax. One of its favorite pastimes is to bask in the warm glow of the midday sun to get a tan. Unfortunately, the sun has little effect on the bark-like skin of the Monster, but it has faded its fur to a pleasant shade of jade. Ever the good sport, the Shugarock has decided to embrace change and keep the color. |Monster Bio}}
+
+==Description==
+'''Shugarock''' is a member of the [[Legendary Monsters|Legendary]] [[Shugafam]] class of Monsters, and is exclusive to [[Shugabush Island]]. It was added on December 10th, 2013 during [[Version 1.2.4]]. It is best obtained by breeding [[Shugabush]] and [[Mammott]]. By default, its incubation time is 1 day and 11 hours long. Despite being an elusive Legendary Monster, Shugarock does not have a high Coin production. The [[Goals|Goal]] for placing your first Shugarock rewards the player with 100,000 {{Coins}}.
+
+==Song==
+Audio samples: Used in "Love or Money" by Kristian Bush
+
+Riff (Memory Game): [[File:Shugarock Memory Sample.mp3]]
+
+Wah: [[File:Shugarock Wah.mp3]]
+
+Instrument: Electric guitar
+
+As the song approaches the chorus, Shugarock builds up with a "Wah-wah" sound with its electric guitar before releasing an exciting riff version of [[Shugavox]]'s part.
+
+==Breeding==
+Shugarock is only available for purchase or breeding on [[Shugabush Island]].
+{{BreedingCombo|Shugabush|Mammott|note=Can also result in an [[Epic PomPom]] if available}}
+
+==Likes==
+{{MonsterLikes|Shugarock|Shugabeats|9||Beeyoot Tree|8||Guitree|16||Cozee Cabin|19|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Shugarock|Potbelly||PomPom|}}
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 11| 13| 16| 19| 22| 3,762
+| 18| 22| 27| 31| 36| 6,019
+| 26| 32| 39| 45| 52| 9,029
+| 35| 43| 52| 61| 70|12,038
+| 44| 55| 66| 77| 88|15,048
+| 53| 66| 79| 92|106|18,058
+| 62| 77| 93|108|124|21,067
+| 70| 87|105|122|140|24,077
+| 79| 98|118|138|158|27,086
+| 88|110|132|154|176|30,096
+|100|125|150|175|200|33,105
+|112|140|168|196|224|36,115
+|123|153|184|215|246|39,124
+|134|167|201|234|268|42,134
+|145|181|217|253|290|45,143
+|152|190|228|266|304|47,400
+|158|197|237|276|316|49,296
+|163|203|244|285|326|50,775
+|166|207|249|290|332|51,790
+|168|210|252|294|336|52,308
+}}
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+ShugarockIdle.gif|[[Idle Animations|Idle animation]]
+MutedShugarock.gif|[[Mute]]d Shugarock
+Shugarock Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 143 (Summery Stickers).png|Sticker 143 (Summery Stickers)
+Sticker 150 (Summery Stickers).png|Sticker 150 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Shugarock.jpg|[[Meet the Monsters]]
+Shugabush Getting Its Beard Shaven.jpg|Shugabeats about to shave Shugabush's beard
+</gallery>
+
+==Notes==
+*Shugarock's name is a portmanteau of the band "[http://en.wikipedia.org/wiki/Sugarland Sugarland]" and the genre of music, "Rock".
+*In its icon picture, Shugarock's guitar is positioned vertically next to its left foot. However, in the game, Shugarock never sets its guitar down while it is idle, muted, or even while it's playing.
+*Shugarock and [[Shugajo]] are the only members of the Shugafam to have visible ears.
+
+{{Navbox Monsters|Legendary|Shugafam}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Collaborations]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Shugabush Island]]
+[[Category:Single Element Monsters]]
+[[ru:Сахарок]]
+[[Category:Common Monsters]]

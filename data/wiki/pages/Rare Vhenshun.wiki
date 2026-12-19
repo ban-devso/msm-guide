@@ -1,0 +1,118 @@
+{{Infobox Monster
+|title                          = {{PAGENAME}}
+|image                          = {{PAGENAME}}.png
+|element1                       = Plasma
+|element2                       = Shadow
+|element3                       = Mech
+|element4                       = Poison
+|class                          = Rare
+|subclass                       = Ethereal
+|egg                            = {{Egg|{{PAGENAME}}}}
+|msm portrait                   = {{PAGENAME}}
+|release date                   = 2026-06-24
+|release version                = 5.4.2
+|island(s)                      = {{IslandsList|Ethereal Workshop|Mech Islet}}
+|available                      = Level 19
+|breeding time                  = {{BreedingTime}}
+|beds required                  = 20
+|size                           = 3 x 3
+|tune up                        = {{SimpleTuneUpCombo|Rare|Plasma|Shadow|Mech|Poison}}
+|boosted time                   = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                          = {{LikesList|Vhenshun|Rare Piplash|Rare Reebro|Rare Dragong|Wubbox Stockpile|Harmonorb Holder|Digger}}
+|buying price gem               = '''Workshop:'''<br>4,600
+|buying price gem 2             = '''Mech:'''<br>4,500
+|selling price shard            = '''Workshop:'''<br>825
+|selling price shard 2          = '''Mech:'''<br>800
+|dish-harmonization price shard = 8,000
+|placement xp                   = 750,000
+|monster names                  = {{List|infobox=True|Awllen|Borrbar|Gheodore|Gullipher|Jimlet|Lauthey|Mitty|Pzydryvv|Schrasp|Torxon}}
+|first discovered               = dinoboi yt
+|regular version                = {{Imagelink|Vhenshun}}
+}}
+{{Quote|Testing, testing... is this thing on? We may be experiencing [[Mech Element|Mech]]-nical difficulties... Nevermind, it just seems that Rare Vhenshun has undergone an industrial revolution! In its quest for freedom, this Monstrous machinator has decided that relying on working and reshaping its wooden components was just too slow; thank [[Ethereal Island|Zarroë]]. Instead, it's been replacing or heavily augmenting much of its previously organic physiology with mechanized components. With an assembly line of automated parts production at its disposal, the Rare Vhenshun can socket and swap modular parts as it sees fit. A hyperspanner? Check. Sonic Screwdriver? Got that. EPS flow regulator? Of course... Although, come to think of it, Rare Vhenshun is more often than not tasked with being the handyMon of the [[Ethereal Workshop|Workshop]] - fixing a leak with a monkey wrench, or cleaning up after [[Oogiddy]] with a modular mop. Its more novel tools have not yet seen much use... but soon!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element Rarethereal Monster found on [[Ethereal Workshop]] and [[Mech Islet]]. It was added alongside [[Epic Fluoress]] on June 24th, 2026 during [[version 5.4.2]]. As a Rarethereal on Ethereal Workshop, it is obtained by evolving a [[Vhenshun|Common Vhenshun]] by tuning up all of its elements using the Rarefied [[Attunement Structure]]. As a Quad-Element Rarethereal, {{PAGENAME}} has an excellent Shard production compared to [[Ethereal Workshop#Strategy|other Monsters]] on Ethereal Workshop.
+
+On [[Mech Islet]], it is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. As a Quad-Element Rarethereal, {{PAGENAME}} has an excellent shard production compared to other Monsters on Mech Islet.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Tuning Up==
+A [[Vhenshun|Common Vhenshun]] can be evolved into a {{PAGENAME}} by tuning up all of its Elements using the Rarefied [[Attunement Structure]]. Ethereal Elements can only be tuned up when their corresponding Mirror Islands are farthest away from the Island sync.
+{{TuneUpCombo|Rare|Plasma|Shadow|Mech|Poison}}
+
+On [[Mech Islet]], {{PAGENAME}} is only available during short time periods announced in the game. When available, it can be obtained randomly through Dish-Harmonization using the Rarefied [[Dish-Harmonizer]].
+
+===Used in Synthesis===
+{{SeeCommonVersion|Used in Synthesis}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Vhenshun|19||Rare Piplash|19|{{LikesIslands|Mech Islet}}|Rare Reebro|9|{{LikesIslands|Mech Islet}}|Rare Dragong|9|{{LikesIslands|Mech Islet|mystery=true}}|Wubbox Stockpile|20|{{LikesIslands|Ethereal Workshop}}|Harmonorb Holder|18|{{LikesIslands|Ethereal Workshop}}|Digger|15|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes on Mech Islet (except [[Vhenshun]]) are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|9|11|13|15|18|75
+|14|17|21|24|28|118
+|22|27|33|38|44|182
+|29|36|43|50|58|241
+|36|45|54|63|72|300
+|43|53|64|75|86|359
+|50|62|75|87|100|418
+|58|72|87|101|116|482
+|65|81|97|113|130|541
+|72|90|108|126|144|600
+|79|86|103|120|158|659
+|86|107|129|150|172|718
+|94|117|141|164|188|782
+|101|126|151|176|202|841
+|108|135|162|189|216|901
+|113|141|169|197|226|946
+|118|147|177|206|236|983
+|121|151|181|211|242|1,011
+|124|155|186|217|248|1,032
+|125|156|187|218|250|1,043
+}}
+
+===Feeding Monsters===
+{{Feeding|80|shards}}
+
+==Gallery==
+<gallery>
+RareVhenshunIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareVhenshun.gif|[[Mute]]d Rare Vhenshun
+RareVhenshunEvolution.gif|[[Evolution]] animation
+Rare Vhenshun Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Vhenshun Release Promo.png|Release Promo
+Rare Vhenshun Moodboard Teaser.png|Moodboard Teaser
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s design was first teased in [https://bsky.app/profile/mysingingmonsters.com/post/3mokygopngn2i a social media post] through a moodboard which features various rusted bolts, metal, and wood.
+*The hyperspanner and Sonic Screwdriver mentioned in the bio are tools from ''[[wikipedia:Star Trek|Star Trek]]'' and ''[[wikipedia:Doctor Who|Doctor Who]]'', respectively. The EPS flow regulator also comes from Star Trek, but specifically [[w:c:sto:Console_-_Engineering_-_EPS_Flow_Regulator|Star Trek Online]], the Star Trek MMORPG.
+*Similar to [[Mech Islet]], Rare Vhenshun was revealed and released in the month of June, which is the month of the [[Mettle Gears]] constellation according to [[Starhenge]].
+*Rare Vhenshun has the exact same maximum [[Shards|Shard]] storage capacity as [[Rare Nitebear]], the former having a higher production rate.
+
+{{Navbox Monsters|Ethereal|Quad|Rare}}
+[[Category:6 or More Beds]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Element]]
+[[Category:Mech Islet]]
+[[Category:Plasma Element]]
+[[Category:Poison Element]]
+[[Category:Rare Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Shadow Element]]
+[[Category:Unbreedable]]
+[[ru:Бретений#Редкий]]

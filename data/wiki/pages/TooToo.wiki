@@ -1,0 +1,206 @@
+{{Infobox Monster
+|title               = TooToo
+|image               = TooToo.png
+|element1            = Plant
+|element2            = Fire
+|element3            = Light
+|class               = Magical
+|egg                 = {{Egg|TooToo}}
+|msm portrait        = TooToo
+|clubbox portrait    = TooToo
+|release date        = 2020-10-28
+|release version     = 3.0.1
+|island(s)           = {{IslandsList|Light Island|Magical Nexus|Mirror Light Island}}
+|available           = Level 9
+|beds required       = 3
+|size                = 2x2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Bulbo|Babayag Tower|Wubbox Stockpile|Fire Bush}}
+|liked by            = {{LikesList|Kayna|Rare TooToo|Epic Furcorn}}
+|orb incubation time = {{TransposeTime}}
+|transpose price coin= 4,000,000
+|buying price gem    = 300
+|selling price coin  = 168,750
+|selling price shard = '''Nexus:'''<br>4,000
+|costumes            = {{CostumesList|CMYK Cutie|M-Pop Maknae|Flower Groovy Gal|Bubblegum Gummy}}
+|placement xp        = 18,000
+|monster names       = {{List|infobox=True|Crysta|DeeDeeArr|Flarabesque|Glodette|Jacob|OrOrAh|Poynte|Pranseur|Pyrouette|Shugaplum|Twhirl}}
+|first discovered    = Lorenz 4734
+|rare version        = {{Imagelink|Rare TooToo}} 
+|epic version        = {{Imagelink|Epic TooToo}} 
+|act(s)=* [[Pomily Family Band]]}}
+{{Quote|Pirouette! Plié! En Pointe! Pamplemousse! The graceful TooToo can perform it all with great panache from the tips of its tippy-toed toesies. Light as a further, you would not even know that this lithe Monster has landed from a splendid saute if not for the brilliant rings of light and sound that radiate out from the point of impact. Its distinctive tutu is TooToo's secret weapon in maintaining perfect balance, and has become a staple of the Bah-llay school of dance.|Monster Bio}}
+
+==Description==
+'''TooToo''' is a Triple-Element [[Magical Monsters|Magical Monster]] that is found on [[Light Island]] and [[Magical Nexus]]. It was added on October 28th, 2020 during [[Version 3.0.1]]. It is best obtained by breeding [[Pluckbill]] and [[Potbelly]]. By default, its breeding time is 16 hours long. As a Triple-Elemental, TooToo does not have a high Coin production. The [[Goals|Goal]] for placing your first TooToo rewards the player with 50,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], TooToo is obtained by Transposing by spending 4,000,000 {{Coins}} once fed to level 18. Its Transposing time is 1 day, 10 hours long. Unlike Light Island, TooToo does not produce currency on Magical Nexus.
+
+TooToo can also be found in the [[Clubbox]], being one of the performers of the [[Pomily Family Band]] Act. It is the fifth performer unlocked, obtained after completing the Hype bar on Level 7.
+
+==Song==
+Memory Sample: [[File:TooToo Memory Sample.mp3]]
+
+Pomily Family Band Sample (M-Pop): [[File:TooToo Pomily Family Band Sample (M-Pop Maknae).mp3]]
+
+Pomily Family Band Sample (Flower): [[File:TooToo Pomily Family Band Sample (Flower Groovy Gal).mp3]]
+
+Pomily Family Band Sample (Bubblegum): [[File:TooToo Pomily Family Band Sample (Bubblegum Gummy).mp3]]
+
+Instrument: Bell synth
+
+TooToo plays the sound of a bell-like synth. On [[Light Island]], it plays along with [[Spytrap]] and copies the rhythm of [[Flowah]]. On [[Mirror Light Island]], it plays in the verse with [[Fluoress]], and then at the end with [[Fiddlement]]. On [[Magical Nexus]], it plays in the first [[Periscorp]] verse, and then does call and response with [[Clavi Gnat]]. After [[Pluckbill]] comes in for the first time, it plays along with [[Plinkajou]]. When Periscorp comes back in, it continues to call and response with Clavi Gnat.
+
+{{VSTHeader}}
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library 1/2<br>
+Path: Synth > 5 - Mallet<br>
+;Main Instrument
+Preset: Daydreamer Bell
+;Half of Bubblegum Gummy on Pomily Family Band
+Preset: FM Freaks 3 (''adjustments: solo and glide turned on'')
+
+'''Effects'''
+
+VST: kHs Trance Gate (Bubblegum Gummy)
+
+==Breeding==
+'''TooToo''' can be bred with the elements [[Plant]] ({{Plant}}), [[Fire]] ({{Fire}}) and [[Light]] ({{Light}}). Breeding combinations are as follows:
+{{BreedingCombo|Pluckbill|Potbelly|Top}}
+{{BreedingCombo/Entry|Gob|Kayna}}
+{{BreedingCombo/Entry|Flowah|Fluoress|End}}
+:''Of these, [[Pluckbill]]+[[Potbelly]] is the best combination, as it has the shortest wait time per failed attempt.''
+
+TooToo can also be bred in breeding failures. Some combinations that result in a TooToo in a breeding failure include:
+{{BreedingCombo|TooToo|Rare TooToo}}
+(Best choice, 100% chance of a TooToo if [[Rare TooToo]] is unavailable)
+{{BreedingCombo|TooToo|Blow't}}
+(Good choice, very small chance of getting Blow't. Can also result in a [[Shhimmer]] if available)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Mammott|Blow't}}
+{{UsedInBreeding/Entry|Mammott|Rare Blow't}}
+{{UsedInBreeding/Entry|Spytrap|Rare Potbelly}}
+{{UsedInBreeding/Entry|Fiddlement|Rare Kayna}}
+{{UsedInBreeding/Entry|Sooza|Rare Potbelly}}
+{{UsedInBreeding/Entry|Sooza|Rare Kayna}}
+{{UsedInBreeding/Entry|Spytrap|Rare Fluoress}}
+{{UsedInBreeding/Entry|Fiddlement|Rare Fluoress}}
+{{UsedInBreeding/Entry|Bulbo|Epic Boskus}}
+{{UsedInBreeding/Entry|Boskus|Epic Sooza}}
+{{UsedInBreeding/Entry|Blow't|Shhimmer}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|TooToo|Bulbo|9||Babayag Tower|15||Wubbox Stockpile|20||Fire Bush|5|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|TooToo|Kayna||Rare TooToo||Epic Furcorn|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|TooToo|CMYK Cutie|SkyPainting}}||25 {{Diamonds}}||45,875 {{Coins}}<br>5 {{Shards}}||June 25th, 2025<br>{{Version|4.8.4}}
+|-
+|{{Imagelink|TooToo|M-Pop Maknae}}||Reach Hype level 7 in [[Pomily Family Band]]||183,500 {{Coins}}<br>16 {{Shards}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|TooToo|Flower Groovy Gal}}||Reach Hype level 10 in [[Pomily Family Band]]||183,500 {{Coins}}<br>16 {{Shards}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|TooToo|Bubblegum Gummy}}||Reach Hype level 29 in [[Pomily Family Band]]||183,500 {{Coins}}<br>16 {{Shards}}||February 25th, 2026<br>{{Version|5.3.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|8|10|12|14|16|5,760
+|13|16|19|22|26|9,051
+|20|25|30|35|40|13,988
+|26|32|39|45|52|18,514
+|32|40|48|56|64|23,040
+|38|47|57|66|76|27,566
+|44|55|66|77|88|32,092
+|51|63|76|89|102|37,029
+|57|71|85|99|114|41,555
+|63|78|94|110|126|46,081
+|69|86|103|120|138|50,607
+|75|93|112|131|150|55,133
+|82|102|123|143|164|60,070
+|88|110|132|154|176|64,596
+|94|117|141|164|188|69,182
+|99|123|148|173|198|72,641
+|103|128|154|180|206|75,518
+|106|132|159|185|212|77,678
+|108|135|162|189|216|79,263
+|109|136|163|190|218|80,135
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|2}}
+{{ZappingEggs|Vessels|end=True|Edamimi|2|Candelavra|1|Gnarls|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+TooTooIdle.gif|[[Idle Animations|Idle animation]]
+MutedTooToo.gif|[[Mute]]d TooToo
+TooToo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+TooToo Release Promo.png|Release Promo
+TooToo Discovery Screen (Clubbox).png|Discovery Screen ([[Clubbox]])
+Sticker 4 (Sticker Symphony).png|Sticker 4 (Sticker Symphony)
+Sticker 6 (Sticker Symphony).png|Sticker 6 (Sticker Symphony)
+Sticker 104 (Summery Stickers).png|Sticker 104 (Summery Stickers)
+PoseTooToo.png|A Pose TooToo hits on the [[Clubbox|Clubbox]]
+</gallery>
+
+===Other===
+<gallery>
+Pluckbill Dental Care.jpg|Monsters flossing with Pluckbill's strings
+International Dance Day.png|International Dance Day
+Twitter Wallpaper 18.jpg|TooToo wallpaper
+</gallery>
+
+==Notes==
+*TooToo's name is a corruption of "tutu."
+*TooToo was teased at the bottom of the Spooktacle 2020 login screen, with its ears being shown.
+*Upon its release, TooToo's idle animation in the Market could not be seen while on the island, despite the fact that the Monster does ''not'' play through the entire song.  This was quickly fixed.
+*As shown by [[Fiddlement|Fiddlement's]] teaser, TooToo represents the color yellow.
+*In concept art featuring a few [[Bone Element|Bone Elemental]] Monsters, there is a scrapped Monster that would touch the ground with its feet and make a light pulse on the spot. This may or may not have inspired TooToo's way of making its sound.
+*TooToo is considered to be officially part of '[[The Pomily]]' ([[PomPom]], [[Hoola]], [[Sooza]], and [[Rooba]]), as an adopted member. On [[My Singing Monsters: Fandemonium]] episode 3, PomPom mentioned that TooToo was an 'adopted sister'.<ref>https://www.youtube.com/watch?v=VAz5d1MHZJk&t=1212s</ref>
+**TooToo is the only Pomily member who has more than two occurrences of the letter "O".
+**[[Rare TooToo]] also became available during the Pomily Matters promotion, fully confirming TooToo as an official member of The Pomily.
+**[[Epic TooToo]] even became official in the Pomily as they were teased and hinted at in February Lookahead.
+**It's referred to as a "Maknae" in its M-Pop costume, which means it's the "youngest member" of the [[Pomily Family Band|band]]. This possibly refers to how it is the most recent (Common) Pomily member added.
+* TooToo was the first monster to ever “turn around” on an island, that being on [[Magical Nexus]].
+
+==References==
+<references/>
+
+{{Navbox Monsters|Magical|Triple}}
+[[Category:Magical Monsters]]
+[[Category:Plant Element]]
+[[Category:Common Monsters]]
+[[Category:Fire Element]]
+[[Category:Light Element]]
+[[Category:Light Island]]
+[[Category:Triple Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Nexus]]
+[[Category:3 Beds]]
+[[Category:Monsters with Families]]
+[[ru:Пачка]]
+[[Category:Monsters with Costumes]]
+[[Category:Clubbox]]

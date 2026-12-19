@@ -1,0 +1,159 @@
+{{Infobox Monster
+|title                 = Blarret
+|image                 = Blarret.png
+|element1              = Plasma
+|element2              = Shadow
+|element3              = Poison
+|class                 = Ethereal
+|egg                   = {{Egg|Blarret}}
+|msm portrait          = Blarret
+|release date          = 2023-10-11
+|release version       = 4.1.0
+|island(s)             = {{IslandsList|Ethereal Workshop|Plasma Islet|Shadow Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available             = Level 19
+|beds required         = 15
+|size                  = 2 x 2
+|synthesis             = {{SimpleSynthesisCombo|Plasma|Shadow|Poison}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|breeding time         = {{BreedingTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|Auglur|Ghazt|Whisp|Jellbilly|Grumpyre|Kazilleon|Boodoo|Toob|Thumpies Totem|Directions to Nowhere}} 
+|liked by              = {{LikesList|Auglur|Ghazt|Whaill|Lowb|Boodoo|Kazilleon|Fandhul|Rare Blarret}} 
+|buying price gem      = '''Workshop:'''<br>1,700
+|buying price gem 2    = '''Plasma:'''<br>3,000
+|selling price shard   = '''Workshop:'''<br>225
+|selling price shard 2 = '''Plasma:'''<br>500
+|synthesis price shard = 2,500
+|dish-harmonization price shard = 6,000
+|placement xp          = 250,000
+|monster names         = {{List|infobox=True|Hujing|Masanobu|Maywa|Meetchy|Otta|Quaave|Rulgua|Tosa|Wenteeu|Ytak}}
+|first discovered      = its me
+|rare version          = {{Imagelink|Rare Blarret}}
+}}
+{{Quote|Right after it's synthesized, the [[Ethereal Monsters|Ethereal]] Blarret only has one functioning mouth: the top one attached to the rest of its face. Once it's a little older, the Monster's secondary and tertiary mouths learn to sing with preternatural speed… although a non-trivial amount of discipline and concentration is required to make sure they all sing in the right order. After a while though, the reflex becomes 'otama-tic.' Blarrets love getting their triple chins scratched by an [[Auglur]]'s digital claws - although in the case of the two lower mouths, it's more like a neck scratch?|Monster Bio}}
+
+==Description==
+'''Blarret''' is a Triple-Element Ethereal Monster that is found on [[Ethereal Workshop]], [[Plasma Islet]] and [[Shadow Islet]]. It was added alongside [[Auglur]], [[Yooreek]], [[Meebkin]] and [[Gaddzooks]] on October 11th, 2023, during [[version 4.1.0]]. As a Triple-Element Ethereal on Ethereal Workshop, it is obtained by successfully extracting the energies of a [[Plasma Element|Plasma]] [[Meebs|Meeb]], a [[Shadow Element|Shadow]] Meeb, and a [[Poison Element|Poison]] Meeb, using the [[Synthesizer]] by spending 2,500 Shards ({{Shards}}). Its successful synthesis time is 1 day and 6 hours long. As a Triple-Element Ethereal, Blarret does not have a high Shard production. The [[Goals|Goal]] for placing your first Blarret rewards the player with 100 Shards ({{Shards}}).
+
+On [[Plasma Islet]] and [[Shadow Islet]], Blarret can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 1 day and 6 hours long. As a Triple-Element Ethereal Monster, Blarret has a decent Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Audio: [[File:Blarret Memory Sample.mp3]]
+
+Instrument(s): [[wikipedia:Otamatone|Otamatone]]
+
+Performer: [[Dylan Cole]] ([[Ethereal Workshop]] and [[Shadow Islet]]), [[Celestyn]] ([[Plasma Islet]])
+
+Blarret makes the sound of an Otamatone. On Ethereal Workshop, its first track is entirely octave-doubled; on real Otamatones, the pitch range of the instrument can be changed by octaves using a switch on the back of the head. Blarret's second track is embellished with glissandos.
+
+On Plasma Islet and Shadow Islet, its sound is entirely on one octave, and sounds more like a real Otamatone. It can also pitch bend at will.
+
+{{VSTHeader}}
+
+'''Effects (Ethereal Workshop & Plasma Islet)'''
+
+VST: Waves Audio Tune-Real Time (Workshop Only), Waves Audio SoundShifter
+
+==Synthesizing==
+Blarret is only available for purchase or synthesizing on [[Ethereal Workshop]]. This requires using three [[Meebs]] in the [[Synthesizer]] attuned to the Elements of [[Plasma]], [[Shadow]] and [[Poison Element|Poison]], with each Meeb carrying one Element.
+{{SynthesisCombo|Plasma|Shadow|Poison}}
+
+===Used in Synthesis===
+{{UsedInSynthesis}}
+{{UsedInSynthesis/Entry|Mech|Vhenshun}}
+{{UsedInSynthesis/Entry|Crystal|Pentumbra|End}}
+
+==Likes==
+{{MonsterLikes|Blarret|Auglur|19|{{LikesIslands|Ethereal Workshop|Plasma Islet}}|Ghazt|19|{{LikesIslands|Plasma Islet}}|Whisp|19|{{LikesIslands|Plasma Islet|Shadow Islet}}|Jellbilly|19|{{LikesIslands|Plasma Islet|mystery=true}}|Grumpyre|19|{{LikesIslands|Shadow Islet}}|Kazilleon|19|{{LikesIslands|Shadow Islet}}|Boodoo|19|{{LikesIslands|Shadow Islet|mystery=true}}|Toob|10|{{LikesIslands|Ethereal Workshop}}|Thumpies Totem|14|{{LikesIslands|Ethereal Workshop}}|Directions to Nowhere|9|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Blarret|Auglur|{{LikesIslands|Ethereal Workshop|Plasma Islet}}|Ghazt|{{LikesIslands|Plasma Islet}}|Whaill|{{LikesIslands|Plasma Islet}}|Lowb|{{LikesIslands|Plasma Islet}}|Boodoo|{{LikesIslands|Shadow Islet}}|Kazilleon|{{LikesIslands|Shadow Islet}}|Fandhul|{{LikesIslands|Shadow Islet}}|Rare Blarret|}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|36
+|8|10|12|14|16|62
+|11|13|16|19|22|88
+|14|17|21|24|28|114
+|17|21|25|29|34|140
+|20|25|30|35|40|166
+|23|28|34|40|46|192
+|26|32|39|45|52|218
+|29|36|43|50|58|244
+|32|40|48|56|64|270
+|35|43|52|61|70|296
+|38|47|57|66|76|322
+|41|51|61|71|82|348
+|44|55|66|77|88|374
+|47|58|70|82|94|400
+|50|62|75|87|100|426
+|53|66|79|92|106|452
+|56|70|84|98|112|478
+|59|73|88|103|118|504
+|62|77|93|108|124|530
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+BlarretIdle.gif|[[Idle Animations|Idle animation]]
+MutedBlarret.gif|[[Mute]]d Blarret
+Blarret Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 79 (Sticker Symphony).png|Sticker 79 (Sticker Symphony)
+</gallery>
+===Parodies===
+<gallery>
+Cowboy Carter Music Parody.jpg|A ''[[wikipedia:Cowboy Carter|Cowboy Carter]]'' parody: Ranch Dressing
+</gallery>
+===Merchandise===
+<gallery>
+Makeship Blarret Plush.png|Makeship plush
+</gallery>
+===Other===
+<gallery>
+Blarret FGTeeV Teaser.png|Teaser in a FGTeeV video
+Neckscrach.jpg|Blarret getting a neck scratch from Auglur
+It's All in Your Head - Blarret Teaser.jpg|Blarret shown in "It's All in Your Head" [[Trailers|Trailer]]
+Gotta Hand It to You - Sox and Blarret Meet.jpg|Sox and Blarret meeting in the "Gotta Hand It To You" Trailer
+Gotta Hand It to You - Auglur Throwing a Ball.jpg|Auglur and Blarret playing fetch in the "Gotta Hand It To You" Trailer
+Blarret and Auglur Sketch.png|Sketch of it and Auglur by cerealsnail, the designer & animator of the Monster<ref>https://x.com/cerealsnail/status/1712608067991335238</ref>
+Blarret and Auglur Sketch 2.jpg|Sketch of it and Auglur by Kettitrium<ref>https://x.com/kettitrium/status/1712227593292853425</ref>
+Blarretstars.png|The :blarretstars: emoji from the My Singing Monsters Official Discord Server.
+Blarretteyes.png|The :blarretteyes: emoji from the My Singing Monsters Official Discord Server.
+Blarretyell.png|The :blarretyell: emoji from the My Singing Monsters Official Discord Server.
+Cuteblarret.png|The :cuteblarret: emoji from the My Singing Monsters Official Discord Server.
+</gallery>
+
+==Notes==
+*Blarret was teased by FGTeeV during the beginning skit of a Billie Bust Up gameplay video, featuring a show where Duddy guessed random characters based on their singing and silhouettes.<ref>https://www.youtube.com/watch?app=desktop&si=uZpkL2NZV8cJ30ED&t=72&v=my8Ry14XaOc&feature=youtu.be</ref>
+*Blarret's name is a portmanteau of "ferret" and "blare".
+*The line, "otama-tic" in Blarret's bio references the instrument it is based on, the [[wikipedia:Otamatone|Otamatone]].
+*Blarret was designed and animated by [https://twitter.com/cerealsnail cerealsnail/Katy Teeuwen]. One of Blarret's names references her.
+*Katy and Jay (the intern who designed [[Auglur]]) requested Big Blue Bubble to make Blarret and Auglur friends. This explains why Auglur likes giving Blarret neck/chin scratches. In addition, both Blarret and Auglur have each other as one of their likes.
+**Blarret has a Monster name, "'''Rulgua'''", which refers to Auglur, but backwards. This also applies to Auglur itself, where one of ''its'' own Monster names is Blarret's name but backwards, that being "'''Terralb'''".
+*When version 4.7.0 released, some of Blarret's back fur was missing. This was fixed during Cloverspell 2025.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Ethereal|Triple}}
+[[Category:2x2 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Plasma Element]]
+[[Category:Plasma Islet]]
+[[Category:Shadow Islet]]
+[[Category:Poison Element]]
+[[Category:Shadow Element]]
+[[Category:Common Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Громоворёк]]

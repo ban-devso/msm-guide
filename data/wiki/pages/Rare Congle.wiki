@@ -1,0 +1,160 @@
+{{Infobox Monster
+|title                 = Rare Congle
+|image                 = Rare Congle.png
+|element1              = Air
+|element2              = Water
+|element3              = Cold
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|Rare Congle}}
+|msm portrait          = Rare Congle
+|release date          = 2014-12-19
+|release version       = 1.3.1
+|island(s)             = {{IslandsList|Cold Island|Air Island|Gold Island|Fire Oasis|Mirror Cold Island|Mirror Air Island}}
+|available             = Level 7
+|beds required         = 3
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Congle|Cozee Cabin|Tub Fountain|Pipes of Cicado}}
+|liked by              = {{LikesList|Potbelly|T-Rox|Phangler}}
+|buying price gem      = 65
+|buying price starpower= 2,500
+|discount price starpower= '''50% Off:'''<br>1,250
+|selling price coin    = 48,750
+|costumes              = {{CostumesList|Gaudy Giftwrap}}
+|placement xp          = 11,000
+|monster names         = {{List|infobox=True|Alphanny|Bryagh|Carolinus|Gnadek|Gorbash|Hwayd|Knibb|Milisande|Mullony|Ommadon|Padd|Sheedle|Smrgol|Tharles|Xidd}}
+|first discovered      = Garfield
+|regular version       = {{Imagelink|Congle}}
+|epic version          = {{Imagelink|Epic Congle}}
+|composer version      = {{Imagelink|Rare Congle|Composer}}
+}}
+{{Quote|More so than any other [[Rare Monsters|Rare]] discovered to date, the Rare Congle is stupefyingly different from its [[Congle|Common counterpart]]. Though this Monster is hatched from the same egg, gone are the familiar eye-stalks, substituted for a great pompadour of fur and horned brows. And it's still unknown whether those are wings or just enormous ears.|Monster Bio}}
+
+==Description==
+'''Rare Congle''' is a Triple-Element [[Rare Monsters|Rare Monster]]. It was added on December 19th, 2014, during [[version 1.3.1]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding or by purchasing from the [[StarShop]]. Its breeding combination is the same as its Common variant. By default, its breeding time is 15 hours and 30 minutes long. Although a Rare Monster, Rare Congle still does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Congle''' can be bred the same way as a Common [[Congle]]. Possible combinations are:
+{{BreedingCombo|Maw|Tweedle|Top}}
+{{BreedingCombo/Entry|Pango|Toe Jammer}}
+{{BreedingCombo/Entry|Quibble|Mammott|End}}
+Any kind of breeding attempt which includes a Common [[Congle]] may fail, and give a Rare Congle as a result instead of the Common Congle. This includes all of the breeding combinations that can't ever work in the usual way.
+In particular:
+{{BreedingCombo|Congle|Deedge|Top}}
+{{BreedingCombo/Entry|Congle|Riff|End}}
+''(Could result in a [[Grumpyre]]/[[Reebro]])''
+{{BreedingCombo|Congle|Toe Jammer}}
+''(Best choice, if [[Toe Jammer]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or [[Celestials|Celestial]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Congle and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Congle is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|Rare Congle|Congle|7||Cozee Cabin|19||Tub Fountain|26||Pipes of Cicado|10|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rare Congle|Gaudy Giftwrap|Festival of Yay}}||30 {{Diamonds}}||56,250 {{Coins}}||December 8th, 2021<br>{{Version|3.3.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|7|8|10|12|14|4,500
+|12|15|18|21|24|7,200
+|17|21|25|29|34|10,800
+|23|28|34|40|46|14,400
+|30|37|45|52|60|18,000
+|36|45|54|63|72|21,600
+|42|52|63|73|84|25,200
+|47|58|70|82|94|28,800
+|53|66|79|92|106|32,400
+|60|75|90|105|120|36,000
+|66|82|99|115|132|39,600
+|72|90|108|126|144|43,200
+|77|96|115|134|154|46,800
+|83|103|124|145|166|50,400
+|90|112|135|157|180|54,000
+|94|117|141|164|188|56,700
+|98|122|147|171|196|58,968
+|101|126|151|176|202|60,737
+|103|128|154|180|206|61,951
+|104|130|156|182|208|62,571
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Creepuscule|3|Rare Dwumrohl|2|Rare Zynth|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1|Adult Glaishur|1|Adult Attmoz|1}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Congle is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareCongleIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareCongle.gif|[[Mute]]d Rare Congle
+Rare Congle Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Congle Release Promo.png|Release Promo
+Rare Trio Rare Shrubb, Congle, Rootitoot 2024.png|Rare Trio featuring Rare Shrubb, Rare Congle, and Rare Rootitoot
+RareCongleOasisInitial.jpg|A glitched Rare Congle on Fire Oasis without horns and only orange legs
+Rare Congle (Legacy Festival of Yay).png|Rare Congle's legacy Yay Costume - note the differently colored drum and miscolored feet
+</gallery>
+
+===Parodies===
+<gallery>
+Barbie Film Parody (July 2023).jpg|A ''[[wikipedia:Barbie (film)|Barbie]]'' parody: PomPom
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Congle.jpg|[[Meet the Monsters]]
+Rare Congle Flying.jpg|Rare Congles on Air Island, with one of them flying
+Rare Congle Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*The ears of the Epic Congle are similar in appearance to the "wings" on the Rare Congle's back, suggesting they may indeed be enormous ears. However, they seem to still function as wings, as Rare Congle has also been depicted flying.
+**The appearance of these ears are based on concept art for Tweedle.
+*When first added to [[Fire Oasis]], there was a bug where Rare Congle had no horns and had orange legs. This was later patched.
+*Rare Congle's Gaudy Giftwrap Costume is the only Costume to be updated from its legacy appearance, being that the colors of the drum were altered.
+*Unlike its common form, Rare Congle is confirmed to have eyebrows, though they are not visible.<ref>[https://x.com/SingingMonsters/status/904086534579658752?s=20 https://x.com/SingingMonsters/status/904086534579658752]</ref>
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Triple|Rare}}
+[[ru:Конгушка#Редкая]]
+[[Category:Rare Monsters]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Fire Oasis]]
+[[Category:Cold Element]]
+[[Category:Water Element]]
+[[Category:Air Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Gold Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:StarShop]]

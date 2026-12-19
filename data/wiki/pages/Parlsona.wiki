@@ -1,0 +1,207 @@
+{{Infobox Monster
+|title              = Parlsona
+|image              = Parlsona.png
+|element1           = Legendary
+|class              = Legendary
+|subclass           = Werdo
+|egg                = {{Egg|Parlsona}}
+|msm portrait       = Parlsona
+|release date       = 2017-03-14
+|release version    = 2.0.4
+|island(s)          = {{IslandsList|Plant Island|Air Island|Water Island|Mirror Plant Island|Mirror Air Island|Mirror Water Island}}
+|available          = Level 8
+|beds required      = 1
+|size               = 2 x 2
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Tawkerr|Stoowarb|Maggpi|Floofy Nest|Zuffle Tree|Bass String Bridge}}
+|liked by           = {{LikesList|Tawkerr|Stoowarb|Maggpi}}
+|buying price relics= 100
+|discount price relics= '''50% Off:'''<br>50
+|selling price coin = 1,000,000<br>'''50% Off:'''<br>500,000
+|costumes           = {{CostumesList|Witch is Which|Papercute|Wondrous Waistcoat}}
+|placement xp       = 500,000
+|monster names      = {{List|infobox=True|Alleto|Bina|Deeva|Gazza|Izwi|Lulaa|Maestra|Reo|Saranade|Tryll}}
+}}
+{{Quote|Music is the language of all Monsters, with most expressing themselves instrumentally or through indecipherable - at least to us - vocal sound effects. The Parlsona, however, has been further gifted with the ability to sing in actual words, making it the de facto voice of the Monster World. The Parlsona loves keeping its multicolored talons well filed and it goes through lip balm like no one's business.|Monster Bio}}
+
+==Description==
+'''Parlsona''' is a Werdo available on [[Plant Island|Plant]], [[Air Island|Air]], and [[Water Island]]s. It was added alongside [[Tawkerr]] on March 14th, 2017 during [[Version 2.0.4]]. Parlsona is obtained by purchasing in the Market for 100 {{Relics}}. By default, its incubation time is 8 hours long. The [[Goals]] for placing your first Parlsona on each Island it's on reward you with 100,000 {{Coins}} and 3 {{Relics}} each.
+
+The Werdos are one of the best Coin producers on all Islands they inhabit, only being surpassed by [[Rare Wubbox]]. Though the Werdos have the advantage of taking up significantly less space.
+
+==Song==
+Audio sample: [[File:Parlsona Memory Sample.mp3]]
+
+Voice actress: [[Sarah Parsons]]
+
+Parlsona sings actual English lyrics in a feminine voice.
+
+===Plant Island===
+On [[Plant Island]], Parlsona sings alongside [[Tawkerr]] about the life cycle of plants. 
+<blockquote><poem>''[Verse 1]''
+Every Monster knows... how the plants grow
+And every Monster cares
+And they know how they shape, and they feed them
+And they keep them alive
+Let's watch plants grow...
+Let's watch plants grow...
+
+''[Chorus (with Tawkerr)]''
+Everything here is alive!
+Everything here is alive!
+
+''[Tawkerr sings Verse 2]''
+
+''[Chorus (x2)]''
+
+''[Bridge]''
+A note becomes a chord, becomes a phrase, becomes... a melody
+And a note... becomes... a Monster!
+
+''[Chorus]''
+
+''[Verse 3 (with Tawkerr)]''
+You plant a seed, it settles in... and then it bursts
+And then it splits, and makes a twin
+Then, there were more
+Look, across the landscape, and you'll find...
+It's just a bunch of plants!</poem></blockquote>
+
+===Air Island===
+On [[Air Island]], Parlsona sings alongside [[Stoowarb]] about themes of love and companionship. They only sing towards the second half of the song.
+<blockquote><poem>''[Stoowarb sings Verse 1]''
+
+''[Verse 2]''
+And now that you have landed
+Together we will share
+A carefree life for Monsters
+Because here we walk on air
+
+''[Chorus (with Stoowarb)]''
+You can see me in the the sky, and yet you don't know how to fly
+And I don't want to be here... alone
+Take a chance, just take a step, and take a leap of faith with me
+Can't you feel it? It's in the air!</poem></blockquote>
+
+===Water Island===
+On [[Water Island]], Parlsona sings alongside [[Maggpi]] about feeling relaxed and peaceful in the water.
+<blockquote><poem>''[Maggpi sings first half of Intro]''
+Right here I've found
+Where I belong
+
+''[Bridge (with Maggpi)]''
+It's all around...
+Can you feel the sound?
+
+''[Chorus (with Maggpi) (x2)]''
+I'm alright now
+Cool, calm, and clear like water
+I'll make it somehow
+I'll go with the flow like water</poem></blockquote>
+
+==Likes==
+{{MonsterLikes|Parlsona|Tawkerr|8|{{LikesIslands|Plant Island}}|Stoowarb|8|{{LikesIslands|Air Island}}|Maggpi|8|{{LikesIslands|Water Island}}|Floofy Nest|24||Zuffle Tree|20||Bass String Bridge|19|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Parlsona|Tawkerr|{{LikesIslands|Plant Island}}|Stoowarb|{{LikesIslands|Air Island}}|Maggpi|{{LikesIslands|Water Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Parlsona|Witch is Which|Spooktacle}}||25 {{Diamonds}}||45,875 {{Coins}}||October 13th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|Parlsona|Papercute|Season of Love}}||25 {{Diamonds}}||45,875 {{Coins}}||February 1st, 2023<br>{{Version|3.8.2}}
+|-
+|{{Imagelink|Parlsona|Wondrous Waistcoat|Eggs-Travaganza}}||25 {{Diamonds}}||45,875 {{Coins}}||March 30th, 2022<br>{{Version|3.4.1}}
+|}
+
+Since Parlsona cannot breed, the only way of obtaining its permanent costumes is by buying them. 
+
+It cannot also be teleported to [[The Colossingum]], its costumes are purely cosmetic.
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|16|20|24|28|32|29,400
+|26|32|39|45|52|47,040
+|39|48|58|68|78|70,560
+|52|65|78|91|104|94,080
+|65|81|97|113|130|117,600
+|78|97|117|136|156|141,120
+|91|113|136|159|182|164,640
+|104|130|156|182|208|188,160
+|117|146|175|204|234|211,680
+|130|162|195|227|260|235,200
+|143|178|214|250|286|258,720
+|156|195|234|273|312|282,240
+|169|211|253|295|338|305,760
+|182|227|273|318|364|329,280
+|196|245|294|343|392|352,800
+|205|256|307|358|410|370,440
+|214|267|321|374|428|385,257
+|220|275|330|385|440|396,815
+|224|280|336|392|448|404,751
+|227|283|340|397|454|408,799
+}}
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+ParlsonaIdle.gif|[[Idle Animations|Idle animation]]
+MutedParlsona.gif|[[Mute]]d Parlsona
+Parlsona Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Plant Island Werdos Release Promo.png|Release promo
+Air Island Parlsona Release Promo.jpg|Air Island Release Promo
+Water Island Parlsona Release Promo.jpeg|Water Island Release Promo
+</gallery>
+===Stickers===
+<gallery>
+Sticker 70 (Sticker Symphony).png|Sticker 70 (Sticker Symphony)
+Sticker 73 (Sticker Symphony).png|Sticker 73 (Sticker Symphony)
+Sticker 57 (Stick(l)er for Detail).png|Sticker 57 (Stick(l)er for Detail)
+Sticker 75 (Stick(l)er for Detail).png|Sticker 75 (Stick(l)er for Detail)
+Sticker 85 (Stick(l)er for Detail).png|Sticker 85 (Stick(l)er for Detail)
+Sticker 96 (Stick(l)er for Detail).png|Sticker 96 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Legendary Monsters Concept Art.png|Concepts of the Legendary Monsters, Tawkerr, Parlsona and Shugabush.
+</gallery>
+===Parodies===
+<gallery>
+Coraline Film Parody.jpg|A ''[[wikipedia:Coraline (film)|Coraline]]'' parody: Parlsona
+</gallery>
+===Other===
+<gallery>
+Monster Mythos S1E6 - Parlsona Decides to Help.jpg|Parlsona with [[Spunge]] in [[Monster Mythos]]
+Marching Band Day.png|Marching Band Day
+</gallery>
+
+==Notes==
+*Parlsona's name is a combination of Parsons, the surname of its voice actor Sarah Parsons, and "sona" meaning sound in multiple languages. It may also come from "parler" or "parlare", respectively the French and Italian words meaning "to speak", and/or "persona".
+*Parlsona's third verse is identical to Tawkerr's second verse on Plant Island.
+*The Plant Island verse where Parlsona and [[Tawkerr]] talk about a twin plant alludes to [[Potbelly]], which is a plant that has two heads.
+*Parlsona used to be the only Werdo to not have clawed feet, as they have hooves instead. But with the release of [[Charrkoll]], which has hooves too, this is no longer the case.
+*Not including [[Composer Island]] and The Colossingum Monsters, Parlsona and Stoowarb have the most tracks in the game, with a total of 7 tracks. This record has been beaten on Air Island.
+{{Navbox Monsters|Legendary|Werdo}}
+[[Category:Plant Island]]
+[[Category:Air Island]]
+[[Category:Legendary Monsters]]
+[[Category:Water Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:1 Bed]]
+[[ru:Парлсона]]
+[[Category:Common Monsters]]

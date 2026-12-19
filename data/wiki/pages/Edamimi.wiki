@@ -1,0 +1,184 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Edamimi
+|image                = <gallery>
+Edamimi.png|Normal
+Edamimi (Vessel).png|Vessel
+</gallery>
+|element1             = Plant
+|element2             = Earth
+|element3             = Water
+|element4             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Edamimi}}
+|msm portrait         = Edamimi
+|release date         = 2022-05-11
+|release version      = 3.5.0
+|island(s)            = {{IslandsList|Psychic Island|Amber Island|Mirror Psychic Island}}
+|available            = Level 9
+|beds required        = 4 
+|size                 = 2 x 2
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Periscorp|Glowl|Whaddle|Tiawa|Tuskski|Mount Knottshurr|Ockulo Tree|Swurlee Tree}}
+|liked by             = {{LikesList|Kayna|Boskus|Incisaur|Viveine|Rare Edamimi|Rare Phangler|Rare Glowl|Rare Barrb|Rare Tring|Rare Flum Ox|Epic Stogg|Epic Wynq|Epic Rooba|Epic Krillby|Epic Drummidary|Epic Gnarl}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 300
+|buying price relics 2='''Amber:'''<br>30
+|discount price relics= '''50% Off<br>(Psychic):'''<br>150
+|fill price gem       = 1,720
+|fill price wildcard  = 70
+|selling price coin   = 675,000<br>'''50% Off:'''<br>337,500
+|selling price relic  = '''Amber:'''<br>15
+|costumes             = {{CostumesList|Pulse-inella|Fruit Salad Style}}
+|placement xp         = 180,000
+|monster names        = {{List|infobox=True|Daffozil|Fleure|Legoom|Matilda|Toolie|Trellis|Twindle|Twindlebell|Vegetom}}
+|first discovered     = Dillon
+|dawn of fire version = {{Imagelink/DoF|Edamimi|Young}}
+|rare version         = {{Imagelink|Rare Edamimi}}
+|epic version         = {{Imagelink|Epic Edamimi}}
+}}
+{{Quote|Don't get beaned or bamboozled into thinking that the wind is what causes Edamimi's gentle melodic swaying; its undulations are as deliberate as they are hypnotic. Being somewhat of a prankster as a sprout, this Monster has spread its roots and grown a fresh perspective on life. Even though growing up can sometimes be a bum-pea ride, Edamimi can't help but 'photo-sympathize' with the growing pains of fellow plant-based Monsters. Vowing to turn over a new leaf before any friendships have soiled, this rap-scallion still loves to party sh-allot, but now it's all about 'good chives' only!|Monster Bio}}
+
+==Description==
+'''Edamimi''' is a Quad-Element [[Fire Monsters|Fire Monster]] that is found on [[Psychic Island]] and [[Amber Island]]. It was added on May 11th, 2022, during [[version 3.5.0]]. As a Quad-Element Fire Monster on a Magical Island, Edamimi is only available at select times. When available, it is obtained by purchasing in the Market for 300 Relics ({{Relics}}). By default, its incubation time is 1 day and 16 hours long. Edamimi has a high Coin production on Psychic Island, comparable to [[Gloptic]] and [[Bisonorus]]. The [[Goals|Goal]] for placing your first Edamimi rewards the player with 100,000 Coins ({{Coins}}) and 4 {{Relics}}.
+
+On [[Amber Island]], Edamimi is only available at select times. When available, it is obtained by purchasing in the Market for 30 {{Relics}} as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Fire Quad-Elemental, Edamimi has an excellent Relic production.
+
+Unlike in [[My Singing Monsters: Dawn of Fire]], Edamimi ''cannot'' be obtained through breeding.
+
+==Song==
+Audio Sample: [[File:Edamimi Memory Sample.mp3]]
+
+Instrument: Tambourine<br>
+Performer: Unknown (possibly Dave Kerr; Psychic)
+
+Similar to its [[Edamimi/DoF|Dawn of Fire counterpart]], Edamimi makes a tambourine sound by shaking its arms.
+
+{{VSTHeader}}
+;Amber Island
+Sound library: General Series 6000<br>
+Sound effect used: 64 - Tambourine Rhythm. Music. Percussion
+
+==Likes==
+{{MonsterLikes|Edamimi|Periscorp|9|{{LikesIslands|Psychic Island}}|Glowl|9|{{LikesIslands|Amber Island}}|Whaddle|9|{{LikesIslands|Amber Island}}|Tiawa|9|{{LikesIslands|Amber Island}}|Tuskski|9|{{LikesIslands|Amber Island|mystery=true}}|Mount Knottshurr|16|{{LikesIslands|Psychic Island}}|Ockulo Tree|13|{{LikesIslands|Psychic Island}}|Swurlee Tree|17|{{LikesIslands|Psychic Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Edamimi's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Edamimi's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Edamimi|Kayna|{{LikesIslands|Amber Island}}|Boskus|{{LikesIslands|Amber Island}}|Incisaur|{{LikesIslands|Amber Island}}|Viveine|{{LikesIslands|Amber Island}}|Rare Edamimi||Rare Phangler|{{LikesIslands|Amber Island}}|Rare Glowl|{{LikesIslands|Amber Island}}|Rare Barrb|{{LikesIslands|Amber Island}}|Rare Tring|{{LikesIslands|Amber Island}}|Rare Flum Ox|{{LikesIslands|Amber Island}}|Epic Stogg|{{LikesIslands|Amber Island}}|Epic Wynq|{{LikesIslands|Amber Island}}|Epic Rooba|{{LikesIslands|Psychic Island}}|Epic Krillby|{{LikesIslands|Amber Island}}|Epic Drummidary|{{LikesIslands|Amber Island}}|Epic Gnarl|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Edamimi|Pulse-inella|MindBoggle}}||30 {{Diamonds}}||56,250 {{Coins}}<br>1 {{Relics}}||August 15th, 2026<br>{{Version|5.6.0}}
+|-
+|{{Imagelink|Edamimi|Fruit Salad Style|Echoes of Eco}}||30 {{Diamonds}}||56,250 {{Coins}}<br>1 {{Relics}}||April 17th, 2024<br>{{Version|4.2.1}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Blow't|1|PomPom|5|Clamble|4|Barrb|2|Wynq|2|TooToo|2|Shrubb|6|Oaktopus|7|Flowah|5|Stogg|5|Hawlo|2|Kayna|2}}
+{{DiamondFilling|Amber|1,720|70}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Psychic Island====
+{{IncomeTable|Coins
+|18|22|27|31|36|22,742
+|28|35|42|49|56|35,737
+|43|53|64|75|86|55,230
+|57|71|85|99|114|73,099
+|71|88|106|124|142|90,968
+|85|106|127|148|170|108,837
+|99|123|148|173|198|126,706
+|114|142|171|199|228|146,199
+|128|160|192|224|256|164,068
+|142|177|213|248|284|181,937
+|156|195|234|273|312|199,806
+|170|212|255|297|340|217,675
+|185|231|277|323|370|237,168
+|199|248|298|348|398|255,037
+|213|266|319|372|426|273,145
+|224|280|336|392|448|286,802
+|233|291|349|407|466|298,159
+|240|300|360|420|480|306,686
+|245|306|367|428|490|312,942
+|248|310|372|434|496|316,384
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.96|2.45|2.94|3.43|3.92|2
+|2.10|2.63|3.15|3.68|4.20|2
+|2.17|2.71|3.26|3.80|4.34|3
+|2.25|2.81|3.38|3.94|4.50|3
+|2.33|2.91|3.50|4.08|4.66|3
+|2.41|3.01|3.62|4.22|4.82|3
+|2.49|3.11|3.74|4.36|4.98|3
+|2.58|3.23|3.87|4.52|5.16|3
+|2.67|3.34|4.01|4.67|5.34|3
+|2.76|3.45|4.14|4.83|5.52|3
+|2.86|3.58|4.29|5.01|5.72|3
+|2.96|3.70|4.44|5.18|5.92|3
+|3.07|3.84|4.61|5.37|6.14|4
+|3.17|3.96|4.76|5.55|6.34|4
+|3.28|4.10|4.92|5.74|6.56|4
+|3.40|4.25|5.10|5.95|6.80|4
+|3.52|4.40|5.28|6.16|7.04|4
+|3.64|4.55|5.46|6.37|7.28|4
+|3.77|4.71|5.66|6.60|7.54|4
+|3.90|4.88|5.85|6.83|7.80|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+<gallery>
+EdamimiIdle.gif|[[Idle Animations|Idle animation]]
+EdamimiIdle (Old).gif|Idle animation (Old)
+MutedEdamimi.gif|[[Mute]]d Edamimi
+Edamimi Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 98 (Sticker Symphony).png|Sticker 98 (Sticker Symphony)
+</gallery>
+
+===Other===
+<gallery>
+Happymimi.png|The :happymimi: emoji from the My Singing Monsters Official Discord Server
+National Puzzle Day.jpg|National Puzzle Day
+</gallery>
+
+==Notes==
+*Edamimi's name comes from the word "[[wikipedia:Edamame|edamame]]", which is a preparation of immature soy beans in a pod that is boiled or steamed and salted. It is also commonly used in East-Asian cuisines, though it looks similar to Edamimi's arms and the pod on top of its head.
+*In [[version 3.8.4]], Edamimi received a new [[Idle Animations|idle animation]], along with the addition of its [[Rare Edamimi|Rare variant]]. 
+*Edamimi is the first and currently only Monster on [[Psychic Island]] to have the [[Earth Element]].
+*Edamimi's Vessel costs the same number of Diamonds to fill completely as the Fire Quints' (except [[Candelavra]]).
+*During the start of [[Eggs-Travaganza]] 2025, Edamimi had its tracks swapped on Psychic Island. This was a bug that was later fixed.
+*There was a bug that caused Edamimi to not play on Psychic Island at all. This would later be fixed in [[Perplexplore]] 2025.
+*Edamimi's Fruit Salad Style costume features the Dangleberry, Pento, Scorchberry, and Manilow fruits of [[Greatfruit Grove]].
+
+{{Navbox Monsters|Fire|Quad}}
+[[Category:Fire Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Fire Element]]
+[[Category:Amber Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Unbreedable]]
+[[Category:Psychic Island]]
+[[Category:Common Monsters]]
+[[Category:4 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Эдамими]]

@@ -1,0 +1,131 @@
+{{Infobox Monster
+|title                 = Cranchee
+|image                 = Cranchee.png
+|egg                   = {{Egg|Cranchee}}
+|msm portrait          = Cranchee
+|release date          = 2022-10-12
+|release version       = 3.7.1
+|available             = Level 12
+|island(s)             = {{IslandsList|Mythical Island}}
+|beds required         = 4
+|element1              = Dream
+|element2              = Mythical
+|class                 = Mythical
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          =   <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Strombonin|Orb of Aklino|Cave Crystal Teleporter|Miniature Island Complex}} 
+|liked by              = {{LikesList|Rare Cranchee|Epic Yawstrich|Epic Knurv}}
+|buying price gem      = 750
+|discount price gem    = '''50% Off:'''<br>375
+|selling price coin    = 562,500
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Bathotha|Egea|Grumb|Guriel|Mesony|Missanth|M'lusk|Mudgeon|Oegop|Plainuh|Redwhine|Toothus|Urpus|Yaker}}
+|first discovered      = Plague
+|rare version          = {{Imagelink|Rare Cranchee}}
+|epic version          = {{Imagelink|Epic Cranchee}}
+}}
+{{Quote|It's not surprising that some mistakenly pronounce the Cranchee's name as 'cranky' - the [[Mythical Monsters|Dreamythical]]'s disposition can sometimes seem a little frigid and standoffish. In an unusual role reversal, it appears that this Monster has sprung not from the [[Cold Island|Cold]] [[Mythical Monsters|Mythical]]'s imagination, but instead from its companion's, the [[Strombonin|Strombone]]! That would go a long way towards explaining why the Cranchee has a combination of aquatic and glacial traits. Underwater, the Cranchee's voice is said to be melic and mellifluous - out in the open air, its distorted "boodap-badimbo" wail is nonetheless a welcome addition to the [[Mythical Island|Mythical song]].|Monster Bio}}
+==Description==
+'''Cranchee''' is a [[Mythical Monsters|Dreamythical]] Monster exclusive to [[Mythical Island]]. It was added alongside [[Rare G'joob]] and [[Amber Island]] Wave 8 on October 12th, 2022, during [[version 3.7.1]]. It is best obtained by breeding [[Cataliszt]] and [[Strombonin]]. By default, its breeding time is 1 day and 8 hours long. Cranchee has a high Coin production compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island. The [[Goals|Goal]] for placing your first Cranchee rewards the player with 10 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio samples:
+
+New Sound (Memory Game): [[File:Cranchee Memory Sample.mp3]]
+
+Old Sound: [[File:Cranchee Old Memory Sample.mp3]]
+
+Voice actor: [[Tom Meikle]]<ref>https://youtu.be/NqaDQvzqKoE?si=K8xeHC7JWur0GwaR</ref>
+
+Cranchee sings "boodap-badimbo" in a distorted voice. It makes a sound similar to a sound drill rappers use, and fills in empty space during [[Sporerow]]'s first verse.
+
+Before the first [[Beat Hereafter]] started on October 26th, 2022, Cranchee had a different sound, likely being changed due to sounding more like "boodap-badim'''do'''", unlike what the bio says.
+
+{{VSTHeader}}
+
+'''Effects'''
+
+VST: kHs Ring Mod
+
+==Breeding==
+To breed Cranchee, you will need to breed [[Cataliszt]] and [[Strombonin]]. Note that it is not a 100% success rate, but the chances can be increased with [[Wishing Torch|Wishing Torches]].
+{{BreedingCombo|Cataliszt|Strombonin|note=Can also result in an [[Epic Yawstrich]] or [[Epic Pinghound]] if any are available}}
+
+==Likes==
+{{MonsterLikes|Cranchee|Strombonin|9||Orb of Aklino|20||Cave Crystal Teleporter|10||Miniature Island Complex|15|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Cranchee|Rare Cranchee||Epic Yawstrich||Epic Knurv}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|10,012
+|16|20|24|28|32|15,733
+|25|31|37|43|50|24,315
+|33|41|49|57|66|32,182
+|41|51|61|71|82|40,049
+|49|61|73|85|98|47,916
+|57|71|85|99|114|55,783
+|66|82|99|115|132|64,365
+|74|92|111|129|148|72,232
+|82|102|123|143|164|80,099
+|90|112|135|157|180|87,966
+|98|122|147|171|196|95,833
+|107|133|160|187|214|104,415
+|115|143|172|201|230|112,282
+|123|153|184|215|246|120,254
+|129|161|193|225|258|126,267
+|134|167|201|234|268|131,267
+|138|172|207|241|276|135,021
+|141|176|211|246|282|137,775
+|143|178|214|250|286|139,291
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+CrancheeIdle.gif|[[Idle Animations|Idle animation]]
+MutedCranchee.gif|[[Mute]]d Cranchee
+Cranchee Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Cranchee Release Promo.jpg|Release Promo
+</gallery>
+===Parodies===
+<gallery>
+Naruto TV Show Parody (November 2022).jpeg|A ''[[wikipedia:Naruto (TV series)|Naruto]]'' parody: Cranchee
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Cranchee (10.15.22).jpg|Cranchee presenting the Monsterple Choice pop quiz
+Cranchee Concept Art.jpeg|Concept art
+Crancheesleep.png|The :crancheesleep: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Cranchee's name seems to be derived from the words "Cranchiidae," a family that comprises 60 species of squid, and "cranky".
+*Cranchee, along with Deedge, are the only two monsters to have speakers embedded into their bodies(not counting variants).
+*Like other Dreamythicals, Cranchee's income at Level 1 is 10,012 Coins ({{Coins}}), which is a reference to its release date.
+*The Monster-Handlers are fairly confident that [[Strombonin|the Strombone]] was reminded by [[Deedge]]'s iconic head speaker and ice boomboxes when dreaming up Cranchee.
+*Cranchee has an unused second track that is never heard in-game, but it ''can'' be heard in the [https://youtu.be/P31Iv5s7KUY?feature=shared Official Soundtrack] version of Mythical Island.
+**Because of that, Cranchee is the only Monster on [[Mythical Island]] to ''not'' play with [[Cataliszt]]. However, it probably ''would'' if its second track ''was'' added, if its inclusion in the Official Soundtrack is anything to go by. It would also most likely play in [[shLep]]'s verse.
+**Its unused track can be heard in the [[LVX LVMENZ]] Clubbox Act, performed by its [[Rare Cranchee|Rare counterpart]].
+
+{{Navbox Monsters|Mythical|Double}}
+[[Category:Mythical Island]]
+[[Category:Common Monsters]]
+[[Category:Mythical Monsters]]
+[[Category:Dream Element]]
+[[Category:Double Element Monsters]]
+[[Category:Mythical Element]]
+[[Category:Vocalist Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:4 Beds]]
+[[ru:Кальприз]]

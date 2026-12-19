@@ -1,0 +1,177 @@
+{{Infobox Monster
+|title                   = {{PAGENAME}}
+|image                   = {{PAGENAME}}.png
+|element1                = Plant
+|element2                = Cold
+|class                   = Rare
+|subclass                = Natural
+|egg                     = {{Egg|{{PAGENAME}}}}
+|msm portrait            = {{PAGENAME}}
+|release date            = 2014-10-10
+|release version         = 1.3.0
+|island(s)               = {{IslandsList|Plant Island|Cold Island|Earth Island|Shugabush Island|Gold Island|Light Island|Mirror Plant Island|Mirror Cold Island|Mirror Earth Island|Mirror Light Island}}
+|available               = Level 9
+|beds required           = 2
+|size                    = 1 x 1
+|breeding                = {{BreedingCombosInfobox}}
+|breeding time           = {{BreedingTime}}
+|enhanced time           = {{EnhancedBreedingTime}}
+|likes                   = {{LikesList|Furcorn|Floofy Nest|Harpsitree|Yum Yum Tree}}
+|liked by                = {{LikesList|Toe Jammer|Thumpies|Boskus|Shugabush|Shugitar|Rare Potbelly}}
+|buying price gem        = 40
+|buying price gem 2      = '''Shugabush:'''<br>375
+|buying price starpower 3= 1,500
+|buying price starpower 4= '''Shugabush:'''<br>3,000
+|discount price starpower= '''50% Off:'''<br>750
+|discount price starpower 2= '''50% Off<br>(Shugabush):'''<br>1,500
+|selling price coin      = 30,000
+|costumes                = {{CostumesList|Furcorn the 13th|What's the Ti}}
+|placement xp            = 2,750
+|monster names           = {{List|infobox=True|Britt|Bubble|Canall|Cornia|Flossy|Glittza|Gumm|Gummy|Kandie|Mittens|Phancie|Phluff|Pinkie|Twinkle|Vitis}}
+|first discovered        = vladlent0722
+|regular version         = {{Imagelink|Furcorn}}
+|epic version            = {{Imagelink|Epic Furcorn}}
+|karaoke version         = {{Imagelink|Rare Furcorn|Karaoke}}
+}}
+{{Quote|The rare fuchsia color phase of the [[Furcorn]] is truly a sight to behold. Like the more common green [[Plant Element|Plant]]-[[Cold Element|Cold]] hybrid, its silky pelt is cold to the touch, but not unpleasantly so - sort of like the cold side of a pillow! Unique to the Rare Furcorn, however, is the exotic flower that tips its headstalk - its shape evokes a lovely little bow.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Rare Monsters|Rare Monster]], and was the first Rare to be introduced. It was added on October 10th, 2014, during the {{Version|1.3.0}} 2nd Anniversary Update. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Potbelly]] and [[Mammott]], or by purchasing from the [[StarShop]]. By default, its breeding time is 10 hours and 30 minutes long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' has the same breeding combination as its Common variant:
+{{BreedingCombo|Potbelly|Mammott}}
+
+On [[Shugabush Island]], Rare Furcorn can be bred with [[Shugabush]] and Furcorn (which may result in [[Shugabeats]]), or teleported from any other Island it is found on once it reaches level 15. However, you ''cannot'' breed [[Potbelly]] and [[Mammott]] on that Island.
+{{BreedingCombo|Shugabush|Furcorn|note=May result in a [[Shugabeats]]. Can also result in an [[Epic Potbelly]] if available}}
+
+Any kind of breeding attempt which includes a Common Furcorn may fail, and give a Rare Furcorn as a result instead of the Common Furcorn.
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Furcorn|9||Floofy Nest|24||Harpsitree|14||Yum Yum Tree|18|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Furcorn the 13th|Spooktacle}}||25 {{Diamonds}}||45,875 {{Coins}}||October 13th, 2021<br>{{version|3.3.1}}
+|-
+|{{Imagelink|{{PAGENAME}}|What's the Ti|SummerSong}}||25 {{Diamonds}}||45,875 {{Coins}}||July 12th, 2023<br>{{version|3.9.3}}
+|}
+
+===Costume Giveaways===
+The What's the Ti Costume has been given away once as part of the [[Monster Summer Camp]] Contest. It could be claimed in the [[Mailbox]] along with a free Rare Furcorn from July 24th, 2025 to July 27th, 2025.
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|6|7|9|10|12|281
+|10|12|15|17|20|450
+|15|18|22|26|30|675
+|20|25|30|35|40|900
+|25|31|37|43|50|1,125
+|30|37|45|52|60|1,350
+|35|43|52|61|70|1,575
+|40|50|60|70|80|1,800
+|45|56|67|78|90|2,025
+|50|62|75|87|100|2,250
+|55|68|82|96|110|2,475
+|60|75|90|105|120|2,700
+|65|81|97|113|130|2,925
+|70|87|105|122|140|3,150
+|75|93|112|131|150|3,375
+|78|97|117|136|156|3,543
+|81|101|121|141|162|3,685
+|84|105|126|147|168|3,796
+|86|107|129|150|172|3,871
+|86|107|129|150|172|3,910
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Brump|3|Rare Zuuker|3|Rare Maulch|3|Rare Thwok|2|Rare Fleechwurm|2}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Glaishur|2|Adult Blasoom|2}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareFurcornIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareFurcorn.gif|[[Mute]]d Rare Furcorn
+Rare Furcorn Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Furcorn (fan kit).png|Fan Kit Alternate Design
+Rare Furcorn Release Promo.png|Release Promo
+Anniversary Month 2024 Island Spotlight 1.png|Anniversary promotion with Rare Furcorn and many Rares and Epics and [[Incisaur]]
+Rare Trio Rare Furcorn, Scups, Phangler.jpg|Rare Trio featuring Rare Furcorn, Scups, and Phangler
+Rarefurcornissue.png|The costume glitch on Shugabush Island.
+Rare Furcorn (Legacy Spooktacle 2015).png|Rare Furcorn's 2015 legacy Spooktacle Costume
+Rare Furcorn (Legacy Spooktacle 2016).png|Rare Furcorn's 2016/2017 legacy Spooktacle Costume
+Rare Furcorn (Legacy Spooktacle 2018).png|Rare Furcorn's 2018 legacy Spooktacle Costume
+Rare Furcorn (Legacy Festival of Yay).png|Rare Furcorn's legacy Yay Costume
+Sticker 125 (Summery Stickers).png|Sticker 125 (Summery Stickers)
+Sticker 22 (Stick(l)er for Detail).png|Sticker 22 (Stick(l)er for Detail)
+</gallery>
+===Parodies===
+<gallery>
+Five Nights at Freddy's Video Game Parody (April 2023).jpg|A ''[[wikipedia:Five Nights at Freddy's|Five Nights at Freddy's]]'' parody.
+Friday the 13th Film Parody (April 2018).jpg|A ''[[wikipedia:Friday the 13th (franchise)|Friday the 13th]]'' parody.
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Furcorn.jpg|[[Meet the Monsters]]
+Rare Furcorn Portrait (Alternate).png|Alternate portrait
+Furcorn Sprite Sheet.png|[[Furcorn]] and Rare Furcorn's sprite sheet. This is one of the few sprite sheets officially shared by Big Blue Bubble<ref>https://www.youtube.com/watch?v=YrSwJluKEhs</ref>
+Rare Furcorn Huh.gif|Rare Furcorn with a question mark over its head (a sticker from the My Singing Monsters Official Discord Server)
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the first [[Rare Monsters|Rare Monster]] to be available in the game.
+*Rare Furcorn was the first Rare Monster to have a legacy Costume.
+*Rare Furcorn is one of the last Monsters to be available in the [[StarShop]] as part of a [[Rare Duets]]. The other was [[Rare Scups]].
+*Rare Furcorn and the Common Furcorn were the first Monsters to don legacy Seasonal Costumes out of season, on April 13th, 2018, to celebrate Friday the 13th.
+*There is currently a glitch with Rare Furcorn's Friday the 13th costume on [[Shugabush Island]]. For some reason, some of its eyes are still visible with the Costume on.
+*Rare Furcorn was the first Rare Monster to get more than one Costume.
+*When version 4.4.0 released, Rare Furcorn was mistakenly placed behind Rare G'joob on the Plant Island Book of Monsters. This has since been fixed.
+*When version 4.4.0 released, for some reason Rare Furcorn's What's the Ti? Costume was broken where the grass skirt was replaced with the shoe from Furcorn's 'Chaun Job Costume, making it look like a bandana. This has since been fixed as of 4.5.0.
+*Rare Furcorn, for some reason, cannot be placed on [[Mirror Light Island]] from the Mailbox via a [[Monster Summer Camp]] reward, despite it already being on the island from the start.
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Double|Rare}}
+[[Category:Double Element Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Plant Element]]
+[[Category:Cold Element]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Earth Island]]
+[[Category:Light Island]]
+[[Category:Gold Island]]
+[[Category:Shugabush Island]]
+[[Category:Natural Monsters]]
+[[Category:Light Island]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:2 Beds]]
+[[Category:StarShop]]
+[[ru:Зерномех#Редкий]]

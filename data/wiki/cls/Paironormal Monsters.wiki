@@ -1,0 +1,312 @@
+{{LinkToCategory}}
+{{For|Class|Island|Paironormal Carnival}}
+{{Infobox Monster
+|title                 = Paironormal Monsters
+|image                 = <gallery>
+Paironormal Monsters (Major).png|Major
+Paironormal Monsters (Minor).png|Minor
+Paironormal Symbol.png|Icon
+Major Paironormal Symbol.png|Icon (Major)
+Minor Paironormal Symbol.png|Icon (Minor)
+</gallery>
+|element1              = Control
+|element2              = Hoax
+|element3              = Ruin
+|element4              = Depths
+|class                 = Paironormal
+|beds required         = 2, 4, or 6 <small>(Unpaired)</small><br>4, 8, or 12 <br><small>(Paired)</small>
+|available             = Level 9
+|island(s)             = {{IslandsList|Light Island|Psychic Island|Faerie Island|Bone Island|Paironormal Carnival|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|act(s)                = [[LVX LVMENZ]]
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+}}
+'''Paironormal Monsters''' are a [[class]] of [[Monsters]] in [[My Singing Monsters|''My Singing Monsters'']]. They are unique in that they possess two distinct forms across different islands (Major and Minor) with different sounds, appearances and animations - the Major is available to be bought or bred on the main [[Magical Islands]] during the day from 6:00 A.M. to 8:00 P.M. in the player's timezone, whilst the Minor is available on the [[Mirror Islands|Mirror Magical Islands]] from 6:00 P.M. to 8:00 A.M. Major and Minor Paironormals can be teleported from the Magical Islands to [[Paironormal Carnival]], where they can be bred to create Paironormal Hybrids.
+
+==Obtaining==
+'''Paironormal Monsters''' can be obtained by buying or breeding. Both forms are available on the Magical Islands for 14 hours every day; the Major form is available on its respective main Island from 6:00 a.m. to 8:00 p.m., and the Minor form is available on its Mirror Island from 6:00 p.m. to 8:00 a.m. Note that, unlike with most Monsters that can only be obtained at certain times, this time window is based on players' own local time zone rather than Big Blue Bubble's. On [[Paironormal Carnival]], monsters are available to obtain at all times.
+
+==List of Paironormal Monsters==
+
+===Single Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Hairionette|Major & Minor}}
+|'''Major:'''<br>9<br>'''Minor:'''<br>21
+|2 <small>(Unpaired)</small><br>4 <small>(Paired)</small>
+|{{SizeLookup|Hairionette}}
+|{{Psychic Island}} 700 {{Diamonds}}<br>{{Paironormal Carnival|Major}}{{Paironormal Carnival|Minor}} 3,500 {{Diamonds}}
+|{{Psychic Island}} 525,000 {{Coins}}<br>{{Paironormal Carnival|Major}}{{Paironormal Carnival|Minor}} 2,625,000 {{Coins}} <small>(Unpaired)</small><br>5,250,000 {{Coins}} <small>(Paired)</small></small>
+|{{ComboLookup|Hairionette}}
+|{{TimeLookup|Hairionette}}
+|'''Major:'''<br>{{IslandsList|Psychic Island|Paironormal Carnival (Major)}}<br>'''Minor:'''<br>{{IslandsList|Mirror Psychic Island|Paironormal Carnival (Minor)}}
+|-
+|{{ImagelinkElements|Owlesque|Major & Minor}}
+|'''Major:'''<br>9<br>'''Minor:'''<br>21
+|2 <small>(Unpaired)</small><br>4 <small>(Paired)</small>
+|{{SizeLookup|Owlesque}}
+|{{Faerie Island}} 900 {{Diamonds}}<br>{{Paironormal Carnival|Major}}{{Paironormal Carnival|Minor}} 3,500 {{Diamonds}}
+|{{Faerie Island}} 675,000 {{Coins}}<br>{{Paironormal Carnival|Major}}{{Paironormal Carnival|Minor}} 2,625,000 {{Coins}} <small>(Unpaired)</small><br>5,250,000 {{Coins}} <small>(Paired)</small>
+|{{ComboLookup|Owlesque}}
+|{{TimeLookup|Owlesque}}
+|'''Major:'''<br>{{IslandsList|Faerie Island|Paironormal Carnival (Major)}}<br>'''Minor:'''<br>{{IslandsList|Mirror Faerie Island|Paironormal Carnival (Minor)}}
+|-
+|{{ImagelinkElements|Arcorina|Major & Minor}}
+|'''Major:'''<br>9<br>'''Minor:'''<br>21
+|2 <small>(Unpaired)</small><br>4 <small>(Paired)</small>
+|{{SizeLookup|Arcorina}}
+|{{Bone Island}} 1,100 {{Diamonds}}<br>{{Paironormal Carnival|Major}}{{Paironormal Carnival|Minor}} 3,500 {{Diamonds}}
+|{{Bone Island}} 825,000 {{Coins}}<br>{{Paironormal Carnival|Major}}{{Paironormal Carnival|Minor}} 2,625,000 {{Coins}} <small>(Unpaired)</small><br>5,250,000 {{Coins}} <small>(Paired)</small>
+|{{ComboLookup|Arcorina}}
+|{{TimeLookup|Arcorina}}
+|'''Major:'''<br>{{IslandsList|Bone Island|Paironormal Carnival (Major)}}<br>'''Minor:'''<br>{{IslandsList|Mirror Bone Island|Paironormal Carnival (Minor)}}
+|-
+|{{ImagelinkElements|Shhimmer|Major & Minor}}
+|'''Major:'''<br>9<br>'''Minor:'''<br>21
+|2 <small>(Unpaired)</small><br>4 <small>(Paired)</small>
+|{{SizeLookup|Shhimmer}}
+|{{Light Island}} 500 {{Diamonds}}<br>{{Paironormal Carnival|Major}}{{Paironormal Carnival|Minor}} 3,500 {{Diamonds}}
+|{{Light Island}} 375,000 {{Coins}}<br>{{Paironormal Carnival|Major}}{{Paironormal Carnival|Minor}} 2,625,000 {{Coins}} <small>(Unpaired)</small><br>5,250,000 {{Coins}} <small>(Paired) </small>
+|{{ComboLookup|Shhimmer}}
+|{{TimeLookup|Shhimmer}}
+|'''Major:'''<br>{{IslandsList|Light Island|Paironormal Carnival (Major)}}<br>'''Minor:'''<br>{{IslandsList|Mirror Light Island|Paironormal Carnival (Minor)}}
+|}
+
+===Double Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Scallyrags|Major & Minor}}
+|22
+|4 <small>(Unpaired)</small><br>8 <small>(Paired)</small>
+|{{SizeLookup|Scallyrags}}
+|3,000 {{Diamonds}}
+|2,250,000 {{Coins}} <small>(Unpaired)</small><br>4,500,000 {{Coins}} <small>(Paired)</small>
+|{{ComboLookup|Scallyrags}}
+|{{TimeLookup|Scallyrags}}
+|{{IslandsList|Paironormal Carnival}}
+| -
+|-
+|{{ImagelinkElements|Raqsoun|Major & Minor}}
+|22
+|4 <small>(Unpaired)</small><br>8 <small>(Paired)</small>
+|{{SizeLookup|Raqsoun}}
+|3,000 {{Diamonds}}
+|2,250,000 {{Coins}} <small>(Unpaired)</small><br>4,500,000 {{Coins}} <small>(Paired)</small>
+|{{ComboLookup|Raqsoun}}
+|{{TimeLookup|Raqsoun}}
+|{{IslandsList|Paironormal Carnival}}
+| -
+|-
+|{{ImagelinkElements|eRmA gUrDy|Major & Minor}}
+|22
+|4 <small>(Unpaired)</small><br>8 <small>(Paired)</small>
+|{{SizeLookup|eRmA gUrDy}}
+|3,000 {{Diamonds}}
+|2,250,000 {{Coins}} <small>(Unpaired)</small><br>4,500,000 {{Coins}} <small>(Paired)</small>
+|{{ComboLookup|eRmA gUrDy}}
+|{{TimeLookup|eRmA gUrDy}}
+|{{IslandsList|Paironormal Carnival}}
+| -
+|-
+|{{ImagelinkElements|Dakktyl|Major & Minor}}
+|22
+|4 <small>(Unpaired)</small><br>8 <small>(Paired)</small>
+|{{SizeLookup|Dakktyl}}
+|3,000 {{Diamonds}}
+|2,250,000 {{Coins}} <small>(Unpaired)</small><br>4,500,000 {{Coins}} <small>(Paired)</small>
+|{{ComboLookup|Dakktyl}}
+|{{TimeLookup|Dakktyl}}
+|{{IslandsList|Paironormal Carnival}}
+| -
+|-
+|{{ImagelinkElements|The Inflatterer|Major & Minor}}
+|22
+|4 <small>(Unpaired)</small><br>8 <small>(Paired)</small>
+|{{SizeLookup|The Inflatterer}}
+|3,000 {{Diamonds}}
+|2,250,000 {{Coins}} <small>(Unpaired)</small><br>4,500,000 {{Coins}} <small>(Paired)</small>
+|{{ComboLookup|The Inflatterer}}
+|{{TimeLookup|The Inflatterer}}
+|{{IslandsList|Paironormal Carnival}}
+|[[LVX LVMENZ]]
+|-
+|{{ImagelinkElements|Vawk|Major & Minor}}
+|22
+|4 <small>(Unpaired)</small><br>8 <small>(Paired)</small>
+|{{SizeLookup|Vawk}}
+|3,000 {{Diamonds}}
+|2,250,000 {{Coins}} <small>(Unpaired)</small><br>4,500,000 {{Coins}} <small>(Paired)</small>
+|{{ComboLookup|Vawk}}
+|{{TimeLookup|Vawk}}
+|{{IslandsList|Paironormal Carnival}}
+| -
+|}
+
+===Triple Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Jerm|Major & Minor}}
+|22
+|6 <small>(Unpaired)</small><br>12 <small>(Paired)</small>
+|{{SizeLookup|Jerm}}
+|4,000 {{Diamonds}}
+|3,000,000 {{Coins}} <small>(Unpaired)</small><br>6,000,000 {{Coins}} <small>(Paired)</small>
+|{{ComboLookup|Jerm}}
+|{{TimeLookup|Jerm}}
+|{{IslandsList|Paironormal Carnival}}
+|-
+|{{ImagelinkElements|Galymph|Major & Minor}}
+|22
+|6 <small>(Unpaired)</small><br>12 <small>(Paired)</small>
+|{{SizeLookup|Galymph}}
+|4,000 {{Diamonds}}
+|3,000,000 {{Coins}} <small>(Unpaired)</small><br>6,000,000 {{Coins}} <small>(Paired)</small>
+|{{ComboLookup|Galymph}}
+|{{TimeLookup|Galymph}}
+|{{IslandsList|Paironormal Carnival}}
+|-
+|{{ImagelinkElements|Unklaw|Major & Minor}}
+|22
+|6 <small>(Unpaired)</small><br>12 <small>(Paired)</small>
+|{{SizeLookup|Unklaw}}
+|4,000 {{Diamonds}}
+|3,000,000 {{Coins}} <small>(Unpaired)</small><br>6,000,000 {{Coins}} <small>(Paired)</small>
+|{{ComboLookup|Unklaw}}
+|{{TimeLookup|Unklaw}}
+|{{IslandsList|Paironormal Carnival}}
+|-
+|{{ImagelinkElements|Illoost|Major & Minor}}
+|22
+|6 <small>(Unpaired)</small><br>12 <small>(Paired)</small>
+|{{SizeLookup|Illoost}}
+|4,000 {{Diamonds}}
+|3,000,000 {{Coins}} <small>(Unpaired)</small><br>6,000,000 {{Coins}} <small>(Paired)</small>
+|{{ComboLookup|Illoost}}
+|{{TimeLookup|Illoost}}
+|{{IslandsList|Paironormal Carnival}}
+|}
+
+===Quad Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|STRingmaster|Major & Minor}}
+|22
+|8 <small>(Unpaired)</small><br>16 <small>(Paired)</small>
+|{{SizeLookup|STRingmaster}}
+|5,000 {{Diamonds}}
+|3,750,000{{Coins}} <small>(Unpaired)</small><br>7,500,000{{Coins}} <small>(Paired)</small>
+|{{ComboLookup|STRingmaster}}
+|{{TimeLookup|STRingmaster}}
+|{{IslandsList|Paironormal Carnival}}
+|}
+
+==Gallery==
+===Pair Play Stickers===
+<gallery>
+Sticker 21 (Winter Stickerland).png|Sticker 21
+Sticker 22 (Winter Stickerland).png|Sticker 22
+Sticker 23 (Winter Stickerland).png|Sticker 23
+Sticker 24 (Winter Stickerland).png|Sticker 24
+Sticker 25 (Winter Stickerland).png|Sticker 25
+Sticker 26 (Winter Stickerland).png|Sticker 26
+Sticker 27 (Winter Stickerland).png|Sticker 27
+Sticker 28 (Winter Stickerland).png|Sticker 28
+Sticker 29 (Winter Stickerland).png|Sticker 29
+Sticker 30 (Winter Stickerland).png|Sticker 30
+</gallery>
+===Misc===
+<gallery>
+Paironormal Wordmark.png|Wordmark
+Paironormal Wordmark (Flipped).png|Flipped Wordmark
+</gallery>
+
+==Notes== 
+*The Paironormal wordmark is an ambigram, meaning it reads the same when rotated 180° or flipped upside down.
+*The name "Paironormal" is a portmanteau, combining the words "pair" (referring to the Monsters' dual forms) and "paranormal."
+*The Major and Minor forms reference the titular [[Wikipedia:Major and minor|intervals/scales/chords/keys]] to describe musical elements. Minor keys are said to have darker sounds than major ones. The Major and Minor Modes of Paironormal Carnival also reference [[Wikipedia:Mode (music)|musical modes]]. The ability to "modulate" between the Modes references [[Wikipedia:Modulation (music)|modulation in music]].
+*Paironormal Monsters parallel Ethereal Monsters in multiple ways. This is similar to how Magical Monsters parallel Natural Monsters.
+**Paironormal Monsters are bred the same way as the Single-Element [[Ethereal Monsters|Ethereals]] in the Magical Islands; using the Island's only Quad-Element Monster and any of the Triple-Element Monsters on the Island.
+**Paironormal Monsters have their dedicated island that requires the Single-Element Monsters to be transferred there from their islands of origin that produces currency that are not coins ([[Paironormal Carnival]]), just like the Ethereals with [[Ethereal Island]].
+**Their Single-Element Monsters are the only monsters of their class (with their own sets of elements) on their original native islands while also being unable to breed with other monsters from the native islands.
+*There are 2 windows where both Major and Minor forms of a Paironormal are available: 6:00 P.M. to 8:00 P.M. and 6:00 A.M. to 8:00 A.M.
+*The Minor forms of the Paironormals and [[Primordial Monsters|Primordials]] are the only Monsters to be exclusive to the Mirror Islands.
+*The Paironormals seem to have a significant relation with the number 2, likely due to the fact that they have 2 forms;
+**They take multiples of 22 treats to feed.
+**They give 220,000 XP when placed.
+**Each Paironormal's beds are multiples of 2.
+**The first 7 Paironormals that released on [[Paironormal Carnival]] add up to 22 beds for the full song.
+**Paironormal Carnival is unlocked at Level 22.
+**Each Single-element Paironormal's prices in the Market increase in increments of 200, starting at 500 and ending at 1,100.
+*Each Paironormal hybrid has a unique title mentioned in its bio, although it is not a unique element itself. The Single-Elementals are simply titled after their respective elements.
+**[[Scallyrags]] is the "Rascal Paironormal".
+**[[Raqsoun]] is the "Poise Paironormal"
+**[[eRmA gUrDy]] is the "Mutual Paironormal".
+**[[Dakktyl]] is the "Bombast Paironormal".
+**[[The Inflatterer]] is the "Cloak-and-Swagger Paironormal".
+**[[Vawk]] is the "Inversion Paironormal".
+**[[Jerm]] is the "Cycle Paironormal".
+**[[Galymph]] is the "Ambiguity Paironormal".
+**[[Unklaw]] is the "Superficial Paironormal".
+**[[Illoost]] is the "Mesmer Paironormal".
+**[[STRingmaster]] is the “Entanglement Paironormal”.
+*All of the Paironormal hybrids released before the release of the Minor Paironormal Carnival had parts of their bio redacted; this is because the redacted parts described aspects of their then-unreleased Minor forms.<ref>https://youtu.be/9xZ1C0ZWAiA?t=670</ref> 
+**This could also have been tied to the [[Department of Monstrous Anomalies]], who have also redacted information within their video reports.
+*The Monster-Handlers have stated that Paironormal singles were tricky to design, citing "Control" and "Hoax" as a lot harder to come up with designs for than "guy who lives on Plant Island".<ref>https://www.youtube.com/watch?v=qZT6jfArdbo&t=54s</ref>
+**The average Monster undergoes about a day or two of concepting, while Paironormals take about a week or two. Sometimes they do art jams where everyone tries to come up with a bunch of concepts; Paironormals and Titansouls in particular underwent such a process.
+*Major Paironormals produce [[starpower]] at specified rates, while minor Paironormals produce [[Wildcards]] at unspecified rates.
+*All Single and Double-Element Paironormals have a 2 x 2 grid size, while all Triple-Element Paironormals have a 3 x 3 grid size, and [[STRingmaster]] has a 4 x 4 grid size.
+*All Single-Element Paironormals have the Star Rocks decoration as one of their likes.
+*Without STRingmaster all Minor Paironormals can hold a maximum amout of Wildcards equal to the amout of elements they have. (Example being Single Element Paironormals and only hold one Wildcard while Double Elemement Paiornormals can hold 2)
+
+==References==
+<references/>
+
+{{Navbox Classes|Common}}
+[[Category:Classes]]
+[[Category:Paironormal Monsters| ]]
+[[ru:Пара-нормальные Монстры]]

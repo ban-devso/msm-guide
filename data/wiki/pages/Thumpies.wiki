@@ -1,0 +1,307 @@
+{{MonsterTabs|Battle|DoF}}
+{{For|Monster}}
+{{Infobox Monster
+|title               = Thumpies
+|image               = Thumpies.png
+|element1            = Air
+|element2            = Plant
+|element3            = Cold
+|class               = Natural
+|egg                 = {{Egg|Thumpies}}
+|msm portrait        = Thumpies
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Cold Island|Earth Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Cold Island|Mirror Earth Island}}
+|available           = Level 9
+|beds required       = 3
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Oaktopus|Furcorn|Cozee Cabin|Fuzzle Tree|Dragoon Statue}}
+|liked by            = {{LikesList|Oaktopus|Furcorn|Humbug|Yool|Rare Thumpies}}
+|buying price gem    = 50
+|buying price gem 2  = '''Colossingum:'''<br>60
+|buying price coin 4 = '''Composer:'''<br>8,000
+|selling price coin  = 18,750
+|selling price coin 2= '''Composer:'''<br>6,000
+|costumes            = {{CostumesList|Crash Test Gear|Aug-mandibles|Thump and Chase|KaL and Gooie|ChoMph and MoSH|FwoOT and BuTter|sKetcHY and BeehAw|Odd-ball Flavor|Fluffy Snowballs|Take Me to Thumpie Town}}
+|placement xp        = 11,000
+|monster names       = {{List|infobox=True|Bakk & Forph|Bawl & Orb|Bee & Pee|Brúnn & Bleikur|Bump & Thump|Dwade & Dee|Furface & Noobie|Fur & Noob|Fuzz & Wuzz|Harry & Sally|Högg & Slá|Lepht & Rhyth|Mosh N Pitt|Pudd & Ding|Thys & Thatt|Zeroz & Wunz}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Thumpies}}
+|epic version        = {{Imagelink|Epic Thumpies}}
+|original version    = [[File:Thumpies Remake App Icon.png|link=Thumpies (game)|60x60px]]<br>[[Thumpies (game)]]
+|dawn of fire version= {{Imagelink/DoF|Thumpies|Young|size=60px}}
+|composer version    = {{Imagelink|Thumpies|Composer|size=60px}}
+}}
+{{Quote|Thumpies are well-adapted to inter-dimensional travel, and can be found throughout the [[multiverse]]. In fact, they even have [[Thumpies (2010 game)|their own game]] (now [[My Singing Monsters Thumpies|remastered]] and better than ever)!|Monster Bio}}
+
+==Description==
+'''Thumpies''' is a Triple-Element Monster that is first unlocked on [[Cold Island]]. They are best obtained by breeding [[Dandidoo]] and [[Mammott]]. By default, its breeding time is 12 hours long. As a Triple-Elemental, the Thumpies do not have a high Coin production. The [[Goals|Goal]] for placing your first Thumpies rewards the player with 25,000 Coins ({{Coins}}). Additionally, placing Thumpies on [[Gold Island]] for the first time rewards the player with 2,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio samples:
+
+Loud timbre (Cold Island; Memory Game): [[File:Thumpies Memory Sample.mp3]]
+
+Quiet timbre (Earth Island): [[File:Thumpies Quiet.mp3]]
+
+Instrument: Timpani
+
+The Thumpies' contribution to an Island's song is that of a timpani. The sound may vary in timbre and volume depending on the Island, ranging from piano (soft), to forte (loud). On most Islands they're on, they imitate [[Mammott]]'s melody, with the exception of [[Tribal Island]].
+
+{{VSTHeader}}
+;Cold Island, Earth Island, and Gold Island (hits)
+Sampling pack: Peter Siedlaczek's Advanced Orchestra<br>
+Path: Disc 5 - Percussion & Harp > Partition B > 03 TI FF ><br>
+Sample: TI FF
+
+;Cold Island and Gold Island (rolls)
+Sampling pack: Peter Siedlaczek's Advanced Orchestra<br>
+Path: Disc 5 - Percussion & Harp > Partition B > 06 TI TRM FF ><br>
+Sample: TI TRFF
+
+;Tribal Island
+VST: HALion<br>
+Sound library: HALion Symphonic Orchestra<br>
+Preset: Timpani Combi KS
+
+=== Note Sheet ===
+{| class="mw-collapsible mw-collapsed fandom-table"
+|+
+|'''Island'''
+|'''Notes'''
+|-
+|{{IslandLink|Cold Island}}
+|B, B F#, B, B F#, A# 
+|-
+|{{IslandLink|Earth Island}}
+|C, C A♭, A♭ C, C, C A♭, A♭ C.
+C, C A♭, C E♭, E♭ D, D C, C A♭,
+A♭ G.
+|-
+|{{IslandLink|Gold Island}}
+|D D, D A A, B B, B F♯ F♯, F♯ G G, A A, G D D, D 
+A A
+|}
+
+==Breeding==
+'''Thumpies''' can be bred using Monsters that combine to provide all the Elements of [[Air Element|Air]], [[Plant Element|Plant]], and [[Cold Element|Cold]]. Possible combinations:
+{{BreedingCombo|Dandidoo|Mammott|Top}}
+{{BreedingCombo/Entry|Pango|Potbelly}}
+{{BreedingCombo/Entry|Furcorn|Tweedle|End}}
+:''Of these, [[Dandidoo]]+[[Mammott]] is the best combination, as failing and breeding a Mammott lets you retry the combo almost instantly.''
+
+Thumpies can also be bred in breeding failures. Some combinations that result in Thumpies in a breeding failure include:
+{{BreedingCombo|Thumpies|Rare Thumpies}}
+(Best choice, 100% chance of Thumpies if Rare Thumpies is unavailable)
+{{BreedingCombo|Thumpies|Deedge|Top}}
+{{BreedingCombo/Entry|Thumpies|Quarrister|End}}
+(Good choice, 1% chance of a [[Grumpyre]]/[[Humbug]])
+{{BreedingCombo|Thumpies|Mammott}}
+(Good choice, slight chance of Thumpies, good if Mammott eggs can be deposited)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Toe Jammer|Deedge}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Deedge}}
+{{UsedInBreeding/Entry|Noggin|Quarrister}}
+{{UsedInBreeding/Entry|Noggin|Rare Quarrister}}
+<!-- Ethereals -->
+{{UsedInBreeding/Entry|Deedge|Grumpyre}}
+{{UsedInBreeding/Entry|Deedge|Rare Grumpyre}}
+{{UsedInBreeding/Entry|Quarrister|Humbug}}
+{{UsedInBreeding/Entry|Quarrister|Rare Humbug}}
+<!-- Rare Singles -->
+{{UsedInBreeding/Entry|Bowgart|Rare Potbelly}}
+{{UsedInBreeding/Entry|Bowgart|Rare Mammott}}
+{{UsedInBreeding/Entry|Spunge|Rare Potbelly}}
+{{UsedInBreeding/Entry|Spunge|Rare Tweedle}}
+{{UsedInBreeding/Entry|Congle|Rare Tweedle}}
+{{UsedInBreeding/Entry|Congle|Rare Mammott}}
+{{UsedInBreeding/Entry|PomPom|Rare Tweedle}}
+{{UsedInBreeding/Entry|PomPom|Rare Mammott}}
+{{UsedInBreeding/Entry|Clamble|Rare Mammott}}
+{{UsedInBreeding/Entry|Clamble|Rare Potbelly}}
+{{UsedInBreeding/Entry|Reedling|Rare Tweedle}}
+{{UsedInBreeding/Entry|Reedling|Rare Potbelly}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Oaktopus|Epic Pango}}
+{{UsedInBreeding/Entry|Quibble|Epic Spunge}}
+{{UsedInBreeding/Entry|Maw|Epic Congle}}
+{{UsedInBreeding/Entry|Drumpler|Epic Furcorn}}
+{{UsedInBreeding/Entry|Shrubb|Epic Reedling}}
+{{UsedInBreeding/Entry|Cybop|Epic Drumpler}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Congle|Yool}}
+{{UsedInBreeding/Entry|Congle|Rare Yool}}
+{{UsedInBreeding/Entry|Congle|bbli$zard}}
+{{UsedInBreeding/Entry|PomPom|Hyehehe}}
+{{UsedInBreeding/Entry|PomPom|Rare Hyehehe}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Thumpies|Furcorn|9||Oaktopus|9|{{LikesIslands|Cold Island}}|Cozee Cabin|19||Fuzzle Tree|13||Dragoon Statue|16|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Thumpies|Furcorn||Oaktopus|{{LikesIslands|Cold Island}}|Yool|{{LikesIslands|Cold Island}}|Humbug|{{LikesIslands|Earth Island}}|Rare Thumpies|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Thumpies|Crash Test Gear}}||'''Full'''<br>56,250 {{Coins}}<br>75 {{Medals}}<br>'''Discounted'''<br>37,500 {{Coins}}||28,125 {{Coins}}||September 21st, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Thumpies|Aug-mandibles}}||'''Full'''<br>30 {{Diamonds}}<br>'''Discounted'''<br>20 {{Diamonds}}||45,875 {{Coins}}||October 23rd, 2020<br>{{version|3.0.2}}
+|-
+|{{Imagelink|Thumpies|Thump and Chase}}||'''Full'''<br>37 {{Diamonds}}<br>'''Discounted'''<br>25 {{Diamonds}}||45,875 {{Coins}}||July 10th, 2025<br>{{version|4.8.4}}
+|-
+|{{Imagelink|Thumpies|KaL and Gooie}}||15 {{Diamonds}}||28,125 {{Coins}}||March 6th, 2024<br>{{version|4.1.4}}
+|-
+|{{Imagelink|Thumpies|ChoMph and MoSH}}||25 {{Diamonds}}||45,875 {{Coins}}||March 6th, 2024<br>{{version|4.1.4}}
+|-
+|{{Imagelink|Thumpies|FwoOT and BuTter}}||Complete [[My Singing Monsters Thumpies]]' tutorial<br>5 {{Diamonds}} afterwards||9,375 {{coins}}||March 6th, 2024<br>{{version|4.1.4}}
+|-
+|{{Imagelink|Thumpies|sKetcHY and BeehAw}}||Redeem in the [[Mailbox]] during certain events||91,750 {{Coins}}||August 13th, 2025<br>{{version|4.8.6}}
+|-
+|{{Imagelink|Thumpies|Odd-ball Flavor|Spooktacle}}||25 {{Diamonds}}||45,875 {{Coins}}||October 13th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|Thumpies|Fluffy Snowballs|Festival of Yay}}||25 {{Diamonds}}||45,875 {{Coins}}||December 8th, 2021<br>{{version|3.3.3}}
+|-
+|{{Imagelink|Thumpies|Take Me to Thumpie Town|SummerSong}}||25 {{Diamonds}}||45,875 {{Coins}}||July 21st, 2021<br>{{Version|3.2.2}}
+|}
+
+===Costume Giveaways===
+The sKetcHY and BeehAw Costume has been given away once as part of the [[Monster Summer Camp]] Contest. It could be claimed in the [[Mailbox]] along with a free Thumpies from August 12th, 2025 to August 19th, 2025.
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|7|8|10|12|14|2,856
+|11|13|16|19|22|4,570
+|17|21|25|29|34|6,854
+|22|27|33|38|44|9,139
+|28|35|42|49|56|11,424
+|34|42|51|59|68|13,709
+|39|48|58|68|78|15,994
+|45|56|67|78|90|18,278
+|50|62|75|87|100|20,563
+|56|70|84|98|112|22,848
+|62|77|93|108|124|25,133
+|67|83|100|117|134|27,418
+|73|91|109|127|146|29,702
+|78|97|117|136|156|31,987
+|84|105|126|147|168|34,272
+|88|110|132|154|176|35,985
+|91|113|136|159|182|37,425
+|94|117|141|164|188|38,547
+|96|120|144|168|192|39,318
+|97|121|145|169|194|39,711
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Dermit|4|Dwumrohl|2|Monculus|1}}
+{{ZappingEggs|Celestials|Blasoom|4|Scaratar|4|Galvana|3|Attmoz|2|Glaishur|2|Loodvigg|2}}
+{{ZappingEggs|Adult Celestials|Adult Glaishur|2|Adult Blasoom|2|Adult Galvana|2|Adult Scaratar|2|Adult Loodvigg|2|Adult Attmoz|2}}
+{{ZappingEggs|Vessels|end=True|Glowl|1|Woolabee|4|Incisaur|5|PongPing|4|Bisonorus|3|Yelmut|2|Tuskski|1|Gnarls|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+ThumpiesIdle.gif|[[Idle Animations|Idle animation]]
+ThumpiesIdle (Composer Island).gif|Idle animation ([[Composer Island]])
+MutedThumpies.gif|[[Mute]]d Thumpies
+Thumpies Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Thumpies (sKetcHY and BeehAw) (Alternate sKetcHY).png|Thumpies' sKetcHY and BeehAw costume with the alternate design of sKetcHY
+</gallery>
+===Stickers===
+<gallery>
+Sticker 127 (Summery Stickers).png|Sticker 127 (Summery Stickers)
+Sticker 75 (Winter Stickerland).png|Sticker 75 (Winter Stickerland)
+Sticker 101 (Winter Stickerland).png|Sticker 101 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Thumpies Board Game Concept Art Promo Card.png|Concept Art
+BeehAw Concept Drawing.png|BeehAw Concept Drawing
+</gallery>
+===Parodies===
+<gallery>
+Mortal Kombat Video Game Parody (April 2021).jpg|A ''[[wikipedia:Mortal Kombat|Mortal Kombat]]'' parody: My Singing Monsters
+My Little Pony Friendship Is Magic TV Show Parody.jpg|A ''[[wikipedia:My Little Pony|My Little Pony]]'' parody: My Little Thumpies
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Thumpies.jpg|[[Meet the Monsters]]
+Thumpies Board Game Promo Card (Game).png|Promo Card
+Thumpies iOS sticker.gif|iOS Sticker
+Thumpies Emoji iOS Sticker.png|Emoji
+MSM Discord gooiesad.png|The :gooiesad: emoji from the My Singing Monsters Official Discord Server.
+Dizzy Thumpie.gif|Dizzy FurFacE in a sticker from the My Singing Monsters Official Discord Server. 
+SwimmingThumpies.png|Thumpies in the Living Ocean
+Pop Quiz - FwoOT & BuTter (3.9.24).jpg|Thumpies FwoOT & BuTter presenting the Monsterple Choice pop quiz
+National Mushroom Day.png|National Mushroom Day
+</gallery>
+
+==Notes==
+*The Thumpies' name comes from the [[Big Blue Bubble Inc.|Big Blue Bubble]] game with the same [[Thumpies (2010 game)|name]]. The name also comes from "thumping" on the instruments.
+*The Thumpies were among the first ever Monsters to be developed by BBB.
+*On March 6th, 2024, the bio of the Thumpies was slightly changed to reference the release of [[My Singing Monsters Thumpies]].
+**Originally, it was "Thumpies are well-adapted to inter-dimensional travel, and can be found throughout the multiverse. In fact, they even have their own game!"
+***It was updated to include "(now [[My Singing Monsters Thumpies|remastered]] and better than ever)!".
+*The Thumpies in My Singing Monsters are exactly like the ones from their namesake game. The brown one is named "FurFacE" while the pink one is "NoObiE."
+*The Thumpies appear in the [[My Mammott]] game.
+*The name "Thumpies" remains constant in every [[Translations/Monsters|translated version]] of My Singing Monsters.
+*The thundering sounds from the Thumpies' playground equipment are of definite pitch, just like an actual timpani.
+*According to series lore, the Thumpies are able to travel around the Multiverse by continuously bouncing over and over again until they disappear from an area and pop into a different place.
+*Interestingly, the Thumpies follow the same beat as [[Mammott|Mammott's]] singing, except on [[Tribal Island]].
+**This partially remains true in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]], where the Thumpies' first track on the [[Continent]] and their track on [[Cave Island]] closely follow [[Mammott/DoF|Mammott]]. 
+***However, their second track on the Continent is independent.
+*All of the Thumpies variants (Common, Rare, and Epic) have mushroom drums as complementary colors.
+*Formerly, when the Thumpies were [[Mute|muted]], their positions were swapped. In an unknown update, the Thumpies now sleep in the position they were during their idle and playing animations.
+*The Thumpies have a different [[Idle Animations|idle animation]] on [[Composer Island]], bouncing on the stump. This was likely done to make the playing animations easier.
+**The same thing is also true for the [[Rare Thumpies/Composer|Rare Thumpies]] in [[My Singing Monsters: Composer]].
+**This idle animation can also be seen in [[The Colossingum]], but only in battles.
+*A 'stampede' of Thumpies is called a "thumpede" (according to Monster-Handler Mike in [https://www.youtube.com/live/dz2DOHo8Cf0?si=64O5_TasvmR6SQZ_ Extra-Life 2021]). This is also the namesake of a minigame featuring the Thumpies in [[My Singing Monsters Playground]].
+*In the original [[Thumpies (2010 game)|2010 Thumpies game]], FurFacE has a collar, which is absent in its My Singing Monsters design.
+*Before [[Version History|Version 4.6]], the mute/unmute button resembled a Thumpie, albeit without a nose. This was replaced with the Common Monster Icon.
+**The Thumpie in question is most likely NoObiE, since it is pink.
+*Thumpies is the only Triple-Element Natural Monster where the best breeding combination requires [[Mammott]], meaning they have the longest breeding failure time than other Triple-Element Natural Monsters.
+**However, if counting all Triple-Element Monsters, then [[Jerm]] is the Triple-Element Monster with the longest breeding failure time.
+*As of [[Version 4.1.4]], the Common Thumpies (alongside [[Mammott]]) carry the most amount of [[Costumes]] in the game for a single Monster.
+*Thumpies are the only Monsters to be in every currently available My Singing Monsters game (My Singing Monsters, My Singing Monsters: Dawn Of Fire, My Singing Monsters Composer, My Singing Monsters Playground, and My Singing Monsters Thumpies).
+*In {{PAGENAME}}' “sKetcHY and BeehAw” Costume, sKetcHY occasionally turns into its alternate appearance for a moment.
+**This alternate sKetcHY has no facial animations, leaving it blankly staring no matter when it shows up. This even applies to their [[Mute]] animation, leaving it wide awake when it appears.
+*Thumpies's "Fluffy Snowballs" Costume still has the old [[Cold Element]] {{Cold|Old}} sigil on their stump.
+*In the March 2026 episode of My Singing Monsters Live, it was confirmed that the Thumpies weren't actually created by the Colossals since they originate from the Thumpieverse.
+
+{{Navbox Monsters|Natural|Triple}}
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Air Element]]
+[[Category:Cold Element]]
+[[Category:Cold Island]]
+[[Category:Common Monsters]]
+[[Category:Composer Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Natural Monsters]]
+[[Category:Plant Element]]
+[[Category:Thumpies (disambiguation)]]
+[[Category:Tribal Island]]
+[[Category:Triple Element Monsters]]
+[[ru:Тумпы]]

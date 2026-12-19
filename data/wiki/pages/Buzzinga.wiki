@@ -1,0 +1,188 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Buzzinga
+|image                 = Buzzinga.png
+|egg                   = {{Egg|Buzzinga}}
+|msm portrait          = Buzzinga
+|release date          = 2023-09-06
+|release version       = 4.0.0
+|available             = Level 9
+|island(s)             = {{IslandsList|Fire Haven|Mythical Island}}
+|beds required         = 3
+|element1              = Mythical
+|class                 = Mythical
+|size                  = 3x3
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Flowah|Knurv|Miniature Island Complex|Orb of Aklino|Harmonorb Holder}}
+|liked by              = {{LikesList|Knurv|Rare Buzzinga|Epic Bleatnik|Epic Wubbox (Fire Haven)}}
+|buying price gem      = '''Haven:'''<br>225
+|buying price gem 2    = '''Mythical:'''<br>500
+|discount price gem    = '''50% Off<br>(Haven):'''<br>112
+|discount price gem 2  = '''50% Off<br>(Mythical):'''<br>250
+|selling price coin    = 168,750
+|costumes              = {{CostumesList|Orn of Plenty}}
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Bugonia|Donshel|Hobnil|Lorsch|Melissa|Muzencab|Nambi|Nepp|Potnia|Sheldon|Taeus|Telipinu|Witz}}
+|first discovered      = CrUnCh
+|rare version          = {{Imagelink|Rare Buzzinga}}
+|epic version          = {{Imagelink|Epic Buzzinga}}
+|dawn of fire version  = {{Imagelink/DoF|Buzzinga|Young}}
+}}
+{{Quote|All [[Mythical Monsters|Mythicals]] have something in common - their very existence has been questioned and doubted throughout [[Monster World]] history. The Buzzinga is one such example, whose constant flitting about the various dimensions of the multiverse make it feel like little more than myth. However, it has a pretty good excuse: this Monster acts as a pollinator for the flowers of the [[World Tree|Stablo Mjehurica World Tree]]! Tapping into its [[Monster Families#Drone-Sects|family]]'s ability to open supersonic interdimensional highways, it collects the tree's nectar and contributes to the formation of whole new realities. When it's interested in settling down for a while, the Buzzinga finds respite in the scorching heat of the remains of [[Monster World#The Living Core|the living core]] where this universe has its beginning all those eons ago.|Monster Bio}}
+
+==Description==
+'''Buzzinga''' is a [[Mythical Monsters|Mythical Monster]] that is first found on [[Fire Haven]] and can be [[Teleporting|teleported]] to [[Mythical Island]] once fed to level 15. Its design features were decided in partnership of the community, through a series of polls during [[Month of the Mythical#Month_of_the_Mythical_II|Month of the Mythical 2]]. It was added alongside [[Epic Jam Boree]], [[Knurv]], and [[Gold Island]] [[Epic Wubbox]] on September 6th, 2023, during [[version 4.0.0]]. Buzzinga is obtained by breeding [[Reedling]] and [[Barrb]]. By default, its breeding time is 23 hours long. Despite being an elusive Mythical Monster, Buzzinga does not have a high Coin production. The [[Goals|Goal]] for placing your first Buzzinga rewards the player with 5 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio sample (Mythical Island): [[File:Buzzinga Memory Sample.mp3]]
+
+Instrument(s): String Section 
+
+Buzzinga produces the sound of a String Section, in a manner similar to Middle Eastern orchestras.
+
+{{VSTHeader}}
+VST: PLAY/Opus<br>
+Sound library: EastWest RA<br>
+Path: Mid East > Bowed > ME Str Sect<br>
+Preset: MidEast Strings KS C0-F0
+
+==Breeding==
+On [[Fire Haven]], Buzzinga can be obtained by breeding [[Reedling]] and [[Barrb]]. Note that it's not a 100% success rate, but the chances can be increased with [[Wishing Torch|Wishing Torches]].
+{{BreedingCombo|Reedling|Barrb}}
+''(Note that this combo can result in [[Rare Reedling]], [[Rare Barrb]], [[Rare Tweedle]], or [[Rare Potbelly]] if they’re available.)''
+
+On [[Mythical Island]], a duplicate Buzzinga can be obtained via unsuccessful breeding for a [[Knurv]], which has only one combination:
+{{BreedingCombo|Cataliszt|Buzzinga}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Cataliszt|Knurv}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Knurv}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Hyehehe}}
+{{UsedInBreeding/Entry|Cataliszt|Epic shLep}}
+<!--New combos should be placed above this line-->
+{{UsedInBreeding/Entry|Cataliszt|Buzzinga}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Buzzinga}}
+{{UsedInBreeding/Entry|Cataliszt|Cataliszt}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Cataliszt}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Cataliszt}}
+|-
+|}
+
+==Likes==
+{{MonsterLikes|Buzzinga|Flowah|9|{{LikesIslands|Fire Haven}}|Knurv|12|{{LikesIslands|Mythical Island}}|Miniature Island Complex|15||Orb of Aklino|20||Harmonorb Holder|18|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Buzzinga|Knurv|{{LikesIslands|Mythical Island}}|Rare Buzzinga||Epic Bleatnik|{{LikesIslands|Mythical Island}}|Epic Wubbox (Fire Haven)|{{LikesIslands|Fire Haven}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Buzzinga|Orn of Plenty|Feast-Ember}}||40 {{Diamonds}}||75,000 {{Coins}}||November 13th, 2024<br>{{Version|4.5.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|7|8|10|12|14|2,856
+|11|13|16|19|22|4,570
+|17|21|25|29|34|6,854
+|22|27|33|38|44|9,139
+|28|35|42|49|56|11,424
+|34|42|51|59|68|13,709
+|39|48|58|68|78|15,994
+|45|56|67|78|90|18,278
+|50|62|75|87|100|20,563
+|56|70|84|98|112|22,848
+|62|77|93|108|124|25,133
+|67|83|100|117|134|27,418
+|73|91|109|127|146|29,702
+|78|97|117|136|156|31,987
+|84|105|126|147|168|34,272
+|88|110|132|154|176|35,986
+|91|113|136|159|182|37,411
+|94|117|141|164|188|38,481
+|96|120|144|168|192|39,266
+|97|121|145|169|194|39,698
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Vhamp|3}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Buzzinga is not required for the Celestial to ascend. Also note that [[Mythical Monsters]], like Buzzinga, cannot be zapped from [[Mythical Island]].
+
+==Gallery==
+===In-Game===
+<gallery>
+BuzzingaIdle.gif|[[Idle Animations|Idle animation]]
+MutedBuzzinga.gif|[[Mute]]d Buzzinga
+Buzzinga Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 37 (Sticker Symphony).png|Sticker 37 (Sticker Symphony)
+Sticker 60 (Summery Stickers).png|Sticker 60 (Summery Stickers)
+Sticker 157 (Stick(l)er for Detail).png|Sticker 157 (Stick(l)er for Detail)
+Buzzinga Release Promo.jpg|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Buzzinga Concept Art.jpg|Concept art of Buzzinga
+</gallery>
+
+===Parodies===
+<gallery>
+Phineas and Ferb TV Show Parody.jpg|A ''[[wikipedia:Phineas and Ferb|Phineas and Ferb]]'' parody: Buzzinga and Knurv
+</gallery>
+===Merchandise===
+<gallery>
+Makeship Buzzinga Plush.png|Makeship plushie
+Makeship Buzzinga Plush Teaser.jpg|Makeship plushie teaser
+</gallery>
+===Other===
+<gallery>
+Happybuzz.png|The :happybuzz: emoji from the My Singing Monsters Official Discord Server
+Make a Mythical 2 Poll Completed.jpg|Buzzinga's design features that were decided in partnership with the community during Month of the Mythical 2
+</gallery>
+
+==Notes==
+*Buzzinga's name derives from the words "buzz" and "bazinga," the latter being the catchphrase of [[wikipedia:Sheldon Cooper|Sheldon Cooper]] from [[wikipedia:The Big Bang Theory|The Big Bang Theory]].
+**There are numerous references to The Big Bang Theory through this Monster; Buzzinga's bio implies that it can create big bangs. This is further supported by one of Buzzinga's default names being "Sheldon." Furthermore, the ''[[wikipedia:Euglossa bazinga|Euglossa bazinga]]'', an actual bee species name, is derived from the character's catchphrase.
+*Buzzinga was the last Single-Element Mythical Monster to release during [[Anniversary Year]], and the last Single-Element Mythical to release overall.
+*The way Buzzinga was designed by the community is similar to how [[Strombonin]] was designed during the first Month of the Mythical in 2022, except its sound was already predetermined by the Monster-Handlers and was already revealed in the [https://m.youtube.com/watch?v=4wDj60qa9YE Month of the Mythical 2 announcement trailer].
+**Its sound on Mythical Island can '''also''' be heard earlier before its release in the [https://www.youtube.com/watch?v=mDEu1BI_4AM Making of the Ultimate Creator Mythicals video].
+*Buzzinga was originally going to be designed by an [[Creator Experience#Ultimate Creator Experience|Ultimate Creator]], but the Ultimate Creator opted out and Buzzinga ended up having its features decided in [https://www.bigbluebubble.com/month-of-the-mythical-2/ partnership with the community] instead. It's unknown who the Ultimate Creator was.
+*According to the [https://www.youtube.com/watch?v=PPu2bx_O40k As Good As Gold trailer], Buzzinga is part of the same family as [[Humbug]] and [[Fung Pray]], known as the [[Drone-Sect]] family.
+**Buzzinga is the only Drone-Sect member to not be an [[Ethereal Monsters|Ethereal Monster]].
+*Buzzinga is the first and only string instrumental Monster to be on Fire Haven.
+*When [[version 4.1.1]] was first released, Buzzinga only played during the first half of Dandidoo and Barrb's verse instead of the ''entire'' verse. This was quickly fixed.
+*Buzzinga is the only Mythical Monster whose Rare variant wasn't fully revealed in the Month of the Mythical III Kickoff video.
+**This is not counting the already released Rare Mythicals at the time, those being [[Rare G'joob]], [[Rare Strombonin]] and [[Rare Yawstrich]].
+*For some reason, Buzzinga along with [[Anglow]] use their Mythical Island sounds for the [[Memory Game]] and [[Book of Monsters]] instead of their original Island sounds.
+*Although the journey to [[Mythical Island]] is described as "one-way," Buzzinga is able to open supersonic interdimensional highways, allowing it to leave Mythical Island, unlike other Monsters.
+*According to its concept art, Buzzinga was originally going to be in the same family as [[Bulbo]] and [[Arackulele]].
+*It is the only Monster to get its Rare, Epic and Monsterling variant within the same year.
+*According to [[Epic shLep]]'s bio, Buzzingas gather nectar from the Stablo Mjehurića for a "bedazzled ruler."
+
+{{Navbox Monsters|Mythical|Single}}
+[[Category:3 Beds]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Common Monsters]]
+[[Category:Fire Haven]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Mythical Element]]
+[[Category:Mythical Island]]
+[[Category:Mythical Monsters]]
+[[Category:Single Element Monsters]]
+[[ru:Бузчела]]

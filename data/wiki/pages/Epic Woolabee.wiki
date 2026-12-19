@@ -1,0 +1,159 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Air
+|element2                 = Cold
+|element3                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2024-02-14
+|release version          = 4.1.3
+|island(s)                = {{IslandsList|Fire Oasis|Amber Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Glowl|Floogull|Incisaur|Drummidary|Cold Globe|Reflecting Pool|Swurlee Tree}}
+|buying price gem         = 750
+|unlock price key         = 7
+|unlock price relic       = 24
+|selling price coin       = 562,500
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Aireease|Dahoo|Filq|Hithrunn|Khnum|Kryso|Mallos|Manaard|Tethera|YanTan}}
+|first discovered         = Super M
+|regular version          = {{Imagelink|Woolabee}}
+|rare version             = {{Imagelink|Rare Woolabee}}
+}}
+{{Quote|When Monsters are having trouble getting to sleep, they're frequently invited to picture a flick of [[Woolabee|Woolabees]] leaping over a fence, and counting them as they pass. Imagine the Monster World's collective surprise, then, to discover an extra special [[Woolabee]] invading their waking thoughts... and pastures! This empyrean [[Fire Monsters|Fire]] [[Epic Monsters|Epic]] looks as if it belongs among the orbs of the firmament, and its dreamy string-plucking birds have the plumage to match. If one locks eyes with an Epic Woolabee, it's said you can glimpse visions of an [[Magical Nexus|outlandish domain set against an impossible starscape]], and reachable only by walking the [[Stair Shaper|steps of the special stair]].|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Fire Oasis]] and [[Amber Island]]. It was added alongside [[Piplash]], [[Vhenshun]], [[Rare Boo'qwurm]], and [[Epic Sox]] on February 14th, 2024, during [[version 4.1.3]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Whaddle]] and [[Boskus]]. By default, its breeding time is 1 day and 19 hours long. As a Fire Triple-Elemental, {{PAGENAME}} has a fairly high Coin production, though [[Sneyser]] is recommended. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Woolabee]] or a [[Rare Woolabee]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 19 hours long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Whaddle|Boskus}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Glowl|9||Floogull|9|{{LikesIslands|Amber Island}}|Incisaur|9|{{LikesIslands|Amber Island}}|Drummidary|9|{{LikesIslands|Amber Island|mystery=true}}|Cold Globe|16|{{LikesIslands|Fire Oasis}}|Reflecting Pool|6|{{LikesIslands|Fire Oasis}}|Swurlee Tree|17|{{LikesIslands|Fire Oasis|mystery=true}}}}
+
+''Note: On Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Fire Oasis====
+{{IncomeTable|Coins
+|22|27|33|38|44|10,464
+|35|43|52|61|70|16,443
+|54|67|81|94|108|25,412
+|71|88|106|124|142|33,634
+|88|110|132|154|176|41,856
+|105|131|157|183|210|50,078
+|122|152|183|213|244|58,300
+|141|176|211|246|282|67,269
+|158|197|237|276|316|75,491
+|175|218|262|306|350|83,713
+|192|240|288|336|384|91,935
+|209|261|313|365|418|100,157
+|228|285|342|399|456|109,126
+|245|306|367|428|490|117,348
+|262|327|393|458|524|125,680
+|275|343|412|481|550|131,964
+|286|357|429|500|572|137,190
+|294|367|441|514|588|141,114
+|300|375|450|525|600|143,993
+|303|378|454|530|606|145,577
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.46|3.08|3.69|4.31|4.92|3
+|2.64|3.30|3.96|4.62|5.28|3
+|2.73|3.42|4.10|4.79|5.46|3
+|2.82|3.53|4.23|4.94|5.64|3
+|2.93|3.66|4.40|5.12|5.85|3
+|3.03|3.80|4.55|5.31|6.06|4
+|3.14|3.92|4.71|5.49|6.27|4
+|3.24|4.05|4.86|5.67|6.48|4
+|3.36|4.20|5.04|5.88|6.72|4
+|3.47|4.34|5.21|6.06|6.93|4
+|3.59|4.49|5.39|6.28|7.18|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|5
+|3.98|4.97|5.97|6.97|7.96|5
+|4.13|5.16|6.2|7.23|8.26|5
+|4.26|5.32|6.39|7.45|8.52|5
+|4.41|5.51|6.61|7.72|8.82|5
+|4.58|5.72|6.87|8.02|9.16|5
+|4.73|5.91|7.09|8.28|9.46|5
+|4.89|6.11|7.34|8.56|9.78|5
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Pixolotl|1|Epic Bona-Petite|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicWoolabeeIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicWoolabee.gif|[[Mute]]d Epic Woolabee
+EpicWoolabeeEvolution.gif|[[Evolution]] animation
+Epic Woolabee Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Woolabee Release Promo.png|Release Promo
+Epic Woolabee Teaser.png|Teaser in a "Long Distance" promotion
+</gallery>
+===Concept Art===
+<gallery>
+Epic Woolabee Concept Art.png|Concept art 1
+Epic Woolabee Concept Art 2.png|Concept art 2
+Epic Woolabee Concept Art 3.png|Concept art 3
+Epic Woolabee Concept Art 4.png|Concept art 4
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last Epic Triple-Element Monster to added to [[Fire Oasis]].
+**Oddly enough, it released before any Epic Fire Triple-Element Monsters were released on [[Fire Haven]].
+*{{PAGENAME}} was teased in a "[[Long Distance]]" promotion that featured [[Rare Woolabee|its Rare variant]] and [[Rare Cybop]] a day before its release.
+*{{PAGENAME}}'s bio mentions 'an outlandish domain set against an impossible starscape, and reachable only by walking the steps of the special stair'. At the time of its release, it was unknown what the bio was meant to be describing, but later, it was revealed to be a teaser for [[Magical Nexus]].
+**{{PAGENAME}}'s design is based on Magical Nexus, which was being developed at the same time. The pattern on its face is the same as the pattern seen on the [[Stair Shaper]], and it has the orbs of the [[Magical Monsters]] surrounding it.
+*{{PAGENAME}} currently has the longest breeding time of any Epic Triple-Element Monster, at 43 hours.
+
+{{Navbox Monsters|Fire|Triple|Epic}}
+[[Category:Fire Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Air Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Fire Oasis]]
+[[Category:Epic Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Amber Island]]
+[[Category:3 Beds]]
+[[ru:Шерстибель#Эпический]]

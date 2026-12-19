@@ -1,0 +1,118 @@
+{{Infobox Monster 
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Feast-Ember
+|class              = Epic
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2021-11-24
+|release version    = 3.3.2
+|available          = Level 9
+|island(s)          = {{IslandsList|Fire Haven|Fire Oasis|Seasonal Shanty}}
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Gobbley Inflatable|Monster Scareglowls|Carnivorous Cornucopia|Oversized Pies}}
+|buying price gem   = '''Haven/Oasis:'''<br>1,000
+|buying price gem 2 = '''Seasonal:'''<br>1,225
+|selling price coin = 750,000
+|placement xp       = 220,000
+|monster names      = {{List|infobox=True|Aspazeea|Basile|Dopsiss|Dreeyon|Grimby|Perrault|Puttel|Tremayn|Tsikell|Yexian}}
+|first discovered   = AimeePlaysMSM
+|regular version    = {{Imagelink|Gobbleygourd}}
+|rare version       = {{Imagelink|Rare Gobbleygourd}}
+}}
+{{Quote|For as long as anyone can remember, the prideful Epic Gobbleygourd has been complaining about special 'passengers' that ride around in the gourd shaped like a miniature carriage on its back. Are they wayward [[Crumpler Tree|Crumplings]]? A product of the [[Epic Monsters|Epic]] [[Seasonal Monsters|Seasonal's]] overactive imagination? No one's totally sure. The Epic Gobbleygourd insists that the passengers are traveling to a fancy shindig, and that they refer to their host as the 'fairy Gobbmonster' tasked with protecting them from the outside world.  Don't ever let it know, but some contend that the Monster secretly cares for the tiny creatures - even sprouting eyes on its tail to keep a watch on their well-being.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] Seasonal Monster that celebrates the [[Feast-Ember]] season and is found on [[Fire Haven]], [[Fire Oasis]], and [[Seasonal Shanty]]. It was added on November 24th, 2021, during [[version 3.3.2]]. As an Epic Seasonal Monster, it is only available at certain times across all islands. It is best obtained by breeding, which the combination varies from island to island. By default, its breeding time is 1 day, 3 hours, and 11 minutes long. {{PAGENAME}} does not have a high coin production.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Jam Boree]] and [[Clavavera]]. {{PAGENAME}} has a decent coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Fire Haven|Tring|Flowah|Top}}
+{{BreedingCombo/Entry|island=Fire Oasis|Sneyser|Boskus|note=Can also result in an [[Epic Cherubble]] if available}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Jam Boree|Clavavera|End}}
+
+===Availability===
+{{Availability|Epic Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Gobbley Inflatable|9||Monster Scareglowls|9||Carnivorous Cornucopia|9||Oversized Pies|9|{{LikesIslands|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|12|15|18|21|24|2,866
+|16|20|24|28|32|4,504
+|22|27|33|38|44|6,961
+|29|36|43|50|58|9,213
+|38|47|57|66|76|11,465
+|48|60|72|84|96|13,717
+|56|70|84|98|112|15,969
+|65|81|97|113|130|18,426
+|73|91|109|127|146|20,678
+|81|101|121|141|162|22,930
+|89|111|133|155|178|25,182
+|97|121|145|169|194|27,434
+|106|132|159|185|212|29,891
+|114|142|171|199|228|32,143
+|122|152|183|213|244|32,425
+|128|160|192|224|256|36,146
+|133|166|199|232|266|37,577
+|137|171|205|239|274|38,652
+|140|175|210|245|280|39,441
+|142|177|213|248|284|39,875
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+==Gallery==
+<gallery>
+EpicGobbleygourdIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicGobbleygourd.gif|[[Mute]]d Epic Gobbleygourd
+Epic Gobbleygourd Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Gobbleygourd Release Promo.jpg|Release Promo
+Feast-Ember 2021 Login Screen.png|[[Login Screen]] Teaser (above the m, to the left of Rare Gobbleygourd)
+Sticker 160 (Stick(l)er for Detail).png|Sticker 160 (Stick(l)er for Detail)
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was teased in the Feast-Ember 2021 Trailer, A 'Caws' for Celebration.
+**It was also teased in the loading screen. (Next to Rare Gobbleygourd)
+**It was also teased again in the mailbox. In a Promotion for [[Rare Gobbleygourd]], it stated that Rare Gobbleygourd "fears it may soon be upstaged". This hinted towards the Arrival of {{PAGENAME}}.
+*When {{PAGENAME}} first released, it used the same idle animation as its Common and Rare counterparts. This has been fixed as of November 29th, 2021.
+**Strangely, its singing animation on Oasis appears to be reused from Haven. Unlike [[Epic Punkleton]] on Gold Island, it appears out of sync with its sound.
+**Prior to the fix, {{PAGENAME}} would play its idle animation once on Shanty, before singing.
+*{{PAGENAME}}'s bio and design is based off of Cinderella. Fairy Godmother is Fairy Gobbmonster, it has a pumpkin carriage, it suggests the "Little Passengers" are going to a fancy shindig (like the Prince's ball/party", and the social media announcement of it being able to buy/breed says that you can "Keep it after midnight", unlike the magic from Cinderella.
+**Coincidentally, [[T-Rox/Battle|T-Rox's]] Cinderfella costume was available the week {{PAGENAME}} released.
+*The gourd on {{PAGENAME}}'s back seems to cause it annoyance, as seen prominently in [[Seasonal Shanty]] when it occasionally bounces, making {{PAGENAME}} look back at it with irritation.
+*{{PAGENAME}} is the first Epic Aux. Seasonal Monster to be released.
+*In the Book of Monsters, {{PAGENAME}} is noticeably bigger than its common and rare counterparts.
+*{{PAGENAME}} seems to be based on a peacock, because of its feathers. It may also be a nod to the ocellated turkey, a species of turkey known for its vibrant feathers and tail, like the peacock.
+*{{PAGENAME}} is the only Epic Monster in the game to have a worse Coin generation rate than its Rare version.
+
+{{Navbox Monsters|Seasonal|Aux|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Fire Haven]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:1 Bed]]
+[[ru:Кулдыкалабас#Эпический]]

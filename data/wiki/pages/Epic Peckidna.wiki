@@ -1,0 +1,109 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Earth
+|element2           = Bone
+|class              = Epic
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2026-05-13<br>2026-05-20 (first availability)
+|release version    = 5.4.0
+|island(s)          = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Ti|Sweetstreamz Tree|Floofy Nest|Odd-o-Mobile}}
+|buying price gem   = 500
+|transpose price gem= 20
+|selling price coin = 375,000
+|selling price shard= '''Nexus:'''<br>7,000
+|placement xp       = 5,000
+|monster names      = {{List|infobox=True|Brea|Denzseni|Dilbit|Idga|Nemutteb|Ozzo|Pinturri|Skama|Stiskilto|Tutarra}}
+|first discovered   = Sinister Mister
+|regular version    = {{Imagelink|Peckidna}}
+|rare version       = {{Imagelink|Rare Peckidna}}
+}}
+{{Quote|Oh my! What striking bones! This cave-diving master spends its days delving the depths of [[Bone Island]] with a dual purpose. The Epic Peckidna's affinity with the [[Bone Element]] runs so deep, it lives with a condition known as "ossus eruptus", where the skeleton tries to leap out of the body! Its spine-tacular eruptions need to be constantly worn down, or they will continue to grow larger and longer. Burrowing and tunneling its way through the dense cave systems of the underground, the [[Epic Monsters|Epic]] [[Magical Monsters|Magical]] files down the sharper protrusions. These excavations uncover Chromeleon [[critters]] who accompany Epic Peckidna, gnawing away at the largest of its spines. Their meticulous maintenance helps create the Monster's characteristic melody as they pluck away.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Epic Monsters|Epic]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Epic Mimic]] and [[Epic shLep]] on May 13th, 2026, during [[version 5.4.0]], though it was first made available on May 20th, 2026. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Uuduk]] and [[Fwog]]. By default, its breeding time is 1 day, 22 hours, and 15 minutes long. Although an Epic Monster, {{PAGENAME}} still does not have high Coin production. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by transposing by spending 20 Diamonds ({{Diamonds}}) once fed to level 18. Its transposing time is 2 days, 16 hours, and 15 minutes long. Unlike Bone Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Uuduk|Fwog}}
+
+===Availability===
+{{Availability|Epic Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Ti|10||Sweetstreamz Tree|23||Floofy Nest|24||Odd-o-Mobile|15|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|11|13|16|19|22|722
+|17|21|25|29|34|1,135
+|27|33|40|47|54|1,753
+|35|43|52|61|70|2,321
+|44|55|66|77|88|2,888
+|53|66|79|92|106|3,455
+|61|76|91|106|122|4,023
+|71|88|106|124|142|4,641
+|79|98|118|138|158|5,209
+|88|110|132|154|176|5,776
+|97|121|145|169|194|6,343
+|105|131|157|183|210|6,911
+|115|143|172|201|230|7,529
+|123|153|184|215|246|8,097
+|132|165|198|231|264|8,672
+|139|173|208|243|278|9,105
+|144|180|216|252|288|9,466
+|148|185|222|259|296|9,736
+|151|188|226|264|302|9,935
+|153|191|229|267|306|10,044
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+<gallery>
+EpicPeckidnaIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicPeckidna.gif|[[Mute]]d Epic Peckidna
+Epic Peckidna Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Peckidna Release Promo.png|Release Promo
+May 2026 Lookahead - Epic Peckidna Design Hint.png|May 2026 Lookahead Design Hint
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the first Impure Double-Element Epic Magical Monster to be released in the game.
+*{{PAGENAME}}'s design was first teased in the May 2026 Lookahead video, where its Chromeleon [[critters]] were shown, while {{PAGENAME}} itself was not shown. Instead, the silhouette of Common [[Peckidna]] took its place.
+*Epic Peckidna currently has a bug where its tail will disappear when muted.
+*Epic Peckidna's bio may be a reference to a [[wikipedia:The_Simpsons|''The Simpsons'']] episode "[[wikipedia:22 Short Films About Springfield|22 Short Films About Springfield]]". In the episode, Dr. Nick mentions "bonus eruptus," a disorder where the skeleton leaps out of the mouth and escapes the body, similarly to what is described in the Monster's bio.
+
+{{Navbox Monsters|Magical|Double|Epic}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Bone Element]]
+[[Category:Bone Island]]
+[[Category:Double Element Monsters]]
+[[Category:Earth Element]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Monsters with Families]]
+[[Category:Vocalist Monsters]]
+[[ru:Тукидна#Эпическая]]

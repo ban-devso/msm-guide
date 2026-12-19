@@ -1,0 +1,192 @@
+{{Infobox Monster
+|title                 = Yooreek
+|image                 = <gallery>
+Yooreek.png|Normal
+Yooreek Playing.png|Tongue Out
+</gallery>
+|element1              = Plasma
+|element2              = Shadow
+|element3              = Mech
+|class                 = Ethereal
+|egg                   = {{Egg|Yooreek}}
+|msm portrait          = Yooreek
+|release date          = 2023-10-11
+|release version       = 4.1.0
+|island(s)             = {{IslandsList|Ethereal Workshop|Plasma Islet|Mech Islet|Shadow Islet}}
+|available             = Level 19
+|beds required         = 15
+|size                  = 2 x 2
+|synthesis             = {{SimpleSynthesisCombo|Plasma|Shadow|Mech}}
+|breeding time         = {{BreedingTime}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|Gaddzooks|Ghazt|Whisp|Nebulob|Reebro|Arackulele|Grumpyre|Fandhul|Crumpler Tree|Macho Monument|Yum Yum Tree}}
+|liked by              = {{LikesList|Meebkin|Whisp|Nebulob|Reebro|Bellowfish|Dragong|Grumpyre|Rare Yooreek}} 
+|buying price gem      = '''Workshop:'''<br>1,500
+|buying price gem 2    = '''Islets:'''<br>3,000
+|selling price shard   = '''Workshop:'''<br>200
+|selling price shard 2 = '''Islets:'''<br>500
+|synthesis price shard = 2,500
+|dish-harmonization price shard = 6,000
+|placement xp          = 200,000
+|monster names         = {{List|infobox=True|Archi|Hiero|Miideez|Rakyuse|Schmel|Stank|Thruppust|Troovee|Tunks|Votiv}}
+|first discovered      = G'joob that dude
+|rare version          = {{Imagelink|Rare Yooreek}}
+}}
+{{Quote|Yooreek… uh… what's the story behind this Monster? It seems to possess an organic exterior, but the sound it produces definitely evokes something more robotic. Perhaps this trait is 'inherited' from auditory residue from former residents of the Workshop. This Ethereal and [[Gaddzooks]] appear to have a lot of genetic programming in common, but the quirks of the attunement and synthesis processes have resulted in markedly different final products. It matters little to these two, who savor each other's company and really 'click' musically.|Monster Bio}}
+
+==Description==
+'''Yooreek''' (/juːˈriːk/ yoo-REEK) is a Triple-Element Ethereal Monster that is found on [[Ethereal Workshop]], [[Plasma Islet]], [[Mech Islet]], and [[Shadow Islet]]. It was added alongside [[Meebkin]], [[Blarret]], [[Gaddzooks]], and [[Auglur]] on October 11th, 2023, during [[version 4.1.0]]. As a Triple-Element Ethereal on Ethereal Workshop, it is obtained by successfully extracting the energies of a [[Plasma Element|Plasma]] [[Meebs|Meeb]], a [[Shadow Element|Shadow]] Meeb, and a [[Mech Element|Mech]] Meeb, using the [[Synthesizer]] by spending 2,500 Shards ({{Shards}}). Its successful synthesis time is 1 day and 6 hours long. As a Triple-Element Ethereal, Yooreek does not have a high Shard production. The [[Goals|Goal]] for placing your first Yooreek rewards the player with 100 Shards ({{Shards}}).
+
+On [[Plasma Islet]], [[Mech Islet]], and [[Shadow Islet]], Yooreek can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 1 day and 6 hours long. As a Triple-Element Ethereal Monster, Yooreek has a decent Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Audio Samples:
+
+Higher voice (Memory Game): [[File:Yooreek Memory Sample.mp3]]
+
+Lower voice: [[File:Yooreek Deep Sound.mp3]]
+
+Instrument: Distorted vocal synthesizer
+
+Yooreek sings with both a deep, distorted synth (for its first track) and a higher pitched synth (for its second track). There is also an occasional electric guitar sound that accompanies the synth coming from an unknown source.
+
+=== Song Table: ===
+{| class="mw-collapsible mw-collapsed fandom-table"
+!Islands
+!Notes
+|-
+|{{Ethereal Workshop|size=135px}}
+[[Ethereal Workshop]]
+|
+* '''Track 1:''' D4, B3 C♯4 D4, B3 C♯4 D4 C♯4 B3, D4, B3 C♯4 D4, C♯4, B3, G3 F♯3.
+
+* '''Track 2:''' B4 C♯5 D5, B4 C♯5 D5, B4 C♯5 D5 E5 F♯5 E5 E5, D5 E5 F♯5, D5 E5 F♯5, D5 E5 E5 D5 C♯5 D5 D5 C♯5.
+* '''Track 3:''' B4...
+|-
+|[[Plasma Islet]]
+|'''TBA'''
+|-
+|[[Mech Islet]]
+|'''TBA'''
+|-
+|[[Shadow Islet]]
+|'''TBA'''
+|}
+
+{{VSTHeader}}
+;Main
+VST: Sugar Bytes - Aparillo<br>
+Path: Vocal<br>
+Preset: Present SB ''(modified)''
+
+;Effects
+VST: kHs Pitch Shifter, kHs Format Filter
+
+There are other samples in Yooreek's tracks that have yet to be determined.
+
+==Synthesizing==
+Yooreek is only available for purchase or synthesizing on [[Ethereal Workshop]]. This requires using three [[Meebs]] in the [[Synthesizer]] attuned to the Elements of [[Plasma Element|Plasma]], [[Shadow Element|Shadow]], and [[Mech Element|Mech]], with each Meeb carrying one Element.
+{{SynthesisCombo|Plasma|Shadow|Mech}}
+
+===Used in Synthesis===
+{{UsedInSynthesis}}
+{{UsedInSynthesis/Entry|Crystal|Whaill}}
+{{UsedInSynthesis/Entry|Poison|Vhenshun|End}}
+
+==Likes==
+{{MonsterLikes|Yooreek|Gaddzooks|19|{{LikesIslands|Ethereal Workshop|Plasma Islet|Mech Islet}}|Ghazt|19|{{LikesIslands|Plasma Islet}}|Whisp|19|{{LikesIslands|Plasma Islet|Shadow Islet}}|Nebulob|19|{{LikesIslands|Plasma Islet|Mech Islet}}|Reebro|19|{{LikesIslands|Mech Islet}}|Arackulele|19|{{LikesIslands|Mech Islet|Shadow Islet}}|Grumpyre|19|{{LikesIslands|Shadow Islet}}|Fandhul|19|{{LikesIslands|Shadow Islet|mystery=true}}|Crumpler Tree|19|{{LikesIslands|Ethereal Workshop}}|Macho Monument|23|{{LikesIslands|Ethereal Workshop}}|Yum Yum Tree|18|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+Mystery Like ({{Mystery Like}}) of '''Yooreek''' varies by Island:
+*[[Yum Yum Tree]] on {{Ethereal Workshop}}
+*[[Nebulob]] on {{Plasma Islet}}
+*[[Arackulele]] on {{Mech Islet}}
+*[[Fandhul]] on {{Shadow Islet}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Yooreek|Meebkin|{{LikesIslands|Ethereal Workshop|Plasma Islet|Shadow Islet}}|Whisp|{{LikesIslands|Plasma Islet|Shadow Islet}}|Nebulob|{{LikesIslands|Plasma Islet|Mech Islet}}|Reebro|{{LikesIslands|Mech Islet}}|Bellowfish|{{LikesIslands|Mech Islet}}|Dragong|{{LikesIslands|Mech Islet}}|Grumpyre|{{LikesIslands|Shadow Islet}}|Rare Yooreek|}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|32
+|8|10|12|14|16|58
+|11|13|16|19|22|84
+|14|17|21|24|28|110
+|17|21|25|29|34|136
+|20|25|30|35|40|162
+|23|28|34|40|46|188
+|26|32|39|45|52|214
+|29|36|43|50|58|240
+|32|40|48|56|64|266
+|35|43|52|61|70|292
+|38|47|57|66|76|318
+|41|51|61|71|82|344
+|44|55|66|77|88|370
+|47|58|70|82|94|396
+|50|62|75|87|100|422
+|53|66|79|92|106|448
+|56|70|84|98|112|474
+|59|73|88|103|118|500
+|62|77|93|108|124|526
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+YooreekIdle.gif|[[Idle Animations|Idle animation]]
+MutedYooreek.gif|[[Mute]]d Yooreek
+Yooreek Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Concept Art===
+<gallery>
+Yooreek Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+It's All in Your Head - Yooreek Teaser.jpg|Teaser in the "It's All in Your Head" [[Trailers|trailer]]
+Pop Quiz - Yooreek (10.14.23).jpg|Yooreek presenting the Monsterple Choice pop quiz
+Yooreek Shake.gif|Yooreek shaking in a sticker from the My Singing Monsters Official Discord Server
+Sheetmusic Yooreek Workshop1-3.png|Yooreek's music sheet
+Yooreek Shrugging.png|Yooreek shrugging
+</gallery>
+
+==Notes==
+*Yooreek's name is a pun on "'''Eurek'''a," as acknowledged in its bio, the first page of the Synthesizer tutorial, and the fact that it is the first of the [[Ethereal Workshop]] Monsters in terms of stability.
+**Coincidentally, Yooreek's name is similar to one of [[Rare Riff]]'s possible Monster names, that being '''Yooreka'''.
+*Yooreek was the only:
+**Ethereal Workshop Monster to be teased in the Ethereal Workshop trailer, but ''not'' outside the My Singing Monsters YouTube channel.
+**Monster alongside [[Blarret]] on [[Ethereal Workshop]] Wave 1 to not play together during release.
+*Yooreek and Gaddzooks are related. This is likely because the two share similar naming conventions, with both "Eureka" and "Gadzooks" used when one is surprised, although the former sounds more positive than the latter.
+**This is also reflected in their appearance. They both have bumpy skin, are orange and turquoise in color, and they both have "necks" with "heads" that only have one mouth (though Yooreek has only one, while Gaddzooks has two).
+*In the "My Singing Monsters - 4.1 Update Showcase" livestream on the official My Singing Monsters Youtube channel, Monster-Handler Matt hinted at Yooreek using some of [[Wubbox]]'s auditory residue to create its robotic sound, given how Monster-Handler Matt also hinted at [[Galvana]], the electricity Celestial, inhabited the Workshop in the past to create Wubbox itself.
+*Yooreek has a similiar body plan to the [https://subnautica.fandom.com/wiki/Pengwing Pengwings] from Subnautica. Specifically, they both have their mouths on top of their heads and have four eyes in similar locations.
+*According to the second episode of the second season of [[Quick Questions]], Yooreek uses ''both'' mouths to eat treats, with the bigger mouth grinding them up into crumbs, while the smaller mouth ingests it like normal.
+**Yooreeks are known to be picky eaters, preferring their treats plain, using their bigger mouths to filter and eject certain aspects before they are ingested by their smaller mouths. For example, if Yooreek eats a cupcake, its larger mouth will filter the sprinkles as it grinds up the cupcake to spit the sprinkles out afterwards.
+*On Ethereal Workshop, Yooreek's first track can be heard in [[Pentumbra]]'s second track.
+*Yooreek is the first Ethereal Monster to be on four separate Islands, not counting [[Mirror Islands|Mirror Natural Islands]] or [[the Colossingum]].
+*With an instability of 6, Yooreek is by far the most stable Triple-Element Ethereal, since its combination has three of the most stable Elements, thus having the highest success rate in synthesizing.
+**It is currently unknown as to why Fung Pray, who has an instability of 20, can thrive on Ethereal Island, yet Yooreek cannot, despite the latter having a way less instability level than the former.
+
+{{Navbox Monsters|Ethereal|Triple}}
+[[Category:2x2 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Element]]
+[[Category:Mech Islet]]
+[[Category:Plasma Element]]
+[[Category:Common Monsters]]
+[[Category:Plasma Islet]]
+[[Category:Shadow Element]]
+[[Category:Shadow Islet]]
+[[Category:Triple Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Эврик]]

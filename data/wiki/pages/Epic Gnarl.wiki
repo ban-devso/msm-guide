@@ -1,0 +1,154 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Plant
+|element2                 = Earth
+|element3                 = Water
+|element4                 = Cold
+|element5                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2026-04-08
+|release version          = 5.3.2
+|island(s)                = {{IslandsList|Bone Island|Amber Island|Mirror Bone Island}}
+|available                = Level 9
+|beds required            = 5
+|size                     = 2 x 2
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|breeding                 = {{BreedingCombosInfobox}}
+|likes                    = {{LikesList|Flum Ox|Ziggurab|Rootitoot|Edamimi|Kab's Wax|Innertuba|Macho Monument}}
+|buying price gem         = 1,750
+|unlock price key         = 10
+|unlock price relic       = 24
+|selling price coin       = 1,312,500
+|selling price relic      = '''Amber:'''<br>30
+|placement xp             = 360,000
+|monster names            = {{List|infobox=True|Baobau|Braidunn|Daurold|Eyebharr|Gnardog|Groofalla|Mawgnuh|O'nru|Shudduk|Tchor'tchu|Tortuzza}}
+|first discovered         = Ryan Wilson
+|regular version          = {{Imagelink|Gnarls}}
+|rare version             = {{Imagelink|Rare Gnarls}}
+}}
+{{Quote|Epic... Gnarl? Gnarl, singular? That's right! Rather than being a distinct subspecies of the [[Gnarls|Plant Top Boss]], this Monster is the outcome of a one-in-a-million chance that an individual from the Common Quint species never seeks a partner and instead strikes out on its own. This life-path diverges from the typical Gnarls experience like a branch from a great trunk. As it draws more nutrients from its environment, its two eyes merge into a single oculus, although it unsettlingly retains dual irises. Since the solo Gnarl doesn't need to share resources with a partner, it's able to convert some of the vine-like parts of its body to become sturdy arms and legs. Eventually, these 'barkly' bits also climb upwards and picturesquely frame the Gnarl's corolla, creating a silhouette that gives this Monster its second name - the Heartwood Tree. Does this solitary existence mean that the Epic Gnarl is lonely? It has no shortage of fellow [[Plant Element|Plant-Elementals]] to socialize with, but as it beholds other Gnarls in its habitat, the feeling must be just a smidge bittersweet.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quint-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Bone Island]] and [[Amber Island]]. It was added alongside [[Rare Piplash]] on April 8th, 2026, during [[version 5.3.2]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Plinkajou]] and [[Peckidna]]. By default, its breeding time is 1 day and 23 hours long. As an Epic Quint-Element Monster, {{PAGENAME}} has the best Coin production on [[Bone Island]]. Also note that Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Gnarls]] or a [[Rare Gnarls]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 23 hours long. {{PAGENAME}} has a high Relic production compared to other Monsters on Amber Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Plinkajou|Peckidna}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+===Availability===
+{{Availability|Fire Expansion}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Flum Ox|9||Ziggurab|9|{{LikesIslands|Amber Island}}|Rootitoot|9|{{LikesIslands|Amber Island}}|Edamimi|9|{{LikesIslands|Amber Island|mystery=true}}|Kab's Wax|16|{{LikesIslands|Bone Island}}|Innertuba|20|{{LikesIslands|Bone Island}}|Macho Monument|23|{{LikesIslands|Bone Island|mystery=true}}}}
+
+''Note: [[Flum Ox]] is only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness. On [[Amber Island]], all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Bone Island====
+{{IncomeTable|Coins
+|41|51|61|71|82|30,659
+|64|80|96|112|128|48,178
+|100|125|150|175|200|74,458
+|132|165|198|231|264|98,547
+|164|205|246|287|328|122,636
+|196|245|294|343|392|146,725
+|228|285|342|399|456|170,814
+|264|330|396|462|528|197,094
+|296|370|444|518|592|221,183
+|328|410|492|574|656|245,272
+|360|450|540|630|720|269,361
+|392|490|588|686|784|293,450
+|428|535|642|749|856|319,730
+|460|575|690|805|920|343,819
+|492|615|738|861|984|368,230
+|517|646|775|904|1,034|386,641
+|538|672|807|941|1,076|401,952
+|553|691|829|967|1,106|413,448
+|564|705|846|987|1,128|421,883
+|570|712|855|997|1,140|426,523
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|3.24|4.05|4.86|5.67|6.48|4
+|3.46|4.33|5.21|6.06|6.93|4
+|3.58|4.49|5.38|6.27|7.17|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|4
+|3.97|4.96|5.97|6.96|7.95|4
+|4.11|5.15|6.17|7.20|8.22|5
+|4.26|5.32|6.39|7.46|8.52|5
+|4.41|5.52|6.62|7.73|8.82|5
+|4.56|5.70|6.84|7.98|9.12|5
+|4.72|5.91|7.10|8.27|9.45|5
+|4.89|6.12|7.33|8.56|9.78|5
+|5.07|6.35|7.61|8.88|10.14|6
+|5.24|6.54|7.86|9.17|10.47|6
+|5.42|6.76|8.13|9.48|10.83|6
+|5.61|7.02|8.42|9.82|11.22|6
+|5.80|7.26|8.71|10.15|11.61|6
+|6.00|7.50|9.00|10.50|12.00|6
+|6.23|7.79|9.35|10.89|12.46|7
+|6.44|8.04|9.66|11.27|12.87|7
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+<gallery>
+EpicGnarlIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicGnarl.gif|[[Mute]]d Epic Gnarl
+EpicGnarlEvolution.gif|[[Evolution]] animation
+Epic Gnarl Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Gnarl Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Epic Gnarl was the final:
+**Epic [[Fire Monsters|Fire Monster]] released to the game. 
+**Fire Monster in general to release in the franchise.
+**Monster released on [[Amber Island]].
+*Epic Gnarl was first teased in the [https://www.youtube.com/watch?v=0LJeynwbP3s April 2026 Lookahead video] through design hints featuring four different plants as possible inspirations; a white oak tree, a butterfly weed, a coffee plant, and bittersweet vines, the plant it's based on.
+*Epic Gnarl is the first, and currently only variant to not technically follow the conventional formula for Monster variants (Epic or Rare in front of the exact Monster's name), as it is called an Epic Gnarl rather than Epic Gnarl''s''.
+*Epic Gnarl’s design is apparently based off of its concept art; this was made apparent in MPG's [https://m.youtube.com/watch?v=CZWYA2Wwopw My Singing Monsters Concept Art reveal] video, where some concept art for [[Gnarls]] was censored with a black box, with the written text '''"Spoiler :p"''', as the video came out before Epic Gnarl’s release. What this concept art of Gnarls looked like (and therefore inspired the design of Epic Gnarl) is currently unknown.
+*Just like Common Gnarls, Epic Gnarl is a reference to musician [[wikipedia:Gnarls Barkley|Gnarls Barkley]]. With Epic Gnarl, this reference is through its bio's mentioning of "Barkly Bits."
+*Epic Gnarl is tied with [[Epic Mimic]] for having the highest Coin Production Rate out of any Monster in the game.
+*Epic Gnarl is the only Monster whose evolution success time in the [[Crucible]] is less than its failure time (when using [[Rare Gnarls]]).
+
+{{Navbox Monsters|Fire|Quint|Epic}}
+[[Category:2x2 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Amber Island]]
+[[Category:Bone Island]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Epic Monsters]]
+[[Category:Fire Element]]
+[[Category:Fire Monsters]]
+[[Category:Plant Element]]
+[[Category:Quint Element Monsters]]
+[[Category:Water Element]]
+[[Category:Vocalist Monsters]]
+[[ru:Ньарлы#Эпический]]

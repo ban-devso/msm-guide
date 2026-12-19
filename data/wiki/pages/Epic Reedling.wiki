@@ -1,0 +1,137 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Air
+|element2           = Plant
+|element3           = Earth
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2019-08-14
+|release version    = 2.3.0
+|island(s)          = {{IslandsList|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Water Island|Mirror Earth Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Mi|Innertuba|Reflecting Pool|Spatial Sapling}}
+|buying price gem   = 500
+|selling price coin = 375,000
+|costumes           = {{CostumesList|Can't Stand the Heat}}
+|placement xp       = 11,000
+|monster names      = {{List|infobox=True|Atmosphloot|AyySee|Freezeling|Hyoomid Ditty|Konvektorr|Mercuria|Ohzohn|Thermomate|TootSoot|Zorexo}}
+|first discovered   = onion...
+|regular version    = {{Imagelink|Reedling}}
+|rare version       = {{Imagelink|Rare Reedling}}
+}}
+{{Quote|[[Reedling]]s have a hard time controlling their body temperature. So what's a Monster to do when it inhabits both [[Earth Island|stifling]] [[Fire Haven|heat]] and [[Water Island|chilly depths]]? In true Reedling fashion, you evolve special organs, of course! Epic Reedlings harness the air expelled from their rogue toots with special chitinous carapaces and cable-like tubing that channel it into hot or cool air that circulates across its body.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Epic Monsters|Epic Monster]]. It was added on August 14th, 2019, during [[version 2.3.0]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 17 hours long. Although an Epic Monster, {{PAGENAME}} still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Water Island|Spunge|Fwog|Top}}
+{{BreedingCombo/Entry|island=Earth Island|Thumpies|Shrubb}}
+{{BreedingCombo/Entry|island=Fire Haven|Repatillo|Cybop|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Mi|10||Innertuba|20||Reflecting Pool|6||Spatial Sapling|21|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Can't Stand the Heat|SummerSong}}||35 {{Diamonds}}||65,625 {{Coins}}||July 12th, 2023<bR>{{Version|3.9.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 12| 15| 18| 21| 24| 4,320
+| 20| 25| 30| 35| 40| 6,912
+| 29| 36| 43| 50| 58|10,368
+| 39| 48| 58| 68| 78|13,824
+| 48| 60| 72| 84| 96|17,280
+| 57| 71| 85| 99|114|20,736
+| 68| 85|102|119|136|24,192
+| 77| 96|115|134|154|27,648
+| 87|108|130|152|174|31,104
+| 96|120|144|168|192|34,560
+|105|131|157|183|210|38,016
+|116|145|174|203|232|41,472
+|125|156|187|218|250|44,928
+|135|168|202|236|270|48,384
+|144|180|216|252|288|51,840
+|150|187|225|262|300|54,432
+|156|195|234|273|312|56,608
+|161|201|241|281|322|58,306
+|165|206|247|288|330|59,472
+|167|208|250|292|334|60,068
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Poewk|1|Epic Dwumrohl|1|Epic Gheegur|1|Epic Astropod|1|Epic Fleechwurm|1|Epic Monculus|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicReedlingIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicReedling.gif|[[Mute]]d Epic Reedling
+Epic Reedling Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Reedling Release Promo.png|Release Promo
+Epic Reedling Teaser.gif|Teaser
+Epic Reedling Social Spotlight Teaser.png|Teaser promotion
+</gallery>
+
+===Other===
+<gallery>
+Temperature Sensitive Epic Reedling.png|Facebook post revealing Epic Reedling's face, also showing its temperature sensitivity.
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was teased in the SummerSong 2019 Loading Screen as well as in a video posted on Facebook & Twitter on the 13th of August. It was then released on August 14th, 2019.
+*A four-day Epic Rerun event with all previously released Plant Element Epic Monsters was exactly halfway through when {{PAGENAME}} was first released.
+*Epic Reedling's face was first revealed in a [https://www.facebook.com/MySingingMonsters/photos/a.282855425149137/2040003556100973/?type=3&theater Facebook] post and later became available in-game with its Can't Stand the Heat [[Costumes|Costume]] in [[SummerSong]] 2023.
+*{{PAGENAME}} was the last Epic Monster to share its egg design with its [[Reedling|Common variant]] on release. After September 25th 2019, all Rares and Epics had entirely new egg designs.
+*{{PAGENAME}} currently has the shortest breeding time of any Epic Triple-Element Monster, at 17 hours.
+
+{{Navbox Monsters|Natural|Triple|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Air Element]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Natural Monsters]]
+[[Category:Water Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Fire Haven]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[ru:Зелынка#Эпическая]]

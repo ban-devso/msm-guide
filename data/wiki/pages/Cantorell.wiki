@@ -1,0 +1,171 @@
+{{Infobox Monster
+|title               = Cantorell
+|image               = Cantorell.png
+|element1            = Earth
+|element2            = Cold
+|element3            = Faerie
+|class               = Magical
+|egg                 = {{Egg|Cantorell}}
+|msm portrait        = Cantorell
+|release date        = 2019-12-11
+|release version     = 2.3.5
+|island(s)           = {{IslandsList|Faerie Island|Magical Nexus|Mirror Faerie Island}}
+|available           = Level 9
+|beds required       = 3
+|size                = 1 x 1
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Squot|Tree Hut|Inverdigus Fern|Beeyoot Tree}}
+|liked by            = {{LikesList|Squot|Rare Cantorell}}
+|orb incubation time = {{TransposeTime}}
+|transpose price coin= 4,000,000
+|buying price gem    = 300
+|selling price coin  = 168,750
+|selling price shard = '''Nexus:'''<br>4,000
+|costumes            = {{CostumesList|Buckled Caps}}
+|placement xp        = 5,000
+|monster names       = {{List|infobox=True|Chanterelle|CreminiMe|Gruffball|Morul|Porteeny|Portobellow|Rotbelly|Shiitalkay|Trufullup|Trumpit}}
+|first discovered    = edu<3
+|rare version        = {{Imagelink|Rare Cantorell}}
+|epic version        = {{Imagelink|Epic Cantorell}}
+}}
+{{Quote|The Cantorell may seem to be a rather small-statured Monster to the naked eye, but beneath the soil, this fungal fiend grows a far-reaching system of mycelia capable of propagating dozens of clones! As more and more like-minded Cantorell caps emerge from the earth, they often compete for space both physical and musical. It's not uncommon to spot a Cantorell choir growing in a ring-like shape, so that each cap can feel included.|Monster Bio}}
+
+==Description==
+'''Cantorell''' is a Triple-Element [[Magical Monsters|Magical Monster]] that is found on [[Faerie Island]] and [[Magical Nexus]]. It was added on December 11th, 2019, during [[version 2.3.5]]. It is best obtained by breeding [[Squot]] and [[Noggin]]. By default, its breeding time is 16 hours long. As a Triple-Elemental, Cantorell has a somewhat decent Coin production. The [[Goals|Goal]] for placing your first Cantorell rewards the player with 50,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Cantorell is obtained by Transposing by spending 4,000,000 Coins ({{Coins}}) once fed to level 18. Its transposing time is 1 day, 10 hours long. Unlike Faerie Island, Cantorell does not produce Currency on Magical Nexus.
+
+==Song==
+Audio Samples:
+
+Large head (Memory Game): [[File:Cantorell Memory Sample.mp3]]
+
+Small head: [[File:Cantorell Small Head.mp3]]
+
+Voice actors: [[Chris Pollard]] (large head on [[Faerie Island|Faerie]]), [[Matthew Stewart|Matthew J. Stewart]] (small head on all islands and large head on [[Magical Nexus|Nexus]])
+
+On Faerie Island, the large head sings "Winnie Wow Winnie Wow Winnie Wow, Winnie Wow Winnie Wow Winni-" and the small head then interrupts with a deep "Whoa-doh!"
+
+On Magical Nexus, they go "Winnie wow Winnie wow wow Winnie—whoa-no! Winnie Wow Winnie—whoa-no!"
+
+==Breeding==
+'''Cantorell''' requires the Elements of [[Earth Element|Earth]] ({{Earth}}), [[Cold Element|Cold]] ({{Cold}}), and [[Faerie Element|Faerie]] ({{Faerie}}). Breeding combinations are as follows:
+{{BreedingCombo|Squot|Noggin|Top}}
+{{BreedingCombo/Entry|HippityHop|Mammott}}
+{{BreedingCombo/Entry|Drumpler|Floot Fly|End}}
+:''Of these, [[Squot]] + [[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly. [[Drumpler]] + [[Floot Fly]] is a close second, because it has low average times in case of failure.''
+
+Cantorell can also be bred in a breeding failures. Some combinations that result in a Cantorell in a breeding failure include:
+{{BreedingCombo|Cantorell|Rare Cantorell}}
+(Best choice, 100% chance of a Cantorell if [[Rare Cantorell]] is unavailable)
+{{BreedingCombo|Cantorell|Pladdie}}
+(Good choice, very small chance of getting Pladdie, can also result in a [[Owlesque]] if available)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Kayna|Pladdie}}
+{{UsedInBreeding/Entry|Kayna|Rare Pladdie}}
+{{UsedInBreeding/Entry|Pladdie|Owlesque}}
+{{UsedInBreeding/Entry|Bridg-it|Rare Noggin}}
+{{UsedInBreeding/Entry|Bridg-it|Rare Floot Fly}}
+{{UsedInBreeding/Entry|Clavi Gnat|Rare Mammott}}
+{{UsedInBreeding/Entry|Clavi Gnat|Rare Floot Fly}}
+{{UsedInBreeding/Entry|Ziggurab|Rare Noggin}}
+{{UsedInBreeding/Entry|Ziggurab|Rare Mammott}}
+{{UsedInBreeding/Entry|Wimmzies|Epic Boskus}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Cantorell|Squot|9||Tree Hut|17||Inverdigus Fern|25||Beeyoot Tree|8|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Cantorell|Squot||Rare Cantorell|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Cantorell|Buckled Caps|Cloverspell}}||25 {{Diamonds}}||45,875 {{Coins}}<br>5 {{Shards}}||March 13th, 2024<br>{{Version|4.1.4}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|12|15|18|21|24|6,784
+|19|23|28|33|38|10,661
+|29|36|43|50|58|16,476
+|38|47|57|66|76|21,806
+|47|58|70|82|94|27,136
+|56|70|84|98|112|32,466
+|65|81|97|113|130|37,796
+|75|93|112|131|150|43,611
+|84|105|126|147|168|48,941
+|93|116|139|162|186|54,271
+|102|127|153|178|204|59,601
+|111|138|166|194|222|64,931
+|121|151|181|211|242|70,746
+|130|162|195|227|260|76,076
+|139|173|208|243|278|81,477
+|146|182|219|255|292|85,551
+|152|190|228|266|304|88,939
+|156|195|234|273|312|91,483
+|159|198|238|278|318|93,349
+|161|201|241|281|322|94,376
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Scaratar|2}}
+{{ZappingEggs|Vessels|end=True|Ziggurab|1|PongPing|2|Drummidary|1|Tuskski|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+CantorellIdle.gif|[[Idle Animations|Idle animation]]
+MutedCantorell.gif|[[Mute]]d Cantorell
+Cantorell Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 29 (Sticker Symphony).png|Sticker 29 (Sticker Symphony)
+Cantorell (No Pupils).png|Pre-[[version 4.5.2]], where the bigger head's pupils were not rendered in game
+</gallery>
+===Other===
+<gallery>
+Cloverspell 2024 Behind the Facade Sale Promo.jpg|Teaser for Cantorell's Cloverspell Costume in "Behind the Facade" promotion
+Pop Quiz - Cantorell (9.17.22).jpg|Cantorell presenting the Monsterple Choice pop quiz
+National Mushroom Day.png|National Mushroom Day
+</gallery>
+
+==Notes==
+*Cantorell's name is derived from "cantor," a singer of religious music, and "[[wikipedia:Chanterelle|chanterelle]]," a variety of mushroom.
+*In Cantorell's bio, it states that "it's not uncommon to spot a Cantorell choir growing in a ring-like shape." This likely a reference to "fairy rings," which are naturally occurring rings of mushrooms that were once believed to be a site of fairy activity.
+*Cantorell and [[Frondley]] are the only two Magical Triple-Element Monsters to be vocalists.
+*Cantorell and [[Banjaw]] are the only Triple-Element Magicals that have 1x1 size.
+*In episode 5 of Quick Questions with Monster-Handler Tyson, it was confirmed that Cantorell is not rooted into the ground and can waddle around.
+**This is followed by a clip from the Cloverspell 2023 trailer, meaning that this would be known before.
+*Cantorell on [[Magical Nexus]] plays for exactly 4 seconds, making them the Monster that plays the least out of every Monster.
+*The pupils for the main head were not rendered in the game until [[version 4.5.2]].
+*When a Cantorell is [[Mute|muted]], the small head tries to go to sleep but keeps waking up because of the big head snoring. 
+
+{{Navbox Monsters|Magical|Triple}}
+[[Category:1x1 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Common Monsters]]
+[[Category:Faerie Element]]
+[[Category:Faerie Island]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Monsters with Costumes]]
+[[Category:Triple Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Ушемор]]

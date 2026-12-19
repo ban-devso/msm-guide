@@ -1,0 +1,205 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title               = Fung Pray
+|image               = <gallery>
+Fung Pray.png|Normal
+Fung Pray (Glowing).png|Glowing 
+</gallery>
+|element1            = Crystal
+|element2            = Poison
+|class               = Ethereal
+|egg                 = {{Egg|Fung Pray}}
+|msm portrait        = Fung Pray
+|release date        = 2014-08-14
+|release version     = 1.2.9
+|island(s)           = {{IslandsList|Ethereal Island|The Colossingum|Crystal Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available           = Level 9
+|beds required       = 10
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = '''Ethereal:'''<br>{{BreedingTime}}<br>'''Islets:'''<br>{{BreedingTime|Fung Pray (Islets)}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Bellowfish|Flasque|Teeter-Tauter|Gaddzooks|Bottomless Pit|Directions to Nowhere|Cozee Cabin}}
+|liked by            = {{LikesList|Meebkin|Flasque|X'rt|Teeter-Tauter|Rhysmuth|Rare Fung Pray|Epic Boodoo}}
+|buying price gem    = '''Ethereal:'''<br>1,250
+|buying price gem 2  = '''Islets:'''<br>2,000
+|buying price gem 3  = '''Colossingum:'''<br>1,350
+|discount price gem  = '''50% Off<br>(Ethereal):'''<br>625
+|discount price gem 2= '''50% Off<br>(Colossingum):'''<br>675
+|selling price shard = '''Ethereal:'''<br>600
+|selling price shard 2 = '''Islets:'''<br>250
+|selling price coin 4= '''Colossingum:'''<br>937,500
+|costumes            = {{CostumesList|Awesome Saucer|Burgomaster|Tip Topiary|Under my Umbrella}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Alkott|Bow|Fai|Fleenobo|Hawthorn|Hedj|Lalayah|Patch|Putnumb|Shroog|Skoob|Skoomi|Tauro|Tess}}
+|first discovered    = rjc123
+|rare version        = {{Imagelink|Rare Fung Pray}}
+|epic version        = {{Imagelink|Epic Fung Pray}}
+|composer version    = {{Imagelink|Fung Pray|Composer}}
+}}
+{{Quote|The chimeric Fung Pray strives to achieve complete balance in all aspects of life, according to transcendental teachings passed down from generation to generation. Even though tranquility and precision are held in highest esteem, the occasional burst of unbridled exuberance is permitted. Bystanders can identify such a display by the appearance of glowing gills under the Fung Pray’s headcap.|Monster Bio}}
+
+==Description==
+'''Fung Pray''' is a Double-Element [[Ethereal Monsters|Ethereal Monster]] on [[Ethereal Island]] and [[Crystal Islet]]. It was added on August 14th, 2014, during [[version 1.2.9]]. It is best obtained by breeding [[Jeeode]] and [[Humbug]]. By default, its breeding time is 1 day and 18 hours long. As a Double-Element Ethereal, Fung Pray does not have a high Shard production. The [[Goals|Goal]] for placing your first Fung Pray rewards the player with 5 Diamonds ({{Diamonds}}).
+
+On [[Crystal Islet]], Fung Pray can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 20 hours long. As a Double-Element Ethereal Monster, Fung Pray does not have a high Shard production compared to other Monsters on Crystal Islet.
+
+==Song==
+Audio sample: [[File:Fung Pray Memory Sample.mp3]]
+
+Instrument: Violin, Viola
+
+Fung Pray produces a violin-like sound, similar to [[Bowgart]], but at a much higher pitch. It plays a series of long, drawn-out notes, followed by several quicker, shorter notes. On Crystal Islet, rather than a violin, it plays a viola instead.
+
+{{VSTHeader}}
+;Ethereal Island
+VST: HALion 6<br>
+Sound library: HALion Symphonic Orchestra<br>
+Preset: Violin Solo Combi
+;Crystal Islet
+VST: Opus<br>
+Sound library: EastWest Hollywood Strings 2<br>
+'''Spiccato'''<br>
+Path: Violas > 02 Short<br>
+Preset: Violas Spiccato RRx8<br>
+'''Staccato'''<br>
+Path: 2nd Violins > 02 Short<br>
+Preset: 2nd Violins Staccato RRx8<br>
+'''Sustain'''<br>
+Path: 2nd Violins > 04 Legato<br>
+Preset: 2nd Violins Leg Slur Rep
+
+==Breeding==
+'''Fung Pray''' can be bred using a combination of two Single-Element [[Ethereal Monsters]]. The combination is:
+{{BreedingCombo|Jeeode|Humbug}}
+
+Fung Pray can also be bred in breeding failures. Some combinations that result in a Fung Pray in a breeding failure include:
+{{BreedingCombo|Fung Pray|Rare Fung Pray}}
+(Best choice, 100% chance of a Fung Pray if [[Rare Fung Pray]] is unavailable)
+
+Fung Pray can also be bred with a Single-Element Ethereal Monster if you already own it.
+{{BreedingCombo|Fung Pray|Ghazt|Top}}
+{{BreedingCombo/Entry|Fung Pray|Grumpyre}}
+{{BreedingCombo/Entry|Fung Pray|Reebro}}
+{{BreedingCombo/Entry|Fung Pray|Jeeode}}
+{{BreedingCombo/Entry|Fung Pray|Humbug|End}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Nebulob|Epic Grumpyre|island=Ethereal Island}}
+{{UsedInBreeding/Entry|Arackulele|Epic Jellbilly}}
+{{UsedInBreeding/Entry|Whisp|Epic Dragong}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Fung Pray|Bellowfish|9||Flasque|19|{{LikesIslands|Crystal Islet}}|Teeter-Tauter|19|{{LikesIslands|Crystal Islet}}|Gaddzooks|19|{{LikesIslands|Crystal Islet|mystery=true}}|Bottomless Pit|18|{{LikesIslands|Ethereal Island}}|Directions to Nowhere|9|{{LikesIslands|Ethereal Island}}|Cozee Cabin|19|{{LikesIslands|Ethereal Island|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Fung Pray|Meebkin|{{LikesIslands|Crystal Islet}}|Flasque|{{LikesIslands|Crystal Islet}}|X'rt|{{LikesIslands|Crystal Islet}}|Teeter-Tauter|{{LikesIslands|Crystal Islet}}|Rhysmuth|{{LikesIslands|Crystal Islet}}|Rare Fung Pray||Epic Boodoo|{{LikesIslands|Ethereal Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Fung Pray|Awesome Saucer}}||'''Full'''<br>75 {{Shards}}<br>200 {{medals}}<br>'''Discounted'''<br>50 {{Shards}}||75,000 {{coins}}<br>8 {{Shards}}||October 11th, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|Fung Pray|Burgomaster}}||'''Full'''<br>97 {{diamonds}}<br>325 {{medals}}<br>'''Discounted'''<br>65 {{diamonds}}||121,892 {{Coins}}<br>13 {{shards}}||October 11th, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|Fung Pray|Tip Topiary}}||'''Full'''<br>37 {{diamonds}}<br>'''Discounted'''<br>25 {{diamonds}}||45,875 {{Coins}}<br>5 {{shards}}||November 23rd, 2023<br>{{version|4.1.1}}
+|-
+|{{Imagelink|Fung Pray|Under my Umbrella|SummerSong}}||40 {{Diamonds}}||75,000 {{coins}}<br>8 {{Shards}}||July 9th, 2025<br>{{version|4.8.4}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|30
+|5|6|7|8|10|48
+|7|8|10|12|14|72
+|10|12|15|17|20|96
+|12|15|18|21|24|120
+|14|17|21|24|28|144
+|17|21|25|29|34|168
+|19|23|28|33|38|192
+|22|27|33|38|44|216
+|24|30|36|42|48|240
+|26|32|39|45|52|264
+|29|36|43|50|58|288
+|31|38|46|54|62|312
+|34|42|51|59|68|336
+|36|45|54|63|72|360
+|37|46|55|64|74|378
+|39|48|58|68|78|393
+|40|50|60|70|80|404
+|41|51|61|71|82|413
+|41|51|61|71|82|417
+}}
+
+===Feeding Monsters===
+{{Feeding|40|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+FungPrayIdle.gif|[[Idle Animations|Idle animation]]
+MutedFungPray.gif|[[Mute]]d Fung Pray
+Fung Pray Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Fung Pray Release Promo.png|Release Promo
+</gallery>
+
+===Concept Art===
+<gallery>
+Fung Pray Concept Art.png|Concept art, which was reused for [[Epic Fung Pray]]
+</gallery>
+
+===Merchandise===
+<gallery>
+Fung Pray T-Shirt.jpg|T-shirt
+</gallery>
+===Parodies===
+<gallery>
+The Karate Kid Film Parody.jpg|A ''[[wikipedia:The Karate Kid|The Karate Kid]]'' parody.
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Fung Pray.jpg|[[Meet the Monsters]]
+Fung Pray Banner Promo.jpg|Fung Pray reveal banner
+Fung Pray Teaser.png|Teaser
+Big Fish Games Fung Pray Promo.jpg|Big Fish Games promo
+National Donut Day.png|Fung Pray enjoying a donut on National Donut Day.
+World Fiddle Day.png|World Fiddle Day
+Ethereal Group Photo.png|All pre-Workshop Ethereals together
+National Mushroom Day.png|National Mushroom Day
+Surprisefung.png|The :surprisefung: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Fung Pray's name is a double pun on [[Wikipedia:feng shui|feng shui]], "a Chinese philosophical system of harmonizing everyone with the surrounding environment" based on the monster's hybrid body, which is part fungus (mushroom) and part praying mantis.
+*Fung Pray was added and identified as "the last Ethereal hybrid" on August 14, 2014. But with the introduction of Triple and Quad-Element Ethereals on [[Ethereal Workshop]], this is no longer the case. However, Ethereals with more than two Elements were never thought to happen when Fung Pray was in development.
+**Despite this, Fung Pray is still the last Double-Element Ethereal hybrid, and the last Ethereal to be added to Ethereal Island.
+*Fung Pray was teased in a Facebook banner of SummerSong 2014. Other Double-Element Ethereals were also teased in this manner.
+*Fung Pray was the first Double-Element Ethereal to receive a Rare variant and the last one to receive an Epic variant.
+**This contrasts [[Whisp]], who was the last Double-Element Ethereal to receive a Rare variant and the first one to receive an Epic variant.
+*Fung Pray was the last:
+**Common Ethereal to be added for more than 9 years.
+**Double-Element Ethereal to be on an Ethereal Islet.
+*There are small red mushrooms seen around [[Amber Island]]'s [[Echoes of Eco]] skin that look identical to Fung Pray.
+
+{{Navbox Monsters|Ethereal|Double}}
+[[ru:Грибомол]]
+[[Category:Ethereal Monsters]]
+[[Category:Crystal Element]]
+[[Category:Poison Element]]
+[[Category:Ethereal Island]]
+[[Category:Common Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:6 or More Beds]]
+[[Category:Monsters with Families]]
+[[Category:Crystal Islet]]

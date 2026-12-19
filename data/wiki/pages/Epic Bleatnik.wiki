@@ -1,0 +1,106 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Dream
+|element2              = Mythical
+|class                 = Epic
+|subclass              = Mythical
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2025-10-15<br>2025-10-22 (first availability)
+|release version       = 5.0.0
+|island(s)             = {{IslandsList|Mythical Island}}
+|available             = Level 12
+|beds required         = 4
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Buzzinga|Bingo Bango Bongos|Givutawai Tree|Ambered Thing}}
+|buying price gem      = 1,600
+|selling price coin    = 1,200,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|A'langaah|Bubuwsk|Bwizz|Edtaud|K'lell|Keyzey|Kinsberg|Shhnyder|Timbnik|ZarZara}}
+|first discovered      = E
+|regular version       = {{Imagelink|Bleatnik}}
+|rare version          = {{Imagelink|Rare Bleatnik}}
+}}
+{{Quote|Isn't it nice when someone tells you "It's alright"? This refrain rings clear to the [[Plant Island|Plant]] [[G'joob|Mythical]] with every sunrise, and each time the sun breaks through the clouds. Basking in its warmth, and soaking up the rays, it sometimes feels like it's been years since it's been clear. Listlessly enjoying the luminosity, the liminal vibes may very well have led to the resulting [[Epic Monsters|Epic]] [[Mythical Monsters|Dreamythical]]'s kinship with the sun. Epic Bleatnik's intricately carved form, and ornate adornments harken back to ancient depictions of Monstrous companions and the sun itself. [[Monster World Minerals#Hummatite|Hummatite]] carvings of figurines and friezes tell the tale of early Monster mythologies, of vast golden fields, and galloping herds, bleating out to benevolent fiery deity. Do all Mythicals dream of long forgotten times, of grander tales, or are they simply waiting for someone to tell them "it's alright" and for the sun to rise?|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Mythical Monsters|Dreamythical Monster]] that is found on [[Mythical Island]]. It was added alongside [[Epic Flum Ox]] on October 15th, 2025, during [[version 5.0.0]], though it was first made available on October 22nd, 2025. As an Epic Dreamythical Monster, it is only available during select times. When available, it is best obtained by breeding [[Cataliszt]] and [[Cherubble]]. By default, its breeding time is 2 days, 1 hour, and 13 minutes long. As an Epic Dreamythical Monster, {{PAGENAME}} has a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Cataliszt|Cherubble|note=May result in a [[shLep]]. Can also result in a [[Rare shLep]] or [[Epic Anglow]] if any are available}}
+
+===Availability===
+{{Availability|Epic Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Buzzinga|9||Bingo Bango Bongos|7||Givutawai Tree|9||Ambered Thing|22|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|15|18|22|26|30|15,007
+|24|30|36|42|48|23,582
+|36|45|54|63|72|36,446
+|48|60|72|84|96|48,237
+|60|75|90|105|120|60,028
+|72|90|108|126|144|71,819
+|84|105|126|147|168|83,610
+|96|120|144|168|192|96,474
+|108|135|162|189|216|108,265
+|120|150|180|210|240|120,056
+|132|165|198|231|264|131,847
+|144|180|216|252|288|143,638
+|156|195|234|273|312|156,502
+|168|210|252|294|336|168,293
+|180|225|270|315|360|180,242
+|189|236|283|330|378|189,254
+|197|246|295|344|394|196,748
+|202|252|303|353|404|202,375
+|206|257|309|360|412|206,504
+|209|261|313|365|418|208,775
+}}
+===Feeding Monsters===
+{{Feeding|30}}
+
+==Gallery==
+<gallery>
+EpicBleatnikIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicBleatnik.gif|[[Mute]]d Epic Bleatnik
+Epic Bleatnik Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Bleatnik Release Promo.png|Release Promo
+Spooktacle 2025 Currency Sale Promo.png|Currency promotion, featuring Epic Bleatnik
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the first [[Epic Monsters|Epic]] [[Mythical Monsters|Dreamythical Monster]] and the first Epic [[Dream Element]] Monster to be added to the game.
+*Epic Bleatnik was the first to have the most Monsters that share the only breeding combination as it. The second being [[Epic Knurv]].
+*The bio references [[wikipedia:The Beatles|the Beatles]] song "[[wikipedia:Here Comes the Sun|Here Comes the Sun]]".
+*Upon initial release, Epic Bleatnik mistakenly used its Common and Rare variant's idle animation. This was fixed during the release of the [[Clubbox]].
+**This also happened with [[Epic Gobbleygourd]] when it first released. Coincidentally, Epic Gobbleygourd and Bleatnik are both the first Epics of a sub-group within a Monster Class, with Epic Gobbleygourd being the first Epic Aux. Seasonal and Epic Bleatnik the first Epic Dreamythical.
+*Epic Bleatnik being a carving may reference [[G'joob|G'joob's]] affinity for carpentry.
+*Epic Bleatnik's fan kit image was originally missing its tongue. This was later fixed.
+
+{{Navbox Monsters|Mythical|Double|Epic}}
+[[Category:2x2 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Double Element Monsters]]
+[[Category:Dream Element]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Mythical Element]]
+[[Category:Mythical Island]]
+[[Category:Mythical Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Блеяник#Эпический]]

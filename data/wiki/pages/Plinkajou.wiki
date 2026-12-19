@@ -1,0 +1,196 @@
+{{Infobox Monster
+|title               = Plinkajou
+|image               = Plinkajou.png 
+|element1            = Earth
+|element2            = Water
+|element3            = Fire
+|element4            = Bone
+|class               = Magical
+|egg                 = {{Egg|Plinkajou}}
+|msm portrait        = Plinkajou
+|release date        = 2020-04-08
+|release version     = 2.3.9
+|island(s)           = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|available           = Level 9 
+|beds required       = 4
+|size                = 3 x 3
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Clackula|Jarhead|Bloofi Tree|Tree Hut}}
+|liked by            = {{LikesList|Denchuhs|Rare Plinkajou}}
+|orb incubation time = {{TransposeTime}}
+|transpose price coin= 8,000,000
+|buying price gem    = 600
+|selling price coin  = 337,500
+|selling price shard = '''Nexus:'''<br>8,000
+|costumes            = {{CostumesList|Monarch's Rest}}
+|placement xp        = 180,000
+|monster names       = {{List|infobox=True|Fossa|IndeeanaBonez|Jangluar|Kneazel|Otringo|Plynx|Potos|Ringtayl|Saburtoot|Tinkletoes}}
+|first discovered    = @ahmedmsm0
+|rare version        = {{imagelink|Rare Plinkajou}}
+}}
+{{Quote|The daring Plinkajou will risk life and limb in the paleontological pursuit of osseous treasures. Its play-hensile tail gives it the agility it needs to climb the tallest boulders and cling to crumbling cliff sides without fear. Not once has a Plinkajou been caught losing its footing! Instead, it descends to its ground-level den of its own accord for playtime, when it bats at its favorite fossilized findings to make tinkling little tunes.|Monster Bio}} 
+
+==Description==
+'''Plinkajou''' is a Quad-Element [[Magical Monsters|Magical Monster]] that is found on [[Bone Island]] and [[Magical Nexus]]. It was added on April 8th, 2020, during [[version 2.3.9]]. It is best obtained by breeding [[Banjaw]] and [[Noggin]]. By default, its breeding time is 1 day and 8 hours long. Plinkajou has a high Coin production on Bone Island, comparable to [[Flum Ox]] and [[Incisaur]]. The [[Goals|Goal]] for placing your first Plinkajou rewards the player with 100,000 Coins ({{Coins}}) and 2 Diamonds ({{Diamonds}}).
+
+On [[Magical Nexus]], Plinkajou is obtained by Transposing by spending 8,000,000 {{Coins}} once fed to level 18. Its Transposing time is 2 days, 2 hours long. Unlike Bone Island, Plinkajou does not produce currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Plinkajou Memory Sample.mp3]]
+
+Instrument: Pemade
+
+Plinkajou plays the sound of a pemade by hitting the hanging bones from its tail.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Bone Island}}
+|
+* '''Track 1:''' D D C D
+* '''Track 2:''' D D C B
+|-
+|{{IslandLink|Magical Nexus}}
+|
+* '''Track 1:''' D A C D
+* '''Track 2:''' D G# D G
+* '''Track 3:''' G# G F D# G F D# C# D
+* '''Track 4:''' D D D# C D D D# C
+|}
+
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest RA<br>
+Path: Far East > Perc > Gamelan<br>
+Preset: Pamade Tuned
+
+==Breeding==
+'''Plinkajou''' can be bred using Monsters that combine to provide the following elements, [[Earth Element|Earth]] ({{Earth}}), [[Water Element|Water]] ({{Water}}), [[Fire Element|Fire]] ({{Fire}}) and [[Bone Element|Bone]] ({{Bone}}) without repeating any.
+
+The following pairs of Double-Element Monsters can be used to breed a Plinkajou:
+{{BreedingCombo|Fwog|Hawlo|Top}}
+{{BreedingCombo/Entry|Stogg|Denchuhs}}
+{{BreedingCombo/Entry|Phangler|Peckidna|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success for getting a Plinkajou instead of one of the parents as the outcome:
+{{BreedingCombo|Banjaw|Noggin|Top}}
+{{BreedingCombo/Entry|Uuduk|Toe Jammer}}
+{{BreedingCombo/Entry|Withur|Kayna}}
+{{BreedingCombo/Entry|Thrumble|Clackula|End}}
+:''Of these, [[Banjaw]]+[[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly.''
+{{BreedingCombo|Plinkajou|Fwog}}
+Breeding a Plinkajou with a Fwog has an increased chance of getting a Plinkajou, due to this also being the breeding combination for [[Epic Kayna]]. In order to make it harder to get Epic Kayna, the breeding combination has a higher chance to give Plinkajous as breeding failures. This still happens if Epic Kayna is available or not.
+{{BreedingCombo|Plinkajou|Rare Plinkajou}}
+(Best choice, 100% chance of a Plinkajou if [[Rare Plinkajou]] is unavailable)
+
+There is also a small chance of producing a Plinkajou from a failed breeding attempt, using Plinkajou and any other Magical Monster.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Thrumble|Arcorina}}
+{{UsedInBreeding/Entry|Withur|Arcorina}}
+{{UsedInBreeding/Entry|Uuduk|Arcorina}}
+{{UsedInBreeding/Entry|Banjaw|Arcorina}}
+{{UsedInBreeding/Entry|Phangler|Epic Noggin}}
+{{UsedInBreeding/Entry|Stogg|Epic Toe Jammer}}
+{{UsedInBreeding/Entry|Fwog|Epic Kayna}}
+{{UsedInBreeding/Entry|Hawlo|Epic Clavavera}}
+{{UsedInBreeding/Entry|Denchuhs|Epic Clackula}}
+{{UsedInBreeding/Entry|Clackula|Epic Incisaur}}
+{{UsedInBreeding/Entry|Kayna|Epic Flum Ox}}
+{{UsedInBreeding/Entry|Peckidna|Epic Gnarl}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Plinkajou|Clackula|9||Jarhead|21||Bloofi Tree|12||Tree Hut|17|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Plinkajou|Denchuhs||Rare Plinkajou|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Plinkajou|Monarch's Rest|Beat Hereafter}}||30 {{Diamonds}}||56,250 {{Coins}}<br>6 {{Shards}}||November 1st, 2023<br>{{Version|4.1.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins 
+|15|18|22|26|30|25,207
+|24|30|36|42|48|39,611
+|34|42|51|59|68|58,664
+|49|61|73|85|98|81,022
+|61|76|91|106|122|100,827
+|73|91|109|127|146|120,632
+|85|106|127|148|170|140,437
+|98|122|147|171|196|162,043
+|110|137|165|192|220|181,848
+|122|152|183|213|244|201,653
+|134|167|201|234|268|221,458
+|146|182|219|255|292|241,263
+|159|198|238|278|318|262,869
+|171|213|256|299|342|282,674
+|183|228|274|320|366|302,744
+|192|240|288|336|384|317,881
+|200|250|300|350|400|330,469
+|206|257|309|360|412|339,920
+|210|262|315|367|420|346,854
+|212|265|318|371|424|350,669
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Syncopite|1|Adult Loodvigg|1}}
+{{ZappingEggs|Vessels|end=True|Flum Ox|1|Bisonorus|1|Candelavra|1|Bowhead|1|Drummidary|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+PlinkajouIdle.gif|[[Idle Animations|Idle animation]]
+MutedPlinkajou.gif|[[Mute]]d Plinkajou
+Plinkajou Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 116 (Stick(l)er for Detail).png|Sticker 116 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Plinkajou Concept Art.jpeg|Concept art with the word “Chime” on it.
+</gallery>
+
+==Notes==
+*Plinkajou's name is a portmanteau of "Plink," "Kinkajou" and possibly "Jouer," the French word for "Play."
+*Despite the Monster having aspects of plants, Plinkajou does ''not'' have the [[Plant Element]], likely because the leaves are meant to be seen as a sort of cushion rather than a part of its body. The same can be said about [[Clavi Gnat]], [[Hawlo]], and [[Tuskski]].
+*Despite having "Kinkajou" in its name, the way Plinkajou plays its song actually references a natural instinct of cats, which is batting at, and playing with, string.
+*According to Ultimate Creator Quinn, [[Hyehehe]]'s closest living relative (of discovered Monster species) is Plinkajou.
+*Plinkajou and [[Uuduk]] were the first [[Magical Monsters]] to receive costumes.
+*Being the Quad-Elemental of [[Bone Island]], Plinkajou represents the [[Bone Element]] most prominently in its appearance.
+
+{{Navbox Monsters|Magical|Quad}}
+[[ru:Трынькажу]]
+[[Category:Bone Island]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Fire Element]]
+[[Category:Bone Element]]
+[[Category:Quad Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:Magical Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Monsters with Costumes]]
+[[Category:4 Beds]]

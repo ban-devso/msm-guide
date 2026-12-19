@@ -1,0 +1,206 @@
+{{Infobox Monster
+|title                = Fa
+|image                = <gallery>
+Fa.png|Normal
+Fa (Hole).png|Hole
+</gallery>
+|element1             = Dipster
+|class                = Dipster
+|subclass             = Tonal
+|door                 = Fa
+|msm portrait         = Fa
+|release date         = 2016-06-30
+|release version      = 1.4.2
+|island(s)            = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Ethereal Island|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Magical Sanctum|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|available            = Level 10
+|beds required        = Zero
+|size                 = 1 x 1
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Yum Yum Tree|Tub Fountain|Harpsitree|Bass String Bridge}}
+|liked by             = {{LikesList|Epic Furcorn|Epic Drumpler|Epic Repatillo|Epic Arackulele|Epic Anglow|Epic Knucklehead|Epic Mimic|Epic Wimmzies}}
+|buying price keys    = {{DipsterPrice}}
+|discount price keys  = 1
+|selling price coin   = 7,500
+|selling price shard  = 225
+|costumes             = {{CostumesList|Headstone Topper|Snow Cone Topper|Love Letter Topper|Freesia Topper|Tiki Mask Topper}}
+|placement xp         = 1,500
+|limit                = 10
+|monster names        = See [[Dipsters]]
+|elemental version    = {{Imagelink|Aquatic Fa}}
+|royal version        = {{Imagelink|Knight Fa}}
+|astral version       = {{Imagelink|Superno-Fa}}
+|previous dipster     = {{Imagelink|Mi}}
+|next dipster         = {{Imagelink|Sol}}
+}}
+{{Quote|Timid in the light, Dipsters make their homes underground.  The muffled monster music from above gives Dipsters the courage to rise and join the harmonious melody! ... although it may only be one note at a time.  Dipsters are resourceful creatures, and collect natural materials to disguise the entrances to their tunnels.  No one knows how far down a Dipster hole goes.|Monster Bio}}
+==Description==
+'''Fa''' is the fourth of the seven [[Dipsters]] that can be unlocked. It was released with the other Dipsters on June 30th, 2016, in [[Version 1.4.2]].
+
+Each Dipster makes one sound in a particular pitch, which together form a melody. They are obtained by purchasing from the shop with [[Keys]], which the amount varies from Island to Island. Unlike other Monsters, the Dipsters take up no beds, but you are limited to 10 of each type per island. The [[Goals|Goal]] for placing Fa rewards the player with 2 {{Diamonds}}.
+
+==Song==
+[[File:Fa Memory Sample.mp3]]
+Fa will typically sing "dip" in fa, the subdominant, also known as the fourth degree of the scale. It sings the following note on each of the following islands:
+
+*[[Plant Island]] - F4
+*[[Cold Island]] - F#4
+*[[Air Island]] - C4 and C5
+*[[Water Island]] - E3
+*[[Earth Island]] - F4
+*[[Ethereal Island]] - E4
+*[[Fire Haven]] - E♭4
+*[[Fire Oasis]] - A♭3 and A♭4
+*[[Light Island]] - G3 and G4
+*[[Psychic Island]] - F#4
+*[[Faerie Island]] - F3 and F4
+*[[Bone Island]] - C4 and C5
+*[[Magical Sanctum]] - A3 and A4
+
+==Obtaining==
+Like all Dipsters, Fa's cannot be bred. Instead, they are bought with [[Keys]] in the [[Market]] for:
+*1 {{Keys}} on Plant Island
+*2 {{Keys}} on Cold Island
+*3 {{Keys}} on Air Island, Fire Haven, and Fire Oasis
+*4 {{Keys}} on Water Island
+*5 {{Keys}} on Earth Island
+*6 {{Keys}} on Light Island, Psychic Island, Faerie Island, and Bone Island
+*7 {{Keys}} on Ethereal Island and Magical Sanctum
+The [[Mirror Islands|Mirror Island]] prices correspond with their main island prices. For example, purchasing Fa on Mirror Plant Island will cost 1 {{Keys}}.
+
+==Likes==
+{{MonsterLikes|Fa|Yum Yum Tree|18||Tub Fountain|26||Harpsitree|14||Bass String Bridge|19|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Fa|Epic Furcorn|{{LikesIslands|Plant Island|Cold Island|Earth Island}}|Epic Drumpler|{{LikesIslands|Plant Island|Air Island|Earth Island|Faerie Island}}|Epic Repatillo|{{LikesIslands|Fire Haven}}|Epic Arackulele|{{LikesIslands|Ethereal Island}}|Epic Anglow|{{LikesIslands|Water Island}}|Epic Knucklehead|{{LikesIslands|Magical Sanctum}}|Epic Mimic|{{LikesIslands|Fire Oasis}}|Epic Wimmzies|{{LikesIslands|Faerie Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+Since Fa cannot be bred, the only way of obtaining its costumes is by buying them. You must buy these costumes for an already placed Fa, as it is impossible to buy a new Fa with the costume on it.
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Fa|Headstone Topper|Spooktacle}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|October 13th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|Fa|Snow Cone Topper|Festival of Yay}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|December 8th, 2021<br>{{Version|3.3.3}}
+|-
+|{{Imagelink|Fa|Love Letter Topper|Season of Love}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|January 26th, 2022<br>{{Version|3.3.4}}
+|-
+|{{Imagelink|Fa|Freesia Topper|Eggs-Travaganza}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|March 30th, 2022<br>{{Version|3.4.1}}
+|-
+|{{Imagelink|Fa|Tiki Mask Topper|SummerSong}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|July 21st, 2021<br>{{Version|3.2.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 5| 6|  7|  8| 10| 1,350
+| 8|10| 12| 14| 16| 2,160
+|12|15| 18| 21| 24| 3,240
+|16|20| 24| 28| 32| 4,320
+|20|25| 30| 35| 40| 5,400
+|24|30| 36| 42| 48| 6,480
+|28|35| 42| 49| 56| 7,560
+|32|40| 48| 56| 64| 8,640
+|36|45| 54| 63| 72| 9,720
+|40|50| 60| 70| 80|10,800
+|44|55| 66| 77| 88|11,880
+|48|60| 72| 84| 96|12,960
+|52|65| 78| 91|104|14,040
+|56|70| 84| 98|112|15,120
+|60|75| 90|105|120|16,200
+|63|78| 94|110|126|17,010
+|65|81| 97|113|130|17,690
+|67|83|100|117|134|18,221
+|68|85|102|119|136|18,585
+|69|86|103|120|138|18,771
+}}
+===Shards===
+{{IncomeTable|Shards
+|1|1|1|1|2|12
+|1|1|1|1|2|14
+|1|1|1|1|2|17
+|1|1|1|1|2|19
+|1|1|1|1|2|22
+|2|2|3|3|4|24
+|2|2|3|3|4|26
+|2|2|3|3|4|29
+|2|2|3|3|4|31
+|2|2|3|3|4|34
+|3|3|4|5|6|36
+|3|3|4|5|6|38
+|3|3|4|5|6|41
+|3|3|4|5|6|43
+|3|3|4|5|6|46
+|4|5|6|7|8|48
+|4|5|6|7|8|50
+|4|5|6|7|8|53
+|4|5|6|7|8|55
+|4|5|6|7|8|58
+}}
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+===In-game===
+<gallery>
+FaIdle.gif|[[Idle Animations|Idle animation]]
+Dipster Hole.png|[[Mute]]
+Fa Discovery Screen.png|[[Discovery Screen]]
+Sticker 140 (Summery Stickers).png|Sticker 140 (Summery Stickers)
+Sticker 72 (Stick(l)er for Detail).png|Sticker 72 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Ice Cream for Breakfast Day.png|Ice Cream for Breakfast Day
+</gallery>
+
+==Notes==
+*"Fa" refers to the fourth note of a scale, which Fa typically sings at.
+*Fa and [[Ti]] are the only [[Dipsters]] to have fur.
+*Fa's top appears to be a pinecone
+* There used to be a bug on [[Ethereal Island]] where Fa played D#5. This has been patched.
+** This would've tied it with [[Re]] on [[Cold Island]] and [[Mi]] on [[Ethereal Island]] for playing the highest note among Dipsters.
+*Fa was the first Dipster to have the set of all its variants (Elemental, Royal, and Astral) complete.
+{{Navbox Monsters|Dipster|Tonal}}
+
+[[Category:1x1 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Bone Island]]
+[[Category:Cold Island]]
+[[Category:Dipsters]]
+[[Category:Earth Island]]
+[[Category:Ethereal Island]]
+[[Category:Faerie Island]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Light Island]]
+[[Category:Magical Sanctum]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Plant Island]]
+[[Category:Psychic Island]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Фа]]
+[[Category:Common Monsters]]

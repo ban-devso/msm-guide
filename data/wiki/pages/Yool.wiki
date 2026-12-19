@@ -1,0 +1,239 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Yool
+|image               = Yool.png
+|element1            = Festival of Yay
+|class               = Core Seasonal
+|subclass            = Festival of Yay
+|egg                 = {{Egg|Yool}}
+|msm portrait        = Yool
+|release date        = 2012-12-05
+|release version     = 1.1.0
+|island(s)           = {{IslandsList|Cold Island|The Colossingum|Gold Island|Seasonal Shanty|Mirror Cold Island}}
+|available           = Level 9
+|beds required       = 1
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Thumpies|Deedge|Blabbit|Crumpler Tree|Piney Tree|Fuzzle Tree}}
+|liked by            = {{LikesList|Schmoochle|Rare Yool}}
+|buying price gem    = '''Cold:'''<br>225
+|buying price gem 2  = '''Colossingum:'''<br>250
+|buying price gem 3  = '''Seasonal:'''<br>500
+|discount price gem  = '''50% Off<br>(Seasonal):'''<br>250
+|selling price coin  = 168,750
+|costumes            = {{CostumesList|Fir Suit|Reindeer Games}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Bombur|Burrrg|Feliz|Frawst|Groodolph|Jollee|Kringle|Mathis|Minty|Mizzletoe|Nog|Puddin|Reignur|Rudy|Santler}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Yool}}
+|epic version        = {{Imagelink|Epic Yool}}
+|dawn of fire version= {{Imagelink/DoF|Yool|Young}}
+|composer version    = {{Imagelink|Yool|Composer}}
+}}
+{{Quote|Towards the end of the year, the plump and pleasant Yool schedules a relaxing sojourn on [[Cold Island]]. Its arrival is heralded by the jingle bells dangling from its antlers, and the booming resonance of its voice. Just being near a Yool produces feelings of peace and joy, so the other Monsters always try and convince it to stay the whole year round.|Monster Bio}}
+
+==Description==
+'''Yool''' is a Seasonal Monster that celebrates the [[Festival of Yay]] season and is found on [[Cold Island]], [[Seasonal Shanty]], [[The Colossingum]], and [[Gold Island]]. It was added on December 5th, 2012, during [[version 1.1.0]]. As a Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[Thumpies]] and [[Congle]]. By default, its breeding time is 1 day and 12 hours long. Although Yool does not have good Coin production when collecting once per day, when collecting multiple times it can rival [[Cold Island#Strategy|other Monsters]] such as Ethereals or Quad-Elements.
+
+Yool can be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15. Yool has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty. The [[Goals|Goal]] for placing a Yool on Seasonal Shanty rewards the player with 3 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio samples:
+
+Vocal (Memory Game; Cold Island): [[File:Yool Memory Sample.mp3]]
+
+Jingle Bells (Cold/Gold Island): [[File:Yool Jingle Cold.mp3]]
+
+Voice actors: [[Dave Kerr]] (Cold and Gold Island), [[Monster-Handlers#Eric De Val|Former Monster-Handler Eric de Val]] (Shanty)
+
+Instrument: Jingle bells
+
+Performer: Dave Kerr (Cold and Gold Island)
+
+Yool sings "Ho Ho Ho Ho" in a resonating baritone voice and plays the sleigh bells. On both Cold and Gold Island, the sleigh bells are only played after Yool sings. On Shanty, the bells play more frequently.
+
+{{VSTHeader}}
+;Seasonal Shanty
+VST: Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion Diamond<br>
+Path: Metals<br>
+Preset: Sleigh Bells
+
+==Breeding==
+On [[Cold Island]], Yool can only be bred for a limited time during the [[Festival of Yay]] event or Out of Season promotions. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|Thumpies|Congle|note=May result in a [[bbli$zard]]. Can also result in a [[Rare Mammott]], or [[Rare Tweedle]] if any are available}}
+
+On [[Seasonal Shanty]], the only way to get a Yool without already having another Yool on the island is through [[Teleporting|teleporting]].
+
+Any breeding combinations containing a Yool may fail, and give one of the parents as a result. However, breeding a Yool with an Aux. Seasonal is preferable, as it has a higher chance of getting another Yool than that of getting an Aux.:
+{{BreedingCombo|Yool|Gobbleygourd|Top}}
+{{BreedingCombo/Entry|Yool|Clavavera}}
+{{BreedingCombo/Entry|Yool|Viveine}}
+{{BreedingCombo/Entry|Yool|Jam Boree}}
+{{BreedingCombo/Entry|Yool|Carillong}}
+{{BreedingCombo/Entry|Yool|Whiz-bang}}
+{{BreedingCombo/Entry|Yool|Monculus}}
+{{BreedingCombo/Entry|Yool|Ffidyll}}
+{{BreedingCombo/Entry|Yool|Boo'qwurm}}
+{{BreedingCombo/Entry|Yool|Spurrit|End}}
+Out of these, Yool + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in another Yool. Yool + [[Spurrit]] and Yool + [[Gobbleygourd]] are also good choices.
+
+The Rare variant of any breeding Monster can be used instead of the Common variant.
+
+However, on Seasonal Shanty, the best way of getting a duplicate Yool is by breeding a Common Yool with its Rare variant, with a 100% chance of getting it if the Rare variant is not available:
+{{BreedingCombo|Yool|Rare Yool}}
+
+On September 12th, 2014, the breeding combination for Yool was changed. The old breeding combination for Yool ([[Deedge]] and the [[Thumpies]]) was one of the combinations for [[Grumpyre]], but since they both had the same breeding time, it was impossible to distinguish the two Monsters, as both of their speed-up times are 36 hours. The breeding combination change was [https://x.com/SingingMonsters/status/510523170126692352 made to eliminate this potential confusion].
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Punkleton|Gobbleygourd}}
+{{UsedInBreeding/Entry|Punkleton|Rare Gobbleygourd}}
+{{UsedInBreeding/Entry|Punkleton|Epic Blabbit}}
+{{UsedInBreeding/Entry|Schmoochle|Carillong}}
+{{UsedInBreeding/Entry|Schmoochle|Rare Carillong}}
+{{UsedInBreeding/Entry|Schmoochle|Epic Hoola}}
+{{UsedInBreeding/Entry|Blabbit|Whiz-bang}}
+{{UsedInBreeding/Entry|Blabbit|Rare Whiz-bang}}
+{{UsedInBreeding/Entry|Hoola|Monculus}}
+{{UsedInBreeding/Entry|Hoola|Rare Monculus}}
+{{UsedInBreeding/End}}
+
+===Availability===
+{{Availability|Seasonal}}
+
+'''NOTE''': ''Yool can only be bred or purchased during the available dates. Any Yools on Cold Island or The Colossingum that are obtained during that time will stay unless they are sold. However, as stated before, Yool can be bought or bred on Seasonal Shanty at any time, though it is discounted when it is available on other islands. Yool is also obtainable via weekly [[Scratch Ticket|Scratch Tickets]] on Cold Island or its Mirror Island. Additionally, Yool can be placed on Gold Island at any time once it is level 15 on Cold Island or its Mirror Island.''
+
+==Likes==
+{{MonsterLikes|Yool|Thumpies|9|{{LikesIslands|Cold Island}}|Blabbit|9|{{LikesIslands|Seasonal Shanty}}|Deedge|9|{{LikesIslands|Cold Island|mystery=true}}|Crumpler Tree|19||Fuzzle Tree|13|{{LikesIslands|Seasonal Shanty}}|Piney Tree|13|{{LikesIslands|mystery=true}}}}
+
+Mystery Like ({{Mystery Like}}) of '''Yool''' varies by Island:
+
+*[[Deedge]] on {{Cold Island}}
+*[[Piney Tree]] on {{Seasonal Shanty}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Yool|Schmoochle|{{LikesIslands|Seasonal Shanty}}|Rare Yool|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Yool|Fir Suit}}||'''Full'''<br>75 {{Diamonds}}<br>'''Discounted'''<br>50 {{Diamonds}}||93,750 {{Coins}}||December 11th, 2020<br>{{Version|3.0.3}}
+|-
+|{{Imagelink|Yool|Reindeer Games|Festival of Yay}}||Purchase the Bronze Pack or All Packs<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||December 10th, 2025<br>{{Version|5.2.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|7|8|10|12|14|2,856
+|11|13|16|19|22|4,570
+|17|21|25|29|34|6,854
+|22|27|33|38|44|9,139
+|28|35|42|49|56|11,424
+|34|42|51|59|68|13,709
+|39|48|58|68|78|15,994
+|45|56|67|78|90|18,278
+|50|62|75|87|100|20,563
+|56|70|84|98|112|22,848
+|62|77|93|108|124|25,133
+|67|83|100|117|134|27,418
+|73|91|109|127|146|29,702
+|78|97|117|136|156|31,987
+|84|105|126|147|168|34,272
+|88|110|132|154|176|35,985
+|91|113|136|159|182|37,425
+|94|117|141|164|188|38,547
+|96|120|144|168|192|39,318
+|97|121|145|169|194|39,711
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Attmoz|1}}
+Also note that [[Seasonal Monsters]], like Yool, cannot be zapped from [[Seasonal Shanty]].
+
+==Gallery==
+===In-Game===
+<gallery>
+YoolIdle.gif|[[Idle Animations|Idle animation]]
+MutedYool.gif|[[Mute]]d Yool
+Yool Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Festival of Yay 2020 Promo.png|Promotional image (Yool first available on The Colossingum)
+Festival of Yay Out of Season 2024 Sale Promo.png|Out of Season promo (2024)
+</gallery>
+
+===Stickers===
+<gallery>
+Sticker 27 (Summery Stickers).png|Sticker 27 (Summery Stickers)
+Sticker 3 (Stick(l)er for Detail).png|Sticker 3 (Stick(l)er for Detail)
+Sticker 4 (Stick(l)er for Detail).png|Sticker 4 (Stick(l)er for Detail)
+Sticker 63 (Stick(l)er for Detail).png|Sticker 63 (Stick(l)er for Detail)
+Sticker 6 (Winter Stickerland).png|Sticker 6 (Winter Stickerland)
+</gallery>
+
+===Parodies===
+<gallery>
+Elf Film Parody (December 2018).jpg|An ''[[wikipedia:Elf (film)|Elf]]'' parody: Yool
+The Elf on the Shelf Book Parody.png|A ''[[wikipedia:The Elf on the Shelf|The Elf on the Shelf]]'' parody: The Yool on the Stool
+National Lampoon's Christmas Vacation Film Parody (December 2020).jpg|A ''[[wikipedia:National Lampoon's Christmas Vacation|National Lampoon's Christmas Vacation]]'' parody: Yippie Yaycation
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Yool.jpg|[[Meet the Monsters]]
+Yool Teaser.jpg|Teaser
+Yool Release Promo.png|Release Promo from 2012
+Yool Extended 2012.png|Extended Promo for its availability being extended in 2012
+Yool Return 2014.jpg|Promo image for Yool's return in 2014
+Yool Return 2014 + Recording Studio Teaser.png|Promo image for Yool's return
+Yool Breeding Combo Change Promo.png|The infographic when Yool's breeding combo got changed
+Cyber Week 2015 Yool Sale Promo.jpg|Cyber Week 2015 sale
+Mamool.jpg|The “Mamool” in action
+Pop Quiz - Yool (6.18.22).jpg|Yool presenting the Monsterple Choice pop quiz
+Yool (Alternate).png|Alternate pose
+</gallery>
+
+==Notes==
+*Yool's name is from the ancient pagan mid-winter festival, [[Wikipedia:Yule|Yule]], which was later absorbed into Christmas. Yule is short for Yuletide.
+*Unlike most Monsters, Yool only likes two Decorations (on Cold Island), the [[Crumpler Tree]] and the [[Piney Tree]]. The same goes for [[Shugabass]].
+*Yool made an unofficial appearance in the Market during the Easter 2013 celebration, where it was available for purchase but without confirmation of successful breeding attempts.
+*Yool was the first [[Seasonal Monsters|Seasonal]]:
+**to be available on [[The Colossingum]].
+**to have an Epic variant.
+*Until Ffidyll was released and added the new verse, Yool used to play through the entire song on Seasonal Shanty.
+*Like deer, Yool typically sheds its antlers between January and March, which is why it is not really seen that often around that time because it is very self-conscious about its appearance.
+*Yool was seen in an announcement for [[Bonus Items]].
+*The amount of beats Yool sings for doubles with each Island:
+**Yool sings for 32 beats in total on [[Cold Island]].
+**Yool sings for 64 beats in total on [[Gold Island]].
+**Yool sings for 128 beats in total on [[Seasonal Shanty]], excluding when Yool only plays the sleigh bells.
+*Yool is one of three Common Seasonal monsters to share breeding a combination with another Common monster, sharing a breeding combination with [[bbli$zard]].
+**The other two Seasonals with this trait are [[Viveine]] and [[Whiz-bang]], who share their breeding combinations with [[Shugajo]] and [[Shhimmer]] respectively.
+*In the description for Yool shirts on Amazon<ref>https://www.amazon.com/My-Singing-Monsters-Premium-T-Shirt/dp/B07RT1YW1G?th=1&customId=B07536XX75&customizationToken=MC_Assembly_1%23B07536XX75&psc=1</ref>, a version of its Bio is present where it is referred by he/him pronouns. ([...] so the other monsters always try and convince ''him'' to stay the whole year round.) However, this is likely not canon and/or an error, as all Monsters are referred as gender-neutral pronouns in-game.
+
+==References==
+<references />
+
+{{Navbox Monsters|Seasonal|Core}}
+[[Category:Seasonal Monsters]]
+[[Category:Cold Island]]
+[[Category:Gold Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Common Monsters]]
+[[ru:Йоле]]
+[[Category:1 Bed]]

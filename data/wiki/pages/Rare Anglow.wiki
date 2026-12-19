@@ -1,0 +1,123 @@
+{{Infobox Monster
+|title              = Rare Anglow
+|image              = Rare Anglow.png
+|element1           = Mythical
+|class              = Rare
+|subclass           = Mythical
+|egg                = {{Egg|Rare Anglow}}
+|msm portrait       = Rare Anglow
+|release date       = 2024-06-18<br>2024-06-19 (first availability)
+|release version    = 4.3.1
+|island(s)          = {{IslandsList|Water Island|Mythical Island|Mirror Water Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Anglow|Kab's Wax|Odd-o-Mobile|Spatial Sapling}}
+|liked by           = {{LikesList|Pinghound|Epic Wubbox (Water Island)}}
+|buying price gem   = '''Water:'''<br>500
+|buying price gem 2 = '''Mythical:'''<br>625
+|selling price coin = 375,000
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Gigaan|Gauhlok|Houkand|Karrgath|Lockhaad|Morghan|Nobarosek|Rekoosu|Sorobeet|Spiryl|Tumvawl|Velthroo}}
+|first discovered   = Tides
+|regular version    = {{Imagelink|Anglow}}
+|epic version       = {{Imagelink|Epic Anglow}}
+}}
+{{Quote|Rare Anglow was first sighted at the bottom of a hydrothermal vent in the dark depths of the [[Monstriana Trench]], alongside a strange new substance: [[Monstronium]]! This potent material mutates all that pass within its unsettling glow, transforming unsuspecting [[Anglow|Common Anglows]] into incredible crimson [[Rare Monsters|Rares]]! Now feeling a certain kinship with the mysterious mineral, Rare Anglow likes to keep a small chunk of it on the tip of its tongue for an occasional taste of nostalgia. The documented effects of Monstronium confirms its influence on other Monster species sharing similar traits, such as the equally ruddy and ruddered [[Rare Pummel]].|Monster Bio}}
+
+==Description==
+'''Rare Anglow''' is a [[Rare Monsters|Rare]] Mythical Monster that is found on [[Water Island]] and [[Mythical Island]]. It was added alongside [[Rare Pixolotl]], [[Rare Clackula]], [[Teeter-Tauter]], and [[Rhysmuth]] on June 18th, 2024, during [[version 4.3.1]], though it was first made available alongside [[Rare Clackula]] on June 19th, 2024. As a Rare Mythical Monster, it is only available at certain times. It is best obtained by breeding [[Pummel]] and [[Scups]]. By default, its breeding time is 1 day, 17 hours, and 15 minutes long. Rare Anglow has a decent Coin production compared to [[Water Island#Strategy|other Monsters]] on Water Island.
+
+On [[Mythical Island]], Rare Anglow is best obtained by [[teleporting]] when reaching to level 15, or by breeding with [[Cataliszt]] and [[Anglow]]. Rare Anglow has a decent Coin production compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+Rare Anglow, like all [[Rare Monsters]] is only available for breeding during short time periods announced in the game.
+
+There is only one combination in [[Water Island]]:
+{{BreedingCombo|Pummel|Scups|note=Can also result in a [[Rare Noggin]] or [[Rare Toe Jammer]] if available}}
+
+On [[Mythical Island]], there is a small chance to get Rare Anglow in an unsuccessful breeding for [[Pinghound]], which has only one combination:
+{{BreedingCombo|Cataliszt|Anglow|note=May result in a [[Pinghound]]. Can also result in a [[Rare Pinghound]], [[Epic Buzzinga]], or an [[Epic Cranchee]] if any are available.}}
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Mythical}}
+
+==Likes==
+{{MonsterLikes|Rare Anglow|Anglow|9||Kab's Wax|16||Odd-o-Mobile|15||Spatial Sapling|21|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Coins}}
+{{IncomeTable|Coins
+|11|13|16|19|22|9,070
+|17|21|25|29|34|14,253
+|27|33|40|47|54|22,027
+|35|43|52|61|70|29,154
+|44|55|66|77|88|36,280
+|53|66|79|92|106|43,406
+|61|76|91|106|122|50,533
+|71|88|106|124|142|58,307
+|79|98|118|138|158|65,434
+|88|110|132|154|176|72,560
+|97|121|145|169|194|79,686
+|105|131|157|183|210|86,813
+|115|143|172|201|230|94,587
+|123|153|184|215|246|101,714
+|132|165|198|231|264|108,935
+|139|173|259|243|278|114,382
+|144|180|216|252|288|118,912
+|148|185|222|259|296|122,312
+|151|188|226|264|302|124,808
+|153|191|229|267|306|126,180
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareAnglowIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareAnglow.gif|[[Mute]]d Rare Anglow
+Rare Anglow Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Anglow Release Promo.png|Release Promo
+Month of the Mythical 2024 Login Screen.png|Rare Anglow on the Month of the Mythical 2024 [[Login Screen]]
+Sticker 59 (Summery Stickers).png|Sticker 59 (Summery Stickers)
+Sticker 115 (Summery Stickers).png|Sticker 115 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+File:Rare anglow in trailer.png|Rare Anglow with [[Rare Clackula]] and [[Rare Pixolotl]] in Month of the Mythical 3 Kickoff
+File:A Friend in Need Art Parody (SkyPainting 2024 Short).jpg|"A Fiend in Need" from the SkyPainting 2024 Monster-Handler short. A parody of ''[[wikipedia:Dogs Playing Poker|Dogs playing Poker]]''.
+File:Rare Anglow Concept Art.jpg|Rare Anglow concept art, by ChrisShark
+</gallery>
+
+==Notes==
+*Rare Anglow was the last [[Rare Monsters|Rare]] Ultimate Creator [[Mythical Monsters|Mythical]] to be released in game.
+*Rare Anglow has the same color scheme as the majority of Red [[Prismatic Monsters]] (red and yellow).
+**Rare Anglow also has a similar color scheme to [[Rare Pummel]], due to their shared affliction from [[Monstronium]].
+***Chris Wimberly, the creator of Anglow and its Rare, has said that this resemblance in design themes was unintentional, and had only realized that there was already a red, shark-like Rare after he had sent the concept to the [[Monster-Handlers]].<ref name=":0">https://www.youtube.com/watch?v=xnVa9f7iZ04&lc=UgwYetO9LdWaGjGQlbF4AaABAg</ref>
+*Rare Anglow's orb of [[Monstronium]] was based on the stomach portal on Anglow's original sketch, which, according to Chris Wimberly, was a sphere with three black rings around it.<ref name=":0" />
+
+==References==
+<references />
+
+{{Navbox Monsters|Mythical|Single|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Mythical Monsters]]
+[[Category:Mythical Island]]
+[[Category:Single Element Monsters]]
+[[Category:Water Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Mythical Element]]
+[[Category:3x3 Sized Monsters]]
+[[Category:3 Beds]]
+[[ru:Светильщик#Редкий]]

@@ -1,0 +1,102 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Shadow
+|element2           = Poison
+|class              = Epic
+|subclass           = Ethereal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-07-17
+|release version    = 4.3.3
+|island(s)          = {{IslandsList|Ethereal Island}}{{IslandsList|upcoming=true|Shadow Islet|Poison Islet}}
+|available          = Level 9
+|beds required      = 10
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Do|Miniature Island Complex|Star Rocks (Ethereal Island)|Fuzzle Tree}}
+|buying price gem   = 3,500
+|selling price shard= 2,400
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Auggax|Chorgorek|Doorn|Gruhuk|Khomrawk|Krosheckt|Rangruul|Taerlnuh|Tagdrov|Tyterorz}}
+|first discovered   = RamenSharkYT
+|regular version    = {{Imagelink|Kazilleon}}
+|rare version       = {{Imagelink|Rare Kazilleon}}
+}}
+{{Quote|Epic Kazilleons can color-shift at many times the speed of their [[Kazilleon|Common cousins]], even shifting their scales into color spectrums invisible to the human eye. This ability causes such a powerful buildup of noxious fumes that the Monster simply must release it! Thus, Epic Kazilleon has evolved a multitude of crater-like vents, and forces all color out of its body in chromatic puffs of gas. This leaves the Monster's skin so dull and brittle, it is even known to lose its tail! Worry not, as this species is known for its rapid regeneration.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal Monster]] that is found on [[Ethereal Island]]. It was added alongside [[Oogiddy]] on July 17th, 2024 during [[version 4.3.3]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Sox]] and [[Arackulele]]. By default, its breeding time is 1 day and 14 hours long. Like all Epic Ethereals, {{PAGENAME}} has a high Shard production. Also note, that unlike their Common and Rare counterparts, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Sox|Arackulele}}
+
+===Availability===
+{{Availability|Epic Ethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Do|10||Miniature Island Complex|15||Star Rocks|12||Fuzzle Tree|13|{{LikesIslands|mystery=true}}|starrocks=Ethereal Island}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5| 6|7|8|10|47
+|8|10|12|14|16|74
+|12|15|18|21|24|114
+|16|20|24|28|32|151
+|20|25|30|35|40|188
+|24|30|36|42|48|225
+|28|35|42|49|56|262
+|32|40|48|56|64|302
+|36|45|54|63|72|339
+|40|50|60|70|80|376
+|44|55|66|77|88|413
+|48|60|72|84|96|450
+|52|65|78|91|104|490
+|56|70|84|98|112|527
+|60|75|90|105|120|564
+|63|78|94|110|126|593
+|66|82|99|115|132|616
+|67|83|100|117|134|634
+|69|86|103|120|138|647
+|70|87|105|122|140|654
+}}
+
+===Feeding Monsters===
+{{Feeding|40}}
+
+==Gallery==
+<gallery>
+EpicKazilleonIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicKazilleon.gif|[[Mute]]d Epic Kazilleon
+Epic Kazilleon Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Kazilleon Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} seems to share some traits with [[Epic Grumpyre]].
+**Both Monsters are Epic Ethereals with the [[Shadow Element]].
+**Both Monsters were revealed in a [[SummerSong]] Clubbox trailer (Epic Grumpyre in 2022 and {{PAGENAME}} in 2024).
+**Both Monsters have a dull color scheme and are covered in pores.
+**Both Monsters are known for their rapid regeneration.
+
+{{Navbox Monsters|Ethereal|Double|Epic}} 
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Shadow Element]]
+[[Category:Poison Element]]
+[[Category:Ethereal Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Хамиллеон#Эпический]]

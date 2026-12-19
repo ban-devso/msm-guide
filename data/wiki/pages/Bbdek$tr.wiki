@@ -1,0 +1,138 @@
+{{LowercaseTitle}}
+{{Infobox Monster
+|title                = bbdek$tr
+|image                = bbdek$tr.png
+|element1             = Legendary
+|class                = Legendary
+|subclass             = bb$quad
+|egg                  = {{Egg|bbdek$tr}}
+|msm portrait         = bbdek$tr
+|release date         = 2026-09-16
+|release version      = 5.7.0
+|island(s)            = {{IslandsList|bbli$zard Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank -->
+|enhanced+boosted time= <!-- intentionally blank -->
+|likes                = {{LikesList|bb$inistr|Zuffle Tree|Innertuba|Thumpies Totem, Too}}
+|liked by             = {{LikesList|bb$inistr}}
+|buying price gem     = 700
+|selling price coin   = 525,000
+|placement xp         = 50,000
+|monster names        = {{List|infobox=True|$ag|$TARBORD|bbtimmy|Dwahht|Juliu$|La$uli|LeDum|Mal|Ralph|REM}}
+|first discovered           = bestie
+}}
+{{Quote|The bbdek$tr and its [[bb$inistr|chiral counterpart]] are two-of-a-kind. Wherever one goes, you can be sure that the other is not far behind. So close are these bros that they've been compared to two peas in a pod... specifically, the pods of an [[Edamimi]]? Fortunately, the Monster World is equally accessible to left-handed and right-handed beings, Largely because it has to be accessible for beings without any hands at all! As a righty, the bbdek$tr shows moderately increased aptitudes for linguistics and fine motor skills.|Monster Bio}}
+
+==Description==
+'''bbdek$tr''' is a member of the [[Legendary Monsters|Legendary]] [[bb$quad]] class of Monsters, and is exclusive to [[bbli$zard Island]]. It was added alongside [[Vawk]], [[Epic Cataliszt]], and [[Rare Pentumbra]] on September 16th, 2026 during [[Version 5.7.0]]. It is best obtained by breeding [[bbli$zard]] and [[Drumpler]]. By default, its incubation time is 1 day and 11 hours long. Despite being an elusive Legendary Monster, bbdek$tr does not have a high Coin production. The [[Goals|Goal]] for placing your first bbdek$tr rewards the player with 100,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:bbdek$tr Memory Sample.mp3]]
+
+Voice actor: [https://en.wikipedia.org/wiki/Bbno$ Alex "bbno$" Gumuchian]
+
+bbdek$tr's contribution to its island's song is by swinging its foam hand around and hopping into the air while singing gibberish adlib vocals much like the ones present in ''two'' by bbno$:
+<br>
+<br>
+''Yummy globberus''<br>
+<br>
+''[[Bisonorus]]''<br>
+<br>
+''Doo. Paz doo.''<br>
+<br>
+''That's fry, fry, fry, go''
+
+==Breeding==
+bbdek$tr is only available for purchase or breeding on [[bbli$zard Island]]. The breeding combination is:
+{{BreedingCombo|bbli$zard|Drumpler}}
+
+==Likes==
+{{MonsterLikes|bbdek$tr|bb$inistr|9||Zuffle Tree|20||Innertuba|20||Thumpies Totem, Too|10|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|bbdek$tr|bb$inistr|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|4,062
+|20|25|30|35|40|6,383
+|32|40|48|56|64|9,865
+|42|52|63|73|84|13,056
+|52|65|78|91|104|16,248
+|62|77|93|108|124|19,440
+|72|90|108|126|144|22,631
+|84|105|126|147|168|26,113
+|94|117|141|164|188|29,304
+|104|130|156|182|208|32,496
+|114|142|171|199|228|35,688
+|124|155|186|217|248|38,879
+|136|170|204|238|272|42,361
+|146|182|219|255|292|45,552
+|156|195|234|273|312|48,787
+|164|205|246|287|328|51,226
+|170|212|255|297|340|53,255
+|175|218|262|306|350|54,778
+|179|223|268|313|358|55,895
+|181|226|271|316|362|56,510
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+bbdek$trIdle.gif|[[Idle Animations|Idle animation]]
+Mutedbbdek$tr.gif|[[Mute]]d bbdek$tr
+bbdek$tr Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Bbli$zard Island Wave 2 Promo.png|bbli$zard Island Wave 2 Promo featuring bbdek$tr and Drumpler.
+Bbdek$tr (bbli$zard Island Music Video).png|bbdek$tr, as it appeared in the [[bbli$zard Island]] music video
+Sticker 95 (Winter Stickerland).png|Sticker 95 (Winter Stickerland)
+Sticker 100 (Winter Stickerland).png|Sticker 100 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Accurately Flipped bbdek$tr.png|A flipped bbdek$tr with accurate hand placements, which is normally not possible
+the twins are not happy.jpeg|bbdek$ter and bb$inistr looking in at Monster-Handler Tyson, looking angry and upset respectively.
+bbdek$ter Please Stand By.jpeg|A “PLEASE STAND BY” card with bbdek$ter looking angry.
+Brothers being brothers.webp|bb$inistr and bbdek$tr looking at each other happily.
+</gallery>
+
+==Notes==
+*bbdek$tr's name is a portmanteau of "'''bb'''no'''$'''" and the Latin word of "'''de'''xte'''r'''", meaning "right".
+*bbdek$tr's focus on right-handedness is due to it covering the "Right" lyric of the "Left, Right, Left, Right" verse of Two. It layers ad-libs and call-and-response with [[bb$inistr]], its ''chiral counterpart''.
+*bbdek$tr's likes are parallels of [[bb$inistr|bb$inistr's]] likes:
+**bbdek$tr likes bb$inistr themself and vise versa.
+**bbdek$tr likes the [[Zuffle Tree]] while bb$inistr likes the [[Fuzzle Tree]].
+**bbdek$tr likes the [[Innertuba]] while bb$inistr likes the [[Toob]].
+**bbdek$tr likes the [[Thumpies Totem, Too]] while bb$inistr likes the [[Thumpies Totem]].
+*bbdek$tr and bb$inistr's bio referring to "the pods of an [[Edamimi]]" is likely a reference to the 2021 bbno$ song "edamame".
+*bb$inistr and bbdek$tr's "''[[Bisonorus]]''" vocal comes directly after [[bbli$zard]]'s "''dum diddly"'' lyric, directly referencing the titular monster's form of vocalization.
+*Flipping a bbdek$tr technically makes it left-handed, due to how the mechanic works.
+*bbdek$tr and [[bb$inistr]]'s designs compliment off each other:
+**bbdek$tr has a green hand and wears a purple foam finger on its right hand, while [[bb$inistr]] has the colors reversed and wears its foam finger on its left hand.
+***The fingers of the hands are also inverted. bbdek$tr's green hand is a dark green with light green fingers, while bb$inistr's foam finger is light green with dark green fingers. The same is said for the other arm.
+**bbdek$tr has a mustache while bb$inistr has a goatee.
+**Their pants colors are inverted versions of each others.
+**bbdek$tr's hat faces to their left while bb$inistr's hat faces to their right.
+*Despite their similarities, bbdek$tr and [[bb$inistr]] use Natural Monsters with exact ''opposite'' elements of each other, being [[Drumpler]] ({{ElementLookup|Drumpler}}) and [[Spunge]] ({{ElementLookup|Spunge}}) respectively.
+
+{{Navbox Monsters|Legendary|bb$quad}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:bbli$zard Island]]
+[[Category:Collaborations]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:bb-прав$ша]]

@@ -1,0 +1,99 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Electricity
+|class                 = Epic
+|subclass              = Supernatural
+|msm portrait          = {{PAGENAME}}
+|release date          = 2026-10-07
+|release version       = 5.7.2
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|negative polarity from= Unreleased
+|positive polarity from= Unreleased
+|negative polarity to  = Unreleased
+|positive polarity to  = Epic Fleechwurm
+|wublin inventory      = {{EggInventoryInfobox}}
+|unlock price key      = 14
+|fill price gem        = 2,00
+|fill price wildcard   = 72
+|selling price coin    = 8,093,011
+|limit                 = 1
+|monster names         = See [[Pixolotl]]
+|first discovered      = !Pabski
+|regular version       = {{Imagelink|Pixolotl}}
+|rare version          = {{Imagelink|Rare Pixolotl}}
+}}
+{{Quote|Even though the [[Wubbox]]'s history doesn't intersect much with that of [[Seasonal Monsters]], it's still a {{Sic}} admirer from afar of the technical achievement of [[Seasonal Shanty]]. While realizing the Epic Pixolotl, the [[Supernatural Monsters|Supernatural]] designer thought it would pay homage to the lighthouse atop the floating barge, particularly the special gleaming stone sourced from a [[Wanderer Island|landmark from the ancient Monster World]].|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[AnomaLee]], [[bbjunior$]], and [[Epic Larvaluss]] on October 7th, 2026, during [[version 5.7.2]]. As an Epic Wublin, it is obtained by evolving a [[Rare Pixolotl]] by spending 14 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Epic Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+{{PAGENAME}} is obtained by evolving its [[Rare Pixolotl|Rare variant]] using 14 Keys ({{Keys}}). Then, you will be able to fill up the Rare Wublin again, using eggs of the Epic variant of the Common Monster, plus some Epic Fire Monster eggs. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Epic Cybop|1|Epic Fwog|1|Epic Scups|1|Epic Pummel|1|Epic T-Rox|1|Epic Riff|1|Epic Entbrat|1|Epic Barrb|1|Epic Woolabee|1|Epic Tiawa|1}}
+{{DiamondFilling|Epic Wublin|2,000|72}}
+
+==Income==
+{{IncomeHeader/Wublin|epic|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for {{PAGENAME}} is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |{{PAGENAME}}'s Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|TBD%
+|TBD%
+|TBD%
+|TBD%
+|TBD
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Unreleased|Unreleased|Unreleased|Epic Fleechwurm}}
+
+==Gallery==
+<gallery>
+EpicPixolotlIdle.gif|[[Idle Animations|Idle animation]]
+EpicPixolotlEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedEpicPixolotl.gif|[[Mute]]d Epic Pixolotl
+Epic Pixolotl Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Pixolotl Release Promo.png|Release Promo
+Secret Sauce 2026 Sale Promo (Epic Pixolotl).png|"Secret Sauce" Promo
+October 2026 Lookahead - Epic Monster Visual Hint.png|Visual hint teaser from October 2026 Lookahead
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was first teased in the October 2026 Lookahead through a visual teaser which featured bright light covering the entire screen.
+*{{PAGENAME}}'s design seems to be based on a [[wikipedia:Nephrurus levis|smooth knob-tailed gecko]].
+*{{PAGENAME}} was meant to release in September, but was delayed to release alongside the [[Axolotl King]] Decoration.<ref>https://www.youtube.com/watch?v=C_rMW1ZaYTs&t=799s</ref>
+*{{PAGENAME}}'s bio ties in with the release of the Yawbsidian Castle Upgrade on Seasonal Shanty.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Supernatural|Epic|Wublin}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Electricity Element]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Unbreedable]]
+[[Category:Wublin Island]]
+[[ru:Пиксолотль#Эпический]]

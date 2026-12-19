@@ -1,0 +1,214 @@
+{{Infobox Monster
+|title                 = Screemu
+|image                 = <gallery>
+Screemu.png|Active
+Screemu (Inactive).png|Inactive
+</gallery>
+|element1              = Electricity
+|class                 = Supernatural
+|subclass              = Wublin
+|release date          = 2016-05-27
+|release version       = 1.4.1
+|msm portrait          = Screemu
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=5}}
+|negative polarity from= Pixolotl
+|positive polarity from= Creepuscule
+|negative polarity to  = Zuuker
+|positive polarity to  = Blipsqueak
+|buying price coin     = 5,000
+|fill price gem        = 600
+|fill price wildcard   = 20
+|selling sleeping      = 3,750
+|selling awake         = 453,750
+|placement xp          = 1
+|monster names         = {{List|infobox=True|Aldrich|Emurletto|Fleewee|Joliath|Keeb|Lenska|Peetch|Seeeg|Shreeck|Spladder|Thilburt|Tjú}}
+|first discovered      = tridant
+|rare version          = {{Imagelink|Rare Screemu}}
+}}
+{{Quote|By nature, the Screemu has very drab coloring, so it spruces itself up with ribbons and paint splatter. Make no mistake, these adornments are the only bright things about Screemu. This delusional Monster has no ears to hear itself and is of the opinion it can outsing an entire cache of [[Furcorn]]s.|Monster Bio}}
+
+==Description==
+'''Screemu''' is a [[Supernatural Monsters|Supernatural Monster]] exclusive to [[Wublin Island]]. It was added on May 27th, 2016, during [[version 1.4.1]]. Screemu is obtained by being purchased in the [[Market]] for 5,000 Coins ({{Coins}}) as an inactive statue, which can be woken up by zapping all required Monster Eggs into it. It has a low currency production compared to other Wublins. The [[Goals|Goal]] for placing your first Screemu rewards the player with 5,000 Experience ({{XP}}).
+
+==Song==
+Sound sample: [[File:Screemu Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]]
+
+Screemu sings in a way similar to [[Furcorn]] and [[Yawstrich]], with a series of lo's, lee's and la's.
+
+On Wublin Island, Screemu duets with [[Poewk]] for its entire track. It plays after the second and third [[Brump]] verses.
+
+==Powering Up==
+The allotted time to fill a Screemu in order to activate is 5 days. If the inventory is not completed in the time the Screemu resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Shellbeat|2|Spunge|6|Quibble|6|Shrubb|6}}
+{{DiamondFilling|Wublin|600|20}}
+
+==Income==
+{{IncomeHeader/Wublin|wublin|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The Currency for Screemu is randomly selected from the 4 Currencies it can produce. The chances to get each Currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Screemu's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|30.43%
+|33.39%
+|32.71%
+|3.47%
+|1,183
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Pixolotl|Creepuscule|Zuuker|Blipsqueak}}
+
+==Strategy==
+:''The following section details strategy for powering up Screemu, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+Screemu can be powered up with up to Water Island unlocked. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s. The following strategies require zapping Eggs twice per day, once in the morning and once at night.
+
+If you have all Islands up to Water Island, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Shrubb|2|size=50px}}
+|{{EggLink|Shrubb|2|size=50px}}
+|{{EggLink|Shrubb|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Spunge|2|size=50px}}
+|{{EggLink|Spunge|2|size=50px}}
+|{{EggLink|Spunge|2|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Quibble|2|size=50px}}
+|{{EggLink|Quibble|2|size=50px}}
+|{{EggLink|Quibble|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|
+|}
+
+If you also have Fire Haven and Fire Oasis unlocked, you can complete Screemu a half day faster by using the strategy below.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Shrubb|2|size=50px}}
+|
+|
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Spunge|2|size=50px}}
+|{{EggLink|Spunge|2|size=50px}}
+|{{EggLink|Spunge|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Quibble|2|size=50px}}
+|{{EggLink|Quibble|2|size=50px}}
+|
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Spunge|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Shrubb|2|size=50px}}
+|
+|
+|-
+|{{IslandLink|Fire Haven}}
+|{{EggLink|Shrubb|2|size=50px}}
+|
+|
+|-
+|{{IslandLink|Fire Oasis}}
+|{{EggLink|Quibble|2|size=50px}}
+|
+|}
+If you have every natural island, Fire Oasis, and the mirror versions of Plant, Cold, and Air island, with two breeding structures on each, a Screemu can be completed every day.
+
+==Gallery==
+===In-Game===
+<gallery>
+Screemu Release Promo.jpg|Release Promo
+ScreemuIdle.gif|[[Idle Animations|Idle animation]]
+ScreemuWakingUp.gif|[[Waking Up]]
+MutedScreemu.gif|[[Mute]]d Screemu
+Screemu Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 72 (Sticker Symphony).png|Sticker 72 (Sticker Symphony)
+Sticker 111 (Summery Stickers).png|Sticker 111 (Summery Stickers)
+</gallery>
+===Concept Art===
+<gallery>
+Screemu Concept Art.jpg|An "unpainted/early/plain Screemu created on January 14, 2016"
+Screemu Concept Art 2.jpg|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Scream Film Parody (October 2021).jpg|A ''[[wikipedia:Scream (franchise)|Scream]]'' parody: Screemu.
+</gallery>
+===Other===
+<gallery>
+Screemu Puzzle Teaser.png|Screemu's name puzzle. The missing Monsters spelled out its name.
+Screemu Painting Maulch.png|Screemu painting a picture of [[Maulch]]
+The Scream Art Parody (SkyPainting 2024 Short).png|Artwork of Screemu in the SkyPainting 2024 Monster-Handler Short. A spoof on ''[[wikipedia:The Scream|The Scream]]''.
+MSM Discord Screemu.png|The :Screemu: emoji from the My Singing Monsters Official Discord Server
+Artists Day.png|Artists Day
+</gallery>
+
+==Notes==
+*Screemu's name may be a portmanteau of "scream" and "emu,” a flightless Australian bird, due to it appearing to be based off of an emu.
+*Most of the above Monster names (except for [[Scups]] and [[Maw]]) involve Screemu to some degree. [[Shrubb]], [[Spunge/DoF|Spunge]], [[Shellbeat]], and [[Quibble]] eggs are needed to activate this Monster. [[Furcorn]], though its eggs are not required to be zapped, is mentioned in this Monster's description. It may also involve Maws because neither of them are able to hear.
+*Screemu's and [[Yawstrich]]'s physical appearances are both similar to ratites. It is also worth noting that they have very similar sounds.
+*Screemu is the first Wublin to not pick up its feet entirely during its idle animation. The second is [[Dermit]].
+*In the reveal trailer for the Wublins, you can hear Screemu very briefly near the end.
+*Unless you have a Bonus Breeding Structure, or a [[Rare Shellbeat]], it would be impossible to complete Screemu's inventory within the 5-day time limit when only using Water Island.
+*Although Screemu has no ears, it uses the vibrations of the branches on its back to figure out the pitch it is singing at; the lower it sings, the fewer branches will vibrate.<ref>https://www.youtube.com/watch?v=sqRuXBO3pKs</ref>
+**Additionally, since Screemu is very easily startled, Screemu can use their branches to sense the presence of any [[Wublins|Wublin]] that might be sneaking up on it.
+*On August 28th, 2016, BBB posted an animated GIF with some [https://x.com/SingingMonsters/status/769957864936988673 "more research on the Wublins"], consisting of some trivia about the second set of five Wublins. The facts for Screemu are:
+**Expert ribbon dancer.
+**Mixes its own paints using… actually, never mind.
+**Shows questionable taste in home decor.
+*In all the Monster classes that have Epic subspecies, Screemu is the oldest monster to not have an Epic variant yet.
+
+==References==
+<references />
+
+{{Navbox Monsters|Supernatural}}
+[[Category:Supernatural Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:Common Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Endemic Monsters]]
+[[ru:Визгэму]]

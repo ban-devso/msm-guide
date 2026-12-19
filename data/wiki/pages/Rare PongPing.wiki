@@ -1,0 +1,153 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = <gallery>
+Rare PongPing (Idle).png|Normal
+Rare PongPing.png|Playing
+</gallery>
+|element1                 = Plant
+|element2                 = Earth
+|element3                 = Cold
+|element4                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2023-04-19
+|release version          = 3.9.0
+|island(s)                = {{IslandsList|Faerie Island|Amber Island|Mirror Faerie Island}}
+|available                = Level 9
+|beds required            = 4
+|size                     = 3 x 3
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|boosted time             = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|enhanced+boosted time    = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|boosted evolution success={{AutoBreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|PongPing|Kayna|Rootitoot|Krillby|Givutawai Tree|Thumpies Totem, Too|Spatial Sapling}}
+|liked by                 = {{LikesList|Flowah|Repatillo|Incisaur|Rare Kayna|Rare Boskus|Rare Sneyser|Epic Boskus|Epic Wynq|Epic Sooza}}
+|buying price starpower   = 10,000
+|discount price starpower = '''50% Off:'''<br />5,000
+|unlock price key         = 4
+|unlock price relic       = 2-12
+|selling price coin       = 843,750
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 180,000
+|monster names            = {{List|infobox=True|Awshwa|Ayjacks|Champy|Chuke|Dillon|Hiogi|Lesperance|Nielsen|Peetey|Yooshan}}
+|first discovered         = jubieotero
+|regular version          = {{Imagelink|PongPing}}
+|epic version             = {{Imagelink|Epic PongPing}}
+}}
+{{Quote|As befits any great athlete OR musician, the Rare PongPing has absolutely phenomenal hair. Not that you should ever be distracted by something superficial like that when you're assessing a being's sportsMonship or musicality - but it never hurts. Unlike the slapdash paddles of its [[PongPing|Common cousin]], the [[Rare Monsters|Rare]] carefully crafts ornate and sturdy fans that can also double perfectly as marshalling wands that can safely guide flying visitors to taxi successfully. Since the fans are quite a bit sharper as well, extra care must also be taken when striking its inflatable cheeks - but that's no issue for the Rare PongPing who practices mindfulness and meditation.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Faerie Island]] and [[Amber Island]]. It was added alongside [[Gnarls]] on April 19th, 2023 during [[Version History#Version 3.9.0|Version 3.9.0]]. As a Rare Quad-Element Fire Monster, it is only available at select times. On Faerie Island, it is obtained by purchasing from the [[StarShop]] using 10,000 {{Starpower}}. By default, its incubation time is 2 days, 4 hours, and 30 minutes long. As a Rare Quad-Element Monster, {{PAGENAME}} has a very high Coin production on Faerie Island.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a Common [[PongPing]] that is at least level 4, via the [[Crucible]]. Its successful evolution time is 2 days, 4 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|PongPing|9||Kayna|9|{{LikesIslands|Amber Island}}|Rootitoot|9|{{LikesIslands|Amber Island}}|Krillby|9|{{LikesIslands|Amber Island|mystery=true}}|Givutawai Tree|9|{{LikesIslands|Faerie Island}}|Thumpies Totem, Too|10|{{LikesIslands|Faerie Island}}|Spatial Sapling|21|{{LikesIslands|Faerie Island|mystery=true}}}}
+
+''Note: {{PAGENAME}} also likes [[Kayna]] and [[Krillby]] on Faerie Island; however, it is not shown. Also, on Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time, with the exception of [[Kayna]]. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Faerie Island====
+{{IncomeTable|Coins
+|19|23|28|33|38|29,943
+|30|37|45|52|60|47,053
+|46|57|69|80|92|72,718
+|61|76|91|106|122|96,244
+|76|95|114|133|152|119,770
+|91|113|136|159|182|143,296
+|106|132|159|185|212|166,822
+|122|152|183|213|244|192,487
+|137|171|205|239|274|216,013
+|152|190|228|266|304|239,539
+|167|208|250|292|334|263,065
+|182|227|273|318|364|286,591
+|198|247|297|346|396|312,256
+|213|266|319|372|426|335,782
+|228|285|342|399|456|359,623
+|239|298|358|418|478|377,604
+|248|310|372|434|496|392,557
+|255|318|382|446|510|403,784
+|260|325|390|455|520|412,021
+|263|328|394|460|526|416,553
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|2.45|3.06|3.68|4.29|4.90|3
+|2.63|3.29|3.95|4.60|5.26|3
+|2.71|3.39|4.07|4.74|5.42|3
+|2.81|3.51|4.22|4.92|5.62|3
+|2.91|3.64|4.37|5.09|5.82|3
+|3.01|3.76|4.52|5.27|6.02|4
+|3.11|3.89|4.67|5.44|6.22|4
+|3.23|4.04|4.85|5.65|6.46|4
+|3.34|4.18|5.01|5.85|6.68|4
+|3.45|4.31|5.18|6.04|6.90|4
+|3.58|4.48|5.37|6.27|7.16|4
+|3.70|4.63|5.55|6.48|7.40|4
+|3.84|4.80|5.76|6.72|7.68|4
+|3.96|4.95|5.94|6.93|7.92|5
+|4.10|5.13|6.15|7.18|8.20|5
+|4.25|5.31|6.38|7.44|8.50|5
+|4.40|5.50|6.60|7.70|8.90|5
+|4.55|5.69|6.83|7.96|9.10|5
+|4.71|5.89|7.07|8.24|9.42|5
+|4.88|6.10|7.32|8.54|9.76|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RarePongPingIdle.gif|[[Idle Animations|Idle animation]]
+RarePongPingEvolution.gif|[[Evolution]] animation
+MutedRarePongPing.gif|[[Mute]]d Rare PongPing
+Rare PongPing Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Amber Island Wave 14 Release Promo.png|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Rare PongPing (Alternate).png|Alternate pose
+</gallery>
+
+==Notes==
+*{{PAGENAME}} is the last Rare Fire Monster to release in an Amber Island wave.
+*{{PAGENAME}} seems to take after the [[wikipedia:Tengu|Tengu]] (天狗), a Japanese mythical creature, and most likely Long (龍), a Chinese dragon due to the scales and the horns.
+*{{PAGENAME}} welds two KongMing fan (孔明扇), a type of fan made with geese feathers originated from China.
+*When it first released, there was a visual goof in which {{PAGENAME}} was T-posing. This was later fixed.
+**This is referenced in March's "Fire with Fire" promotional image.
+*Before [[Version History#Version 4.1.1|version 4.1.1]], {{PAGENAME}}'s egg was unused in-game and only seen in the fan kit. This was changed in version 4.1.1 as {{PAGENAME}} was added to [[Faerie Island]].
+*{{PAGENAME}} was originally going to be released on April 5th, 2023, but due to the Facebook login issues, it was delayed until April 19th of the same year.
+**Instead on April 5th, there was the first five Rare Wublins, [[Anglow]], and [[Pinghound]].
+*{{PAGENAME}} could be seen navigating all the flying [[Critters]] on [[Amber Island]] in the [[Echoes of Eco]] 2023 trailer, when it was revealed.
+
+{{Navbox Monsters|Fire|Quad|Rare}}
+[[Category:Amber Island]]
+[[Category:Fire Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Earth Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Plant Element]]
+[[Category:Quad Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Faerie Island]]
+[[Category:4 Beds]]
+[[Category:StarShop]]
+[[ru:ПонгПинг#Редкий]]

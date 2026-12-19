@@ -1,0 +1,193 @@
+{{Infobox Monster
+|title               = Spurrit
+|image               = Spurrit.png
+|element1            = Perplexplore
+|class               = Aux. Seasonal
+|subclass            = Perplexplore
+|egg                 = {{Egg|Spurrit}}
+|msm portrait        = Spurrit
+|release date        = 2022-05-25
+|release version     = 3.5.0
+|island(s)           = {{IslandsList|Fire Oasis|Seasonal Shanty}}
+|available           = Level 9
+|beds required       = 1
+|size                = 2x2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}} 
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Kayna|Jam Boree|Spurrit Statue|Travelers' Sign|Zuffle Tree}}
+|liked by            = {{LikesList|Jam Boree|Rare Spurrit}}
+|buying price gem    = '''Oasis:'''<br>225
+|buying price gem 2  = '''Seasonal:'''<br>500
+|discount price gem  = '''50% Off<br>(Seasonal):'''<br>250
+|selling price coin  = 168,750
+|costumes            = {{CostumesList|Badge of Honor}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Arrrg|Brenty|Chonzey|Cire|Eedeevee|Eener|Gord|Marcus|Neph|Wardin}}
+|first discovered    = Streekmer
+|rare version        = {{Imagelink|Rare Spurrit}}
+|epic version        = {{Imagelink|Epic Spurrit}}
+}}
+{{Quote|Huzzah! If you're reading this, that means that you've accomplished the unimaginable and actually tracked down the Spurrit! A notoriously elusive [[Seasonal Monsters|Seasonal]], it nonetheless asserts that it's native to the [[Monster World]]… but some have their doubts. When it's not excitedly joining in on an island's song, the Spurrit can be observed fastidiously scribbling in journals, carrying out bold (and sometimes inadvisable) science experiments, and generally marveling at the world around it. The secret to its tireless joie de vivre? Maintaining uninterrupted access to the waters of the [[Living Ocean|living ocean]], which it slurps down with a self-satisfied, if perplexing, gulp.|Monster Bio}}
+
+==Description==
+'''Spurrit''' (/ˈspɝ(ɹ)ɪt/ ''SPUR-(r)it'') is a [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Perplexplore]] season and is found on [[Fire Oasis]] and [[Seasonal Shanty]]. It was added alongside [[Epic Rootitoot]] on May 25th, 2022, during [[version 3.5.0]]. As a Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[Wynq]] and [[Maw]]. By default, its breeding time is 20 hours and 18 minutes long. Spurrit has a high Coin production compared to [[Fire Oasis#Strategy|other Monsters]] on Fire Oasis.
+
+Spurrit can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Blabbit]] and [[Hoola]]. Spurrit has a decent Coin production and high maximum income compared to [[Seasonal Shanty#Strategy|other Monsters]]. The [[Goals|Goal]] for placing a Spurrit on Seasonal Shanty rewards the player with 5 {{Diamonds}}.
+
+==Song==
+Audio Samples: 
+
+Huzzah! (Memory Game; Seasonal Shanty): 
+[[File:Spurrit Memory Sample.mp3]]
+
+Bah (Fire Oasis): 
+[[File:Spurrit Bah.mp3]]
+
+Voice actor: [[Monster-Handlers#Eric De Va AKA "Monster-Handler Eric"|Former Monster-Handler Eric de Val]]
+
+On Seasonal Shanty, Spurrit shouts "Huzzah!" whilst striking a triumphant pose. It plays alongside [[Clavavera]], [[Ffidyll]], [[Viveine]], [[Whiz-bang]], and [[Boo'qwurm]]. It only plays twice in the entire song. On Fire Oasis, Spurrit shouts not only its signature "Huzzah!" but a few variations as well, including "Huzzzzzzzzaaaahhh!", "Huzzah-ha-ha!", and "HUZZ... Bah." It only plays at the beginning of the song, and it plays alongside [[Mammott]] and [[Congle]].
+
+[[Mimic]] makes a similar noise while copying it.
+
+==Breeding==
+'''Spurrit''' can only be bred for a limited time during the [[Perplexplore]] season on [[Fire Oasis]], or anytime on [[Seasonal Shanty]]. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|header=True|island=Fire Oasis|Wynq|Maw|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Blabbit|Hoola|End|note=Can also result in an [[Epic Yool]] if available}}
+Spurrit can also be bred in breeding failures on [[Seasonal Shanty]]. Some combinations that result in a Spurrit in a breeding failure include:
+{{BreedingCombo|Spurrit|Rare Spurrit}}
+(Best choice, 100% chance of a Spurrit if [[Rare Spurrit]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Viveine|Epic Ffidyll}}
+{{UsedInBreeding/Entry|Boo'qwurm|Epic Whiz-bang}}
+{{UsedInBreeding/End}}
+
+===Availability===
+{{Availability|Seasonal}}
+
+'''NOTE''': ''Spurrit can only be bred or purchased on Fire Oasis during the available dates. Any Spurrits on Fire Oasis that are obtained during that time will stay unless they are sold. However, as stated before, Spurrit can be bought or bred on Seasonal Shanty at any time, though it is discounted when it is available on other islands. Spurrit is also obtainable via weekly [[Scratch Ticket|Scratch Tickets]] on Fire Oasis.''
+
+==Likes==
+{{MonsterLikes|Spurrit|Kayna|9|{{LikesIslands|Fire Oasis}}|Jam Boree|9|{{LikesIslands|Seasonal Shanty}}|Spurrit Statue|15||Travelers' Sign|7||Zuffle Tree|20|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Spurrit|Jam Boree|{{LikesIslands|Seasonal Shanty}}|Rare Spurrit|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Spurrit|Badge of Honor|Creator}}||25,000 {{Coins}}||18,750 {{Coins}}||October 1st, 2025<br>{{Version|5.0.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|7|8|10|12|14|2,810
+|11|13|16|19|22|4,416
+|17|21|25|29|34|6,825
+|22|27|33|38|44|9,033
+|27|33|40|47|54|11,241
+|32|40|48|56|64|13,449
+|37|46|55|64|74|15,657
+|43|53|64|75|86|18,066
+|48|60|72|84|96|20,274
+|53|66|79|92|106|22,482
+|58|72|87|101|116|24,690
+|63|78|94|110|126|26,898
+|69|86|103|120|138|29,307
+|74|92|111|129|148|31,515
+|79|98|118|138|158|33,753
+|83|103|124|145|166|35,441
+|86|107|129|150|172|36,844
+|88|110|132|154|176|37,898
+|90|112|135|157|180|38,671
+|91|113|136|159|182|39,096
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Syncopite|1}}
+Also note that [[Seasonal Monsters]], like Spurrit, cannot be zapped from [[Seasonal Shanty]].
+
+==Gallery==
+===In-Game===
+<gallery>
+SpurritIdle.gif|[[Idle Animations|Idle animation]]
+MutedSpurrit.gif|[[Mute]]d Spurrit
+Spurrit Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Spurrit Release Promo.png|Release Promo on Seasonal Shanty
+Perplexplore 2023 Promo.jpeg|Release Promo on Fire Oasis
+Sticker 9 (Summery Stickers).png|Sticker 9 (Summery Stickers)
+Sticker 79 (Summery Stickers).png|Sticker 79 (Summery Stickers)
+Sticker 128 (Stick(l)er for Detail).png|Sticker 128 (Stick(l)er for Detail)
+</gallery>
+===Parodies===
+<gallery>
+This is Fine Meme Parody (August 2023).jpg|A parody of the "[https://knowyourmeme.com/memes/this-is-fine This Is Fine]" meme.
+</gallery>
+===Other===
+<gallery>
+Spurrit Teaser.gif|Teaser
+Spurrit drinking water through a swirly straw.gif|Spurrit drinking water out of a swirly straw
+Spurrits sailing.png|Spurrit (actually [[Mimic]] in disguise) sailing on a boat, along with its [[Rare Spurrit|Rare]] and [[Epic Spurrit|Epic]] variants
+Spurrits in a forest.png|Spurrit (actually Mimic in disguise), along with its Rare and Epic variants, adventuring on [[Plant Island]]
+Spurrits on Cold Island.png|Spurrit (actually Mimic in disguise), along with its Rare and Epic variants, adventuring on [[Cold Island]]
+Spurrits in living ocean.png|Spurrit (actually Mimic in disguise), along with its Rare and Epic variants, adventuring near [[Water Island]]
+Spurrits in Fire Haven.png|Spurrit (actually Mimic in disguise), along with its Rare and Epic variants, adventuring beneath [[Fire Haven]]
+Mimic (Spurrit).png|[[Mimic]] disguised as Spurrit
+Pop Quiz - Spurrit (5.20.23).jpg|Spurrit presenting the Monsterple Choice pop quiz
+Pop Quiz - Spurrit (5.28.22).jpg|Spurrit presenting another Monsterple Choice pop quiz
+Mimicked Spurrit Drooling.png|Mimicked Spurrit drooling
+Twitter Wallpaper 3.jpg|[[Seasonal Shanty]] wallpaper
+Spurrit behind a Spurrit Statue.png|Spurrit behind [[The Thunker]] shown on the Perplexed-Lore website
+Bruhspurrit.png|The :bruhspurrit: emoji from the My Singing Monsters Official Discord Server.
+</gallery>
+
+==Notes== 
+*Spurrit's name possibly comes from the words "spirit" and "spur" (the latter of which meaning to give incentive or encouragement to someone).
+*Spurrit was once thought to be a long lost or [[Extinct Monsters|extinct Monster]]. It has been depicted most notably in the [[Spurrit Statue]].
+*Spurrit's hat closely resembles [[Monster-Handlers|Monster-Handler Matt]]'s pith helmet.
+*Spurrit is the first Seasonal to release on Seasonal Shanty after its launch, with an Epic Fire Monster instead of a Rare Magical.
+*Spurrit's Seasonal Event was theorized to be based off of Monster-Handler Matt's birthday. However, on the May 2022 episode of My Singing Monsters Live, Matt confirmed this isn't the case since his Celestial isn't [[Syncopite]], meaning his birthday would be during a month that isn't May. 
+**In the DeBunker 2025 video, Matt stated that Perplexplore is based off of [[Wikipedia:International Museum Day|International Museum Day]].
+*All of Spurrit's variants have hidden arms; this is quite notable in their singing animations and in several trailers.
+*All of Spurrit's teeth have fallen out after years of drinking the mysterious waters from the [[Living Ocean]]. If the Spurrit Statue is anything to go by, its teeth were long and crooked.<ref>https://twitter.com/SingingMonsters/status/1530217361915117569</ref>
+**Despite not having any teeth or a visible tongue, Spurrit is able to make the /z/ sound in "Huzzah."
+*Spurrit's breeding time of 20:18 is a reference to the year 2018 when [[Dr. Wardin E. Spurrit]] was first revealed.<ref>https://www.youtube.com/live/lSwaFOnJlNo?si=Fofpw3SjPaWm-ifn</ref>
+**Similarly, its maximum coin income at Level 1 is 2,810, which is 2018, but with the last 3 digits reversed.
+*Spurrit and [[Schmoochle]] are the only two Seasonals (excluding [[Jam Boree]]) to have their Seasonal Event on an Island that already has another Seasonal.
+*Due to its breeding combination only consisting of the [[Cold Element|Cold]], [[Water Element|Water]], and [[Fire Element|Fire]] elements, Spurrit would be with [[Wynq]] on any Island with standard breeding mechanics.
+*Snippets of Spurrit's Fire Oasis track can be heard in the [https://www.youtube.com/watch?v=gnwlyE1iAQM SummerSong 2022 trailer], 10 months before actually going there.
+**This could mean that all the new Seasonals most likely had their other island tracks already made alongside their Seasonal Shanty tracks.
+*According to the Big Blue Bubble Extra Life 2023 Livestream, Spurrit, [[Rare Spurrit]] and [[Epic Spurrit]] are based on the id, ego, and super-ego. Common Spurrit is presumably the ego, as it is described as the conscious part of its personality.
+*As stated in the bio of the [[Expedition Tent]], Spurrit's favorite color is blue.
+*Spurrit is the first Auxiliary Seasonal to get its own costume, and the first Seasonal overall to get a costume that's part of a costume series. 
+*In the Dawn of Fire 11th Anniversary trailer. when the Seasonals are about to disembark from Wanderer Island, one of the crates has a hole in it, which you can see Spurrit's eye peeking out from. This should be impossible canonically as Spurrit only came into existence after the Dawn of Fire, but it may be a visual glitch as the crate was reused from the Perplexplore 2024 trailer.
+**This could also just be teasing towards some sort of time travel that Spurrit did to get into the Dawn of Fire.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Seasonal|Aux}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Common Monsters]]
+[[Category:Collaborations]]
+[[Category:Fire Oasis]]
+[[Category:Monsters with Costumes]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Духов]]

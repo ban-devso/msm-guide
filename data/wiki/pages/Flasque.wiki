@@ -1,0 +1,178 @@
+{{Infobox Monster
+|title                 = Flasque
+|image                 = <gallery>
+Flasque.png|Normal
+Flasque Open Mouth.png|Open Mouth
+</gallery>
+|element1              = Plasma
+|element2              = Crystal
+|element3              = Poison
+|class                 = Ethereal
+|egg                   = {{Egg|Flasque}}
+|msm portrait          = Flasque
+|release date          = 2023-12-13
+|release version       = 4.1.2
+|island(s)             = {{IslandsList|Ethereal Workshop|Plasma Islet|Crystal Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available             = Level 19
+|beds required         = 15
+|size                  = 3x3
+|synthesis             = {{SimpleSynthesisCombo|Plasma|Crystal|Poison}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|breeding time         = {{BreedingTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|Nitebear|Ghazt|Sox|Jellbilly|Lowb|Fung Pray|Jeeode|Englobulated F.U.M.|Trumplite|Babayag Tower}}
+|liked by              = {{LikesList|Nitebear|Ghazt|Jellbilly|Lowb|Jeeode|Fung Pray|Droah|Rare Flasque}} 
+|buying price gem      = '''Workshop:'''<br>2,000
+|buying price gem 2    = '''Islets:'''<br>3,000
+|selling price shard   = '''Workshop:'''<br>325
+|selling price shard 2 = '''Islets:'''<br>500
+|synthesis price shard = 2,500
+|dish-harmonization price shard = 6,000
+|placement xp          = 325,000
+|monster names         = {{List|infobox=True|Bottlebeat|Clakblu|Cyenz|Glahsis|Klang|Magiskoop|Magnacling|Poshplush|Skvedusa|Slyth|Vibr}}
+|first discovered      = <nowiki>#</nowiki>pg gelaldo
+|rare version          = {{Imagelink|Rare Flasque}}
+}}
+{{Quote|It's challenging to describe the Flasque as a 'living thing' by the conventional definition of the term. The [[Ethereal Monsters|Ethereal's]] body consists of little more than an assortment of beakers and chalices, which float and move together impossibly, defying all known scientific laws. If that wasn't already enough, the Monster purposefully collides these body parts together - isn't it fearful of breaking the glass? By a fluke of nature, the Flasque's green lifeblood that sloshes and splashes about inside its body parts actually fortifies them and makes them completely shatter-resistant.|Monster Bio}}
+
+==Description==
+'''Flasque''' is a Triple-Element [[Ethereal Monsters|Ethereal]] [[Ethereal Monsters|Monster]] that is found on [[Ethereal Workshop]],  [[Plasma Islet|Plasma Islet,]] and [[Crystal Islet]]. It was added alongside [[Nitebear]], [[Whaill]], [[Rare Monculus]], [[Rare Scargo]], and [[Epic Bellowfish]] on December 13th, 2023 during [[version 4.1.2]]. As a Triple-Element Ethereal on Ethereal Workshop, it is obtained by successfully extracting the energies of a [[Plasma Element|Plasma]] [[Meebs|Meeb]], a [[Crystal Element|Crystal]] Meeb, and a [[Poison Element|Poison]] Meeb, using the Refined [[Synthesizer]] by spending 2,500 {{Shards}}. Its successful Synthesis time is 1 day and 6 hours long. As a Triple-Element Ethereal, Flasque does not have a high Shard production. The [[Goals|Goal]] for placing your first Flasque rewards the player with 100 {{Shards}}.
+
+On [[Plasma Islet]] and [[Crystal Islet]], Flasque can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 1 day and 6 hours long. As a Triple-Element Ethereal Monster, Flasque has a decent Shard production compared to other Monsters on the Ethereal Islets, but due to it being the only one that takes up a 3x3 grid space, it is not recommended for [[Farming Resources|farming purposes]].
+
+==Song==
+Audio: [[File:Flasque Memory Sample.mp3]]
+
+Instruments: Bianzhong, Waterphone
+
+Flasque makes sounds akin to a bianzhong and a waterphone.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Ethereal Workshop}}
+|
+*'''Track 1:''' F# F# F# F#, F# F# F# F#, G F# 
+*'''Track 2:''' F#, F# F# F# F# 
+|-
+|{{IslandLink|Plasma Islet}}
+|
+*'''Track 1:''' F#, G F#, F#, G F#, F#, G F#, F#, G F# G x2
+*'''Track 2:''' D#, D#, A#, A#, C, C, C#, C#
+|-
+|{{IslandLink|Crystal Islet}}
+|
+*A# A#, A# A# A#, A# A#, A# A# A#, A# A#, A# A# A#, A# A#, A#, A#
+|}
+
+{{VSTHeader}}
+VST: PLAY<br>
+
+;Instrument 1
+Sound library: EastWest Ghostwriter<br>
+Path: 4 Misc<br>
+Preset: Proc Bells Master
+
+;Instrument 2
+Sound library: EastWest The Dark Side<br/>
+Path: 7 Misc and Perc<br/>
+Preset: Big Broken Ben
+
+;Effects (Workshop)
+VST: kHs Phaser
+
+==Synthesizing==
+Flasque is only available for purchase or synthesizing on [[Ethereal Workshop]]. This requires using three [[Meebs]] in the Refined [[Synthesizer]] attuned to the elements of [[Plasma Element|Plasma]], [[Crystal Element|Crystal]] and [[Poison Element|Poison]], with each Meeb carrying one element.
+{{SynthesisCombo|Plasma|Crystal|Poison}}
+
+===Used in Synthesis===
+{{UsedInSynthesis}}
+{{UsedInSynthesis/Entry|Shadow|Pentumbra}}
+{{UsedInSynthesis/Entry|Mech|Rhysmuth|End}}
+
+==Likes==
+{{MonsterLikes|Flasque|Nitebear|19|{{LikesIslands|Ethereal Workshop|Crystal Islet}}|Ghazt|19|{{LikesIslands|Plasma Islet}}|Sox|19|{{LikesIslands|Plasma Islet|Crystal Islet}}|Jellbilly|19|{{LikesIslands|Plasma Islet}}|Lowb|19|{{LikesIslands|Plasma Islet|mystery=true}}|Fung Pray|19|{{LikesIslands|Crystal Islet}}|Jeeode|19|{{LikesIslands|Crystal Islet|mystery=true}}|Englobulated F.U.M.|24|{{LikesIslands|Ethereal Workshop}}|Trumplite|11|{{LikesIslands|Ethereal Workshop}}|Babayag Tower|15|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Flasque|Nitebear|{{LikesIslands|Ethereal Workshop|Crystal Islet}}|Ghazt|{{LikesIslands|Plasma Islet}}|Jellbilly|{{LikesIslands|Plasma Islet}}|Lowb|{{LikesIslands|Plasma Islet}}|Jeeode|{{LikesIslands|Crystal Islet}}|Fung Pray|{{LikesIslands|Crystal Islet}}|Droah|{{LikesIslands|Crystal Islet}}|Rare Flasque}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|46
+|8|10|12|14|16|72
+|11|13|16|19|22|98
+|14|17|21|24|28|124
+|17|21|25|29|34|150
+|20|25|30|35|40|176
+|23|28|34|40|46|202
+|26|32|39|45|52|228
+|29|36|43|50|58|254
+|32|40|48|56|64|280
+|35|43|52|61|70|306
+|38|47|57|66|76|332
+|41|51|61|71|82|358
+|44|55|66|77|88|384
+|47|58|70|82|94|410
+|50|62|75|87|100|436
+|53|66|79|92|106|462
+|56|70|84|98|112|488
+|59|73|88|103|118|514
+|62|77|93|108|124|540
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+FlasqueIdle.gif|[[Idle Animations|Idle animation]]
+MutedFlasque.gif|[[Mute]]d Flasque
+Flasque Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Ethereal Workshop Wave 2 Release Promo.png|Release Promo
+Flasque 2x2 flag.png|Flasque synthesis visual bug
+</gallery>
+===Other===
+<gallery>
+Breakout Stars - Flasque Frowning.png|Flasque frowning in the Breakout Stars [[Trailers|trailer]]
+Gotta Hand It to You - Monsters Looking Through Flasque.jpg|Nebulob and Gaddzooks looking through Flasque's orbs in the Plasma Islet trailer.
+</gallery>
+
+==Notes==
+*Flasque's name is a portmanteau of “flask” and the suffix “-esque,” referring to the resemblance of its body to laboratory glassware. It may also be a corruption of flask.
+**It's also directly one of the words for "flask" in French.
+*Flasque is the last Triple-Element Ethereal Monster with the [[Plasma Element]] to be added to the game, and is also the least stable.
+**It is also the only Plasma-Elemental Triple-Element Ethereal to not be released at the start of Ethereal Workshop's update cycle.
+*This monster’s description is technically incorrect. Flasque's body is composed of round-bottom flasks, not beakers like its in-game bio mentions.
+*Flasque was the first Ethereal Workshop monster to have its VST found.
+*In an episode of MSM Live on December 13th, 2023, [[Matt Stewart|Monster Handler Matt]] stated that Flasque is able to keep its body together with the element of plasma and the specific conditions on [[Ethereal Workshop]], which both contribute to the anti-gravity quality of Flasque.
+**Despite the second point, Flasque is still able to hold itself together on the Ethereal Islets.
+*Flasque is the only Triple-Element Ethereal:
+**That can be obtained but cannot be used in synthesis until a later [[Synthesizer]] upgrade.
+**To release with a Quad ([[Whaill]]), but not be used to synthesize that specific Quad.
+*Flasque’s first track can be heard in [[Pentumbra|Pentumbra's]] first track.
+*When [[Pentumbra]] first released, Flasque did not have a 3x3 flag to use in Synthesis. Instead, it used a misplaced 2x2 flag. This was fixed in [[version 4.5.0]].
+*An animation error can be seen on Plasma Islet where, during its second track, the liquid on its last 3 tail flasks will suddenly fill up to half, despite normally only being a quarter full.
+
+{{Navbox Monsters|Ethereal|Triple}}
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Plasma Islet]]
+[[Category:Plasma Element]]
+[[Category:Crystal Element]]
+[[Category:Poison Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:6 or More Beds]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Unbreedable]]
+[[ru:Колбо]]
+[[Category:Crystal Islet]]

@@ -1,0 +1,273 @@
+{{Infobox Monster
+|title                 = Creepuscule
+|image                 = <gallery>
+Creepuscule.png|Active
+Creepuscule (Inactive).png|Inactive
+</gallery>
+|release date          = 2016-10-28
+|release version       = 2.0.0
+|msm portrait          = Creepuscule
+|available             = Level 13
+|island(s)             = {{IslandsList|Wublin Island}}
+|beds required         = N/A
+|element1              = Electricity
+|class                 = Supernatural
+|subclass              = Wublin
+|size                  = 3 x 3
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      ={{EggInventoryInfobox|time=7}}
+|negative polarity from= Gheegur
+|positive polarity from= Whajje
+|negative polarity to  = Bona-Petite
+|positive polarity to  = Screemu
+|buying price coin     = 17,000
+|fill price gem        = 1,560
+|fill price wildcard   = 52
+|selling sleeping      = 12,750
+|selling awake         = 1,582,954
+|placement xp          = 1
+|monster names         = {{List|infobox=True|Bella|Brontogg|Brusq|Carlisle|Chewgrinn|Creepo|Cullen|Hagasaur|Krystal|Renesmee|Shragg|Toereesa|Tonayle}}
+|first discovered      = onion...
+|rare version          = {{Imagelink|Rare Creepuscule}}
+}}
+{{Quote|In the gloomy twilight of [[Wublin Island]], the eerie gleam of the Creepuscule's plate can make it even harder to tell what time of day it is. This Monster takes full advantage of its unique physiology to showcase true percussive prowess. The nails that tip its long, finger-like limbs are actually tightly packed strands that are more like stiff hairs. The 'hair' on its head is probably a wig, but hey, right on - whatever makes a Creepuscule feel good, right?|Monster Bio}}
+
+==Description==
+'''Creepuscule''' is a [[Supernatural Monsters|Supernatural Monster]] exclusive to [[Wublin Island]]. It was added on October 28th, 2016, during [[version 2.0.0]]. Creepuscule is obtained by being purchased in the [[Market]] for 17,000 Coins ({{Coins}}) as an inactive statue, which can be woken up by zapping all required Monster Eggs into it. It has a decent currency production compared to other Wublins. The [[Goals|Goal]] for placing your first Creepuscule rewards the player with 17,000 Experience ({{XP}}).
+
+==Song==
+Audio Samples:
+
+Ride cymbal: [[File:Creepuscule Ride.mp3]]
+
+Hi-hat: [[File:Creepuscule Hi-Hat.mp3]]
+
+Kick Drum (Memory Game): [[File:Creepuscule Memory Sample.mp3]]
+
+Instrument(s): Ride cymbal/kick drum/hi-hat cymbal
+
+Creepuscule creates a drum/cymbal song.
+
+{{VSTHeader}}
+VST: HALion<br/>
+Sound library: HS SE Pro<br/>
+'''Hi-hat'''<br>
+Preset: Garage Kit<br/>
+'''Bass Drum'''<br>
+Preset: Elektrik Kit
+
+==Powering Up==
+The allotted time to fill a Creepuscule in order to activate is 7 days. If the inventory is not completed in the time the Creepuscule resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Shellbeat|5|Deedge|5|Congle|8|Pummel|6|T-Rox|6|Quibble|10|Noggin|12}}
+{{DiamondFilling|Wublin|1,560|52}}
+
+==Income==
+{{IncomeHeader/Wublin|wublin|3x3}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Creepuscule is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Creepuscule's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|31.47%
+|31.36%
+|29.50%
+|7.68%
+|912
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Gheegur|Whajje|Bona-Petite|Screemu}}
+
+==Strategy==
+:''The following section details strategy for powering up Creepuscule, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+Creepuscule can be powered up with up to Water Island unlocked. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s. The following strategies require zapping Eggs twice per day, once in the morning and once at night.
+
+Note that the tables below don't include the 12 [[Noggin]]s required to power up Creepuscule. Since Noggin has a 5 second breeding time, it can simply be obtained on one Island after you zap all of the other Monsters
+
+If you have all Islands up to Water Island, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="7"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+!style="text-align:center"|Day 6
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Quibble|2|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Congle|2|size=50px}}
+|{{EggLink|Congle|2|size=50px}}
+|{{EggLink|Congle|2|size=50px}}
+|{{EggLink|Congle|2|size=50px}}
+|{{EggLink|Quibble|3|size=50px}}
+|{{EggLink|Quibble|3|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Quibble|2|size=50px}}
+|}
+
+If you also have Fire Oasis unlocked, you can complete Creepuscule faster by using this strategy:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="6"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Congle|2|size=50px}}
+|{{EggLink|Congle|2|size=50px}}
+|{{EggLink|Congle|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|-
+|{{IslandLink|Fire Oasis}}
+|{{EggLink|Quibble|2|size=50px}}
+|{{EggLink|Quibble|2|size=50px}}
+|{{EggLink|Quibble|3|size=50px}}
+|{{EggLink|Quibble|3|size=50px}}
+|{{EggLink|Congle|2|size=50px}}
+|}
+
+If you also have Shugabush Island unlocked and Bonus Breeding Structures on Plant,Cold and Water Island, you can complete Creepuscule 2 days faster by using this strategy. Note that this strategy requires you to prebreed a Deedge And Quibble on Shugabush Island. Since Shugabush Island breeding is unreliable, the strategy assumes that you can only breed on it once.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|2|size=50px}}
+|{{EggLink|Deedge|2|size=50px}}
+|{{EggLink|Congle|2|size=50px}}
+|{{EggLink|Congle|2|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Congle|2|size=50px}}
+|{{EggLink|Congle|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|2|size=50px}}
+|{{EggLink|Shellbeat|2|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|-
+|{{IslandLink|Fire Oasis}}
+|{{EggLink|Quibble|2|size=50px}}
+|{{EggLink|Quibble|2|size=50px}}
+|{{EggLink|Quibble|2|size=50px}}
+|{{EggLink|Quibble|2|size=50px}}
+|-
+|{{IslandLink|Shugabush Island}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Quibble|size=50px}}
+|{{EggLink|Quibble|size=50px}}
+|}
+
+==Gallery==
+<gallery>
+Creepuscule Release Promo.jpg|Release Promo
+CreepusculeIdle.gif|[[Idle Animations|Idle animation]]
+CreepusculeWakingUp.gif|[[Waking Up]]
+MutedCreepuscule.gif|[[Mute]]d Creepuscule
+Creepuscule Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+
+==Notes==
+[[File:Creepuscule Puzzle Teaser.png|thumb|Teaser for Creepuscule]]
+*Creepuscule's name seems to be derived from "Crepuscule”, which is an archaic word for "twilight", and the words "creep/creepy", which is a major theme of Wublin Island. Its name could also derive from "Corpuscle", a word that describes a small, simple body or cell in an organism. Creepuscule has a no-legged appearance, similar to a simple organism.
+*This Wublin's name was found on a [https://www.facebook.com/MySingingMonsters/posts/881671388600868 Facebook and Twitter puzzle.] Deciphering the puzzle revealed the name "Creepuscule".
+**The eggs on the puzzle are the eggs needed for Creepuscule.
+*When Creepuscule was added, a verse was re-added to Wublin Island's song. This verse had existed before, in the addition of [[Screemu]]; however, it was then removed for unknown reasons when [[Dermit]] was added. The verse is the same as before, with the additions of Creepuscule and [[Whajje]].
+*As with all 'big drum Wublins', many of each egg is needed, and all eggs belong to instrumental monsters.
+**However, only Creepuscule needs a pitched instrumental monster when it comes to said 'big drum Wublins', that being Quibble. However, Quibble (piano) is technically a 'pitched' percussion monster.
+*Strangely enough, Creepuscule does not display an idle animation, as it plays through the entire song of Wublin Island. This happens to [[Loodvigg]], [[Knucklehead]], [[Jerm]], and [[Unklaw]] too. Its idle animation also cannot be seen in the [[Market]], the [[Book of Monsters]], or its own info menu. However, Creepuscule's idle animation ''can'' be seen if the player mutes and then unmutes it, but only for a short time.
+**The idle animation of Creepuscule was released in the [[My Singing Monsters Official Guide|Official Guide]] on June 21, 2017. It consists of its fingers lifting up and down on its plate.
+**It later became possible to see Creepuscule's idle animation in-game when viewing one that's in a [[Wubbox|Wubbox's]] Inventory, in the [[Recording Studio]], or in its [[Discovery Screens|Discovery Screen]].
+**There is also a glitch in which every monster stops singing after an ad. If you view Creepuscule while the glitch is happening, you can see its idle animation.
+*My Singing Monsters posted [https://www.facebook.com/MySingingMonsters/videos/883465125088161/ its shadowed teaser] on October 28, 2016.
+**Oddly enough, in the shadowed teaser, Creepuscule plays both its kick-drum and hi-hat cymbal simultaneously; it does not do this in-game. The reasoning for this may be to display both sounds that Creepuscule makes.
+**Creepuscule's teaser is the first to include a silhouette gif of the Monster in the background.
+*On February 26th, 2017, BBB posted an animated GIF with some [https://www.facebook.com/MySingingMonsters/posts/988433237924682 "more research on the Wublins"], consisting of some trivia about the third set of five Wublins. The facts for Creepuscule are:
+**Discreetly sources the hair for its wigs from other Wublins.
+**Constantly replaces the teeth shaken loose from the plate strikes.
+**Instinctively knows the time of the day.
+*Apart from the shape of its teeth, Creepuscule's teeth share similar characteristics to sharks, based on the arrangement of its teeth and the text in the more research on the Wublins post, "Constantly replaces the teeth shaken loose from the plate strikes."
+
+{{Navbox Monsters|Supernatural}}
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:Supernatural Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Common Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[ru:Сумерок]]

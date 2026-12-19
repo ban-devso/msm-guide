@@ -1,0 +1,82 @@
+:''For the elder Celestial found in Dawn of Fire, see: [[Plixie/DoF]]''
+{{Infobox Monster
+|title                = {{PAGENAME}}
+|image                = {{PAGENAME}}.png
+|element1             = Celestial
+|class                = Celestial
+|msm portrait         = {{PAGENAME}}
+|release date         = 2023-11-01
+|release version      = 4.1.0
+|island(s)            = {{IslandsList|Celestial Island}}
+|available            = Level 15
+|beds required        = N/A
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|unlock price key     = 10
+|size                 = 2 x 2
+|wublin inventory     = {{EggInventoryInfobox|time=30}}
+|fill price gem       = 4,475
+|fill price wildcard  = 88
+|selling price coin   =  6,377,956
+|limit                = 5<br>(Shared with Young)
+|monster names        = See [[Plixie]]
+|first discovered     = Krillboi
+|young version        = {{Imagelink|Plixie}}
+|dawn of fire version = {{Imagelink/DoF|Plixie}}
+}}
+{{Quote|For a Monster whose brain is so prominently on display, the adult Plixie sure is fixated on physical gains. During this period, it focuses almost exclusively on bulking up its arms, and drawing further attention to them by decorating them with temporary tattoos. The arms get so swole that they weigh down the Plixie, making flight nearly impossible - all while conspicuously skipping leg day.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Celestials#Adult Celestials|adult Celestial Monster]] representing the [[Plasma Element]] and the month of November. It was added alongside [[Epic Clavavera]] and [[Rare Rooba]] on November 1st, 2023, during [[version 4.1.0]]. It is obtained by ascending an awakened [[Plixie|young Plixie]] during the month of November by zapping all of the required eggs and then using 10 [[Keys]] ({{Keys}}). Unlike young Celestials, adults can earn Keys as well.
+
+==Song==
+:''See [[Plixie#Song|Plixie]]''
+
+==Ascending==
+'''{{PAGENAME}}''' is obtained by zapping all of the required eggs into a [[Plixie]] and then using 10 [[Keys]] ({{Keys}}) for it to ascend. It is only available for the month of November (30 days). If the inventory is not completed by that time, Plixie will remain as a young Monster and all eggs inside are lost. Unlike [[Rare Monsters|Rare]] [[Wublins]], who are obtained in a similar method, the Plixie remains awake and playing as its inventory is filled. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Shrubb|3|Oaktopus|3|Furcorn|3|Fwog|3|Drumpler|3|Maw|3|Pummel|2|Clamble|2|Bowgart|2|T-Rox|2|Entbrat|1|Theremind|5|Bonkers|3|Poppette|3|Yuggler|3|Tapricorn|2|Rooba|2|Periscorp|2|Gloptic|1|Gobbleygourd|1|Rare Psychic Double Flex|2|Rare Fire Triple Flex|1}}
+{{DiamondFilling|Adult Celestial|4,475|88}}
+
+==Income==
+{{PAGENAME}}, like all other adult Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), Shards ({{Shards}}), and Keys ({{Keys}}), but at no specified rate, although always less than a day. Multiple adult Plixies may produce any of these Currencies independently from each other.
+
+==Strategy==
+Before the start of November, breed as many Monsters in advance as you can. Start with [[Gloptic]] (Best obtained by breeding Gloptic + [[Oaktopus]] or [[Rooba]] + [[Toe Jammer]] if you don't have [[Rare Gloptic]] yet) and [[Entbrat]] as they have the longest breeding times. Then, simply breed the rest of the Monsters. It's recommended to breed [[Clamble]] on [[Earth Island]], [[Bowgart]] on [[Cold Island]], [[T-Rox]] on [[Air Island]], and [[Pummel]] on [[Water Island]] as to leave [[Plant Island]] open for the Entbrat, or any other Monster you might need because most of the Monsters Adult Plixie needs comes from there. [[Shrubb]] can be bred on [[Fire Haven]], [[Maw]] on [[Fire Oasis]], [[Furcorn]] on [[Light Island]], [[Drumpler]] on [[Faerie Island]], and [[Fwog]] on [[Bone Island]]. [[Oaktopus]] can be bred on [[Shugabush Island]] or on any Natural Island after the Triple Elementals are zapped. This covers all of the Monsters from Plant Island that adult Plixie needs.
+
+The other half of the Monsters adult Plixie needs are the full Magical cast of Psychic Island, so be sure to have that completed before the month begins and work your way down. [[Theremind]] can be bred on [[Magical Sanctum]]. Having [[Mirror Psychic Island]] lets you breed the other Psychic Elementals on two Islands instead of one, making it especially useful, but not required.
+
+[[Gobbleygourd]] is arguably the most challenging Monster to obtain in the inventory, since it's only available to obtain on the [[Fire Islands]], and you cannot zap eggs from [[Seasonal Shanty]]. Adult Plixie does need some eggs from the Fire Islands other than Gobbleygourd, so you should try as hard as you can to get one.
+
+The [[Rare Monsters|Rares]] are a tough case, as there is no concrete telling as to when a Rare Monster could be available. And unlike Rare [[Wublins]], the Rares are lost after the timer ends. The promotion "Thinking Out Loud" will likely occur every November, so for candidates for the Flex Eggs, consider [[Rare Yuggler]], [[Rare Xyster]], and [[Rare Rooba]] (which you may obtain by accident while filling in the other inventory slots). The best time to get the Rare Fire Triple-Elementals is near the end of [[Feast-Ember]], when [[Rare Repatillo]], [[Rare Barrb]], and [[Rare Floogull]] are all available on [[Fire Haven]]. You could also get them at the end of [[Beat Hereafter]], when [[Rare Thrumble]], [[Rare Uuduk]], and [[Rare Banjaw]] are available on [[Bone Island]].
+
+==Gallery==
+===In-Game===
+<gallery>
+AdultPlixieIdle.gif|[[Idle Animations|Idle animation]]
+MutedAdultPlixie.gif|[[Mute]]d adult Plixie
+Adult Plixie Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 139 (Sticker Symphony).png|Sticker 139 (Sticker Symphony)
+Adult Plixie Release Promo.png|Release Promo
+Feast-Ember 2024 Thinking Out Loud Sale Promo.png|Adult Plixie's eyes in a "Thinking Out Loud" promotion
+</gallery>
+===Concept Art===
+<gallery>
+Adult Plixie Concept Art.jpg|Several concepts of adult Plixie, with the one labeled “3” being the final design.
+</gallery>
+
+==Notes==
+*Adult Plixie, [[adult Scaratar]], and [[adult Syncopite]] are the only adult Celestials to not be added to the collection before release.
+*Adult Plixie requires most of the Monsters from [[Plant Island]] and [[Psychic Island]].
+**This is because [[Space Island]] is related to the Plasmic Ooze constellation, and Psychic Island later took Space Island's place; and the Plasmic Ooze constellation is related to the [[Plasma Element]], which is connected to Plant Island.
+
+{{Navbox Monsters|Celestial|Adult}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Plasma Element]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Пликси#Взрослый]]
+[[Category:Rare Monsters]]

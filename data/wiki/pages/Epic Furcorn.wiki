@@ -1,0 +1,140 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Plant
+|element2           = Cold
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2018-09-05
+|release version    = 2.2.2
+|island(s)          = {{IslandsList|Plant Island|Cold Island|Earth Island|Shugabush Island|Gold Island|Light Island|Mirror Plant Island|Mirror Cold Island|Mirror Earth Island|Mirror Light Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 1 x 1
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Fa|TooToo|Shugitar|Hammock|Givutawai Tree|Freed Thing}}
+|buying price gem   = 150
+|buying price gem 2 = '''Shugabush:'''<br>600
+|selling price coin = 112,500
+|costumes           = {{CostumesList|Big Blue Bauble}}
+|placement xp       = 2,750
+|monster names      = {{List|infobox=True|Bifrost|Buck|Cobalt|Fauxball|Nightsplotch|Starrk|Walkurr|Wallee|Wight|Wynterspell}}
+|first discovered   = Debbie Farley Dunn
+|regular version    = {{Imagelink|Furcorn}}
+|rare version       = {{Imagelink|Rare Furcorn}}
+}}
+{{Quote|Not to be mistaken for a [[Furcorn|Common]] donning its cold-weather coat, the Epic Furcorn is another breed entirely. A subspecies that has thoroughly embraced its [[Cold Element]] half, the Epic Furcorn forgoes flattening its pelt for warmth in favor of exposing itself to the icy chill. Its subzero body temperatures have had visible effects on this fuzzball's physique, fading it blue from tuft to toenail.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Epic Monsters|Epic Monster]], and was the first Epic to be added, along with [[Epic Noggin]]. It was added on September 5th, 2018, during [[version 2.2.2]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 17 hours long. Although an Epic Monster, {{PAGENAME}} still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Plant Island|Clamble|Fwog|Top}}
+{{BreedingCombo/Entry|island=Cold Island|Spunge|Maw}}
+{{BreedingCombo/Entry|island=Earth Island|Thumpies|Drumpler}}
+{{BreedingCombo/Entry|island=Shugabush Island|Shugabush|Deedge|note=May result in a [[Shugavox]].}}
+{{BreedingCombo/Entry|island=Light Island|Sooza|Pluckbill|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Fa|10|{{LikesIslands|Plant Island|Cold Island|Earth Island}}|TooToo|9|{{LikesIslands|Light Island}}|Shugitar|9|{{LikesIslands|Shugabush Island}}|Hammock|10||Givutawai Tree|9||Freed Thing|14|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Big Blue Bauble|Festival of Yay}}||30 {{Diamonds}}||56,250 {{Coins}}||December 8th, 2021<br>{{version|3.3.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|8|10|12|14|16|900
+|12|15|18|21|24|1,440
+|18|22|27|31|36|2,160
+|24|30|36|42|48|2,880
+|30|37|45|52|60|3,600
+|36|45|54|63|72|4,320
+|42|52|63|73|84|5,040
+|48|60|72|84|96|5,760
+|54|67|81|94|108|6,480
+|60|75|90|105|120|7,200
+|66|82|99|115|132|7,920
+|72|90|108|126|144|8,640
+|78|97|117|136|156|9,360
+|84|105|126|147|168|10,080
+|90|112|135|157|180|10,800
+|95|118|142|166|190|11,340
+|98|122|147|171|196|11,792
+|101|126|151|176|202|12,144
+|102|127|153|178|204|12,388
+|104|130|156|182|208|12,512
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Brump|1|Epic Thwok|1|Epic Zuuker|1|Epic Maulch|1|Epic Fleechwurm|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicFurcornIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicFurcorn.gif|[[Mute]]d Epic Furcorn
+Epic Furcorn Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Noggin and Epic Furcorn Release Promo.jpg|Release Promo
+Anniversary Month 2024 Island Spotlight 1.png|Anniversary promotion with Epic Furcorn and many Rares and Epics and [[Incisaur]]
+Sticker 4 (Winter Stickerland).png|Sticker 4 (Winter Stickerland)
+</gallery>
+===Parodies===
+<gallery>
+Five Nights at Freddy's Video Game Parody (April 2023).jpg|A ''[[wikipedia:Five Nights at Freddy's|Five Nights at Freddy's]]'' parody.
+Friday the 13th Film Parody (October 2021).jpg|A ''[[wikipedia:Friday the 13th (franchise)|Friday the 13th]]'' parody: Furcorn the 13th
+God of War Video Game Parody.jpg|A ''[[wikipedia:God of War (franchise)|God of War]]'' parody: God of Monsters
+</gallery>
+
+==Notes==
+*Epic Furcorn was one of the first Epic Monsters released, along with the Epic Noggin on September 5th, 2018. Interestingly, the Rare Furcorn was also the first Rare Monster to be released, and Furcorn was the first Monster to be designed for MSM.
+*Epic Furcorn was the first Monster to have a [[Dipsters|Dipster]] as a [[Likes|like]].
+*Epic Furcorn is one of the first Epics to dress up for both [[Spooktacle]] and the [[Festival of Yay]].
+*The Big Blue Bauble costume is a play on [[Big Blue Bubble Inc.|Big Blue Bubble]], the developers of My Singing Monsters.
+*Epic Furcorn's description mentions that it fluffs up its pelt to let in icy air and make itself colder; however, doing so would realistically trap air in its fur, keeping it insulated and therefore warm.
+
+{{Navbox Monsters|Natural|Double|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Earth Island]]
+[[Category:Plant Island]]
+[[Category:Gold Island]]
+[[Category:Cold Island]]
+[[Category:Plant Element]]
+[[Category:Cold Element]]
+[[Category:Double Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:Light Island]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Shugabush Island]]
+[[Category:Monsters with Costumes]]
+[[Category:2 Beds]]
+[[ru:Зерномех#Эпический]]

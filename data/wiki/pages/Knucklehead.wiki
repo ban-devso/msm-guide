@@ -1,0 +1,143 @@
+{{Infobox Monster
+|title               = Knucklehead
+|image               = <gallery>
+Knucklehead.png|Idle
+Knucklehead (Playing).png|Playing
+</gallery> 
+|element1            = Light
+|element2            = Faerie
+|class               = Magical
+|egg                 = {{Egg|Knucklehead}}
+|msm portrait        = Knucklehead
+|release date        = 2021-04-07
+|release version     = 3.1.0
+|island(s)           = {{IslandsList|Magical Sanctum}}
+|available           = Level 9
+|beds required       = 2
+|size                = 3 x 3
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Floot Fly|Piney Tree|Thumpies Totem|Dragoon Statue}}
+|liked by            = {{LikesList|Floot Fly|Rare Knucklehead}}
+|buying price gem    = 200
+|placement xp        = 50,000
+|selling price shard = 100
+|monster names       = {{List|infobox=True|Brayzen|Carpa|Falanks|Munculus|Nuno|Phrenn|Piquedra|Sephine|Skarbnik|Tachee}}
+|first discovered    = Avid Bill Enjoyer
+|rare version        = {{Imagelink|Rare Knucklehead}}
+|epic version        = {{Imagelink|Epic Knucklehead}}
+}}
+{{Quote|The golem-like Knucklehead possesses a level of strength nearly unmatched in all of the Monster World. When the Monster slams its gargantuan fists together to produce its signature sound, small quantities of light emanate from the impact. This strength is seldom on display when the Knucklehead is not performing, however - instead, its favorite pastimes include delicate needlework and sculpting miniature clay models for use in role-playing tabletop gaming.|Monster Bio}}
+
+==Description==
+'''Knucklehead''' is a Double-Element [[Magical Monsters|Magical Monster]] exclusive to [[Magical Sanctum]]. It was added alongside [[Xyster]] and [[Frondley]] on April 7th, 2021 during [[version 3.1.0]]. It is best obtained by breeding [[Fluoress]] and [[Floot Fly]]. By default, its breeding time is 20 hours long. As a Double-Elemental, Knucklehead does not have a high Shard production. The [[Goals|Goal]] for placing your first Knucklehead rewards the player with 3 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample: [[File:Knucklehead Memory Sample.mp3]]
+
+Instrument: Sioux frame drum, Nagadō-daiko (Taiko Drum)
+
+Knucklehead plays by creating a sound similar to the Sioux drum.
+
+{{VSTHeader}}
+VST: PLAY<br/>
+
+;Sioux Drums
+Sound library: EastWest Stormdrum 2<br/>
+Path: Best of SD1 > Large Percussion<br/>
+Preset: Sioux Drums
+
+;Taiko Drums
+Sound library: EastWest Stormdrum 3<br/>
+Path: Taiko Family<br/>
+Preset: 38in Nagado Daiko
+
+==Breeding==
+'''Knucklehead''' can be bred using a combination of the [[Light Element|Light]] and [[Faerie Element|Faerie]] Elements. Possible combination(s):
+{{BreedingCombo|Fluoress|Floot Fly}}
+Attempting to breed a Double-Element Magical Monster cannot guarantee the desired Monster. Occasionally, its parents may be the result instead.
+
+Knucklehead can also be bred in a breeding failures. Some combinations that result in a Knucklehead in a breeding failure include:
+{{BreedingCombo|Knucklehead|Enchantling|Top}}
+{{BreedingCombo/Entry|Knucklehead|Rare Knucklehead|End}}
+(Best choices, 100% chance of a Knucklehead if [[Rare Knucklehead]] or [[Epic Floot Fly]] are unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Theremind|Frondley}}
+{{UsedInBreeding/Entry|Theremind|Rare Frondley}}
+{{UsedInBreeding/Entry|Clackula|Mushaboom}}
+{{UsedInBreeding/Entry|Clackula|Rare Mushaboom}}
+{{UsedInBreeding/Entry|Xyster|Enchantling}}
+{{UsedInBreeding/Entry|Xyster|Rare Enchantling}}
+{{UsedInBreeding/Entry|Enchantling|Epic Floot Fly}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Knucklehead|Floot Fly|9||Piney Tree|13||Thumpies Totem|14||Dragoon Statue|16|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Knucklehead|Floot Fly||Rare Knucklehead|}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|2  |2  |3  |3  |4  |24
+|3  |3  |4  |5  |6  |38
+|4  |5  |6  |7  |8  |59
+|5  |6  |7  |8  |10 |78
+|7  |8  |10 |12 |14 |97
+|9  |11 |13 |15 |18 |116
+|10 |12 |15 |17 |20 |135
+|12 |15 |18 |21 |24 |156
+|13 |16 |19 |22 |26 |175
+|14 |17 |21 |24 |28 |194
+|15 |18 |22 |26 |30 |213
+|16 |20 |24 |28 |32 |232
+|17 |21 |25 |29 |34 |253
+|18 |22 |27 |31 |36 |272
+|19 |23 |28 |33 |38 |291
+|20 |25 |30 |35 |40 |306
+|21 |26 |31 |36 |42 |318
+|22 |27 |33 |38 |44 |327
+|22 |27 |33 |38 |44 |334
+|22 |27 |33 |38 |44 |338
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+KnuckleheadIdle.gif|[[Idle Animations|Idle animation]]
+MutedKnucklehead.gif|[[Mute]]d Knucklehead
+Knucklehead Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+
+===Concept Art===
+<gallery>
+Knucklehead Concept Art.jpg|Knucklehead concept (formerly name Cubehands)
+</gallery>
+
+==Notes==
+*"Knucklehead" is a slang for a stupid or foolish person, but Knucklehead's name is likely referring to the fact that its body consists of only a head and hands, knuckles being the joints between phalanges (finger bones).
+*Knucklehead was teased in the Magical Sanctum trailer.
+*Knucklehead plays throughout the entirety of Magical Sanctum's song with no breaks.
+**This was likely done so that the entire song had a major percussion part, as the only other percussion Monster present at the Island's release was [[Clackula]], which plays an auxiliary percussion instrument.
+**Like [[Unklaw]], [[Loodvigg]], [[Creepuscule]], and [[Jerm]], Knucklehead's idle animation cannot be seen during the song, and can only be seen through methods such as in the Recording Studio or in the Book of Monsters or Market.
+*Knucklehead was originally a scrapped [[My Singing Monsters: Dawn of Fire|Dawn of Fire]] Monster known internally as Cubehands.
+
+{{Navbox Monsters|Magical|Double}}
+[[Category:Magical Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Double Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:Faerie Element]]
+[[Category:Light Element]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:2 Beds]]
+[[ru:Тыдыщ]]

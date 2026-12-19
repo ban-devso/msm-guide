@@ -1,0 +1,924 @@
+{{MonsterTabs|DoF}}
+{{Infobox
+|image = <gallery>
+Islands Symbol.png|Main Icon
+Islands Menu.png|Market Icon
+Menu Islands (Updated Font).png|Old Market Icon
+</gallery>
+|title=Islands
+}}
+'''Islands''' are the places in the [[Monster World]] which certain kinds of [[Monsters]] are located, live, and sing depending on what elements they have. There is currently a total of thirty-one Islands (fourty if the [[Mirror Islands]] are included): twenty-nine of which have a unique song that is produced by the Monsters who live there and work together. Most Islands are covered with [[Obstacles]], or trees and rocks, that need to be cleared in order to make more space. These trees and rocks will cost [[Currency#Coins.C2.A0|Coins]] ({{Coins}}) to be removed and [[Currency#Diamonds_.C2.A0|Diamonds]] ({{Diamonds}}) to be added back to the Island. As a special note, if the camera is zoomed all the way out from an Island, a face can be seen on the front of it, which is the face of the Island's [[Colossals|Colossal]], [[Titans|Titan]], or otherwise entity-less face (this is true for all islands except [[Seasonal Shanty]] and the [[Ethereal Islets]]).
+
+The player first begins on [[Plant Island]], as it is the only Island unlocked at the start. To navigate between the other Islands, the [[Map]] ([[File:Map Button.png|25px|link=Map]]) is used, which is unlocked before [[Cold Island]] is bought. Buying [[Cold Island]] also frees the restriction on [[Gold Island]] and [[Ethereal Island]], and opens up [[Air Island]] for purchase. When Air Island is purchased, the [[Legendary Islands]] become available, and [[Water Island]] is made purchasable. Water Island then allows for purchase of [[Earth Island]], which allows for the purchase of [[Fire Haven]]. All [[Natural Islands]], that is, those that manifest the elements of [[Plant]] ({{Plant}}), [[Cold]] ({{Cold}}), [[Air]] ({{Air}}), [[Water]] ({{Water}}), and [[Earth]] ({{Earth}}), must be purchased in order after the player begins on [[Plant Island]]. The player must be at least level 4 in order to purchase them. The level 4 requirement also extends to the unlocking the Legendary Islands, Gold Island, and Ethereal Island.
+
+[[Composer Island]] is unlocked for free at level 7, and [[Tribal Island]] is unlocked for free at level 10. [[The Colossingum]] is unlocked for free at level 10 after the player's first breed. [[Fire Oasis]] and the four [[Magical Islands]] can be bought at level 9 after the purchase of [[Fire Haven]]. [[Magical Sanctum]] is unlocked for free once Fire Haven is purchased. [[Amber Island]] is unlocked for free once [[Fire Oasis]] is purchased. [[Wublin Island]] and [[Celestial Island]] are unlocked for free at Level 13 and Level 15 respectively. [[Magical Nexus]] is unlocked at level 18. [[Ethereal Workshop]] and [[Ethereal Islets]] are unlocked at level 19. The [[Mirror Islands|Mirror Natural Islands]] become available for purchase at level 20. The Mirror Magical Islands become available for purchase at level 21. [[Paironormal Carnival]] is unlocked at level 22.
+
+My Singing Monsters is published in multiple languages. A table of translations can be found at [[Translations/Islands]]. <!-- For people editing the table, natural elements are considered extra elements on nexus and the ones the expansion monsters bring are extra as they arent used in breeding -->
+
+==Island Table==
+===Main Timeline===
+{|class="fandom-table mw-collapsible mw-collapsed no-custom" style="text-align:center"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!rowspan="2"|Category
+!rowspan="2"|Island
+!colspan="2"|Info
+!colspan="5"|Elements
+|-
+!Cost
+!Level
+!Main
+!Secondary
+!colspan="2"|Tertiary
+!Seasonal
+|-
+!rowspan="5"|[[Natural Islands|Natural]]
+|{{PinLink|Plant Island}}
+|Starter
+|1
+|{{Plant|size=40px}}
+|{{Earth}}{{Water}}{{Cold}}
+|rowspan="5"|{{Electricity}}{{Legendary}}{{Mythical}}{{Dipster}}
+|{{Plasma|size=40px}}
+|{{Spooktacle|size=50px}}
+|-
+|{{PinLink|Cold Island}}
+|5,000 {{Coins}}
+| rowspan="6" |4
+|{{Cold|size=40px}}
+|{{Air}}{{Plant}}{{Water}}
+|{{Shadow|size=40px}}
+|{{Festival of Yay|size=50px}}
+|-
+|{{PinLink|Air Island}}
+|50,000 {{Coins}}
+|{{Air|size=40px}}
+|{{Earth}}{{Water}}{{Cold}}
+|{{Mech|size=40px}}
+|{{Season of Love|size=50px}}{{SummerSong|size=50px}}
+|-
+|{{PinLink|Water Island}}
+|100,000 {{Coins}}
+|{{Water|size=40px}}
+|{{Air}}{{Plant}}{{Earth}}
+|{{Crystal|size=40px}}
+|{{Eggs-Travaganza|size=50px}}
+|-
+|{{PinLink|Earth Island}}
+|250,000 {{Coins}}
+|{{Earth|size=40px}}
+|{{Air}}{{Plant}}{{Cold}}
+|{{Poison|size=40px}}
+|{{SummerSong|size=50px}}
+|-
+! rowspan="2" |[[Legendary Islands|Legendary]]
+|{{PinLink|Shugabush Island}}
+| rowspan="2" |Free
+| rowspan="2" |{{Legendary|size=40px}}
+| rowspan="2" |{{Air}}{{Plant}}{{Earth}}{{Water}}{{Cold}}
+| colspan="3" |{{Echoes of Eco|size=50px}}
+|-
+|{{PinLink|bbli$zard Island}}
+| colspan="3" |N/A
+|-
+!rowspan="2"|[[Fire Islands|Fire]]
+|{{PinLink|Fire Haven}}
+|500,000 {{Coins}}
+|rowspan="6&quot;"|9
+|rowspan="2"|{{Fire|size=40px}}
+|{{Air}}{{Plant}}{{Earth}}
+|colspan="2"|{{Water}}{{Electricity}}{{Legendary}}{{Mythical}}{{Dipster}}
+|{{Feast-Ember|size=50px}}
+|-
+|{{PinLink|Fire Oasis}}
+|750,000 {{Coins}}
+|{{Air}}{{Water}}{{Cold}}
+|colspan="2"|{{Plant}}{{Earth}}{{Electricity}}{{Mythical}}{{Dipster}}
+|{{Perplexplore|size=50px}}{{Feast-Ember|size=50px}}
+|-
+!rowspan="4"|[[Magical Islands|Magical]]
+|{{PinLink|Light Island}}
+|1,000,000 {{Coins}}
+|{{Light|size=40px}}
+|{{Plant}}{{Cold}}{{Fire}}
+|{{Air}}{{Earth}}{{Water}}{{Dipster}}{{Titansoul}}
+|{{Depths|size=40px}}
+|{{SkyPainting|size=50px}}
+|-
+|{{PinLink|Psychic Island}}
+|1,250,000 {{Coins}}
+|{{Psychic|size=40px}}
+|{{Plant}}{{Water}}{{Fire}}
+|{{Air}}{{Earth}}{{Cold}}{{Legendary}}{{Dipster}}{{Titansoul}}
+|{{Control|size=40px}}
+|{{MindBoggle|size=50px}}
+|-
+|{{PinLink|Faerie Island}}
+|1,500,000 {{Coins}}
+|{{Faerie|size=40px}}
+|{{Earth}}{{Cold}}{{Fire}}
+|{{Air}}{{Plant}}{{Water}}{{Dipster}}{{Titansoul}}
+|{{Hoax|size=40px}}
+|{{Cloverspell|size=50px}}
+|-
+|{{PinLink|Bone Island}}
+|1,750,000 {{Coins}}
+|{{Bone|size=40px}}
+|{{Earth}}{{Water}}{{Fire}}
+|{{Air}}{{Plant}}{{Cold}}{{Dipster}}
+|{{Ruin|size=40px}}
+|{{Beat Hereafter|size=50px}}
+|-
+! rowspan="7" |[[Teleporting]]<hr>[[Transposing]]*
+|{{PinLink|The Colossingum}}
+| rowspan="13" |Free
+|10
+| rowspan="2" |N/A
+|{{Air}}{{Plant}}{{Earth}}{{Water}}{{Cold}}
+| colspan="2" |{{Plasma}}{{Shadow}}{{Mech}}{{Crystal}}{{Poison}}<br>{{Spooktacle}}{{Festival of Yay}}{{Season of Love}}{{Eggs-Travaganza}}{{SummerSong}}
+|N/A
+|-
+|{{PinLink|Ethereal Island}}
+|4
+|{{Plasma}}{{Shadow}}{{Mech}}{{Crystal}}{{Poison}}
+| colspan="2" |{{Electricity}}{{Dipster}}
+|{{Life-Formula|size=50px}}
+|-
+|{{PinLink|Mythical Island}}
+|12
+|{{Mythical|size=40px}}
+|{{Dream}}
+|colspan="3"|N/A
+|-
+|{{PinLink|Magical Sanctum}}
+|9
+| rowspan="4" |N/A
+| rowspan="2" |{{Psychic}}{{Bone}}{{Light}}{{Faerie}}
+|colspan="2"|{{Dipster}}
+|{{Crescendo Moon|size=50px}}
+|-
+|{{PinLink|Magical Nexus}}*
+|18
+| colspan="2" |{{Plant}}{{Earth}}{{Water}}{{Cold}}{{Fire}}
+|N/A
+|-
+|{{PinLink|Paironormal Carnival|Major}}*
+|22
+|{{Control}}{{Hoax}}{{Ruin}}{{Depths}}
+| colspan="3" rowspan="2" |N/A
+|-
+|{{PinLink|Seasonal Shanty}}
+| rowspan="2" |9
+|{{Spooktacle}}{{Festival of Yay}}{{Season of Love}}{{Eggs-Travaganza}}{{SummerSong}}<br>{{Feast-Ember}}{{Beat Hereafter}}{{Echoes of Eco}}{{Anniversary Month}}{{Crescendo Moon}}<br>{{SkyPainting}}{{Life-Formula}}{{Cloverspell}}{{MindBoggle}}{{Perplexplore}}
+|-
+!rowspan="3"|[[Zapping]]
+|{{PinLink|Amber Island}}
+|{{Fire|size=40px}}
+|{{Air}}{{Plant}}{{Earth}}{{Water}}{{Cold}}
+|colspan="3"|{{Echoes of Eco|size=50px}}
+|-
+|{{PinLink|Wublin Island}}
+|13
+|{{Electricity|size=40px}}
+|colspan="4"|{{Life-Formula|size=50px}}
+|-
+|{{PinLink|Celestial Island}}
+|15
+|{{Celestial|size=40px}}
+| colspan="3" |{{Dipster|size=50px}}
+|N/A
+|-
+! rowspan="4" |Other
+|{{PinLink|Gold Island}}
+|6
+| rowspan="2" |N/A
+|{{Air}}{{Plant}}{{Earth}}{{Water}}{{Cold}}
+| colspan="2" |{{Spooktacle}}{{Festival of Yay}}{{Season of Love}}{{Eggs-Travaganza}}{{SummerSong}}<br>{{Electricity}}{{Legendary}}
+|{{Anniversary Month|size=50px}}
+|-
+|{{PinLink|Ethereal Workshop}}
+|19
+|{{Plasma}}{{Shadow}}{{Mech}}{{Crystal}}{{Poison}}
+| colspan="3" rowspan="2" |N/A
+|-
+|{{PinLink|Tribal Island}}
+|4
+|{{Fire|size=40px}}
+| rowspan="2" |{{Air}}{{Plant}}{{Earth}}{{Water}}{{Cold}}
+|-
+|{{PinLink|Composer Island}}
+|Free<br>50 {{Diamonds}}<br>100 {{Diamonds}}<br>200 {{Diamonds}}<br>400 {{Diamonds}}
+|7
+|N/A
+|colspan="2"|{{Plasma}}
+|N/A
+|}
+
+===Mirror Timeline===
+{|class="fandom-table mw-collapsible mw-collapsed no-custom" style="text-align:center"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!rowspan="2"|Category
+!rowspan="2"|Island
+!colspan="2"|Info
+!colspan="5"|Elements
+|-
+!Cost
+!Level
+!Main
+!Secondary
+!colspan="2"|Tertiary
+!Seasonal
+|-
+!rowspan="5"|[[Mirror Islands#Mirror Natural Islands|Mirror Natural]]
+|{{PinLink|Mirror Plant Island}}
+|100 {{Diamonds}}
+|rowspan="5"|20
+|{{Plasma|size=40px}}{{Plant|size=40px}}
+|{{Earth}}{{Water}}{{Cold}}
+| colspan="2" rowspan="5" |{{Electricity}}{{Legendary}}{{Mythical}}{{Dipster}}
+|{{Spooktacle|size=50px}}
+|-
+|{{PinLink|Mirror Cold Island}}
+|200 {{Diamonds}}
+|{{Shadow|size=40px}}{{Cold|size=40px}}
+|{{Air}}{{Plant}}{{Water}}
+|{{Festival of Yay|size=50px}}
+|-
+|{{PinLink|Mirror Air Island}}
+|300 {{Diamonds}}
+|{{Mech|size=40px}}{{Air|size=40px}}
+|{{Earth}}{{Water}}{{Cold}}
+|{{Season of Love|size=50px}}{{SummerSong|size=50px}}
+|-
+|{{PinLink|Mirror Water Island}}
+|400 {{Diamonds}}
+|{{Crystal|size=40px}}{{Water|size=40px}}
+|{{Air}}{{Plant}}{{Earth}}
+|{{Eggs-Travaganza|size=50px}}
+|-
+|{{PinLink|Mirror Earth Island}}
+|500 {{Diamonds}}
+|{{Poison|size=40px}}{{Earth|size=40px}}
+|{{Air}}{{Plant}}{{Cold}}
+|{{SummerSong|size=50px}}
+|-
+!rowspan="4"|[[Ethereal Islets|Ethereal Islet]] 
+|{{PinLink|Plasma Islet}}
+|100,000{{Shards}}
+|rowspan="4"|19
+|{{Plasma|size=40px}}
+|{{Shadow}}{{Mech}}{{Crystal}}{{Poison}}
+|colspan="2"|{{Plant|Primordial}}
+|rowspan="4"|N/A
+|-
+|{{PinLink|Mech Islet}}
+|200,000{{Shards}}
+|{{Mech|size=40px}}
+|{{Plasma}}{{Shadow}}{{Crystal}}{{Poison}}
+|colspan="2"|{{Air|Primordial}}
+|-
+|{{PinLink|Shadow Islet}}
+|300,000{{Shards}}
+|{{Shadow|size=40px}}
+|{{Plasma}}{{Mech}}{{Crystal}}{{Poison}}
+|colspan="2"|{{Cold|Primordial}}
+|-
+|{{PinLink|Crystal Islet}}
+|400,000{{Shards}}
+|{{Crystal|size=40px}}
+|{{Plasma}}{{Shadow}}{{Mech}}{{Poison}}
+|colspan="2"|{{Water|Primordial}}
+|-
+!rowspan="4"|[[Mirror Islands#Mirror Magical Islands|Mirror Magical]]
+|{{PinLink|Mirror Light Island}}
+|700 {{Diamonds}}
+|rowspan="4"|21
+|{{Light|size=40px}}
+|{{Plant}}{{Cold}}{{Fire}}
+|colspan="1"|{{Air}}{{Earth}}{{Water}}{{Dipster}}{{Titansoul}}
+|{{Depths|size=40px}}
+|{{SkyPainting|size=50px}}
+|-
+|{{PinLink|Mirror Psychic Island}}
+|800 {{Diamonds}}
+|{{Psychic|size=40px}}
+|{{Plant}}{{Water}}{{Fire}}
+|{{Air}}{{Earth}}{{Cold}}{{Legendary}}{{Dipster}}{{Titansoul}}
+|{{Control|size=40px}}
+|{{MindBoggle|size=50px}}
+|-
+|{{PinLink|Mirror Faerie Island}}
+|900 {{Diamonds}}
+|{{Faerie|size=40px}}
+|{{Earth}}{{Cold}}{{Fire}}
+|{{Air}}{{Plant}}{{Water}}{{Dipster}}{{Titansoul}}
+|{{Hoax|size=40px}}
+|{{Cloverspell|size=50px}}
+|-
+|{{PinLink|Mirror Bone Island}}
+|1,000 {{Diamonds}}
+|{{Bone|size=40px}}
+|{{Earth}}{{Water}}{{Fire}}
+|{{Air}}{{Plant}}{{Cold}}{{Dipster}}
+|{{Ruin|size=40px}}
+|{{Beat Hereafter|size=50px}}
+|-
+!rowspan="4"|[[Transposing]]
+|{{PinLink|Paironormal Carnival|Minor}}
+|Free
+|22
+|N/A
+|{{Control}}{{Hoax}}{{Ruin}}{{Depths}}
+|colspan="3"|N/A
+|}
+
+==Gallery==
+===Main Timeline===
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+====Wordmarks====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Plant Island Wordmark.png|Plant Island
+Cold Island Wordmark.png|Cold Island
+Air Island Wordmark.png|Air Island
+Water Island Wordmark.png|Water Island
+Earth Island Wordmark.png|Earth Island
+Shugabush Island Wordmark.png|Shugabush Island
+bbli$zard Island Wordmark.png|bbli$zard Island
+The Colossingum Wordmark.png|The Colossingum
+Gold Island Wordmark.png|Gold Island
+Ethereal Island Wordmark.png|Ethereal Island
+Ethereal Workshop Wordmark.png|Ethereal Workshop
+Fire Haven Wordmark.png|Fire Haven
+Fire Oasis Wordmark.png|Fire Oasis
+Mythical Island Wordmark.png|Mythical Island
+Light Island Wordmark.png|Light Island
+Psychic Island Wordmark.png|Psychic Island
+Faerie Island Wordmark.png|Faerie Island
+Bone Island Wordmark.png|Bone Island
+Magical Sanctum Wordmark.png|Magical Sanctum
+Magical Nexus Wordmark.png|Magical Nexus
+Paironormal Carnival Wordmark (Major).png|Paironormal Carnival (Major)
+Seasonal Shanty Wordmark.png|Seasonal Shanty
+Amber Island Wordmark.png|Amber Island
+Wublin Island Wordmark.png|Wublin Island
+Celestial Island Wordmark.png|Celestial Island
+Tribal Island Wordmark.png|Tribal Island
+Composer Island Wordmark.png|Composer Island
+</gallery>
+|}
+
+====Icons====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Plant Island Icon.png|Plant Island
+Cold Island Icon.png|Cold Island
+Air Island Icon.png|Air Island
+Water Island Icon.png|Water Island
+Earth Island Icon.png|Earth Island
+Shugabush Island Icon.png|Shugabush Island
+bbli$zard Island Icon.png|bbli$zard Island
+The Colossingum Icon.png|The Colossingum
+Gold Island Icon.png|Gold Island
+Ethereal Island Icon.png|Ethereal Island
+Ethereal Workshop Icon.png|Ethereal Workshop
+Fire Haven Icon.png|Fire Haven
+Fire Oasis Icon.png|Fire Oasis
+Mythical Island Icon.png|Mythical Island
+Light Island Icon.png|Light Island
+Psychic Island Icon.png|Psychic Island
+Faerie Island Icon.png|Faerie Island
+Bone Island Icon.png|Bone Island
+Magical Sanctum Icon.png|Magical Sanctum
+Magical Nexus Icon.png|Magical Nexus
+Paironormal Carnival Icon (Major).png|Paironormal Carnival (Major)
+Seasonal Shanty Icon.png|Seasonal Shanty
+Amber Island Icon.png|Amber Island
+Wublin Island Icon.png|Wublin Island
+Celestial Island Icon.png|Celestial Island
+Tribal Island Icon.png|Tribal Island
+Composer Island Icon.png|Composer Island
+</gallery>
+|}
+
+====Empty Islands====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Plant Island Empty.png|Plant Island
+Cold Island Empty.png|Cold Island
+Air Island Empty.png|Air Island
+Water Island Empty.png|Water Island
+Earth Island Empty.png|Earth Island
+Shugabush Island Empty.png|Shugabush Island
+Bbli$zard Island (Empty).jpg|bbli$zard Island
+The Colossingum Empty.png|The Colossingum
+Colossingum Battle Arena.png|The Colossingum (Battle Arena)
+Gold Island Empty.jpg|Gold Island
+Ethereal Island Empty.jpg|Ethereal Island
+Ethereal Workshop Empty.png|Ethereal Workshop
+Fire Haven Empty.jpg|Fire Haven
+Fire Oasis Empty.jpg|Fire Oasis
+Mythical Island Empty.png|Mythical Island
+Light Island Empty.jpg|Light Island
+Psychic Island Empty.jpg|Psychic Island
+Faerie Island Empty.png|Faerie Island
+Bone Island Empty.png|Bone Island
+Magical Sanctum Empty.png|Magical Sanctum
+Magical Nexus Empty.png|Magical Nexus
+Paironormal Carnival Empty (Major).png|Paironormal Carnival (Major)
+Seasonal Shanty Empty.png|Seasonal Shanty
+Amber Island Empty.png|Amber Island
+Wublin Island Empty.png|Wublin Island
+Celestial Island Empty.png|Celestial Island
+Tribal Island Empty.png|Tribal Island
+Composer Island Empty.png|Composer Island
+</gallery>
+|}
+
+====Obstacled Islands====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Plant Island Obstacled.png|Plant Island
+Cold Island Obstacled.jpeg|Cold Island
+Air Island Obstacled.jpeg|Air Island
+Water Island Obstacled.png|Water Island
+Earth Island Obstacled.jpeg|Earth Island
+Shugabush Island Obstacled.png|Shugabush Island
+bbli$zard Island Obstacled.png|bbli$zard Island
+Ethereal Island Obstacled.jpeg|Ethereal Island
+Ethereal Workshop Obstacled.jpeg|Ethereal Workshop
+Fire Haven Obstacled.jpeg|Fire Haven
+Fire Oasis Obstacled.jpeg|Fire Oasis
+Mythical Island Obstacled.jpg|Mythical Island
+Light Island Obstacled.jpeg|Light Island
+Psychic Island Obstacled.jpeg|Psychic Island
+Faerie Island Obstacled.jpeg|Faerie Island
+Bone Island Obstacled.jpeg|Bone Island
+Magical Sanctum Obstacled.jpg|Magical Sanctum
+Paironormal Carnival Obstacled (Major).jpg|Paironormal Carnival (Major)
+Amber Island Obstacled.png|Amber Island
+</gallery>
+|}
+
+====Awakened Colossal/Titan====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Plant Island Awake.png|Plant Island (Grennitch)
+Cold Island Awake.png|Cold Island (Frigil)
+Air Island Awake.png|Air Island (Zeffree)
+Water Island Awake.png|Water Island (Hyddryd)
+Earth Island Awake.png|Earth Island (Sollum)
+Mythical Island Illuminated.jpg|Mythical Island (Lunapparatus active)
+Light Island Awake.png|Light Island (Phosphora)
+Psychic Island Awake.png|Psychic Island (Cruv'laapht)
+Faerie Island (Awakened).jpg|Faerie Island (Faesodd)
+Magical Sanctum Awake.png|Magical Sanctum (Enchantler)
+Composer Island Awake.png|Composer Island (Vawldee)
+</gallery>
+|}
+
+====Transparent Islands====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Plant Island Transparent.png|Plant Island
+Cold Island Transparent.png|Cold Island
+Air Island Transparent.png|Air Island
+Water Island Transparent.png|Water Island
+Earth Island Transparent.png|Earth Island
+Shugabush Island Transparent.png|Shugabush Island
+bbli$zard Island Transparent.png|bbli$zard Island
+The Colossingum Transparent.png|The Colossingum
+Gold Island (Transparent).png|Gold Island
+Ethereal Island Transparent.png|Ethereal Island
+Ethereal Workshop Transparent.png|Ethereal Workshop
+Fire Haven Transparent.png|Fire Haven
+Fire Oasis Transparent.png|Fire Oasis
+Mythical Island Transparent.png|Mythical Island
+Light Island Transparent.png|Light Island
+Psychic Island Transparent.png|Psychic Island
+Faerie Island Transparent.png|Faerie Island
+Bone Island Transparent.png|Bone Island
+Magical Sanctum Transparent.png|Magical Sanctum
+Magical Nexus Transparent.png|Magical Nexus
+Paironormal Carnival Transparent (Major).png|Paironormal Carnival (Major)
+Amber Island Transparent.png|Amber Island
+Wublin Island (Transparent).png|Wublin Island
+Celestial Island (Transparent).png|Celestial Island
+Composer Island (Transparent).png|Composer Island
+</gallery>
+|}
+
+====Intro Screens====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Intro Button.png|The button used to replay Island Intros
+Plant Island Intro.gif|Plant Island
+Cold Island Intro.gif|Cold Island
+Air Island Intro.gif|Air Island
+Water Island Intro.gif|Water Island
+Earth Island Intro.gif|Earth Island
+Shugabush Island Intro.gif|Shugabush Island
+bbli$zard Island Intro.gif|bbli$zard Island
+The Colossingum Intro.gif|The Colossingum
+Gold Island Intro.gif|Gold Island
+Ethereal Island Intro.gif|Ethereal Island
+Ethereal Workshop Intro.gif|Ethereal Workshop
+Fire Haven Intro.gif|Fire Haven
+Fire Oasis Intro.gif|Fire Oasis
+Mythical Island Intro.gif|Mythical Island
+Light Island Intro.gif|Light Island
+Psychic Island Intro.gif|Psychic Island
+Faerie Island Intro.gif|Faerie Island
+Bone Island Intro.gif|Bone Island
+Magical Sanctum Intro.gif|Magical Sanctum
+Magical Nexus Intro.gif|Magical Nexus
+Paironormal Carnival Intro (Major).gif|Paironormal Carnival (Major)
+Seasonal Shanty Intro.gif|Seasonal Shanty
+Amber Island Intro.gif|Amber Island
+Wublin Island Intro.gif|Wublin Island
+Celestial Island Intro.gif|Celestial Island
+Tribal Island Intro.gif|Tribal Island
+Composer Island Intro.gif|Composer Island
+</gallery>
+|}
+
+====Backdrops====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Plant Island Backdrop.png|Plant Island
+Cold Island Backdrop.png|Cold Island
+Air Island Backdrop.png|Air Island
+Water Island Backdrop.png|Water Island
+Earth Island Backdrop.png|Earth Island
+Shugabush Island Backdrop.jpg|Shugabush Island
+bbli$zard Island Backdrop.png|bbli$zard Island
+The Colossingum Backdrop.jpg|The Colossingum
+Gold Island Backdrop.jpg|Gold Island
+Ethereal Island Backdrop.jpg|Ethereal Island
+Ethereal Workshop Backdrop.jpg|Ethereal Workshop
+Fire Haven Backdrop.jpg|Fire Haven
+Fire Oasis Backdrop.jpg|Fire Oasis
+Mythical Island Backdrop.jpg|Mythical Island
+Light Island Backdrop.jpg|Light Island
+Psychic Island Backdrop.jpg|Psychic Island
+Faerie Island Backdrop.jpg|Faerie Island
+Bone Island Backdrop.jpg|Bone Island
+Magical Sanctum Backdrop.jpg|Magical Sanctum
+Magical Nexus Backdrop.jpg|Magical Nexus
+Paironormal Carnival Backdrop (Major).jpg|Paironormal Carnival (Major)
+Seasonal Shanty Backdrop.jpg|Seasonal Shanty
+Amber Island Backdrop.png|Amber Island
+Wublin Island Backdrop.jpg|Wublin Island
+Celestial Island Backdrop.jpg|Celestial Island
+Tribal Island Backdrop.jpg|Tribal Island
+Composer Island Backdrop.jpg|Composer Island
+</gallery>
+|}
+
+====Critters====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+{{Main|Critters}}
+<gallery bordersize="none" captionalign="center" widths="200">
+Plant Island Critter.png|Plant Island
+Cold Island Critter.png|Cold Island
+Air Island Critter.png|Air Island
+Water Island Critter.png|Water Island
+Water Island Critter 2.png|Water Island
+Wickman.png|Earth Island/Mirror Earth Island
+Shugabush Island Critter.png|Shugabush Island
+bbli$zard Island Critter.png|bbli$zard Island
+The Colossingum Critter.png|The Colossingum
+Gold Island Critter.png|Gold Island
+Ethereal Island Critter.png|Ethereal Island
+Neutral Meeb.png|Ethereal Workshop (Neutral Meeb)
+Elemental Meebs.png|Ethereal Workshop (Element Meebs)
+Fire Haven Critter.png|Fire Haven
+Fire Oasis Critter.png|Fire Oasis
+Dream Crafter.png|Mythical Island (Dream Crafter)
+Light Island Critter.png|Light Island/Mirror Light Island
+Psychic Island Critter.png|Psychic Island/Mirror Psychic Island
+Faerie Island Critter.png|Faerie Island/Mirror Faerie Island
+Bone Island Critter.png|Bone Island/Mirror Bone Island
+Magical Sanctum Critter.png|Magical Sanctum
+Magical Nexus Critter.png|Magical Nexus
+Paironormal Carnival Critter (Major).png|Paironormal Carnival (Major)
+Seasonal Shanty Critter.png|Seasonal Shanty
+Wingaling.png|Amber Island
+Wublin Island Critter.png|Wublin Island
+Celestial Island Critter.png|Celestial Island
+Tribal Island Critter.png|Tribal Island
+Composer Island Critter.png|Composer Island
+</gallery>
+|}
+
+====Official Monster-Handler Mixes====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Plant Island Official Monster-Handler Mix
+Cold Island Official Monster-Handler Mix
+Air Island Official Monster-Handler Mix
+Water Island Official Monster-Handler Mix
+Earth Island Official Monster-Handler Mix
+Gold Island Official Monster-Handler Mix
+Ethereal Island Official Monster-Handler Mix
+Ethereal Workshop Official Monster-Handler Mix
+Fire Haven Official Monster-Handler Mix
+Fire Oasis Official Monster-Handler Mix
+Mythical Island Official Monster-Handler Mix
+Magical Sanctum Official Monster-Handler Mix
+Magical Nexus Official Monster-Handler Mix
+Seasonal Shanty Official Monster-Handler Mix
+Amber Island Official Monster-Handler Mix
+</gallery>
+|}
+|}
+
+===Mirror Timeline===
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+====Wordmarks====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Mirror Plant Island Wordmark.png|Mirror Plant Island
+Mirror Cold Island Wordmark.png|Mirror Cold Island
+Mirror Air Island Wordmark.png|Mirror Air Island
+Mirror Water Island Wordmark.png|Mirror Water Island
+Mirror Earth Island Wordmark.png|Mirror Earth Island
+Plasma Islet Wordmark.png|Plasma Islet
+Mech Islet Wordmark.png|Mech Islet
+Shadow Islet Wordmark.png|Shadow Islet
+Crystal Islet Wordmark.png|Crystal Islet
+Mirror Light Island Wordmark.png|Mirror Light Island
+Mirror Psychic Island Wordmark.png|Mirror Psychic Island
+Mirror Faerie Island Wordmark.png|Mirror Faerie Island
+Mirror Bone Island Wordmark.png|Mirror Bone Island
+Paironormal Carnival Wordmark (Minor).png|Paironormal Carnival (Minor)
+</gallery>
+|}
+
+====Icons====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Mirror Plant Island Icon.png|Mirror Plant Island
+Mirror Cold Island Icon.png|Mirror Cold Island
+Mirror Air Island Icon.png|Mirror Air Island
+Mirror Water Island Icon.png|Mirror Water Island
+Mirror Earth Island Icon.png|Mirror Earth Island
+Plasma Islet Icon.png|Plasma Islet
+Mech Islet Icon.png|Mech Islet
+Shadow Islet Icon.png|Shadow Islet
+Crystal Islet Icon.png|Crystal Islet
+Mirror Light Island Icon.png|Mirror Light Island
+Mirror Psychic Island Icon.png|Mirror Psychic Island
+Mirror Faerie Island Icon.png|Mirror Faerie Island
+Mirror Bone Island Icon.png|Mirror Bone Island
+Paironormal Carnival Icon (Minor).png|Paironormal Carnival (Minor)
+</gallery>
+|}
+
+====Empty Islands====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Mirror Plant Island Empty.jpg|Mirror Plant Island
+Mirror Cold Island Empty.jpg|Mirror Cold Island
+Mirror Air Island Empty.jpg|Mirror Air Island
+Mirror Water Island Empty.jpg|Mirror Water Island
+Mirror Earth Island Empty.jpg|Mirror Earth Island
+Plasma Islet Empty.png|Plasma Islet
+Mech Islet Empty.png|Mech Islet
+Shadow Islet Empty.png|Shadow Islet
+Crystal Islet Empty.png|Crystal Islet
+Mirror Light Island Empty.jpeg|Mirror Light Island
+Mirror Psychic Island Empty.jpeg|Mirror Psychic Island
+Mirror Faerie Island Empty.jpeg|Mirror Faerie Island
+Mirror Bone Island Empty.jpeg|Mirror Bone Island
+Paironormal Carnival Empty (Minor).png|Paironormal Carnival (Minor)
+</gallery>
+|}
+
+====Obstacled Islands====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Mirror Plant Island Obstacled.jpg|Mirror Plant Island
+Mirror Cold Island Obstacled.jpg|Mirror Cold Island
+Mirror Air Island Obstacled.jpg|Mirror Air Island
+Mirror Water Island Obstacled.jpg|Mirror Water Island
+Mirror Earth Island Obstacled.jpg|Mirror Earth Island
+Plasma Islet Obstacled.jpg|Plasma Islet
+Mech Islet Obstacled.png|Mech Islet
+Shadow Islet Obstacled.png|Shadow Islet
+Crystal Islet Obstacled.png|Crystal Islet
+Mirror Light Island Obstacled.jpg|Mirror Light Island
+Mirror Psychic Island Obstacled.jpg|Mirror Psychic Island
+Mirror Faerie Island Obstacled.jpg|Mirror Faerie Island
+Mirror Bone Island Obstacled.jpg|Mirror Bone Island
+Paironormal Carnival Obstacled (Minor).jpg|Paironormal Carnival (Minor)
+</gallery>
+|}
+
+====Awakened Colossal/Titan====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Mirror Light Island Awake.png|Mirror Light Island (Mirrored Phosphora)
+Mirror Psychic Island Awake.png|Mirror Psychic Island (Mirrored Cruv'laapht)
+Mirror Faerie Island (Awakened).jpg|Mirror Faerie Island (Mirrored Faesodd)
+</gallery>
+|}
+
+====Transparent Islands====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Mirror Plant Island Transparent.png|Mirror Plant Island
+Mirror Cold Island Transparent.png|Mirror Cold Island
+Mirror Air Island Transparent.png|Mirror Air Island
+Mirror Water Island Transparent.png|Mirror Water Island
+Mirror Earth Island Transparent.png|Mirror Earth Island
+Plasma Islet Transparent.png|Plasma Islet
+Mech Islet Transparent.png|Mech Islet
+Shadow Islet Transparent.png|Shadow Islet
+Crystal Islet Transparent.png|Crystal Islet
+Mirror Light Island Transparent.png|Mirror Light Island
+Mirror Psychic Island Transparent.png|Mirror Psychic Island
+Mirror Faerie Island Transparent.png|Mirror Faerie Island
+Mirror Bone Island Transparent.png|Mirror Bone Island
+Paironormal Carnival Transparent (Minor).png|Paironormal Carnival (Minor)
+</gallery>
+|}
+
+====Intro Screens====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Mirror Plant Island Intro.webp|Mirror Plant Island
+Mirror Cold Island Intro.webp|Mirror Cold Island
+Mirror Air Island Intro.webp|Mirror Air Island
+Mirror Water Island Intro.webp|Mirror Water Island
+Mirror Earth Island Intro.webp|Mirror Earth Island
+Plasma Islet Intro.png|Plasma Islet
+Mech Islet Intro.png|Mech Islet
+Shadow Islet Intro.png|Shadow Islet
+Crystal Islet Intro.png|Crystal Islet
+Mirror Light Island Intro.png|Mirror Light Island
+Mirror Psychic Island Intro.png|Mirror Psychic Island
+Mirror Faerie Island Intro.png|Mirror Faerie Island
+Mirror Bone Island Intro.png|Mirror Bone Island
+Paironormal Carnival Intro (Minor).gif|Paironormal Carnival (Minor)
+</gallery>
+|}
+
+====Backdrops====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Mirror Plant Island Backdrop.png|Mirror Plant Island
+Mirror Cold Island Backdrop.png|Mirror Cold Island
+Mirror Air Island Backdrop.png|Mirror Air Island
+Mirror Water Island Backdrop.png|Mirror Water Island
+Mirror Earth Island Backdrop.png|Mirror Earth Island
+Plasma Islet Backdrop.jpg|Plasma Islet
+Mech Islet Backdrop.jpg|Mech Islet
+Shadow Islet Backdrop.jpg|Shadow Islet
+Crystal Islet Backdrop.png|Crystal Islet
+Mirror Light Island Backdrop.jpg|Mirror Light Island
+Mirror Psychic Island Backdrop.jpg|Mirror Psychic Island
+Mirror Faerie Island Backdrop.jpg|Mirror Faerie Island
+Mirror Bone Island Backdrop.jpg|Mirror Bone Island
+Paironormal Carnival Backdrop (Minor).jpg|Paironormal Carnival (Minor)
+</gallery>
+|}
+
+====Critters====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+{{Main|Critters}}
+<gallery bordersize="none" captionalign="center" widths="200">
+Mirror Plant Island Critter.png|Mirror Plant Island
+Mirror Cold Island Critter.png|Mirror Cold Island
+Mirror Air Island Critter.png|Mirror Air Island
+Mirror Water Island Critter.png|Mirror Water Island
+Mirror Water Island Critter 2.png|Mirror Water Island
+Plasma Islet Critter.png|Plasma Islet
+Mech Islet Critter.png|Mech Islet
+Shadow Islet Critter.png|Shadow Islet
+Crystal Islet Critter.png|Crystal Islet
+Paironormal Carnival Critter (Minor).png|Paironormal Carnival (Minor)
+</gallery>
+|}
+
+====Official Monster-Handler Mixes====
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery bordersize="none" captionalign="center" widths="200">
+Plasma Islet Official Monster-Handler Mix
+</gallery>
+|}
+|}
+
+===Other===
+{|class="mw-collapsible mw-collapsed"
+|
+|-
+|
+<gallery>
+Sort Islands Button.png|Sort Island Button
+Motion On Button.png|Motion On Button
+Motion Off Button.png|Motion Off Button
+Reset Button.png|Reset Button
+Report Button.png|Report Island Button
+</gallery>
+|}
+
+==Notes==
+*[[Gold Island]] can only house duplicates of monsters which have achieved level 15 on the [[Natural Islands]], which are then ''placed'' on [[Gold Island]].
+*The completed songs of most Islands may be bought in the [[Market]], as part of the soundtrack.
+*Almost every Island has a face-like area in its front part. This is because the game's lore treats them as huge ancient Monsters known as "[[Colossals]]" or “[[Titans]]” that saved the Continent's Lands when it split up.
+*Every [[Natural Islands|Natural Island]] is missing one of the five Natural elements (not including the lost element [[Fire]]). This means that a monster cannot exist on an island which is missing any of the Monster's elements.
+*The [[Dipsters]] are currently the Monsters that appear on the largest amount of Islands in the game, that being fourteen (Plant, Cold, Air, Water, Earth, Haven, Oasis, Light, Psychic, Faerie, Bone, Ethereal, Sanctum, and Celestial).
+**On [[Celestial Island]], only the [[Dipsters#Astral Dipsters|Astral]] Dipsters are available.
+*Some monsters need to be [[Teleporting|Teleported]] to, or placed on, certain islands in order to live there:
+**Certain [[Natural Monsters]] and [[Shugabush]], a member of the [[Shugafam|Shugafam sub-class]], can be teleported to [[Shugabush Island]] once they reach level 15.
+**Certain [[Natural Monsters]] and [[bbli$zard]], a member of the [[bb$quad|bb$quad sub-class]], can be teleported to [[bbli$zard Island]] once they reach level 15.
+**All Single-Element [[Ethereal Monsters]] can be teleported to [[Ethereal Island]] once they reach level 15.
+**The Quad-Element Ethereal Monsters on [[Ethereal Workshop]] can be teleported to their corresponding [[Ethereal Islets|Ethereal Islet]] once they reach level 14.
+**All Single-Element [[Magical Monsters]] can be teleported to [[Magical Sanctum]] once they reach level 15.
+**All [[Natural Monsters]] (excluding [[Mimic]]), all five [[Seasonal Monsters#Core Seasonals|Core Seasonals]], [[Wubbox]], [[Rare Wubbox]], any [[Epic Wubbox]], [[Jam Boree]], and [[Shugabush]] can all be placed on [[Gold Island]] once they reach level 15.
+**All [[Natural Monsters]] (excluding Mimic), the five Core Seasonals, and the Single and Double-Element [[Ethereal Monsters|Ethereals]] can be teleported to [[The Colossingum]] once they reach level 5.
+**All Single-Element [[Mythical Monsters]] can be teleported to [[Mythical Island]] once they reach level 15.
+**Most [[Seasonal Monsters]] can be teleported to [[Seasonal Shanty]] (if not on a Zapping Island) once they reach level 15.
+**All [[Magical Monsters]] (except those found on [[Magical Sanctum]]) can be ''transposed'' to [[Magical Nexus]] once they reach level 18.
+**All Single-Element [[Paironormal Monsters]] can be ''transposed'' to [[Paironormal Carnival]] once they reach level 18.
+*At the end of the [https://www.youtube.com/watch?v=HyJUGjjcGyM Mythical Island trailer], a sketch of a currently unreleased island is shown, which resembles an early piece of [[:File:Plant Island Concept Art 2.jpg|Concept Art]] for Plant Island.
+*The Magical Islands are meant to represent the four [[Outer Islands]] in Dawn of Fire, with Light Island at Party Island, Psychic Island at Space Island, Faerie Island at Cloud Island, and Bone Island at Cave Island.
+**Further evidence is the way that they are ordered, as they are ordered in the main menu in the same placements as the Outer Islands.
+**A possible reason why some monsters are not found on other Islands is because those Monsters cannot adapt to a certain island's climate due to their elements.
+*Most Islands have a small creature that makes a silent, short appearance on various spots on the island. These spots are usually parts of the Colossal, such as its ears. These small creatures can also appear in the cracks and crevices of an island. These are called [[Critters]].
+*Unlike in Dawn of Fire, all Islands are made in 2D.
+
+{{Navbox Islands}}
+[[Category:Breeding Islands]]
+[[Category:Game Mechanics]]
+[[Category:Teleporting Islands]]
+[[Category:Zapping Islands]]
+[[ru:Острова]]

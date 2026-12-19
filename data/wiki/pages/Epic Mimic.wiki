@@ -1,0 +1,119 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Air
+|element2                 = Plant
+|element3                 = Earth
+|element4                 = Water
+|element5                 = Cold
+|class                    = Epic
+|subclass                 = Natural
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2026-05-13
+|release version          = 5.4.0
+|island(s)                = {{IslandsList|Fire Oasis}}
+|available                = Level 9
+|beds required            = 5
+|size                     = 2 x 2
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|breeding                 = {{BreedingCombosInfobox}}
+|likes                    = {{LikesList|Fa|Wubbox Stockpile|Crumpler Tree|Inverdigus Fern}}
+|buying price gem         = 1,750
+|selling price coin       = 1,312,500
+|placement xp             = 360,000
+|monster names            = {{List|infobox=True|Altaun|Bluhster|Brummus|Cyrryf|Gustuvend|Murmur|Seerreez|Squalliam|Turbjorn|Zephirr}}
+|first discovered         = SugarLilyCat
+|regular version          = {{Imagelink|Mimic}}
+|rare version             = {{Imagelink|Rare Mimic}}
+}}
+{{Quote|Pre-cataclysmic murals depict a guiding spirit, taking shape in the billowing clouds of an ancient mountain range. Alpine peaks stood as guideposts for migrating Monsters amidst dense mist and fog, and a cawing laugh would reverberate through the slopes to help orient travellers to safe passage. If one attempted to approach the source of the laugh, a 'luminous substance' would briefly flash, and then lighten to nothingness. Much later, this was determined to be none other than the Epic Mimic, using its evolutionary adaptations to protect itself and preserve a 'shroud of mystery.' Of course, the mocking mass of beak, talon and ocular oddity is by no means rarified Air; it is quite dense, and a bit of a goofball. Whatever inspired the Epic Air Top Boss to reveal itself and join its fellow Monsters in song, we may never know, but its mimicking affectations never fail to bring a smile, carried on the wind like voices bouncing off the walls of a mountain pass.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quint-Element [[Epic Monsters|Epic]] [[Natural Monsters|Natural Monster]] that is found on [[Fire Oasis]]. It was added alongside [[Epic shLep]] and [[Epic Peckidna]] on May 13th, 2026, during [[version 5.4.0]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Wynq]] and [[Glowl]]. By default, its breeding time is 1 day and 15 hours long. As an Epic Quint-Element Monster, {{PAGENAME}} has the best Coin production on [[Fire Oasis]]. Also note that Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Wynq|Glowl}}
+
+===Availability===
+{{Availability|Fire Expansion}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Fa|10||Wubbox Stockpile|20||Crumpler Tree|19||Inverdigus Fern|25|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|41|51|61|71|82|38,051
+|64|80|96|112|128|59,794
+|100|125|150|175|200|92,410
+|132|165|198|231|264|112,307
+|164|205|246|287|328|152,204
+|196|245|294|343|392|182,101
+|228|285|342|399|456|211,998
+|264|330|396|462|528|244,614
+|296|370|444|518|592|274,511
+|328|410|492|574|656|304,408
+|360|450|540|630|720|334,305
+|392|490|588|686|784|364,202
+|428|535|642|749|856|396,818
+|460|575|690|805|920|426,715
+|492|615|738|861|984|457,012
+|517|646|775|904|1,034|479,862
+|538|672|807|941|1,076|498,865
+|553|691|829|967|1,106|513,132
+|564|705|846|987|1,128|523,600
+|570|712|855|997|1,140|529,360
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+<gallery>
+EpicMimicIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicMimic.gif|[[Mute]]d Epic Mimic
+Epic Mimic Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Mimic Release Promo.png|Release Promo
+Perplexplore 2026 Glass Act Sale Promo.png|Glass Act Promo, teasing Epic Mimic
+Perplexplore 2026 Currency Sale Promo.jpg|Currency promotion, featuring Epic Mimic.
+Epic Monsters Icon (Epic Mimic).png|The Epic Monster icon used exclusively for Epic Mimic promos
+</gallery>
+
+==Notes==
+*{{PAGENAME}} is the last released Epic:
+**[[Natural Monsters|Natural Monster]].
+**Quint-Element Monster.
+**Fire Expansion Monster.
+**[[Air Element|Air-Elemental]] Monster.
+*Epic Mimic has the best Coin Production out of every Epic Quint, since its production follows the same trend as its Common and Rare forms, copying the highest Coin Rate and Max Income out of the other Quints. It has the same Coin Rate as [[Epic Gnarl]] (the highest Coin Rate) and the same Max Income as [[Epic Tuskski]] (the highest Max Income).
+*Epic Mimic was first teased in May 2026 Lookahead, where the [[Monster-Handlers]] did a deep breathing exhale, which hinted it being wind-themed.
+*Epic Mimic's bio references the old concept bio for Mimic. Specifically, it speaks of a 'luminous substance' that can 'lighten' to 'protect' it.
+*It is the last Natural Monster in general to ever release.
+*The gap between Epic Drumpler (at the time the last Epic Natural) and Epic Mimic's releases was 2,289 days, or 6 years, 3 months and 8 days.
+**This makes it the longest gap between the release of two Epic variants of a single class.
+***This is similar to how Quarrister and Mimic/Rare Noggin and Rare Mimic also hold this same record for Commons and Rares respectively.
+*Like its previous variants, Epic Mimic's promos uses a special variant of the Epic Monster icon with grey eyes to match its eye color.
+
+{{Navbox Monsters|Natural|Quint|Epic}}
+[[Category:2x2 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Air Element]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Natural Monsters]]
+[[Category:Plant Element]]
+[[Category:Quint Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Element]]
+[[ru:Мимик#Эпический]]

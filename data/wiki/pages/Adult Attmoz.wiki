@@ -1,0 +1,88 @@
+:''For the elder Celestial found in Dawn of Fire, see: [[Attmoz/DoF]]''
+{{Infobox Monster
+|title                = {{PAGENAME}}
+|image                = {{PAGENAME}}.png
+|element1             = Celestial
+|class                = Celestial
+|msm portrait         = {{PAGENAME}}
+|release date         = 2023-11-29<br>2023-12-01 (first availability)
+|release version      = 4.1.1
+|island(s)            = {{IslandsList|Celestial Island}}
+|available            = Level 15
+|beds required        = N/A
+|size                 = 2 x 2
+|wublin inventory     = {{EggInventoryInfobox|time=31}}
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|unlock price key     = 10
+|fill price gem       = 3,575
+|fill price wildcard  = 45
+|selling price coin   = 2,611,875
+|limit                = 5<br>(Shared with Young)
+|monster names        = See [[Attmoz]]
+|first discovered     = Oof Dude
+|young version        = {{Imagelink|Attmoz}}
+|dawn of fire version = {{Imagelink/DoF|Attmoz}}
+}}
+{{Quote|Some have accused Attmoz of being a bit of a windbag at this stage, but that's only because the Celestial talks nonstop about its new favorite topic: glam rock. The gestural skills used to play its trademark instrument have a number of other uses as well; using its hands to swipe and streak through the air, it’s now a master of karate (and friendship) for everyone. Ah-AH-ah!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Celestials#Adult Celestials|adult Celestial Monster]] representing the [[Air Element]] and the month of December. It was added on November 29th, 2023, during [[version 4.1.1]], though was not obtainable until December 1st, 2023. It is obtained by ascending an awakened [[Attmoz|young Attmoz]] during the month of December by zapping all of the required eggs and then using 10 [[Keys]] ({{Keys}}). Unlike young Celestials, adults can earn Keys as well.
+
+==Song==
+:''See [[Attmoz#Song|Attmoz]]''
+
+==Ascending==
+'''{{PAGENAME}}''' is obtained by zapping all of the required eggs into a [[Attmoz]] and then using 10 [[Keys]] ({{Keys}}) for it to ascend. It is only available for the month of December (31 days). If the inventory is not completed by that time, Attmoz will remain as a young Monster and all eggs inside are lost with compensation. Unlike [[Rare Monsters|Rare]] and [[Epic Monsters|Epic]] [[Wublins]], who are obtained in a similar method, Attmoz remains awake and playing as its inventory is filled. The Flex Eggs are only able to be filled when the required Monsters are able to be bred. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Cybop|3|Dandidoo|3|Pango|3|Quibble|3|Reedling|2|Spunge|2|Thumpies|2|Scups|2|PomPom|2|Congle|2|Shellbeat|2|Quarrister|2|Deedge|2|Riff|2|Yool|1|Rare Air Double Flex|2|Rare Air Triple Flex|1|Rare Air Quad Flex|1}}
+{{DiamondFilling|Adult Celestial|3,575|45}}
+
+==Income==
+{{PAGENAME}}, like all other adult Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), Shards ({{Shards}}), and Keys ({{Keys}}), but at no specified rate, although always less than a day. Multiple adult Attmozs may produce any of these Currencies independently from each other.
+
+==Strategy==
+Most of the Natural Monsters required have similar requirements as the young [[Attmoz]]. The only difference is that [[Tweedle]] is not required. This covers all of the Monsters with Air Element that adult Attmoz needs.
+
+[[Yool]] is arguably the most challenging Monster to obtain in the inventory, since it is only available to obtain on Cold Island, and you cannot zap eggs from [[Seasonal Shanty]]. Adult Attmoz does require eggs from [[Cold Island]] other than Yool, such as [[Congle]] and [[Thumpies]], which you can get in a breeding failure while attempting to breed Yool.
+
+The Rares are a tough case as there is no concrete telling as to when a Rare Monster could be available, and unlike Rare Wublins, the Rares are lost after the timer ends. The promotion "The More The Merrier" will likely occur every December, which features Every Limited Time Monster, which would be a good opportunity to breed the Flex Eggs.
+
+==Gallery==
+===In-Game===
+<gallery>
+AdultAttmozIdle.gif|[[Idle Animations|Idle animation]]
+MutedAdultAttmoz.gif|[[Mute]]d adult Attmoz
+Adult Attmoz Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 135 (Sticker Symphony).png|Sticker 135 (Sticker Symphony)
+Sticker 138 (Sticker Symphony).png|Sticker 138 (Sticker Symphony)
+Adult Attmoz Release Promo.png|Release Promo
+Putting On Airs 2024 Sale Promo.png|Adult Attmoz's eye in a "Putting On Airs" promotion
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Adult Attmoz (12.2.23).jpg|Adult Attmoz presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Adult Attmoz is the second Celestial to not have Magical eggs in its inventory. The first being [[adult Torrt]].
+**Adult Attmoz is the only Celestial where the Magical Islands are of no use to filling its inventory.
+*Adult Attmoz, along with [[adult Furnoss]] and [[adult Glaishur]], has the shortest time from being officially added in the game to being obtainable, at 2 days (if not counting [[adult Scaratar]], [[adult Plixie]], or [[adult Syncopite]], which were all added on the same day they became obtainable).
+**[[Adult Loodvigg]] was the furthest, at 30 days.
+*The bio references a lyric in the song "Dayman" from the sitcom ''[[wikipedia:It's Always Sunny in Philadelphia|It's Always Sunny in Philadelphia]].''
+**Another reference to the song "Dayman" is in the X post announcing that the Monster Handlers are aware of the bug when trying to ascend to adult: "Champion of the sun? More like champion of the BUG."<ref>https://x.com/SingingMonsters/status/1730614067704811799</ref>
+
+==References==
+<references/>
+
+{{Navbox Monsters|Celestial|Adult}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Air Element]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Атмоз#Взрослый]]
+[[Category:Rare Monsters]]

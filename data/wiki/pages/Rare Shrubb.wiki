@@ -1,0 +1,129 @@
+{{Infobox Monster
+|title                 = Rare Shrubb
+|image                 = Rare Shrubb.png
+|element1              = Plant
+|element2              = Earth
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|Rare Shrubb}}
+|msm portrait          = Rare Shrubb
+|release date          = 2014-12-12
+|release version       = 1.3.1
+|island(s)             = {{IslandsList|Plant Island|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Plant Island|Mirror Water Island|Mirror Earth Island}}
+|available             = Level 9
+|beds required         = 2
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Shrubb|Fuzzle Tree|Leafy Sea Dragon|Puffle Tree}}
+|liked by              = {{LikesList|Bowgart|Reedling|Punkleton}}
+|buying price gem      = 40
+|buying price starpower= 1,500
+|discount price starpower= '''50% Off:'''<br>750
+|selling price coin    = 30,000
+|placement xp          = 2,750
+|monster names         = {{List|infobox=True|Damian|Fizzmo|Gary|Gregor|Grizwald|Huntch|Marley|Noodles|Reggie|Spitt|Swugg|Throke|Togg|Trent|Vito|Woody|Ziggy}}
+|first discovered      = Ian8599
+|regular version       = {{Imagelink|Shrubb}}
+|epic version          = {{Imagelink|Epic Shrubb}}
+|composer version      = {{Imagelink|Rare Shrubb|Composer}}
+}}
+{{Quote|The blue back-turf of this creature is specially-adapted to absorb energy in both sunny and low-light environments. Rare Shrubbs devote their bountiful stamina not only to their ceaseless saliva-spraying, but also to the growth of gnarly vine-dreads that drape over their faces and heads.|Monster Bio}}
+
+==Description==
+'''Rare Shrubb''' is a Double-Element [[Rare Monsters|Rare Monster]]. It was added on December 12th, 2014, during [[version 1.3.1]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Potbelly]] and [[Noggin]], or by purchasing from the [[StarShop]]. By default, its breeding time is 10 hours and 30 minutes long. Although a Rare Monster, Rare Shrubb does not have a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Shrubb''' can be bred the same way as a Common [[Shrubb]]. The combination is:
+{{BreedingCombo|Potbelly|Noggin}}
+
+Any kind of breeding attempt which includes a Common Shrubb may fail, and give a Rare Shrubb as a result instead of the Common Shrubb. This includes all of the breeding combinations that can't ever work in the usual way.
+
+The [[Rare Monsters|Rare]] variant of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a Rare Shrubb and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}}, and if a Rare Shrubb is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|Rare Shrubb|Shrubb|9||Fuzzle Tree|13||Leafy Sea Dragon|20||Puffle Tree|14|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|7|8|10|12|14|150
+|12|15|18|21|24|240
+|17|21|25|29|34|360
+|23|28|34|40|46|480
+|30|37|45|52|60|600
+|36|45|54|63|72|720
+|42|52|63|73|84|840
+|47|58|70|82|94|960
+|53|66|79|92|106|1,080
+|60|75|90|105|120|1,200
+|66|82|99|115|132|1,320
+|72|90|108|126|144|1,440
+|77|96|115|134|154|1,560
+|83|103|124|145|166|1,680
+|90|112|135|157|180|1,800
+|94|117|141|164|188|1,890
+|98|122|147|171|196|1,965
+|101|126|151|176|202|2,024
+|103|128|154|180|206|2,065
+|104|130|156|182|208|2,085
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Screemu|3|Rare Poewk|1|Rare Scargo|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Blasoom|2|Adult Torrt|2}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Shrubb is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareShrubbIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareShrubb.gif|[[Mute]]d Rare Shrubb
+Rare Shrubb Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Shrubb Release Promo.png|Release Promo
+Rare Trio Rare Shrubb, Congle, Rootitoot 2024.png|Rare Trio featuring Rare Shrubb, Rare Congle, and Rare Rootitoot
+Rare Shrubb (Legacy Spooktacle).png|Rare Shrubb's legacy Spooktacle Costume
+Rare Shrubb (Legacy Festival of Yay).png|Rare Shrubb's legacy Yay Costume
+</gallery>
+
+===Other===
+<gallery>
+Meet the Monsters Rare Shrubb.jpg|[[Meet the Monsters]]
+Rare Shrubb Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*Based on their bios, Rare Shrubb, [[Rare Barrb]], and [[Rare Edamimi]] are plant-like Monsters whose colors have a practical purpose for surviving in low-light environments. Although, Rare Barrb utilizes a process known as umbrasynthesis (the process of converting raw darkness into valuable nutrients), it is not known if Rare Shrubb is capable of the same process seeing as it lives in both sunny and low-light environments while Rare Barrb resides only in complete darkness.
+**Rare Edamimi's bio mentions that it also undergoes umbrasynthesis, and that several other Plant-Element Rares do as well, so it is likely that Rare Shrubb does.
+**Other Plant-Element Monsters whose variants have drastic color/biological changes such as [[Rare Potbelly]], [[Rare Dandidoo|Rare]] and [[Epic Dandidoo]], [[Epic Clamble]], and [[Rare Flowah]], are not mentioned in their bios to have any new practical nutritional advantage over their Common counterparts who are green (implying the Common variants photosynthesize).
+
+{{Navbox Monsters|Natural|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Plant Island]]
+[[Category:Water Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Double Element Monsters]]
+[[Category:Fire Haven]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:2 Beds]]
+[[Category:StarShop]]
+[[ru:Кустива#Редкая]]

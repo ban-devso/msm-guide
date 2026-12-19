@@ -1,0 +1,141 @@
+{{Infobox Monster
+|title               = Bogle
+|image               = Bogle.png
+|element1primordial  = Air
+|class               = Primordial
+|egg                 = {{Egg|Bogle}}
+|msm portrait        = Bogle
+|release date        = 2025-06-25
+|release version     = 4.8.4
+|island(s)           = {{IslandsList|Mech Islet}}
+|available           = Level 19
+|beds required       = N/A
+|size                = 3x3
+|breeding time       = {{BreedingTime}}
+|boosted time          = <!-- intentionally blank as Mech Islet doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Mech Islet doesn't have skin boosts. -->
+|likes                 = {{LikesList|Gaddzooks|Nitebear|Teeter-Tauter|Bellowfish}}
+|liked by              = {{LikesList|Gaddzooks|Auglur|Nitebear|Teeter-Tauter|Vhenshun}}
+|buying price gem    = 5,000
+|selling price shard = 1,000
+|placement xp        = 1,000,000
+|limit                 = 1
+|monster names       = {{List|infobox=True|Bogtavius|Botto|Cephaglob|Dokott|Earf|Glopo|Mahreen|Oggy|Osbawld|Zumat}}
+|first discovered    = Pablo_Rivers
+}}
+{{Quote|The following is an excerpt retrieved from the Monster development journals of an unidentified [[Colossals|Colossal]], chronicling some of their earliest recorded efforts in the pocket dimension:
+
+"The 'Bogle' project has unfortunately been placed on indefinite hiatus. Thought we were really onto something, designing a creature that stored air within a solid globe on its back to produce its music. That would be its air supply as it sang forth. Alas, the plans for the Core [[Air Element|Air Elemental]] didn't really come together the way we planned - the inflexibility of the globe makes inhalation and exhalation a challenge for Bogle, coupled with its intense weight requiring multiple legs slapdashedly added to support it. We're starting from scratch on this one, although we'll be keeping a few aspects - it'll still be a vocalist, and we're all quite partial to the color scheme."
+
+Seemingly added much later, another Colossal's notes have been scribbled in the margin:
+
+"A fresh perspective on Bogle has rendered this Monster viable. Most importantly - no longer a vocalist. The rigid globe of the original has been swapped out for an elastic air sack. Now that that weight has been lifted, the load-bearing legs have been converted into tubes through which the air can flow. Preserved the original's distracted personality because it's charming, but added a few avian touches of the [[Tweedle|final Air Elemental]] (like {{HoverText|hovertext=Further, as a noun, refers to MSM's term for feather.|text=furthers}} and claws) for good measure.|Monster Bio}}
+
+==Description==
+'''Bogle''' (/ˈboʊɡl̩/ ''BOH-guhl'') is a [[Primordial Monsters|Primordial Monster]] of the [[Air Element]] ({{Air|Primordial}}) and is exclusive to [[Mech Islet]]. It was added alongside [[Rare Squot]] on June 25th, 2025, during [[version 4.8.4]]. As a Primordial Monster, it is obtained by [[Dish-Harmonizing]] after obtaining all other Monsters on Mech Islet. Its incubation time is 2 days and 2 hours long. Being an elusive Primordial Monster, Bogle has an excellent Shard production on Mech Islet. However, only one Bogle can be placed. The [[Goals|Goal]] for placing your first Bogle rewards the player with 10 Diamonds ({{Diamonds}}).
+
+Being a Primordial Monster, Bogle functions like a [[Unity Tree]], with its presence allowing for Common Monsters to be placed anywhere on the Island without affecting the Happiness of other Common Monsters.
+
+==Song==
+Audio Sample: [[File:Bogle Memory Sample.mp3]]
+
+Instrument: Flute
+
+The Bogle produces a staccato sound similar to that of a breathy wah flute. 
+
+{{VSTHeader}}
+
+VST: SINE<br>
+Sound library: SINEfactory<br>
+Pack: Mistral<br>
+Path: Jazz Flute<br>
+Preset: Overblown
+
+==Obtaining==
+Bogle becomes available once all of the [[Ethereal Monsters]] on Mech Islet have been collected, and by having at least 3 of each Elemental [[Meeb]]. When a Monster is Dish-Harmonized and results in a [[Vhenshun]], there is a chance for this Vhenshun to be "upgraded" into a Bogle.
+
+==Likes==
+{{MonsterLikes|Bogle|Gaddzooks|19||Nitebear|19||Teeter-Tauter|19||Bellowfish|19|{{LikesIslands|mystery=true}}}}
+
+''Note: Since Bogle acts as a [[Unity Tree]], Monsters never need to be placed near it to increase its happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Bogle|Gaddzooks||Auglur||Nitebear||Teeter-Tauter||Vhenshun}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Shards
+|5|6|7|8|10|35
+|10|12|15|17|20|70
+|15|18|22|26|30|105
+|20|25|30|35|40|140
+|25|31|37|43|50|175
+|30|37|45|52|60|210
+|35|43|52|61|70|245
+|40|50|60|70|80|280
+|45|56|67|78|90|315
+|50|62|75|87|100|350
+|55|68|82|96|110|385
+|60|75|90|105|120|420
+|65|81|97|113|130|455
+|70|87|105|122|140|490
+|75|93|112|131|150|525
+|80|100|120|140|160|560
+|85|106|127|148|170|595
+|90|112|135|157|180|630
+|95|118|142|166|190|665
+|100|125|150|175|200|700
+}}
+
+===Feeding Monsters===
+{{Feeding|100}}
+
+==Gallery==
+===In-Game===
+<gallery>
+BogleIdle.gif|[[Idle Animations|Idle animation]]
+MutedBogle.gif|[[Mute]]d Bogle
+Bogle Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Bogle Release Promo.png|Release Promo
+Mech Islet Currency Sale Promo (June 2025).png|Currency promotion, featuring Bogle
+Globe of Diamonds.png|Bogle's DoF currency pack
+Medium Rock (Ethereal Island - Life-Formula).png|Bogle's Life-Formula obstacle
+Coffer of Coins + Globe of Diamonds DoF Sale Promo (June 2025).png|Coffer of Coins and Globe of Diamonds sale featuring Bogle in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]]
+Sticker 91 (Summery Stickers).png|Sticker 91 (Summery Stickers)
+Sticker 94 (Summery Stickers).png|Sticker 94 (Summery Stickers)
+Sticker 95 (Summery Stickers).png|Sticker 95 (Summery Stickers)
+</gallery>
+===Concept Art===
+<gallery>
+Bogle Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+The Vhenshun Redempshun - Petting Bogle.jpeg|Zarroë petting Bogle in the Mech Islet trailer
+Boglehi.png|The :boglehi: emoji from the My Singing Monsters Official Discord Server.
+</gallery>
+
+==Notes==
+*Bogle's name is an anagram of "globe" in reference to the fact that it had a globe on its back instead of an air sack (according to its bio) and also in ode to its first depiction as a statue in-game: the '''Globe''' of Diamonds Currency pack. It could also refer to “boggle”, a word for being astonished/overwhelmed out of someone's mind when trying to imagine something.
+*Bogle's Bio, like the other Primordial Monsters, involves first person writing, being notes written by two Colossals, the second likely being Zarroë. The Colossal that wrote the first note could be [[Air Island|Zeffree]].
+*In ''[[Dawn of Fire]]'', Bogle can be seen in the "Globe of Diamonds" [[Market/DoF|Market]] item, as a [[Bubblerite|Bubblerite statue]] filled with Diamonds, while in ''My Singing Monsters'', the [[Life-Formula (Island Skin)|Life-Formula Island Skin]] features it as an [[Obstacle]] with blue crystals instead. In early versions of Dawn of Fire, the pack used to be called "Mound of Diamonds."
+*Bogle was teased in a [[Department of Monstrous Anomalies]] report alongside [[Cruv'laaphtian Crocus]].<ref>https://doma.company/observation-0063.html</ref>
+*All of Bogle's likes are Monsters with the [[Mech Element|Mech]] and [[Crystal Element]]s.
+*Bogle is 3x3, despite its [[Life-Formula]] statue being 2x2. This is likely due to the tentacles taking up more space on the finalized design.
+*As seen on Sticker 94 of the Summery Stickers album, both of Bogle's concept notes from the Colossals translate to '''"Switch to organic sac?"''' and '''"What do we do about that rogue foot?"'''.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Primordial}}
+
+[[Category:3x3 Sized Monsters]]
+[[Category:Air Element]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Islet]]
+[[Category:Primordial Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Боглус]]
+[[Category:Common Monsters]]

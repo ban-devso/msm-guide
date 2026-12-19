@@ -1,0 +1,239 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Tring
+|image                = <gallery>
+Tring.png|Normal
+Tring (Vessel).png|Vessel
+</gallery>
+|element1             = Air
+|element2             = Plant
+|element3             = Earth
+|element4             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Tring}}
+|msm portrait         = Tring
+|release date         = 2018-11-21
+|release version      = 2.2.4
+|island(s)            = {{IslandsList|Fire Haven|Amber Island}}
+|available            = Level 9
+|beds required        = 4
+|size                 = 3 x 3
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|breeding             = {{BreedingCombosInfobox}}
+|likes                = {{LikesList|Stogg|Sneyser|Incisaur|Drummidary|Ambered Thing|Babayag Tower|Flappy Flag}}
+|liked by             = {{LikesList|Stogg|Yelmut|Gnarls|Rare Tring|Rare Phangler|Rare Wynq|Rare Sneyser|Epic Sooza|Epic Rootitoot|Epic Incisaur|Epic Bisonorus}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 200
+|buying price relics 2= '''Amber:'''<br>30
+|fill price gem       = 920
+|fill price wildcard  = 39
+|selling price relic  = '''Amber:'''<br>15
+|selling price coin   = 450,000
+|costumes             = {{CostumesList|Harvest Basket}}
+|placement xp         = 180,000
+|monster names        = {{List|infobox=True|Angol|Chunk|Clash|Hubbub|Jangle|Ruckus|Septum|Ted|Terrid|Ting}}
+|first discovered     = NathanGames YT
+|rare version         = {{Imagelink|Rare Tring}}
+|epic version         = {{Imagelink|Epic Tring}}
+|dawn of fire version = {{Imagelink/DoF|Tring|Young}}
+}}
+{{Quote|A Tring's nose ring is its most prized possession. Each Tring crafts its own ring using foraged metals, shaping it with their impressive strength until the ring produces the gentle chime for which Trings are best known.|Monster Bio}}
+
+==Description==
+'''Tring''' is a Quad-Element [[Fire Monsters|Fire Monster]] exclusive to [[Fire Haven]] and [[Amber Island]]. It was added on November 21st, 2018, during the {{Version|2.2.4}} Fire Haven Update. It is best obtained by breeding [[Barrb]] and [[Noggin]]. By default, its breeding time is 1 day and 16 hours long. Tring has excellent Coin production, only being surpassed by its [[Rare Tring|Rare]] and [[Epic Tring|Epic]] variants and [[Candelavra]] and its variants. The [[Goals|Goal]] for placing your first Tring rewards the player with 100,000 Coins ({{Coins}}) and 4 Relics ({{Relics}}).
+
+On [[Amber Island]], Tring is only available at select times. When available, it is obtained by purchasing in the Market for 30 {{Relics}} as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Quad-Elemental, Tring has an excellent Relic production.
+
+==Song==
+Audio samples:
+
+Strike (Memory Game; Fire Haven): [[File:Tring Memory Sample.mp3]]
+
+Roll (Amber Island): [[File:Tring Roll Amber.mp3]]
+
+Instrument: Triangle
+
+Tring makes a sound akin to a triangle by flicking the ring on its nose. On [[Fire Haven]], it plays during the part where [[Tweedle]], [[Kayna]], and [[Cybop]] sing, and continues into the part where [[Gobbleygourd]] sings.
+
+On [[Amber Island]], Tring also makes triangle roll sounds. It plays throughout the first [[PongPing]] verse and the final [[Gnarls]] verse. It also serves as a transition in the first [[Floogull]] verse, the second PongPing verse, and the beginning of the first Gnarls verse.
+
+{{VSTHeader}}
+;Fire Haven
+VST: Kontakt 6<br>
+Sound library: Kontakt Factory Library 1<br>
+Path: Orchestral > 5 - Orchestral Percussion<br>
+Preset: All Percussion (''C7 Note'')
+
+;Amber Island
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion Diamond<br>
+Path: Metals<br>
+Preset: Triangles
+
+==Breeding==
+Tring can be bred using monsters with the elements {{Air}}[[Air Element|Air]], {{Plant}}[[Plant Element|Plant]], {{Earth}}[[Earth Element|Earth]], and {{Fire}}[[Fire Element|Fire]].
+
+The following pairs of Double-Element Monsters can be used to breed a Tring:
+{{BreedingCombo|Stogg|Dandidoo|Top}}
+{{BreedingCombo/Entry|Shrubb|Glowl}}
+{{BreedingCombo/Entry|Flowah|Cybop|End}}
+
+However, the combination of a Triple-Element Monster with a Single-Element Monster has a higher rate of success:
+{{BreedingCombo|Reedling|Kayna|Top}}
+{{BreedingCombo/Entry|Floogull|Potbelly}}
+{{BreedingCombo/Entry|Barrb|Noggin}}
+{{BreedingCombo/Entry|Repatillo|Tweedle|End}}
+:''Of these, [[Barrb]]+[[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly. [[Reedling]]+[[Kayna]] is a close second, because it has low average times in case of failure.''
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the common version. 
+{{BreedingCombo|Tring|Stogg}}
+Breeding a Tring with a Stogg has an increased chance of getting a Tring, due to this also being the combo for [[Epic Kayna]]. In order to make it harder to get Epic Kayna, the combo has a higher chance to give Trings as breeding failures. This still happens if Epic Kayna is available or not.
+{{BreedingCombo|Tring|Rare Tring}}
+(Best choice, 100% chance of a Tring if [[Rare Tring]] is unavailable)
+
+There is also a small chance of producing a Tring from a failed breeding attempt, using Tring and [[Kayna]].
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Shrubb|Epic Tweedle}}
+{{UsedInBreeding/Entry|Cybop|Epic Potbelly}}
+{{UsedInBreeding/Entry|Dandidoo|Epic Noggin}}
+{{UsedInBreeding/Entry|Stogg|Epic Kayna}}
+{{UsedInBreeding/Entry|Flowah|Epic Gobbleygourd}}
+{{UsedInBreeding/Entry|Glowl|Epic Buzzinga}}
+{{UsedInBreeding/Entry|Kayna|Tring}}
+{{UsedInBreeding/Entry|Kayna|Rare Tring}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Tring|Stogg|9||Sneyser|9|{{LikesIslands|Amber Island}}|Incisaur|9|{{LikesIslands|Amber Island}}|Drummidary|9|{{LikesIslands|Amber Island|mystery=true}}|Ambered Thing|22|{{LikesIslands|Fire Haven}}|Babayag Tower|15|{{LikesIslands|Fire Haven}}|Flappy Flag|9|{{LikesIslands|Fire Haven|mystery=true}}}}
+
+''Note: On Amber Island, all of Tring's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Tring's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Tring|Stogg||Yelmut|{{LikesIslands|Amber Island}}|Gnarls|{{LikesIslands|Amber Island}}|Rare Tring||Rare Phangler|{{LikesIslands|Amber Island}}|Rare Wynq|{{LikesIslands|Amber Island}}|Rare Sneyser|{{LikesIslands|Amber Island}}|Epic Sooza|{{LikesIslands|Amber Island}}|Epic Rootitoot|{{LikesIslands|Amber Island}}|Epic Incisaur|{{LikesIslands|Amber Island}}|Epic Bisonorus|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Tring|Harvest Basket|Feast-Ember}}||30 {{Diamonds}}||56,250 {{Coins}}<br>1 {{Relics}}||November 16th, 2022<br>{{Version|3.7.2}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Blow't|1|Reedling|1|Woolabee|1|T-Rox|1|Repatillo|1|Bridg-it|1|Shrubb|4|Drumpler|4|Flowah|3|Boskus|3|Gob|1|Kayna|2}}
+{{DiamondFilling|Amber|920|39}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire Haven====
+{{IncomeTable|Coins
+|20|25|30|35|40|21,286
+|31|38|46|54|62|33,449
+|48|60|72|84|96|51,694
+|64|80|96|112|128|68,419
+|80|100|120|140|160|85,144
+|96|120|144|168|192|101,869
+|112|140|168|196|224|118,594
+|129|161|193|225|258|136,839
+|145|181|217|253|290|153,564
+|161|201|241|281|322|170,289
+|177|221|265|309|354|187,014
+|193|241|289|337|386|203,739
+|210|262|315|367|420|221,984
+|226|282|339|395|452|238,709
+|242|302|363|423|484|255,657
+|254|317|381|444|508|268,440
+|264|330|396|462|528|279,070
+|272|340|408|476|544|287,051
+|278|347|417|486|556|292,907
+|281|351|421|491|562|296,129
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.96|2.45|2.94|3.43|3.92|2
+|2.10|2.63|3.15|3.68|4.20|2
+|2.17|2.71|3.26|3.80|4.34|3
+|2.25|2.81|3.38|3.94|4.50|3
+|2.33|2.91|3.50|4.08|4.66|3
+|2.41|3.01|3.62|4.22|4.82|3
+|2.49|3.11|3.74|4.36|4.98|3
+|2.58|3.23|3.87|4.52|5.16|3
+|2.67|3.34|4.01|4.67|5.34|3
+|2.76|3.45|4.14|4.83|5.52|3
+|2.86|3.58|4.29|5.01|5.72|3
+|2.96|3.70|4.44|5.18|5.92|3
+|3.07|3.84|4.61|5.37|6.14|4
+|3.17|3.96|4.76|5.55|6.34|4
+|3.28|4.10|4.92|5.74|6.56|4
+|3.40|4.25|5.10|5.95|6.80|4
+|3.52|4.40|5.28|6.16|7.04|4
+|3.64|4.55|5.46|6.37|7.28|4
+|3.77|4.71|5.66|6.60|7.54|4
+|3.90|4.88|5.85|6.83|7.80|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Celestials|Furnoss|2|Galvana|1}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|1|Adult Vhamp|1|Adult Galvana|1}}
+{{ZappingEggs|Vessels|end=True|Candelavra|1|Drummidary|1|Gnarls|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+TringIdle.gif|[[Idle Animations|Idle animation]]
+MutedTring.gif|[[Mute]]d Tring
+Tring Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Amber Island Wave 8 Release Promo.jpg|Amber Island promotional image
+Sticker 156 (Stick(l)er for Detail).png|Sticker 156 (Stick(l)er for Detail)
+Fire Haven Release Offer Wall Promo.jpg|Fire Haven Release [[Reward Offer Wall|Offer Wall]] Promotion
+</gallery>
+===Concept Art===
+<gallery>
+Tring Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+Rare Quarrister StarShop Promo Tring Teaser.jpg|Tring teaser
+Pop Quiz - Tring (7.2.22).jpg|Tring presenting the Monsterple Choice pop quiz
+Tug of War Day.png|Tug of War Day
+</gallery>
+
+==Notes==
+*Tring's name is a portmanteau of the words "triangle", as in the instrument, "ding", as in the sound it makes, and "ring", also onomatopoeia for the sound it makes and referring to a nose ring, which Tring's triangle resembles.
+*Tring's inclusion in the original game was teased through a [[StarShop]] promotion for [[Rare Quarrister]].
+*Tring was the last Fire Monster already present in My Singing Monsters to be added to [[Amber Island]].
+*When Tring was released, it had a bug where it only played once in the [[Fire Haven]] song. This bug has since been patched.
+*Tring and [[Repatillo]] inhabit the same Islands, even in [[Dawn of Fire]].
+*Unlike in Dawn of Fire, the crystals on its back glow bright when it plays.
+
+{{Navbox Monsters|Fire|Quad}}
+[[Category:Fire Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Fire Element]]
+[[Category:Common Monsters]]
+[[Category:Plant Element]]
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Fire Haven]]
+[[Category:Amber Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:4 Beds]]
+[[ru:Треуг]]

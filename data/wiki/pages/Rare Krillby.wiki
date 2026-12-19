@@ -1,0 +1,139 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Air
+|element2                 = Earth
+|element3                 = Cold
+|element4                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2023-02-08
+|release version          = 3.8.2
+|island(s)                = {{IslandsList|Faerie Island|Amber Island|Mirror Faerie Island}}
+|available                = Level 9
+|beds required            = 4
+|size                     = 2 x 2
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|boosted time             = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|enhanced+boosted time    = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Krillby|Glowl|Floogull|Yelmut|The Thunker|Smunkit|Ockulo Tree}}
+|liked by                 = {{LikesList|Phangler|Sooza|Rootitoot|Wynq|Bisonorus|Tuskski|Rare PongPing|Rare Bowhead|Epic Whaddle|Epic Repatillo|Epic Tring}}
+|buying price starpower   = 10,000
+|discount price starpower = '''50% Off:'''<br>5,000
+|unlock price key         = 4
+|unlock price relic       = 2-12
+|selling price coin       = 843,750
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 180,000
+|monster names            = {{List|infobox=True|Boopis|Cercy|Dafne|Epimel|Eyedeop|Granv|Graylin|Hama|Meli|Oberthur|Sibelius|Thalur}}
+|first discovered         = i know y/InkMan
+|regular version          = {{Imagelink|Krillby}}
+|epic version             = {{Imagelink|Epic Krillby}}
+}}
+{{Quote|It's beneficial, in bustling ecosystems, to carve out a niche for oneself - and that's exactly what the Rare Krillby has done. The Monster takes full advantage of its sylvian coloration to do the exact opposite of its speedster [[Krillby|Common cousin]]: move at an achingly slow pace and blend it with its surroundings. Its feet are designed not for velocity or dexterity, but for maximum noise dampening of its footfalls. Passerby will report hearing the Rare Krillby's flute-like call... but being utterly unable to spot it!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Faerie Island]] and [[Amber Island]]. It was added alongside [[Drummidary]] on February 8th, 2023 during [[Version 3.8.2]]. As a Rare Quad-Element Fire Monster, it is only available at select times. On Faerie Island, it is obtained by purchasing from the [[StarShop]] using 10,000 {{Starpower}}. By default, its incubation time is 2 days, 4 hours, and 30 minutes long. As a Rare Quad-Element Monster, {{PAGENAME}} has a very high Coin production on Faerie Island.
+
+On Amber Island, Rare Krillby can only be obtained by successfully evolving a Common [[Krillby]] that is at least level 4, via the [[Crucible]]. Its successful evolution time is 2 days, 4 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Krillby|9||Glowl|9|{{LikesIslands|Amber Island}}|Floogull|9|{{LikesIslands|Amber Island}}|Yelmut|9|{{LikesIslands|Amber Island|mystery=true}}|The Thunker|30|{{LikesIslands|Faerie Island}}|Smunkit|11|{{LikesIslands|Faerie Island}}|Ockulo Tree|13|{{LikesIslands|Faerie Island|mystery=true}}}}
+
+''Note: On Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Faerie Island====
+{{IncomeTable|Coins
+|20|25|30|35|40|27,910
+|31|38|46|54|62|43,859
+|48|60|72|84|96|67,782
+|64|80|96|112|128|89,711
+|80|100|120|140|160|111,640
+|96|120|144|168|192|133,569
+|112|140|168|196|224|155,498 
+|129|161|193|225|258|179,421
+|145|181|217|253|290|201,350
+|161|201|241|281|322|223,279
+|177|221|265|309|354|245,208
+|193|241|289|337|386|267,137
+|210|262|315|367|420|291,060
+|226|282|339|395|452|312,989
+|242|302|363|423|484|335,211
+|254|317|381|444|508|351,972
+|264|330|396|462|528|365,910
+|272|340|408|476|544|376,375
+|278|347|417|486|556|384,053
+|281|351|421|491|562|388,278
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|2.45|3.06|3.68|4.29|4.90|3
+|2.63|3.29|3.95|4.60|5.26|3
+|2.71|3.39|4.07|4.74|5.42|3
+|2.81|3.51|4.22|4.92|5.62|3
+|2.91|3.64|4.37|5.09|5.82|3
+|3.01|3.76|4.52|5.27|6.02|4
+|3.11|3.89|4.67|5.44|6.22|4
+|3.23|4.04|4.85|5.65|6.46|4
+|3.34|4.18|5.01|5.85|6.68|4
+|3.45|4.31|5.18|6.04|6.90|4
+|3.58|4.48|5.37|6.27|7.16|4
+|3.70|4.63|5.55|6.48|7.40|4
+|3.84|4.80|5.76|6.72|7.68|4
+|3.96|4.95|5.94|6.93|7.92|5
+|4.10|5.13|6.15|7.18|8.20|5
+|4.25|5.31|6.38|7.44|8.50|5
+|4.40|5.50|6.60|7.70|8.90|5
+|4.55|5.69|6.83|7.96|9.10|5
+|4.71|5.89|7.07|8.24|9.42|5
+|4.88|6.10|7.32|8.54|9.76|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+<gallery>
+RareKrillbyIdle.gif|[[Idle Animations|Idle animation]]
+RareKrillbyEvolution.gif|[[Evolution]] animation
+MutedRareKrillby.gif|[[Mute]]d Rare Krillby
+Rare Krillby Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Amber Island Wave 12 Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Its design is based on a sloth.
+*Before [[version 4.1.1]], Rare Krillby's egg was unused in-game and only seen in the fan kit. This was changed in version 4.1.1 as Rare Krillby was added to Faerie Island.
+*In Rare Krillby's fan kit image, some of the gray pattern on its back is missing.
+**It also seems to use Common Krillby's pupils and sclera.
+
+{{Navbox Monsters|Fire|Quad|Rare}}
+[[ru:Кребет#Редкий]]
+[[Category:Amber Island]]
+[[Category:Fire Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Fire Element]]
+[[Category:Cold Element]]
+[[Category:Quad Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Faerie Island]]
+[[Category:4 Beds]]
+[[Category:StarShop]]

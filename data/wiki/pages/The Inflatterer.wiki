@@ -1,0 +1,216 @@
+{{Infobox Monster
+|title                  = The Inflatterer
+|subtitle               = The Cloak-and-Swagger Paironormal
+|image                  = <gallery>
+The Inflatterer (Major).png|Major
+The Inflatterer (Minor).png|Minor
+</gallery>
+|element1               = Hoax
+|element2               = Depths
+|class                  = Paironormal
+|egg                    = {{Egg|The Inflatterer}}
+|msm portrait           = The Inflatterer (Major)
+|msm portrait 2         = The Inflatterer (Minor)
+|clubbox portrait       = The Inflatterer
+|release date           = 2026-07-15
+|release version        = 5.5.0
+|island(s)              = {{IslandsList|Paironormal Carnival}}
+|act(s)                 = *[[LVX LVMENZ]]
+|available              = Level 22
+|beds required          = 4
+|size                   = 2x2
+|breeding               = {{BreedingCombosInfobox}}
+|breeding time          = {{BreedingTime}}
+|enhanced time          = {{EnhancedBreedingTime}}
+|boosted time           = <!-- intentionally blank. -->
+|enhanced+boosted time  = <!-- intentionally blank. -->
+|fuguing time           = {{BreedingTime}}
+|fuguing fail time      = 22h
+|buying price gem       = 3,000
+|fuguing price starpower= 250
+|selling price coin     = 2,250,000 (Unpaired)<br>4,500,000 (Paired)
+|placement xp           = 440,000
+|costumes               = {{CostumesList|Drift Honk|Metro Stretch}}
+|monster names          = {{List|infobox=True|Barlomeo|Barringtonne|Baulunn|Edgar|Eufonneum|Lehtekz|Pazkal|Schmylar|Sha'Chmono|Waldorne}}
+|first discovered       = '''Major & Minor:''' Azodnem
+}}
+{{Quote|Someone has an inflated sense of self. Even among [[Paironormal Monsters|Paironormals]], the Monster known only as the Inflatterer is an odd one. Does this entity have a formal species name? None that it will willingly accept - it's simply the Inflatterer. It does, however, answer to the title of "Cloak-and-Swagger Paironormal" (overly supercilious, in this biographer's opinion). That said, it's hard to argue that the byname fits - 'Cloak' referring, of course, to the elastic [[Hoax Element|Hoaxical]] covering draped over the Monster's Major form, and 'Swagger'… well, that part's self-explanatory. So where does the [[Depths Element]] fit in? It's tempting to write it off as a signifier of the low, room-rumbling sounds the Inflatterer achieves by puffing up the cloak and stretching different parts of its body. But the Monster's Minor form may hold a clue. Its spindly, simplistic limbs and clown-like, exposed face force one to consider the possibility that it was plucked not from the farthest reaches of space or sea, but from the furthest depths of the [[Paironormal Carnival|Carnival]] witnesses' imaginations. A flattering thought, if nothing else.|Monster Bio}}
+
+==Description==
+'''The Inflatterer''' is a Double-Element [[Paironormal Monsters|Paironormal]] Monster found on [[Paironormal Carnival]]. It was added alongside [[Epic Cantorell]] and [[Epic Wheezel]] on July 15th, 2026, during [[Version 5.5.0]]. It is best obtained by breeding [[Owlesque]] and [[Shhimmer]]. By default, its breeding time is 1 day and 21 hours long. As a Double-Element Paironormal, The Inflatterer has a low [[Starpower]] production. The [[Goals|Goal]] for placing your first Inflatterer rewards the player with 15 Diamonds ({{Diamonds}}).
+
+The Inflatterer can also be found in the [[Clubbox]], being one of the performers of the [[LVX LVMENZ]] Act. It is the fourth performer unlocked, obtained after completing the Hype bar on Level 7.
+
+==Song==
+Memory Sample (Major): [[File:The Inflatterer (Major) Memory Sample.mp3]]
+
+Memory Sample (Minor): [[File:The Inflatterer (Minor) Memory Sample.mp3]]
+
+LVX LVMENZ (Drift Honk): [[File:The Inflatterer LVX LVMENZ Sample (Drift Honk).mp3]]
+
+LVX LVMENZ (Metro Stretch): [[File:The Inflatterer LVX LVMENZ Sample (Metro Stretch).mp3]]
+
+Instrument: Valved brass
+
+The Inflatterer's contribution to the song is a low brass-like sound. Its Major form plays more sporadic, staccato, lighter melodic notes, while its Minor form plays more periodic, bass notes. It plays with [[Owlesque]].
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Paironormal Carnival|Major|size=80px}}{{Paironormal Carnival|Minor|size=80px}}<br>[[Paironormal Carnival]]
+|
+*Track 1 (Major): E1 A0 E1, E1 A0 E1, E1 A0 E1 D1 C#1 B0 C#1, E1 A0 E1, E1 A0 E1, E1 A0 E1 D1 C#1 B0 C#1, A1 D1 A1, A1 D1 A1, A1 D1 A1 G#1 F#1 E1 F#1, B1 E1 B1, B1 E1 B1, B1 E1 G#1 A1 B1 C#2 B1.
+*Track 2 (Major): F#1 D1 F#1 A1 F#1 A1 D1, F#1 D1 F#1 A1 F#1 A1 D1 A1 F#1, A1 F#1 A1 C#2 A1 C#2 F#2, G#1 E G#1 B1 G#1 B1 E2 B1 G#1.
+*Track 1 (Minor): A0, A0, F0, E0.
+*Track 2 (Minor): F0…, F0 G#0…, B0.
+|}
+'''…''' - When The Inflatterer plays a sustained note.
+{{VSTHeader}}
+VST: Opus<br>
+Sound library: EastWest Hollywood Fantasy Brass
+
+;Major & Clubbox Act Staccato - LVX LVMENZ
+Path: 6 Low Brass Ensemble > 02 Short<br>
+Preset: 6 LowBrass Staccato RRx4
+
+;Minor - Crescendo
+Path: 6 Low Brass Ensemble > 02 Short<br>
+Presets: 6 LowBrass Cresc Shrt RR
+
+;Minor - Sustain
+Path: 6 Low Brass Ensemble > 01 Long<br>
+Presets: 6 LowBrass Sus Full<br>
+
+;Clubbox Act - LVX LVMENZ (Bass)
+Sound library: EastWest Forbidden Planet<br>
+Path: Bass > Analogue Drive<br>
+Preset: Universal Quest
+
+The rest of the presets used for The Inflatterer's sounds on LVX LVMENZ have yet to be discovered.
+
+==Breeding==
+To breed the Inflatterer, you need to breed [[Owlesque]] and [[Shhimmer]]. Note that breeding for Paironormal hybrids is not a 100% success.
+{{BreedingCombo|Owlesque|Shhimmer}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Hairionette|Galymph}}
+{{UsedInBreeding/Entry|Arcorina|Illoost}}
+{{UsedInBreeding/Entry|Raqsoun|STRingmaster}}
+{{UsedInBreeding/End}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Drift Honk}}<br>{{Paironormal|Major}}
+|Reach Hype level 7 in [[LVX LVMENZ]]
+|183,500 {{Coins}}
+|July 15th, 2026<br>{{Version|5.5.0}}
+|-
+|{{Imagelink|{{PAGENAME}}|Metro Stretch}}<br>{{Paironormal|Major}}
+|Reach Hype level 12 in [[LVX LVMENZ]]
+|183,500 {{Coins}}
+|July 15th, 2026<br>{{Version|5.5.0}}
+|}
+
+==Statistics==
+{{IncomeHeader|Starpower}}
+====Major Paironormal Carnival====
+{{IncomeTable/Starpower
+|1|3|2
+|1.08|3.24|2
+|1.15|3.45|2
+|1.23|3.69|2
+|1.3|3.9|2
+|1.38|4.14|2
+|1.45|4.35|2
+|1.52|4.56|3
+|1.6|4.8|3
+|1.67|5.01|3
+|1.75|5.25|3
+|1.83|5.49|3
+|1.9|5.7|3
+|1.98|5.94|3
+|2.05|6.15|4
+|2.12|6.36|4
+|2.2|6.6|4
+|2.28|6.84|4
+|2.35|7.05|4
+|2.5|7.5|5
+}}
+====Minor Paironormal Carnival====
+The Minor Inflatterer, like all other Minor Paironormals on [[Paironormal Carnival]] Minor Mode, will produce [[Wildcards]] ({{Wildcards}}), with the chances of producing a Wildcard per day increasing by adding more Double-Element Monsters to the group.
+{{IncomeTable/Wildcard|2|2.9|3.5|4|4.3|4.6|3.9|5.1|5.3|5.5|5.6|5.8|5.9|6.1|6.2}}
+
+===Feeding Monsters===
+{{Feeding|44}}
+
+==Gallery==
+===In-Game===
+====Major====
+<gallery>
+TheInflattererIdle (Major).gif|[[Idle Animations|Idle animation]] (Major)  
+MutedTheInflatterer (Major).gif|[[Mute]]d Inflatterer
+The Inflatterer Discovery Screen (Major).png|[[Discovery Screens|Discovery Screen]]
+The Inflatterer Discovery Screen (Clubbox).png|Discovery Screen ([[Clubbox]])
+Sticker 121 (Winter Stickerland).png|Sticker 121 (Winter Stickerland)
+Sticker 129 (Winter Stickerland).png|Sticker 129 (Winter Stickerland)
+</gallery>
+====Minor====
+<gallery>
+TheInflattererIdle (Minor).gif|[[Idle Animations|Idle animation]] (Minor)  
+MutedTheInflatterer (Minor).gif|[[Mute]]d Inflatterer
+The Inflatterer Discovery Screen (Minor).png|Discovery Screen
+Sticker 27 (Winter Stickerland).png|Sticker 27 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+The Inflatterer Release Promo.png|Release Promo
+The Inflatterer (Major & Minor).png|Both forms of the Inflatterer together
+July 2026 Lookahead - New Monster Visual Hint.png|Visual hint for the Inflatterer
+</gallery>
+
+==Notes==
+*The Inflatterer has the longest title as a Paironormal, at 15 characters.
+**Its title is a corruption of the idiom "[https://www.merriam-webster.com/dictionary/cloak-and-dagger cloak-and-dagger]", which is "involving or characterized by mystery, intrigue, or espionage."
+*The Inflatterer's name is a portmanteau of "inflatable," and "flatterer," which is someone who uses flattery, an insincere praise to gain favor from someone, to joke around.
+*The Inflatterer's use of brass instruments mimic the sound that balloons make when rubbed together.
+*The Inflatterer is the first:
+**Monster whose name has a definite article.
+**Paironormal Monster to perform in a [[Clubbox]] act.
+**Paironormal Hybrid to have a costume.
+**never-seen before Monster in the Clubbox.
+*The Inflatterer is the second:
+**Monster to release both on its home Island and a Clubbox Act at the same time, with the first being [[T-Pirainha]].
+***Note that T-Pirainha first appeared in-game a couple months before its release on [[Water Island]], so the Inflatterer is the first Monster to make its first ''ever'' appearance on a Clubbox Act and an Island at the same time.
+**Paironormal to release on two Islands at the same time, the first being [[Shhimmer]]. 
+***It is also the penultimate Double Element Paironormal to be released.
+*The Inflatterer is the third Monster to have a costume the same day it released, alongside [[Charrkoll]] and [[T-Pirainha]].
+*The Inflatterer was first teased in the July 2026 Lookahead video, where its design was shown as a warped silhouette. Its sound was teased through the "Analyst & Quantization Reports" section of the [[Department of Monstrous Anomalies|D.O.M.A]] website. The 5th report has the number "432-232" in the URL, though it is not a valid Hornbostel-Sachs number. If this is a typo, the closest Hornbostel-Sachs number is 423.232. Instruments classified under that are valved horns, which include the cornet, the horn, the mellophone, the tenor horn, the Wagner tuba, and the baritone horn.
+**The report includes the title "'''Wake Wyndham'''", which references the novel ''The Kraken Wakes'' by '''[[wikipedia:John Wyndham|John Wyndham]]''', a British writer who made apocalyptic science fiction stories. It also features a transcript where someone is laughing, hinting to its appearance.
+**The teased silhouette was used as a joke from the Monster-Handlers, describing it to be "bird-like" in appearance, fooling the community into theorizing if an Air Island Legendary was happening. This would eventually become hilarious in hindsight after [[Alcordion]] was released.
+
+{{Navbox Monsters|Paironormal|Double}}
+[[Category:2x2 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:6 or More Beds]]
+[[Category:Common Monsters]]
+[[Category:Clubbox]]
+[[Category:Depths Element]]
+[[Category:Double Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Hoax Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Paironormal Carnival]]
+[[Category:Paironormal Monsters]]
+[[ru:Надульстец]]

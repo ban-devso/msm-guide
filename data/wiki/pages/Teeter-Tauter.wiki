@@ -1,0 +1,162 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Mech
+|element2              = Crystal
+|element3              = Poison
+|class                 = Ethereal
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2024-06-18
+|release version       = 4.3.1
+|island(s)             = {{IslandsList|Ethereal Workshop|Mech Islet|Crystal Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available             = Level 19
+|beds required         = 15
+|size                  = 2x2
+|synthesis             = {{SimpleSynthesisCombo|Mech|Crystal|Poison}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|breeding time         = {{BreedingTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|Rhysmuth|Bellowfish|Reebro|Dragong|Bogle|Fung Pray|Jeeode|Shrini|Wild Bagpipe|Beeyoot Tree}}
+|liked by              = {{LikesList|Rhysmuth|Reebro|Bellowfish|Bogle|Fung Pray|Rare Teeter-Tauter}}
+|buying price gem      = '''Workshop:'''<br>2,400
+|buying price gem 2    = '''Islets:'''<br>3,000
+|selling price shard   = '''Workshop:'''<br>425
+|selling price shard 2 = '''Islets:'''<br>500
+|costumes              = {{CostumesList|Tater-Totter|Helping Hands}}
+|synthesis price shard = 2,500
+|dish-harmonization price shard = 6,000
+|placement xp          = 425,000
+|monster names         = {{List|infobox=True|An & Vil|Baernum & Bahylep|Behl & O'nox|Ekwel & Abrum|Feelipe & Feetite|Hawl & Cliff|Knie & Evel|Matt & Shawn|Me & Mes|Tetowh & Gaowhna|Thom & Thub|Wahl & Daas|Xee & Xaw|Zaah & Zael}}
+|first discovered      = Delfino
+|rare version          = {{Imagelink|Rare Teeter-Tauter}}
+}}
+{{Quote|Teeter-Tauter is an unusually unstable pair, even when compared to its synthetic siblings who slink about the [[Ethereal Workshop|Workshop]]. Its chaotic Elemental power necessitated its split into two separate beings that together form one lovably lopsided [[Ethereal Monsters|Ethereal]] - made complete with some minor '[[Mech Element|Mech]]-nical' enhancements! While the bipedal Teeter's acrobatic prowess is undeniable, its tireless tittering tends to teeter toward tedious in the eye of its more responsible half, Tauter.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element Ethereal Monster that is found on [[Ethereal Workshop]], [[Mech Islet]], and [[Crystal Islet]]. It was added alongside [[Rhysmuth]], [[Rare Pixolotl]], [[Rare Clackula]], and [[Rare Anglow]] on June 18th, 2024, during [[version 4.3.1]]. As a Triple-Element Ethereal on Ethereal Workshop, it is obtained by successfully extracting the energies of a [[Mech Element|Mech]] [[Meebs|Meeb]], a [[Crystal Element|Crystal]] Meeb, and a [[Poison Element|Poison]] Meeb, using the Mega-Super-Hyper-Refined [[Synthesizer]] by spending 2,500 {{Shards}}. Its successful Synthesis time is 1 day and 6 hours long. As a Triple-Element Ethereal, Teeter-Tauter does not have a high Shard production. The [[Goals|Goal]] for placing your first Teeter-Tauter rewards the player with 100 {{Shards}}.
+
+On [[Mech Islet]] and [[Crystal Islet]], Teeter-Tauter can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 1 day and 6 hours long. As a Triple-Element Ethereal Monster, Teeter-Tauter has a decent Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Audio samples: 
+
+Tauter (Memory Game): [[File:{{PAGENAME}} Memory Sample.mp3]]
+
+Teeter: [[File:Teeter-Tauter Fizzle.wav]]
+
+Voice actor (Tauter): [[Dylan Cole]]<ref>https://youtu.be/NqaDQvzqKoE?si=K8xeHC7JWur0GwaR</ref>
+
+Instrument (Teeter): Party Horn
+
+Teeter (the top Monster) plays a party horn sound while Tauter (the bottom Monster) vocalizes in series of "hups" and "hobs".
+
+It is currently unknown if Teeter's sound was made using a sample or a live recording.
+
+{{VSTHeader}}
+
+'''Effect (Tauter on Ethereal Workshop and Mech Islet)'''
+
+VST: Soundtoys Little Alterboy
+
+==Synthesizing==
+{{PAGENAME}} is only available for purchase or synthesizing on [[Ethereal Workshop]]. This requires using three [[Meebs]] in the Mega-Super-Hyper-Refined [[Synthesizer]] attuned to the elements of [[Mech Element|Mech]], [[Crystal Element|Crystal]] and [[Poison Element|Poison]], with each Meeb carrying one Element.
+{{SynthesisCombo|Mech|Crystal|Poison}}
+
+===Used in Synthesis===
+{{UsedInSynthesis}}
+{{UsedInSynthesis/Entry|Plasma|Rhysmuth}}
+{{UsedInSynthesis/Entry|Shadow|Oogiddy|End}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Rhysmuth|19|{{LikesIslands|Ethereal Workshop|Crystal Islet}}|Bellowfish|19|{{LikesIslands|Mech Islet|Crystal Islet}}|Reebro|19|{{LikesIslands|Mech Islet}}|Dragong|19|{{LikesIslands|Mech Islet}}|Bogle|19|{{LikesIslands|Mech Islet|mystery=true}}|Fung Pray|19|{{LikesIslands|Crystal Islet}}|Jeeode|19|{{LikesIslands|Crystal Islet|mystery=true}}|Shrini|17|{{LikesIslands|Ethereal Workshop}}|Wild Bagpipe|7|{{LikesIslands|Ethereal Workshop}}|Beeyoot Tree|8|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|{{PAGENAME}}|Rhysmuth|{{LikesIslands|Ethereal Workshop|Crystal Islet}}|Reebro|{{LikesIslands|Mech Islet}}|Bellowfish|{{LikesIslands|Mech Islet|Crystal Islet}}|Fung Pray|{{LikesIslands|Crystal Islet}}|Bogle|{{LikesIslands|Mech Islet}}|Rare Teeter-Tauter|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Tater-Totter|Creator}}||12 {{Shards}}||2 {{Shards}}||June 10th, 2026<br>{{Version|5.4.2}}
+|-
+|{{Imagelink|{{PAGENAME}}|Helping Hands|Creator}}||12 {{Shards}}||2 {{Shards}}||June 10th, 2026<br>{{Version|5.4.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|86
+|8|10|12|14|16|112
+|11|13|16|19|22|138
+|14|17|21|24|28|164
+|17|21|25|29|34|190
+|20|25|30|35|40|216
+|23|28|34|40|46|242
+|26|32|39|45|52|268
+|29|36|43|50|58|294
+|32|40|48|56|64|320
+|35|43|52|61|70|346
+|38|47|57|66|76|372
+|41|51|61|71|82|398
+|44|55|66|77|88|424
+|47|58|70|82|94|450
+|50|62|75|87|100|476
+|53|66|79|92|106|502
+|56|70|84|98|112|528
+|59|73|88|103|118|554
+|62|77|93|108|124|580
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+<gallery>
+Teeter-TauterIdle.gif|[[Idle Animations|Idle animation]]
+MutedTeeter-Tauter.gif|[[Mute]]d Teeter-Tauter
+Teeter-Tauter Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Ethereal Workshop Wave 5 Release Promo.png|Release Promo
+Teeter-Tauter (Old Fankit Error).png|Teeter-Tauter's older Fankit image with Teeter's shadow and Tauter's middle back toe missing.
+</gallery>
+
+==Notes==
+*{{PAGENAME}} is the last and the most unstable Triple-Element Ethereal to be added to the game, and has the lowest success rate in synthesizing.
+*{{PAGENAME}}'s name is derived from a teeter totter, another word for a seesaw. It may also incorporate "taut", meaning tight, tense, and unrelaxed, possibly referring to Tauter's irritability or the instability of the two Monsters as a whole.
+*Teeter's iris is visible even when its eyelids are closed, similar to a [[wikipedia:Nictitating_membrane|nictitating membrane]].
+*Their [[Fan Kit]] render used to have some issues; Tauter was missing its third toe on its back leg, while Teeter was missing its shadow on Tauter. This has since been fixed since May 22nd, 2025.
+*{{PAGENAME}} appears to have two idle animations. One of them lasts for two bars and shows it moving and looking from side to side. The second lasts only for one bar as it is followed up by one of its one bar tracks, and doesn't feature it moving position. This animation is only seen two times; just before it plays its second track for the first time before [[Whaill|Whaill's]] verse, and before it plays its first track again at the end of [[Auglur|Auglur's]] first verse.
+*In Update 4.4, {{PAGENAME}}'s idle animation was glitched and replaced with its Track 4 animation. It was fixed later the same day.
+*Oddly, {{PAGENAME}}'s 3rd and 4th tracks appear to be ordered backwards in the Ethereal Workshop song.
+*The vocal delivery for Teeter-Tauter is based off the soundtrack of The Neverhood. The same soundtrack was also used as inspiration for [[Shadow Islet|Shadow Islet's]] song.
+*During development, Teeter-Tauter was originally going to be a group of three Monsters, but was reduced to two due to that design being considered too busy.<ref>https://youtu.be/qZT6jfArdbo?si=-_jtrmh-rIKyWYvO&t=1727</ref>
+*{{PAGENAME}} is the first and only Monster to have two costumes from the same costume series. Both are from the Creator Series and both released on the same day, but they were made by different creators.
+*Teeter-Tauter was the last [[Ethereal Monsters|Ethereal]] Triple to get a Rare variant.
+
+==References==
+<references />
+
+{{Navbox Monsters|Ethereal|Triple}}
+[[ru:Качели-Балансир]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Mech Islet]]
+[[Category:Mech Element]]
+[[Category:Crystal Element]]
+[[Category:Poison Element]]
+[[Category:Triple Element Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Common Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Crystal Islet]]
+[[Category:Monsters with Costumes]]
+[[Category:Collaborations]]

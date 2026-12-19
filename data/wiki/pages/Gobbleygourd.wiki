@@ -1,0 +1,195 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Feast-Ember
+|class              = Aux. Seasonal
+|subclass           = Feast-Ember
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2019-11-20
+|release version    = 2.3.4
+|available          = Level 9
+|island(s)          = {{IslandsList|Fire Haven|Fire Oasis|Seasonal Shanty}}
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Barrb|Whaddle|Monculus|Smunkin Patch|Dragoon Statue|Ambered Thing}}
+|liked by           = {{LikesList|Mimic|Monculus|Rare Gobbleygourd}}
+|buying price gem   = '''Haven/Oasis:'''<br>225
+|buying price gem 2 ='''Seasonal:'''<br>500
+|discount price gem = '''50% Off<br>(Seasonal):'''<br>250
+|selling price coin = 168,750
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Butterbawl|Cluckucopia|Gourdon|Gordowny|Grayvee|Harfest|Maizey|Shtuffin|Skwash|Snood|Tophurkey}}
+|first discovered   = Chocobee
+|rare version       = {{Imagelink|Rare Gobbleygourd}}
+|epic version       = {{Imagelink|Epic Gobbleygourd}}
+}}
+{{Quote|If you hear the cheerful gobbley-gobbley-goo of the gobbley Gobbleygourd, prepare your tummy: you're about to feel stuffed! This overzealous Monster was so thrilled to find new friends moving in to [[Fire Haven]] that it seized the opportunity to finally kickstart the [[Seasonal Events|Seasonal Event]] of its dreams: [[Feast-Ember]], a time for sharing in nature's delectable bounty. From [[Smunkin Patch|Smunkin Pie]] to savory [[Treats|Turkey]], crunchy Big Salad to toasty Bread, Gobbleygourd will see to it that you sample a healthy bite of each dish. Much like an excitable relation who's always coming up with new holiday traditions, the Gobbleygourd might seem a bit... intense in its Feast-Ember celebrations - but you can't help but play along!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Seasonal Monster that celebrates the [[Feast-Ember]] season and is found on [[Fire Haven]], [[Fire Oasis]], and [[Seasonal Shanty]]. It was added on November 20th, 2019, during [[version 2.3.4]]. As a Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[Kayna]] and [[Glowl]]. By default, its breeding time is 21 hours long. {{PAGENAME}} does not have a high coin production.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Punkleton]] and [[Yool]]. {{PAGENAME}} has a low coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty. The [[Goals|Goal]] for placing a Gobbleygourd on Seasonal Shanty rewards the player with 5 {{Diamonds}}.
+
+==Song==
+Audio samples: 
+
+Atonal (Memory Game; Fire Haven): [[File:Gobbleygourd Memory Sample.mp3]]
+
+Melodic (Seasonal Shanty): [[File:Gobbleygourd Melodic.mp3]]
+
+Voice actors: Chris Pollard (Fire Haven, Fire Oasis), [[Monster-Handlers#Eric De Val|Former Monster-Handler Eric de Val]] (Seasonal Shanty)
+
+Gobbleygourd says "Gobbley Gobbley Gah, a Gobbley Gobbley Goo! A Gobbley Gobbley Gah, a Gobbley Gobbley Goo!" on Fire Haven.
+
+Gobbleygourd says "Gobbley Gobbley Gah, a Gobbley Gobbley Goo! "Gobbley Gobbley Gah, a Gobbley Gobbley Goo!" on Fire Oasis. 
+
+[[Mimic]] makes a similar noise while copying it. 
+
+Gobbleygourd has two songs on Seasonal Shanty, the first being "Gobb' ley Gaaaaw... Gobbley Gobbley Gah, a Gobbley Gobbley Yool!",  and the second being "Gaaaw, Gerrr... Gaaah!"
+
+==Breeding==
+'''{{PAGENAME}}''' can only be bred for a limited time during the [[Feast-Ember]] season on [[Fire Haven]] and [[Fire Oasis]], or anytime on [[Seasonal Shanty]]. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|header=True|island=Fire Islands|Kayna|Glowl|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Punkleton|Yool|End|note=Can also result in an [[Epic Blabbit]] if available}}
+
+{{PAGENAME}} can also be bred in breeding failures on [[Seasonal Shanty]]. Some combinations that result in a {{PAGENAME}} in a breeding failure include:
+{{BreedingCombo|{{PAGENAME}}|Rare {{PAGENAME}}}}
+(Best choice, 100% chance of a {{PAGENAME}} if [[Rare {{PAGENAME}}]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Boo'qwurm|Epic Jam Boree}}
+{{UsedInBreeding/Entry|Clavavera|Epic Boo'qwurm}}
+{{UsedInBreeding/End}}
+
+===Availability===
+{{Availability|Seasonal}}
+
+'''NOTE''': ''Gobbleygourd can only be bred or purchased during the available dates. Any Gobbleygourds on Fire Haven or Fire Oasis that are obtained during that time will stay unless they are sold. However, as stated before, Gobbleygourd can be bought or bred on Seasonal Shanty at any time, though it is discounted when it is available on other islands. Gobbleygourd is also obtainable via weekly [[Scratch Ticket|Scratch Tickets]] on Fire Haven and Fire Oasis.''
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Barrb|9|{{LikesIslands|Fire Haven}}|Whaddle|9|{{LikesIslands|Fire Oasis}}|Monculus|9|{{LikesIslands|Seasonal Shanty}}|Smunkin Patch|11||Dragoon Statue|16||Ambered Thing|22|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|{{PAGENAME}}|Mimic|{{LikesIslands|Fire Oasis}}|Monculus|{{LikesIslands|Seasonal Shanty}}|Rare Gobbleygourd|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|8|10|12|14|16|1,911
+|13|16|19|22|26|3,003
+|19|23|28|33|38|4,641
+|26|32|39|45|52|6,142
+|32|40|48|56|64|7,643
+|38|47|57|66|76|9,144
+|45|56|67|78|90|10,645
+|51|63|76|89|102|12,283
+|58|72|87|101|116|13,784
+|64|80|96|112|128|15,285
+|70|87|105|122|140|16,786
+|77|96|115|134|154|18,287
+|83|103|124|145|166|19,925
+|90|112|135|157|180|21,426
+|96|120|144|168|192|22,947
+|100|125|150|175|200|24,094
+|104|130|156|182|208|25,048
+|107|133|160|187|214|25,764
+|110|137|165|192|220|26,290
+|111|138|166|194|222|26,579
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Plixie|1}}
+Also note that [[Seasonal Monsters]], like {{PAGENAME}}, cannot be zapped from [[Seasonal Shanty]].
+
+==Gallery==
+===In-Game===
+<gallery>
+GobbleygourdIdle.gif|[[Idle Animations|Idle animation]]
+MutedGobbleygourd.gif|[[Mute]]d Gobbleygourd
+Gobbleygourd Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Feast-Ember 2019 Promo.png|Release Promo
+Feast-Ember Out of Season 2024 Sale Promo.png|Out of Season promo (2024)
+</gallery>
+===Stickers===
+<gallery>
+Sticker 4 (Summery Stickers).png|Sticker 4 (Summery Stickers)
+Sticker 136 (Summery Stickers).png|Sticker 136 (Summery Stickers)
+Sticker 92 (Stick(l)er for Detail).png|Sticker 92 (Stick(l)er for Detail)
+Sticker 158 (Stick(l)er for Detail).png|Sticker 158 (Stick(l)er for Detail)
+Sticker 112 (Winter Stickerland).png|Sticker 112 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Gobbleygourd Concept Art.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Free Birds Film Parody.jpg|A ''[[wikipedia:Free Birds|Free Birds]]'' parody: Free Gourds
+Untitled Goose Game Video Game Parody.jpg|An ''[[wikipedia:Untitled Goose Game|Untitled Goose Game]]'' parody: Untitled Gobbleygourd Game
+</gallery>
+===Other===
+<gallery>
+Gobbleygourd without pumpkins .png|Gobbley with no gourds.
+Pop Quiz - Gobbleygourd (11.19.22).jpg|Gobbleygourd presenting the Monsterple Choice pop quiz
+Mythical Gobbleygourd.png|Gobbleygourd "flying" past Mythical Island
+Science Fair Surprises - A Study of Gobbleygourdification.png|A study showing how Mimics evolved into Gobbleygourds
+Feast-Ember_Out_of_Season_2025_Sale_Promo.png|Gobbleygourd with a [[Mimic]] foot
+</gallery>
+
+==Notes==
+*The name "Gobbleygourd" is a combination of gobble, gourd, and gobbledygook (gibberish).
+*Gobbleygourd is one of the few Monsters that keeps its vocals but changes pitch throughout its sound. Another example is [[Barrb]].
+*Gobbleygourd held the longest Monster name at 12 letters, previously held by [[Creepuscule]] with 11 letters and [[Teeter-Tauter]] at 13 characters (if counting the dash), [[Phosphoran Phlox]] with 16 letters (if counting the space) as this was beaten by [[Cruv'laaphtian Crocus]] with 21 characters (if counting the space).
+**Depending on how you pronounce it, Gobbleygourd could have either 3 or 4 syllables.
+*Gobbleygourd, like all other [[Aux Seasonals]], cannot be placed on [[Gold Island]] nor can it be teleported to [[The Colossingum]].
+*Gobbleygourd seems to be in the art style of [[My Singing Monsters: Dawn of Fire]], as before [[version 3.7.0]], it was the most detailed compared to ''other'' Monsters.{{Cite}} This, combined with concept art for baby forms, indicates it was originally going to be in that game.
+*As shown in the Feast-Ember 2019 trailer, Gobbleygourd had fallen into several decorations like pumpkins, which explains why it has them on its body.
+*Gobbleygourd was the first new Seasonal Monster released in over 5 years.
+*Gobbleygourd was the first Aux. Seasonal to be released, and also the only one to be released before [[Seasonal Shanty]].
+*Gobbleygourd was the first Monster to have its [[Rare Gobbleygourd|Rare]] and [[Epic Gobbleygourd|Epic variants]] released in the same year, that being in 2021.
+*Two Gobbleygourd eggs were accidentally included as part of [[Barrb]]'s vessel requirements during the release of Wave 4 on [[Amber Island]], though it was patched a few hours later. Instead, it was two [[Gob]] eggs that were meant to be part of Barrb's requirements. This makes sense, as they both start with "GOB".
+**Any Gobbleygourd eggs that were zapped into Barrb's vessel were completely deleted instead of being replaced or turned into Coins.
+*Due to being on Fire Oasis, which plays at 120 BPM, Gobbleygourd was the first Seasonal to have a track that is not 140 BPM.
+*Gobbleygourd was the first Aux. Seasonal to have celebrated its respective event, but not have any alternate design, the second being [[Carillong]].
+**The Core Seasonals all have costumes, while Jam Boree and Clavavera both had their designs changed for their 2022 celebrations.
+*Gobbleygourd is one of the toughest Monsters in the Monster World. Its body is completely fireproof and it is nearly invincible, as shown when surviving being launched by [[Wubbox]] at supersonic speeds through the atmosphere without catching on fire or being harmed, and also seemingly enjoying it in the Daydream Believer trailer.<ref>https://youtu.be/OIvUa-t8Kgs?t=105</ref>
+**It evolved this way as it's extremely accident-prone and lives in very flammable environments.
+*In the trailer for [[Cherubble]], Gobbleygourd uses the same flying animation that it does on Seasonal Shanty.
+*Due to its breeding combination only consisting of the [[Air Element|Air]] and [[Fire Element|Fire]] elements, Gobbleygourd would be with [[Glowl]] on any island with standard breeding mechanics.
+*Ironically, Gobbleygourd, [[Congle]], and [[Mimic]] are the only Monsters in the entire franchise to feature actual eggs in their egg designs.
+*Both of Gobbleygourd's breeding parents on [[Fire Haven]] and [[Fire Oasis]] can also be found on [[Cave Island]] in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]].
+*Gobbleygourd's body, before it fell into the seasonal decorations during Feast-Ember 2019, still hasn't been shown as of now. Although we could see a black shadow of it in the Feast-Ember 2019 trailer. In the trailer, it resembled some sort of eagle instead of a turkey.
+*Gobbleygourd is the first Monster on Fire Oasis that does ''not'' play at Toe Jammer's verse, the second being [[Spurrit]].
+**For vice versa (Toe Jammer's verse but not Gobbleygourd's verse), there's [[Toe Jammer]] and [[Pango]], meaning there are less Monsters playing in Gobbleygourd's verse than in Toe Jammer's verse.
+*Gobbleygourd, [[Hoola]], [[Whajje]], and [[Hyehehe]] are the only Monsters to sing their own name.
+*On November 22, 2012, a [https://www.tumblr.com/mysingingmonsters/36235850605/before-we-give-away-any-actual-turkeys-heres-an post] on the old My Singing Monsters Tumblr page once showed a fanmade Thanksgiving Monster drawn by Parker Beverly named Gobbler, whose name is almost similar to Gobbleygourd. Despite the post teasing about a Thanksgiving Monster in 2013, the actual Thanksgiving Monster wouldn't be made until 2019.
+**It's also unclear if Gobbleygourd was based on Gobbler in any way.
+*Gobbleygourd is currently the only non-[[Mythical Monsters|Mythical]] to have visited [[Mythical Island]].
+*The DNA of Gobbleygourd is a 100% match of [[Mimic]], implying that Gobbleygourds are in fact, Mimics that have undergone a permanent transformation. 
+**A possible explanation is that a group of ancient Mimics were tired of constant shifting in their life, so they turned into Gobbleygourds for stability.<ref>https://www.youtube.com/watch?v=v4YplnciCtU&t=284s</ref> This locked the monster out of shapeshifting, but in turn effectively gave them invincibility.
+**This trait could even be seen from Gobbleygourd's first reveal trailer, where it mimics (albeit even less close than actual Mimic) the Fire Haven monsters' sounds.<ref>https://youtu.be/sD0xltwTfa8</ref>
+*According to Eric De Val via Discord, Gobbleygourd was meant to have a similar sound to its Haven/Oasis sounds on Seasonal Shanty.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Seasonal|Aux}}
+[[Category:Seasonal Monsters]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[ru:Кулдыкалабас]]
+[[Category:Common Monsters]]
+[[Category:1 Bed]]

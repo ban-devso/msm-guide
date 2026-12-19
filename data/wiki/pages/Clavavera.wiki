@@ -1,0 +1,171 @@
+{{Infobox Monster
+|title               = Clavavera
+|image               = <gallery>
+Clavavera.png|Current Design
+Clavavera (Old).png|Old Design
+</gallery>
+|element1            = Beat Hereafter
+|class               = Aux. Seasonal
+|subclass            = Beat Hereafter
+|egg                 = {{Egg|Clavavera}}
+|msm portrait        = Clavavera
+|release date        = 2021-10-27
+|release version     = 3.3.2
+|island(s)           = {{IslandsList|Bone Island|Seasonal Shanty|Mirror Bone Island}}
+|available           = Level 9
+|beds required       = 1
+|size                = 1 x 1
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Uuduk|Whiz-bang|Bloofi Tree|Tub Fountain|Bottomless Pit}}
+|liked by            = {{LikesList|Ffidyll|Rare Clavavera}}
+|buying price gem    = '''Bone:'''<br>225
+|buying price gem 2  = '''Seasonal:'''<br>500
+|discount price gem  = '''50% Off<br>(Seasonal):'''<br>250
+|selling price coin  = 168,750
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Clatrina|Emilia|Freeda|Huatul|Posada|Samhaina|Tabay|Valpurga|Yoronya|Zabina}}
+|first discovered    = AbelJudah
+|rare version        = {{Imagelink|Rare Clavavera}}
+|epic version        = {{Imagelink|Epic Clavavera}}
+}}
+{{Quote|The statuesque Clavavera cuts a dashing figure wherever it appears, but it's best-known for the unique effects that the sound of its special, dexterous fingers can produce. When struck together, the bright, clean tone this [[Clackula]] relative makes can cause all those in the vicinity to perceive and interact with Monster ancestors from bygone eras. The spirits, who have passed on to the '[[Beat Hereafter]],' recount stories of glorious songs of yore and reassure their descendants that any Monster, living or departed, can tune in to the 'heartbeat of forever' if they're only listening. The Clavavera keeps the exact nature of the Beat Hereafter mostly to itself.|Monster Bio}}
+
+==Description==
+'''Clavavera''' is a [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Beat Hereafter]] season and is found on [[Bone Island]] and [[Seasonal Shanty]]. It was added alongside [[Rare Yuggler]] on October 27th, 2021, during [[version 3.3.2]]. As a Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[Clackula]] and [[Withur]]. By default, its breeding time is 22 hours and 11 minutes long. Clavavera does not have a high Coin production.
+
+Clavavera can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Punkleton]] and [[Schmoochle]]. Clavavera has a low Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty. The [[Goals|Goal]] for placing a Clavavera on Seasonal Shanty rewards the player with 5 Diamonds ({{Diamonds}}).
+
+==Song==
+Samples:
+
+Higher pitched (Memory Game; Seasonal Shanty): [[File:Clavavera Memory Sample.mp3]]
+
+Lower pitched (Bone Island): [[File:Clavavera Low Bone.mp3]]
+
+Instrument: Wood claves
+
+Clavavera produces a sound akin to wood claves. On Bone Island, it also plays a deeper pitched sound.
+
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest Hollywood Orchestral Percussion Diamond<br>
+Path: Wood<br>
+Preset: Claves
+
+==Breeding==
+'''Clavavera''' can only be bred for a limited time during the [[Beat Hereafter]] season on [[Bone Island]], or anytime on [[Seasonal Shanty]]. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|header=True|island=Bone Island|Withur|Clackula|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Punkleton|Schmoochle|End}}
+Clavavera can also be bred in breeding failures on [[Seasonal Shanty]]. Some combinations that result in a Clavavera in a breeding failure include:
+{{BreedingCombo|Clavavera|Rare Clavavera}}
+(Best choice, 100% chance of a Clavavera if [[Rare Clavavera]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Jam Boree|Epic Gobbleygourd}}
+{{UsedInBreeding/Entry|Gobbleygourd|Epic Boo'qwurm}}
+{{UsedInBreeding/End}}
+
+===Availability===
+{{Availability|Seasonal}}
+
+'''Note:''' ''Clavavera can only be bred or purchased on Bone Island during the available dates. Any Clavaveras on Bone Island that are obtained during that time will stay unless they are sold. However, as stated before, Clavavera can be bought or bred on Seasonal Shanty at any time, though it is discounted when it is available on other Islands. Clavavera is also obtainable via weekly [[Scratch Ticket]]s on Bone Island.''
+
+==Likes==
+{{MonsterLikes|Clavavera|Uuduk|9|{{LikesIslands|Bone Island}}|Whiz-bang|9|{{LikesIslands|Seasonal Shanty}}|Bloofi Tree|12||Tub Fountain|26||Bottomless Pit|18|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Clavavera|Ffidyll|{{LikesIslands|Seasonal Shanty}}|Rare Clavavera|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|7|8|10|12|14|1,892
+|9|11|13|15|18|2,973
+|13|16|19|22|26|4,595
+|17|21|25|29|34|6,082
+|22|27|33|38|44|7,569
+|28|35|42|49|56|9,056
+|33|41|49|57|66|10,543
+|38|47|57|66|76|12,165
+|43|53|64|75|86|13,652
+|48|60|72|84|96|15,139
+|53|66|79|92|106|16,626
+|58|72|87|101|116|18,113
+|63|78|94|110|126|19,735
+|68|85|102|119|136|21,222
+|73|91|109|127|146|22,729
+|77|96|115|134|154|23,865
+|80|100|120|140|160|24,810
+|82|102|123|143|164|25,520
+|84|105|126|147|168|26,041
+|85|106|127|148|170|26,327
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Loodvigg|1}}
+Also note that [[Seasonal Monsters]], like Clavavera, cannot be zapped from [[Seasonal Shanty]].
+
+==Gallery==
+===In-Game===
+<gallery>
+ClavaveraIdle.gif|[[Idle Animations|Idle animation]]
+MutedClavavera.gif|[[Mute]]d Clavavera
+Clavavera Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Beat Hereafter 2022 Promo.png|Release Promo on Bone Island
+Clavavera Release Promo.png|Release Promo on Seasonal Shanty featuring the old design
+Beat Hereafter Out of Season 2024 Sale Promo.png|2024 Out of Season Promotion
+Beat Hereafter Out of Season 2023 Sale Promo.png|2023 Out of Season Promotion
+Sticker 125 (Stick(l)er for Detail).png|Sticker 125 (Stick(l)er for Detail)
+Sticker 120 (Stick(l)er for Detail).png|Sticker 120 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Clavavera Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+Clavavera Portrait (Old).png|Clavavera's original portrait
+Clavavera-egg (Old).png|Clavavera's original egg
+Clavavera Discovery Screen (Old).png|Clavavera's original discovery screen
+Old Clavavera white flowers.png|Clavavera's original design with white flowers instead of yellow flowers
+Rare Yuggler and Clavavera Teaser.gif|Rare Yuggler and Clavavera teaser
+Version 3.3.1 Banner Promo.png|Clavavera teased on 3.3.1 update banner (top right)
+Pop Quiz - Clavavera (11.29.22).jpg|Clavavera presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Clavavera's name comes from "claves", its instrument, and "calavera", the Spanish word for skull, and also prominent in the Dia de los Muertos holiday.
+**As stated by Big Blue Bubble, "Clavavera's appearance is inspired by the figure of La Catrina, and named as a portmanteau of the instrument 'claves,' a pair of wooden sticks which create a bright, piercing clack, and calavera, the candy skull decorations for which Día de los Muertos is so well known. Special attention was paid to respect cultural aspects like the inclusion of accurately-colored cempasúchil (the iconic flowers) in the character's crown to keep it more aligned with traditional depictions. Its multicolored feathers have been shed like leaves in autumn, replaced with a lace-like veil and branches to create a radiating and crown-like effect."<ref>https://www.bigbluebubble.com/thebeathereafterblog/</ref>
+*Clavavera's original design received some backlash due to the colors being considered offensive to Mexican culture, which BBB consulted with the Latino community. It was redesigned on October 26th, 2022, upon the release of the first Beat Hereafter event to more accurately represent Día de los Muertos. Its egg and portrait were updated as well to match the redesign.
+**This puts Clavavera among the Monsters to receive a design change after their release (others include [[Hawlo]] and [[Jam Boree]]).
+*Clavavera is:
+**The first and only Seasonal Monster to arrive within another Seasonal event.
+**The only 1x1 Seasonal Monster.
+**The first former-Seasonal Shanty-exclusive Aux. Seasonal to go to [[Bone Island|its forever home]].
+**The only Seasonal Monster released before Ffidyll to play at Spurrit's verse.
+*Clavavera's bio also reveals that there is an afterlife that Monsters undergo after passing away, called the Beat Hereafter. Through its song, nearby living Monsters become able to communicate with other Monsters there. What else is known about this afterlife seems to be kept a secret by Clavavera.
+**It also reveals a spiritual ability that all Monsters have to listen to a "Heartbeat of Forever."
+*Clavavera was first teased on the [[Spooktacle]] 2021 loading screen (above & below the "er" in "Monsters").
+*At release, Clavavera's legs did not move at all during its playing animation. This was later changed during [[Festival of Yay]] 2021.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Seasonal|Aux}}
+[[Category:1 Bed]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Bone Island]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Instrumental Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[ru:Клававера]]

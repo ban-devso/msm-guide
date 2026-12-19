@@ -1,0 +1,120 @@
+{{LowercaseTitle}}
+{{Infobox Monster
+|title                = bb$kinbash
+|image                = bb$kinbash.png
+|element1             = Legendary
+|class                = Legendary
+|subclass             = bb$quad
+|egg                  = {{Egg|bb$kinbash}}
+|msm portrait         = bb$kinbash
+|release date         = 2026-09-02
+|release version      = 5.7.0
+|island(s)            = {{IslandsList|bbli$zard Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank -->
+|enhanced+boosted time= <!-- intentionally blank -->
+|likes                = {{LikesList|Spunge|Flappy Flag|Bingo Bango Bongos|Wubbox Stockpile}}
+|liked by             = {{LikesList|Drumpler|Spunge}}
+|buying price gem     = 700
+|selling price coin   = 525,000
+|placement xp         = 50,000
+|monster names        = {{List|infobox=True|$chelle|$no$hoo|$oozi|bingbong|Chhk'Ching|Hoppoh|Lowboii|PawpJo|$ymbillz|Zi$chen}}
+|first discovered     = Roaming Flooper
+}}
+{{Quote|Every song needs a beat, and the bb$kinbash is here to... well, bash the skin! The skin in question, of course, is that of the Monster's trusty bass drum, crafted from leftover materials of the construction of [[bbli$zard Island|bbli$zard Island's]] urban infrastructure. The [[bb$quad]] member's talents don't stop there, however — it's also trained itself to manipulate a hi-hat using its tail. This Monster's confidence is off the charts — it even feels comfortable performing in farcically-risqué underwear-pants! A level of self-assuredness to which we can all aspire.|Monster Bio}}
+
+==Description==
+'''bb$kinbash''' is a member of the [[Legendary Monsters|Legendary]] [[bb$quad]] class of Monsters, and is exclusive to [[bbli$zard Island]]. It was added alongside [[bb$enior]], [[bb$inistr]], [[Unklaw]], [[Waxen La]], and [[Queen Re]] on September 2nd, 2026 during [[Version 5.7.0]]. It is best obtained by breeding [[bbli$zard]] and [[Fwog]]. By default, its incubation time is 1 day and 11 hours long. Despite being an elusive Legendary Monster, bb$kinbash does not have a high Coin production. The [[Goals|Goal]] for placing your first bb$kinbash rewards the player with 100,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:bb$kinbash Memory Sample.mp3]]
+
+Instrument: Electric bass drum and hi-hat
+
+bb$kinbash's contribution to its island's song is an electronic kick and open hi-hat sound.
+
+==Breeding==
+bb$kinbash is only available for purchase or breeding on [[bbli$zard Island]]. The breeding combination is:
+{{BreedingCombo|bbli$zard|Fwog}}
+
+==Likes==
+{{MonsterLikes|bb$kinbash|Spunge|9||Flappy Flag|9||Bingo Bango Bongos|7||Wubbox Stockpile|20|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|bb$kinbash|Drumpler||Spunge|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|4,062
+|20|25|30|35|40|6,383
+|32|40|48|56|64|9,865
+|42|52|63|73|84|13,056
+|52|65|78|91|104|16,248
+|62|77|93|108|124|19,440
+|72|90|108|126|144|22,631
+|84|105|126|147|168|26,113
+|94|117|141|164|188|29,304
+|104|130|156|182|208|32,496
+|114|142|171|199|228|35,688
+|124|155|186|217|248|38,879
+|136|170|204|238|272|42,361
+|146|182|219|255|292|45,552
+|156|195|234|273|312|48,787
+|164|205|246|287|328|51,226
+|170|212|255|297|340|53,255
+|175|218|262|306|350|54,778
+|179|223|268|313|358|55,895
+|181|226|271|316|362|56,510
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+Bb$kinbashIdle.gif|[[Idle Animations|Idle animation]]
+Mutedbb$kinbash.gif|[[Mute]]d bb$kinbash
+Bb$kinbash Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+bbli$zard Island Release Promo.png|bbli$zard Island Release Promo including bb$kinbash among other monsters.
+</gallery>
+===Stickers===
+<gallery>
+Sticker 85 (Winter Stickerland).png|Sticker 85 (Winter Stickerland)
+Sticker 97 (Winter Stickerland).png|Sticker 97 (Winter Stickerland)
+Sticker 100 (Winter Stickerland).png|Sticker 100 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Bb$kinbash (bbli$zard Island Music Video).png|bb$kinbash as it appeared in the [[bbli$zard Island]] music video
+</gallery>
+
+==Notes==
+*bb$kinbash name is a portmanteau of "'''bb'''no'''$'''", "s'''kin'''", and "'''bash'''". The "skin" meaning the skin of the bass drum, which is the part that is hit.
+*bb$kinbash only wearing underwear is in reference to the fact that many of bbno$’s music videos, including the one for two (which bbli$zard island’s song is based on), occasionally feature him clad in only a pair of tighty-whities.
+*bb$kinbash is one of only two members of the bb$quad to not be voiced by bbno$, thus being one of only two bb$quad Monsters on bbli$zard Island that doesn't produce sound with its mouth in any way, the other being [[bb$ynth]].
+*The drum used by bb$kinbash is the same one used by [[wikipedia:Bbno$|bbno$]] in the ''boom'' music video.
+*bb$kinbash is possibly based on a [[wikipedia:One-man_band|One-man band]].
+*bb$kinbash and [[bb$ynth]] are the only [[bb$quad]] members that are instrumental Monsters.
+**They are also the only pair of Monsters in the bb$quad to not like each other on [[bbli$zard Island]], and instead like the Natural Monsters used in their respective breeding combinations.
+*bb$kinbash is the only member of the bb$quad not to have any spikes on the sides of its head.
+
+{{Navbox Monsters|Legendary|bb$quad}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Collaborations]]
+[[Category:Endemic Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:bbli$zard Island]]
+[[Category:Single Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:Instrumental Monsters]]
+[[ru:bb-перку$сия]]

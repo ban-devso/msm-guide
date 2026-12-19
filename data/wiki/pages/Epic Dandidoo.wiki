@@ -1,0 +1,149 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Air
+|element2           = Plant
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2019-11-27
+|release version    = 2.3.4
+|island(s)          = {{IslandsList|Cold Island|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Cold Island|Mirror Water Island|Mirror Earth Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 1 x 1
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|breeding           = {{BreedingCombosInfobox}}
+|likes              = {{LikesList|Mount Knottshurr|Fossil-osaurus|Sweetstreamz Tree|Squeed Statue}}
+|buying price gem   = 150
+|selling price coin = 112,500
+|placement xp       = 4,000
+|monster names      = {{List|infobox=True|Astera|Dandy|Fashuneesta|Floretta|Phro|Puffo|Sawfft|Strutt|Taraxa|Vellveht}}
+|first discovered   = ehsweep
+|regular version    = {{Imagelink|Dandidoo}}
+|rare version       = {{Imagelink|Rare Dandidoo}}
+|costumes           = {{CostumesList|Major Egghead}}
+|liked by           = {{LikesList|Epic Flowah}}
+}}
+{{Quote|Do you do your 'do like [[Dandidoo]]? Well, Epic Dandidoo would like to have a word with you! This spectacularly showy [[Classes#Epic|subspecies]] loves to be a little bit extra, teasing its famous puffs to nigh unimaginable heights - even for its [[Rare Dandidoo|Rare cousin]]! The result is a mane of truly [[Epic Monsters|Epic]] proportions, which the endlessly self-confident Monster is exceptionally proud of. Work it!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Epic Monsters|Epic Monster]]. It was added on November 27th, 2019, during [[version 2.3.4]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 1 day and 5 hours long. Although an Epic Monster, {{PAGENAME}} does not have a high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Cold Island|Bowgart|Quibble|Top}}
+{{BreedingCombo/Entry|island=Water Island|Pummel|Cybop}}
+{{BreedingCombo/Entry|island=Earth Island|Clamble|Pango}}
+{{BreedingCombo/Entry|island=Fire Haven|Reedling|Flowah|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Mount Knottshurr|16||Fossil-osaurus|17||Sweetstreamz Tree|23||Squeed Statue|16|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|{{PAGENAME}}|Epic Flowah|{{LikesIslands|Fire Haven}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Major Egghead|Eggs-Travaganza}}||30 {{Diamonds}}||56,250 {{Coins}}||March 27th, 2024<br>{{version|4.2.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 6|  7|  9| 10| 12| 1,200
+| 9| 11| 13| 15| 18| 1,920
+|15| 18| 22| 26| 30| 2,880
+|20| 25| 30| 35| 40| 3,840
+|24| 30| 36| 42| 48| 4,800
+|29| 36| 43| 50| 58| 5,760
+|33| 41| 49| 57| 66| 6,720
+|39| 48| 58| 68| 78| 7,680
+|44| 55| 66| 77| 88| 8,640
+|48| 60| 72| 84| 96| 9,600
+|53| 66| 79| 92|106|10,560
+|57| 71| 85| 99|114|11,520
+|63| 78| 94|110|126|12,480
+|68| 85|102|119|136|13,440
+|72| 90|108|126|144|14,400
+|75| 93|112|131|150|15,120
+|78| 97|117|136|156|15,724
+|80|100|120|140|160|16,196
+|83|103|124|145|166|16,520
+|83|103|124|145|166|16,684
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Poewk|1|Epic Fleechwurm|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicDandidooIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicDandidoo.gif|[[Mute]]d Epic Dandidoo
+Epic Dandidoo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 66 (Sticker Symphony).png|Sticker 66 (Sticker Symphony)
+Epic Dandidoo Release Promo.png|Release Promo
+Feast-Ember 2019 Login Screen.png|[[Login Screen]] Teaser (under the "t" and "e" in the logo)
+</gallery>
+===Other===
+<gallery>
+Epic Dandidoo Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was released on November 27th, having been teased the days before on the [[Feast-Ember]] loading screen.
+*{{PAGENAME}} was the first Epic to appear on [[Fire Haven]].
+*There was a bug that prevented {{PAGENAME}} from singing and moving on [[Gold Island]].
+*{{PAGENAME}}'s giant hair extends beyond its box in the Store and the [[Book of Monsters]]. On many widescreen devices, the {{PAGENAME}}'s giant hair extends beyond the hatching menu.
+*{{PAGENAME}} is the final Epic Monster to be released in 2019.
+*{{PAGENAME}} is the only Epic Double-Element Monster that doesn't have a Monster as one of its likes.
+*{{PAGENAME}} is the only Double-Element Monster who, when entering the [[Epic Wubbox#Gold Island|Gold Island Epic Wubbox]]'s corresponding phase, is not found on the Element's corresponding [[Natural Islands|Natural Island]].
+**{{PAGENAME}} is required for Gold Epic Wubbox's Air Phase, but is ''not'' on [[Air Island]].
+*During the My Singing Monsters Live - Episode #056, it was hinted that {{PAGENAME}} might have three heads, with the other two concealed in their Dandifloret over its main head.
+**During the same live, it was also stated that:
+***The {{PAGENAME}}'s hair isn't cotton candy, due to the fact that if it was: [[Rare Floogull]] would constantly swoop in and take bites out of it.
+***They're incredibly keen on keeping their Dandifloret under control, to the point of scolding anything that decides to.
+***{{PAGENAME}} likes disco music.
+***it uses Lilly Pilly cream in its hair.
+
+{{Navbox Monsters|Natural|Double|Epic}}
+[[Category:Air Element]]
+[[Category:Plant Element]]
+[[Category:Cold Island]]
+[[Category:Water Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Natural Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Fire Haven]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:2 Beds]]
+[[ru:Дендиптица#Эпическая]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]

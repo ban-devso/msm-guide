@@ -1,0 +1,84 @@
+:''For the elder Celestial found in Dawn of Fire, see: [[Blasoom/DoF]]''
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|msm portrait          = {{PAGENAME}}
+|release date          = 2024-03-26<br>2024-04-01 (first availability)
+|release version       = 4.2.0
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=30}}
+|unlock price key      = 10
+|fill price gem        = 3,575
+|fill price wildcard   = 45
+|selling price coin    = 2,965,012
+|limit                 = 5<br>(Shared with Young)
+|monster names         = See [[Blasoom]]
+|first discovered      = DragonFan01
+|young version         = {{Imagelink|Blasoom}}
+|dawn of fire version  = {{Imagelink/DoF|Blasoom}}
+}}
+{{Quote|For an [[Elements|Element]] with strong ties to forward-thinking concepts like rebirth and renewal, the adult Blasoom sure spends a lot of time thinking about the past. Specifically, the [[Plant Element|Plant]] [[Celestial Monsters|Celestial]] fancies itself an aficionado of something called the Middle C Ages (no one's sure what that's in reference to). Its enthusiasm as a history buff knows no limits; it styles its growing facial ferns to resemble ancient heaumes (though it must be hard to see where you're going) and even organizes 'Renna-sawnts' fairs to march around at (one leg at a time).|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Celestials#Adult Celestials|adult Celestial Monster]] representing the [[Plant Element]] and the month of April. It was added alongside [[Rare Dermit]] on March 26th, 2024, during [[version 4.2.0]], though it was not obtainable until April 1st, 2024. It is obtained by ascending an awakened [[Blasoom|young Blasoom]] during the month of April by zapping all of the required eggs and then using 10 [[Keys]] ({{Keys}}). Unlike young Celestials, adults can earn Keys as well.
+
+==Song==
+:''See [[Blasoom#Song|Blasoom]]''
+
+==Ascending==
+'''{{PAGENAME}}''' is obtained by zapping all of the required eggs into a [[Blasoom]] and then using 10 [[Keys]] ({{Keys}}) for it to ascend. It is only available for the month of April (30 days). If the inventory is not completed by that time, Blasoom will remain as a young Monster and all eggs inside are lost. Unlike [[Rare Monsters|Rare]] and [[Epic Monsters|Epic]] [[Wublins]], who are obtained in a similar method, Blasoom remains awake and playing as its inventory is filled. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Dandidoo|3|Shrubb|3|Oaktopus|3|Furcorn|3|Reedling|2|Spunge|2|Thumpies|2|Pummel|2|Clamble|2|Bowgart|2|Shellbeat|2|Quarrister|2|Deedge|2|Entbrat|2|Blabbit|1|Rare Plant Double Flex|2|Rare Plant Triple Flex|1|Rare Plant Quad Flex|1}}
+{{DiamondFilling|Adult Celestial|3,575|45}}
+
+==Income==
+{{PAGENAME}}, like all other adult Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), Shards ({{Shards}}), and Keys ({{Keys}}), but at no specified rate, although always less than a day. Multiple adult Blasooms may produce any of these Currencies independently from each other.
+
+==Strategy==
+Most of the [[Natural Monsters]] required have similar requirements as the young Blasoom. The only difference is that [[Potbelly]] is not required. This covers all of the Monsters with the [[Plant Element]] that adult Blasoom needs.
+
+[[Blabbit]] is arguably the most challenging Monster to obtain in the inventory, since it is only available to obtain on [[Water Island]], and you cannot zap eggs from [[Seasonal Shanty]]. {{PAGENAME}} does require eggs from Water Island other than Blabbit.
+
+The [[Rare Monsters|Rares]] are a tough case, as there is no concrete telling as to when a Rare Monster could be available, and unlike Rare [[Wublins]], the Rares are lost after the timer ends. The "Greener Grass" promotion for Plant Element Rares will likely occur every April, so for the candidates for the Flex Eggs, most Rares on [[Plant Island]] have the Plant Element, so consider [[Rare Entbrat]], [[Rare Pummel]], [[Rare Bowgart]], [[Rare Clamble]] and [[Rare Furcorn]], which you may obtain accidentally while filling in the other inventory slots. Alternatively, the promotion “Strangest Magic” will likely occur every March right before April, so getting [[Rare Blow't]] or [[Rare Gloptic]] during the promotion would be a good opportunity.
+
+==Gallery==
+===In-Game===
+<gallery>
+AdultBlasoomIdle.gif|[[Idle Animations|Idle animation]]
+MutedAdultBlasoom.gif|[[Mute]]d adult Blasoom
+Adult Blasoom Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Adult Blasoom Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Adult Blasoom Concept Art.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+Pop Quiz - Adult Blasoom (4.6.24).jpg|Adult Blasoom presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last Natural adult Celestial to be added to the game.
+*When adult Blasoom was released in 2024, [[Dandidoo]] was missing from its inventory. This was fixed in 2025.
+*{{PAGENAME}} was the second adult Celestial to be added to the Book of Monsters on a Tuesday, the first being [[adult Furnoss]].
+*{{PAGENAME}} was the only adult Celestial to have its [[Seasonal Monsters|Seasonal Monster]] available in its [[Seasonal Events|Seasonal Event]] at the start of the month when it released. This is because [[Eggs-Travaganza]] almost always starts in March and goes into April.
+
+{{Navbox Monsters|Celestial|Adult}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Plant Element]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Фагоцвести#Взрослый]]
+[[Category:Rare Monsters]]

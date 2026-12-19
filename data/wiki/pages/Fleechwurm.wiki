@@ -1,0 +1,277 @@
+{{Infobox Monster
+|title                 = Fleechwurm
+|image                 = <gallery>
+Fleechwurm.png|Active
+Fleechwurm (Inactive).png|Inactive
+</gallery>
+|release date          = 2017-07-28
+|release version       = 2.0.8
+|msm portrait          = Fleechwurm
+|clubbox portrait      = Fleechwurm
+|available             = Level 13
+|island(s)             = {{IslandsList|Wublin Island}}
+|act(s)                = *[[BlitherPhish]]
+|beds required         = N/A
+|element1              = Electricity
+|class                 = Supernatural
+|subclass              = Wublin
+|size                  = 3 x 3
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=5}}
+|negative polarity from= Dwumrohl
+|positive polarity from= Pixolotl
+|negative polarity to  = Dwumrohl
+|positive polarity to  = Brump
+|buying price coin     = 5,000
+|fill price gem        = 720
+|fill price wildcard   = 24
+|selling sleeping      = 3,750 
+|selling awake         = 930,252
+|placement xp          = 1
+|monster names         = {{List|infobox=True|Abbott|Alwyne|Blaccom|Erwin|Grisham|Hoary|Lashmer|Nunatak|Rex|Serine}}
+|first discovered      = annahhyeah
+|costumes              = {{CostumesList|Punk Stud|Mecha Drone}}
+|rare version          = {{Imagelink|Rare Fleechwurm}}
+|epic version          = {{Imagelink|Epic Fleechwurm}}
+}}
+{{Quote|In addition to using them to play music, some Monsters take advantage of their unique features and body shapes, and use them for other purposes. In the case of the Fleechwurm, its resonant body cavity can generate a series of whistles that have an unusual hypnotic effect on other Wublins. They can be used to coax others into doing unglamorous chores for it, or to lovingly preen its leaf-like limbs. Some Wublins are more resistant than others, and playfully admonish the Fleechwurm so it doesn't become too mischievous.|Monster Bio}}
+
+==Description==
+'''Fleechwurm''' is a [[Supernatural Monsters|Supernatural Monster]] exclusive to [[Wublin Island]]. It was added on July 28th, 2017, during [[version 2.0.8]]. Fleechwurm is obtained by being purchased in the [[Market]] for 5,000 Coins ({{Coins}}) as an inactive statue, which can be woken up by zapping all required Monster Eggs into it. It has a low currency production compared to other Wublins. The [[Goals|Goal]] for placing your first Fleechwurm rewards the player with 5,000 Experience ({{XP}}).
+
+Fleechwurm can also be found in the [[Clubbox]], being one of the performers of the [[BlitherPhish]] Act. It is the fourth performer unlocked, obtained after completing the Hype bar on Level 5.
+
+==Song==
+Memory Sample: [[File:Fleechwurm Memory Sample.mp3]]
+
+BlitherPhish Sample (Punk): [[File:Fleechwurm BlitherPhish Sample (Punk Stud).mp3]]
+
+BlitherPhish Sample (Mecha): [[File:Fleechwurm BlitherPhish Sample (Mecha Drone).mp3]]
+
+Instrument: Synth
+
+Fleechwurm's contribution to the Island's song is a synth sound reminiscent of an electronic wind instrument. It plays an ascending C minor arpeggio, playing the notes C, E♭, G, and high C. It plays on the 1st and 3rd verses.
+
+{{VSTHeader}}
+;Wublin Island
+VST: HALion<br>
+Sound library: Voltage<br>
+Preset: Eighties Virtuoso
+
+The VST used for Fleechwurm during the BlitherPhish act has yet to be found.
+
+==Powering Up==
+The allotted time to fill a Fleechwurm in order to activate is 5 days. If the inventory is not completed in the time the Fleechwurm resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Shellbeat|3|Quarrister|3|Reedling|3|Spunge|3|Pummel|4|Dandidoo|4|Furcorn|4}}
+{{DiamondFilling|Wublin|720|24}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Fleechwurm|Punk Stud}}||Reach Hype level 5 in [[BlitherPhish]]||183,500 {{Coins}}||March 29th, 2026<br>{{Version|5.3.2}}
+|-
+|{{Imagelink|Fleechwurm|Mecha Drone}}||Reach Hype level 9 in [[BlitherPhish]]||183,500 {{Coins}}||March 29th, 2026<br>{{Version|5.3.2}}
+|}
+
+==Income==
+{{IncomeHeader/Wublin|wublin|3x3}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Fleechwurm is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Fleechwurm's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|30.31% 
+|33.04%
+|30.22%
+|6.43%
+|1,135
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Dwumrohl|Pixolotl|Dwumrohl|Brump}}
+
+==Strategy==
+:''The following section details strategy for powering up Fleechwurm, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+Fleechwurm can be powered up with up to Earth Island unlocked. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s. The following strategies require zapping Eggs twice per day, once in the morning and once at night.
+
+If you have all Islands up to Earth Island, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Spunge|2|size=50px}}
+|{{EggLink|Spunge|size=50px}}<br>{{EggLink|Dandidoo|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|{{EggLink|Dandidoo|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Reedling|2|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Reedling|size=50px}}
+|}
+
+If you have also have Fire Haven unlocked, you can complete Fleechwurm faster by using this strategy:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Spunge|2|size=50px}}
+|{{EggLink|Spunge|size=50px}}<br>{{EggLink|Dandidoo|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|Quarrister|size=50px}}
+|-
+|{{IslandLink|Fire Haven}}
+|{{EggLink|Reedling|2|size=50px}}
+|{{EggLink|Reedling|size=50px}}<br>{{EggLink|Dandidoo|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|}
+
+===Advanced Strategy===
+If you have all Islands and Mirror Islands unlocked, and Bonus Breeding Structures on every Island, you can complete Fleechwurm even faster using this strategy:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="3"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Spunge|2|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|2|size=50px}}
+|
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Quarrister|2|size=50px}}
+|
+|-
+|{{IslandLink|Fire Haven}}
+|{{EggLink|Reedling|2|size=50px}}
+|
+|-
+|{{IslandLink|Light Island}}
+|{{EggLink|Furcorn|2|size=50px}}
+|
+|-
+|{{IslandLink|Mirror Plant Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|
+|-
+|{{IslandLink|Mirror Cold Island}}
+|{{EggLink|Spunge|size=50px}}<br>{{EggLink|Dandidoo|size=50px}}
+|
+|-
+|{{IslandLink|Mirror Water Island}}
+|{{EggLink|Shellbeat|size=50px}}<br>{{EggLink|Reedling|size=50px}}
+|
+|-
+|{{IslandLink|Mirror Earth Island}}
+|{{EggLink|Quarrister|size=50px}}<br>{{EggLink|Dandidoo|size=50px}}
+|
+|-
+|{{IslandLink|Mirror Light Island}}
+|{{EggLink|Furcorn|2|size=50px}}
+|
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+Fleechwurm Release Promo.jpg|Release Promo
+FleechwurmIdle.gif|[[Idle Animations|Idle animation]]
+FleechwurmWakingUp.gif|[[Waking Up]]
+MutedFleechwurm.gif|[[Mute]]d Fleechwurm
+Fleechwurm Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Fleechwurm Discovery Screen (Clubbox).png|Discovery Screen ([[Clubbox]])
+Sticker 111 (Sticker Symphony).png|Sticker 111 (Sticker Symphony)
+Sticker 118 (Sticker Symphony).png|Sticker 118 (Sticker Symphony)
+</gallery>
+===Parodies===
+<gallery>
+The Very Hungry Caterpillar Book Parody.jpg|A ''[[wikipedia:The Very Hungry Caterpillar|The Very Hungry Caterpillar]]'' parody: The Very Hungry Fleechwurm
+</gallery>
+===Other===
+<gallery>
+Fleechwurm Puzzle Teaser.gif|Sudoku puzzle for Fleechwurm's name. The two possible answers were "Fleechwurm" and "Lleechwurm." (Posted July 26th, 2017)
+</gallery>
+
+==Notes==
+*Fleechwurm and Dwumrohl are the only two Wublins that have negative polarity with each other. 
+*Fleechwurm's appearance is most likely inspired by [[wikipedia:Hemeroplanes triptolemus|Snake Moth Caterpillars]]. 
+*Fleechwurm's name is a portmanteau of the word "fleech", meaning to coax or induce, usually through flattery, "leech", a small, worm-like animal that feeds on the blood of other creatures, and a corruption of the word "worm".
+*Fleechwurm was the last Common Wublin released, before the Wublin Island song was completed with [[Wubbox]].
+*All eggs that are required to activate Fleechwurm have the Plant Element.
+*Fleechwurm is the first Wublin to receive a [[Costumes|Costume]]. The costume applies to the Common; however, it will lose access if evolved into its [[Rare Fleechwurm|Rare form]].
+**A Fleechwurm in hibernation can still be given the costume.
+
+{{Navbox Monsters|Supernatural}}
+[[Category:Supernatural Monsters]]
+[[Category:Electricity Element]]
+[[Category:Clubbox]]
+[[Category:Wublin Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Common Monsters]]
+[[ru:Червеугодник]]
+[[Category:Monsters with Costumes]]

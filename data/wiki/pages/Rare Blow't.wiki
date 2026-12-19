@@ -1,0 +1,146 @@
+{{Infobox Monster
+|title              = Rare Blow't
+|image              = <gallery>
+Rare Blow't.png|Idle
+Rare Blow't (Playing).png|Playing
+</gallery>
+|element1           = Plant
+|element2           = Cold
+|element3           = Fire
+|element4           = Light
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|Rare Blow't}}
+|msm portrait       = Rare Blow't
+|release date       = 2025-06-25<br>2025-07-02 (first availability)
+|release version    = 4.8.4
+|island(s)          = {{IslandsList|Light Island|Magical Nexus|Mirror Light Island}}
+|available          = Level 9
+|beds required      = 4
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Blow't|Flappy Flag|Squeed Statue|Odd-o-Mobile}}
+|liked by           = {{LikesList|Bulbo}}
+|buying price gem   = 750
+|transpose price gem= 40
+|selling price coin = 562,500
+|selling price shard= '''Nexus:'''<br>10,000
+|placement xp       = 180,000
+|monster names      = {{List|infobox=True|Bahzowske|Blo'tlin|Bludu|Ellend|Err'diant|Globlier|Glowtee|Hoornzby|Junkteevis|Nyght'ala|Seaeffell}}
+|first discovered   = King Wither
+|regular version    = {{Imagelink|Blow't}}
+}}
+{{Quote|There's an unending debate over which of the Rare Blow't's features are the most eye-catching and identifiable. Is it the Monster's many horns, whose spiraling configuration calls to mind as many writhing snakes? Or how about that one solitary eye? When one makes eye contact with the Rare Blow't, a chilling sensation is said to ripple through the observer's body - almost like the feeling of being turned to stone! However, the reality couldn't be further from the truth - it's actually just the physical response to being endowed with the Monster's unique form of apotropaic magic. A protective charm is cast upon the receiver of the Rare Blow't's gaze, warding off bad vibes, tummy aches and rotten luck alike. So when you spy this [[Rare Monsters|Rare]] [[Light Element|Light]] Boss, don't avert your eyes - walk right up with a grin and say hello!|Monster Bio}}
+
+==Description==
+'''Rare Blow't''' is a Quad-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Bogle]], [[Rare Squot]], and [[Rare Larvaluss]] on June 25th, 2025, during [[version 4.8.4]], though it was first made available alongside Rare Larvaluss on July 2nd, 2025. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 18 hours, and 30 minutes long. As a Rare Quad-Element Monster, Rare Blow't has excellent Coin production.
+
+On [[Magical Nexus]], Rare Blow't is obtained by Transposing by spending 40 Diamonds ({{Diamonds}}) once fed to level 18. Its Transposing time is 2 days, 12 hours, and 30 minutes long. Unlike Light Island, Rare Blow't does not produce Currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Blow't''' can be bred the same way as a Common [[Blow't]].
+
+The following pairs of Double-Element Monsters that can be used to breed Rare Blow't are:
+{{BreedingCombo|Furcorn|Pluckbill|Top}}
+{{BreedingCombo/Entry|Flowah|Bulbo}}
+{{BreedingCombo/Entry|Boskus|Gob|End}}
+
+However, the combination of a Triple-Element with a Single-Element Monster has a higher rate of success:
+{{BreedingCombo|TooToo|Mammott|Top}}
+{{BreedingCombo/Entry|Fiddlement|Potbelly}}
+{{BreedingCombo/Entry|Spytrap|Kayna}}
+{{BreedingCombo/Entry|Sooza|Fluoress|End}}
+:''Of these, [[TooToo]]+[[Mammott]] is the best combination, as failing and breeding a Mammott lets you retry the combo almost instantly.''
+
+Any kind of breeding attempt which includes a Common Blow't may fail, and give a Rare Blow't as a result instead of the Common Blow't. In particular:
+{{BreedingCombo|Blow't|Furcorn}}
+Breeding a Blow't with a Furcorn has an increased chance of getting a Blow't, due to being the breeding combo for [[Epic Kayna]], thus having a higher chance of getting Rare Blow't. However, this combination may also result in an Epic Kayna if it is available.
+
+There is also a small chance of producing a Blow't or Rare Blow't from a failed breeding attempt, using a Blow't and a non-Natural Single-Element Monster.
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a Rare Blow't and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Blow't is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|Rare Blow't|Blow't|9||Flappy Flag|9||Squeed Statue|16||Odd-o-Mobile|15|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|15|18|22|26|30|26,484
+|24|30|36|42|48|41,618
+|36|45|54|63|72|64,318
+|48|60|72|84|96|85,127
+|60|75|90|105|120|105,936
+|72|90|108|126|144|126,745
+|84|105|126|147|168|147,554
+|96|120|144|168|192|170,254
+|108|135|162|189|216|191,063
+|120|150|180|210|240|211,872
+|132|165|198|231|264|232,681
+|144|180|216|252|288|253,490
+|156|195|234|273|312|276,190
+|168|210|252|294|336|296,999
+|180|225|270|315|360|318,086
+|189|236|283|330|378|333,990
+|197|246|295|344|394|347,216
+|202|252|303|353|404|357,147
+|206|257|309|360|412|364,433
+|209|261|313|365|418|368,441
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Glaishur|1|Adult Blasoom|1|Adult Vhamp|2|Adult Galvana|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, Rare Blow't is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareBlow'tIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareBlow't.gif|[[Mute]]d Rare Blow't
+Rare Blow't Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Blow't Release Promo.png|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Rare Blow't App Store Promo.png|Promotion in the App Store/Google Play Store
+Rare Blow't Artwork (MoMA 2025).png|Artwork of Rare Blow't in Museum of Monster Art Audio Tour: Part 2
+</gallery>
+
+==Notes==
+*Rare Blow't was the last Rare Magical Monster to release on [[Light Island]].
+**It was also the last Rare Impure Quad-Element Magical Monster to be released.
+**It was also the last Rare Magical to release with the [[Plant Element|Plant]] and [[Cold Element]].
+*The bio mentioning its horns looking like snakes and a feeling of turning to stone when looking in its eye is a reference to [[wikipedia:Medusa|Medusa]], a classic Greek mythological figure with snakes for hair who turned people to stone when looked in her eyes.
+**The artwork of Rare Blow't in [https://www.youtube.com/watch?v=3-mMlQVUwEU Museum of Monster Art Audio Tour: Part 2] is a reference to ''[[wikipedia:Medusa_(Caravaggio)|Medusa]]'' by [[wikipedia:Caravaggio|Michaelangelo Merisi da Caravaggio]].
+
+{{Navbox Monsters|Magical|Quad|Rare}}
+[[Category:Light Island]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Cold Element]]
+[[Category:Plant Element]]
+[[Category:Fire Element]]
+[[Category:Light Element]]
+[[Category:Quad Element Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]] 
+[[Category:Magical Nexus]]
+[[Category:4 Beds]]
+[[ru:Дуйт#Редкий]]

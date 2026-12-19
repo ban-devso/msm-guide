@@ -1,0 +1,101 @@
+{{Infobox Monster
+|title                 = Rare Knurv
+|image                 = <gallery>
+Rare Knurv.png|Idle
+Rare Knurv (Playing).png|Playing
+</gallery>
+|egg                   = {{Egg|Rare Knurv}}
+|msm portrait          = Rare Knurv
+|release date          = 2024-11-27
+|release version       = 4.5.2
+|available             = Level 12
+|island(s)             = {{IslandsList|Mythical Island}}
+|beds required         = 4
+|element1              = Dream
+|element2              = Mythical
+|class                 = Rare
+|subclass              = Mythical
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Knurv|Crumpler Tree|Stritch Skin|Tub Fountain}}
+|liked by              = {{LikesList|Buzzinga|Epic Hyehehe}}
+|buying price gem      = 1,100
+|selling price coin    = 825,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Arboogh|Arkhura|Bahste|Bjhora|Karaknurva|Korshak|Ocu|Oriiek|Tahkam|Yahyl}}
+|first discovered      = ThisUserIsGone
+|regular version       = {{Imagelink|Knurv}}
+|epic version          = {{Imagelink|Epic Knurv}}
+}}
+{{Quote|What is more frightening - imagining the unknowable face behind a bogeyMon's mask, or bearing witness to the true face itself? Rare Knurv need not don a disguisement to maintain its enigmatic air. One look at this [[Rare Monsters|Rare]] [[Mythical Monsters|Dreamythical]] will tell you that its haunting eyes and piercing gaze are captivating enough on their own! An urban legend states that the unnerving Rare Knurv pops its eyeballs into the snug slots in its antlers to catch some Z's after a sleepless night spent see-sawing its optic nerves. Thank goodness it doesn't sleep with one eye open.|Monster Bio}}
+
+==Description==
+'''Rare Knurv''' is a [[Rare Monsters|Rare]] [[Mythical Monsters|Dreamythical Monster]] that is found on [[Mythical Island]]. It was added alongside [[Epic Buzzinga]] on November 27th, 2024, during [[version 4.5.2]]. As a Rare Dreamythical Monster, it is only available during select times. When available, it is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day and 16 hours long. As a Rare Dreamythical Monster, Rare Knurv has a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Knurv''' can be bred the same way as a Common [[Knurv]]. The combination is:
+{{BreedingCombo|Cataliszt|Buzzinga|note=Can also result in an [[Epic Hyehehe]] or [[Epic shLep]] if any of them are available.}}
+
+===Availability===
+{{Availability|Rare Mythical}}
+
+==Likes==
+{{MonsterLikes|Rare Knurv|Knurv|12||Crumpler Tree|19||Stritch Skin|6||Tub Fountain|26|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|13,633
+|20|25|30|35|40|21,423
+|32|40|48|56|64|33,109
+|42|52|63|73|84|43,820
+|52|65|78|91|104|54,532
+|62|77|93|108|124|65,244
+|72|90|108|126|144|75,955
+|84|105|126|147|168|87,641
+|94|117|141|164|188|98,352
+|104|130|156|182|208|109,064
+|114|142|171|199|228|119,776
+|124|155|186|217|248|130,487
+|136|170|204|238|272|142,173
+|146|182|219|255|292|152,884
+|156|195|234|273|312|163,739
+|164|205|246|287|328|171,926
+|170|212|255|297|340|178,734
+|175|218|262|306|350|183,846
+|179|223|268|313|358|187,597
+|181|226|271|316|362|189,660
+}}
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+<gallery>
+RareKnurvIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareKnurv.gif|[[Mute]]d Rare Knurv
+Rare Knurv Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Knurv Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Rare Knurv is the only Rare Dreamythical that was made available on the same day as the [[Epic Buzzinga|Epic variant of its parent Mythical]].
+
+{{Navbox Monsters|Mythical|Double|Rare}}
+[[Category:Mythical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Dream Element]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:4 Beds]]
+[[Category:Instrumental Monsters]]
+[[ru:Нервидение#Редкое]]

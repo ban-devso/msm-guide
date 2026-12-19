@@ -1,0 +1,127 @@
+{{Infobox_Monster
+|title             = Epic Riff
+|image             = Epic Riff.png
+|element1          = Air
+|element2          = Earth
+|element3          = Water
+|element4          = Cold
+|class             = Epic
+|subclass          = Natural
+|egg               = {{Egg|Epic Riff}}
+|msm portrait      = Epic Riff
+|release date      = 2019-10-23
+|release version   = 2.3.2
+|island(s)         = {{IslandsList|Air Island|Gold Island|Mirror Air Island}}{{IslandsList|upcoming=True|bbli$zard Island}}
+|available         = Level 7
+|beds required     = 4
+|size              = 3 x 3
+|breeding          = {{BreedingCombosInfobox}}
+|breeding time     = {{BreedingTime}}
+|enhanced time     = {{EnhancedBreedingTime}}
+|likes             = {{LikesList|La|Boss Monument|Ambered Thing|Hammock}}
+|buying price gem  = 750
+|selling price coin= 562,500
+|costumes          = {{CostumesList|will U B MINE}}
+|placement xp      = 110,000
+|monster names     = {{List|infobox=True|Aeromyth|Beatwood|Glibson|Led|Myooz|Phrett|Pluck|Strummm|VanScalin|Zepp}}
+|first discovered  = Cyraxgreen #elkaiser
+|regular version   = {{Imagelink|Riff}}
+|rare version      = {{Imagelink|Rare Riff}}
+|}}
+{{Quote|Epic Riff's ability to shred on its symbiotic instrument is so impressive, its instrument needs two necks! But wait - is this instrument even alive? Of course it is! The eyeless, noseless, mouthless, and otherwise faceless instrument may have sacrificed its expressive visage for an extra neck, but it is still capable of communicating with its winged pal via forceful strums and playful twangs.|Monster Bio}}
+
+==Description==
+'''Epic Riff''' is a Quad-Element [[Epic Monsters|Epic Monster]] found on [[Air Island]]. It was added on October 23rd, 2019, during [[version 2.3.2]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[PomPom]] and [[Quibble]]. By default, its breeding time is 1 day and 15 hours long. Epic Riff has a great Coin production, and is only beaten by Monsters with [[Air Island#Strategy|higher Coin production]] like [[Epic Reebro]], [[Werdos]], [[Rare Wubbox]], and [[Epic Hoola]], depending on your Coin collecting schedule. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Riff''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding combination is not guaranteed to produce an Epic Riff.
+{{BreedingCombo|PomPom|Quibble}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|Epic Riff|La|10||Boss Monument|18||Ambered Thing|22||Hammock|10|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic Riff|will U B MINE|Season of Love}}||40 {{Diamonds}}||75,000 {{Coins}}||February 11th, 2026<br>{{Version|5.2.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 17| 21| 25| 29| 34| 25,922
+| 27| 33| 40| 47| 54| 41,475
+| 39| 48| 58| 68| 78| 62,211
+| 53| 66| 79| 92|106| 82,949
+| 66| 82| 99|115|132|103,686
+| 80|100|120|140|160|124,423
+| 93|116|139|162|186|145,161
+|105|131|157|183|210|165,897
+|119|148|178|208|238|186,635
+|132|165|198|231|264|207,372
+|146|182|219|255|292|228,110
+|159|198|238|278|318|248,847
+|171|213|256|299|342|269,583
+|185|231|277|323|370|290,321
+|198|247|297|346|396|311,058
+|207|258|310|362|414|326,610
+|216|270|324|378|432|339,675
+|222|277|333|388|444|349,865
+|227|283|340|397|454|356,862
+|228|285|342|399|456|360,431
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Thwok|1|Epic Dwumrohl|1|Epic Gheegur|1|Epic Pixolotl|1|Epic Bona-Petite|1|Epic Monculus|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicRiffIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicRiff.gif|[[Mute]]d Epic Riff
+Epic Riff Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Riff Release Promo.png|Release Promo
+Epic Riff Social Spotlight Teaser.png|Teaser in the News
+</gallery>
+
+===Other===
+<gallery>
+Epic Riff Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*The top of Epic Riff's head can be seen at the bottom of the [[Spooktacle]] 2019 loading screen.
+
+{{Navbox Monsters|Natural|Quad|Epic}}
+[[Category:3x3 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Air Element]]
+[[Category:Air Island]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Epic Monsters]]
+[[Category:Gold Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Natural Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Water Element]]
+[[ru:Рифф#Эпический]]
+[[Category:Monsters with Costumes]]

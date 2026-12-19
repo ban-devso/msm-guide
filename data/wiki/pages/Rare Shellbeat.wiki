@@ -1,0 +1,184 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Air
+|element2              = Plant
+|element3              = Earth
+|element4              = Water
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|clubbox portrait      = {{PAGENAME}}
+|release date          = 2015-06-05
+|release version       = 1.3.4
+|island(s)             = {{IslandsList|Water Island|Gold Island|Mirror Water Island}}
+|act(s)                = *[[BlitherPhish]]
+|available             = Level 9
+|beds required         = 4
+|size                  = 3 x 3
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Shellbeat|Stritch Skin|Leafy Sea Dragon|Crumpler Tree}}
+|liked by              = {{LikesList|Noggin}}
+|buying price gem      = 200
+|buying price starpower= 5,000
+|discount price starpower= '''50% Off:'''<br>2,500
+|selling price coin    = 150,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Acean|Barnk|Bilwust|Ceph|Clamp|Crustopher|Dako|Dhekap|Jessle|John|Kai|Oodak|Quint|Ramma|Thooloo|Yakoby}}
+|first discovered      = rachelGatlin
+|regular version       = {{Imagelink|Shellbeat}}
+|epic version          = {{Imagelink|Epic Shellbeat}}
+|composer version      = {{Imagelink|{{PAGENAME}}|Composer}}
+}}
+{{Quote|Finally - the Rare Shellbeat has been revealed! This especially bashful being only emerges once in a blue moon, so great care must be taken to make sure it feels welcome among its fellow Monsters. Once it's settled in a jam session, the Rare Shellbeat has been known to produce pearls of exceptional quality from its unique shell, which it gives away as presents! This curious Quad-Element often contemplates the nature of the Monster World, and the possibility of alternate universes. If it's learned anything, it has so far decided to keep the secrets to itself.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Rare Monsters|Rare Monster]]. It was added on June 5th, 2015, during [[version 1.3.4]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding or by purchasing from the [[StarShop]]. Its breeding combination is the same as its Common variant. By default, its breeding time is 1 day, 6 hours, and 30 minutes long. {{PAGENAME}} has a great Coin production, which can be useful before getting its [[Epic Shellbeat|Epic variant]] or other Monsters with [[Water Island#Strategy|higher Coin production]].
+
+{{PAGENAME}} can also be found in the [[Clubbox]], being one of the performers of the [[BlitherPhish]] Act. It is the second performer unlocked, obtained after completing the Hype bar on Level 1.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+BlitherPhish Sample (Punk): [[File:Rare Shellbeat BlitherPhish Sample (Punk Subculture).mp3]]
+
+BlitherPhish Sample (Mecha): [[File:Rare Shellbeat BlitherPhish Sample (Mecha Smith).mp3]]
+
+=== Clubbox ===
+As heard in "BlitherPhish", it's similar to its [[Monsters/Composer|Composer counterpart]], the sounds are just the [[Shellbeat/Composer|common Shellbeat]] sounds with reverb, which is similar to [[Shellbeat/DoF|Shellbeat]] on [[Cave Island]]. The "Mecha" skin also layers sounds similar to an electric drum kit on top of its acoustic drums.
+{{VSTHeader}}
+;Punk Subculture
+VST: Opus<br>
+Sound library: EastWest ProDrummer Joe Chiccarelli<br/>
+Path: Kit 3 - EW Studio 2 Live Room > Powerful System<br/>
+Preset: EWPD Joe C Kit 3 Big Knock PS
+
+The preset used for Rare Shellbeat's "Mecha" skin has yet to be discovered.
+
+==Breeding==
+'''{{PAGENAME}}''' has the same breeding combinations as the Common [[Shellbeat]], using Monsters that combine to provide all four Elements, [[Plant Element|Plant]], [[Air Element|Air]], [[Water Element|Water]] and [[Earth Element|Earth]] without repeating any Elements.
+
+The following pairs of Double-Element Monsters can be used to breed a {{PAGENAME}}:
+{{BreedingCombo|Dandidoo|Fwog|Top}}
+{{BreedingCombo/Entry|Cybop|Oaktopus}} 
+{{BreedingCombo/Entry|Quibble|Shrubb|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success for getting a {{PAGENAME}} instead of one of the parents as the outcome:
+{{BreedingCombo|Scups|Potbelly|Top}}
+{{BreedingCombo/Entry|Reedling|Toe Jammer}}
+{{BreedingCombo/Entry|Pummel|Tweedle}}
+{{BreedingCombo/Entry|Spunge|Noggin|End}}
+:''Of these, [[Spunge]]+[[Noggin]] is the best combination, as it has the lowest average breeding times in case of breeding failure.''
+
+There is also a small chance of producing a Shellbeat or {{PAGENAME}} from a failed breeding attempt, using a Shellbeat and a Double-Element Monster, though this strategy is not recommended for breeding {{PAGENAME}}.
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}}, and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Shellbeat|9||Stritch Skin|6||Leafy Sea Dragon|20||Crumpler Tree|19|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rare Shellbeat|Punk Subculture}}||Reach Hype level 1 in [[BlitherPhish]]||183,500 {{Coins}}||March 29th, 2026<br>{{Version|5.3.2}}
+|-
+|{{Imagelink|Rare Shellbeat|Mecha Smith}}||Reach Hype level 12 in [[BlitherPhish]]||183,500 {{Coins}}||March 29th, 2026<br>{{Version|5.3.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|16,225
+|22|27|33|38|44|25,960
+|32|40|48|56|64|38,940
+|43|53|64|75|86|51,920
+|55|68|82|96|110|64,900
+|66|82|99|115|132|77,880
+|77|96|115|134|154|90,860
+|87|108|130|152|174|103,840
+|98|122|147|171|196|116,820
+|110|137|165|192|220|129,800
+|121|151|181|211|242|142,780
+|132|165|198|231|264|155,760
+|142|177|213|248|284|168,740
+|153|191|229|267|306|181,720
+|165|206|247|288|330|194,700
+|173|216|259|302|346|204,435
+|180|225|270|315|360|212,612
+|185|231|277|323|370|218,990
+|189|236|283|330|378|223,370
+|191|238|286|334|382|225,604
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Tympa|3|Rare Creepuscule|2|Rare Astropod|2|Rare Poewk|1|Rare Thwok|1|Rare Dwumrohl|1|Rare Screemu|1|Rare Scargo|1|Rare Fleechwurm|1|Rare Monculus|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Galvana|4|Adult Hornacle|1|Adult Blasoom|1|Adult Torrt|1|Adult Attmoz|1}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Shellbeat is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareShellbeatIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareShellbeat.gif|[[Mute]]d Rare Shellbeat
+Rare Shellbeat Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Shellbeat Discovery Screen (Clubbox).png|Discovery Screen ([[Clubbox]])
+Rare Shellbeat Release Promo.png|Release Promo
+Rare Trio Rare Mammott. Shellbeat, Repatillo 2023.png|Rare Trio featuring Rare Mammott. Rare Shellbeat, and Rare Repatillo
+Sticker 113 (Sticker Symphony).png|Sticker 113 (Sticker Symphony)
+Sticker 116 (Sticker Symphony).png|Sticker 116 (Sticker Symphony)
+</gallery>
+
+===Other===
+<gallery>
+Meet the Monsters Rare Shellbeat.jpg|[[Meet the Monsters]]
+Rare Rerun Winner Promo (Late May 2015).jpg|Rare Rerun Promo that teases Rare Shellbeat
+Rare Shellbeat Teaser.png|Teaser
+Rare Shellbeat (Alternate).png|Alternate pose
+Rare Shellbeat Pearl 1.jpeg|Rare Shellbeat with its pearl still in its shell
+Rare Shellbeat Pearl 2.jpeg|Rare Shellbeat presenting its pearl as a gift
+Rare Shellbeat Teaser - Desktop.jpg|An official desktop wallpaper featuring Rare Shellbeat
+Rare Shellbeat Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*The symbol on the middle drum is identical to the [[Runic Path]], the symbol that represents the [[Magical Monsters]]. This may tie into the {{PAGENAME}}'s fascination with "the nature [[Monster World]], and the possibility of alternate universes," as mentioned in its bio.
+*{{PAGENAME}}'s wallpaper references Dr. Zoidberg from Futurama, as his name can be seen in one of the books written in Monstrous.
+*{{PAGENAME}} is needed by the most Rare Wublins, being required by 9 (10 including Rare Monculus).
+*In game, {{PAGENAME}} has blue eyelids, but in the Fan Kit and promotional images it's eyelids are green instead.
+*Rare Shellbeat is the first Rare Quad-Element monster to receive a costume.
+
+{{Navbox Monsters|Natural|Quad|Rare}}
+[[ru:Ракотакт#Редкий]]
+[[Category:Rare Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Plant Element]]
+[[Category:Air Element]]
+[[Category:Water Island]]
+[[Category:Gold Island]]
+[[Category:Natural Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:4 Beds]]
+[[Category:Clubbox]]
+[[Category:StarShop]]
+[[Category:Monsters with Costumes]]

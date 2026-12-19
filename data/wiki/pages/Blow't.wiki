@@ -1,0 +1,190 @@
+{{Infobox Monster
+|title               = Blow't
+|image               = <gallery>
+Blow't.png|Idle
+Blow't (Playing).png|Playing
+</gallery>
+|element1            = Plant
+|element2            = Cold
+|element3            = Fire
+|element4            = Light
+|class               = Magical
+|egg                 = {{Egg|Blow't}}
+|msm portrait        = Blow't
+|release date        = 2020-11-18
+|release version     = 3.0.1
+|island(s)           = {{IslandsList|Light Island|Magical Nexus|Mirror Light Island}}
+|available           = Level 9
+|beds required       = 4
+|size                = 3 x 3
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Gob|Cozee Cabin|Barbloo Statue|Wubbox Stockpile}}
+|liked by            = {{LikesList|Gob|Drummidary|Rare Blow't}}
+|orb incubation time = {{TransposeTime}}
+|transpose price coin= 8,000,000
+|buying price gem    = 600
+|selling price coin  = 337,500
+|selling price shard = '''Nexus:'''<br>8,000
+|costumes            = {{CostumesList|Short Fused}}
+|placement xp        = 180,000
+|monster names       = {{List|infobox=True|Corale|EllieDee|Glorgon|Hejj|Hokey Pokey|Porcupipe|Prikkelbok|Quillby|Scintilla|Sporkuspine}}
+|first discovered    = jimbo
+|rare version        = {{Imagelink|Rare Blow't}}
+}}
+{{Quote|The [[:Category:Quad Element Monsters|Quad-Elemental]] Blow't is filled to bursting with the unbridled power of its [[Elements]]! To relieve the immense pressure built up inside its elastic anatomy, Blow't inhales a lung-expanding breath that forces the excess energy into its prickly array of quill chambers. Here, the glorious magic of the Elements is converted into only the most mesmerizing of music before expelling a dazzling prism of lightwaves as a not-so-wasteful waste product.|Monster Bio}}
+
+==Description==
+'''Blow't''' (/bloʊt/ ''bloat'') is a Quad-Element [[Magical Monsters|Magical Monster]] that is found on [[Light Island]] and [[Magical Nexus]]. It was added on November 18th, 2020, during [[version 3.0.1]]. It is best obtained by breeding [[TooToo]] and [[Mammott]]. By default, its breeding time is 1 day and 8 hours long. Blow't has a high Coin production on Light Island, comparable to [[Yelmut]] and [[Tiawa]]. The [[Goals|Goal]] for placing your first Blow't rewards the player with 100,000 Coins ({{Coins}}) and 2 Diamonds ({{Diamonds}}).
+
+On [[Magical Nexus]], Blow't is obtained by Transposing by spending 8,000,000 Coins ({{Coins}}) once fed to level 18. Its Transposing time is 2 days, 2 hours long. Unlike Light Island, Blow't does not produce Currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Blow't Memory Sample.mp3]]
+
+Instrument: Fantasia/New Age Pad
+
+Blow't plays the fantasia/new age pad. The main synth sounds like an electric mallet instrument similar to TooToo, while the backing pad synth has a similar timbre of that of a pipe organ.
+
+{{VSTHeader}}
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library 1/2<br>
+'''Main synth'''<br>
+Path: Synth > 5 - Mallets<br>
+Preset: Wave Bells<br>
+'''Pad'''<br>
+Path: Synth > 1 - Pad<br>
+Preset: Bowgart
+
+==Breeding==
+'''Blow't''' can be bred using Monsters that combine to provide the following Elements, [[Plant Element|Plant]] ({{Plant}}), [[Cold Element|Cold]] ({{Cold}}), [[Fire Element|Fire]] ({{Fire}}) and [[Light Element|Light]] ({{Light}}) without repeating any.
+
+The following pairs of Double-Element Monsters can be used to breed a Blow't:
+{{BreedingCombo|Furcorn|Pluckbill|Top}}
+{{BreedingCombo/Entry|Flowah|Bulbo}}
+{{BreedingCombo/Entry|Boskus|Gob|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success for getting a Blow't instead of one of the parents as the outcome:
+{{BreedingCombo|TooToo|Mammott|Top}}
+{{BreedingCombo/Entry|Fiddlement|Potbelly}}
+{{BreedingCombo/Entry|Spytrap|Kayna}}
+{{BreedingCombo/Entry|Sooza|Fluoress|End}}
+:''Of these, [[TooToo]] + [[Mammott]] is the best combination, as failing and breeding a Mammott lets you retry the combo almost instantly.''
+{{BreedingCombo|Blow't|Furcorn}}
+Breeding a Blow't with a Furcorn has an increased chance of getting a Blow't, due to this also being the breeding combination for [[Epic Kayna]]. In order to make it harder to get Epic Kayna, the combo has a higher chance to give Blow'ts as breeding failures. This still happens if Epic Kayna is available or not.
+{{BreedingCombo|Blow't|Rare Blow't}}
+(Best choice, 100% chance of a Blow't if [[Rare Blow't]] is unavailable)
+
+There is also a small chance of producing a Blow't from a failed breeding attempt, using Blow't and any other Magical Monster.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Sooza|Shhimmer}}
+{{UsedInBreeding/Entry|Spytrap|Shhimmer}}
+{{UsedInBreeding/Entry|TooToo|Shhimmer}}
+{{UsedInBreeding/Entry|Fiddlement|Shhimmer}}
+{{UsedInBreeding/Entry|Boskus|Epic Potbelly}}
+{{UsedInBreeding/Entry|Flowah|Epic Mammott}}
+{{UsedInBreeding/Entry|Furcorn|Epic Kayna}}
+{{UsedInBreeding/Entry|Spytrap|Whiz-bang}}
+{{UsedInBreeding/Entry|Spytrap|Rare Whiz-bang}}
+{{UsedInBreeding/Entry|Bulbo|Epic Whiz-bang}}
+{{UsedInBreeding/Entry|Potbelly|Epic Tiawa}}
+{{UsedInBreeding/Entry|Kayna|Epic Yelmut}}
+{{UsedInBreeding/Entry|Pluckbill|Epic Drummidary}}
+{{UsedInBreeding/Entry|Gob|Epic Fluoress}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Blow't|Gob|9||Cozee Cabin|19||Barbloo Statue|13||Wubbox Stockpile|20|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Blow't|Gob||Drummidary||Rare Blow't|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Blow't|Short Fused|SkyPainting}}||30 {{Diamonds}}||56,250 {{Coins}}<br>6 {{Shards}}||June 26th, 2024<br>{{Version|4.3.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins 
+|12|15|18|21|24|21,187
+|19|23|28|33|38|33,294
+|29|36|43|50|58|51,454
+|38|47|57|66|76|68,101
+|47|58|70|82|94|84,748
+|56|70|84|98|112|101,395
+|65|81|97|113|130|118,042
+|75|93|112|131|150|136,202
+|84|105|126|147|168|152,849
+|93|116|139|162|186|169,496
+|102|127|153|178|204|186,143
+|111|138|166|194|222|202,790
+|121|151|181|211|242|220,950
+|130|162|195|227|260|237,597
+|139|173|208|243|278|254,466
+|146|182|219|255|292|267,189
+|152|190|228|266|304|277,770
+|156|195|234|273|312|285,714
+|159|198|238|278|318|291,543
+|161|201|241|281|322|294,750
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|1|Adult Loodvigg|1}}
+{{ZappingEggs|Vessels|end=True|Krillby|1|Edamimi|1|Tring|1|Candelavra|1|Tuskski|1|Gnarls|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+Blow'tIdle.gif|[[Idle Animations|Idle animation]]
+MutedBlow't.gif|[[Mute]]d Blow't
+Blow't Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Blow't Release Promo.png|Release Promo
+Sticker 109 (Summery Stickers).png|Sticker 109 (Summery Stickers)
+</gallery>
+
+===Other===
+<gallery>
+Monster Mythos S1E2 - Surprised Blow't.png|Surprised Blow't in [[Monster Mythos]]
+Monster Mythos S1E2 - Happy Blow't.png|Happy Blow't in Monster Mythos
+Blowtsus.png|The :blowtsus: emoji from the My Singing Monsters Official Discord Server.
+</gallery>
+
+==Notes==
+*Blow't's name is a corruption of the word "bloat" and "blow".
+*Blow't was the final Light Monster to be released on Light Island.
+*Blow't was the last Magical Monster and the last Monster overall to be released in 2020.
+**Blow't was also the last impure Magical Monster to be released overall.
+*According to [https://x.com/SingingMonsters/status/1520115784038723588 this tweet], Blow't can hold its breath for 9 minutes, using the air in its lungs to convert it into a wondrous melody.
+*Blow't's sound has been made significantly louder as of [[version 3.6.0]], along with [[Thumpies]] on [[Earth Island]] and [[Hawlo]]'s Memory Game sound.
+*The name of Blow't's Short Fused costume is likely a reference to the game of the same name developed by Big Blue Bubble.
+
+{{Navbox Monsters|Magical|Quad}}
+[[Category:3x3 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Light Element]]
+[[Category:Light Island]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Monsters with Costumes]]
+[[Category:Plant Element]]
+[[Category:Quad Element Monsters]]
+[[Category:Common Monsters]]
+[[ru:Дуйт]]

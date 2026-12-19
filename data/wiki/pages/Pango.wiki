@@ -1,0 +1,260 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Pango
+|image               = Pango.png
+|element1            = Air
+|element2            = Cold
+|class               = Natural
+|egg                 = {{Egg|Pango}}
+|msm portrait        = Pango
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Cold Island|Air Island|Earth Island|bbli$zard Island|The Colossingum|Gold Island|Fire Oasis|Tribal Island|Composer Island|Mirror Cold Island|Mirror Air Island|Mirror Earth Island}}
+|available           = Level 7
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Maw|Clamble|bb$ervo|Digger|Hollow Log|Babayag Tower}}
+|liked by            = {{LikesList|Maw|Clamble|bb$ynth|Rare Pango|Epic Congle}}
+|buying price gem    = 30
+|buying price gem 2  = '''bbli$zard:'''<br>300
+|buying price gem 3  = '''Colossingum:'''<br>35
+|buying price coin 4 = '''Composer:'''<br>4,000
+|selling price coin  = 11,250
+|selling price coin 2= '''Composer:'''<br>3,000
+|costumes            = {{CostumesList|Dynamic Dome|Serving of Just Ice|PosiTRONic|Playground Blue Jay|Playground Toucan|1derland Crystal|Downhome Puffin|Cozy Winter Wear|Prom King|Lei It On Me|Rainbow Raiment}}
+|placement xp        = 4,000
+|monster names       = {{List|infobox=True|Aric|Booloo|Breri|Charff|Chatters|Enola|Gaston|Jarman|Klatter|Shmoodles|Shwam|Sokanon|Thwoodles|Tristan|Willy}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Pango}}
+|epic version        = {{Imagelink|Epic Pango}}
+|dawn of fire version= {{Imagelink/DoF|Pango|Young|size=60px}}
+|composer version    = {{Imagelink|Pango|Composer|size=60px}}
+|playground version  = {{Imagelink|Pango|Playground|size=60px}}
+}}
+{{Quote|One would not expect a Monster born of [[Air]] and [[Cold]] to be flightless and perpetually chilly, however, this is the Pango's reality. The Pango must content itself with remaining on the ground and chattering, playing its part in the endless chorus.|Monster Bio}}
+
+==Description==
+'''Pango''' is a Double-Element Monster that is first unlocked on [[Cold Island]]. It is best obtained by breeding [[Tweedle]] and [[Mammott]]. By default, its breeding time is 8 hours long. As a Double-Elemental, Pango does not have a high Coin production. The [[Goals|Goal]] for placing your first Pango rewards the player with 10,000 Coins ({{Coins}}). Additionally, placing a Pango on [[Gold Island]] for the first time rewards the player with 1,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:Pango Memory Sample.mp3]]
+
+Instrument: Castanets
+
+Pango's contribution to an Island's song is a light percussion instrument known as [[wikipedia:Castanet|castanets]], an instrument that makes a light-sounding click when clicked together.
+
+{{VSTHeader}}
+;Main
+Sampling pack: SoundScan Volume 15 - Acoustic Percussions<br>
+Path: Partition A > 10-CASTANETS<br>
+Program: 10-CASTANETS
+;bbli$zard Island
+VST: Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Woods<br>
+Preset: Castanets
+
+==Breeding==
+'''Pango''' can be produced by breeding Monsters with the Elements of [[Air Element|Air]] and [[Cold Element|Cold]].
+{{BreedingCombo|Tweedle|Mammott}}
+
+On [[bbli$zard Island]], Pango must either be purchased with Diamonds or teleported from any of the Natural Islands it exists on once it reaches level 15. After a Pango is owned on bbli$zard Island, another Pango may then be bred as a result of breeding failure while trying to breed a [[bb$ynth]], which has only one combination:
+{{BreedingCombo|bbli$zard|Pango}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Toe Jammer|Congle}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Congle}}
+{{UsedInBreeding/Entry|Potbelly|Thumpies}}
+{{UsedInBreeding/Entry|Potbelly|Rare Thumpies}}
+{{UsedInBreeding/Entry|Noggin|PomPom}}
+{{UsedInBreeding/Entry|Noggin|Rare PomPom}}
+{{UsedInBreeding/Entry|Kayna|Woolabee}}
+{{UsedInBreeding/Entry|Kayna|Rare Woolabee}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Oaktopus|Deedge}}
+{{UsedInBreeding/Entry|Oaktopus|Rare Deedge}}
+{{UsedInBreeding/Entry|Fwog|Riff}}
+{{UsedInBreeding/Entry|Fwog|Rare Riff}}
+{{UsedInBreeding/Entry|Shrubb|Quarrister}}
+{{UsedInBreeding/Entry|Shrubb|Rare Quarrister}}
+{{UsedInBreeding/Entry|Phangler|Sneyser}}
+{{UsedInBreeding/Entry|Phangler|Rare Sneyser}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Riff|Epic Mammott}}
+{{UsedInBreeding/Entry|Quarrister|Epic Tweedle}}
+{{UsedInBreeding/Entry|Sneyser|Epic Toe Jammer}}
+{{UsedInBreeding/Entry|Scups|Epic Fwog}}
+{{UsedInBreeding/Entry|Whaddle|Epic Maw}}
+{{UsedInBreeding/Entry|Spunge|Epic Oaktopus}}
+{{UsedInBreeding/Entry|Clamble|Epic Dandidoo}}
+{{UsedInBreeding/Entry|Wynq|Epic Quibble}}
+{{UsedInBreeding/Entry|Reedling|Epic Thumpies}}
+{{UsedInBreeding/Entry|Bowgart|Epic Deedge}}
+{{UsedInBreeding/Entry|Deedge|Epic Yool}}
+{{UsedInBreeding/Entry|T-Rox|Epic Reebro}}
+<!-- Other -->
+{{UsedInBreeding/Entry|PomPom|Hoola}}
+{{UsedInBreeding/Entry|PomPom|Rare Hoola}}
+{{UsedInBreeding/Entry|bbli$zard|bb$ynth}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Pango|Maw|7|{{LikesIslands|Cold Island|Air Island|Fire Oasis}}|Clamble|9|{{LikesIslands|Earth Island}}|bb$ervo|9|{{LikesIslands|bbli$zard Island}}|Digger|15||Hollow Log|12||Babayag Tower|15|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Pango|Maw|{{LikesIslands|Cold Island|Air Island|Fire Oasis}}|Clamble|{{LikesIslands|Earth Island}}|bb$ynth|{{LikesIslands|bbli$zard Island}}|Rare Pango||Epic Congle|{{LikesIslands|Cold Island|Air Island|Fire Oasis}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Pango|Dynamic Dome}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||September 14th, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Pango|Serving of Just Ice}}||'''Full'''<br>37 {{Diamonds}}<br>'''Discounted'''<br>25 {{Diamonds}}||45,875 {{Coins}}||September 14th, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Pango|PosiTRONic}}||'''Full'''<br>30 {{Diamonds}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||April 13th, 2022<br>{{version|3.4.1}}
+|-
+|{{Imagelink|Pango|Playground Blue Jay}}||5 {{Diamonds}}||9,375 {{Coins}}||November 10th, 2021<br>{{version|3.3.2}}
+|-
+|{{Imagelink|Pango|Playground Toucan}}||10 {{Diamonds}}||18,750 {{Coins}}||September 18th, 2024<br>{{version|4.4.0}}
+|-
+|{{Imagelink|Pango|1derland Crystal}}||Complete "Monster Choir" in [[Sticker Album|Sticker Symphony]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Pango|Downhome Puffin|Creator}}||25,000 {{Coins}}<br>50 {{medals}}||18,750 {{Coins}}||June 4th, 2025<br>{{version|4.8.3}}
+|-
+|{{Imagelink|Pango|Cozy Winter Wear|Festival of Yay}}||20 {{Diamonds}}||37,500 {{Coins}}||December 8th, 2021<br>{{Version|3.3.3}}
+|-
+|{{Imagelink|Pango|Prom King|Season of Love}}||20 {{Diamonds}}||37,500 {{Coins}}||February 7th, 2024<br>{{version|4.1.3}}
+|-
+|{{Imagelink|Pango|Lei It On Me|SummerSong}}||20 {{Diamonds}}||37,500 {{Coins}}||July 21st, 2021<br>{{version|3.2.2}}
+|-
+|{{imagelink|Pango|Rainbow Raiment|SkyPainting}}||20 {{Diamonds}}||37,500 {{Coins}}||June 25th, 2025<br>{{version|4.8.4}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 4| 5| 6| 7|  8|  240
+| 6| 7| 9|10| 12|  384
+|10|12|15|17| 20|  576
+|13|16|19|22| 26|  768
+|16|20|24|28| 32|  960
+|19|23|28|33| 38|1,152
+|22|27|33|38| 44|1,344
+|26|32|39|45| 52|1,536
+|29|36|43|50| 58|1,728
+|32|40|48|56| 64|1,920
+|35|43|52|61| 70|2,112
+|38|47|57|66| 76|2,304
+|42|52|63|73| 84|2,496
+|45|56|67|78| 90|2,688
+|48|60|72|84| 96|2,880
+|50|62|75|87|100|3,024
+|52|65|78|91|104|3,144
+|53|66|79|92|106|3,239
+|55|68|82|96|110|3,304
+|55|68|82|96|110|3,337
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Zynth|1|Poewk|1}}
+{{ZappingEggs|Celestials|Glaishur|8|Attmoz|6|Vhamp|5|Galvana|4|Scaratar|3|Loodvigg|2}}
+{{ZappingEggs|Adult Celestials|Adult Glaishur|3|Adult Vhamp|3|Adult Scaratar|3|Adult Loodvigg|3|Adult Attmoz|3}}
+{{ZappingEggs|Vessels|end=True|Boskus|4|Glowl|2|Woolabee|5|Sneyser|4|Tuskski|3}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+PangoIdle.gif|[[Idle Animations|Idle animation]]
+MutedPango.gif|[[Mute]]d Pango
+Pango Discovery Screen.png|[[Discovery Screens|Discovery Screen]]/
+Bbli$zard Island Wave 4 Release Promo.png|bbli$zard Island Wave 4 Promo including Pango among other monsters.
+</gallery>
+===Stickers===
+<gallery>
+Sticker 79 (Summery Stickers).png|Sticker 79 (Summery Stickers)
+Sticker 102 (Summery Stickers).png|Sticker 102 (Summery Stickers)
+Sticker 102 (Stick(l)er for Detail).png|Sticker 102 (Stick(l)er for Detail)
+Sticker 104 (Stick(l)er for Detail).png|Sticker 104 (Stick(l)er for Detail)
+Sticker 66 (Winter Stickerland).png|Sticker 66 (Winter Stickerland)
+Sticker 96 (Winter Stickerland).png|Sticker 96 (Winter Stickerland)
+Sticker 113 (Winter Stickerland).png|Sticker 113 (Winter Stickerland)
+</gallery>
+===Merchandise===
+<gallery>
+Festive Pango T-Shirt.jpg|Festive Pango T-Shirt
+</gallery>
+===Parodies===
+<gallery>
+Rango Film Parody.jpg|A ''[[wikipedia:Rango (2011 film)|Rango]]'' parody: Pango
+A Charlie Brown Christmas TV Show Parody (December 2022).jpg|A ''[[wikipedia:A Charlie Brown Christmas|A Charlie Brown Christmas]]'' parody: A Pango Christmas
+Bendy and the Ink Machine Video Game Parody.jpg|A ''[[wikipedia:Bendy and the Ink Machine|Bendy and the Ink Machine]]'' parody: Pango and the Monster Machine
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Pango.jpg|[[Meet the Monsters]]
+Meet the Monsters Obscured 15.jpg|Meet the Monsters silhouette
+Pango Board Game Promo Card (Ice Cream).png|Promo Card
+Pango Board Game Promo Card (Cozy Winter Wear).png|Promo Card 2
+Pango Board Game Concept Art Promo Card.png|Promo Card with concept art
+Pango (Jammer Splash).png
+Pango iOS sticker.gif|iOS Sticker
+Pango Emoji iOS Sticker.png|Emoji
+Coldpango.png|The :coldpango: emoji from the My Singing Monsters Official Discord Server.
+PangoCaked.png|Pango getting caked as a result of one of Hoola's pranks
+Pop Quiz - Pango (12.31.22).jpg|Pango presenting the Monsterple Choice pop quiz
+Monster Mythos S1E4 - Pango Thanks Tawkerr.jpg|Pango with Detective Tawkerr in [[Monster Mythos]]
+National Pet a Bird Day.jpg|National Pet a Bird Day
+International Wig Day.png|International Wig Day
+Opposite Day.png|Opposite Day
+Pango (bbli$zard Island Music Video).png|Pango, as it appeared in the [[bbli$zard Island]] music video
+LinkedIn Art Manager Monsters.jpg|Promotional image from Big Blue Bubble's LinkedIn, featuring Pango among other Monsters
+</gallery>
+
+==Notes==
+*Pango's name is possibly a portmanteau of [[wikipedia:Penguin|penguin]], and [[wikipedia:Tango|tango]], a type of music that heavily features [[wikipedia:Castanet|castanets]], which Pango's sound closely resembles.
+*Pangos have fur that resemble winter clothing, more evident in [[Pango/DoF|Dawn of Fire]].
+*Despite Earth Island being considered hot and humid, the ice on Pango's (and its variants') beak cannot melt.
+*Pango eggs are the least used eggs for waking up Wublins. Its eggs are only needed for [[Zynth]] and [[Poewk]], who both only require one Pango egg.
+*A group of Pangos is called a "pity", according to [[My Singing Monsters Live|MSM Live]] episode #78 on May 8th, 2020.
+*Despite all Monsters canonically being referred to with it/its pronouns, in the spin-off game [[Jammer Splash]], Pango is referred to with he/him in its Avatar description.
+*There is a small glitch on [[Gold Island]] where Pango's eyelids are offset.
+*In Mirror Air Island, Pango originally had a bug when Update 4.4 released, where it was out of sync in the song and its animation did not play.
+*Pango is voiced by Michael Hammond in [https://www.youtube.com/watch?v=g33ApCuFU4g A Story of Sprinkles].
+
+{{Navbox Monsters|Natural|Double}}
+[[Category:Air Element]]
+[[Category:Cold Element]]
+[[Category:Double Element Monsters]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:Fire Oasis]]
+[[Category:bbli$zard Island]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Instrumental Monsters]]
+[[Category:2 Beds]]
+[[Category:Common Monsters]]
+[[Category:Collaborations]]
+[[ru:Пингван]]

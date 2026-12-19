@@ -1,0 +1,108 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Shadow
+|element2           = Mech
+|class              = Epic
+|subclass           = Ethereal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-10-30
+|release version    = 4.5.0
+|island(s)          = {{IslandsList|Ethereal Island}}{{IslandsList|upcoming=true|Shadow Islet|Mech Islet}}
+|available          = Level 9
+|beds required      = 10
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Fa|Wubbox Stockpile|Shrini|Elmenco Stump}}
+|buying price gem   = 3,500
+|placement xp       = 110,000
+|selling price shard= 2,400
+|monster names      = {{List|infobox=True|Beth'til|Bookuro|Brooduh|Chellob|Huhurahn|Kama'qa|Mantys|Maxaena|Vebber|Venusterr}}
+|first discovered   = SeaweedOat
+|regular version    = {{Imagelink|Arackulele}}
+|rare version       = {{Imagelink|Rare Arackulele}}
+}}
+{{Quote|Once hatched, Epic Arackuleles are overtaken by a primal instinct to skitter beneath the rocks of [[Ethereal Island]] and begin chipping away at the obstacle's Crystalline exterior. The glassy chunks are hewn into a jagged chordophone it will carry all its life, each one unique to the Epic Ethereal that crafted it. Epic Arackulele's acid-green abdomen contains a toxic venom that leeches from its glowing spines, warding off any threats creeping below the rocks. While we cannot confirm exactly why this hybrid of [[Shadow Element|Shadow]] and [[Mech Element|Mech]] gravitates so strongly to the Elements of [[Poison Element|Poison]] and [[Crystal Element|Crystal]], it can be hypothesized that its Epic nature has led it to investigate all that the Ethereal class has to offer.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal Monster]] that is found on [[Ethereal Island]]. It was added alongside [[Rare Osstax]] and [[Rare Uuduk]] on October 30th, 2024 during [[version 4.5.0]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Sox]] and [[Dragong]]. By default, its breeding time is 1 day and 16 hours long. Like all Epic Ethereals, {{PAGENAME}} has a high Shard production. Also note, that unlike their Common and Rare counterparts, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Sox|Dragong}}
+
+===Availability===
+{{Availability|Epic Ethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Fa|10||Wubbox Stockpile|20||Shrini|17||Elmenco Stump|13|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|45
+|8|10|12|14|16|71
+|12|15|18|21|24|109
+|16|20|24|28|32|145
+|20|25|30|35|40|180
+|24|30|36|42|48|215
+|28|35|42|49|56|251
+|32|40|48|56|64|289
+|36|45|54|63|72|325
+|40|50|60|70|80|360
+|44|55|66|77|88|395
+|48|60|72|84|96|431
+|52|65|78|91|104|469
+|56|70|84|98|112|505
+|60|75|90|105|120|540
+|63|78|94|110|126|567
+|66|82|99|115|132|590
+|67|83|100|117|134|607
+|69|86|103|120|138|619
+|70|87|105|122|140|626
+}}
+
+===Feeding Monsters===
+{{Feeding|40}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicArackuleleIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicArackulele.gif|[[Mute]]d {{PAGENAME}}
+Epic Arackulele Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Arackulele Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Epic Arackulele Concept Art.png|Concept art
+Epic Arackulele Concept Art 2.png|Another concept art
+Epic Arackulele Concept Art 3.png|Epic Arackulele's chordophone concept art
+</gallery>
+
+==Notes==
+*{{PAGENAME}} currently has the longest distance between its Common and Epic releases, at 4,074 days.
+*{{PAGENAME}} was the third Epic Ethereal to release in an [[Seasonal Events|Aux Seasonal event]], with the first being [[Epic Whisp]] and the second being [[Epic Nebulob]]. Of the three, it was the only one to not release in [[Life-Formula]], instead releasing in [[Beat Hereafter]].
+**Despite this, it still released in a Core Seasonal event, as [[Spooktacle]] was also happening at the same time.
+**Coincidentally, these three Epic Ethereals were also the Epic forms of the first three Double-Element Ethereals to release.
+
+{{Navbox Monsters|Ethereal|Double|Epic}} 
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Shadow Element]]
+[[Category:Mech Element]]
+[[Category:Ethereal Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Паукулеле#Эпический]]

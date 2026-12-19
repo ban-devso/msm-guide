@@ -1,0 +1,288 @@
+{{Infobox Monster
+|title                 = Tympa
+|image                 =  <gallery> Tympa.png|Active
+Tympa (Inactive).png|Inactive
+</gallery>
+|release date          = 2016-06-30
+|release version       = 1.4.2
+|msm portrait          = Tympa
+|clubbox portrait      = {{PAGENAME}}
+|available             = Level 13
+|island(s)             = {{IslandsList|Wublin Island}}
+|beds required         = N/A
+|element1              = Electricity
+|class                 = Supernatural
+|subclass              = Wublin
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=14}}
+|act(s)                = [[Albuquirky!]]
+|negative polarity from= Thwok
+|positive polarity from= Poewk
+|negative polarity to  = Blipsqueak
+|positive polarity to  = Gheegur
+|buying price coin     = 34,000
+|fill price gem        = 2,040
+|fill price wildcard   = 68
+|selling sleeping      = 25,500
+|selling awake         = 1,579,521
+|placement xp          = 1
+|monster names         = {{List|infobox=True|Bakbeet|Flam|Incus|Paradiddle|Ratamacue|Rute|Stacca|Tabor|Tinn}}
+|costumes            = {{CostumesList|Oompah Meter|Wired Geardrum|Clubhouse Simuladrum}}
+|first discovered      = Kristyna Hensley
+|rare version          = {{Imagelink|Rare Tympa}}
+|epic version          = {{Imagelink|Epic Tympa}}
+}}
+{{Quote|One might reasonably conclude that rat-tat-tapping upon its own eardrums all day would give the Tympa a headache. On the contrary, this [[Wublins|Wublin]] delights in banging the drum - particularly for a good cause! While it doesn't have much in terms of material wealth, it selflessly devotes its time and energy to helping fellow Monsters however it can, making the Tympa a very good friend, indeed.|Monster Bio}}
+
+==Description==
+'''Tympa''' is a [[Supernatural Monsters|Supernatural Monster]] exclusive to [[Wublin Island]]. It was added on June 30th, 2016, during [[version 1.4.2]]. Tympa is obtained by being purchased in the [[Market]] for 34,000 Coins ({{Coins}}) as an inactive statue, which can be woken up by zapping all required Monster Eggs into it. It has a high currency production compared to other Wublins. The [[Goals|Goal]] for placing your first Tympa rewards the player with 34,000 Experience ({{XP}}).
+
+{{PAGENAME}} can also be found in the [[Clubbox]], being one of the performers of the [[Albuquirky!]] Act. It is the third performer unlocked, obtained after completing the Hype bar on Level 3.
+
+==Song==
+Bass Drum + Snare + Closed hi-hats (Memory Sound) [[File:Tympa Memory Sample.mp3]]
+
+Open hi-hat + rimshot [[File:Tympa Rimshot.mp3]]
+
+Albuquirky! Sample (Oompah): [[File:Tympa Albuquirky! Sample (Oompah Meter).mp3]]
+
+Albuquirky! Sample (Wired): [[File:Tympa Albuquirky! Sample (Wired Geardrum).mp3]]
+
+Albuquirky! Sample (Clubhouse): [[File:Tympa Albuquirky! Sample (Clubhouse Simuladrum).mp3]]
+
+Instrument: Bass drum/Mini-tymp drum/Hi-hat cymbal
+
+Tympa's song mainly consists of the hitting of a metallic snare drum known as a mini-tymp drum. More notably, the drum hitting sounds very metallic and staccato on each hit, like a marching snare. There is also the sound of a very quick bass drum and closed hi-hat in the background, like an amen break.
+
+{{VSTHeader}}
+;Wublin Island
+DAW: Cubase<br>
+Loops & Samples Set: Drum Loop Expansion<br>
+Loop: 107a
+
+;Clubbox Act - Albuquirky! (Oompah and part of Clubhouse)
+VST: PLAY/Opus<br>
+Sound library: EastWest ProDrummer Joe Chiccarelli<br>
+Path: Kit 1 - EW Studio 1<br>
+Preset: EWPD Joe C Kit 1 DRY
+
+;Clubbox Act - Albuquirky! (Wired)
+VST: NES VST
+
+The rest of the VSTs used for Tympa in the Albuquirky! Clubbox Act have not yet been found.
+
+==Powering Up==
+The allotted time to fill a Tympa in order to activate is 14 days. If the inventory is not completed in the time the Tympa resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Shellbeat|8|Pummel|12|Clamble|12|T-Rox|12|Drumpler|24}}
+{{DiamondFilling|Wublin|2,040|68}}
+
+==Income==
+{{IncomeHeader/Wublin|wublin|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Tympa is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Tympa's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds
+!Datapoints
+|-
+|31.49%
+|31.05%
+|29.89%
+|7.56% 
+|7,027
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Thwok|Poewk|Blipsqueak|Gheegur}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Tympa|Oompah Meter}}||Reach Hype level 3 in Albuquirky!||183,500 {{Coins}}||December 9th, 2026<br>{{version|5.8.0}}
+|-
+|{{Imagelink|Tympa|Wired Geardrum}}||Reach Hype level 15 in Albuquirky!||183,500 {{Coins}}||December 9th, 2026<br>{{version|5.8.0}}
+|-
+|{{Imagelink|Tympa|Clubhouse Simuladrum}}||Reach Hype level 25 in Albuquirky!||183,500 {{Coins}}||December 9th, 2026<br>{{version|5.8.0}}
+|}
+
+==Strategy==
+:''The following section details strategy for powering up Tympa, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+It is recommended to have at least Earth Island unlocked, but Tympa can be powered up with only Water Island. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s.
+
+The following strategies require zapping Eggs twice per day, once in the morning and once at night. More than two Monsters may be included in a day if it has a lower breeding time. For Drumpler, you will need to return to the game to zap it after 30 minutes. However the more dedicated player could zap more per day.
+
+If you have all Islands up to Earth Island, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="9"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+!style="text-align:center"|Day 6
+!style="text-align:center"|Day 7
+!style="text-align:center"|Day 8
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Drumpler|4|size=50px}}
+|{{EggLink|Drumpler|4|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|Drumpler|4|size=50px}}
+|{{EggLink|Drumpler|4|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Shellbeat|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Clamble|2|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|{{EggLink|Drumpler|4|size=50px}}
+|{{EggLink|Drumpler|4|size=50px}}
+|}
+
+===Advanced Strategy===
+If you want to start making a [[Wublin Island Grid Planning|Tympa farm]], utilizing Magical and Mirror Islands is a good strategy. The following Strategy makes a Tympa every 3 days with Bonus Breeding Structures.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|-
+|{{IslandLink|Mirror Plant Island}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|{{EggLink|Pummel|2|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|-
+|{{IslandLink|Mirror Air Island}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|{{EggLink|T-Rox|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|2|size=50px}}
+|{{EggLink|Shellbeat|2|size=50px}}
+|
+|-
+|{{IslandLink|Mirror Water Island}}
+|{{EggLink|Shellbeat|2|size=50px}}
+|{{EggLink|Shellbeat|2|size=50px}}
+|
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Clamble|2|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|-
+|{{IslandLink|Mirror Earth Island}}
+|{{EggLink|Clamble|2|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|{{EggLink|Clamble|2|size=50px}}
+|-
+|{{IslandLink|Faerie Island}}
+|{{EggLink|Drumpler|4|size=50px}}
+|{{EggLink|Drumpler|4|size=50px}}
+|{{EggLink|Drumpler|4|size=50px}}
+|-
+|{{IslandLink|Mirror Faerie Island}}
+|{{EggLink|Drumpler|4|size=50px}}
+|{{EggLink|Drumpler|4|size=50px}}
+|{{EggLink|Drumpler|4|size=50px}}
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+Tympa Release Promo.jpg|Release Promo
+TympaIdle.gif|[[Idle Animations|Idle animation]]
+TympaWakingUp.gif|[[Waking Up]]
+MutedTympa.gif|[[Mute]]d Tympa
+Tympa Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 143 (Winter Stickerland).png|Sticker 143 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Tympa Puzzle Teaser.jpg|Tympa's name puzzle. The missing Monsters spelled out its name.
+</gallery>
+
+==Notes==
+*Tympa is named after a metallic snare drum called a mini-tymp drum, which its sound primarily sounds like. The name "Tympa" also may come from the tympanic membrane, also known as the ear drum, which may explain the drumming on the ears. It may also come from "Tympan," French for eardrum.
+*Its name was confirmed on Wednesday, June 29th [https://x.com/SingingMonsters/status/748230075280199681 here].
+*Every egg required in Tympa is an unpitched percussion Monster, although not all species of unpitched percussion Monsters are required.
+*Its song was revealed on June 30th, 2016 by [https://x.com/SingingMonsters/status/748547581181997056 this] Vine on Twitter.
+*When muted, Tympa can be seen occasionally opening one eye and looking around before closing it again.
+**[[Matt Stewart|Monster-Handler Matt]] confirmed during [[My Singing Monsters Live|MSM Live]] July 2022 that Tympa sleeps with one eye open because of its nervous disposition and can never get a full night's sleep, partly due to [[The Storm]] that surrounds [[Wublin Island]] with its constant thunder and lightning.
+*Tympa is considered one of the hardest Wublins to zap, due to the high Monster requirements, the fact that Cold Island and Shugabush Island cannot be used to breed any of the required Monsters, and because of the fact that a high chance of success is required for the Shellbeats (although breeding Common and Rare ones would fix the chance issue anyway). However, Tympa and [[Dwumrohl]] would both be the hardest Wublins to manage ''long-term'', but [[Dermit]] is the hardest one ''short-term''.
+*The curved piece of metal that Tympa hits to produce its cymbal sound may be a magnet, shown in how at the end of its playing animation, it flies off, then comes back.
+*Like [[Gheegur]], all of the Monsters needed to activate Tympa have the [[Earth]] Element.
+*Of all the Wublins, Tympa has the second biggest egg inventory.
+*Tympa requires the most eggs from one Monster (24 [[Drumpler|Drumplers]]) out of any Wublin.
+*On August 28th, 2016, BBB posted an animated GIF with some [https://x.com/SingingMonsters/status/769957864936988673 "more research on the Wublins"], consisting of some trivia about the second set of five Wublins. The facts for Tympa are:
+**Amateur Morse code champion.
+**Inexplicably fond of cut-off denim.
+**Raises free-range [[Critters|Wollipogs]] in its spare time.
+***It is unknown what Wollipogs look like, as this is the only reference to them. It is assumed they are a type of Critter.
+
+{{Navbox Monsters|Supernatural}}
+[[Category:Supernatural Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Common Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[ru:Литавр]]
+[[Category:Clubbox]]
+[[Category:Monsters with Costumes]]

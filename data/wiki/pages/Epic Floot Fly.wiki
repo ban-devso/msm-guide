@@ -1,0 +1,150 @@
+{{Infobox Monster
+|title                = {{PAGENAME}} 
+|image                = {{PAGENAME}}.png
+|element1             = Faerie 
+|class                = Epic
+|subclass             = Magical
+|egg                  = {{Egg|{{PAGENAME}}}}
+|msm portrait         = {{PAGENAME}}
+|release date         = 2026-03-11
+|release version      = 5.3.1
+|island(s)            = {{IslandsList|Faerie Island|Magical Sanctum|Magical Nexus|Mirror Faerie Island}}
+|available            = Level 9 
+|beds required        = 1 
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|orb incubation time  = {{TransposeTime}}
+|likes                = {{LikesList|Mi|Freed Thing|Boss Monument|Orb of Aklino}}
+|buying price gem     = '''Faerie:'''<br>300 
+|buying price gem 2   = '''Sanctum:'''<br>425
+|transpose price gem  = 10
+|selling price coin   = '''Faerie:'''<br>225,000
+|selling price shard  = '''Sanctum:'''<br>40
+|selling price shard 2= '''Nexus:'''<br>6,000
+|placement xp         = 1,000
+|monster names        = {{List|infobox=True|Ginko|Hitodda|Nar'Doh|Pairaji|Paix|Skudu|Staurro|Toyomo|Veelateeda|Zeekowsky}}
+|first discovered     = cesarcalderon
+|regular version      = {{Imagelink|Floot Fly}}
+|rare version         = {{Imagelink|Rare Floot Fly}}
+}}
+{{Quote|"I'm green."
+
+
+
+
+
+
+
+
+
+Just kidding! Like so much of what makes the [[Faerie]] Element Magical, the Epic Floot Fly is full of surprises - one of which is that this Monster has no mask! The [[Epic Monsters|Epic]] [[Magical Monsters|Magical]] instead applies pressure to different sections of its warty snout, changing the size and shape of the resonating chamber, and in turn, the pitch produced. This relevation calls into question past contentions of what-inspired-what in terms of [[Ffidyll|similar snouts]] of fellow [[Faerie Island]] residents. Another surprise: the Epic Floot Fly's wings, but perhaps not for the reason one might suspect. Sure, its tetranterous body plan is unique among [[Floot Fly]] subspecies, but it's more to do with the close resemblance to the Faesodd [[Titans|Titan's]] own mottled hide. Were these evolved to blend in to its surroundings, or to clamorously try and steal the spotlight from the [[Faesoddoid Fungus|Island's]] [[Titansouls|Titansoul]]? It seems to have kickstarted a local trend of trying to [[Owlesque#Costumes|emulate Faesodd]]...|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Epic Monsters|Epic]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Faesoddoid Fungus]], [[Epic Tuskski]], and [[Epic Fleechwurm]] on March 11th, 2026, during [[version 5.3.1]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Pladdie]] and [[Squot]]. By default, its breeding time is 19 hours and 56 minutes long. Although an Epic Monster, {{PAGENAME}} still does not have high Coin production. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On [[Magical Sanctum]], {{PAGENAME}} is best obtained by teleporting when reaching level 15 or by breeding [[Enchantling]] and [[Knucklehead]]. {{PAGENAME}} has a high Shard production compared to [[Magical Sanctum#Strategy|other Monsters]] on Magical Sanctum.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 10 Diamonds ({{Diamonds}}) once fed to level 18. Its transposing time is 1 day, 13 hours, and 56 minutes long. Unlike Faerie Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Faerie Island|Pladdie|Squot|Top}}
+{{BreedingCombo/Entry|island=Magical Sanctum|Enchantling|Knucklehead|End}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+===Availability===
+{{Availability|Epic Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Mi|10||Freed Thing|14||Boss Monument|18||Orb of Aklino|20|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+====Faerie Island====
+{{IncomeTable|Coins 
+|5|6|7|8|10|93
+|8|10|12|14|16|146
+|12|15|18|20|24|226
+|16|20|24|28|32|299
+|20|25|30|35|40|372
+|24|30|36|40|48|445
+|28|35|42|49|56|518
+|32|40|48|56|64|598
+|36|45|54|63|72|671
+|40|50|60|70|80|744
+|44|55|66|77|88|817
+|48|60|72|84|96|890
+|52|65|78|91|104|970
+|56|70|84|98|112|1,043
+|60|75|90|105|120|1,117
+|63|78|94|110|126|1,173
+|66|82|99|115|132|1,219
+|67|83|100|117|134|1,254
+|69|86|103|120|138|1,280
+|70|87|105|122|140|1,290
+}}
+====Magical Sanctum====
+{{IncomeTable|Shards
+|3|3|4|5|6|32
+|5|6|7|8|10|50
+|7|8|10|12|14|78
+|10|12|15|17|20|103
+|12|15|18|21|24|128
+|14|17|21|24|28|153
+|17|21|25|29|34|178
+|19|23|28|33|38|206
+|22|27|33|38|44|231
+|24|30|36|42|48|256
+|26|32|39|45|52|281
+|29|36|43|50|58|306
+|31|38|46|54|62|334
+|34|42|51|59|68|359
+|36|45|54|63|72|384
+|38|47|57|66|76|404
+|39|48|58|68|78|420
+|40|50|60|70|80|432
+|41|51|61|71|82|438
+|42|52|63|73|84|445
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+<gallery>
+EpicFlootFlyIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicFlootFly.gif|[[Mute]]d Epic Floot Fly
+Epic Floot Fly Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Floot Fly Release Promo.png|Release Promo
+March 2026 Lookahead - Epic Monster Lookalike Hint.png|Lookalike hints from March 2026 Lookahead
+Epic Floot Fly (Cloverspell 2026 Trailer).png|Epic Floot Fly's appearance in [https://www.youtube.com/watch?v=eNcTyh0sY_o Spell Checkers]
+</gallery>
+
+==Notes==
+*Epic Floot Fly's bio (and design to a lesser extent) makes a reference to its placeholder bio when it was originally going to be the [[Earth Island]] Quad.
+**Another reference to this is the fact that it likes the [[Boss Monument]], which is a Decoration that is liked by all Epic Natural Quads.
+*Epic Floot Fly was the first [[Faerie Element]] Epic Magical Monster to be released.
+*Epic Floot Fly's design was first teased in the March 2026 Lookahead video, through images of animals that look similar to it; a chiweenie, a gharial, and a starfish.
+*A puff of air can be seen coming out of its nostrils during its playing animations.
+
+{{Navbox Monsters|Magical|Single|Epic}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Faerie Element]]
+[[Category:Faerie Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Magical Sanctum]]
+[[Category:Single Element Monsters]]
+[[ru:Мухофлейт#Эпический]]

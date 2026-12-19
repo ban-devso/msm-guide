@@ -1,0 +1,152 @@
+{{Infobox Monster
+|title                 = X'rt
+|image                 = <gallery>
+X'rt.png|Idle
+X'rt (Playing).png|Playing
+</gallery>
+|element1              = Shadow
+|element2              = Crystal
+|element3              = Poison
+|class                 = Ethereal
+|egg                   = {{Egg|X'rt}}
+|msm portrait          = X'rt
+|release date          = 2024-04-17
+|release version       = 4.2.1
+|island(s)             = {{IslandsList|Ethereal Workshop|Shadow Islet|Crystal Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available             = Level 19
+|beds required         = 15
+|size                  = 2x2
+|synthesis             = {{SimpleSynthesisCombo|Shadow|Crystal|Poison}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|breeding time         = {{BreedingTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|Pentumbra|Boodoo|Kazilleon|Whisp|Fung Pray|Jeeode|Droah|Pipes of Cicado|Fire Bush|Mountain Morsel}}
+|liked by              = {{LikesList|Pentumbra|Boodoo|Kazilleon|Jeeode|Sox|Droah|Rare X'rt}}
+|buying price gem      = '''Workshop:'''<br>2,300
+|buying price gem 2    = '''Shadow:'''<br>3,000
+|selling price shard   = 400
+|synthesis price shard = 2,500
+|costumes              = {{CostumesList|X'rt Likes Soup}}
+|placement xp          = 400,000
+|monster names         = {{List|infobox=True|Blaasche|Bleuuch|Er'ucckt|Fescht'rgh|Flachulse|Gastryd|Gauht|Mehgrun|Sheulfur|Shiiz'ahck}}
+|first discovered      = Lorenz 4734
+|rare version          = {{Imagelink|Rare X'rt}}
+}}
+{{Quote|Whenever [[Zarroë]] is struggling to articulate a thought, or the [[Colossals|Colossal]] is having trouble remembering something, suspicion mounts that there's an X'rt about. Put bluntly (and literally), this is the Monster equivalent of a brain fart: its home is a gargantuan brain and it communicates by spewing gas from its... mouth? Gut? We're not sure how to classify it. The biggest surprise, especially because of the presence of the [[Poison Element]], is that the X'rt's gaseous emissions are totally odorless. Instead, they buildup over time and incite confusion and fogginess in the thought processes of its neighbors - so make sure you're not planning on doing anything mentally taxing when an X'rt is nearby.|Monster Bio}}
+
+==Description==
+'''X'rt''' (/ɪɡˈzɝt/ ''ig-ZURT'') is a Triple-Element Ethereal Monster that is found on [[Ethereal Workshop]], [[Shadow Islet]] and [[Crystal Islet]]. It was added alongside [[Pentumbra]], [[Rare Pluckbill]], and [[Epic Viveine]] on April 17th, 2024, during [[version 4.2.1]]. As a Triple-Element Ethereal on Ethereal Workshop, it is obtained by successfully extracting the energies of a [[Shadow Element|Shadow]] [[Meebs|Meeb]], a [[Crystal Element|Crystal]] Meeb, and a [[Poison Element|Poison]] Meeb, using the Super Hyper-Refined [[Synthesizer]] by spending 2,500 Shards ({{Shards}}). Its successful Synthesis time is 1 day and 6 hours long. As a Triple-Element Ethereal, X'rt does not have a high Shard production. The [[Goals|Goal]] for placing your first X'rt rewards the player with 100 Shards ({{Shards}}).
+
+On [[Shadow Islet]] and [[Crystal Islet]], X'rt can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 1 day and 6 hours long. As a Triple-Element Ethereal Monster, X'rt has a decent Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Audio: [[File:X'rt Memory Sample.mp3]]
+
+Instrument: Sampled gurgling<br>
+Voice actor: [[Dylan Cole]]<ref>https://youtu.be/NqaDQvzqKoE?si=K8xeHC7JWur0GwaR</ref>
+
+X'rt makes a low gurgling noise.
+
+==Synthesizing==
+X'rt is only available for purchase or synthesizing on [[Ethereal Workshop]]. This requires using three [[Meebs]] in the Super-Hyper-Refined [[Synthesizer]] attuned to the Elements of [[Shadow Element|Shadow]], [[Crystal Element|Crystal]] and [[Poison Element|Poison]], with each Meeb carrying one Element.
+{{SynthesisCombo|Shadow|Crystal|Poison}}
+
+===Used in Synthesis===
+{{UsedInSynthesis}}
+{{UsedInSynthesis/Entry|Plasma|Pentumbra}}
+{{UsedInSynthesis/Entry|Mech|Oogiddy|End}}
+
+==Likes==
+{{MonsterLikes|X'rt|Pentumbra|19|{{LikesIslands|Ethereal Workshop|Shadow Islet}}|Boodoo|19|{{LikesIslands|Shadow Islet|Crystal Islet}}|Kazilleon|19|{{LikesIslands|Shadow Islet}}|Whisp|19|{{LikesIslands|Shadow Islet|mystery=true}}|Fung Pray|19|{{LikesIslands|Crystal Islet}}|Jeeode|19|{{LikesIslands|Crystal Islet}}|Droah|19|{{LikesIslands|Crystal Islet|mystery=true}}|Pipes of Cicado|10|{{LikesIslands|Ethereal Workshop}}|Fire Bush|5|{{LikesIslands|Ethereal Workshop}}|Mountain Morsel|10|{{LikesIslands|mystery=true|Ethereal Workshop}}|||}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|X'rt|Rare X'rt||Pentumbra|{{LikesIslands|Ethereal Workshop|Shadow Islet}}|Boodoo|{{LikesIslands|Shadow Islet|Crystal Islet}}|Kazilleon|{{LikesIslands|Shadow Islet}}|Jeeode|{{LikesIslands|Crystal Islet}}|Sox|{{LikesIslands|Crystal Islet}}|Droah|{{LikesIslands|Crystal Islet}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|X'rt|X'rt Likes Soup|Creator}}<br>''Creator: Cubelegal''||12 {{Shards}}||2 {{Shards}}||October 1st, 2025<br>{{Version|5.0.0}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|66
+|8|10|12|14|16|92
+|11|13|16|19|22|118
+|14|17|21|24|28|144
+|17|21|25|29|34|170
+|20|25|30|35|40|196
+|23|28|34|40|46|222
+|26|32|39|45|52|248
+|29|36|43|50|58|274
+|32|40|48|56|64|300
+|35|43|52|61|70|326
+|38|47|57|66|76|352
+|41|51|61|71|82|378
+|44|55|66|77|88|404
+|47|58|70|82|94|430
+|50|62|75|87|100|456
+|53|66|79|92|106|482
+|56|70|84|98|112|508
+|59|73|88|103|118|534
+|62|77|93|108|124|560
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+
+=== In-Game ===
+<gallery>
+X'rtIdle.gif|[[Idle Animations|Idle animation]]
+MutedX'rt.gif|[[Mute]]d X'rt
+X'rt Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Ethereal Workshop Wave 4 Release Promo.png|Release Promo
+X'rt (X'rt Likes Soup) (Playing).png|Playing (X'rt Likes Soup Costume)
+Sticker 78 (Summery Stickers).png|Sticker 78 (Summery Stickers)
+</gallery>
+
+=== Other ===
+<gallery>
+Sillyxrt.png|The :sillyxrt: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*X'rt's name is a corruption of the word “exert," and is also pronounced like that.
+*X'rt is the only Triple-Element Ethereal to unlock in the fourth [[Synthesizer]] upgrade.
+*X'rt appears to be two separate halves of one Monster when its "mouth" opens. Its brain is most likely inside of its upper half, meaning it could use the produced gas to neurally control its bottom half.
+*X'rt's [[Memory Game]] sound uses a prolonged version of its first track, whereas in-game this track is cut much shorter.
+*X'rt is the only Monster to not contain a vowel in its name.
+*X'rt was the last Triple-Elemental Ethereal to appear on an [[Ethereal Islets|Ethereal Islet]].
+*X'rt is the last Triple-Element Ethereal to have the [[Shadow Element]].
+*X'rt reuses a part of its Track 1 animation on [[Ethereal Workshop]] for its second track on [[Shadow Islet]].
+*X'rt is the first Triple-Element Ethereal to receive a Costume, and the second Monster in general on Ethereal Workshop to receive one after [[BeMeebEth]].
+*In a collaboration with [[wikipedia:Ze Frank|Ze Frank]] under the pseudonym "Creepy Dave”, X'rt was called "X’rtstunkidank" in [https://m.youtube.com/shorts/q2WvLJqUVjk this video].
+
+{{Navbox Monsters|Ethereal|Triple}}
+[[Category:2x2 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Collaborations]]
+[[Category:Common Monsters]]
+[[Category:Crystal Element]]
+[[Category:Crystal Islet]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Poison Element]]
+[[Category:Shadow Element]]
+[[Category:Shadow Islet]]
+[[Category:Triple Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Шт'амм]]

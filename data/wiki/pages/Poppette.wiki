@@ -1,0 +1,141 @@
+{{Infobox Monster
+|title              = Poppette
+|image              = Poppette.png
+|element1           = Water
+|element2           = Psychic
+|class              = Magical
+|egg                = {{Egg|Poppette}}
+|msm portrait       = Poppette
+|release date       = 2019-09-25
+|release version    = 2.3.2
+|island(s)          = {{IslandsList|Psychic Island|Magical Nexus|Mirror Psychic Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Periscorp|Mountain Morsel|Yum Yum Tree|Barbloo Statue}}
+|liked by           = {{LikesList|Periscorp|Boo'qwurm|Rare Poppette|Epic Phangler}}
+|orb incubation time= {{TransposeTime}}
+|transpose price coin= 2,000,000
+|buying price gem   = 150
+|selling price coin = 84,375
+|selling price shard= '''Nexus:'''<br>2,000
+|placement xp       = 5,000
+|monster names      = {{List|infobox=True|Bhurst|Bubbledrum|Bubblerhapsody|Chooee|Durabella|Gelli|Globbina|Hubbabubba|Lumpee|Membrenda|Pinchess}}
+|first discovered   = MikkyMikh
+|rare version       = {{imagelink|Rare Poppette}}
+}}
+{{Quote|Poppette's shiny bubbles may look ready to pop, but be forewarned: this Monster is tougher than a lead balloon! No matter how hard you pinch and poke, the unpoppable Poppette will withstand your efforts. Years of constant prodding have made this once-bubbly Monster more hardened than chewed bubblegum - or bubbledrum, if you will.|Monster Bio}}
+
+==Description==
+'''Poppette''' is a Double-Element [[Magical Monsters|Magical Monster]] that is found on [[Psychic Island]] and [[Magical Nexus]]. It was added on September 25th, 2019, during [[version 2.3.2]]. It is best obtained by breeding [[Toe Jammer]] and [[Theremind]]. By default, its breeding time is 9 hours long. As a Double-Elemental, Poppette does not have a high Coin production. The [[Goals|Goal]] for placing your first Poppette rewards the player with 25,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Poppette is obtained by Transposing by spending 2,000,000 {{Coins}} once fed to level 18. Its Transposing time is 1 day, 3 hours long. Unlike Psychic Island, Poppette does not produce currency on Magical Nexus.
+
+==Song==
+Audio Sample:
+[[File:Poppette Memory Sample.mp3]]
+
+Instrument: Dragon Dance Ensemble (tanggu/crash cymbal)
+
+Poppette plays the sound of a tanggu, along with a tiny crash cymbal layered on top. In the concept art of Poppette, the instrument was called Dragon Dance Drums. On Psychic Island, Poppette plays its part during the verse in which [[Kayna]] and [[Oaktopus]] duet.
+
+{{VSTHeader}}
+VST: PLAY<br/>
+Sound library: EastWest Stormdrum 3<br/>
+Path: Big Drums<br/>
+Preset: Dragon Ens Hits 1 Fullmix
+
+==Breeding==
+'''Poppette''' can be bred with the elements [[Water]] ({{Water}}) and [[Psychic]] ({{Psychic}}). The breeding combinations include:
+{{BreedingCombo|Toe Jammer|Theremind}}
+Note that breeding a Double-Element Psychic Elemental is not a guaranteed success, as with all other Fire/Magical Double-Elementals.
+
+Poppette can also be bred in a breeding failures. Some combinations that result in a Poppette in a breeding failure include:
+{{BreedingCombo|Poppette|Rare Poppette}}
+(Best choice, 100% chance of a Poppette if [[Rare Poppette]] is unavailable)
+{{BreedingCombo|Poppette|Gloptic}}
+(Good choice, very small chance of getting Gloptic. Can also result in [[Epic Bowhead]] if available.)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Potbelly|Tapricorn}}
+{{UsedInBreeding/Entry|Potbelly|Rare Tapricorn}}
+{{UsedInBreeding/Entry|Kayna|Periscorp}}
+{{UsedInBreeding/Entry|Kayna|Rare Periscorp}}
+{{UsedInBreeding/Entry|Flowah|Gloptic}}
+{{UsedInBreeding/Entry|Flowah|Rare Gloptic}}
+{{UsedInBreeding/Entry|Rooba|Epic Flowah}}
+{{UsedInBreeding/Entry|Gloptic|Epic Bowhead}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Poppette|Periscorp|9||Mountain Morsel|10||Yum Yum Tree|18||Barbloo Statue|13|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Poppette|Periscorp||Boo'qwurm||Rare Poppette||Epic Phangler|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 6|  7|  9| 10| 12|  490
+| 9| 11| 13| 15| 18|  770
+|14| 17| 21| 24| 28|1,190
+|19| 23| 28| 33| 38|1,575
+|24| 30| 36| 42| 48|1,960
+|29| 36| 43| 50| 58|2,345
+|34| 42| 51| 59| 68|2,730
+|39| 48| 58| 68| 78|3,150
+|44| 55| 66| 77| 88|3,535
+|49| 61| 73| 85| 98|3,920
+|54| 67| 81| 94|108|4,305
+|59| 73| 88|103|118|4,690
+|64| 80| 96|112|128|5,110
+|69| 86|103|120|138|5,495
+|74| 92|111|129|148|5,885
+|78| 97|117|136|156|6,179
+|81|101|121|141|162|6,424
+|83|103|124|145|166|6,608
+|85|106|127|148|170|6,743
+|86|107|129|150|172|6,817
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Plixie|3}}
+{{ZappingEggs|Vessels|end=True|Repatillo|2|Sneyser|1|Bowhead|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+PoppetteIdle.gif|[[Idle Animations|Idle animation]]
+MutedPoppette.gif|[[Mute]]d Poppette
+Poppette Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Concept Art===
+<gallery>
+Poppette Concept Art.png|Concept art
+</gallery>
+
+==Notes==
+*Poppette's name may potentially come from a play on "'''pop it'''," due to how its body is covered in bubbles that many monsters have attempted to pop. It could also be "'''pop'''" and the diminutive suffix "-'''ette'''". 
+*Poppette may be inspired by Adventure Time's Lumpy Space Princess on account of the nicknames of "Pinchess" and its overall lumpy and bored design.
+
+{{Navbox Monsters|Magical|Double}}
+[[Category:Psychic Island]]
+[[Category:Psychic Element]]
+[[Category:Double Element Monsters]]
+[[Category:Water Element]]
+[[Category:Magical Monsters]]
+[[Category:Common Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Nexus]]
+[[Category:2 Beds]]
+[[ru:Пузыретта]]

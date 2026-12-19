@@ -1,0 +1,223 @@
+{{Infobox Monster
+|title                 = Shhimmer
+|subtitle              = The Depths Paironormal
+|tab1                  = Major
+|image                 = <gallery>
+Shhimmer (Major).png|Idle
+Shhimmer (Major) Playing.png|Playing
+</gallery>
+|tab2                  = Minor
+|image2                = <gallery>
+Shhimmer (Minor).png|Idle
+Shhimmer (Minor) Playing.png|Playing
+</gallery>
+|element1              = Depths
+|class                 = Paironormal
+|egg                   = {{Egg|Shhimmer}}
+|msm portrait          = Shhimmer (Major)
+|msm portrait 2        = Shhimmer (Minor)
+|release date          = 2025-10-01
+|release version       = 5.0.0
+|available             = Level 9 (Major)<br>Level 22 (Minor)
+|island(s)             = {{IslandsList|Light Island|Mirror Light Island|Paironormal Carnival}}
+|beds required         = 2 <small>(Unpaired)</small><br>4 <br><small>(Paired)</small>
+|size                  = 2x2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|fuguing time          = {{BreedingTime}}
+|fuguing fail time     = 22h
+|likes                 = {{LikesList|Gob|Shrini|Cave Crystal Teleporter|Star Rocks (Light Island)}}
+|transpose price coin  = 100,000
+|buying price gem      = '''Light:'''<br>500
+|buying price gem 2    = '''Paironormal:'''<br>3,500
+|fuguing price starpower= 100
+|selling price coin    = '''Light:'''<br>375,000
+|selling price coin 2  = '''Paironormal:'''<br>2,625,000 (Unpaired)<br>5,250,000 (Paired)
+|costumes              = {{CostumesList|Fructuous Footage}}
+|placement xp          = 220,000
+|monster names         = {{List|infobox=True|Bejool|Hahdahl|Jenka|Kechaete|Schhmurk|ShenShen|Szopela|Tahwni|Urmma|Yahloy}}
+|first discovered      = '''Major:''' King_Cake<br>'''Minor:''' Klop
+}}
+{{Quote|There is a commonly held misconception that the depths of the [[Beyond]] are unfathomably dark. The great, uncharted abyss beyond the [[Monster World]] may yet contain vast expanses of undiscovered cosmic mysteries to the likes of Monster and human alike, but as with all scientific endeavours, the truth is limited to our perception and understanding. The [[Depths Element|Depths]] are in fact alight with gleaming radiance, though nigh imperceptible across the astronomical distances. Gleaming in the darkness is the furtive Shhimmer, a [[Paironormal Monsters|Paironormal]] whose Major and Minor forms evoke the dark, unknowable void of space and the impenetrable profundity of deep water respectively. Its prominently inquisitive eye peers back across the expanse, employing a rotating series of hexagonal waveforms to pierce the boundary between worlds. The Shhimmer's incredibly complex eye boasts a novel form of polarization, granting it the ability to perceive not just light beyond the normal visible spectrum, but to flip between dimensional perspectives. Ironically, its monocular vision means that it lacks Depth perception.|Monster Bio}}
+
+==Description==
+'''Shhimmer''' (/ˈʃːɪm.ɚ/ ''shhim-er'') is the Single-Element [[Paironormal Monsters|Paironormal]] Monster of the [[Depths Element]], with its Major form found on [[Light Island]] and [[Paironormal Carnival]] (Major) and its Minor form found on [[Mirror Light Island]] and [[Paironormal Carnival]] (Minor). It was added alongside [[Scallyrags]], [[Dakktyl]], and [[Jerm]] on October 1st, 2025, during [[version 5.0.0]]. As a Paironormal Monster, its forms are available during different times of the day. When available, it is best obtained by breeding [[Blow't]] and any Triple-Element Monsters. By default, its breeding time is 1 day and 6 hours long. Shhimmer has a high coin production, with an especially high income rate per Bed compared to other Monsters. The [[Goals|Goal]] for placing your first Shhimmer rewards the player with 10 Diamonds ({{Diamonds}}).
+
+On [[Paironormal Carnival]], Shhimmer is obtained by Transposing it for 100,000 Coins ({{Coins}}) when fed to level 18. As a Single-Element Paironormal, Shhimmer has a low [[Starpower]] production. Shhimmer can also be Fugued in the [[Centri-Fugue]] for 100 Starpower ({{Starpower}}) to fill its opposite form. Its successful Fuguing time is 1 day and 6 hours.
+
+==Song==
+Audio sample (Major):  [[File:Shhimmer (Major) Memory Sample.mp3]]
+
+Audio sample (Minor):  [[File:Shhimmer (Minor) Memory Sample.mp3]]
+
+Instrument: Ceng-ceng
+
+Shhimmer contributes to the song by playing a ceng-ceng noise. The Major form bends the pitch of the sound downwards, and plays more periodically, while the Minor form has a more so reversed sound, followed by shorter ceng-ceng noises in a more frantic rhythm. A ceng-ceng is a type of cymbals from Indonesia, used in the gamelan ensemble.
+
+{{VSTHeader}}
+VST: Opus<br>
+Sound library: EastWest Hollywood Fantasy Percussion<br>
+Preset: Ceng Ceng
+;Effect(s)
+VST: kHs Chorus
+
+Shhimmer also uses a pitch bending effect that has yet to be discovered.
+
+==Breeding==
+Shhimmer's forms are available during different times of the day, with its Major form being available from 6:00 AM to 8:00 PM (local time), while its Minor form is available from 6:00 PM to 8:00 AM (local time).
+
+When available, Shhimmer can be bred using [[Blow't]] and any Triple-Elemental Monster on Light Island.
+
+Note that these breeding possibilities are not guaranteed to produce a Shhimmer.
+{{BreedingCombo|Blow't|Sooza|Top}}
+{{BreedingCombo/Entry|Blow't|Spytrap|note=Can also result in a [[Whiz-bang]] or a [[Rare Whiz-bang]] if either are available}}
+{{BreedingCombo/Entry|Blow't|TooToo}}
+{{BreedingCombo/Entry|Blow't|Fiddlement|End}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+:''Of these, Blow't + [[Spytrap]] and Blow't + [[Sooza]] are two of the best choices. While Spytrap has a shorter breeding time than Sooza, Blow't + Spytrap may result in a Blow't, whereas Blow't + Sooza would only result with a Sooza as failure. Spytrap's egg, however can be disposed to [[Glowl#Revitalizing|Glowl's Vessel]], which is the cheapest Vessel, compared to Sooza's and other Triple-Element combinations. Blow't + Spytrap however, can also result in a [[Whiz-bang]] or a [[Rare Whiz-bang]] if either are available. If either of these Monsters are available, use [[TooToo]] or [[Fiddlement]] instead.''
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Hairionette|eRmA gUrDy}}
+{{UsedInBreeding/Entry|Owlesque|The Inflatterer}}
+{{UsedInBreeding/Entry|Arcorina|Vawk}}
+{{UsedInBreeding/Entry|Scallyrags|Galymph}}
+{{UsedInBreeding/Entry|Raqsoun|Unklaw}}
+{{UsedInBreeding/Entry|Dakktyl|Illoost}}
+{{UsedInBreeding/Entry|Jerm|STRingmaster}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Shhimmer|Gob|9||Shrini|17||Cave Crystal Teleporter|10||Star Rocks|12|{{LikesIslands|mystery=true}}|starrocks=Light Island}}
+
+''Note: on [[Paironormal Carnival]], Shhimmer does not have any likes. Placing these Decorations near Shhimmer will not affect the Currency it generates.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Shhimmer|Fructuous Footage|SkyPainting}}<br>{{Paironormal|Major}}||40 {{Diamonds}}||75,000 {{Coins}}||June 25th, 2026<br>{{Version|5.4.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|CoinsAndStarpower}}
+====Light Island====
+{{IncomeTable|Coins
+|17|21|25|29|34|7,156
+|27|33|40|47|54|11,245
+|42|52|63|73|84|17,379
+|56|70|84|98|112|23,002
+|70|87|105|122|140|28,625
+|84|105|126|147|168|34,248
+|98|122|147|171|196|39,871
+|113|141|169|197|226|46,005
+|127|158|190|222|254|51,628
+|141|176|211|246|282|57,251
+|155|193|232|271|310|62,874
+|169|211|253|295|338|68,497
+|184|230|276|322|368|74,631
+|198|247|297|346|396|80,254
+|212|265|318|371|424|85,952
+|223|278|334|390|446|90,250
+|232|290|348|406|464|93,824
+|239|298|358|418|478|96,507
+|244|305|366|427|488|98,476
+|247|308|370|432|494|99,599
+}}
+====Major Paironormal Carnival====
+{{IncomeTable/Starpower
+|1|3|2
+|1.05|3.15|2
+|1.1|3.3|2
+|1.15|3.45|2
+|1.2|3.6|2
+|1.25|3.75|2
+|1.3|3.9|2
+|1.35|4.05|2
+|1.4|4.2|2
+|1.45|4.35|3
+|1.5|4.5|3
+|1.55|4.65|3
+|1.6|4.8|3
+|1.65|4.95|3
+|1.7|5.1|3
+|1.75|5.25|3
+|1.8|5.4|3
+|1.85|5.55|3
+|1.9|5.7|3
+|2|6|4
+}}
+====Minor Paironormal Carnival====
+Minor Shhimmer, like all other minor Paironormals on [[Paironormal Carnival]] Minor Mode, will produce [[Wildcards]] ({{Wildcards}}), with the chances of producing a Wildcard per day increasing by adding more Single-Element Monsters to the group.
+{{IncomeTable/Wildcard|1.8|2.7|3.3|3.7|4|4.3|4.5|4.7|4.9|5.1|5.3|5.4|5.5|5.6|5.8|5.9|6|6|6|6}}
+
+===Feeding Monsters===
+{{Feeding|22}}
+
+==Gallery==
+===In-Game===
+====Major====
+<gallery>
+ShhimmerIdle (Major).gif|[[Idle Animations|Idle animation]]
+MutedShhimmer (Major).gif|[[Mute]]d Shhimmer
+Shhimmer Discovery Screen (Major).png|[[Discovery Screens|Discovery Screen]]
+Sticker 20 (Sticker Symphony).png|Sticker 20 (Sticker Symphony)
+</gallery>
+====Minor====
+<gallery>
+ShhimmerIdle (Minor).gif|[[Idle Animations|Idle animation]]
+MutedShhimmer (Minor).gif|[[Mute]]d Shhimmer
+Shhimmer Discovery Screen (Minor).png|[[Discovery Screens|Discovery Screen]]
+Sticker 25 (Winter Stickerland).png|Sticker 25 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Shhimmer Release Promo.png|Release Promo
+Shhimmer (Major & Minor).png|Both forms of Shhimmer together
+Shhimmer Teaser.jpg|Shhimmer's eye being teased in the Anniversary Month 2025 Kickoff
+Shhimmer (Major) (Old Fankit Error).png|The old Fankit image of Major Shhimmer with its right tendons missing and unfinished shading on the legs
+</gallery>
+
+==Notes==
+*Shhimmer's name is a portmanteau of the word "shimmer", meaning to shine tremendously with light, and "shh", an onomatopoeia of crashing.
+**Its name may also derive from the word "mantis shrimp" as Minor Shhimmer resembles this crustacean.
+*Shhimmer was the last [[Paironormal Monsters|Paironormal]]:
+**to be released on a [[Magical Islands|Magical Island]].
+**as a Single-Element Monster to be added to the game.
+*Shhimmer was teased at the end of the 13th Anniversary Month Kickoff video, and later on in the Department of Monstrous Anomalies: "Shrill Fairgrounds" report. The report would provide a brief audio clip of its Major Form's sound.<ref>[https://www.youtube.com/watch?v=djwbcLDJgYM]</ref>
+*Shhimmer is the only [[Paironormal]] Monster:
+**to be released after its respective island's [[Titansoul]].
+**to share a breeding combination with another Monster, that being [[Whiz-bang]] and [[Rare Whiz-bang]].
+**and Monster overall to be added to a new Island and an existing Island on the same day.
+*Shhimmer's Minor form is based on a [[wikipedia:Mantis shrimp|Mantis shrimp]]<ref>https://www.youtube.com/watch?v=9xZ1C0ZWAiA&t=803s</ref>, while its Major form is based on a flatworm.
+*The floating eye that appears when the Major form plays is that of the Minor and vice versa.
+*Shhimmer's Major form in the [[Fan Kit]] was missing the tendons on the right side of its front body, along with having unfinished shading on the legs. This was later fixed. A similar situation would occur where Major Shhimmer had some of the tendons on both sides of its body disconnected on its sticker, which has yet to be fixed.
+*Shhimmer's Major form's playing animations on Light Island and Paironormal Carnival are the same. This is the first time two of a Common Monster's animations have been the same since Gold Island Punkleton and Yool.
+*Shhimmer absorbs food like a Venus flytrap.<ref>https://www.youtube.com/watch?v=5IFcCQ-9T2k</ref>
+
+* Shhimmer's Major form's color palette is inspired by [[Light Island]] while Minor Shhimmer's color palette is inspired by [[Party Island]], the island that merged with [[Mirror Light Island]].
+
+* On Minor Paironormal Carnival, Minor Shhimmer's Idle animation is bugged, only showing half of the animation and then looping.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Paironormal|Single}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Depths Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Light Island]]
+[[Category:Paironormal Carnival]]
+[[Category:Paironormal Monsters]]
+[[Category:2 Beds]]
+[[Category:4 Beds]]
+[[Category:Single Element Monsters]]
+[[ru:Мерццаний]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]

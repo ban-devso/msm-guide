@@ -1,0 +1,222 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Wynq
+|image                = <gallery>
+Wynq.png|Normal
+Wynq (Vessel).png|Vessel
+</gallery>
+|element1             = Water
+|element2             = Cold
+|element3             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Wynq}}
+|msm portrait         = Wynq
+|release date         = 2019-06-19
+|release version      = 2.3.0
+|available            = Level 9
+|island(s)            = {{IslandsList|Fire Oasis|Amber Island}}
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Tweedle|Rootitoot|Barrb|Krillby|Candelavra|Ambered Thing|Piney Tree|Bloofi Tree}}
+|liked by             = {{LikesList|Tweedle|Candelavra|Ziggurab|Flum Ox|Rare Wynq|Rare Rootitoot|Rare Drummidary|Rare Tuskski|Epic Kayna|Epic Thrumble|Epic Yelmut|Epic Tiawa}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 100
+|buying price relics 2= '''Amber:'''<br>20
+|fill price gem       = 1,320
+|fill price wildcard  = 46
+|selling price relic  = '''Amber:'''<br>10
+|selling price coin   = 225,000
+|costumes             = {{CostumesList|Ranch Dressing|Loopy Loupes}}
+|placement xp         = 18,000
+|monster names        = {{List|infobox=True|Clopsie|Eayan|Jumby|Shrimpi|Lunk|Ojo|Plankie|Skeye|Thynq|Toothiefruttie}}
+|first discovered     = Jake
+|rare version         = {{Imagelink|Rare Wynq}}
+|epic version         = {{Imagelink|Epic Wynq}}
+|dawn of fire version = {{Imagelink/DoF|Wynq|Young}}
+}}
+{{Quote|Where does a Wynq's hair end and its beard begin? The Monster world may never know. All that we can say for certain is that the Wynq's furry-yet-feathered coat of "furthers" is the envy of all follicularly-challenged Monsters!|Monster Bio}}
+
+==Description==
+'''Wynq''' is a Triple-Element [[Fire Monsters|Fire Monster]] found on [[Fire Oasis]] and [[Amber Island]]. It was added on June 19th, 2019, during the {{Version|2.3.0}} Fire Oasis update. It is best obtained by breeding [[Boskus]] and [[Toe Jammer]]. By default, its breeding time is 20 hours long. As a Fire Triple-Elemental, Wynq has decent Coin production, though [[Sneyser]] is recommended. The [[Goals|Goal]] for placing your first Wynq rewards the player with 50,000 Coins ({{Coins}}) and 3 Relics ({{Relics}}).
+
+On [[Amber Island]], Wynq is only available at select times. When available, it is obtained by purchasing in the Market for 20 {{Relics}} as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Fire Triple-Elemental, Wynq has decent Relic production.
+
+==Song==
+Audio Sample:
+[[File:Wynq Memory Sample.mp3]]
+
+Voice actors: [[Dave Kerr]] ([[Fire Oasis|Oasis]]), [[Tom Meikle]] ([[Amber Island|Amber]])
+
+Wynq sounds a lot more raspy than its Dawn of Fire version. It says, "Rum diddly dum dum".
+
+==Breeding==
+'''Wynq''' requires the elements of Water, Cold and Fire. Breeding combinations are as follows:
+{{BreedingCombo|Maw|Kayna|Top}}
+{{BreedingCombo/Entry|Boskus|Toe Jammer}}
+{{BreedingCombo/Entry|Phangler|Mammott|End}}
+:''Of these, [[Boskus]]+[[Toe Jammer]] is the best combination, as failing and breeding a Toe Jammer lets you retry the combo almost instantly. [[Maw]]+[[Kayna]] is a close second, because it has low average times in case of failure.''
+
+Wynq can also be bred in a breeding failures. Some combinations that result in a Wynq in a breeding failure include:
+{{BreedingCombo|Wynq|Sneyser|Top}}
+{{BreedingCombo/Entry|Wynq|Rare Wynq|End}}
+(Best choices, 100% chance of a Wynq if [[Rare Wynq]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Tweedle|Sneyser}}
+{{UsedInBreeding/Entry|Tweedle|Rare Sneyser}}
+{{UsedInBreeding/Entry|Maw|Spurrit}}
+{{UsedInBreeding/Entry|Maw|Rare Spurrit}}
+{{UsedInBreeding/Entry|Congle|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Congle|Rare Mammott}}
+{{UsedInBreeding/Entry|Woolabee|Rare Kayna}}
+{{UsedInBreeding/Entry|Woolabee|Rare Mammott}}
+{{UsedInBreeding/Entry|Whaddle|Rare Kayna}}
+{{UsedInBreeding/Entry|Whaddle|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Pango|Epic Quibble}}
+{{UsedInBreeding/Entry|Quibble|Epic Glowl}}
+{{UsedInBreeding/Entry|Glowl|Epic Mimic}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Wynq|Tweedle|4|{{LikesIslands|Fire Oasis}}|Krillby|9|{{LikesIslands|Amber Island}}|Barrb|9|{{LikesIslands|Amber Island}}|Candelavra|9|{{LikesIslands|Amber Island}}|Rootitoot|9|{{LikesIslands|Amber Island|mystery=true}}|Ambered Thing|22|{{LikesIslands|Fire Oasis}}|Piney Tree|13|{{LikesIslands|Fire Oasis}}|Bloofi Tree|12|{{LikesIslands|Fire Oasis|mystery=true}}}}
+
+''Note: On Amber Island, all of Wynq's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Wynq's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Wynq|Tweedle|{{LikesIslands|Fire Oasis}}|Ziggurab|{{LikesIslands|Amber Island}}|Flum Ox|{{LikesIslands|Amber Island}}|Candelavra|{{LikesIslands|Amber Island}}|Rare Wynq||Rare Rootitoot|{{LikesIslands|Amber Island}}|Rare Drummidary|{{LikesIslands|Amber Island}}|Rare Tuskski|{{LikesIslands|Amber Island}}|Epic Kayna||Epic Thrumble|{{LikesIslands|Amber Island}}|Epic Yelmut|{{LikesIslands|Amber Island}}|Epic Tiawa|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Wynq|Ranch Dressing|Creator}}||25,000 {{Coins}}||18,750 {{Coins}}<br>1 {{Relics}}||September 1st, 2022<br>{{Version|3.7.0}}
+|-
+|{{Imagelink|Wynq|Loopy Loupes|Perplexplore}}||25 {{Diamonds}}||45,875 {{Coins}}<br>1 {{Relics}}||May 14th, 2025<br>{{Version|4.8.2}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Deedge|1|Bowgart|4|Pummel|4|Floogull|1|Woolabee|1|Tapricorn|1|Quibble|6|Maw|6|Glowl|3|Boskus|3|Squot|1|Kayna|2}}
+{{DiamondFilling|Amber|1,320|46}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire Oasis====
+{{IncomeTable|Coins
+|16|20|24|28|32|7,118
+|25|31|37|43|50|11,185
+|39|48|58|68|78|17,286
+|52|65|78|91|104|22,879
+|65|81|97|113|130|28,472
+|78|97|117|136|156|34,065
+|91|113|136|159|182|39,568
+|105|131|157|183|210|45,759
+|118|147|177|206|236|51,352
+|131|163|196|229|262|56,945
+|144|180|216|252|288|62,538
+|157|196|235|274|314|68,131
+|171|213|256|299|342|74,232
+|184|230|276|322|368|79,825
+|197|246|295|344|394|85,493
+|207|258|310|362|414|89,768
+|215|268|322|376|430|93,323
+|221|276|331|386|442|95,992
+|226|282|339|395|452|97,950
+|228|285|342|399|456|99,027
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.64|2.05|2.46|2.87|3.28|2
+|1.76|2.20|2.64|3.08|3.52|2
+|1.82|2.28|2.73|3.19|3.64|2
+|1.88|2.35|2.82|3.29|3.76|2
+|1.95|2.44|2.93|3.41|3.90|2
+|2.02|2.53|3.03|3.54|4.04|2
+|2.09|2.61|3.14|3.66|4.18|2
+|2.16|2.70|3.24|3.78|4.32|3
+|2.24|2.80|3.36|3.92|4.48|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.75|3.44|4.13|4.81|5.50|3
+|2.84|3.55|4.26|4.97|5.68|3
+|2.94|3.68|4.41|5.15|5.88|3
+|3.05|3.81|4.58|5.34|6.10|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+}}
+{{DiamondFilling|Amber|1,320}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Galvana|2}}
+{{ZappingEggs|Vessels|end=True|Ziggurab|1|Repatillo|1|Rootitoot|1|Woolabee|1|Edamimi|2|Tiawa|2|Sneyser|1|Candelavra|1|Bowhead|1|Tuskski|1}}
+
+==Gallery==
+===In-Game===
+<gallery>
+WynqIdle.gif|[[Idle Animations|Idle animation]]
+MutedWynq.gif|[[Mute]]d Wynq
+Wynq Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 5 (Summery Stickers).png|Sticker 5 (Summery Stickers)
+Sticker 72 (Summery Stickers).png|Sticker 72 (Summery Stickers)
+</gallery>
+===Concept Art===
+<gallery>
+Fire Monsters Concept Art.png|Various concepts of Wynq
+Wynq (Ranch Dressing) Concept Art.png|Concept art for Wynq's Ranch Dressing costume
+</gallery>
+
+===Parodies===
+<gallery>
+Diary of a Wimpy Kid Book Parody.jpg|A ''[[wikipedia:Diary of a Wimpy Kid|Diary of a Wimpy Kid]]'' parody: Diary of a Wynq-y Kid
+Chips Ahoy! Food Parody.jpg|A ''[[wikipedia:Chips Ahoy!|Chips Ahoy!]]'' parody: Wynq's Ahoy!
+Cowboy Carter Music Parody.jpg|A ''[[wikipedia:Cowboy Carter|Cowboy Carter]]'' parody: Ranch Dressing
+The Grinch Film Parody (December 2022).jpg|A ''[[wikipedia:The Grinch (film)|The Grinch]]'' parody: The Wynq
+</gallery>
+===Other===
+<gallery>
+Wynq Puppet.jpg|The Wynq puppet from the official [[Fan Kit]]
+</gallery>
+
+==Notes==
+*Wynq's name is a play on the word "wink."
+*Wynq was revealed to be reintroduced in the [[Fire Oasis]] reveal.
+*In Dawn of Fire, the space for Wynq was 3x3. But in the original game, it is 2x2. Similarly, [[Drummidary]] had a 2x2 space in Dawn of Fire, but a 3x3 in the original game.
+**Wynq also has more detailed hair textures than in Dawn of Fire.
+*Wynq is the last Triple-Element Monster to make its appearance on [[Amber Island]].
+*Wynq is the only Triple-Element Monster on Fire Oasis to not play in either of Whaddle's verses.
+*Following the release of Fire Oasis, the Monster Handlers planned 4 more islands (now the [[Magical Islands]]) for Monsters of the [[Fire Element|Fire Element.]] Had these Fire Islands come to fruition, it would have left Wynq as the only Fire Triple monster from the original [[Fire Islands]] to not go to another island.
+
+{{Navbox Monsters|Fire|Triple}}
+[[Category:Fire Monsters]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Amber Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Collaborations]]
+[[Category:Monsters with Costumes]]
+[[Category:3 Beds]]
+[[ru:Винкер]]

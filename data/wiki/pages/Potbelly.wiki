@@ -1,0 +1,319 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Potbelly
+|image               = Potbelly.png
+|element1            = Plant
+|class               = Natural
+|egg                 = {{Egg|Potbelly}}
+|msm portrait        = Potbelly
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Plant Island|Cold Island|Water Island|Earth Island|Shugabush Island|The Colossingum|Gold Island|Fire Haven|Light Island|Psychic Island|Tribal Island|Composer Island|Mirror Plant Island|Mirror Cold Island|Mirror Water Island|Mirror Earth Island|Mirror Light Island|Mirror Psychic Island}}
+|available           = Level 9
+|beds required       = 1
+|size                = 1 x 1
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|T-Rox|Congle|Reedling|Phangler|Spytrap|Shugarock|Eerie Remains|Wild Bagpipe|Bloofi Tree}}
+|liked by            = {{LikesList|T-Rox|Congle|Reedling|Phangler|Spytrap|Rare Potbelly|Rare Noggin|Rare Mammott|Rare Toe Jammer|Rare Tweedle|Rare Kayna}}
+|buying price coin   = 250
+|buying price coin 2 = '''Composer:'''<br>2,000
+|buying price gem 3  = '''Shugabush:'''<br>250
+|buying price gem 4  = '''Colossingum:'''<br>25
+|selling price coin  = 187
+|selling price coin 2= '''Composer:'''<br>1,500
+|costumes            = {{CostumesList|Bowl-Cuttings|Lichenthrope|Soils of Spore|Infamous Mug Pot|1derland Fins|Mean Green|Shopping Spurge|Beauteous Bloom}}
+|placement xp        = 125
+|monster names       = {{List|infobox=True|Audrey|Carnivorti|Caviniti|Daisy|Gafna|Gefen|Prickly|Rooty|Slyth|Tendril|Thorny|Trappy|Tubby|Vino|Vinton|Yababa}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Potbelly}}
+|epic version        = {{Imagelink|Epic Potbelly}}
+|dawn of fire version= {{Imagelink/DoF|Potbelly|Young}}
+|composer version    = {{Imagelink|Potbelly|Composer}}
+}}
+{{Quote|Potbellies are all [[Plant Element|Plant]], and grow like weeds. They are welcome participants in the chorus, so long as they wear their pots and refrain from invading others' space.|Monster Bio}}
+
+==Description==
+'''Potbelly''' is the Single-Element Monster of [[Plant]], and is first unlocked on [[Plant Island]]. It is obtained by purchasing in the Market for 250 Coins ({{Coins}}). By default, its incubation time is 2 hours long. As a Single-Elemental, Potbelly does not have a high Coin production. The [[Goals|Goal]] for placing your first Potbelly rewards the player with 250 Coins ({{Coins}}) and 50 Experience ({{XP}}). Additionally, placing a Potbelly on [[Gold Island]] for the first time rewards the player with 1,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:Potbelly Memory Sample.mp3]]
+
+Voice actor: [[Matthew Stewart|Matthew J. Stewart]]
+
+Potbelly sings "bap" or "bawmp." One of the voices frequently takes a solo line, riffing on the other voice's steady line. On [[Fire Haven]], it sings "shicka bawmp" instead of just "bawmp." This is currently the only Island where it does this.
+
+Potbelly's vocals range from A#2 to D4, making it a baritone.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Plant Island|size=80px}}<br>[[Plant Island]]
+|
+*'''Track 1:''' G, A♭ G, G, F G E♭ C
+*'''Track 2:''' F F E♭ C, F F E♭
+|-
+|{{Cold Island|size=80px}}<br>[[Cold Island]]
+|
+*'''Track 1:''' E, F# E, D#, D# E D# E
+|-
+|{{Water Island|size=80px}}<br>[[Water Island]]
+|
+*'''Track 1:''' F#, F#, G# G# G F# F, F#, F#, G#
+|-
+|{{Earth Island|size=80px}}<br>[[Earth Island]]
+|
+*'''Track 1:''' G, A♭, G G
+*'''Track 2:''' G, A♭, G, F, G, A♭, G G
+|-
+|{{Fire Haven|size=80px}}<br>[[Fire Haven]]
+|
+*'''Track 1:''' B♭, B♭ B♭ B♭, B♭ B♭ B♭, B♭ B♭ C B♭ (2x)
+|-
+|{{Light Island|size=80px}}<br>[[Light Island]]
+|
+*'''Track 1:''' D, D, D D D D (4x)
+*'''Track 2:''' E♭, E♭, E♭ E♭ E♭ E♭ (2x) D, D, D D D D (2x)
+*'''Track 3:''' C, C, C C C C (2x) D, D, D D D D (2x)
+|-
+|{{Psychic Island|size=80px}}<br>[[Psychic Island]]
+|
+*'''Track 1:''' C, C, C C B C (2x)
+|-
+|{{Shugabush Island|size=80px}}<br>[[Shugabush Island]]
+|
+*'''Track 1:''' B, C C B A, A, C C B G
+|-
+|{{Tribal Island|size=80px}}<br>[[Tribal Island]]
+|
+*'''Track 1:''' G, G, F G E♭, G, G, F G
+|-
+|{{Gold Island|size=80px}}<br>[[Gold Island]]
+|
+*'''Track 1:''' A, A G, D, D C#, B, B A A
+|}
+Commas indicate when a Monster stops singing in the middle of their track.
+
+==Breeding==
+{{Main|Breeding}}
+Being a Single-Elemental Natural, Potbelly has no specific breeding combination. Instead, it must be purchased in the [[Market]] at level 9 for 250 Coins ({{Coins}}). After a Potbelly is owned, another Potbelly may be bred as a result of breeding failure while trying to breed a Potbelly with another Monster that isn't a Natural Single-Elemental. Although any other Monster may be used, combinations using a Quad-Elemental will result in a Potbelly 100% of the time. Examples of this include:
+{{BreedingCombo|Entbrat|Potbelly|Top}}
+{{BreedingCombo/Entry|Deedge|Potbelly|note=This combination can only be used on [[Cold Island]] and not [[Shugabush Island]].}}
+{{BreedingCombo/Entry|Shellbeat|Potbelly}}
+{{BreedingCombo/Entry|Quarrister|Potbelly}}
+{{BreedingCombo/Entry|Tring|Potbelly}}
+{{BreedingCombo/Entry|Blow't|Potbelly|note=Can also result in an [[Epic Tiawa]] if available}}
+{{BreedingCombo/Entry|Gloptic|Potbelly|note=Can also result in an [[Epic Edamimi]] if available|End}}
+
+On [[Shugabush Island]], Potbelly must either be purchased with Diamonds or teleported from any of the Natural Islands (It cannot be teleported from the Fire or Magical Islands.) it is found once it reaches level 15. After a Potbelly is owned on Shugabush Island, another Potbelly may be bred as a result of breeding failure while trying to breed a [[Shugabass]], which has only one combination:
+{{BreedingCombo|Shugabush|Potbelly}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant; and much like most Rares, a Potbelly can breed with its Rare variant in all Islands where it is at excluding Shugabush Island, which will always result in another Potbelly. However, it works the same as if using a Quad-Elemental, therefore never resulting in another Rare Potbelly.
+{{BreedingCombo|Potbelly|Rare Potbelly}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Doubles -->
+{{UsedInBreeding/Entry|Noggin|Shrubb}}
+{{UsedInBreeding/Entry|Noggin|Rare Shrubb}}
+{{UsedInBreeding/Entry|Mammott|Furcorn}}
+{{UsedInBreeding/Entry|Mammott|Rare Furcorn}}
+{{UsedInBreeding/Entry|Toe Jammer|Oaktopus}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Oaktopus}}
+{{UsedInBreeding/Entry|Tweedle|Dandidoo}}
+{{UsedInBreeding/Entry|Tweedle|Rare Dandidoo}}
+{{UsedInBreeding/Entry|Kayna|Flowah}}
+{{UsedInBreeding/Entry|Kayna|Rare Flowah}}
+{{UsedInBreeding/Entry|Fluoress|Gob}}
+{{UsedInBreeding/Entry|Fluoress|Rare Gob}}
+{{UsedInBreeding/Entry|Theremind|Bonkers}}
+{{UsedInBreeding/Entry|Theremind|Rare Bonkers}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Drumpler|Clamble}}
+{{UsedInBreeding/Entry|Drumpler|Rare Clamble}}
+{{UsedInBreeding/Entry|Fwog|Pummel}}
+{{UsedInBreeding/Entry|Fwog|Rare Pummel}}
+{{UsedInBreeding/Entry|Maw|Bowgart}}
+{{UsedInBreeding/Entry|Maw|Rare Bowgart}}
+{{UsedInBreeding/Entry|Pango|Thumpies}}
+{{UsedInBreeding/Entry|Pango|Rare Thumpies}}
+{{UsedInBreeding/Entry|Quibble|Spunge}}
+{{UsedInBreeding/Entry|Quibble|Rare Spunge}}
+{{UsedInBreeding/Entry|Cybop|Reedling}}
+{{UsedInBreeding/Entry|Cybop|Rare Reedling}}
+{{UsedInBreeding/Entry|Stogg|Repatillo}}
+{{UsedInBreeding/Entry|Stogg|Rare Repatillo}}
+{{UsedInBreeding/Entry|Glowl|Barrb}}
+{{UsedInBreeding/Entry|Glowl|Rare Barrb}}
+{{UsedInBreeding/Entry|Phangler|Rootitoot}}
+{{UsedInBreeding/Entry|Phangler|Rare Rootitoot}}
+{{UsedInBreeding/Entry|Boskus|Sooza}}
+{{UsedInBreeding/Entry|Boskus|Rare Sooza}}
+{{UsedInBreeding/Entry|Bulbo|Spytrap}}
+{{UsedInBreeding/Entry|Bulbo|Rare Spytrap}}
+{{UsedInBreeding/Entry|Pluckbill|TooToo}}
+{{UsedInBreeding/Entry|Pluckbill|Rare TooToo}}
+{{UsedInBreeding/Entry|Poppette|Tapricorn}}
+{{UsedInBreeding/Entry|Poppette|Rare Tapricorn}}
+{{UsedInBreeding/Entry|Yuggler|Rooba}}
+{{UsedInBreeding/Entry|Yuggler|Rare Rooba}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|T-Rox|Entbrat}}
+{{UsedInBreeding/Entry|T-Rox|Rare Entbrat}}
+{{UsedInBreeding/Entry|Congle|Deedge}}
+{{UsedInBreeding/Entry|Congle|Rare Deedge}}
+{{UsedInBreeding/Entry|Scups|Shellbeat}}
+{{UsedInBreeding/Entry|Scups|Rare Shellbeat}}
+{{UsedInBreeding/Entry|PomPom|Quarrister}}
+{{UsedInBreeding/Entry|PomPom|Rare Quarrister}}
+{{UsedInBreeding/Entry|Floogull|Tring}}
+{{UsedInBreeding/Entry|Floogull|Rare Tring}}
+{{UsedInBreeding/Entry|Fiddlement|Blow't}}
+{{UsedInBreeding/Entry|Fiddlement|Rare Blow't}}
+{{UsedInBreeding/Entry|Periscorp|Gloptic}}
+{{UsedInBreeding/Entry|Periscorp|Rare Gloptic}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Shugabush|Shugabass}}
+{{UsedInBreeding/Entry|Shugabush|Rare Potbelly}}
+{{UsedInBreeding/Entry|Shugabush|Epic Deedge}}
+{{UsedInBreeding/Entry|Blow't|Epic Tiawa}}
+{{UsedInBreeding/Entry|Gloptic|Epic Edamimi}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Potbelly|T-Rox|7|{{LikesIslands|Plant Island}}|Congle|7|{{LikesIslands|Cold Island}}|Reedling|9|{{LikesIslands|Water Island|Earth Island|Fire Haven}}|Phangler|9|{{LikesIslands|Psychic Island}}|Spytrap|9|{{LikesIslands|Light Island}}|Shugarock|9|{{LikesIslands|Shugabush Island}}|Eerie Remains|14||Wild Bagpipe|7||Bloofi Tree|12|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Potbelly|T-Rox|{{LikesIslands|Plant Island}}|Congle|{{LikesIslands|Cold Island}}|Reedling|{{LikesIslands|Water Island|Earth Island|Fire Haven}}|Phangler|{{LikesIslands|Psychic Island}}|Spytrap|{{LikesIslands|Light Island}}|Rare Potbelly|14=Rare Noggin|15={{LikesIslands|Plant Island|Water Island|Earth Island|Fire Haven}}|16=Rare Mammott|17={{LikesIslands|Plant Island|Cold Island|Earth Island|Light Island|Shugabush Island}}|18=Rare Toe Jammer|19={{LikesIslands|Plant Island|Cold Island|Water Island|Psychic Island}}|20=Rare Tweedle|21={{LikesIslands|Cold Island|Water Island|Earth Island|Fire Haven}}|22=Rare Kayna|23={{LikesIslands|Fire Haven|Light Island|Psychic Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Potbelly|Bowl-Cuttings}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||September 4th, 2020<br>{{Version|3.0.0}}
+|-
+|{{Imagelink|Potbelly|Lichenthrope}}||'''Full'''<br>52 {{Diamonds}}<br>'''Discounted'''<br>35 {{Diamonds}}||65,625 {{Coins}}||September 4th, 2020<br>{{Version|3.0.0}}
+|-
+|{{Imagelink|Potbelly|Soils of Spore}}||'''Full'''<br>15 {{Diamonds}}<br>'''Discounted'''<br>10 {{Diamonds}}||18,750 {{Coins}}||June 23rd, 2021<br>{{Version|3.2.0}}
+|-
+|{{Imagelink|Potbelly|Infamous Mug Pot}}||'''Full'''<br>45 {{Diamonds}}<br>150 {{Medals}}<br>'''Discounted'''<br>30 {{Diamonds}}||56,250 {{Coins}}||June 25th, 2021<br>{{Version|3.2.0}}
+|-
+|{{Imagelink|Potbelly|1derland Fins}}||Complete the [[Anniversary Month]] Sticker Collection.<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||September 2nd, 2026<br>{{Version|5.7.0}}
+|-
+|{{Imagelink|Potbelly|Mean Green|Spooktacle}}||20 {{Diamonds}}||37,500 {{Coins}}||October 16th, 2024<br>{{Version|4.5.0}}
+|-
+|{{Imagelink|Potbelly|Shopping Spurge|Festival of Yay}}||20 {{Diamonds}}||37,500 {{Coins}}||December 8th, 2021<br>{{Version|3.3.3}}
+|-
+|{{Imagelink|Potbelly|Beauteous Bloom|Eggs-Travaganza}}||20 {{Diamonds}}||37,500 {{Coins}}||March 30th, 2022<br>{{Version|3.4.1}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|3|3|4|5|6|18
+|5|6|7|8|10|29
+|7|8|10|12|14|43
+|10|12|15|17|20|58
+|12|15|18|21|24|72
+|14|17|21|24|28|86
+|17|21|25|29|34|101
+|19|23|28|33|38|115
+|22|27|33|38|44|130
+|24|30|36|42|48|144
+|26|32|39|45|52|158
+|29|36|43|50|58|173
+|31|38|46|54|62|187
+|34|42|51|59|68|202
+|36|45|54|63|72|216
+|37|46|55|64|74|226
+|39|48|58|68|78|235
+|40|50|60|70|80|242
+|41|51|61|71|82|247
+|41|51|61|71|82|250
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Dwumrohl|4}}
+{{ZappingEggs|Celestials|Blasoom|20|Plixie|16|Scaratar|16|Syncopite|12|Furnoss|10|Galvana|10|Loodvigg|6}}
+{{ZappingEggs|Vessels|end=True|Kayna|10}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+PotbellyIdle.gif|[[Idle Animations|Idle animation]]
+MutedPotbelly.gif|[[Mute]]d Potbelly
+Potbelly Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Potbelly's Roots.png|A full shot of the roots underneath Potbelly
+Sticker 111 (Winter Stickerland).png|Sticker 111 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Potbelly Concept Art.png|A nearly finished Potbelly
+Potbelly Concept Art 2.png|Another nearly finished Potbelly (notice the golden rings around its neck)
+</gallery>
+===Merchandise===
+<gallery>
+Commonwealth Potbelly Plush.jpg|Commonwealth plush
+PlayMonster Potbelly Figure.png|Unreleased PlayMonster figure
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Potbelly.jpg|[[Meet the Monsters]]
+Potbelly Board Game Promo Card (Spa).png|Promo Card
+Potbelly Board Game Promo Card (Bowl-Cuttings New).png|Promo Card 2
+Potbelly Board Game Concept Art Promo Card.png|Promo Card with concept art
+Potbelly Board Game Concept Art Promo Card 2.png|Promo Card with concept art 2
+Potbelly iOS sticker.gif|Angry Potbelly (iOS [[Stickers|Sticker]])
+Potbelly with Piranha Plant Parody.jpg|Potbelly with a [[wikipedia:Piranha Plant|Piranha Plant]] from ''[[wikipedia:Super Mario|Super Mario]]''.
+Plant Power Day.png|Plant Power Day
+Sheetmusic Potbelly Plant1.png|Sheet music 1
+Sheetmusic Potbelly Plant2.png|Sheet music 2
+</gallery>
+
+==Notes==
+*Potbelly's name is a play on the English word "potbelly," which is a large, round belly. Potbelly has a potbelly stomach, but is also inside a terracotta pot.
+*Potbelly gains an extra track when either [[Shrubb]] or the [[Coloss-Eye|Broken-down Coloss-Eye]] is placed on [[Plant Island]], where its smaller head sings with Shrubb. This unlocks the opening verse of the song, where [[Punkleton]] and the [[Dipsters]] also gain an extra track.
+*Potbelly is depicted as much smaller in the [[Book of Monsters]] than it actually is when placed. The same situation applies to other Monsters, with [[Scups]] and [[Reedling]] being other notable examples.
+*If you pay close attention to its Water Island track, you can briefly hear a Monster-Handler saying "yeah" at the start of the track.
+*Potbelly is the only [[Natural Monsters|Natural]] Monster to be required by only one [[Wublins|Wublin]], [[Dwumrohl]].
+*It is possible to have a Potbelly in each of the 751 grid spaces on Gold Island. In order to do this, you'll need to hatch 751 Potbellies, which each take 2 hours. You will need to get Crystalline Castles, Mirror Islands, and Hyper-Enhanced Grand Hotels to fit all of the Potbellies on the Natural Islands. It takes a total of 246,072,660 Treats to feed all of the Potbellies. If you do all of this, you end up with 751 Potbellies on Gold Island, which is the most amount of Monsters you can have on an Island (besides the Glowbes).
+*In [https://www.youtube.com/watch?v=Pm1mWAiZYDA a MSM Live episode that was streamed on June 17th, 2023], when asked the question, "If you had to pick one Monster to represent you, which one would it be?" [[Matthew Stewart|Monster-Handler Matt]] stated that it would realistically be Potbelly.
+**This is likely because Matt ''voices'' Potbelly on all of its Islands.
+*In the [[Recording Studio]], on [[Plant Island]], its tracks are reversed relative to where they are played in the song. Despite its second track being played before its first track, it is still displayed as track 2. Whether or not this is intentional is unclear.
+*Potbelly is the successor to [[Lowb]], who was intended to be the Plant Single Elemental but was scrapped due to forming a hard outer shell.
+*Potbelly's first track animation on [[Plant Island]] and its only track animation on [[Cold Island]] are the same.
+
+{{Navbox Monsters|Natural|Single}}
+[[Category:1 Bed]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Cold Island]]
+[[Category:Common Monsters]]
+[[Category:Composer Island]]
+[[Category:Earth Island]]
+[[Category:Fire Haven]]
+[[Category:Gold Island]]
+[[Category:Light Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Natural Monsters]]
+[[Category:Plant Element]]
+[[Category:Plant Island]]
+[[Category:Psychic Island]]
+[[Category:Shugabush Island]]
+[[Category:Single Element Monsters]]
+[[Category:Tribal Island]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Брюшок]]

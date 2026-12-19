@@ -1,0 +1,368 @@
+{{MonsterTabs|DoF}}
+{{Infobar Update|Kayna's Firesight isn't mentioned anywhere in the entire Wiki}}
+{{Infobox Monster
+|title                 = Kayna
+|image                 = <gallery>
+Kayna.png|Normal
+Kayna (Vessel).png|Vessel
+Mysterious Monster.png|Encased
+</gallery>
+|element1              = Fire
+|class                 = Fire Monsters{{!}}Fire
+|egg                   = {{Egg|Kayna}}
+|msm portrait          = Kayna
+|release date          = 2015-08-06
+|release version       = 1.3.5
+|island(s)             = {{IslandsList|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Amber Island|Tribal Island|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|available             = Level 9 / Tribal Level 100
+|beds required         = 1
+|size                  = 2 x 2<br>3 x 3 (''fixed'') on Tribal Island
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Floogull|Woolabee|Oaktopus|TooToo|Pladdie|Peckidna|Flum Ox|Edamimi|Directions to Nowhere|Dragoon Statue|Floofy Nest}}
+|liked by              = {{LikesList|Noggin|Repatillo|Whaddle|Rootitoot|Bulbo|Wimmzies|Flum Ox|Gnarls|Spurrit|Rare Kayna|Rare Noggin|Rare Mammott|Rare Toe Jammer|Rare Potbelly|Rare Tweedle|Rare PongPing|Epic Noggin|Epic Whaddle}}
+|wublin inventory      = {{EggInventoryInfobox}}
+|buying price relics   = 10
+|buying price relics 2 = '''Amber:'''<br>5
+|fill price gem        = 5,200
+|fill price wildcard   = 130
+|selling price coin    = 22,500
+|selling price relic   = '''Amber:'''<br>2
+|costumes              = {{CostumesList|Playground Frostbite|Playground Roseate|Light-Bright|Gobbley Get-Up|Trailblazer|Halleberry Heat}}
+|placement xp          = 1,000
+|monster names         = {{List|infobox=True|Caldera|Chanda|Ember|Infernia|Lavalee|Mauna|Pahaha|Pyroka|Scoria|Vollca}}
+|rare version          = {{Imagelink|Rare Kayna}}
+|dawn of fire version  = {{Imagelink/DoF|Kayna|Young}}
+|playground version    = {{Imagelink|Kayna|Playground}}
+|epic version          = {{Imagelink|Epic Kayna}}
+}}
+{{Quote|The ancient Kayna was long thought lost to an enigmatic event in Monster antiquity. A solitary specimen encased in amber was rescued on [[Tribal Island]]. It's true, but only recently did a new generation of these beings begin to appear, beckoned by the mysterious call of [[Relics]] resonating deep within the world's volcanic core. Now this feisty [[Fire Element|Fire Elemental]] is ready to play its part in restoring the glory of its powerful Element in the Monster World.|Monster Bio on [[Fire Islands|Fire]] and [[Magical Islands]]}}
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show All Bios" data-collapsetext="Hide Other Bios">
+{{Quote|This unknown species has been encased in amber for who knows how long! Let's see if the vibrations of the [[Tribal Island|Tribal]] song can weaken its hold and release it! Now that you mention it, there's something familiar about this Monster... [[My Singing Monsters: Dawn of Fire|like it's been seen before, a long time ago]]...|In-game description before unsealing on [[Tribal Island]]}}
+{{Quote|No discovery has shaken the Monster World quite like that of the Kayna, and with its release, the rekindling of the lost [[Natural Monsters|Natural]] [[Elements|Element]] of [[Fire Element|Fire]]. After becoming reacquainted with its fellow Monsters, this spirited being had a lot of exciting stories and information to share, including remembrances of [[My Singing Monsters: Dawn of Fire|an earlier time]] when the Monster World was [[Continent|new and joined together in great harmony]]. The effect of the amber took quite a toll, though, so you'll need to keep the [[Tribal Island|Tribal]] song alive by [[feeding]] your Monster if you want Kayna's voice to join in!|In-game description after unsealing on [[Tribal Island]]}}
+</div>
+
+==Description==
+'''Kayna''' is the Single-Element Monster of [[Fire Element|Fire]], and is first unlocked on [[Fire Haven]] or [[Tribal Island]]. It was added on August 6th, 2015, during the {{Version|1.3.5}} Tribal Island update, as a special Monster only unlocked at Tribal level 100. It was later added a full-fledged Monster on November 21st, 2018, during the {{Version|2.2.4}} Fire Haven update. It is obtained on Fire and [[Magical Islands]] by purchasing in the Market for 10 Relics ({{Relics}}). On [[Amber Island]], it must be revitalized by zapping eggs after being purchased as a [[Vessels|Vessel]] for 5 Relics ({{Relics}}). By default, its incubation time is 7 hours long. As a Single-Elemental, Kayna does not have a high Coin but it has high Relic production per bed. The [[Goals|Goal]] for placing your first new Kayna rewards the player with 10,000 Coins ({{Coins}}) and 1 Relics ({{Relics}}).
+
+==Song==
+Audio sample:
+[[File:Kayna Memory Sample.mp3]]
+
+Voice actress: [[Sarah Parsons]]
+
+Kayna usually sings "dum diddly dum" or "bum badadadum," with the exception of [[Psychic Island]].
+
+Kayna's contribution to the [[Tribal Island]] song is a repetitive phrase similar to the [[Furcorn]] or [[Tweedle]], starting with "Bum badadadum" and repeats "badadadum" over and over again. It occasionally sings "badadadah." It plays alongside [[Dandidoo]], [[Reedling]], and [[Spunge]].
+
+On [[Fire Haven]], Kayna sings a tune similar to its song on [[Tribal Island]]. It plays alongside [[Floogull]] and [[Glowl]]. It sings "dum badadadum badadadum, badada dum dum dum dum dum, badadadum badadadum, badada dum dum dum dum."
+
+On [[Fire Oasis]], Kayna sings alongside [[Wynq]] and [[Cherubble]] after [[Tweedle]] and [[Glowl]] sing a duet. It sings "Dum diddly dum dum, dum diddly dum dum, dum diddly dum dum duuuum! Dum diddly dum dum, dum diddly dum dum, dum diddly dum dum dum."
+
+On [[Light Island]], Kayna sings "Dum diddly dum dum dum dum" in different tones throughout the entire song.
+
+On [[Psychic Island]], Kayna sings alongside [[Phangler]] and [[Oaktopus]]. It sings "Daaaaaa, daaaaaa, da. Da, daaaaaaaaaa, daaaaaa, da. Da, daaaaaaaaaa, daaaaaa, da. Da, daaaaaaaaaa" in a sort of whimsical tone.
+
+On [[Faerie Island]], Kayna sings in a way similar to its sound on [[Fire Oasis]]. It sings near the end of the song after [[Cantorell]] and [[HippityHop]]. It sings "Dum diddly dum dum, da dum duuuum. Dum, dum, diddly dum dum, dum duuuuuuuum." It sings this in a mesmerized voice while doing a dance and lifting its feet.
+
+On [[Bone Island]], Kayna sings on its own at first, before being joined by [[Toe Jammer]] and [[Fwog]]. It sings "Bum badadadum bum bum badadadum bum bum badadabum bum bum badadadum" twice during its parts, with the second time sounding a pitch higher at the end than the first.
+
+On [[Amber Island]], Kayna sings for the beginning with [[Glowl]], [[Thrumble]], and [[Ziggurab]]. It continues on into the part with [[Yelmut]] and picks back up during [[Sooza]]'s second track. It sings "Ba-da-da-dum-dum-dum, ba-da-da-dum," gradually lowering in pitch, and the second part is "Ba-da-da-dum, ba da-da-dum-dum-dum."
+
+==Breeding==
+Being a Single-Elemental, Kayna has no specific breeding combination. Instead, it is purchasable in the [[Market]] at level 9. On Tribal Island, it is unlocked after the tribe has reached level 100. On Amber Island, it must be bought from the Market as an inactive vessel that must be woken up. After a Kayna is owned, another Kayna may be bred as a result of breeding failure while trying to breed a Kayna with another Monster. Although any other Monster may be used, combinations using a Quad-Elemental will result in a Kayna almost every time. However, unlike with Natural Singles, these combinations still have a chance to result in a Quad Elemental. Examples of this include: 
+{{BreedingCombo|Tring|Kayna|Top}}
+{{BreedingCombo/Entry|Sneyser|Kayna}}
+{{BreedingCombo/Entry|Blow't|Kayna|note=Can also result in an [[Epic Yelmut]] if available}}
+{{BreedingCombo/Entry|Gloptic|Kayna|note=Can also result in an [[Epic Bisonorus]] if available}}
+{{BreedingCombo/Entry|Pladdie|Kayna|note=Can also result in an [[Epic Krillby]] if available}}
+{{BreedingCombo/Entry|Plinkajou|Kayna|note=Can also result in an [[Epic Flum Ox]] if available|End}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant; and much like most Rares, a Kayna can breed with its Rare variant, which will always result in another Kayna. Also note any combination with Kayna will never result in a Rare Kayna.
+{{BreedingCombo|Kayna|Rare Kayna}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Doubles -->
+{{UsedInBreeding/Entry|Noggin|Stogg}}
+{{UsedInBreeding/Entry|Noggin|Rare Stogg}}
+{{UsedInBreeding/Entry|Potbelly|Flowah}}
+{{UsedInBreeding/Entry|Potbelly|Rare Flowah}}
+{{UsedInBreeding/Entry|Tweedle|Glowl}}
+{{UsedInBreeding/Entry|Tweedle|Rare Glowl}}
+{{UsedInBreeding/Entry|Toe Jammer|Phangler}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Phangler}}
+{{UsedInBreeding/Entry|Mammott|Boskus}}
+{{UsedInBreeding/Entry|Mammott|Rare Boskus}}
+{{UsedInBreeding/Entry|Fluoress|Pluckbill}}
+{{UsedInBreeding/Entry|Fluoress|Rare Pluckbill}}
+{{UsedInBreeding/Entry|Theremind|Yuggler}}
+{{UsedInBreeding/Entry|Theremind|Rare Yuggler}}
+{{UsedInBreeding/Entry|Floot Fly|Wimmzies}}
+{{UsedInBreeding/Entry|Floot Fly|Rare Wimmzies}}
+{{UsedInBreeding/Entry|Clackula|Hawlo}}
+{{UsedInBreeding/Entry|Clackula|Rare Hawlo}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Shrubb|Repatillo}}
+{{UsedInBreeding/Entry|Shrubb|Rare Repatillo}}
+{{UsedInBreeding/Entry|Cybop|Floogull}}
+{{UsedInBreeding/Entry|Cybop|Rare Floogull}}
+{{UsedInBreeding/Entry|Dandidoo|Barrb}}
+{{UsedInBreeding/Entry|Dandidoo|Rare Barrb}}
+{{UsedInBreeding/Entry|Maw|Wynq}}
+{{UsedInBreeding/Entry|Maw|Rare Wynq}}
+{{UsedInBreeding/Entry|Quibble|Whaddle}}
+{{UsedInBreeding/Entry|Quibble|Rare Whaddle}}
+{{UsedInBreeding/Entry|Pango|Woolabee}}
+{{UsedInBreeding/Entry|Pango|Rare Woolabee}}
+{{UsedInBreeding/Entry|Oaktopus|Rootitoot}}
+{{UsedInBreeding/Entry|Oaktopus|Rare Rootitoot}}
+{{UsedInBreeding/Entry|Poppette|Periscorp}}
+{{UsedInBreeding/Entry|Poppette|Rare Periscorp}}
+{{UsedInBreeding/Entry|Bonkers|Rooba}}
+{{UsedInBreeding/Entry|Bonkers|Rare Rooba}}
+{{UsedInBreeding/Entry|Drumpler|Ziggurab}}
+{{UsedInBreeding/Entry|Drumpler|Rare Ziggurab}}
+{{UsedInBreeding/Entry|Fwog|Thrumble}}
+{{UsedInBreeding/Entry|Fwog|Rare Thrumble}}
+{{UsedInBreeding/Entry|Gob|TooToo}}
+{{UsedInBreeding/Entry|Gob|Rare TooToo}}
+{{UsedInBreeding/Entry|Bulbo|Fiddlement}}
+{{UsedInBreeding/Entry|Bulbo|Rare Fiddlement}}
+{{UsedInBreeding/Entry|HippityHop|Bridg-it}}
+{{UsedInBreeding/Entry|HippityHop|Rare Bridg-it}}
+{{UsedInBreeding/Entry|Squot|Clavi Gnat}}
+{{UsedInBreeding/Entry|Squot|Rare Clavi Gnat}}
+{{UsedInBreeding/Entry|Peckidna|Uuduk}}
+{{UsedInBreeding/Entry|Peckidna|Rare Uuduk}}
+{{UsedInBreeding/Entry|Denchuhs|Banjaw}}
+{{UsedInBreeding/Entry|Denchuhs|Rare Banjaw}}
+{{UsedInBreeding/Entry|Furcorn|Sooza}}
+{{UsedInBreeding/Entry|Furcorn|Rare Sooza}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Reedling|Tring}}
+{{UsedInBreeding/Entry|Reedling|Rare Tring}}
+{{UsedInBreeding/Entry|Congle|Sneyser}}
+{{UsedInBreeding/Entry|Congle|Rare Sneyser}}
+{{UsedInBreeding/Entry|Spytrap|Blow't}}
+{{UsedInBreeding/Entry|Spytrap|Rare Blow't}}
+{{UsedInBreeding/Entry|Tapricorn|Gloptic}}
+{{UsedInBreeding/Entry|Tapricorn|Rare Gloptic}}
+{{UsedInBreeding/Entry|Cantorell|Pladdie}}
+{{UsedInBreeding/Entry|Cantorell|Rare Pladdie}}
+{{UsedInBreeding/Entry|Withur|Plinkajou}}
+{{UsedInBreeding/Entry|Withur|Rare Plinkajou}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Glowl|Gobbleygourd}}
+{{UsedInBreeding/Entry|Glowl|Rare Gobbleygourd}}
+{{UsedInBreeding/Entry|Blow't|Epic Yelmut}}
+{{UsedInBreeding/Entry|Gloptic|Epic Bisonorus}}
+{{UsedInBreeding/Entry|Pladdie|Epic Krillby}}
+{{UsedInBreeding/Entry|Plinkajou|Epic Flum Ox}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Kayna|Floogull|9|{{LikesIslands|Fire Haven|Amber Island}}|Woolabee|9|{{LikesIslands|Fire Oasis|Amber Island}}|TooToo|9|{{LikesIslands|Light Island}}|Oaktopus|9|{{LikesIslands|Psychic Island}}|Pladdie|9|{{LikesIslands|Faerie Island}}|Peckidna|9|{{LikesIslands|Bone Island}}|Flum Ox|9|{{LikesIslands|Amber Island}}|Edamimi|9|{{LikesIslands|Amber Island}}|Directions to Nowhere|9|{{LikesIslands|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island}}|Dragoon Statue|16|{{LikesIslands|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island}}|Floofy Nest|24|{{LikesIslands|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|mystery=true}}}}
+
+Mystery Like ({{Mystery Like}}) of '''Kayna''' varies by Island:
+
+*[[Floofy Nest]] on {{Fire Haven}},{{Fire Oasis}},{{Light Island}},{{Psychic Island}},{{Faerie Island}},{{Bone Island}}
+*[[Woolabee]] on {{Amber Island}}
+
+''Note: Kayna only likes [[Edamimi]] and [[Flum Ox]] on Amber Island, and not on Psychic Island and Bone Island respectively. Also, on Amber Island, all of Kayna's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Kayna's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Kayna|Noggin|{{LikesIslands|Fire Haven|Faerie Island|Bone Island}}|Repatillo|{{LikesIslands|Fire Haven|Amber Island}}|Whaddle|{{LikesIslands|Fire Oasis|Amber Island}}|Rootitoot|{{LikesIslands|Psychic Island|Amber Island}}|Bulbo|{{LikesIslands|Light Island}}|Wimmzies|{{LikesIslands|Faerie Island}}|Flum Ox|{{LikesIslands|Bone Island|Amber Island}}|Gnarls|{{LikesIslands|Bone Island|Amber Island}}|Spurrit|{{LikesIslands|Fire Oasis}}|Rare Kayna||Rare Noggin|{{LikesIslands|Fire Haven|Faerie Island|Bone Island}}|Rare Mammott|{{LikesIslands|Fire Oasis|Light Island|Faerie Island}}|Rare Toe Jammer|{{LikesIslands|Fire Oasis|Psychic Island|Bone Island}}|Rare Potbelly|{{LikesIslands|Fire Haven|Light Island|Psychic Island}}|Rare Tweedle|{{LikesIslands|Fire Haven|Fire Oasis}}|Rare PongPing|{{LikesIslands|Amber Island}}|Epic Noggin|{{LikesIslands|Fire Haven|Faerie Island|Bone Island}}|Epic Whaddle|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Kayna|Playground Frostbite}}||5 {{Diamonds}}||9,375 {{Coins}}<br>1 {{Relics}}||November 10th, 2021<br>{{Version|3.3.2}}
+|-
+|{{Imagelink|Kayna|Playground Roseate}}||10 {{Diamonds}}||18,750 {{Coins}}<br>1 {{Relics}}||September 18th, 2024<br>{{Version|4.4.0}}
+|-
+|{{Imagelink|Kayna|Light-Bright|Festival of Yay}}||20 {{Diamonds}}||37,500 {{Coins}}<br>1 {{Relics}}||December 8th, 2021<br>{{Version|3.3.3}}
+|-
+|{{Imagelink|Kayna|Gobbley Get-Up|Feast-Ember}}||20 {{Diamonds}}||37,500 {{Coins}}<br>1 {{Relics}}||November 10th, 2021<br>{{Version|3.3.2}}
+|-
+|{{Imagelink|Kayna|Trailblazer|Perplexplore}}||20 {{Diamonds}}||37,500 {{Coins}}<br>1 {{Relics}}||May 13th, 2026<br>{{Version|5.4.0}}
+|-
+|{{Imagelink|Kayna|Halleberry Heat|Echoes of Eco}}||20 {{Diamonds}}||37,500 {{Coins}}<br>1 {{Relics}}||April 17th, 2024<br>{{Version|4.2.1}}
+|}
+
+==Revitalizing==
+On Amber Island, Kayna must be powered up rather than being bought awakened. Unlike other [[Vessel|Vessels]], Kayna is always available and its inventory will never expire.
+{{ZappingTable|Entbrat|2|Deedge|2|Riff|2|Shellbeat|2|Quarrister|2|Clamble|6|Bowgart|6|PomPom|6|Scups|6|T-Rox|6|Shrubb|8|Furcorn|8|Oaktopus|8|Cybop|8|Dandidoo|8|Tweedle|10|Potbelly|10|Toe Jammer|10|Mammott|10|Noggin|10}}
+{{DiamondFilling|Amber|5,200|130}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire/Magical Islands====
+{{IncomeTable|Coins
+|5|6|7|8|10|45
+|8|10|12|14|16|71
+|12|15|18|21|24|110
+|16|20|24|28|32|146
+|20|25|30|35|40|182
+|24|30|36|42|48|218
+|28|35|42|49|56|254
+|32|40|48|56|64|293
+|36|45|54|63|72|329
+|40|50|60|70|80|365
+|44|55|66|77|88|401
+|48|60|72|84|96|437
+|52|65|78|91|104|476
+|56|70|84|98|112|512
+|60|75|90|105|120|548
+|63|78|94|110|126|575
+|65|81|97|113|130|598
+|67|83|100|117|134|615
+|68|85|102|119|136|628
+|69|86|103|120|138|635
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.00|1.25|1.50|1.75|2.00|2
+|1.07|1.34|1.61|1.87|2.14|2
+|1.11|1.39|1.67|1.94|2.22|2
+|1.15|1.44|1.73|2.01|2.30|2
+|1.19|1.49|1.79|2.08|2.38|2
+|1.23|1.54|1.85|2.15|2.46|2
+|1.27|1.59|1.91|2.22|2.54|2
+|1.32|1.65|1.98|2.31|2.64|2
+|1.36|1.70|2.04|2.38|2.72|2
+|1.41|1.76|2.12|2.47|2.82|2
+|1.46|1.83|2.19|2.56|2.92|2
+|1.51|1.89|2.27|2.64|3.02|2
+|1.56|1.95|2.34|2.73|3.12|2
+|1.62|2.03|2.43|2.84|3.24|2
+|1.68|2.10|2.52|2.94|3.36|2
+|1.73|2.16|2.60|3.03|3.46|2
+|1.79|2.24|2.69|3.13|3.58|2
+|1.86|2.33|2.79|3.26|3.72|2
+|1.92|2.40|2.88|3.36|3.84|2
+|1.99|2.49|2.99|3.48|3.98|2
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+Kayna cannot be fed on Tribal Island, and it is already at level 15 size when released.
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Celestials|Furnoss|15|Galvana|6}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|3}}
+{{ZappingEggs|Vessels|end=True|Glowl|2|Phangler|2|Boskus|2|Stogg|2|Flowah|2|Floogull|2|Ziggurab|2|Sooza|2|Thrumble|2|Barrb|2|Repatillo|2|Whaddle|2|Rootitoot|2|Woolabee|2|Wynq|2|Yelmut|2|Flum Ox|2|Krillby|2|Edamimi|2|PongPing|2|Sneyser|2|Tiawa|2|Tring|2|Bisonorus|2|Incisaur|2|Candelavra|2|Bowhead|2|Drummidary|2|Tuskski|2|Gnarls|2|Viveine|4}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+KaynaIdle.gif|[[Idle Animations|Idle animation]]
+KaynaIdle (Glitched Tribal Island).gif|Broken Idle on [[Tribal]]
+MutedKayna.gif|[[Mute]]d Kayna
+Kayna Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+KaynaUnsealing.gif|Unsealing from Amber
+Kayna Playground Frostbite Glitched.png|Glitched Playground Frostbite Costume
+Kayna Light-Bright Glitched.png|Glitched Light-Bright Costume
+Kayna Playground Frostbite Glitched 2.png|Playground Frostbite Costume with yellow eyes
+</gallery>
+===Stickers===
+<gallery>
+Sticker 97 (Sticker Symphony).png|Sticker 97 (Sticker Symphony)
+Sticker 30 (Stick(l)er for Detail).png|Sticker 30 (Stick(l)er for Detail)
+Sticker 151 (Stick(l)er for Detail).png|Sticker 151 (Stick(l)er for Detail)
+Sticker 5 (Winter Stickerland).png|Sticker 5 (Winter Stickerland)
+Sticker 78 (Winter Stickerland).png|Sticker 78 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Kayna Concept Art.png|Concept art
+Kayna Concept Art 2.png|Concept art 2
+</gallery>
+===Merchandise===
+<gallery>
+Kayna T-Shirt.jpg|T-shirt
+Commonwealth Kayna Plush.jpg|Commonwealth plush
+</gallery>
+===Parodies===
+<gallery>
+Star Wars Ahsoka TV Show Parody.jpg|A ''[[wikipedia:Star Wars: Ahsoka|Star Wars: Ahsoka]]'' parody: Kayna
+Danganronpa Video Game Parody.jpg|A ''[[wikipedia:Danganronpa|Danganronpa]]'' parody.
+Jeopardy! TV Show Parody (March 2021).jpg|A ''[[wikipedia:Jeopardy!|Jeopardy!]]'' parody: Whajjeopardy!
+</gallery>
+===Other===
+<gallery>
+Kayna2.png|Kayna's fan kit render
+Meet the Monsters Kayna.jpg|[[Meet the Monsters]]
+Kayna freed.png|Kayna after being freed on [[Tribal Island]]
+Kayna's Map Tribal Island Caves.png|Kayna removing a mushroom to reveal the caves in Tribal Island
+Kayna's Map Social Media Promo.png|Kayna's Map promotion
+Tribal Jigsaw Noggin.jpg|Kayna's Map teaser in-game
+Monstroglyphics-04-Kayna.png|Kayna appearing in the pillars of the Colossingum
+Tribal Island Play Your Part Logo.png|Kayna in a Tribal Island Play Your Part image
+Kayna holding a flag.png|Kayna holding a flag
+MSM Discord kaynasurprise.webp|The :kaynasuprise: emoji from the My Singing Monsters Official Discord Server
+Kayna Burst.gif|Kayna puffing smoke shaped like a heart (a sticker from the My Singing Monsters Official Discord Server)
+Kayna Swift.jpg|Kayna Swift, replacing Taylor Swift in the [[Fyre Oasys Festyval]].
+Twitter Wallpaper 15.jpg|Kayna wallpaper
+Twitter Wallpaper 4.jpg|[[Amber Island]] wallpaper
+Evolving Epics.png|Kayna and Whaddle evolving into their Epic counterparts
+</gallery>
+
+==Notes==
+<gallery type="slideshow" widths="243">
+Kayna's Map.png|[[Kayna's Map]], a community puzzle that teased The [[Continent]]
+</gallery>
+*Kayna's name is derived from the word "vol'''cano'''."
+*Kayna could be seen in a video about [https://www.youtube.com/watch?v=qEk5133xea8 Diane's visit to Big Blue Bubble], 1 month and 3 days before it released.
+**In the video, Kayna can be seen doing its Dawn of Fire idle animation with its MSM design.
+*Kayna on [[Tribal Island]] is the only Monster that cannot be muted. It can, however, be muted on all ''other'' Islands it's on.
+*If the player's Tribe reaches level 100 while the player is on [[Tribal Island]], then an animation will play, showing the [[Amber]] slowly cracking and eventually exploding, revealing Kayna.
+**This can also be seen when the player enters [[Tribal Island]] after level 100 is reached.
+**The sound of amber being cracked open was introduced in [[version 1.4.0]].
+*Kayna is not technically a Monster on [[Tribal Island]]. The game client handles it as a Castle. Although as of the 2.2.4 update, Kayna ''is'' a Monster on all '''other''' Islands it appears on.
+*Despite making its debut on My Singing Monsters, Kayna was actually made for Dawn of Fire first.
+*In the game "[[Jammer Splash]]," Kayna is a 'power-up.' Kayna will launch a bomb out of its head and destroy anything on the board in an area of 3x3.
+*Among the [[Wublins]], the [[Celestials]], and all Amber Island [[Vessel|vessels]], Kayna is the only Monster that requires an inventory of eggs to be zapped to have no time limit before having to reset.<!-- Outdated and needs updating -->
+*Kayna is the only Fire Monster whose vessel inventory on Amber Island does not require any Fire or Magical eggs. Additionally, Kayna is the only Fire Monster whose vessel inventory requires Natural Single-Element Monsters.
+*Every other Monster on Amber Island requires Kayna eggs in its inventory. All of the other Fire Monsters need two Kayna eggs, while Viveine needs four Kayna eggs.
+*Kayna and [[Rootitoot]] were the first Monsters on [[Amber Island]] to be able to achieve 100% [[Happiness]].
+*During Kayna's Faerie Island track, you can hear a very faint scrapped Floogull sound near the start and end of the track. This is a remnant of when Faerie Island was a Fire Island and it would've had the Air Element instead of the Faerie Element. You can also hear an extremely quiet scrapped Scups sound on Kayna's Bone Island track when ''it'' was a scrapped Fire Island that would ''also'' have had the Air Element rather than the Bone Element.
+*A bug happened where Kayna would sing but could not be heard during the beginning of it and Wynq's Fire Oasis verse.
+*Kayna is the only one of the original 6 Single-Element Monsters that ''cannot'' be placed on [[Gold Island]]. This is because it has the Fire Element, and no [[Fire Monsters]] can exist on Gold Island.
+*Kayna's Vessel costs the most Diamonds (and Wildcards) to fill out of any Monster on Amber Island. This is because, aside from having a huge and tedious egg requirement, its Vessel lacks a time limit and is always available, and thus, encourages the players to fill it with eggs rather than with Diamonds. Another reason is to discourage players from using only Kayna to instantly fill up all of Amber Island as a way to farm Relics.
+*Kayna did not initially have its own egg until [[version 2.2.4]].
+*Kayna's "Halleberry Heat" Costume is based off of the Halleberry, a type of tree and berry from [[Greatfruit Grove]].
+*When version 4.8.6 released, Kayna's Playground Frostbite and Light-Bright costumes became glitched to where its pupils were missing, its mouth used the wrong sprites, and its shadow became smoke.
+**These glitches were fixed on August 12, 2025, however, the Playground Frostbite costume ended up using the wrong eye color instead of the intended white. This was later fixed.
+*According to some of the animations posted by Monster-Handler Michael Oliveira, Kayna's purple whiskers can wiggle like actual hair.<ref>https://michaeloliveiradesigns.artstation.com/projects/wJE1Yg</ref>
+*Due to eons of separation from the Natural Monsters, the Fire Monsters evolved into their own Class, making it harder for them to breed with Natural Monsters.<ref>https://bigbluebubblesupport.helpshift.com/hc/en/4-my-singing-monsters/faq/285-how-do-i-breed-monsters-on-the-fire-islands/</ref> Despite this, the Kayna encased in Amber on Tribal Island is still classified in the Fire Class, even though its Class never actually evolved.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Fire|Single}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Amber Island]]
+[[Category:Bone Island]]
+[[Category:Faerie Island]]
+[[Category:Fire Element]]
+[[Category:Fire Haven]]
+[[Category:Fire Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Light Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Psychic Island]]
+[[Category:Single Element Monsters]]
+[[Category:Tribal Island]]
+[[Category:Vocalist Monsters]]
+[[Category:Common Monsters]]
+[[ru:Лаватёка]]

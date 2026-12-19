@@ -1,0 +1,103 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = <gallery>
+Epic Wheezel.png|Normal
+Epic Wheezel (Playing).png|Playing
+</gallery>
+|element1              = Dream
+|element2              = Mythical
+|class                 = Epic
+|subclass              = Mythical
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2026-07-15
+|release version       = 5.5.0
+|island(s)             = {{IslandsList|Mythical Island}}
+|available             = Level 12
+|beds required         = 4
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Cataliszt|Spurrit Statue|Wild Bagpipe|Barbloo Statue}}
+|buying price gem      = 1,600
+|selling price coin    = 1,200,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Boytte|Doh'lio|Eyfontyz|Gauhlli|HerMee|Muurquury|O'troppos|Phischurr|Rowmaw|Teretchtz}}
+|first discovered      = SugarLilyCat
+|regular version       = {{Imagelink|Wheezel}}
+|rare version          = {{Imagelink|Rare Wheezel}}
+}}
+{{Quote|Once upon a time, the demiurgic Dream Crafter happened upon a dozing [[Yawstrich|Mythical]] in the midst of a fitful fantasy. So restless was this Monster that it had ruffled itself into an unrecognizable mess, save for a solitary leg jutting out. Curiosity getting the better of them, Dream Crafter assumed a humble form and dove in to see what the hubbub was about… only to find themselves among soaring spires in an unfamiliar sky. Billowing from beneath, clouds began to part as furthered limbs wended their way through the bars of a golden coop of the most ornate finery. Suddenly, Dream Crafter awoke. Had they themselves been the victim of hypnagogic hijinks?! Then… a blast of air. It was real… maybe? The being could only watch as a multicolored arm grasped the front of its housing, hinging it back to reveal… "Aaachooo!" Furthers can be tickly things, and even the Epic Wheezel isn't immune to its own antics. Still, this Epic Dreamythical is nothing to sneeze at.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Mythical Monsters|Dreamythical Monster]] that is found on [[Mythical Island]]. It was added alongside [[The Inflatterer]] and [[Epic Cantorell]] on July 15th, 2026, during [[version 5.5.0]]. As an Epic Dreamythical Monster, it is only available during select times. When available, it is best obtained by breeding [[Cataliszt]] and [[Yawstrich]]. By default, its breeding time is 2 days, 18 hours, and 23 minutes long. As an Epic Dreamythical Monster, {{PAGENAME}} has a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Cataliszt|Yawstrich|note=May result in a [[Sporerow]]. Can also result in a [[Rare Sporerow]] or [[Epic G'joob]] if any are available.}}
+
+===Availability===
+{{Availability|Epic Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Cataliszt|12||Spurrit Statue|15||Wild Bagpipe|7||Barbloo Statue|13|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|14|17|21|24|28|15,323
+|22|27|33|38|44|24,079
+|34|42|51|59|68|37,213
+|45|56|67|78|90|49,252
+|56|70|84|98|112|61,292
+|67|83|100|117|134|73,331
+|78|97|117|136|156|85,371
+|90|112|135|157|180|98,505
+|101|126|151|176|202|110,544
+|112|140|168|196|224|122,584
+|123|153|184|215|246|134,623
+|134|167|201|234|268|146,663
+|146|182|219|255|292|159,797
+|157|196|235|274|314|171,836
+|168|210|252|294|336|184,037
+|177|221|265|309|354|193,239
+|184|230|276|322|368|200,891
+|189|236|283|330|378|206,636
+|193|241|289|337|386|210,852
+|195|243|292|341|390|213,171
+}}
+===Feeding Monsters===
+{{Feeding|30}}
+
+==Gallery==
+<gallery>
+EpicWheezelIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicWheezel.gif|[[Mute]]d Epic Wheezel
+Epic Wheezel Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Wheezel Release Promo.png|Release Promo
+July 2026 Lookahead - Epic Monster Moodboard.png|Moodboard teaser from July 2026 Lookahead
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last Epic Dreamythical to be released in the game.
+
+{{Navbox Monsters|Mythical|Double|Epic}}
+[[Category:2x2 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Double Element Monsters]]
+[[Category:Dream Element]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Mythical Element]]
+[[Category:Mythical Island]]
+[[Category:Mythical Monsters]]
+[[ru:Плеваска#Эпическая]]

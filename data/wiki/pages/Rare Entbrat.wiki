@@ -1,0 +1,156 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Plant
+|element2              = Earth
+|element3              = Water
+|element4              = Cold
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2014-11-27
+|release version       = 1.3.0
+|island(s)             = {{IslandsList|Plant Island|Gold Island|Mirror Plant Island}}
+|available             = Level 9
+|beds required         = 4
+|size                  = 3 x 3
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Entbrat|Castanevine|Dragon Tower|Meldablend}}
+|liked by              = {{LikesList|Mammott|Ghazt}}
+|buying price gem      = 200
+|buying price starpower= 5,000
+|discount price starpower= '''50% Off:'''<br>2,500
+|selling price coin    = 150,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Ahranj|Aughstin|Autumnan|Bellough|Calfin|Croop|Dudeth|Felvet|Gruff|Hairis|Huskk|Moot|Plake|Santler|Toegh|Waits|Zeek}}
+|first discovered      = NE LAiKAT
+|regular version       = {{Imagelink|Entbrat}}
+|epic version          = {{Imagelink|Epic Entbrat}}
+|karaoke version       = {{Imagelink|Rare Entbrat|Karaoke}}
+}}
+{{Quote|As if [[Entbrat]]s weren't impressive enough already! The Rare Entbrat sports vibrant autumnal foliage and eye-catching horn extensions. Reports suggest that this uncommon morph is at least marginally smarter than its regular counterpart, but don't hold your breath waiting for it to score well on any intelligence test.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Rare Monsters|Rare Monster]] found on [[Plant Island]]. It was added on November 27th, 2014, during [[version 1.3.0]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding or by purchasing from the [[StarShop]]. Its breeding combination is the same as its Common variant. By default, its breeding time is 1 day, 6 hours, and 30 minutes long. {{PAGENAME}} has a great Coin production, which can be useful before getting its [[Epic Entbrat|Epic variant]] or other Monsters with [[Plant Island#Strategy|higher Coin production]].
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' has the same breeding combinations as the Common [[Entbrat]], using Monsters that combine to provide all four Elements, [[Earth Element|Earth]], [[Cold Element|Cold]], [[Plant Element|Plant]], and [[Water Element|Water]] without repeating any Element.
+
+The following pairs of Double-Element Monsters can be used to breed a {{PAGENAME}}:
+{{BreedingCombo|Shrubb|Maw|Top}}
+{{BreedingCombo/Entry|Oaktopus|Drumpler}}
+{{BreedingCombo/Entry|Furcorn|Fwog|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success for getting a {{PAGENAME}} instead of one of the parents as the outcome:
+{{BreedingCombo|Pummel|Mammott|Top}}
+{{BreedingCombo/Entry|Clamble|Toe Jammer}}
+{{BreedingCombo/Entry|Bowgart|Noggin}}
+{{BreedingCombo/Entry|T-Rox|Potbelly|End}}
+:''Of these, [[T-Rox]] + [[Potbelly]] and [[Bowgart]] + [[Noggin]] are the best combinations, as they have the lowest average breeding times in case of breeding failure.''
+
+There is also a small chance of producing an Entbrat or {{PAGENAME}} from a failed breeding attempt, using an Entbrat and a non-Single-Element Monster.
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common Entbrat together. The outcome will always be a Entbrat, and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Entbrat|9||Castanevine|18||Dragon Tower|20||Meldablend|5|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|15|18|22|26|30|14,040
+|23|28|34|40|46|22,463
+|36|45|54|63|72|33,696
+|47|58|70|82|94|44,927
+|60|75|90|105|120|56,160
+|72|90|108|126|144|67,392
+|83|103|124|145|166|78,623
+|96|120|144|168|192|89,856
+|107|133|160|187|214|101,087
+|120|150|180|210|240|112,320
+|132|165|198|231|264|123,552
+|143|178|214|250|286|134,783
+|156|195|234|273|312|146,016
+|167|208|250|292|334|157,247
+|180|225|270|315|360|168,480
+|189|236|283|330|378|176,904
+|196|245|294|343|392|183,980
+|202|252|303|353|404|189,499
+|206|257|309|360|412|193,289
+|208|260|312|364|416|195,222
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Pixolotl|3|Rare Bona-Petite|2|Rare Maulch|2|Rare Thwok|1|Rare Dwumrohl|1|Rare Zuuker|1|Rare Dermit|1|Rare Monculus|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Galvana|4|Adult Hornacle|1|Adult Glaishur|1|Adult Blasoom|1|Adult Torrt|1}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareEntbratIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareEntbrat.gif|[[Mute]]d Rare Entbrat
+Rare Entbrat Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Entbrat (Legacy Spooktacle 2016).png|Rare Entbrat's 2016 - 2018 legacy Spooktacle Costume
+Rare Entbrat (Legacy Spooktacle 2019).png|Rare Entbrat's 2019 legacy Spooktacle Costume
+</gallery>
+===Promos===
+<gallery>
+Rare Entbrat Release Promo.png|Release Promo
+AltreleasepromoENTRARE.jpg|Alternate Release Promo
+CZLpYfOWEAAu Jf.png|Rare Research Promo
+Rareduet en-8830216289.jpg|Rare Duet featuring [[Rare Tweedle]] and Rare Entbrat
+Rare Trio Rare Tweedle, Entbrat, Thrumble 2024.png|Rare Trio featuring [[Rare Tweedle]], Rare Entbrat, and [[Rare Thrumble]]
+Rare24hour en-9618052751.jpg|24 Hour Special sale
+20170428 bonapetitereprise en-6904577109.jpg|Rare Reprise Sale for [[Bona-Petite]], featuring [[Rare T-Rox]], [[Rare Bowgart]] and Rare Entbrat
+</gallery>
+===Merchandise===
+<gallery>
+Skybound Rare Entbrat Figure.jpg|Skybound exclusive Rare Entbrat figure
+61znDVJslWL.jpg|The Rare Entbrat figure inside it's box
+71G9JEw4TgL.jpg|The Rare Entbrat figure by itself
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Entbrat.jpg|[[Meet the Monsters]]
+Rare Entbrat Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the first Rare Quad-Element Monster to be released.
+*{{PAGENAME}} was released around Thanksgiving, which might be related to its Autumnal design.
+*{{PAGENAME}} can count to 7 according to [[Rare Monsters#Rares Research|Rares Research]].
+*{{PAGENAME}} used to have green skin, like its Common counterpart upon release, but this was later fixed.
+*According to a social media post, {{PAGENAME}}'s favorite animal are hounds.
+
+{{Navbox Monsters|Natural|Quad|Rare}}
+[[ru:Избалолист#Редкий]]
+[[Category:Rare Monsters]]
+[[Category:Plant Element]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Plant Island]]
+[[Category:Gold Island]]
+[[Category:Quad Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:4 Beds]]
+[[Category:StarShop]]

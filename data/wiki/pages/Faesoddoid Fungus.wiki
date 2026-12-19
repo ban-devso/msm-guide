@@ -1,0 +1,319 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = <gallery>
+Faesoddoid Fungus.png|Monster
+Faesoddoid Fungus (Inactive).png|Inactive Fungus
+</gallery>
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|element1              = Titansoul
+|release date          = 2026-03-11
+|release version       = 5.3.1
+|available             = Level 9
+|island(s)             = {{IslandsList|Faerie Island|Mirror Faerie Island}}
+|beds required         = 10
+|class                 = Titansoul
+|size                  = 4x4
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|buying price coin     = 10,000,000
+|placement xp          = 50,000
+|limit                 = 1
+|monster names         = {{List|infobox=True|Antherellus|Au'llybia|ElphDahnz|Korhhi'za|Maraizmii|Oruribe|Oureedae|Raufaubrau|Scherrullah|Tyth'Wyl}}
+}}
+{{Quote|Stirred by the Monster denizens of [[Faerie Island]], the Faesoddoid Fungus has arisen! We know what you're thinking - aren't [[Titansouls]] meant to evoke flower-like forms? That's what leading researchers believed as well, until the arrival of the Fungus expanded understanding of these classification-defying organisms and redefined them as more generalized 'fruiting bodies.' Since the Faesodd Titan is so strongly connected to mushrooms, it should come as no surprise that its 'flower' more closely resembles a Fungus! This gentle being rises above Faesodd's self-consciousness and reveals the Titan's inner beauty and sensitivity through its fluid movements and confident conducting. The Titansoul's magic is present across the landscape, inspiring the diminutive spirit [[critters]] to bound around the Faerie ring and prompting Faesodd to spout fantastical, rainbow-colored steam from its ears. Even the Titan's mask responds to the Faesoddoid Fungus's fan flourishes, emitting light and sound from the tips of its gleaming bulbs. Creative self-expression is essential in a balanced existence, and the music Faesodd is able to achieve through its Titansoul cements the Titan's place in the Monster World.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Titansouls|Titansoul]] that is found on [[Faerie Island]]. It was added alongside [[Epic Floot Fly]], [[Epic Tuskski]], and [[Epic Fleechwurm]] on March 11th, 2026 during [[version 5.3.1]]. As a Titansoul, it is obtained by purchasing it in the Market for 10,000,000 Coins ({{Coins}}) as an inactive flower, which then can be activated by linking Monsters to it via Soul'er Power. By default, its incubation time is 12 hours long. As a Titansoul, its currency generation is dependent on the amount of Monsters that are linked to it. The [[Goals|Goal]] for placing a {{PAGENAME}} rewards the player with 2,000 Shards ({{Shards}}) and the Goal for linking a Monster to a {{PAGENAME}} rewards the player with 1,000 Shards ({{Shards}}).
+
+==Song==
+Audio samples:
+
+Unlocking (Memory Game): [[File:{{PAGENAME}} Memory Sample.mp3]]
+
+Viking Horn: [[File:Fungus Viking Horn.mp3]]
+
+Synthesized Bells: [[File:Fungus Synthesized Bells.mp3]]
+
+Synth Pad + Lead: [[File:Fungus Synth Pad + Synth Lead.mp3]]
+
+Instrument: Viking War Horn; Synthesized Bells; Synth Pad + Synth Lead
+
+The {{PAGENAME}} has a complex collection of musical parts in the Island's song broken down in four stages.
+
+For the first stage, the Faesoddoid Fungus manipulates a viking war horn sound, which comes from Faesodd emitting rainbow steam from its earholes.
+
+For the second stage, the critters jump onto the small mushrooms on the "cliff" of the Titan, emitting a synthesized bell. 
+
+For the third stage, the Faesoddoid Fungus manipulates a synth pad (akin to synthesized strings) which lights up the bulbs on Faesodd's face, and at the end, a light is transmitted up to mimic a gliding sound.
+
+For the fourth and final stage, the Titansoul uses all of its previous sounds and combines it into one, just like all of the other Titansouls. 
+
+{{VSTHeader}}
+;Earhorn
+VST: Opus<br>
+Sound library: EastWest Ancient Kingdom<br>
+Path: Viking War Horn > 01 Long<br>
+Preset: Viking War Horn Sus NV VB MOD
+
+'''Effect (Earhorn)'''
+
+VST: Soundtoys Crystallizer
+
+;Mushrooms
+VST: Splice INSTRUMENT<br>
+Path: Hand Bells<br>
+Preset: Hand Bells
+
+The rest of the samples/presets used for {{PAGENAME}} have not yet been found.
+
+==Obtaining==
+{{Infobar Update|Filling in 4 Monsters of each rarity does not guarantee a new track}}
+To fully activate the {{PAGENAME}} Titansoul, you will need to Link four unique Monsters of each rarity to the Titansoul. For every four Monsters of each rarity you successfully fill (e.g. four Common Monsters), it will unlock the next group (so if you fill out all four common Monsters, it unlocks the ability to link Rare Monsters). Linking four Monsters of a rarity does not guarantee a new track because their currency production may not match the Titansoul's Soul'er Power needs. If you have linked all 12 Monsters and are still missing a track or two, you should feed your monsters and increase their happiness, or just link monsters with a higher currency production. Once all 12 required Monsters have been Linked to the Titansoul, you will be able to fully activate the Titansoul, also activating the Faerie Island Titan, [[Faesodd]].
+
+==Statistics==
+===Currency Distribution===
+The {{PAGENAME}}  has a unique way of distributing currencies; the Goal to collect all Titansoul Reward types on Faerie Island insinuates that there are 6 different reward types (it is currently unknown exactly how many different currencies it'll produce). Instead of the monster producing currencies on its own, whatever monsters you link to the {{PAGENAME}} will produce other currencies. The difficulty of the Monster linked will impact the type of currency and the amount of it.
+{|class="article-table mw-collapsible mw-collapsed"
+|-
+!Reward
+!Amount/Duration
+|-
+|Shards {{Shards}}
+|A percentage of Soul'er Power. At full Soul'er Power (2,800 and above), the range appears to be 30% to 50%, while lower Soul'er Power progress may have lower ranges.<sup>*</sup>
+|-
+|Coins {{Coins}}
+|Half of Soul'er Power (rounded down)
+|-
+|[[Costumes|Costume]] breeding chance boost
+|50%, 12 hours
+|-
+|Reduced [[Bakery]] time boost
+|10%, 12 hours
+|-
+|Reduced [[Breeding Times|Breeding time]] boost
+|25%, 12 hours
+|-
+|Reduced Incubation time boost
+|25%, 12 hours
+|}
+<sup>* These numbers are the subject of ongoing research</sup>
+
+===Soul'er Power===
+When you fill the inventory of the {{PAGENAME}} you must link Monsters to it. You will only be able to link one Monster a day for free, with any extra linkings costing [[Coins]] (first 10,000 then 100,000 Coins ({{Coins}})) and then [[Diamonds]] (starting at 5 Diamonds and increasing by 5 Diamonds after every purchase); the cost will reset at 3:00 PM UTC. The cost to unlink is the same. Once linked to the {{PAGENAME}}, a Monster will contribute a certain amount of Soul'er Power. The amount contributed is dependent on the Monster's Coin production, with higher production rate giving more Soul'er Power. There are four nodes seen inside the Titansoul menu, These are filled by getting a certain amount of Soul'er Power, with each one being filled unlocking a new sound to be produced by the {{PAGENAME}}. Once all four nodes have been filled, you are able to wake up the [[Titans|Titan]] in the same manner as the [[Colossal Conundra]].
+
+Note that [[Dipsters]] '''cannot''' be linked to the {{PAGENAME}}.
+
+===Strategy===
+Filling up a Titansoul's Soul'er Power is directly related to the Currency rate of the Monsters linked to it, The Soul'er Power progress is completed at 2,800 Soul'er Power. To fill the Soul'er Power progress, you need to Link Monsters that combine to a total of 2,800 Coins ({{Coins}}) per minute or more as their Currency rate.
+
+As there doesn't appear to be any advantage to Linking Monsters with more Soul'er Power than is strictly needed (the Coin reward type is far below what the Monsters would produce on their own, and the Shard reward type is a fraction of that of Shard income from other sources), while there is a known ''disadvantage'' due to Linked Monsters no longer generating [[Bonus Items]], one strategy is to Link only the bare minimum required in the form of low Currency rate Monsters.
+
+The following production rates are based on level 15 Monsters at 100% happiness. For a more detailed view, see each Monster's statistics section on their respective pages, the [[Monster Resource Generation Tables]] page, or the [[Faerie Island#Strategy|Faerie Island]] page's strategy section.
+
+{|class="article-table sortable mw-collapsible mw-collapsed" cellpadding="1" border="0" style="white-space:nowrap; text-align:center;"
+|-
+!style="text-align:center;" colspan="4"|<!--Empty for collapse widget-->
+|-
+! scope="col" |Common
+!Rare
+!Epic
+! scope="col" data-sort-type="number" |Rate
+|-
+|{{Portrait|Mammott}}
+|
+|
+|72 {{Coins}}
+|-
+|{{Portrait|Floot Fly}}
+|
+|
+|88 {{Coins}}
+|-
+|
+|{{PortraitList|Rare Mammott|Rare Floot Fly}}
+|
+|90 {{Coins}}
+|-
+|{{Portrait|Noggin}}
+|
+|
+|96 {{Coins}}
+|-
+|
+|
+|{{Portrait|Epic Mammott}}
+|108 {{Coins}} 
+|-
+|{{PortraitList|Kayna|Squot}}
+|{{PortraitList|Rare Noggin|Rare Kayna}}
+|{{Portrait|Epic Floot Fly}}
+|120 {{Coins}}
+|-
+|{{Portrait|Drumpler}}
+|{{Portrait|Rare Squot}}
+|{{Portrait|Epic Noggin}}
+|144 {{Coins}}
+|-
+|{{PortraitList|Stogg|Boskus|HippityHop}}
+|
+|
+|158 {{Coins}}
+|-
+|
+|{{Portrait|Rare Drumpler}}
+|
+|180 {{Coins}}
+|-
+|{{Portrait|Wimmzies}}
+|{{Portrait|Rare Boskus}}
+|{{Portrait|Epic Kayna}}
+|188 {{Coins}}
+|-
+|{{Portrait|Ffidyll}}
+|{{PortraitList|Rare Stogg|Rare HippityHop}}
+|{{Portrait|Epic Drumpler}}
+|216 {{Coins}}
+|-
+|
+|{{Portrait|Rare Wimmzies}}
+|{{Portrait|Epic Boskus}}
+|246 {{Coins}}
+|-
+|
+|
+|{{Portrait|Epic Stogg}}
+|248 {{Coins}}
+|-
+|{{Portrait|Cantorell}}
+|{{Portrait|Rare Ffidyll}}
+|
+|278 {{Coins}}
+|-
+|
+|
+|{{Portrait|Epic Wimmzies}}
+|288 {{Coins}}
+|-
+|{{PortraitList|Ziggurab|Bridg-it}}
+|
+|
+|306 {{Coins}}
+|-
+|{{PortraitList|Clavi Gnat|Pladdie}}
+|
+|{{Portrait|Epic Ffidyll}}
+|336 {{Coins}}
+|-
+|
+|{{Portrait|Rare Cantorell}}
+|
+|360 {{Coins}}
+|-
+|{{Portrait|PongPing}}
+|
+|
+|366 {{Coins}}
+|-
+|{{PortraitList|Krillby|Owlesque (Major)|Owlesque (Minor)}}
+|{{PortraitList|Rare Ziggurab|Rare Bridg-it}}
+|
+|394 {{Coins}}
+|-
+|
+|{{PortraitList|Rare Clavi Gnat|Rare Pladdie}}
+|{{Portrait|Epic Cantorell}}
+|432 {{Coins}}
+|-
+|
+|{{Portrait|Rare PongPing}}
+|
+|456 {{Coins}}
+|-
+|
+|
+|{{Portrait|Epic Ziggurab}}
+|474 {{Coins}}
+|-
+|
+|{{Portrait|Rare Krillby}}
+|
+|484 {{Coins}}
+|-
+|{{Portrait|Tuskski}}
+|
+|
+|524 {{Coins}}
+|-
+|
+|
+|{{Portrait|Epic PongPing}}
+|552 {{Coins}}
+|-
+|
+|
+|{{Portrait|Epic Krillby}}
+|576 {{Coins}}
+|-
+|
+|{{Portrait|Rare Tuskski}}
+|
+|672 {{Coins}}
+|-
+|
+|
+|{{Portrait|Epic Tuskski}}
+|792 {{Coins}}
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+FaesoddoidFungusIdle.gif|[[Idle Animations|Idle animation]]
+FaesoddoidFungusBlooming.gif|Blooming/awakening
+MutedFaesoddoidFungus.gif|[[Mute]]d Faesoddoid Fungus
+Faesoddoid Fungus Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Faesoddoid Fungus Release Promo.png|Release Promo
+</gallery>
+===Stickers===
+<gallery>
+Sticker 164 (Summery Stickers).png|Sticker 164 (Summery Stickers)
+Sticker 167 (Summery Stickers).png|Sticker 167 (Summery Stickers)
+Sticker 170 (Summery Stickers).png|Sticker 170 (Summery Stickers)
+Sticker 176 (Stick(l)er for Detail).png|Sticker 176 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Guess the Monster Egg Challenge - Faesoddoid Fungus Teaser.png|Egg Teaser
+March 2026 Lookahead - Clues from Blabbit.png|March 2026 Lookahead teaser. (top left)
+</gallery>
+
+==Notes==
+* Faesoddoid Fungus’ name comes from an adjectivization of the [[Faerie Island]] Titan's name, Faesodd, and "fungus".
+* Faesoddoid Fungus was first teased in the [https://youtu.be/KlaieXbsWM4 March 2026 Lookahead] as a discovery via its piece of "hair" made by Detective Blabbit. Its egg was teased a week later in the [https://www.youtube.com/watch?v=vALUmanGS0k Guess the Monster Egg Challenge video].
+*When Faesoddoid Fungus first released, its animations didn't display properly when playing throughout the song. This was later fixed the same day.
+*Faesoddoid Fungus' design takes inspiration from types of mushrooms, natural phenomenon, and East Asian culture:
+**The "hair" is based off a morchella, a type of mushroom. 
+**The circle around the Titansoul is based off a fairy ring, a natural phenomenon where mushrooms form a ring around grass. 
+**The inactive design is based off a garden rose. 
+**The "hands" are based off hand fans, while its animations are based off [https://en.wikipedia.org/wiki/Nihon-buy%C5%8D Nihon-Buyo], a classical Japanese dance.
+*{{PAGENAME}} is the first Titansoul:
+**To not be based on a type of flower.
+**Whose first name doesn't end in "-an" or "-ian".
+**To lack eyes, or a face in general.
+***Speaking of this, {{PAGENAME}} is the third Monster to lack any sort of facial features, the first being [[Spytrap]]* and the second being [[Dakktyl]]. *('Spytrap' refers to the plant-like Monster, not the insect trapped within the bulb)
+*Unlike the previous two Titansouls, {{PAGENAME}}'s Titan animations don’t seem to change much depending on the Island / Skin.
+**The only noticeable difference is the clouds that come from the critters jumping on the mushrooms are (mostly) white on the left side of [[Mirror Faerie Island]] as opposed to standard yellow and blue, likely due to most of the mushrooms being replaced with clouds.
+{{Navbox Monsters|Titansoul}}
+[[Category:6 or More Beds]]
+[[Category:4x4 Sized Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Common Monsters]]
+[[Category:Faerie Island]]
+[[Category:Instrumental Monsters]]
+[[category:Single Element Monsters]]
+[[Category:Titansouls]]
+[[Category:Unbreedable]]
+[[ru:Феесадный Гриб]]

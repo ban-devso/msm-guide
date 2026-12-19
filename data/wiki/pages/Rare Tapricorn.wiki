@@ -1,0 +1,134 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Plant
+|element2           = Water
+|element3           = Psychic
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2025-05-14<br>2025-05-21 (first availability)
+|release version    = 4.8.3
+|island(s)          = {{IslandsList|Psychic Island|Magical Nexus|Mirror Psychic Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Tapricorn|Piney Tree|Dragon Tower|Harmonorb Holder}}
+|liked by           = {{LikesList|Gloptic|Bisonorus}}
+|buying price gem   = 500
+|transpose price gem= 15
+|selling price coin = 375,000
+|selling price shard= '''Nexus:'''<br>6,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Deevah|Erromi|Kleope|Mahhvis|Muffee|Renee|Rozzco|Shearre|Xaviuz|Zatyrihorn}}
+|first discovered   = BHY
+|regular version    = {{Imagelink|Tapricorn}}
+}}
+{{Quote|The [[Rare Monsters|Rare]] form of the [[Magical Monsters|Magical]] [[Tapricorn]] is not to be trifled with - it is possessed of various fantastical abilities the likes of which mere mortals may only dream. Rather than sticks, the Rare Tapricorn sources its own horns (it grows three instead of the Common's singular horn) to make its Morse-like music. These instruments have the power to remove impurities from water and cure headaches, simply by being tapped with one! These Rare Magicals feel most at home in the woodland realm... provided that the trees are composed of brain-like tissue and tentacles, of course.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Cruv'laaphtian Crocus]], [[Epic Cherubble]], [[Rare Mimic]], and [[Rare shLep]] on May 14th, 2025 during [[version 4.8.2]], though it was first made available on May 21st, 2025, during [[version 4.8.3]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 1 hour, and 30 minutes long. As a Rare Monster, {{PAGENAME}} has a rather good Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 20 Diamonds ({{Diamonds}}) once fed to level 18. Its Transposing time is 1 day, 19 hours, 30 minutes long. Unlike Psychic Island, {{PAGENAME}} does not produce Currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Tapricorn]]. The following combinations are:
+{{BreedingCombo|Oaktopus|Theremind|Top}}
+{{BreedingCombo/Entry|Poppette|Potbelly}}
+{{BreedingCombo/Entry|Bonkers|Toe Jammer|End}}
+Any kind of breeding attempt which includes a Common Tapricorn may fail, and give a {{PAGENAME}}  as a result instead of the Common Tapricorn. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Tapricorn|Gloptic}}
+''(Best choice, very small chance of getting a [[Gloptic]], can also result in a [[Hairionette]] if available)''
+{{BreedingCombo|Tapricorn|Toe Jammer}}
+''(Good choice, if [[Toe Jammer]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Tapricorn|9||Piney Tree|13||Dragon Tower|20||Harmonorb Holder|18|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|17|21|25|29|34|8,528
+|27|33|40|47|54|13,401
+|41|51|61|71|82|20,711
+|55|68|82|96|110|27,411
+|68|85|102|119|136|34,112
+|81|101|121|141|162|40,813
+|95|118|142|166|190|47,513
+|109|136|163|190|218|54,823
+|123|153|184|215|246|61,523
+|136|170|204|238|272|68,224
+|149|186|223|260|298|74,925
+|163|203|244|285|326|81,625
+|177|221|265|309|354|88,935
+|191|238|286|334|382|95,635
+|204|255|306|357|408|102,426
+|214|267|321|374|428|107,547
+|223|278|334|390|446|111,806
+|229|286|343|400|458|115,003
+|234|292|351|409|468|117,349
+|237|296|355|414|474|118,640
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1|Adult Blasoom|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareTapricornIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareTapricorn.gif|[[Mute]]d Rare Tapricorn
+Rare Tapricorn Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Tapricorn Release Promo.png|Release Promo
+Perplexplore 2025 Currency Sale Promo 2.png|Currency promotion, featuring Rare Tapricorn
+</gallery>
+===Concept Art===
+<gallery>
+Rare Tapricorn Concept Art.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+Rare Tapricorn App Store Promo.png|Promotion in the App Store/Google Play Store
+</gallery>
+
+==Notes==
+*{{PAGENAME}} cannot fly with the wings on its head. However, it can use them to glide short distances.<ref>https://www.youtube.com/watch?v=v4YplnciCtU&t=204s</ref>
+
+==References==
+<references />
+
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[Category:Psychic Island]]
+[[Category:Psychic Element]]
+[[Category:Water Element]]
+[[Category:Plant Element]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Magical Nexus]]
+[[Category:3 Beds]]
+[[ru:Тукорог#Редкий]]

@@ -1,0 +1,206 @@
+{{Infobox Monster
+|title               = La
+|image               = <gallery>
+La.png|Normal
+La (Hole).png|Hole
+</gallery>
+|element1             = Dipster
+|class                = Dipster
+|subclass             = Tonal
+|door                 = La
+|msm portrait         = La
+|release date         = 2016-06-30
+|release version      = 1.4.2
+|island(s)            = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Ethereal Island|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Magical Sanctum|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|available            = Level 10
+|beds required        = Zero
+|size                 = 1 x 1
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Pipes of Cicado|Wild Bagpipe|Tree Hut|Directions to Nowhere}}
+|liked by             = {{LikesList|Epic Thumpies|Epic Pummel|Epic Riff|Epic Jeeode|Epic Buzzinga|Epic Fung Pray|bbli$zard|Epic Cantorell|Epic Theremind|Epic Withur}}
+|buying price keys    = {{DipsterPrice}}
+|discount price keys  = 1
+|selling price coin   = 7,500
+|selling price shard  = 225
+|costumes             = {{CostumesList|Witch Hat Topper|Frosty Face Topper|Teddybear Topper|Lily-of-the-Valley Topper|Hibiscus Topper}}
+|placement xp         = 1,500
+|limit                = 10
+|monster names        = See [[Dipsters]]
+|elemental version    = {{Imagelink|Waxen La}}
+|royal version        = <!-- placeholder -->
+|astral version       = <!-- placeholder -->
+|previous dipster     = {{Imagelink|Sol}}
+|next dipster         = {{Imagelink|Ti}}
+}}
+{{Quote|Timid in the light, Dipsters make their homes underground.  The muffled monster music from above gives Dipsters the courage to rise and join the harmonious melody! ... although it may only be one note at a time.  Dipsters are resourceful creatures, and collect natural materials to disguise the entrances to their tunnels.  No one knows how far down a Dipster hole goes.|Monster Bio}}
+==Description==
+'''La''' is the sixth of the seven [[Dipsters]] that can be unlocked. It was released with the other Dipsters on June 30th, 2016, in [[Version 1.4.2]].
+
+Each Dipster makes one sound in a particular pitch, which together form a melody. They are obtained by purchasing from the shop with [[Keys]], which the amount varies from Island to Island. Unlike other Monsters, the Dipsters take up no beds, but you are limited to 10 of each type per island. The [[Goals|Goal]] for placing La rewards the player with 2 {{Diamonds}}.
+
+==Song==
+[[File:La Memory Sample.mp3]]
+La will typically sing "dip" in la, the submediant, also known as the sixth degree of the scale. It will sing the following note on each of the following islands:
+
+*[[Plant Island]] - A♭4
+*[[Cold Island]] - A#4
+*[[Air Island]] - E4
+*[[Water Island]] - G#3 and G#4
+*[[Earth Island]] - A♭3 and A♭4
+*[[Ethereal Island]] - G#4
+*[[Fire Haven]] - G3 and G4
+*[[Fire Oasis]] - C4
+*[[Light Island]] - B♭3
+*[[Psychic Island]] - A4
+*[[Faerie Island]] - A3 and A4
+*[[Bone Island]] - E4
+*[[Magical Sanctum]] - C3 and C4
+
+==Obtaining ==
+Like all Dipsters, La's cannot be bred. Instead, they are bought with [[Keys]] in the [[Market]] for:
+*1 {{Keys}} on Plant Island
+*2 {{Keys}} on Cold Island
+*3 {{Keys}} on Air Island, Fire Haven, and Fire Oasis
+*4 {{Keys}} on Water Island
+*5 {{Keys}} on Earth Island
+*6 {{Keys}} on Light Island, Psychic Island, Faerie Island, and Bone Island
+*7 {{Keys}} on Ethereal Island and Magical Sanctum
+The [[Mirror Islands|Mirror Island]] prices correspond with their main island prices. For example, purchasing La on Mirror Plant Island will cost 1 {{Keys}}.
+
+==Likes==
+{{MonsterLikes|La|Pipes of Cicado|10||Wild Bagpipe|7||Tree Hut|17||Directions to Nowhere|9|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|La|bbli$zard|{{LikesIslands|Cold Island}}|Epic Thumpies|{{LikesIslands|Cold Island|Earth Island}}|Epic Pummel|{{LikesIslands|Plant Island|Water Island}}|Epic Riff|{{LikesIslands|Air Island}}|Epic Jeeode|{{LikesIslands|Water Island|Ethereal Island}}|Epic Fung Pray|{{LikesIslands|Ethereal Island}}|Epic Theremind|{{LikesIslands|Psychic Island|Magical Sanctum}}|Epic Cantorell|{{LikesIslands|Faerie Island}}|Epic Withur|{{LikesIslands|Bone Island}}|Epic Buzzinga|{{LikesIslands|Fire Haven}}}}
+
+==Costumes==
+{{Main|Costumes}}
+Since La cannot be bred, the only way of obtaining its costumes is by buying them. You must buy these costumes for an already placed La, as it is impossible to buy a new La with the costume on it.
+
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|La|Witch Hat Topper|Spooktacle}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|October 13th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|La|Frosty Face Topper|Festival of Yay}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|December 8th, 2021<br>{{Version|3.3.3}}
+|-
+|{{Imagelink|La|Teddybear Topper|Season of Love}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|January 26th, 2022<br>{{Version|3.3.4}}
+|-
+|{{Imagelink|La|Lily-of-the-Valley Topper|Eggs-Travaganza}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|March 30th, 2022<br>{{Version|3.4.1}}
+|-
+|{{Imagelink|La|Hibiscus Topper|SummerSong}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|July 21st, 2021<br>{{Version|3.2.2}}
+|}
+
+==Strategy==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 5| 6|  7|  8| 10| 1,350
+| 8|10| 12| 14| 16| 2,160
+|12|15| 18| 21| 24| 3,240
+|16|20| 24| 28| 32| 4,320
+|20|25| 30| 35| 40| 5,400
+|24|30| 36| 42| 48| 6,480
+|28|35| 42| 49| 56| 7,560
+|32|40| 48| 56| 64| 8,640
+|36|45| 54| 63| 72| 9,720
+|40|50| 60| 70| 80|10,800
+|44|55| 66| 77| 88|11,880
+|48|60| 72| 84| 96|12,960
+|52|65| 78| 91|104|14,040
+|56|70| 84| 98|112|15,120
+|60|75| 90|105|120|16,200
+|63|78| 94|110|126|17,010
+|65|81| 97|113|130|17,690
+|67|83|100|117|134|18,221
+|68|85|102|119|136|18,585
+|69|86|103|120|138|18,771
+}}
+===Shards===
+{{IncomeTable|Shards
+|1|1|1|1|2|12
+|1|1|1|1|2|14
+|1|1|1|1|2|17
+|1|1|1|1|2|19
+|1|1|1|1|2|22
+|2|2|3|3|4|24
+|2|2|3|3|4|26
+|2|2|3|3|4|29
+|2|2|3|3|4|31
+|2|2|3|3|4|34
+|3|3|4|5|6|36
+|3|3|4|5|6|38
+|3|3|4|5|6|41
+|3|3|4|5|6|43
+|3|3|4|5|6|46
+|4|5|6|7|8|48
+|4|5|6|7|8|50
+|4|5|6|7|8|53
+|4|5|6|7|8|55
+|4|5|6|7|8|58
+}}
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+===In-game===
+<gallery>
+LaIdle.gif|[[Idle Animations|Idle animation]]
+Dipster Hole.png|[[Mute]]
+La Discovery Screen.png|[[Discovery Screen]]
+Sticker 180 (Stick(l)er for Detail).png|Sticker 180 (Stick(l)er for Detail)
+</gallery>
+
+===Other===
+<gallery>
+Bruhdipster.png|The :bruhdipster: emoji from the My Singing Monsters Official Discord Server
+National Mushroom Day.png|National Mushroom Day
+</gallery>
+
+==Notes==
+*"La" refers to the sixth note of a scale, which La typically sings at.
+*On [[Light Island]], La leads the island's scale (which is in Bb major) instead of [[Do]].
+*La on [[Magical Sanctum]] and [[Do]] on [[Faerie Island]] are tied for playing the lowest note among Dipsters, being C3.
+
+{{Navbox Monsters|Dipster|Tonal}}
+
+[[Category:1x1 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Bone Island]]
+[[Category:Cold Island]]
+[[Category:Dipsters]]
+[[Category:Earth Island]]
+[[Category:Ethereal Island]]
+[[Category:Faerie Island]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Light Island]]
+[[Category:Magical Sanctum]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Plant Island]]
+[[Category:Psychic Island]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Ля]]
+[[Category:Common Monsters]]

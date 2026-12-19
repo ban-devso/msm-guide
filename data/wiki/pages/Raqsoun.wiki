@@ -1,0 +1,161 @@
+{{Infobox Monster
+|title                  = Raqsoun
+|subtitle               = The Poise Paironormal
+|image                  = <gallery>
+Raqsoun (Major).png|Major
+Raqsoun (Minor).png|Minor
+</gallery>
+|element1               = Control
+|element2               = Ruin
+|class                  = Paironormal
+|egg                    = {{Egg|Raqsoun}}
+|msm portrait           = Raqsoun (Major)
+|msm portrait 2         = Raqsoun (Minor)
+|release date           = 2026-06-10
+|release version        = 5.4.2
+|island(s)              = {{IslandsList|Paironormal Carnival}}
+|available              = Level 22
+|beds required          = 4
+|size                   = 2x2
+|breeding               = {{BreedingCombosInfobox}}
+|breeding time          = {{BreedingTime}}
+|enhanced time          = {{EnhancedBreedingTime}}
+|boosted time           = <!-- intentionally blank. -->
+|enhanced+boosted time  = <!-- intentionally blank. -->
+|fuguing time           = {{BreedingTime}}
+|fuguing fail time      = 22h
+|buying price gem       = 3,000
+|fuguing price starpower= 250
+|selling price coin     = 2,250,000 (Unpaired)<br>4,500,000 (Paired)
+|placement xp           = 440,000
+|monster names          = {{List|infobox=True|Lokenspielle|Lou'n'Tish|Malloroit|Marienerin|Ogoganne|Orroneytte|Pahteenah|PellMell|TopziTorvi|Ysogglot}}
+|first discovered       = '''Major & Minor:''' Rat
+}}
+{{Quote|Whenever and wherever the Raqsoun performs, the audience stops in its tracks. The Poise Paironormal's pointed precision never leaves you wondering, even if it does seem to be playing it by ear, but that's just its deal. Under a shadowed brim, this confident Bell-y dancer moves with grace and finality, punctuating the beat with an impact as elegant as it is purposeful. Like clockwork, the ring of a bell is predictable and expected… but a bell can just as easily signal an alarm, rung  out in sudden desperation. Despite this, there remains something reassuring and rhythmic about how the Minor Raqsoun's stumbling steps and precarious pealing resound across the [[Paironormal Carnival|Carnival]]. Stouter and less sure-footed, this Monster's Minor form may strike with less confidence, but its tone rings clear. Its melancholic notes call back to a more ancient era, and its now fading ornamentation leave traces of a story not long forgotten. Diverse manifestations of '[[Ruin Element|Ruin]]' within the Paironormal class continue to surprise, and teach us to approach this unusual Element with an open mind.|Monster Bio}}
+
+
+==Description==
+'''Raqsoun''' (/ɹɑksun, ɹæks-/ ''RAHK-soon, RACKS-'') is a Double-Element [[Paironormal Monsters|Paironormal]] Monster found on [[Paironormal Carnival]]. It was added alongside [[Epic Bona-Petite]] on June 10th, 2026, during [[Version 5.4.2]]. It is best obtained by breeding [[Hairionette]] and [[Arcorina]]. By default, its breeding time is 1 day and 21 hours long. As a Double-Element Paironormal, Raqsoun has a low [[Starpower]] production. The [[Goals|Goal]] for placing your first Raqsoun rewards the player with 15 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample (Major): [[File:Raqsoun (Major) Memory Sample.mp3]]
+
+Audio Sample (Minor): [[File:Raqsoun (Minor) Memory Sample.mp3]]
+
+Instrument: Tuned bells (Major), Orchestral tubular bells/Chimes (Minor)
+
+Major Raqsoun's contribution to the song is ethnic tuned bells, and its Minor form contributes with tubular bells.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Paironormal Carnival|Major|size=80px}}{{Paironormal Carnival|Minor|size=80px}}<br>[[Paironormal Carnival]]
+|
+* '''Track 1 (Major):''' A, C♯, B, A, C♯, B
+* '''Track 2 (Major):''' F♯, A, G♯, F♯, G♯, E
+* '''Track 1 (Minor):''' E, A, E
+* '''Track 2 (Minor):''' A, F, E
+* '''Track 3 (Minor):''' A, G♯
+|}
+
+{{VSTHeader}}
+VST: Opus
+;Major:
+Sound library: EastWest Stormdrum 3<br>
+Path: Metals<br>
+Preset: Englehart Bells Tuned Stick
+;Minor:
+Sound library: EastWest Hollywood Fantasy Percussion<br>
+Preset: Orch Bell Ensemble
+
+==Breeding==
+To breed Raqsoun, you need to breed [[Hairionette]] and [[Arcorina]]. Note that breeding for Paironormal hybrids is not a 100% success.
+{{BreedingCombo|Hairionette|Arcorina}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Owlesque|Jerm}}
+{{UsedInBreeding/Entry|Shhimmer|Unklaw}}
+{{UsedInBreeding/Entry|The Inflatterer|STRingmaster}}
+{{UsedInBreeding/End}}
+
+==Statistics==
+{{IncomeHeader|Starpower}}
+====Major Paironormal Carnival====
+{{IncomeTable/Starpower
+|1|3|2
+|1.08|3.24|2
+|1.15|3.45|2
+|1.23|3.69|2
+|1.3|3.9|2
+|1.38|4.14|2
+|1.45|4.35|2
+|1.52|4.56|3
+|1.6|4.8|3
+|1.67|5.01|3
+|1.75|5.25|3
+|1.83|5.49|3
+|1.9|5.7|3
+|1.98|5.94|3
+|2.05|6.15|4
+|2.12|6.36|4
+|2.2|6.6|4
+|2.28|6.84|4
+|2.35|7.05|4
+|2.5|7.5|5
+}}
+====Minor Paironormal Carnival====
+Minor Raqsoun, like all other minor Paironormals on [[Paironormal Carnival]] Minor Mode, will produce [[Wildcards]] ({{Wildcards}}), with the chances of producing a Wildcard per day increasing by adding more Double-Element Monsters to the group.
+{{IncomeTable/Wildcard|2|2.9|3.5|4|4.3|4.6|3.9|5.1|5.3|5.5|5.6|5.8|5.9|6.1|6.2}}
+
+===Feeding Monsters===
+{{Feeding|44}}
+
+==Gallery==
+===In-Game===
+====Major====
+<gallery>
+RaqsounIdle (Major).gif|[[Idle Animations|Idle animation]]
+MutedRaqsoun (Major).gif|[[Mute]]d Raqsoun
+Raqsoun Discovery Screen (Major).png|[[Discovery Screens|Discovery screen]]
+Sticker 24 (Winter Stickerland).png|Sticker 24 (Winter Stickerland)
+</gallery>
+====Minor====
+<gallery>
+RaqsounIdle (Minor).gif|[[Idle Animations|Idle animation]]
+MutedRaqsoun (Minor).gif|[[Mute]]d Raqsoun
+Raqsoun Discovery Screen (Minor).png|Discovery Screen
+</gallery>
+===Other===
+<gallery>
+Raqsoun Release Promo.png|Release Promo
+Raqsoun (Major & Minor).png|Both forms of Raqsoun together.
+Raqsoundot.png|The :raqsoundot: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*The name "Raqsoun" is a portmanteau of "resound" and the Arabic word "رقص" (raqs) which translates to "dance", more specifically, '''[[wikipedia:Raqs_sharqi|raqs sharqi]]''', an Egyptian belly dance that developed during the 20th century.
+*Raqsoun was the only non-[[Depths Element]] Paironormal Hybrid to not be released alongside [[Paironormal Carnival]].
+*Major Raqsoun has a similar color scheme to Minor [[Arcorina]], and vice versa.
+*Raqsoun was teased through the "Analyst & Quantization Reports" section of the [[Department of Monstrous Anomalies|D.O.M.A]] website, specifically the third report. The report's title features the Arabic word "شرقي" (east), hinting to the Monster's use of raqs sharqi, as translated to "Dance of the '''East'''". 
+**However, there is an error in the URL. The 3rd report has the number "111-242" in it. Instruments classified under the Hornbostel-Sachs number 111.242 are bells, including the bell tree, the cowbell, and the carillon, but this doesn't line up with Minor Raqsoun's sound. It uses tubular bells, which would be classified under 111.232, and that number is in the second report.
+*Major Raqsoun has two tracks, while the Minor has three. This is because Minor Raqsoun plays a unique second track during the second verse instead of their first track. The monster's composer, Tom Meikle, also made it so that its first track was able to be played on key in both the intro and the second verse, despite them using two different chord progressions.
+*Raqsoun is the second [[Paironormal Monsters|Paironormal Monster]] to have both forms play different instruments. The first was [[Owlesque]].
+*When Major Raqsoun hops, its legs come apart, something that doesn't happen with the Minor form.
+
+{{Navbox Monsters|Paironormal|Double}}
+[[ru:Раксун]]
+[[Category:2x2 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Control Element]]
+[[Category:Double Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Paironormal Carnival]]
+[[Category:Paironormal Monsters]]
+[[Category:Ruin Element]]
+[[Category:Common Monsters]]

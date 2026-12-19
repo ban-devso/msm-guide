@@ -1,0 +1,143 @@
+{{Infobox Monster
+|title              = Clavi Gnat
+|image              = Clavi Gnat.png
+|element1           = Cold
+|element2           = Fire
+|element3           = Faerie
+|class              = Magical
+|egg                = {{Egg|Clavi Gnat}}
+|msm portrait       = Clavi Gnat
+|release date       = 2019-12-11
+|release version    = 2.3.5
+|island(s)          = {{IslandsList|Faerie Island|Magical Nexus|Mirror Faerie Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Floot Fly|Pipes of Cicado|Inverdigus Fern|Dragon Tower}}
+|liked by           = {{LikesList|Floot Fly|Rare Clavi Gnat|Epic Stogg}}
+|orb incubation time= {{TransposeTime}}
+|transpose price coin= 4,000,000
+|buying price gem   = 300
+|selling price coin = 168,750
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Cicadadada|Clavine|Flocust|Funkey|Grewvy|Jamzelfly|MitesideUp|Phlee|Spherewig|Staccatoe}}
+|first discovered   = B O   I
+|rare version       = {{Imagelink|Rare Clavi Gnat}}
+}}
+{{Quote|Clavi Gnats produce their signature grooves by tapping the spherical sacs of the Clavi Creeper - the sprawling plant where they make their home. It's hard to tell whether the insectoid Monster enjoys its music-making thanks to its jumbled-up face, but make no mistake: upside down or rightside up, that doesn't change the fact that the Clavi Gnat is a hard worker, and one of the most reliable friends to hatch this side of the leaf.|Monster Bio}}
+
+==Description==
+'''Clavi Gnat''' is a Triple-Element [[Magical Monsters|Magical Monster]] that is found on [[Faerie Island]] and [[Magical Nexus]]. It was added on December 11th, 2019, during [[version 2.3.5]]. It is best obtained by breeding [[Wimmzies]] and [[Mammott]]. By default, its breeding time is 16 hours long. As a Triple-Elemental, Clavi Gnat has a somewhat decent Coin production. The [[Goals|Goal]] for placing your first Clavi Gnat rewards the player with 50,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Clavi Gnat is obtained by transposing by spending 4,000,000 Coins ({{Coins}}) once fed to level 18. Its transposing time is 1 day, 10 hours long. Unlike Faerie Island, Clavi Gnat does not produce Currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Clavi Gnat Memory Sample.mp3]]
+
+Instrument: Clavinet
+
+Clavi Gnat produces sounds of a clavinet, a modern version of the clavichord that is electrically amplified.
+
+{{VSTHeader}}
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library 1/2<br>
+Path: Band > 3 - Electric Pianos<br>
+Preset: Clavinet Auto Wah Lead
+
+==Breeding==
+'''Clavi Gnat''' requires the Elements of [[Cold Element|Cold]] ({{Cold}}), [[Fire Element|Fire]] ({{Fire}}) and [[Faerie Element|Faerie]] ({{Faerie}}). Breeding combinations are as follows:
+{{BreedingCombo|Mammott|Wimmzies|Top}}
+{{BreedingCombo/Entry|Kayna|Squot}}
+{{BreedingCombo/Entry|Floot Fly|Boskus|End}}
+:''Of these, [[Wimmzies]] + [[Mammott]] is the best combination, as failing and breeding a Mammott lets you retry the combo almost instantly.''
+
+Clavi Gnat can also be bred in a breeding failures. Some combinations that result in a Clavi Gnat in a breeding failure include:
+{{BreedingCombo|Clavi Gnat|Rare Clavi Gnat}}
+(Best choice, 100% chance of a Clavi Gnat if [[Rare Clavi Gnat]] is unavailable)
+{{BreedingCombo|Clavi Gnat|Pladdie}}
+(Good choice, very small chance of getting Pladdie, can also result in a [[Owlesque]] if available)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Noggin|Pladdie}}
+{{UsedInBreeding/Entry|Noggin|Rare Pladdie}}
+{{UsedInBreeding/Entry|Pladdie|Owlesque}}
+{{UsedInBreeding/Entry|Cantorell|Rare Mammott}}
+{{UsedInBreeding/Entry|Cantorell|Rare Floot Fly}}
+{{UsedInBreeding/Entry|Bridg-it|Rare Kayna}}
+{{UsedInBreeding/Entry|Bridg-it|Rare Floot Fly}}
+{{UsedInBreeding/Entry|Ziggurab|Rare Mammott}}
+{{UsedInBreeding/Entry|Ziggurab|Rare Kayna}}
+{{UsedInBreeding/Entry|HippityHop|Epic Cantorell}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Clavi Gnat|Floot Fly|9||Pipes of Cicado|10||Inverdigus Fern|25||Dragon Tower|20|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Clavi Gnat|Floot Fly||Rare Clavi Gnat||Epic Stogg|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|14|17|21|24|28|6,487
+|22|27|33|38|44|10,194
+|34|42|51|59|68|15,754
+|45|56|67|78|90|20,851
+|56|70|84|98|112|25,948
+|67|83|100|117|134|31,045
+|78|97|117|136|156|36,142
+|90|112|135|157|180|41,702
+|101|126|151|176|202|46,799
+|112|140|168|196|224|51,896
+|123|153|184|215|246|56,993
+|134|167|201|234|268|62,090
+|146|182|219|255|292|67,650
+|157|196|235|274|314|72,747
+|168|210|252|294|336|77,912
+|176|220|264|308|352|81,808
+|183|228|274|320|366|85,048
+|188|235|282|329|376|87,480
+|192|240|288|336|384|89,265
+|194|242|291|339|388|90,247
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Scaratar|2}}
+{{ZappingEggs|Vessels|end=True|Krillby|2|Candelavra|1|Tuskski|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+<gallery>
+ClaviGnatIdle.gif|[[Idle Animations|Idle animation]]
+MutedClaviGnat.gif|[[Mute]]d Clavi Gnat
+Clavi Gnat Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 128 (Sticker Symphony).png|Sticker 128 (Sticker Symphony)
+</gallery>
+
+==Notes==
+*Clavi Gnat's name is a portmanteau of "Gnat," a small flying bug, and "Clavinet."
+*When Faerie Island first released, Clavi Gnat did not have a shadow at the base of its Clavi Creeper. This was later added in [[version 2.3.7]].
+*In the Faerie Island OST, Clavi Gnat plays different notes than it does in-game.
+*Clavi Gnat and [[Periscorp]] have the same three Decorations as [[likes]].
+
+{{Navbox Monsters|Magical|Triple}}
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Cold Element]]
+[[Category:Common Monsters]]
+[[Category:Faerie Element]]
+[[Category:Faerie Island]]
+[[Category:Fire Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Triple Element Monsters]]
+[[ru:Клавижук]]

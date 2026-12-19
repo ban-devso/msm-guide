@@ -1,0 +1,273 @@
+{{Infobox Monster
+|title                 = Whajje
+|image                 = <gallery>
+Whajje.png|Active
+Whajje (Inactive).png|Inactive
+</gallery>
+|release date          = 2016-09-30
+|release version       = 2.0.0
+|msm portrait          = Whajje
+|available             = Level 13
+|island(s)             = {{IslandsList|Wublin Island}}
+|beds required         = N/A
+|element1              = Electricity
+|class                 = Supernatural
+|subclass              = Wublin
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=10}}
+|negative polarity from= Zynth
+|positive polarity from= Dwumrohl
+|negative polarity to  = Pixolotl
+|positive polarity to  = Creepuscule
+|buying price coin     = 20,000
+|fill price gem        = 1,290
+|fill price wildcard   = 43
+|selling sleeping      = 15,000
+|selling awake         = 1,216,350
+|placement xp          = 1
+|monster names         = {{List|infobox=True|Dishie|Gaffa|Harrfut|Knobbi|Lilboo|Neez|Pawsh|Phrudu|Ploof|Riadoc|Scrumpf|Spurt|Tooke}}
+|first discovered      = Maude
+|rare version          = {{Imagelink|Rare Whajje}}
+}}
+{{Quote|For a [[Wublin]], the Whajje is almost... dainty. Named for its distinctive 'Whajje-Whajje' cry, it can most often be found standing on tippy-toes so that its song rings out above the heads of other Monsters. Whajjes scrupulously preen their feathers to create a sort of dish to amplify the sound of their voices. Other Supernaturals are always daring it to join their capers, but the Whajje is better-behaved than most - a trait for which it cryptically credits its furry feet.|Monster Bio}}
+
+==Description==
+'''Whajje''' is a [[Supernatural Monsters|Supernatural Monster]] exclusive to [[Wublin Island]]. It was added on September 30th, 2016, during [[version 2.0.0]]. Whajje is obtained by being purchased in the [[Market]] for 20,000 Coins ({{Coins}}) as an inactive statue, which can be woken up by zapping all required Monster Eggs into it. It has a decent currency production compared to other Wublins. The [[Goals|Goal]] for placing your first Whajje rewards the player with 20,000 Experience ({{XP}}).
+
+==Song==
+[[File:Whajje Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]]
+
+Whajje repeatedly chants its own name (pronounced as "Wah-jah") multiple times, slightly accented as "Why-jah" and "Why-jouh."
+
+==Powering Up==
+The allotted time to fill a Whajje in order to activate is 10 days. If the inventory is not completed in the time the Whajje resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Deedge|7|Reedling|10|Dandidoo|10|Cybop|10|Tweedle|6}}
+{{DiamondFilling|Wublin|1,290|43}}
+
+==Income==
+{{IncomeHeader/Wublin|wublin|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Whajje is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Whajje's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|31.80%
+|35.11%
+|27.76%
+|5.33%
+|544
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Zynth|Dwumrohl|Pixolotl|Creepuscule}}
+
+==Strategy==
+:''The following section details strategy for powering up Whajje, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+Whajje can be powered up with up to Water Island unlocked. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s.
+
+The following strategies require zapping Eggs twice per day, once in the morning and once at night. More than two Monsters may be included in a day if it has a lower breeding time. For Tweedle, you can return to the game at Noon or in the early-Afternoon to zap it.
+
+If you have all Islands up to Water Island, breed:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="8"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+!style="text-align:center"|Day 6
+!style="text-align:center"|Day 7
+!style="text-align:center"|Day 8
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|{{EggLink|Tweedle|3|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Reedling|2|size=50px}}
+|{{EggLink|Reedling|2|size=50px}}
+|{{EggLink|Reedling|2|size=50px}}
+|{{EggLink|Reedling|2|size=50px}}
+|{{EggLink|Reedling|2|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|{{EggLink|Tweedle|3|size=50px}}
+|}
+
+If you also have Earth Island unlocked, you can complete Whajje faster by using this strategy:
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="7"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Day 1
+!style="text-align:center"|Day 2
+!style="text-align:center"|Day 3
+!style="text-align:center"|Day 4
+!style="text-align:center"|Day 5
+!style="text-align:center"|Day 6
+!style="text-align:center"|Day 7
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Deedge|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Tweedle|2|size=50px}}
+|
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Reedling|2|size=50px}}
+|{{EggLink|Reedling|2|size=50px}}
+|{{EggLink|Reedling|2|size=50px}}
+|{{EggLink|Reedling|2|size=50px}}
+|{{EggLink|Reedling|2|size=50px}}
+|{{EggLink|Tweedle|2|size=50px}}
+|
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|{{EggLink|Tweedle|2|size=50px}}
+|
+|}
+
+===Advanced Strategy===
+If you have all Islands and Mirror Islands unlocked, and Bonus Breeding Structures on every Island, you can complete Whajje even faster using this strategy. Note that this strategy requires you to prebreed a [[Deedge]] on [[Shugabush Island]]. Since Shugabush Island breeding is unreliable, the strategy assumes that you can only breed on it once.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="3"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|2|size=50px}}
+|{{EggLink|Deedge|2|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Reedling|2|size=50px}}
+|{{EggLink|Reedling|2|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|-
+|{{IslandLink|Fire Haven}}
+|{{EggLink|Reedling|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|-
+|{{IslandLink|Fire Oasis}}
+|{{EggLink|Tweedle|2|size=50px}}
+|{{EggLink|Tweedle|4|size=50px}}
+|-
+|{{IslandLink|Shugabush Island}}
+|{{EggLink|Deedge|size=50px}}
+|
+|-
+|{{IslandLink|Mirror Cold Island}}
+|{{EggLink|Deedge|2|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|-
+|{{IslandLink|Mirror Air Island}}
+|{{EggLink|Cybop|2|size=50px}}
+|{{EggLink|Cybop|2|size=50px}}
+|-
+|{{IslandLink|Mirror Water Island}}
+|{{EggLink|Reedling|2|size=50px}}
+|{{EggLink|Reedling|2|size=50px}}
+|-
+|{{IslandLink|Mirror Earth Island}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|{{EggLink|Dandidoo|2|size=50px}}
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+Whajje Release Promo.jpg|Release Promo
+WhajjeIdle.gif|[[Idle Animations|Idle animation]]
+WhajjeWakingUp.gif|[[Waking Up]]
+MutedWhajje.gif|[[Mute]]d Whajje
+Whajje Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Other===
+<gallery>
+whajje j's.png|Whajje name teaser being shown with two j's
+</gallery>
+
+==Notes==
+*Whajje's name comes from its soundsake call. Although technically the first syllable should be pronounced as "Wah", Whajje seems to pronounce its own name with slightly as "Why-jah". Hence it should be correct that its name be pronounced as "'''wah'''-jah".
+*Whajje was first teased [https://x.com/SingingMonsters/status/779742489339125760 here], spotted in the corner.
+**Interestingly enough, many, many people thought that the teased Wublin would not be Whajje. Instead, they thought it would be what would later become [[Blipsqueak]], which was heard in the Wublin Island tutorial.
+*Its name was revealed in [https://www.facebook.com/MySingingMonsters/posts/861542567280417 this Facebook post]. Decoding the [[Monster Alphabet]] revealed the name "Whajje".
+**Many had mixed up the Monstrous J and L, which made people believe that the new Wublin's name was Whalle.
+*Like all Wublins, after the first five, Whajje's song was revealed on the same day it was released.
+*Whajje can be heard in the last part of the Wublin Island trailer and can be heard in the background music of the Wublin Island tutorial.
+*All of the Monsters needed to wake up Whajje have the [[Air Element]].
+*In the middle and at the end of its first phrase, the highlights in its overly-large eyes vibrate. This could be the work of fake tears, brought on by its overzealous performance.
+*On February 26th, 2017, BBB posted an animated GIF with some [https://www.facebook.com/MySingingMonsters/posts/988433237924682 "more research on the Wublins"], consisting of some trivia about the third set of five Wublins. The facts for Whajje are:
+**Considers jewelry, especially rings, very precious.
+**Uses its feather dish to pick up extradimensional TV channels.
+**Pioneer of the Skinna-Marink Dance Movement.
+*Out of all the vocal [[Wublins]], Whajje has the longest time limit, at 10 days.
+*According to [https://www.facebook.com/MySingingMonsters/photos/a.282855425149137/4298800310221275/?type=3 a social media post], Whajje is the fastest Monster.
+*Whajje appears to know ballet, adding to the idea of it being a performer and dancer. While muted, it stands in fifth position and in its waking up animation, it does a rond de jambe.
+
+{{Navbox Monsters|Supernatural}}
+[[Category:Supernatural Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:Common Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Endemic Monsters]]
+[[ru:Ваджа]]

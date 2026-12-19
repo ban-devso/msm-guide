@@ -1,0 +1,100 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Electricity
+|class                 = Rare
+|subclass              = Supernatural Monsters{{!}}Supernatural
+|msm portrait          = {{PAGENAME}}
+|release date          = 2023-10-18
+|release version       = 4.1.0
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 3 x 3
+|selling price coin    = 1,888,500
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|negative polarity from= Rare Dermit
+|positive polarity from= Rare Tympa
+|negative polarity to  = Rare Creepuscule
+|positive polarity to  = Rare Zynth
+|wublin inventory      = {{EggInventoryInfobox}}
+|unlock price key      = 7
+|fill price gem        = 1,300
+|fill price wildcard   = 39
+|limit                 = 3
+|monster names         = See [[Gheegur]]
+|first discovered      = DimlitBeverage
+|regular version       = {{Imagelink|Gheegur}}
+|epic version          = {{Imagelink|Epic Gheegur}}
+}}
+{{Quote|The [[Zuffle Tree|Zuffle]] doesn't fall far from the tree, and the Rare Gheegur's aesthetic certainly calls to mind the image of a kooky scientist bringing its creations to life. An unexpected side-effect of this Monster's evolution was the disappearance of its trademark glow that elicited apprehension in its fellow Wublins - which makes it even easier to lurk among the shadows.|Monster Bio}}
+
+==Description==
+{{PAGENAME}} is a [[Rare Monsters|Rare]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Epic Thrumble]] on October 18th, 2023, during [[version 4.1.0]]. As a Rare Wublin, it is obtained by evolving an awakened Common [[Gheegur]] by spending 7 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Rare Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+{{PAGENAME}} is obtained by evolving its Common variant using 7 Keys ({{Keys}}). Then, you will be able to fill up the Wublin again, using eggs of the Rare variants of the Common Monster. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Rare Riff|3|Rare Reedling|3|Rare Scups|2|Rare PomPom|2|Rare Cybop|3}}
+{{DiamondFilling|Rare Wublin|1,300|39}}
+
+==Income==
+{{IncomeHeader/Wublin|rare|3x3}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for {{PAGENAME}} is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher the number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |{{PAGENAME}}'s Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|TBA%
+|TBA%
+|TBA%
+|TBA%
+|TBA
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Rare Dermit|Rare Tympa|Rare Creepuscule|Rare Zynth}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareGheegurIdle.gif|[[Idle Animations|Idle animation]]
+RareGheegurEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedRareGheegur.gif|[[Mute]]d Rare Gheegur
+Rare Gheegur Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 56 (Sticker Symphony).png|Sticker 56 (Sticker Symphony)
+Rare Gheegur Release Promo.jpg|Release Promo
+State of Shock 2023 Sale Promo (Rare Gheegur).png|”State of Shock” promotion
+</gallery>
+
+===Other===
+<gallery>
+Rare Gheegur Spooktacle 2023.png|Drawing of Rare Gheegur in the Spooktacle 2023 Monster-Handler Short
+</gallery>
+
+==Notes==
+*Each Rare Wublin's design ties into a current event in the Monster World. Rare Gheegur's design and bio references [[Spooktacle]], as it released during Spooktacle 2023.
+**Specifically, its design is based on the [[wikipedia:Mad_scientist|mad scientist]] trope often seen in media, which fits with Spooktacle's theme.
+
+{{Navbox Monsters|Supernatural|Rare}}
+[[Category:Supernatural Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[ru:Гигаер#Редкий]]

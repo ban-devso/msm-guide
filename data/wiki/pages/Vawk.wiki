@@ -1,0 +1,144 @@
+{{Infobox Monster
+|title                  = Vawk
+|subtitle               = The Inversion Paironormal
+|image                  = <gallery>
+Vawk (Major).png|Major
+Vawk (Minor).png|Minor
+</gallery>
+|element1               = Ruin
+|element2               = Depths
+|class                  = Paironormal
+|egg                    = {{Egg|Vawk}}
+|msm portrait           = Vawk (Major)
+|msm portrait 2         = Vawk (Minor)
+|release date           = 2026-09-16
+|release version        = 5.7.0
+|island(s)              = {{IslandsList|Paironormal Carnival}}
+|available              = Level 22
+|beds required          = 4 <small>(Unpaired)</small><br>8<br><small>(Paired)</small>
+|size                   = 2x2
+|breeding               = {{BreedingCombosInfobox}}
+|breeding time          = {{BreedingTime}}
+|enhanced time          = {{EnhancedBreedingTime}}
+|boosted time           = <!-- intentionally blank. -->
+|enhanced+boosted time  = <!-- intentionally blank. -->
+|fuguing time           = {{BreedingTime}}
+|fuguing fail time      = 22h
+|buying price gem       = 3,000
+|fuguing price starpower= 250
+|selling price coin     = 2,250,000 (Unpaired) {{Coins}}<br>4,500,000 (Paired)
+|placement xp           = 440,000
+|monster names          = {{List|infobox=True|Binni|Coolie|Jeenu|Knutti|Ksheer|Maccha|Pawkin|Puttii|Ronni|Saucy|Veena}}
+|first discovered      = '''Major:''' The<br>'''Minor:''' smoog
+}}
+{{Quote|How much vox could a group of Vawks voc if a group of Vawks could voc vox? The answer is: a lot. Even when there's just a single Vawk specimen vocalizing, it's nigh impossible to ignore. The sirenic song of this [[Paironormal Monsters|Paironormal]] is equally beguiling in its Major and Minor forms; if your eyes were closed, you'd be none the wiser as to what incarnation it had taken. However, with eyes wide open, the contrast between them elucidates the Vawk's byname as the Inversion Paironormal. The Major Monster's glaucous body is topped with two lambent papillae (or wings) that gently flutter and glow alongside its musical performance. Some have proposed a cryptic connection to the lepidopterous beings that seem to heed the [[Stair Shaper|Stair Shaper's]] bidding elsewhere in the [[Beyond]]. On the [[Paironormal Carnival|Carnival's]] other side, everything about the Vawk seems... inverted. The Monster's body plan is still forked into two, but now it's upside-down and... inside-out? Slack-jawed and gaunt, it's astonishing that so serene a sound can emerge from so [[Ruin Element|Ruinous]] a shape, but you can get used to it, if you invert your expectations.|Monster Bio}}
+
+==Description==
+'''Vawk''' is a Double-Element [[Paironormal Monsters|Paironormal]] Monster found on [[Paironormal Carnival]]. It was added alongside [[bbdek$tr]], [[Epic Cataliszt]], and [[Rare Pentumbra]] on September 16th, 2026, during [[Version 5.7.0]]. It is best obtained by breeding [[Arcorina]] and [[Shhimmer]]. By default, its breeding time is 1 day and 21 hours long. As a Double-Element Paironormal, Vawk has a low [[Starpower]] production. The [[Goals|Goal]] for placing your first Vawk rewards the player with 15 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample (Major): [[File:Vawk (Major) Memory Sample.mp3]]
+
+Audio Sample (Minor): [[File:Vawk (Minor) Memory Sample.mp3]]
+
+Voice Actor: Amelia Fraser?
+
+Vawk's contribuition to the song is a feminine-sounding mezzo-soprano vocal that goes "oooooooohhh", with a echo/reverb effect.
+
+==Breeding==
+To breed Vawk, you need to breed [[Arcorina]] and [[Shhimmer]]. Note that breeding for Paironormal hybrids is not a 100% success.
+{{BreedingCombo|Arcorina|Shhimmer}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Hairionette|Unklaw}}
+{{UsedInBreeding/Entry|Owlesque|Illoost}}
+{{UsedInBreeding/Entry|Scallyrags|STRingmaster}}
+{{UsedInBreeding/End}}
+
+==Statistics==
+{{IncomeHeader|Starpower}}
+====Major Paironormal Carnival====
+{{IncomeTable/Starpower
+|1|3|2
+|1.08|3.24|2
+|1.15|3.45|2
+|1.23|3.69|2
+|1.3|3.9|2
+|1.38|4.14|2
+|1.45|4.35|2
+|1.52|4.56|3
+|1.6|4.8|3
+|1.67|5.01|3
+|1.75|5.25|3
+|1.83|5.49|3
+|1.9|5.7|3
+|1.98|5.94|3
+|2.05|6.15|4
+|2.12|6.36|4
+|2.2|6.6|4
+|2.28|6.84|4
+|2.35|7.05|4
+|2.5|7.5|5
+}}
+====Minor Paironormal Carnival====
+Minor Vawk, like all other minor Paironormals on [[Paironormal Carnival]] Minor Mode, will produce [[Wildcards]] ({{Wildcards}}), with the chances of producing a Wildcard per day increasing by adding more Double-Element Monsters to the group.
+{{IncomeTable/Wildcard|2|2.9|3.5|4|4.3|4.6|3.9|5.1|5.3|5.5|5.6|5.8|5.9|6.1|6.2}}
+
+===Feeding Monsters===
+{{Feeding|44}}
+
+==Gallery==
+===In-Game===
+====Major====
+<gallery>
+VawkIdle (Major).gif|[[Idle Animations|Idle animation]]
+MutedVawk (Major).gif|[[Mute]]d Vawk
+Vawk Discovery Screen (Major).png|[[Discovery Screens|Discovery screen]]
+Sticker 28 (Winter Stickerland).png|Sticker 28 (Winter Stickerland)
+</gallery>
+====Minor====
+<gallery>
+VawkIdle (Minor).gif|[[Idle Animations|Idle animation]]
+MutedVawk (Minor).gif|[[Mute]]d Vawk
+Vawk Discovery Screen (Minor).png|Discovery Screen
+</gallery>
+===Other===
+<gallery>
+Vawk Release Promo.png|Release Promo
+Vawk (Major & Minor).png|Both forms of Vawk together.
+September 2026 Lookahead - New Monster Word Search.png|Word Search Teaser from September 2026 Lookahead
+September 2026 Lookahead - New Monster Word Search (Solved).png|Ditto, but solved
+</gallery>
+
+==Notes==
+*The name "Vawk" is a portmanteau of the words '''''voc''''' (short for ''vocal''), and ''h'''awk''''' (from ''hawk moth'', a common name for [https://en.wikipedia.org/wiki/Sphingidae Sphingidae], a family of moths).
+**It also comes from ''[http://wikipedia.org/wiki/Valkyrie '''valk'''yrie]'', a feminine figure in Norse mythology who wears a headpiece similar to Major Vawk's appearance, and is said to navigate souls into battle.
+**The name is also a play on how the monster is shaped like (and starts with) the letter V.
+*The first sentence of Vawk's bio references the tongue-twister "How much wood would a woodchuck chuck if a woodchuck could chuck wood".
+*Vawk was the last Double-Element Paironormal Monster to be released, and the penultimate Paironormal Monster in general to debut on Paironormal Carnival.
+*Vawk's name was first teased in the September 2026 Lookahead video through a word search, which also included the names of all pre-existing [[Paironormal Monsters]] (except [[Unklaw]]). Its sound was teased through the "Analyst & Quantization Reports" section of the [[Department of Monstrous Anomalies|D.O.M.A]] website, which lists 8 reports. The [https://doma.company/report-mac4f5.html 4th report] is named after musical keys, with "c4f5" in the URL, hinting to Vawk's vocal range of C4-F5 (Mezzo-Soprano).
+* Vawk is the only monster on Paironormal Carnival not to play with Galymph.
+**It’s also the only monster on Paironormal Carnival to only have 1 track in both forms. (Although [[Shhimmer]] and [[Hairionette]] have 1 track in their Major forms, but 2 in their Minor forms.)
+*Vawk shares many traits with [[Roarick]].
+**Their elements are counterparts to each other (Depths to Light, Ruin to Bone).
+**Both were the second-to-last Monsters released on their respective islands, and the final Doubles.
+**Both share a red and black color scheme with glowing accents.
+**Both are powerful vocalists.
+**Both have feminine sounding vocals.
+**Both use skull imagery in their designs.
+*Vawk is the only Paironormal Monster to be released 2 weeks after the ''previous'' Paironormal Monster, which is the same release date period between Monsters that was seen on [[Magical Sanctum]] where one Pure [[Magical Monsters|Magical]] Hybrid was released every 2 weeks after the Island's release.
+
+{{Navbox Monsters|Paironormal|Double}}
+[[Category:4 Beds]]
+[[Category:6 or More Beds]]
+[[Category:Common Monsters]]
+[[Category:Depths Element]]
+[[Category:Double Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Paironormal Carnival]]
+[[Category:Paironormal Monsters]]
+[[Category:Ruin Element]]
+[[Category:Vocalist Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[ru:Вокястреб]]

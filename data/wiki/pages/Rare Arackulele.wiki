@@ -1,0 +1,135 @@
+{{Infobox Monster
+|title               = {{PAGENAME}}
+|image               = {{PAGENAME}}.png
+|element1            = Shadow
+|element2            = Mech
+|class               = Rare
+|subclass            = Ethereal
+|egg                 = {{Egg|{{PAGENAME}}}}
+|msm portrait        = {{PAGENAME}}
+|release date        = 2017-01-13
+|release version     = 2.0.3
+|island(s)           = {{IslandsList|Ethereal Island|Mech Islet|Shadow Islet}}
+|available           = Level 9
+|beds required       = 10
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time         = '''Ethereal:'''<br>{{BreedingTime}}<br>'''Islets:'''<br>{{BreedingTime|{{PAGENAME}} (Islets)}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Arackulele|Rare Nitebear|Rare Auglur|Rare Piplash|Rare Pentumbra|Toob|Directions to Nowhere|Dragoon Statue}}
+|liked by            = {{LikesList|Grumpyre|Rare Nitebear|Rare Piplash|Rare Grumpyre|Rare Yooreek}}
+|buying price gem    = '''Ethereal:'''<br>2,000
+|buying price gem 2  = '''Islets:'''<br>2,500
+|selling price shard = '''Ethereal:'''<br>1,200
+|selling price shard 2= '''Islets:'''<br>350
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Bastia|Batali|Boordane|Boulud|Chyld|Daulap|Dookas|Fiyere|Matsuhisa|Oleeva|Phlae|Ramzaay|Vulfga}}
+|first discovered    = Cyraxgreen #elkaiser
+|regular version     = {{Imagelink|Arackulele}}
+|epic version        = {{Imagelink|Epic Arackulele}}
+}}
+{{Quote|What do you get when the soul of a gastronome goes knap-sacking in an arthropod's body? Why, none other than the Rare Arackulele! Upon discovering that its instrument could double as a whisk, this musical epicurean saw fit to whip up such treats as scrumptious saffron syllabubs - all in about the time it takes to strum along to the Ethereal song! In its spare time, it enjoys crocheting toupees for the hairless neighbors of its island home.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Ethereal Monsters#Rarethereals|Rarethereal Monster]] that is found on [[Ethereal Island]], [[Mech Islet]] and [[Shadow Islet]]. It was added on January 13th, 2017 during [[version 2.0.3]]. As a Rare Monster, it is only available at select times. It is bred using the same combination as its Common variant, being [[Grumpyre]] and [[Reebro]]. By default, its breeding time is 2 days, 4 hours, and 30 minutes long. As a Rare Double-Element Ethereal, {{PAGENAME}} has a decent Shard production, although Single-Element Ethereals are recommended.
+
+On [[Mech Islet]] and [[Shadow Islet]], {{PAGENAME}} is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. It's incubation time is 1 day and 1 hour long. As a Double-Element Rarethereal, {{PAGENAME}} does not have a high shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Arackulele]]. The combination is:
+{{BreedingCombo|Grumpyre|Reebro}}
+
+Any kind of breeding attempt which includes a Common Arackulele may fail, and give a {{PAGENAME}} as a result instead of the Common Arackulele. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Arackulele|Ghazt|Top}}
+{{BreedingCombo/Entry|Arackulele|Grumpyre}}
+{{BreedingCombo/Entry|Arackulele|Reebro}}
+{{BreedingCombo/Entry|Arackulele|Jeeode}}
+{{BreedingCombo/Entry|Arackulele|Humbug|End}}
+''(Good choice, if Single-Element Ethereal eggs can be safely disposed of to [[Nursery]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common Arackulele together. The outcome will always be a Arackulele and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Arackulele|9||Rare Nitebear|19|{{LikesIslands|Mech Islet|Shadow Islet}}|Rare Auglur|19|{{LikesIslands|Mech Islet}}|Rare Piplash|19|{{LikesIslands|Mech Islet|Shadow Islet}}|Rare Vhenshun|19|{{LikesIslands|Mech Islet}}|Rare Pentumbra|19|{{LikesIslands|Shadow Islet}}|Toob|10|{{LikesIslands|Ethereal Island}}|Directions to Nowhere|9|{{LikesIslands|Ethereal Island}}|Dragoon Statue|16|{{LikesIslands|Ethereal Island|mystery=true}}}}
+
+Mystery Like ({{Mystery Like}}) of '''Rare Arackulele''' varies by Island:
+
+*[[Dragoon Statue]] on {{Ethereal Island}}
+*[[Rare Piplash]] on {{Mech Islet}}
+*[[Rare Pentumbra]] on {{Shadow Islet}}
+
+''Note: All of {{PAGENAME}}'s likes on the Ethereal Islets (except [[Arackulele]]) are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare Arackulele|Grumpyre|{{LikesIslands|Ethereal Island}}|Rare Nitebear|{{LikesIslands|Mech Islet|Shadow Islet}}|Rare Piplash|{{LikesIslands|Mech Islet|Shadow Islet}}|Rare Grumpyre|{{LikesIslands|Shadow Islet}}|Rare Yooreek|{{LikesIslands|Shadow Islet}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|4|5|6|7|8|38
+|6|7|9|10|12|60
+|9|11|13|15|18|90
+|13|16|19|22|26|120
+|15|18|22|26|30|150
+|18|22|27|31|36|180
+|21|26|31|36|42|210
+|24|30|36|42|48|240
+|28|35|42|49|56|270
+|30|37|45|52|60|300
+|33|41|49|57|66|330
+|36|45|54|63|72|360
+|39|48|58|68|78|390
+|43|53|64|75|86|420
+|45|56|67|78|90|450
+|47|58|70|82|94|472
+|49|61|73|85|98|491
+|50|62|75|87|100|506
+|51|63|76|89|102|516
+|52|65|78|91|104|521
+}}
+
+===Feeding Monsters===
+{{Feeding|40|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareArackuleleIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareArackulele.gif|[[Mute]]d Rare Arackulele
+Rare Arackulele Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Arackulele Release Promo.png|Release Promo
+Rarethereal Research Rare Arackulele.png|Rarethereal Research
+</gallery>
+
+===Other===
+<gallery>
+File:Screenshot 2017-01-13 at 1.14.26 PM.png|Book of Monsters as seen before Rare Arackulele's release
+File:Rare Arackulele Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*The promotional images show {{PAGENAME}} with a gray shell, however, in-game, it has a purple shell.
+*When released onto [[Mech Islet]], {{PAGENAME}} had a different track 1 animation from its common counterpart.
+
+{{Navbox Monsters|Ethereal|Double|Rare}}
+[[Category:6 or More Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Island]]
+[[Category:Ethereal Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Element]]
+[[Category:Mech Islet]]
+[[Category:Rare Monsters]]
+[[Category:Shadow Element]]
+[[Category:Shadow Islet]]
+[[ru:Паукулеле#Редкий]]

@@ -1,0 +1,128 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Plant
+|element2           = Water
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2019-05-08
+|release version    = 2.2.8
+|island(s)          = {{IslandsList|Plant Island|Cold Island|Water Island|Shugabush Island|Gold Island|Psychic Island|Mirror Plant Island|Mirror Cold Island|Mirror Water Island|Mirror Psychic Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Re|Deedge|Gloptic|Hammock|Beeyoot Tree|Sweetstreamz Tree}}
+|buying price gem   = 150
+|buying price gem 2 = '''Shugabush:'''<br>600
+|selling price coin = 112,500
+|placement xp       = 4,000
+|monster names      = {{List|infobox=True|Cordycepz|Fuhn Guyy|Hongo|Ophio|Parabrite|PathoJenny|RitRawt|Snatchurr|Sporr|Zombent}}
+|first discovered   = ehsweep
+|regular version    = {{Imagelink|Oaktopus}}
+|rare version       = {{Imagelink|Rare Oaktopus}}
+}}
+{{Quote|The unsightly Epic Oaktopus has been infected with a parasitic pathogen known as the RitRawt. This foul fronded fungus burrows into the trunks of unsuspecting [[Oaktopus|Oaktopi]] and slowly gains control of their mind and body, causing unusual growths and a smell like moldy fruit. Monsters infected by the RitRawt are known to exhibit an increased need to boogie down.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Epic Monsters|Epic Monster]]. It was added alongside [[Epic Quarrister]] on May 8th, 2019, during [[version 2.2.8]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 1 day and 7 hours long. Although an Epic Monster, {{PAGENAME}} does not have a high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Plant Island|Bowgart|Shrubb|Top}}
+{{BreedingCombo/Entry|island=Cold Island|Spunge|Pango}}
+{{BreedingCombo/Entry|island=Water Island|Reedling|Fwog}}
+{{BreedingCombo/Entry|island=Shugabush Island|Shugabush|Quibble|note=May result in a [[Shugabuzz]].}}
+{{BreedingCombo/Entry|island=Psychic Island|Rootitoot|Bonkers|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Re|10|{{LikesIslands|Plant Island|Cold Island|Water Island}}|Deedge|9|{{LikesIslands|Shugabush Island}}|Gloptic|9|{{LikesIslands|Psychic Island}}|Hammock|10||Beeyoot Tree|8||Sweetstreamz Tree|23|{{LikesIslands|mystery=true}}}}
+
+''Note: {{PAGENAME}} only likes [[Deedge]] on Shugabush Island, and not on Cold Island.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|  8| 10| 12| 14| 16| 1,200
+| 12| 15| 18| 21| 24| 1,920
+| 18| 22| 27| 31| 36| 2,880
+| 24| 30| 36| 42| 48| 3,840
+| 30| 37| 45| 52| 60| 4,800
+| 36| 45| 54| 63| 72| 5,760
+| 42| 52| 63| 73| 84| 6,720
+| 48| 60| 72| 84| 96| 7,680
+| 54| 67| 81| 94|108| 8,640
+| 60| 75| 90|105|120| 9,600
+| 66| 82| 99|115|132|10,560
+| 72| 90|108|126|144|11,520
+| 78| 97|117|136|156|12,480
+| 84|105|126|147|168|13,440
+| 90|112|135|157|180|14,400
+| 95|118|142|166|190|15,120
+| 98|122|147|171|196|15,724
+|101|126|151|176|202|16,196
+|102|127|153|178|204|16,520
+|104|130|156|182|208|16,684
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Zynth|1|Epic Poewk|1|Epic Zuuker|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicOaktopusIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicOaktopus.gif|[[Mute]]d Epic Oaktopus
+Epic Oaktopus Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Oaktopus and Epic Quarrister Release Promo.png|Release Promo
+Epic Oaktopus (Legacy Spooktacle).png|Epic Oaktopus' legacy Spooktacle Costume
+</gallery>
+
+===Other===
+<gallery>
+Epic Oaktopus and Quarrister Teaser.gif|Teaser (alongside [[Epic Quarrister]])
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was [https://x.com/SingingMonsters/status/1125837802267140098 teased in a video] on My Singing Monsters social media on May 7th, 2019, alongside Epic Quarrister.
+*{{PAGENAME}} is inspired by the parasitic [[wikipedia:Ophiocordyceps_unilateralis|Ophiocordyceps unilateralis]], a fungus which infects ants and controls their minds. Ophiocordyceps unilateralis transforms its hosts into "zombie ants" that behave erratically and sprout strange growths from their heads.
+*The RitRawt itself is named and designed after [[Thumpies (game)|Thumpies]].
+**Similarly, it is the first Monster to reference RitRawt from Thumpies, the second being [[Rare Dermit]].
+*{{PAGENAME}} and Epic Quarrister were the last Natural Epic Monsters released as a duo.
+*{{PAGENAME}} has the longest breeding time of any Epic Double-Element monster, at 31 hours.
+
+{{Navbox Monsters|Natural|Double|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Plant Element]]
+[[Category:Double Element Monsters]]
+[[Category:Water Element]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Gold Island]]
+[[Category:Natural Monsters]]
+[[Category:Psychic Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Shugabush Island]]
+[[Category:2 Beds]]
+[[ru:Осьмидуб#Эпический]]
+[[Category:Water Island]]

@@ -1,0 +1,155 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Air
+|element2                 = Earth
+|element3                 = Cold
+|element4                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2025-02-05
+|release version          = 4.6.2
+|available                = Level 9
+|island(s)                = {{IslandsList|Faerie Island|Amber Island|Mirror Faerie Island}}
+|beds required            = 4
+|size                     = 2 x 2
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = '''Common:''' <br>{{EvolutionFailTime}}<br>'''Rare:'''<br>{{RareEvolutionFailTime}}
+|boosted evolution success= {{AutoBreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail   = '''Common:'''<br>{{EvolutionFailTime|boosted}}<br>'''Rare:'''<br>{{RareEvolutionFailTime|boosted}}
+|breeding                 = {{BreedingCombosInfobox}}
+|likes                    = {{LikesList|Sol|Edamimi|Tiawa|Phangler|Flowah|Reflecting Pool|Englobulated F.U.M.|PU System}}
+|buying price gem         = 1,250
+|unlock price key         = 8
+|unlock price relic       = 24
+|selling price coin       = 937,500
+|selling price relic      = '''Amber:'''<br>25
+|placement xp             = 180,000
+|monster names            = {{List|infobox=True|Ammali|Areeda|Brinby|Imaeko|Kaipy|Larrikins|Maamto|Minchin|Naireef|Oorsch|Samsmum|Stazahn|Tayschnz}}
+|first discovered         = SeaweedOat
+|regular version          = {{Imagelink|Krillby}}
+|rare version             = {{Imagelink|Rare Krillby}}
+}}
+{{Quote|The Epic Krillby roams across wide open plains, delighting in the freedom to stretch its mighty legs and move as it pleases. Its strikingly large ears can detect the faintest of sounds across its vast territory, including deep below the soil, where it finds rhythmic root vegetables like the rat-tat-tater. Once its vegetal quarry is heard, the [[Epic Monsters|Epic]] [[Fire Monsters|Fire]] Quad will sprint to its location and use its claws to burrow into the dirt. Its long muzzle creates the perfect straw to vacuum up tasty subterranean treats. Given that it may go miles and miles without spotting a stream or pond, Epic Krillby has evolved past the need for water and instead draws all of its hydration from the morsels it digs out of the ground. While the lands that Epic Krillbies patrol are far from one another, they still feel each other's presence through the distant sound of every footfall and claw clack - you might even say they are all apart together.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] found on [[Faerie Island]] and [[Amber Island]]. It was added alongside [[Rare Cantorell]] on February 5th, 2025, during [[version 4.6.2]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Pladdie]] and [[Kayna]]. By default, its breeding time is 1 day and 19 hours long. {{PAGENAME}} has the best Coin production on Faerie Island, with a rate comparable to [[Rare Tuskski]] (though Rare Tuskski takes up more Beds). Also note that Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Krillby]] or a [[Rare Krillby]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 19 hours long. Epic Krillby has a high Relic production compared to other Monsters on Amber Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Pladdie|Kayna}}
+
+===Availability===
+{{Availability|Fire Expansion}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Sol|10|{{LikesIslands|Faerie Island}}|Reflecting Pool|6|{{LikesIslands|Faerie Island}}|Englobulated F.U.M.|24|{{LikesIslands|Faerie Island}}|PU System|26|{{LikesIslands|Faerie Island|mystery=true}}|Edamimi|9|{{LikesIslands|Amber Island}}|Tiawa|9|{{LikesIslands|Amber Island}}|Phangler|9|{{LikesIslands|Amber Island}}|Flowah|9|{{LikesIslands|Amber Island|mystery=true}}}}
+
+''Note: On [[Amber Island]], all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Faerie Island====
+{{IncomeTable|Coins
+|24|30|36|42|48|33,492
+|38|48|57|66|76|52,630
+|58|73|87|101|116|81,338
+|77|96|116|134|154|107,653
+|96|120|144|168|192|133,968
+|115|144|173|201|230|160,283
+|134|168|201|234|268|186,698
+|154|193|231|269|308|215,306
+|173|216|260|302|346|241,621
+|192|240|288|336|384|267,936
+|211|264|317|369|422|294,251
+|230|288|345|402|460|320,566
+|250|313|375|437|500|349,274
+|269|336|404|470|538|375,589
+|288|360|420|504|576|402,256
+|303|379|455|530|606|422,368
+|315|394|486|551|630|439,094
+|324|405|491|567|648|451,652
+|330|413|495|577|660|460,866
+|334|418|501|585|668|465,936
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|2.94|3.68|4.41|5.15|5.88|4
+|3.15|3.95|4.73|5.52|6.30|4
+|3.26|4.07|4.89|5.70|6.51|4
+|3.38|4.22|5.07|5.91|6.75|4
+|3.50|4.37|5.25|6.12|6.99|4
+|3.62|4.52|5.43|6.33|7.23|4
+|3.74|4.67|5.61|6.54|7.47|4
+|3.87|4.85|5.81|6.78|7.74|5
+|4.01|5.01|6.02|7.01|8.01|5
+|4.14|5.18|6.21|7.25|8.28|5
+|4.29|5.37|6.44|7.52|8.58|5
+|4.44|5.55|6.66|7.77|8.88|5
+|4.61|5.76|6.91|8.06|9.21|5
+|4.76|5.94|7.14|8.32|9.51|5
+|4.92|6.15|7.38|8.61|9.84|5
+|5.10|6.38|7.65|8.93|10.20|5
+|5.28|6.60|7.92|9.24|10.56|6
+|5.46|6.83|8.19|9.56|10.92|6
+|5.66|7.07|8.49|9.90|11.32|6
+|5.85|7.32|8.78|10.25|11.70|6
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Zuuker|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicKrillbyIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicKrillby.gif|[[Mute]]d Epic Krillby
+EpicKrillbyEvolution.gif|[[Evolution]] animation
+Epic Krillby Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Krillby Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Epic Krillby Concept Art.png|Concept art
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s design seems to be based on [[Faerie Island]], much like how [[Epic Yelmut]]'s design fits in with [[Light Island]]. This could be an homage to [[Krillby]] originally being planned to be Faerie Island's Quad, since the [[Magical Islands]] were first planned to be [[Fire Islands]].
+*While all Krillbies are based partially on [[wikipedia:bilby|bilbies]], {{PAGENAME}} seems to be primarily based on them due to their prominent fur, giant ears, and gaining water through the food they eat.
+*The words "apart together" in {{PAGENAME}}'s bio reference Australian musician [[wikipedia:Tim Minchin|Tim Minchin's]] debut studio album, ''[[wikipedia:Apart Together (album)|Apart Together]]''.
+**This reference is supported by "Minchin" being a [[Monster Names|nickname]] an Epic Krillby can have, as well as Tim Minchin having directed a cancelled [[wikipedia:DreamWorks Animation|DreamWorks]] film about bilbies called [[:w:c:dreamworks:Larrikins|Larrikins]].
+*{{PAGENAME}} is the first (and currently only) Epic Fire Monster on Amber Island to like a Double-Element Monster as its [[Mystery Likes|mystery like]].
+*Epic Krillby is the first Fire Expansion Epic to be required by an [[Epic Monsters|Epic]] [[Wublins|Wublin]], in this case [[Epic Zuuker]].
+
+{{Navbox Monsters|Fire|Quad|Epic}}
+[[Category:Fire Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Faerie Island]]
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Amber Island]]
+[[Category:4 Beds]]
+[[ru:Кребет#Эпический]]

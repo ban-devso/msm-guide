@@ -1,0 +1,218 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Quarrister
+|image               = Quarrister.png
+|element1            = Air
+|element2            = Plant
+|element3            = Earth
+|element4            = Cold
+|class               = Natural
+|egg                 = {{Egg|Quarrister}}
+|msm portrait        = Quarrister
+|release date        = 2012-11-27
+|release version     = 1.1.0
+|island(s)           = {{IslandsList|Earth Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Earth Island}}
+|available           = Level 9
+|beds required       = 4
+|size                = 3 x 3
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Mammott|Tree Hut|Bass String Bridge|Zuffle Tree}}
+|liked by            = {{LikesList|Mammott|Rare Quarrister}}
+|buying price gem    = 150
+|buying price gem 2  = '''Colossingum:'''<br>165
+|buying price coin 4 = '''Composer:'''<br>16,000
+|selling price coin  = 112,500
+|selling price coin 2= '''Composer:'''<br>12,000
+|costumes            = {{CostumesList|Sweatbands|Sparring Pads|Tentacool|1derland Tiger Troupe|Teddy Rocks-Pin|Rock Pile Rags}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Archie|Bazzil|Botchelli|Bowlderz|Gabbro|Grittah|Lilithio|Nando|Pavarocki|Pebblonious|Quire|Rawkstaah|Steely|Vergil|Vox}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Quarrister}}
+|epic version        = {{Imagelink|Epic Quarrister}}
+|dawn of fire version= {{Imagelink/DoF|Quarrister|Young}}
+|composer version    = {{Imagelink|Quarrister|Composer}}
+}}
+{{Quote|The first stage of the Quarrister's life cycle begins deep underground. Each head is a separate creature, feeding on crystals and fending for themselves. Eventually, groups of heads band together and harmonize their efforts until they physically fuse together. Every once in a while, one of the Quarrister's voices will go for a solo, but that kind of behavior is usually seen as big-headed.|Monster Bio}}
+
+==Description==
+'''Quarrister''' is a Quad-Element Monster that can be found on [[Earth Island]]. It was added on November 27th, 2012, during [[version 1.1.0]]. It is best obtained by breeding [[Thumpies]] and [[Noggin]]. By default, its breeding time is 24 hours long. Quarrister has a decent Coin production, and can be useful for beginners before getting Monsters with [[Earth Island#Strategy|higher Coin production]]. The [[Goals|Goal]] for placing your first Quarrister rewards the player with 100,000 Coins ({{Coins}}). Additionally, placing a Quarrister on [[Gold Island]] for the first time rewards the player with 3,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio samples:
+
+Gregorian (Memory Game; Earth/Gold Island): [[File:Quarrister Memory Sample.mp3]]
+
+Barbershop-esque (Tribal Island): [[File:Quarrister Tribal.mp3]]
+
+Instrument: Choir ([[Earth Island|Earth]], [[Gold Island|Gold]]) 
+
+Voice actors: [[Dave Kerr]], Various ([[Tribal Island|Tribal]])
+
+All of Quarrister's heads harmonize together, with "ahhs" and "ohs" with Mammott, Potbelly, and Reedling. Some of the flat heads start and stop singing at different times, causing the frequency of their sound to change. Together, they produce a [[wikipedia:Gregorian Chant|Gregorian Chant]].
+
+On Tribal Island, the Monster sings with [[Cybop]], making a similar singing timbre as [[Mammott]], instead of singing "ahh"s. It now sings similarly to Cybop's song: "Shum bum ba-daedle-um bum, Belum bum ba-daedle-bum, Belum bum, Ba-daedle-um Bubbloodlay!"
+
+{{VSTHeader}}
+Sample library: Spectrasonics - Symphony of Voices<br>
+Path: Disc 1 > Partition A > CHOIR AHS<br>
+Program: LC AHS-V A
+
+==Breeding==
+'''Quarrister''' can be bred using Monsters that combine to provide all the Elements of [[Plant Element|Plant]], [[Cold Element|Cold]], [[Air Element|Air]] and [[Earth Element|Earth]] without repeating any.
+
+The following pairs of Double-Element Monsters can be used to breed a Quarrister:
+{{BreedingCombo|Dandidoo|Drumpler|Top}}
+{{BreedingCombo/Entry|Cybop|Furcorn}}
+{{BreedingCombo/Entry|Pango|Shrubb|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success for getting a Quarrister instead of one of the parents as the outcome:
+{{BreedingCombo|Reedling|Mammott|Top}}
+{{BreedingCombo/Entry|Thumpies|Noggin}}
+{{BreedingCombo/Entry|PomPom|Potbelly}}
+{{BreedingCombo/Entry|Clamble|Tweedle|End}}
+:''Of these, [[Thumpies]] + [[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly.''
+
+There is also a small chance of producing a Quarrister from a failed breeding attempt, using Quarrister and [[Dandidoo]].
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version.
+{{BreedingCombo|Quarrister|Rare Quarrister}}
+(Best choice, 100% chance of a Quarrister if [[Rare Quarrister]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Clamble|Humbug}}
+{{UsedInBreeding/Entry|Thumpies|Humbug}}
+{{UsedInBreeding/Entry|PomPom|Humbug}}
+{{UsedInBreeding/Entry|Reedling|Humbug}}
+{{UsedInBreeding/Entry|Clamble|Rare Humbug}}
+{{UsedInBreeding/Entry|Thumpies|Rare Humbug}}
+{{UsedInBreeding/Entry|PomPom|Rare Humbug}}
+{{UsedInBreeding/Entry|Reedling|Rare Humbug}}
+{{UsedInBreeding/Entry|Drumpler|Epic Mammott}}
+{{UsedInBreeding/Entry|Furcorn|Epic Potbelly}}
+{{UsedInBreeding/Entry|Cybop|Epic Noggin}}
+{{UsedInBreeding/Entry|Pango|Epic Tweedle}}
+{{UsedInBreeding/Entry|Dandidoo|Epic Hoola}}
+{{UsedInBreeding/Entry|Shrubb|Epic Hyehehe}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Quarrister|Mammott|2||Tree Hut|17||Bass String Bridge|19||Zuffle Tree|20|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Quarrister|Mammott||Rare Quarrister|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Quarrister|Sweatbands}}||'''Full'''<br>75,000 {{Coins}}<br>100 {{medals}}<br>'''Discounted'''<br>50,000 {{Coins}}||37,500 {{Coins}}||November 23rd, 2020<br>{{version|3.0.2}}
+|-
+|{{Imagelink|Quarrister|Sparring Pads}}||'''Full'''<br>45 {{diamonds}}<br>150 {{medals}}<br>'''Discounted'''<br>30 {{diamonds}}||56,250 {{Coins}}||November 23rd, 2020<br>{{version|3.0.2}}
+|-
+|{{Imagelink|Quarrister|Tentacool}}||'''Full'''<br>52 {{diamonds}}<br>'''Discounted'''<br>35 {{diamonds}}||65,625 {{Coins}}||July 9th, 2021<br>{{Version|3.2.1}}
+|-
+|{{Imagelink|Quarrister|1derland Tiger Troupe}}||Complete "Luminous Beings" in [[Sticker Album|Sticker Symphony]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Quarrister|Teddy Rocks-Pin|Season of Love}}||30 {{Diamonds}}||56,250 {{Coins}}||February 1st, 2023<br>{{Version|3.8.2}}
+|-
+|{{Imagelink|Quarrister|Rock Pile Rags|SummerSong}}|||30 {{Diamonds}}||56,250 {{Coins}}||July 21st, 2021<br>{{Version|3.2.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 12| 15| 18| 21| 24| 12,960
+| 19| 23| 28| 33| 38| 20,736
+| 29| 36| 43| 50| 58| 31,104
+| 38| 47| 57| 66| 76| 41,472
+| 48| 60| 72| 84| 96| 51,840
+| 58| 72| 87|101|116| 62,208
+| 67| 83|100|117|134| 72,576
+| 77| 96|115|134|154| 82,944
+| 86|107|129|150|172| 93,312
+| 96|120|144|168|192|103,680
+|106|132|159|185|212|114,048
+|115|143|172|201|230|124,416
+|125|156|187|218|250|134,784
+|134|167|201|234|268|145,152
+|144|180|216|252|288|155,520
+|151|188|226|264|302|163,296
+|157|196|235|274|314|169,827
+|161|201|241|281|322|174,922
+|165|206|247|288|330|178,421
+|166|207|249|290|332|180,205
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Maulch|4|Dermit|3|Dwumrohl|3|Fleechwurm|3|Thwok|1|Monculus|1}}
+{{ZappingEggs|Celestials|Scaratar|2|Torrt|1|Galvana|1}}
+{{ZappingEggs|Adult Celestials|Adult Glaishur|2|Adult Blasoom|2|Adult Galvana|1|Adult Scaratar|1|Adult Torrt|2|Adult Attmoz|2}}
+{{ZappingEggs|Vessels|end=True|Kayna|2|Stogg|1|Ziggurab|1|Drummidary|2|Tuskski|1|Gnarls|1}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+QuarristerIdle.gif|[[Idle Animations|Idle animation]]
+MutedQuarrister.gif|[[Mute]]d Quarrister
+Quarrister Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 127 (Summery Stickers).png|Sticker 127 (Summery Stickers)
+</gallery>
+===Concept Art===
+<gallery>
+Reedling and Quarrister Concept Art.png|Concept art
+Shellbeat, Deedge, and Quarrister Concept Art.png|Concept art #2
+Quarrister Concept Art.png|Concept art #3
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Quarrister.jpg|[[Meet the Monsters]]
+Quarrister iOS sticker.gif|iOS sticker
+Quarrister Wink.gif|Quarrister winking (A sticker from the My Singing Monsters Official Discord Server)
+Card Game (In the Surely You Jest trailer).png|Quarrister, [[Rare Dandidoo]] and [[Clamble]] playing a card game
+MSM Playground "Quarrister Face Rig".jpg|Unused MSM Playgrounds character
+MSM Playground "Quarrister Walk".gif|Unused MSM Playgrounds Walking
+1derland Tiger Troupe Avatar.png|The avatar of Quarrister in its "1derland Tiger Troupe" Costume.
+</gallery>
+
+==Notes==
+*Quarrister's name is a combination of "'''quarr'''y," where rocks are mined, and "cho'''rister'''," a singer in a chorus.
+*Despite Quarrister's bio stating that, at the first stage of its life cycle, its heads are separate creatures, after hatching, it is fully fused.
+*There is an early concept of Earth Island's Quad-Element Monster known as Floot Fly, but it was scrapped before Quarrister was made. The Monster was later [[Floot Fly|re-adapted into the game]], but as a single-Element [[Magical Monsters|Magical]] instead.
+*Quarrister and Floot Fly have the same three Decorations as [[Likes]]: the [[Tree Hut]], the [[Bass String Bridge]], and the [[Zuffle Tree]].
+**This refers to the fact that Floot Fly's design is based on the scrapped design of the Earth Island Quad before it became Quarrister when Dave Kerr found a choir VST he really liked.{{Cite}}
+**One of Floot Fly's default names is "Fauxrrister," which is a reference to this scrapped role.
+*Quarrister was originally going to be [https://youtu.be/MGkc95Lc6Y4?t=41 playable] in [[My Singing Monsters Playground]], but it was ultimately scrapped.
+**However, it did appear as a statue in the game.
+*Surprisingly, Quarrister uses a VST instead of multiple VAs on Earth Island. 
+**[[Dave Kerr]] confirmed that it had to do with the timing issues while making the Earth Island song.
+*The [[Boss Monument]] Decoration shows the back of Quarrister, with it having hair on its back.
+
+{{Navbox Monsters|Natural|Quad}}
+[[Category:Natural Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Air Element]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Cold Element]]
+[[Category:Earth Island]]
+[[Category:Tribal Island]]
+[[Category:Composer Island]]
+[[Category:Gold Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Common Monsters]]
+[[Category:4 Beds]]
+[[ru:Хорамень]]

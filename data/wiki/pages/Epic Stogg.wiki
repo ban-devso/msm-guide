@@ -1,0 +1,160 @@
+{{Infobox_Monster
+|title                    = Epic Stogg
+|image                    = Epic Stogg.png
+|element1                 = Earth
+|element2                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Epic Stogg}}
+|msm portrait             = Epic Stogg
+|release date             = 2021-06-23
+|release version          = 3.2.0
+|island(s)                = {{IslandsList|Fire Haven|Faerie Island|Bone Island|Amber Island|Mirror Faerie Island|Mirror Bone Island}}
+|available                = Level 9
+|beds required            = 2
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|Epic Stogg|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Floogull|Clavi Gnat|Peckidna|Yelmut|Edamimi|Whaddle|Drummidary|Toob|Hammock|Mount Knottshurr}}
+|buying price gem         = 500
+|unlock price key         = 6
+|unlock price relic       = 24
+|selling price coin       = 375,000
+|selling price relic      = '''Amber:'''<br>15
+|placement xp             = 5,000
+|monster names            = {{List|infobox=True|Adratik|Chunkin|Dacen|Hesper|Kentro|Lexovi|Monkono|Ragaia|Tuojiang|Wuerho}}
+|first discovered         = Ryan Wilson
+|regular version          = {{Imagelink|Stogg}}
+|rare version             = {{Imagelink|Rare Stogg}}
+}}
+{{Quote|Epic Stoggs are practitioners of an arcane self-reinvention technique known only as 'stegosynth.' It's said to be an instinctual knowledge embedded deep within the lineage of all [[Stogg]]s, but that only certain individuals of the species can retrieve it. The outcome of embracing the stegosynth is a transformation that shepherds in great physical changes, most notably to the familiar waveform that runs along the flank and tail of the Monster. Even though they may not look it, their puffy toes are perfect for digging up terrain and helping plant seeds in the ground, inviting the designation of 'Best-in-Sow.' Their only downside is that they keep trying to make 'fetch' happen.|Monster Bio}}
+
+==Description==
+'''Epic Stogg''' is a Double-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is first unlocked on [[Fire Haven]]. It was added alongside [[G'day]] on June 23rd, 2021, during [[version 3.2.0]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 1 day and 5 hours long. Although an Epic Monster, Epic Stogg still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, Epic Stogg can only be obtained by successfully evolving a [[Stogg]] or a [[Rare Stogg]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 5 hours long.
+
+==Song==
+{{SeeCommonVersion}}
+
+==Breeding==
+'''Epic Stogg''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Stogg is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Stogg.
+{{BreedingCombo|header=True|island=Fire Haven|Repatillo|Glowl|Top}}
+{{BreedingCombo/Entry|island=Faerie Island|Bridg-it|Squot}}
+{{BreedingCombo/Entry|island=Bone Island|Withur|Phangler|End}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|Epic Stogg|Floogull|9|{{LikesIslands|Fire Haven}}|Clavi Gnat|9|{{LikesIslands|Faerie Island}}|Peckidna|9|{{LikesIslands|Bone Island}}|Yelmut|9|{{LikesIslands|Amber Island}}|Edamimi|9|{{LikesIslands|Amber Island}}|Whaddle|9|{{LikesIslands|Amber Island}}|Drummidary|9|{{LikesIslands|Amber Island|mystery=true}}|Hammock|10|{{LikesIslands|Fire Haven|Faerie Island|Bone Island}}|Toob|10|{{LikesIslands|Fire Haven|Faerie Island|Bone Island}}|Mount Knottshurr|16|{{LikesIslands|Fire Haven|Faerie Island|Bone Island|mystery=true}}}}
+
+''Note: Epic Stogg only likes [[Floogull]] on Fire Haven, and not on Amber Island. Also, on Amber Island, all of Epic Stogg's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Epic Stogg's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Coins====
+{{IncomeTable|Coins
+|11|13|16|19|22|600
+|17|21|25|29|34|943
+|26|32|39|45|52|1,457
+|34|42|51|59|68|1,928
+|42|52|63|73|84|2,399
+|50|62|75|87|100|2,870
+|58|72|87|101|116|3,341
+|67|83|100|117|134|3,855
+|75|93|112|131|150|4,326
+|83|103|124|145|166|4,797
+|91|113|136|159|182|5,268
+|99|123|148|173|198|5,739
+|108|135|162|189|216|6,253
+|116|145|174|203|232|6,724
+|124|155|186|217|248|7,201
+|130|162|195|227|260|7,561
+|135|168|202|236|270|7,860
+|139|173|208|243|278|8,085
+|142|177|213|248|284|8,250
+|144|180|216|252|288|8,341
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|1.98|2.47|2.97|3.46|3.96|2
+|2.16|2.7|3.24|3.78|4.32|2
+|2.19|2.74|3.29|3.83|4.38|2
+|2.27|2.84|3.4|3.97|4.54|3
+|2.36|2.95|3.54|4.13|4.72|3
+|2.43|3.04|3.64|4.25|4.86|3
+|2.52|3.15|3.78|4.41|5.04|3
+|2.61|3.26|3.91|4.57|5.22|3
+|2.7|3.38|4.05|4.72|5.4|3
+|2.79|3.49|4.18|4.88|5.58|3
+|2.9|3.62|4.35|5.07|5.8|4
+|2.99|3.74|4.49|5.23|5.98|4
+|3.09|3.86|4.64|5.41|6.18|4
+|3.21|4.01|4.82|5.62|6.42|4
+|3.32|4.15|4.98|5.81|6.64|4
+|3.44|4.3|5.16|6.02|6.88|4
+|3.56|4.45|5.34|6.23|7.12|4
+|3.68|4.6|5.52|6.44|7.36|4
+|3.81|4.76|5.72|6.67|7.62|5
+|3.95|4.94|5.93|6.91|7.9|5
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Brump|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicStoggIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicStogg.gif|[[Mute]]d Epic Stogg
+EpicStoggEvolution.gif|[[Evolution]] animation
+Epic Stogg Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Stogg Release Promo.jpg|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Epic Stogg Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*Epic Stogg is the third robotic variation of a Monster, with the first being [[Epic T-Rox]] and the second being [[Epic Reedling]].
+**Coincidentally, they are all the Epic form of a Monster and all have the Earth Element.
+*"Stegosynth" mentioned in Epic Stogg's bio was a concept name for [[Stogg]].
+*Epic Stogg was seemingly unbreedable on Faerie Island when it first released.
+*The last sentence of Epic Stogg's bio seems to reference the movie ''[[wikipedia:Mean Girls|Mean Girls]]'', a well-known quote from which is "stop trying to make 'fetch' happen"; it could also double as a play on words regarding Stogg's dog-like tendencies and features (as dogs are known to play fetch).
+*There was a glitch at its release where Epic Stogg's leg spikes didn't show in the shop or during its idle animation. It was later fixed.
+*Epic Stogg is the only Fire Epic Double on the Magical Islands that has a non-Magical Monster in one of its breeding combinations, that being [[Phangler]] on [[Bone Island]].
+
+{{Navbox Monsters|Fire|Double|Epic}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Amber Island]]
+[[Category:Bone Island]]
+[[Category:Double Element Monsters]]
+[[Category:Earth Element]]
+[[Category:Epic Monsters]]
+[[Category:Faerie Island]]
+[[Category:Fire Element]]
+[[Category:Fire Haven]]
+[[Category:Fire Monsters]]
+[[Category:Instrumental Monsters]]
+[[ru:Стегобака#Эпическая]]

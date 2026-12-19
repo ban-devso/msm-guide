@@ -1,0 +1,128 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Earth
+|element2           = Cold
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2020-02-05
+|release version    = 2.3.7
+|island(s)          = {{IslandsList|Plant Island|Air Island|Earth Island|Gold Island|Faerie Island|Mirror Plant Island|Mirror Air Island|Mirror Earth Island|Mirror Faerie Island}}{{IslandsList|upcoming=true|bbli$zard Island}}
+|available          = Level 7
+|beds required      = 2
+|size               = 2 x 2
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|breeding           = {{BreedingCombosInfobox}}
+|likes              = {{LikesList|Fa|Elmenco Stump|Directions to Nowhere|Fossil-osaurus}}
+|liked by           = {{LikesList|Hyehehe}}
+|buying price gem   = 150
+|selling price coin = 112,500
+|placement xp       = 2,125
+|monster names       = {{List|infobox=True|Alseed|Chanie|Jacub|Jinjer|Kessluh|Loopin|Phenreer|Reemuss|Roamuloose|Thrope}}
+|first discovered   = ehsweep
+|regular version    = {{Imagelink|Drumpler}}
+|rare version       = {{Imagelink|Rare Drumpler}}
+}}
+{{Quote|It's not just a [[Spooktacle]] story keeping little Monsters up at night: Epic Drumpler is fang-tastically real! [[Drumpler|Drumplers]] incubated beneath the haunting glow of a full moon undergo a fur-ocious change: the chosen Monsters sprout coarse fur, all-hearing ears, and a superb sniffer! This canine [[Epic Monster|Epic]]'s feral instincts make it particularly partial to gnawing on the fiberglass bones of the [[Fossil-osaurus]].|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Epic Monsters|Epic Monster]]. It was added on February 5th, 2020, during [[version 2.3.7]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 15 hours long. Although an Epic Monster, {{PAGENAME}} does not have a high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Plant Island|Clamble|Maw|Top}}
+{{BreedingCombo/Entry|island=Air Island|PomPom|Fwog}}
+{{BreedingCombo/Entry|island=Earth Island|Thumpies|Cybop}}
+{{BreedingCombo/Entry|island=Faerie Island|Ziggurab|HippityHop|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Fa|10||Elmenco Stump|13||Directions to Nowhere|9||Fossil-osaurus|17|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|{{PAGENAME}}|Hyehehe|{{LikesIslands|Earth Island}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|720
+|15|18|22|26|30|1,152
+|21|26|31|36|42|1,728
+|29|36|43|50|58|2,304
+|36|45|54|63|72|2,880
+|44|55|66|77|88|3,456
+|51|63|76|89|102|4,032
+|57|71|85|99|114|4,608
+|65|81|97|113|130|5,184
+|72|90|108|126|144|5,760
+|80|100|120|140|160|6,336
+|87|108|130|152|174|6,912
+|93|116|139|162|186|7,488
+|101|126|151|176|202|8,064
+|108|135|162|189|216|8,640
+|113|141|169|197|226|9,072
+|117|146|175|204|234|9,432
+|120|150|180|210|240|9,716
+|123|153|184|215|246|9,912
+|125|156|187|218|250|10,008
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Tympa|4|Epic Zynth|1|Epic Bona-Petite|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicDrumplerIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicDrumpler.gif|[[Mute]]d Epic Drumpler
+Epic Drumpler Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Drumpler Release Promo.jpg|Release Promo
+Sticker 77 (Stick(l)er for Detail).png|Sticker 77 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Epic Drumpler Teaser.gif|Teaser
+Drumpler Spooktacle 2014.png|Common Drumpler's Lycan Likeness Costume, which Epic Drumpler's design is based on
+Faerie Island at night.jpg|Epic Drumpler, [[Rare Noggin]] and [[Epic Mammott]] on Faerie Island at night
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s design is based off of the popular fantasy creature, the [[wikipedia:Werewolf|Werewolf]], which is described as a human who transforms into an anthropomorphic wolf when the moon is full.
+*It was the last Natural Epic to be discovered on the [[Natural Islands]].
+*{{PAGENAME}}'s design is based on [[Drumpler]]'s [[Costumes#Spooktacle Costumes|Spooktacle Costume]], which appeared in 2014.
+*{{PAGENAME}} was teased in the [[Season of Love]] 2020 [[Login Screen]]. Its [[Eggs|egg]] was also shown in its entirety on social media the day before its release.
+*{{PAGENAME}} was the last Epic Monster to be released in 2020.
+*Out of all the [[Feeding#Natural Single and Doubles|other Monsters that take the same amount of Treats to feed]], {{PAGENAME}} and [[Epic Shrubb]] have the highest Coin earning rate at level 20 and 100% happiness, although {{PAGENAME}} has a higher Max Income.
+
+{{Navbox Monsters|Natural|Double|Epic}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Cold Element]]
+[[Category:Double Element Monsters]]
+[[Category:Earth Element]]
+[[Category:Earth Island]]
+[[Category:Epic Monsters]]
+[[Category:Faerie Island]]
+[[Category:Gold Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Natural Monsters]]
+[[Category:Plant Island]]
+[[ru:Ударнщик#Эпический]]

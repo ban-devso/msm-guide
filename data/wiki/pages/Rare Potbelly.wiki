@@ -1,0 +1,164 @@
+{{Infobox Monster
+|title                     = {{PAGENAME}}
+|image                     = {{PAGENAME}}.png
+|element1                  = Plant
+|class                     = Rare
+|subclass                  = Natural
+|egg                       = {{Egg|{{PAGENAME}}}}
+|msm portrait              = {{PAGENAME}}
+|release date              = 2015-07-13
+|release version           = 1.3.4
+|island(s)                 = {{IslandsList|Plant Island|Cold Island|Water Island|Earth Island|Shugabush Island|Gold Island|Fire Haven|Light Island|Psychic Island|Mirror Plant Island|Mirror Cold Island|Mirror Water Island|Mirror Earth Island|Mirror Light Island|Mirror Psychic Island}}
+|available                 = Level 9
+|beds required             = 1
+|size                      = 1 x 1
+|breeding                  = {{BreedingCombosInfobox}}
+|breeding time             = {{BreedingTime}}
+|enhanced time             = {{EnhancedBreedingTime}}
+|likes                     = {{LikesList|Tweedle|Potbelly|Noggin|Toe Jammer|Mammott|Oaktopus|Furcorn|Kayna|Fluoress|Theremind}}
+|liked by                  = {{LikesList|T-Rox|Congle|Reedling|Phangler|Spytrap|Rare Noggin|Rare Mammott|Rare Toe Jammer|Rare Tweedle|Rare Kayna}}
+|buying price gem          = 75
+|buying price gem 2        = '''Shugabush:'''<br>325
+|buying price starpower 3  = 1,000
+|buying price starpower 4  = '''Shugabush:'''<br>2,000
+|discount price starpower  = '''50% Off:'''<br>500
+|discount price starpower 2= '''50% Off<br>(Shugabush):'''<br>1,000
+|selling price coin        = 56,250
+|placement xp              = 125
+|placement xp 2            = '''Fire Haven:'''<br>150
+|monster names             = {{List|infobox=True|Abe|Ahnold|Bazroot|Bwace|Ermagersh|Fatlas|Fernigno|Gwanada|Leefee|Liage|Neelson|Phlant|Pho|Seepy|Thope|Vince}}
+|first discovered          = MB75
+|regular version           = {{Imagelink|Potbelly}}
+|epic version              = {{Imagelink|Epic Potbelly}}
+}}
+{{Quote|Can you spot the Rare Potbelly?... No seriously, those weights are pretty heavy, and it needs a spotter. This Monster is focused on self-improvement wherever possible, which sets it apart from the garden variety that's more than happy to remain languid and pudgy. Maintaining its six-pack and getting regular braces adjustments are of the utmost priority. Because of its fixation on fitness, the Rare Potbelly is hard-pressed to stay in one place for too long, but if you plant the idea in their multiple heads that it can exercise on your islands as much as it wants, it will stick around.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Rare Monsters|Rare Monster]]. It was added on July 13th, 2015, during the {{Version|1.3.4}} Rare Single-Elemental update. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding two Triple-Element Monsters that have the [[Plant Element]], or by purchasing from the [[StarShop]]. By default, its breeding time is 6 hours long. Although a Rare Monster, {{PAGENAME}} does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' may result from a combination of any two Triple-Element Monsters who both share the [[Plant Element]]. Monsters that may be used include:
+{{BreedingCombo/RareSingle|header=True|island=Plant Island|Pummel|Clamble|Bowgart|Top}}
+{{BreedingCombo/RareSingle/Entry|island=Cold Island|Spunge|Thumpies|Bowgart}}
+{{BreedingCombo/RareSingle/Entry|island=Water Island|Reedling|Spunge|Pummel}}
+{{BreedingCombo/RareSingle/Entry|island=Earth Island|Reedling|Thumpies|Clamble}}
+{{BreedingCombo/RareSingle/Entry|island=Fire Haven|Reedling|Barrb|Repatillo}}
+{{BreedingCombo/RareSingle/Entry|island=Light Island|Sooza|Spytrap|TooToo}}
+{{BreedingCombo/RareSingle/Entry|island=Psychic Island|Rootitoot|Tapricorn|Rooba|End}}
+Like all other Rare Single-Element Monsters, it cannot be bred through breeding failure.
+
+In addition, it may be possible to produce one on [[Shugabush Island]] by breeding a regular Potbelly with a Shugabush. However, it may be easier to [[Teleporting|teleport]] one from a different Island after [[feeding]] it up to level 15, since "failed" breeding attempts on Shugabush Island are likely to lead to either a Shugabush or a [[Shugabass]], which have long breeding and incubation times. You can also buy it in the [[StarShop]] for twice the amount of [[Starpower]].
+{{BreedingCombo|island=Shugabush Island|Shugabush|Potbelly|note=May result in a [[Shugabass]]. Can also result in an [[Epic Deedge]] if available}}
+
+The following combinations may be less efficient for breeding Rare Potbelly, as they can result in other special Monsters:
+{{BreedingCombo|header=True|collapsible=True|island=Plant Island|Clamble|Bowgart|result=Shugabush|no_time=True|Top}}
+{{BreedingCombo/Entry|island=Cold Island|Spunge|Bowgart|result=Strombonin|no_time=True}}
+{{BreedingCombo/Entry|island=Fire Haven|Reedling|Barrb|result=Buzzinga|no_time=True|End}}
+
+It is advised to use these breeding combinations to breed Rare Potbelly:
+{{BreedingCombo|header=True|island=Fire Haven|Reedling|Repatillo|Top}}
+{{BreedingCombo/Entry|island=Light Island|Spytrap|TooToo}}
+{{BreedingCombo/Entry|island=Psychic Island|Tapricorn|Rooba|End}}
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common Potbelly together. The outcome will always be a Potbelly.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Potbelly|9||Noggin|1|{{LikesIslands|Plant Island|Water Island|Earth Island|Fire Haven}}|Mammott|2|{{LikesIslands|Plant Island|Cold Island|Earth Island|Light Island|Shugabush Island}}|Toe Jammer|4|{{LikesIslands|Plant Island|Cold Island|Water Island|Psychic Island}}|Tweedle|4|{{LikesIslands|Cold Island|Water Island|Earth Island|Fire Haven}}|Kayna|9|{{LikesIslands|Fire Haven|Light Island|Psychic Island}}|Furcorn|9|{{LikesIslands|Shugabush Island}}|Oaktopus|9|{{LikesIslands|Shugabush Island|mystery=true}}|Fluoress|9|{{LikesIslands|Light Island|mystery=true}}|Theremind|9|{{LikesIslands|Psychic Island|mystery=true}}}}
+
+Mystery Like ({{Mystery Like}}) of '''{{PAGENAME}}''' varies by Island:
+*[[Mammott]] on {{Plant Island}}, {{Cold Island}}, {{Earth Island}}
+*[[Toe Jammer]] on {{Water Island}}
+*[[Tweedle]] on {{Fire Haven}}
+*[[Fluoress]] on {{Light Island}}
+*[[Theremind]] on {{Psychic Island}}
+*[[Oaktopus]] on {{Shugabush Island}}
+Unlike most Monsters, {{PAGENAME}} does not like any Decorations, only Monsters.
+
+''Note: {{PAGENAME}} only likes [[Furcorn]] and [[Oaktopus]] on Shugabush Island, and not on their respective Natural and Magical Islands.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|3|3|4|5|6|240
+|6|7|9|10|12|384
+|8|10|12|14|16|576
+|12|15|18|21|24|768
+|15|18|22|26|30|960
+|17|21|25|29|34|1,152
+|21|26|31|36|42|1,344
+|23|28|34|40|46|1,536
+|27|33|40|47|54|1,728
+|30|37|45|52|60|1,920
+|32|40|48|56|64|2,112
+|36|45|54|63|72|2,304
+|38|47|57|66|76|2,496
+|42|52|63|73|84|2,688
+|45|56|67|78|90|2,880
+|47|58|70|82|94|3,024
+|49|61|73|85|98|3,144
+|50|62|75|87|100|3,239
+|51|63|76|89|102|3,304
+|52|65|78|91|104|3,337
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|end=True|Rare Dwumrohl|2}}
+[[Rare Monsters|Rare]] [[Wublins]] have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+RarePotbellyIdle.gif|[[Idle Animations|Idle animation]]
+MutedRarePotbelly.gif|[[Mute]]d Rare Potbelly
+Rare Potbelly Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Potbelly Release Promo.png|Release Promo
+Rare Trio Rare Potbelly, Riff, and Ziggurab 2024.png|Rare Trio featuring Rare Potbelly, Rare Riff, and Rare Ziggurab
+Rare Potbelly (Legacy Festival of Yay).png|Rare Potbelly’s legacy Yay Costume
+Rare Potbelly's Roots.png|A full shot of the roots underneath Rare Potbelly
+</gallery>
+
+===Other===
+<gallery>
+Meet the Monsters Rare Potbelly.jpg|[[Meet the Monsters]]
+Rare Potbelly Teaser.png|Teaser
+Rare Potbelly Exercising.png|Rare Potbelly exercising
+Rare Potbelly Portrait (Alternate).png|Alternate portrait
+Rare Potbelly with green leaves.png|Design seen in [[My Singing Monsters Official Guide]]
+</gallery>
+
+==Notes==
+*Rare Potbelly was initially teased in a Rares-themed Login Screen, before it got a standalone teaser.
+*In [[My Singing Monsters Official Guide]], Rare Potbelly had the same leaves as its Common counterpart.
+
+{{Navbox Monsters|Natural|Single|Rare}}
+[[Category:1 Bed]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Cold Island]]
+[[Category:Earth Island]]
+[[Category:Fire Haven]]
+[[Category:Gold Island]]
+[[Category:Light Island]]
+[[Category:Natural Monsters]]
+[[Category:Plant Element]]
+[[Category:Plant Island]]
+[[Category:Psychic Island]]
+[[Category:Rare Monsters]]
+[[Category:Shugabush Island]]
+[[Category:Single Element Monsters]]
+[[Category:StarShop]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Брюшок#Редкий]]

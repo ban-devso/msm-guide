@@ -1,0 +1,196 @@
+{{Infobox Monster
+|title               = T-Pirainha
+|subtitle            = The Lyriqal Legendary
+|image               = T-Pirainha.png
+|element1            = Legendary
+|class               = Legendary
+|egg                 = {{Egg|T-Pirainha}}
+|msm portrait        = T-Pirainha
+|clubbox portrait    = T-Pirainha
+|release date        = 2026-02-25<br>2026-04-30 (first availability)
+|release version     = 5.3.0
+|island(s)           = {{IslandsList|Water Island|Mirror Water Island}}
+|act(s)              = *[[Waveform]]
+|available           = Level 9
+|beds required       = 4
+|size                = 3x3
+|breeding time       = {{BreedingTime}}<ref name="a">Although it is currently not breedable, T-Pirainha has a hatching time of 2 days and 2 hours, which is is revealed when placing it in the Nursery during the Hatching Hubbub Encore Event, as it gives you 200 points, which equals to 50 hours.</ref>
+|boosted time        = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes               = {{LikesList|Anglow|Eerie Remains|Cave Crystal Teleporter|Innertuba}}
+|buying price gem    = 500
+|selling price coin  = 375,000
+|placement xp        = 50,000
+|monster names       = {{List|infobox=True|Fahbream|Kahapain|Phinderazdoun|Sea-Pain|Serpaen|Taimon|Tallawrassee|Terrapain|T-Être|Theofinus|T-Una}}
+|first discovered    = [[Dr. Wardin E. Spurrit]]
+}}
+{{Quote|Known to many by its stage name Autotuna and its role as club manager for the [[Clubbox]], the Mon behind the Legend is no less impressive. The multiple Clammy Award-winning T-Pirainha is believed to be as venerable as the Fiery [[Phangler]] with which it shares several traits, and to quote its own Lyriqs, is naturally at home in the sea (although it also sings frequently about being on a boat). Speaking of 'Lyriq' - these represent a special type of spoken word unique to this Legendary species, brought to life and augmented by the microphone-like Lyriqal staff it carries. Beyond stylized pitch alteration, the staff is able to broadcast sound with such a profound resonance as to be heard in times and places other than its point of origin. How the T-Pirainha came to be in possession of such an artifact, and whether or not it is even technology native to the [[Monster World]], are secrets the Lyriqal Legendary is choosing to keep. Even though the T-Pirainha's sharp, bejeweled teeth might suggest a carnivorous diet, it is staunchly vegan like all other Monsters… although it prefers its veggies 'grilled.'|Monster Bio}}
+
+==Description==
+'''T-Pirainha''' (a.k.a. Autotuna) is a [[Legendary Monsters|Legendary]] Monster found on [[Water Island]]. It was first introduced as a guide to the player during the introduction of the [[Clubbox]] and when you unlock customization of the Clubbox on February 25th, 2026, during [[version 5.3.0]], before being released as a placeable Monster alongside [[Epic Knucklehead]] on April 30th, 2026, during [[version 5.4.0]]. T-Pirainha was created in collaboration with American rapper [[wikipedia:T-Pain|T-Pain]].
+
+T-Pirainha is exclusively obtained as a reward from the Waveform Act in the Clubbox. T-Pirainha has an extremely high Coin production rate, but is limited by its relatively low maximum capacity compared to [[Water Island#Strategy|other Monsters]]. The [[Goals|Goal]] for placing your first T-Pirainha rewards the player with 250,000 Coins ({{Coins}}) and 5 Diamonds ({{Diamonds}}) each.
+
+==Song==
+Memory Sample: [[File:T-Pirainha Memory Sample.mp3]]
+
+Waveform Sample (Splashy): [[File:T-Pirainha Waveform Sample (Splashy Sanga).mp3]]
+
+Waveform Sample (Flashy): [[File:T-Pirainha Waveform Sample (Flashy Front Mon).mp3]]
+
+Waveform Sample (Steamy): [[File:T-Pirainha Waveform Sample (Steamy Captain).mp3]]
+
+Voice Actor: Anonymous<ref name="discord message">[[File:T-Pirainha_is_not_voiced_by_T-Pain.jpg|alt=A question from @175HayStacks: David, can you clarify what the "inspired" in tpirainha's bio means? Is it not voiced by … (rest is truncated); to which Monster-Handler David replies: The Monster is not voiced by the man. I've seen some discussion on Reddit that actually captures the reason for this really well. Pain is a super cool guy, and was into this collab from the start because he and his daughter played the game growing up. But the rights around artists voices is a little too complicated to get into.|200x200px]]</ref> (but inspired heavily by [https://en.wikipedia.org/wiki/T-Pain Faheem “Teddy ‘T-Pain’ Versetti” Najm])
+
+T-Pirainha sings with a layered and heavily auto-tuned voice. It sings English lyrics on Water Island, and sings a combination of English lyrics and gibberish in the Waveform Act.
+
+===[[Water Island]] {{Water Island}}===
+<blockquote><poem>Mmmmm, calm and clear now, (clear now!)
+Alright now (right now!) in the water! (in the waterrr!)
+I'm on top of the world, when I'm in the deep!
+It's so natural to be at home in the sea!</poem></blockquote>
+
+===[[Waveform]]===
+====Verse One====
+<blockquote><poem>Yeah-ee yeah yeah
+She bee nah, nanna-blub
+Gonna blay min onna blur-nah
+Tock shee, runnin-a-bee, bat-blub
+Anna wanna onna-bur-nah
+Yeah-ee yeah yeah
+Nanna nah, I wanna-bee
+Wanna blub onna-swur-nah
+Wanna blub onna-swur-nah ah
+Nanna nah, nana nah,
+Gonna wanna onna-wur-nah</poem></blockquote>
+
+====Verse Two====
+<blockquote><poem>When I'm in the Club, I think I lose my mind, I turn into a Monster!</poem></blockquote>
+
+====Verse Three====
+<blockquote><poem>'Cause when I'm in the Club, I leave my world behind, I turn into a Monster!</poem></blockquote>
+
+==Likes==
+{{MonsterLikes|T-Pirainha|Anglow|9||Eerie Remains|14||Cave Crystal Teleporter|10||Innertuba|20|{{LikesIslands|mystery=True}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|T-Pirainha|Splashy Sanga}}
+|Reach Hype level 2 in [[Waveform]]
+|183,500 {{Coins}}
+|April 30th, 2026<br>{{Version|5.4.0}}
+|-
+|{{Imagelink|T-Pirainha|Flashy Front Mon}}
+|Reach Hype level 21 in [[Waveform]]
+|183,500 {{Coins}}
+|April 30th, 2026<br>{{Version|5.4.0}}
+|-
+|{{Imagelink|T-Pirainha|Steamy Captain}}
+|Reach Hype level 31 in [[Waveform]]
+|183,500 {{Coins}}
+|April 30th, 2026<br>{{Version|5.4.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|30|37|45|52|60|10,984
+|47|58|70|82|94|17,261
+|73|91|109|127|146|26,675
+|96|120|144|168|192|35,306
+|120|150|180|210|240|43,936
+|144|180|216|252|288|52,566
+|167|208|250|292|334|61,197
+|193|241|289|337|386|70,611
+|216|270|324|378|432|79,242
+|240|300|360|420|480|87,872
+|264|330|396|462|528|96,502
+|287|358|430|502|574|105,133
+|313|391|469|547|626|114,547
+|336|420|504|588|672|123,178
+|360|450|540|630|720|131,923
+|378|472|567|661|756|138,519
+|393|491|589|687|786|144,005
+|405|506|607|708|810|148,123
+|413|516|619|722|826|151,145
+|417|521|625|729|834|152,808
+}}
+===Feeding Monsters===
+{{Feeding|30}}
+
+==Gallery==
+===In-Game===
+<gallery>
+T-PirainhaIdle.gif|[[Idle Animations|Idle animation]]
+MutedT-Pirainha.gif|[[Mute]]d T-Pirainha
+T-Pirainha Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+T-Pirainha Release Promo.png|Release Promo
+</gallery>
+===Stickers===
+<gallery>
+Sticker 120 (Sticker Symphony).png|Sticker 120 (Sticker Symphony)
+Sticker 171 (Summery Stickers).png|Sticker 171 (Summery Stickers)
+Sticker 175 (Summery Stickers).png|Sticker 175 (Summery Stickers)
+Sticker 179 (Summery Stickers).png|Sticker 179 (Summery Stickers)
+Sticker 180 (Summery Stickers).png|Sticker 180 (Summery Stickers)
+Sticker 177 (Stick(l)er for Detail).png|Sticker 177 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+T-Pirainha (Finger Pointing).png|Alternate Render 1
+T-Pirainha (Arms Crossed).png|Alternate Render 2
+T-Pirainha (Celebration).png|Alternate Render 3
+T-Pirainha (Hands on Hips).png|Alternate Render 4
+T-Pirainha (Glasses Pull Down).png|Alternate Render 5
+T-Pirainha (Big Welcome).png|Alternate Render 6
+</gallery>
+
+==Notes==
+*"Autotuna" is actually just a stage name in Clubbox, and not the name of the actual species of this Monster. The species' real name is T-Pirainha, as confirmed in the "T-Pirainha Headlines Waveform" trailer. Despite this, they're still called Autotuna in the Clubbox as a guide.
+**T-Pirainha is a portmanteau of the words "'''T-Pain'''," who inspired the Monster, and "'''piranha'''," a carnivorous fish. On the other hand, Autotuna is a portmanteau of the words "'''auto'''tune," referencing T-Pain's use of autotune in his music, and "'''tuna'''."
+*The Lyriqal Legendary title is in reference to the Lyriks, which were concepts for the Werdos, and how lyrics (referred to as "lyriqs" in the Monster World) are often used for the Clubbox performances on the official YouTube Channel, most notably [[Waveform]] and [[LVX LVMENZ]].
+**Interestingly, the "Lyriqs" mentioned in T-Pirainha’s bio ''and'' the official Waveform lyric video are a reference to T-Pain's daughter, who is named after the exact word in real life.
+*T-Pirainha is the first Legendary Monster:
+**on the [[Clubbox]].
+**to not be voiced by the person it is named after.
+***This discrepancy is due to legal issues on the rights to use T-Pain's voice, so it’s left entirely unclear as to who voices it instead.<ref name="discord message" />
+**that is 3x3 in size.
+**to take up 4 beds.
+**to take 30 treats for one quarter when feeding from level 1 to level 2.
+**to have an incubation time of 50 hours.<ref name="a"/>
+**that cannot be bred, excluding [[Werdos]].
+**to be one of the two monsters that wasn't first discovered by ''The Handler-Helper Community,'' nor any of the players itself, the other being [[STRingmaster]]. Instead, T-Pirainha was first discovered by [[Dr. Wardin E. Spurrit]].
+**to be one of the three monsters to have a Memory Game sound that's not in ''any'' of their tracks. 
+***This also happens to [[bb$enior]] and [[Oogiddy]].
+*The "Clammy Award" is a pun on the [[Wikipedia:Grammy Awards|Grammy Awards]].
+*The line "although it also sings frequently about being on a boat" is a reference to the song "[[Wikipedia:I'm On A Boat|I'm On A Boat]]" by [[Wikipedia:The Lonely Island|The Lonely Island]], which T-Pain himself was featured on.
+*T-Pirainha is the only Monster:
+**that can currently be obtained only by getting it as a Clubbox act reward other than breeding, as it is not available as a breedable Monster.
+***This is likely due to rights issues. Following its release, the Handler-Helper Community was very vocal about not liking this, including some members of the Curator Club, and the Monster-Handlers are usually very receptive to fan feedback. However, in ''this'' case, they have been highly dismissive, and in a June Handler Hangout on the Official MSM Discord Server, Monster-Handler David made a comment about T-Pirainha being exclusive to the Clubbox for "a very special reason".
+**to release without a bio and technically as an NPC before its addition to the game.
+*The emblem on T-Pirainha's necklace says "Nappy Boy", which is a record label founded by T-Pain.
+*T-Pirainha's bio used to say "Inspired by T-Pain," but in [[Version History#Version 5.4.2|version 5.4.2]], it was unknowingly changed to say "Featuring T-Pain."
+
+==References==
+<references/>
+
+{{Navbox Monsters|Legendary|Other}}
+[[Category:3x3 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Clubbox]]
+[[Category:Collaborations]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Т-Пирайнья]]

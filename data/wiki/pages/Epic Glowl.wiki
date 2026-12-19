@@ -1,0 +1,175 @@
+{{Infobox Monster
+|title                    = Epic Glowl
+|image                    = Epic Glowl.png
+|element1                 = Air
+|element2                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Epic Glowl}}
+|msm portrait             = Epic Glowl
+|release date             = 2022-11-23
+|release version          =  3.7.2
+|island(s)                = {{IslandsList|Fire Haven|Fire Oasis|Amber Island}}
+|available                = Level 9
+|beds required            = 2
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{AutoBreedingTime|Epic Glowl|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Epic Tweedle|Flum Ox|Thrumble|Tiawa|Tuskski|Tree Forte Tower|Stritch Skin|Monster Scareglowls}}
+|buying price gem         = 500
+|unlock price key         = 6
+|unlock price relic       = 24
+|selling price coin       = 375,000
+|selling price relic      = '''Amber:'''<br>15
+|placement xp             = 5,000
+|monster names            = {{List|infobox=True|Amontill|Annabel|Edguh|Hallan|Lenore|Ligeia|Powe|Tamerlane|Usher|Valdemar}}
+|first discovered         = OkayJosh06
+|regular version          = {{Imagelink|Glowl}}
+|rare version             = {{Imagelink|Rare Glowl}}
+}}
+
+{{Quote|Sporting bright, complex colors, the [[Glowl|Common Glowl]] is mostly diurnal and prefers to fly by the light of the sun. By contrast, the Epic Glowl (known in some circles by its other name, the Glorvid) fully embraces the darkness. Though this raven-like Monster has muted colors and fearsome features on the outside, Epic Glowl's personality still shines brightly on the inside. Perhaps its hybrid bird and bat wings help it to sympathize with the [[Epic Tweedle]]? Soaring through the night sky, this Fire Epic is guaranteed to come gently rapping at your chamber door, causing your foot to start gently tapping on your chamber floor… all to make sure that it doesn't miss out on any of the bountiful harvest! Quoth the Epic Glowl, "Gimme more!"|Monster Bio}}
+
+==Description==
+'''Epic Glowl''' is a Double-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Fire Haven]], [[Fire Oasis]], and [[Amber Island]]. It was added alongside [[Cherubble]] and [[shLep]] on November 23rd, 2022 during [[Version 3.7.2]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 1 day and 1 hour long. Although an Epic Monster, Epic Glowl still does not have a high Coin production. Also note, that unlike their Common and [[Rare Glowl|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, Epic Glowl can only be obtained by successfully evolving a [[Glowl]] or a [[Rare Glowl]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 1 hour long.
+
+==Song==
+{{SeeCommonVersion}}
+
+==Breeding==
+'''Epic Glowl''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Glowl is different for each island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Glowl.
+{{BreedingCombo|header=True|island=Fire Haven|Floogull|Dandidoo|Top}}
+{{BreedingCombo/Entry|island=Fire Oasis|Wynq|Quibble|End}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|Epic Glowl|Epic Tweedle|9|{{LikesIslands|Fire Haven|Fire Oasis}}|Flum Ox|9|{{LikesIslands|Amber Island}}|Thrumble|9|{{LikesIslands|Amber Island}}|Tiawa|9|{{LikesIslands|Amber Island}}|Tuskski|9|{{LikesIslands|Amber Island|mystery=true}}|Tree Forte Tower|17|{{LikesIslands|Fire Haven|Fire Oasis}}|Stritch Skin|6|{{LikesIslands|Fire Haven|Fire Oasis}}|Monster Scareglowls|9|{{LikesIslands|Fire Haven|Fire Oasis|mystery=true}}}}
+
+''Note: [[Epic Tweedle]] and [[Monster Scareglowls]] are only obtainable for a limited time, and it may not be possible to get Epic Glowl to 100% happiness. Also, on Amber Island, all of Epic Glowl's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Epic Glowl's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Coins====
+{{IncomeTable|Coins
+|9|11|13|15|18|750
+|14|17|21|24|28|1,179 
+|22|27|33|38|44|1,822
+|29|36|43|50|58|2,411 
+|36|45|54|63|72|3,000 
+|43|53|64|75|86|3,589 
+|50|62|75|87|100|4,178
+|58|72|87|101|116|4,821 
+|65|81|97|113|130|5,410
+|72|90|108|126|144|5,999
+|79|98|118|138|158|6,588
+|86|107|129|150|172|7,177
+|94|117|141|164|188|7,820 
+|101|126|151|176|202|8,409
+|108|135|162|189|216|9,006 
+|113|141|169|197|226|9,456
+|117|146|175|204|234|9,830 
+|120|150|180|210|240|10,111
+|122|152|183|213|244|10,317
+|123|153|184|215|246|10,430
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|1.98|2.47|2.97|3.46|3.96|2
+|2.16|2.7|3.24|3.78|4.32|2
+|2.19|2.74|3.29|3.83|4.38|2
+|2.27|2.84|3.4|3.97|4.54|3
+|2.36|2.95|3.54|4.13|4.72|3
+|2.43|3.04|3.64|4.25|4.86|3
+|2.52|3.15|3.78|4.41|5.04|3
+|2.61|3.26|3.91|4.57|5.22|3
+|2.7|3.38|4.05|4.72|5.4|3
+|2.79|3.49|4.18|4.88|5.58|3
+|2.9|3.62|4.35|5.07|5.8|4
+|2.99|3.74|4.49|5.23|5.98|4
+|3.09|3.86|4.64|5.41|6.18|4
+|3.21|4.01|4.82|5.62|6.42|4
+|3.32|4.15|4.98|5.81|6.64|4
+|3.44|4.3|5.16|6.02|6.88|4
+|3.56|4.45|5.34|6.23|7.12|4
+|3.68|4.6|5.52|6.44|7.36|4
+|3.81|4.76|5.72|6.67|7.62|5
+|3.95|4.94|5.93|6.91|7.9|5
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Poewk|1|Epic Blipsqueak|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicGlowlIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicGlowl.gif|[[Mute]]d Epic Glowl
+EpicGlowlEvolution.gif|[[Evolution]] animation
+Epic Glowl Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Glowl Release Promo.jpg|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Glowl Concept Art.png|The concept on the top left was the concept Epic Glowl was based on
+</gallery>
+
+===Parodies===
+<gallery>
+Distracted Boyfriend Meme Parody.jpg|A parody of the "[https://knowyourmeme.com/memes/distracted-boyfriend Distracted Boyfriend]" meme.
+</gallery>
+===Other===
+<gallery>
+Epic Glowl Reveal.png|Epic Glowl revealed in the [https://youtu.be/OIvUa-t8Kgs "Daydream Believer" trailer]
+Pop Quiz - Epic Glowl (11.26.22).jpg|Epic Glowl presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Epic Glowl's bio references Edgar Allan Poe's ''The Raven''.
+**"Soaring through the night sky, this Fire Epic is guaranteed to come gently rapping at your chamber door, causing your foot to start gently tapping on your chamber floor…" references some of the first few lines in the poem.
+**"Gimme more!" references "Nevermore", the only word the titular corvid repeats in the poem.
+**All of its default names reference Edgar Allan Poe's works.
+** It is described as "raven-like".
+*It is the second Monster to have anything to do with Edgar Allan Poe's ''The Raven'', the first being [[Poewk]].
+* Epic Glowl is based off concept art for the Common Glowl.<ref>https://www.youtube.com/live/RkG-2je3-ds?si=XT1-Ve5Pg2o1Rw90</ref>
+* Epic Glowl is the first Monster to like an Epic, and also the first non-Seasonal Epic that likes a Seasonal Decoration.
+*The name "Glorvid" is a reference to the taxonomic family Corvidae or corvid, which contains birds like crows, ravens, and magpies.
+**The different names of Epic Glowl is like that of the cougar, which is also called a puma, mountain lion, or panther, among others. This is also the same for [[Maulch]], which is also occasionally referred to as a Clowdyawper, and [[Pentumbra]], which is sometimes called a Shady Long-Legs.
+*Epic Glowl was first teased in the [[Feast-Ember]] 2022 [[Login Screen]].
+**Some fans believed it was [[Mimic]] when it was teased.
+==References==
+<references/>
+
+{{Navbox Monsters|Fire|Double|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Air Element]]
+[[Category:Fire Element]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Fire Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Amber Island]]
+[[Category:2 Beds]]
+[[ru:Совеникс#Эпический]]

@@ -1,0 +1,201 @@
+{{Infobox Monster
+|title               = {{PAGENAME}}
+|image               = <gallery>
+Epic Monculus.png|Idle
+Epic Monculus (Singing).png|Singing
+</gallery>
+|element1            = Life-Formula
+|class               = Epic
+|subclass            = Seasonal
+|egg                 = {{Egg|{{PAGENAME}}}}
+|msm portrait        = {{PAGENAME}}
+|release date        = 2024-06-05<br>2025-06-04 (Wublin Island)
+|release version     = 4.3.0
+|island(s)           = {{IslandsList|Ethereal Island|Seasonal Shanty|Wublin Island}}
+|available           = Level 9
+|beds required       = 1
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Graven Ghazt|Teleportal|Versegazing Telescope|Blueprint Workshop}}
+|wublin inventory    = {{EggInventoryInfobox}}
+|buying price gem    = '''Ethereal:'''<br>1,000
+|buying price gem 2  = '''Seasonal:'''<br>1,225
+|unlock price key    = 12
+|fill price gem      = 2,200
+|fill price wildcard = 73
+|selling price shard = '''Ethereal:'''<br>600
+|selling price coin  = '''Wublin:'''<br>1,631,688
+|selling price coin 3= '''Seasonal:'''<br>750,000
+|placement xp        = 220,000
+|limit               = '''Wublin''': 1
+|monster names       = {{List|infobox=True|Algalyn|Anatreiz|Arctrus|Arktos|Brumalis|Cossom|Dirtric|Eta|Iridenus|Kazen|Maede|Myvin|Nebular|Notka|Ourigae|Poterro|Saeweg|Spaurk|Toreeze|Verjer}}
+|first discovered    = ! Snuggles !
+|regular version     = {{Imagelink|Monculus}}
+|rare version        = {{Imagelink|Rare Monculus}}
+}}
+{{Quote|The Epic Monculus is forged from materials ancient and atavistic: the burning bright [[Monster World Minerals#Pyrozite|Pyrozite]], hewn by the [[Fire Islands|Fire]] [[Colossals|Colossal]] [[Dulcettéa]], lends this [[Seasonal Monsters|Seasonal]] its formidable strength; while the [[Keys|shimmering primordial dust]] left behind by the Big Clangor brings this archaic Monster to life. Epic Monculus's resonance with the [[Fire Element]] in its rawest form has imbued in with a quirkier, more quizzical disposition than its [[Monculus|Common]] and [[Rare Monculus|Rare counterparts]]. In hot pursuit of knowledge, its soul burns with a yearning to unearth the ancestral origins of the Monster World.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Life-Formula]] season and is found on [[Ethereal Island]], [[Seasonal Shanty]], and [[Wublin Island]]. It was added alongside [[Rare Cherubble]], [[Epic Sooza]], [[Rare Hyehehe]], and [[Epic Nebulob]] on June 5th, 2024 during [[version 4.3.0]]. As an Epic Seasonal Monster, it is only available at certain times across all Islands. It is best obtained by breeding [[Whisp]] and [[Humbug]]. By default, its breeding time is 2 days, 9 hours, and 31 minutes long. {{PAGENAME}} has the best Shard production compared to [[Ethereal Island#Strategy|other Monsters]] on Ethereal Island.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Carillong]] and [[Ffidyll]]. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+{{PAGENAME}} was added to Wublin Island on June 4th, 2025 during [[version 4.8.3]]. On Wublin Island, it is obtained by evolving a [[Rare Monculus]] by spending 12 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Epic Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Ethereal Island|Whisp|Humbug|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Carillong|Ffidyll|End}}
+
+===Availability===
+{{Availability|Epic Seasonal}}
+
+==Powering Up==
+On Wublin Island, {{PAGENAME}} is obtained by evolving its [[Rare Monculus|Rare variant]] using 12 Keys ({{Keys}}). Then, you will be able to fill up the Seasonal again, using eggs of the Epic counterparts of the Common variant, in addition to some Epic Fire Monster eggs. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Epic Reedling|1|Epic Thumpies|1|Epic PomPom|1|Epic Clamble|1|Epic T-Rox|1|Epic Shellbeat|1|Epic Quarrister|1|Epic Deedge|1|Epic Riff|1|Epic Entbrat|1|Epic Kayna|1}}
+
+===Filling In===
+Like Wublins, {{PAGENAME}} can instead be filled in with Diamonds. Each egg can be filled in for 200 Diamonds ({{Diamonds}}). {{PAGENAME}} requires a total of 2,200 Diamonds ({{Diamonds}}) for all eggs to be filled.
+
+Since all eggs have an equal Diamond fill cost, it is best to save your Diamonds for the Monsters that are harder to obtain. And oftentimes, it is cheaper to speed up eggs to [[Zapping|zap]] from the [[Breeding Structure]] instead.
+
+[[Wildcards]] may also be used when filling in a {{PAGENAME}}'s inventory with 2 {{Wildcards}} per element on Epic Natural egg and 3 {{Wildcards}} per element on Epic Fire egg for a total of 73 {{Wildcards}} for all eggs to be filled. Similarly, it's best to save them for harder to obtain Monsters.
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Graven Ghazt|9||Teleportal|9||Versegazing Telescope|9||Blueprint Workshop|9|{{LikesIslands|mystery=true}}}}
+
+''Note:  On [[Wublin Island]], {{PAGENAME}} does not have any likes. Placing these Decorations near {{PAGENAME}} will not affect the Currency it generates. Also on the other Islands, all of {{PAGENAME}}'s likes are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Ethereal Island====
+{{IncomeTable|Shards
+|5|6|7|8|10|50
+|8|10|12|14|16|79
+|12|15|18|21|24|121
+|16|20|24|28|32|161
+|20|25|30|35|40|200
+|24|30|36|42|48|239
+|28|35|42|49|56|279
+|32|40|48|56|64|321
+|36|45|54|63|72|361
+|40|50|60|70|80|400
+|44|55|66|77|88|439
+|48|60|72|84|96|479 
+|52|65|78|91|104|521
+|56|70|84|98|112|561
+|60|75|90|105|120|601
+|63|78|94|110|126|631
+|66|82|99|115|132|656
+|67|83|100|117|134|674
+|69|86|103|120|138|688
+|70|87|105|122|140|696
+}}
+
+====Seasonal Shanty====
+{{IncomeTable|Coins
+|12|15|18|21|24|3,006
+|19|24|29|33|38|4,724
+|29|36|44|51|58|7,300
+|39|49|59|68|78|9,662
+|48|60|72|84|96|12,024
+|57|71|86|100|114|14,386
+|67|84|101|117|134|16,748
+|77|96|116|135|154|19,324
+|87|109|131|152|174|21,686
+|96|120|144|168|192|24,048
+|105|131|158|184|210|26,410
+|115|144|173|201|230|28,772
+|125|156|188|219|250|31,348
+|135|169|203|236|270|33,710
+|144|180|216|252|288|36,104
+|151|189|227|264|302|37,909
+|157|196|236|275|314|39,410
+|162|203|243|284|324|40,537
+|155|194|233|271|310|41,364
+|167|208|250|292|334|41,819
+}}
+
+===Wublin Island===
+{{IncomeHeader/Wublin|epic monculus}}
+
+====Currency Distribution====
+{{Main|Wublins#Currency Type Distribution}}
+The currency for {{PAGENAME}} is randomly selected from the 4 Currencies it can produce. The chances to get each Currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |{{PAGENAME}}'s Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|TBD%
+|TBD%
+|TBD%
+|TBD%
+|TBD
+|}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicMonculusIdle.gif|[[Idle Animations|Idle animation]]
+EpicMonculusEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedEpicMonculus.gif|[[Mute]]d Epic Monculus
+Epic Monculus Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Monculus Discovery Screen (Wublin Island).png|Discovery Screen (Wublin Island)
+Epic Monculus Release Promo.png|Release Promo
+Life-Formula 2025 Of Fire Born Sale Promo.png|"Of Fire Born" promotion
+Life-Formula 2025 Secret Sauce Sale Promo.png|"Secret Sauce" promotion with [[Epic Zuuker]]
+Sticker 57 (Summery Stickers).png|Sticker 57 (Summery Stickers)
+</gallery>
+
+===Concept Art===
+<gallery>
+Epic Monculus Concept Art.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+National Donut Day.png|National Donut Day
+Pop Quiz - Epic Monculus (6.8.24).jpg|Epic Monculus presenting the Monsterple Choice pop quiz
+Wublin Island Epic Monculus App Store Promo.png|Wublin Island promotion in the App Store/Google Play Store
+</gallery>
+
+==Notes==
+*While all other Epic Seasonals released on all of their Islands at the same time, {{PAGENAME}} was not available on [[Wublin Island]] until just under 1 year after its initial release.
+**This is because when {{PAGENAME}} was first released, Epic Wublins did not exist yet.
+*While you can have many Epic Monculi on Seasonal Shanty and Ethereal Island, you can only have one on Wublin Island, similarly to Epic Wublins.
+*Since {{PAGENAME}} can be evolved at any time on Wublin Island, it is one of two Epic Seasonals, outside of [[Gold Island]], to not be time-limited on an Island, along with [[Epic Viveine]] on [[Amber Island]].
+*Prior to the release of [[Rare Enchantling]], {{PAGENAME}} had the longest breeding time out of any Monster, at 2 days, 9 hours, and 31 minutes, as the Quint-Element Monsters cannot be bred.
+**Before Epic Monculus, this title was held by [[Rare Dragong]] and [[Rare Fung Pray]].
+*{{PAGENAME}}, unlike other Epic Seasonals, sells for the same amount of coins as its [[Rare Monculus|Rare Variant]].
+**It also shares this trait with [[Epic Carillong]].
+***Unlike Epic Carillong, however, {{PAGENAME}} also sells for the same amount of ''Shards'' as its Rare Variant.
+*The [[Discovery Screens|Discovery Screen]] for Epic Monculus, when evolving its Rare on Wublin Island, uses the Epic background, despite it not being the case for other Epic Seasonals. This may be an oversight.
+
+{{Navbox Monsters|Seasonal|Aux|Epic}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Ethereal Island]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Wublin Island]]
+[[ru:Гомонкул#Эпический]]

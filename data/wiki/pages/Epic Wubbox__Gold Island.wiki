@@ -1,0 +1,216 @@
+{{Infobox Monster
+|title               = Epic Wubbox
+|subtitle            = Gold Island
+|tab1                = Active
+|image               = <gallery>
+Epic Wubbox (Gold Island).png|Gold Island
+Epic Wubbox (Gold Island) (Inactive Phase).png|Inactive Phase
+Epic Wubbox (Gold Island Plant Phase).png|Plant Phase
+Epic Wubbox (Gold Island Cold Phase).png|Cold Phase
+Epic Wubbox (Gold Island Air Phase).png|Air Phase
+Epic Wubbox (Gold Island Water Phase).png|Water Phase
+Epic Wubbox (Gold Island Earth Phase).png|Earth Phase
+</gallery>
+|tab2                 = Inactive
+|image2               = Epic Wubbox Inactive (Gold Island).png
+|msm portrait         = Epic Wubbox (Gold Island)
+|release date         = 2023-09-06
+|release version      = 4.0.0
+|available            = Level 20
+|island(s)            = {{IslandsList|Gold Island}}
+|beds required        = 10
+|element1             = Electricity
+|class                = Epic
+|subclass             = Supernatural
+|size                 = 4 x 4
+|breeding time        = N/A
+|enhanced time        = N/A
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|selling price coin   = '''Inactive:''' 2,500
+|placement xp         = 375
+|buying price gem     = 1
+|selling price coin 2 = '''Active:''' 3,490,000
+|first discovered     = MSM Maxx
+|previous             = {{Imagelink|Epic Wubbox|Earth Island|island=Earth Island}}
+|next                 = {{Imagelink|Epic Wubbox|Ethereal Island|island=Ethereal Island}}
+}}
+{{Quote|Could it be? It is! It's the Epic Wubbox! This is what happens when select cubic specimens are allowed to 'ripen' in the underground vault where this species was first discovered. While still preserving its connection with the [[Electricity Element]] and acting like a neuron for its slumbering [[Colossals|Colossal]], the powered down form of this Monster has been affected by extended exposure to the ambient environment of its Island home. We're anxious to discover what it looks and sounds like, but a significant consequence of its elemental transformation is the selection of Monsters required to power it up...
+
+This Monster is the pickiest of them all! Neither Commons nor Rares will suffice - only [[Natural Monsters|Natural]] [[Epic Monsters|Epics]] can be boxed within it.|Inactive Bio}}
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show Active Bio" data-collapsetext="Hide Active Bio">
+<br>
+{{Quote|The Epic Wubbox is the antithesis of the [[Rare Wubbox|Rare]] variant, who traveled abroad and became more in step with the technologies and forms of communication of the human world. Instead, it communes more deeply with its host [[Colossals|Colossal's]] Elemental affiliation than any of its cousins, which is reflected both in its appearance and in its musical performance. The [[Epic Monsters|Epics]] who shrunk down and are now living inside it attest that the virtual world of [[the Playground]] has never been more enjoyable, with a slew of endlessly entertaining Monster games to choose from. Wouldn't it be neat if we could somehow experience the fun and friendly competition of a [[My Singing Monsters Playground|Wubbox's Playground]] ourselves? We wonder...|Active Bio}}
+</div>
+
+==Description==
+The '''Gold Island Epic Wubbox''' is a variant of Epic Wubbox obtained on [[Gold Island]]. It was added on September 6th, 2023, during [[version 4.0.0]]. It can be placed from any [[Natural Islands|Natural Island]] by any level 15 Epic Wubbox. When placed, it is placed as its Box form, which is activated by boxing all required [[Epic Monsters]].
+
+Since Gold Island Epic Wubbox is exclusive to Gold Island, it does not produce any currency.
+
+==Song==
+Audio Samples:<br>
+Plant Phase: [[File:Epic Wubbox (Gold-Plant) Sample.mp3]]<br>Cold Phase: [[File:Epic Wubbox (Gold-Cold) Sample.mp3]]<br>Air Phase: [[File:Epic Wubbox (Gold-Air) Sample.mp3]]<br>Water Phase: [[File:Epic Wubbox (Gold-Water) Sample.mp3]]<br>Earth Phase: [[File:Epic Wubbox (Gold-Earth) Sample.mp3]]
+
+Instruments:<br>All Phases: Distorted baritone saxophone, bass drums (except Cold and Water phases)<br>Plant Phase: Wooden percussion<br>Cold Phase: Timpani and glockenspiel<br>Air Phase: Steam whistles and hisses, mechanical clacking<br>Water Phase: Timpani, bubbles, mechanical clacking, and radar sounds<br>Earth Phase: Clamshell bucket
+
+Like all Epic Wubboxes, it produces a metallic synth growling noise. In each phase, Epic Wubbox also plays in a similar style to its respective Island's counterpart.
+
+In its Plant phase, its sound is made up of rhythmic wooden-sounding percussive noises. It also produces a louder wooden clacking sound.
+
+In its Cold phase, it makes a glockenspiel sound and its stomps play a timpani drum. It also makes a whooshing sound, the same or very similar to the one it plays on Cold Island.
+
+In its Air phase, a steam whistle is heard, accompanied by hissing steam. It also makes some mechanical clacks that almost sound like clocks ticking.
+
+In its Water phase, it emits bubble sounds, water sloshes, and a very faint radar noise.
+
+In its Earth phase, it makes a clamshell/rocky percussion sound.
+
+{{VSTHeader}}
+;Synth Growl
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library<br>
+Path: Band > Horns<br>
+Preset: Baritone Sax
+
+;Bass Drum
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Drums<br>
+Preset: 32in Gretsch Bass Drum
+
+;Hi-Hat
+Sample pack: Boom Library - Destruction<br>
+Path: Construction Kit<br>
+Sample used: ICE CRACK Freezing Rain Short
+
+;Crash SFX
+Sample pack: Boom Library - Destruction<br>
+Path: Designed<br>
+Sample used: Rock Large 01 Crash
+
+;Glockenspiel
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Metals<br>
+Preset: Glockenspiel
+
+;Ice Cracking
+Sample pack: Boom Library - Destruction<br>
+Path: Construction Kit<br>
+Sample used: ICE CRACK Freezing Rain Short
+
+;Steam Whistle
+Sound library: General Series 6000<br>
+Sound effect used: 57 - Train. Steam Whistle. On Board Moving Train. Many Blasts
+
+;Bubbles SFX 1
+Sample pack: Boom Library - Cinematic Elements: Fire & Water<br>
+Path: Designed<br>
+Sample used: Water Impact Deep Small
+
+;Bubbles SFX 2
+Sample pack: Boom Library - Magic<br>
+Path: Construction Kit<br>
+Sample used: Liquid Bubbles Platinum Wire Short
+
+;Effects (Synth Growl)
+VST: kHs Ring Mod
+
+The samples used for the rest of Gold Island Epic Wubbox's sounds have not yet been found.
+
+==Activation==
+{{Main|Epic Wubbox#Activation}}
+Gold Island Epic Wubbox is activated in a starkly different manner from other Epic Wubbox variants, being done in five phases of six [[Epic Monsters]] each, rather than all 30 Natural Epics at once. Each phase corresponds to one of the five Natural Elements and must be done in the order of the [[Natural Islands]], that being [[Plant Element|Plant]], [[Cold Element|Cold]], [[Air Element|Air]], [[Water Element|Water]], and [[Earth Element|Earth]].
+
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Phase
+!style="text-align:center"|Required Monsters
+|-
+|Plant Phase
+|{{PortraitList|Epic Potbelly|Epic Oaktopus|Epic Furcorn|Epic Reedling|Epic Spunge|Epic Entbrat}}
+|-
+|Cold Phase
+|{{PortraitList|Epic Mammott|Epic Pango|Epic Maw|Epic Thumpies|Epic Clamble|Epic Deedge}}
+|-
+|Air Phase
+|{{PortraitList|Epic Tweedle|Epic Dandidoo|Epic Cybop|Epic PomPom|Epic Scups|Epic Riff}}
+|-
+|Water Phase
+|{{PortraitList|Epic Toe Jammer|Epic Quibble|Epic Fwog|Epic Congle|Epic Bowgart|Epic Shellbeat}}
+|-
+|Earth Phase
+|{{PortraitList|Epic Noggin|Epic Shrubb|Epic Drumpler|Epic Pummel|Epic T-Rox|Epic Quarrister}}
+|}
+
+==Gallery==
+===Plant Phase===
+<gallery>
+EpicWubboxIdle (Plant Phase).gif|[[Idle Animations|Idle animation]]
+EpicWubboxTransitioning (Plant).gif|Transition animation
+Epic Wubbox Gold Plant Phase Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Cold Phase===
+<gallery>
+EpicWubboxIdle (Cold Phase).gif|[[Idle Animations|Idle animation]]
+EpicWubboxTransitioning (Cold).gif|Transition animation
+Epic Wubbox Gold Cold Phase Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Air Phase===
+<gallery>
+EpicWubboxIdle (Air Phase).gif|[[Idle Animations|Idle animation]]
+EpicWubboxTransitioning (Air).gif|Transition animation
+Epic Wubbox Gold Air Phase Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Water Phase===
+<gallery>
+EpicWubboxIdle (Water Phase).gif|[[Idle Animations|Idle animation]]
+EpicWubboxTransitioning (Water).gif|Transition animation
+Epic Wubbox Gold Water Phase Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Earth Phase===
+<gallery>
+EpicWubboxIdle (Earth Phase).gif|[[Idle Animations|Idle animation]]
+EpicWubboxTransitioning (Earth).gif|Transition animation
+Epic Wubbox Gold Earth Phase Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Other===
+<gallery>
+EpicWubboxIdle (Gold Island).gif|Idle animation ([[Gold Island]]) (Incomplete Phase)
+EpicWubboxTransitioning (incomplete).gif|Transitioning animation (Plant to Incomplete)
+EpicWubboxTransitioning (Alternate incomplete).gif|Transitioning animation (Incomplete to Plant)
+Gold Island Epic Wubbox Release Promo.jpeg|Release Promo
+Gold Epic Wubbox displaying cores.png|Displayed cores from the [[Book of Monsters]]
+Epic Wubbox Wordmark (Gold Island).png|Wordmark
+GoldIslandEpicWubboxPaxWest.png|Pop-up at PAX West
+Sticker 36 (Stick(l)er for Detail).png|Sticker 36 (Stick(l)er for Detail)
+</gallery>
+
+==Notes==
+*Gold Island Epic Wubbox is:
+**The only Monster exclusive to Gold Island.
+**The only Epic Wubbox that has visible fingers and thumbs.
+**The only Epic Wubbox to not have its own unique egg.
+**The only Wubbox variant to not have a visible core before being powered up, assuming Rare Wubbox's disc acts as a core.
+**The first Monster to change its design throughout the song.
+*Gold Island Epic Wubbox shares its Discovery sound with Earth Island Epic Wubbox.
+**However, while Gold Island Epic Wubbox uses its own voice in the memory game, on the discovery screen uses the sound of the Earth Island Epic Wubbox. This happens for all phases.
+*Gold Island Epic Wubbox technically has the lowest maximum income, at 0 Coins ({{Coins}}). In addition, it also has the lowest Coin production rate at 0{{Coins}}/min. This is due to Gold Island not allowing Monsters to produce Currency, however every other Monster has their production copied over from their main Islands, despite not producing Currency as well, excluding Epic Wubbox.
+*Gold Epic Wubbox has the most tracks of any monster in the game, with 15 (27 including transitions).
+*[[Gold Island]] Epic Wubbox was first announced and shown off during PAX West on September 1st, 2023.
+*Gold Island Epic Wubbox's design is most likely based on [[wikipedia:Greek_mythology|Greek Mythology]]. The similarities are with the leaf crown, the Wubbox's pistons that bear resemblances to columns on ancient Greek architecture, and the overall Greek mythology building aesthetic. 
+*On Gold Island, there is a glitch where Epic Wubbox will sometimes disappear when transitioning from track to track.
+**There is also a small glitch on Gold Island, where the gems on its fists, for the first part of the Water phase idle animation, change to the gems from the Air phase.
+*An Epic Wubbox on Gold Island must have all of its Elemental Phases powered up in order for another one to be placed.
+
+{{Navbox Monsters|Supernatural|Epic|Wubbox}}
+[[Category:Electricity Element]]
+[[Category:Epic Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Gold Island]]
+[[Category:4x4 Sized Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Instrumental Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Коробас#Эпический_(Остров_Золота)_]]

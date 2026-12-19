@@ -1,0 +1,167 @@
+{{Infobox Monster
+|title               = Alcordion
+|subtitle            = The Loony Legendary
+|image               = Alcordion.png
+|element1            = Legendary
+|class               = Legendary
+|egg                 = {{Egg|Alcordion}}
+|msm portrait        = Alcordion
+|release date        = 2026-08-05
+|release version     = 5.6.0
+|clubbox portrait      = {{PAGENAME}}
+|island(s)           = {{IslandsList|Air Island|Mirror Air Island}}
+|act(s)              = [[Albuquirky!]]
+|available           = Level 9
+|beds required       = 4
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Stoowarb|PU System|Miniature Island Complex|Hammock}}
+|buying price gem    = 500
+|selling price coin  = 375,000
+|costumes            = {{CostumesList|ClassicAl Countenance|Oompah Al-pinist|Wired Function-Al|Clubhouse Look-Al-ike}}
+|placement xp        = 50,000
+|monster names       = {{List|infobox=True|Fruggins|George|Lyn-wud|Mawthyoo|Medento|Nutsy|Passteesh|Payrodee|Way Moby|Yawlfrudd}}
+|first discovered    = JTS
+}}
+{{Quote|"Oh, this is a story about a [[Legendary Monsters|Legendary]] named Alcordion, and it lived on [[Air Island]] with its Monster pals!" This eccentric Monster's iconic instrument is rumored to be a gift bestowed by the [[Colossals|Colossal]] Zeffree themselves, and the music it creates has long been connected to other singularly strange Monsters. The workings of the bellows-driven squeezebox calls to mind the mechanized suits of [[Bellowfish]], and the genre it typifies (nicknamed Poewka by the Monsters) gave rise to the name of [[Poewk|one]] of the [[Wublins]]. The feather-like coverings on Alcordion's body have special adaptive purposes: the ones sprouting from its head give the semblance of wild and wacky hair, but in actuality, they are 'memory coils' that remember all the music the Monster has ever heard, using the power of Ultra High Frequencies. In turn, the Alcordion can call upon these musical memories and re-interpret them with the power of Poewka! As for what the multicolored, hue-shifting plumes on the Monster's body are for - they're simply part of the Alcordion's signature style.|Monster Bio}}
+
+==Description==
+'''Alcordion''' is a [[Legendary Monsters|Legendary]] Monster found on [[Air Island]]. It was added alongside [[Vitreous Ti]], [[King Do]], [[Superno-Fa]], [[Rare X'rt]], [[Epic Theremind]], and [[Epic Astropod]] on August 5th, 2026 during [[version 5.6.0]].  Alcordion was created in collaboration with American musician [[wikipedia:"Weird_Al" Yankovic|"Weird Al" Yankovic]]. 
+
+By default, its incubation time is 2 days and 2 hours long. It can be obtained by breeding [[Scups]] and [[PomPom]]. Behind [[T-Pirainha]], Alcordion is the second-highest coin generating [[Legendary Monsters|Legendary]] on a [[Natural Islands|Natural Island]], even surpassing [[Ethereals]]. However, this is limited by Alcordion's relatively low coin cap.
+
+{{PAGENAME}} can also be found in the [[Clubbox]], being one of the performers of the [[Albuquirky!]] Act. It will already be present on the stage when first starting the Act.
+
+==Song==
+{{Infobar Update|Add different instruments for the Albuquirky variants}}
+Memory Sample: [[File:Alcordion Memory Sample.mp3]]
+
+Albuquirky! Sample (Oompah): [[File:Alcordion Albuquirky! Sample (Oompah Al-pinist).mp3]]
+
+Albuquirky! Sample (Wired): [[File:Alcordion Albuquirky! Sample (Wired Function-Al).mp3]]
+
+Albuquirky! Sample (Clubhouse): [[File:Alcordion Albuquirky! Sample (Clubhouse Look-Al-ike).mp3]]
+
+Instrument: Accordion
+
+Performer: [[wikipedia:%22Weird_Al%22_Yankovic|“Weird Al” Yankovic]]<ref>[https://youtu.be/HUhxElgh6ns?is=R6PkJqN_PtWD8_k8 https://youtu.be/HUhxElgh6ns]</ref>
+
+Alcordion's contribution to Air Island's song is playing the accordion.
+
+==Breeding==
+Alcordion can be obtained by breeding Scups and PomPom. Note that it's not a 100% success rate, so multiple breeding attempts may be required. The chances can also be improved with [[Wishing Torch|Wishing Torches]] and/or during Special Breeding Events.
+{{BreedingCombo|Scups|PomPom|note=Can result in a [[Rare Tweedle]] or [[Rare Noggin]] if any are available}}
+
+==Likes==
+{{MonsterLikes|Alcordion|Stoowarb|8||PU System|26||Miniature Island Complex|15||Hammock|10|{{LikesIslands|mystery=True}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Alcordion|ClassicAl Countenance}}||Purchase the Loony Legendary Bundle Pack<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||August 5th, 2026<br>{{Version|5.6.0}}
+|-
+|{{Imagelink|Alcordion|Oompah Al-pinist}}||Reach Hype level 1 in Albuquirky!||183,500 {{Coins}}||December 9th, 2026<br>{{version|5.8.0}}
+|-
+|{{Imagelink|Alcordion|Wired Function-Al}}||Reach Hype level 21 in Albuquirky!||183,500 {{Coins}}||December 9th, 2026<br>{{version|5.8.0}}
+|-
+|{{Imagelink|Alcordion|Clubhouse Look-Al-ike}}||Reach Hype level 31 in Albuquirky!||183,500 {{Coins}}||December 9th, 2026<br>{{version|5.8.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|27|33|40|47|54|7,970
+|42|52|63|73|84|12,524
+|66|82|99|115|132|19,356
+|87|108|130|152|174|25,618
+|108|135|162|189|216|31,880
+|129|161|193|225|258|38,142
+|150|187|225|262|300|44,404
+|174|217|261|304|348|51,236
+|195|243|292|341|390|57,498
+|216|270|324|378|432|63,760
+|237|296|355|414|474|70,022
+|258|322|387|451|516|76,284
+|282|352|423|493|564|83,116
+|303|378|454|530|606|89,378
+|324|405|486|567|648|95,724
+|340|425|510|595|680|100,510
+|354|442|531|619|708|104,490
+|364|455|546|637|728|107,478
+|372|465|558|651|744|109,671
+|376|470|564|658|752|110,877
+}}
+===Feeding Monsters===
+{{Feeding|30}}
+
+==Gallery==
+===In-Game===
+<gallery>
+AlcordionIdle.gif|[[Idle Animations|Idle animation]]
+MutedAlcordion.gif|[[Mute]]d Alcordion
+Alcordion Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Alcordion Release Promo.png|Release Promo
+Alcordion Wordmark.png|Wordmark
+</gallery>
+===Stickers===
+<gallery>
+Sticker 179 (Stick(l)er for Detail).png|Sticker 179 (Stick(l)er for Detail)
+Sticker 141 (Winter Stickerland).png|Sticker 141 (Winter Stickerland)
+Sticker 146 (Winter Stickerland).png|Sticker 146 (Winter Stickerland)
+Sticker 147 (Winter Stickerland).png|Sticker 147 (Winter Stickerland)
+Sticker 148 (Winter Stickerland).png|Sticker 148 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Alcordion Trailer
+Alcordion (Welcoming).png|Alternate Render 1
+Alcordion (Pointing).png|Alternate Render 2
+Alcordion (Hands on Head).png|Alternate Render 3
+Alcordion (Pointing between Hands).png|Alternate Render 4
+Alcordion (Alternate).png|Alternate Pose
+</gallery>
+
+==Notes==
+*Alcordion's name is a portmanteau of Weird '''Al''' Yankovic, and ac'''cordion'''.
+*Alcordion is the first:
+**Core [[Legendary Monsters|Legendary Monster]] to not be a vocalist.
+***This may or may not change if Alcordion makes another appearance on another Island.
+**Legendary Monster to have a unique wordmark.
+**Monster that is not a [[Werdos|Werdo]] to like a [[Werdos|Werdo]].
+**and only non-[[Legendary Islands|Legendary Island]] exclusive Legendary Monster to play at the beginning of an Island song.
+*Similar to [[T-Pirainha]], Alcordion serves as a host, this time for a limited-time minigame known as [[Dipster Digs]].
+**The reason that Alcordion is the host of the Dipster Digs minigame is that it is inspired by [[wikipedia:Minesweeper_(video_game)|Minesweeper]], which is referenced in a couple of Weird Al's works, such as ''[https://weirdal.fandom.com/wiki/Lyrics:White_%26_Nerdy White & Nerdy]'' and the music video for ''[https://weirdal.fandom.com/wiki/Word_Crimes Word Crimes]''.
+*The genre mentioned on Alcordion's bio, "Poewka", is a portmanteau of polka, a genre that some of “Weird Al” Yankovic's music is in, and [[Poewk]].
+**While similar, it's unknown whether "Poewka" is related to the polka music described in the [[Thumpies/DoF|Thumpies]]' bio in Dawn of Fire.
+*The beginning of Alcordion's bio is a reference to the opening theme of ''[[wikipedia:The_Weird_Al_Show|The Weird Al Show]]''.
+**Later on in the bio, the phrase "Ultra-High Frequencies" references the name of the film ''[[wikipedia:UHF_(film)|UHF]]'', a 1989 American comedy film written by and starring "Weird Al" Yankovic.
+***Alcordion's ability to re-imagine songs it has heard in the past is a reference to the fact that "Weird Al" Yankovic is primarily a parody musician and often remixes popular songs into Polka medleys.
+*Alcordion's arrival on Air Island was first hinted to in the [[Crystal Islet]] trailer, "[https://www.youtube.com/watch?v=_Fh2xDTDLiw Current Affairs]", where [[Toe Jammer]] was sucked into a current from a crack below [[Mirror Water Island]] and sent flying onto [[Air Island]]. It was then acknowledged in [https://www.youtube.com/watch?v=xK27m15U7KE "Quick Questions" with Monster-Handler Tyson], calling the statement "weird". Its sound was teased in the "[https://www.youtube.com/watch?v=fsEKU-fG4hU GUESS THE Monster SOUND CHALLENGE!]" video, with a brief snippet of its track provided. It was then finally hinted to in the August 2026 Lookahead, where Monster-Handler David purposefully stammered, saying the words "wacky" and "weird" across the video, referring to Weird Al himself.
+*The T.W.S., a food that released with Alcordion costs 127,000 {{Coins}}, gives 27,000 {{treats}} and grants 270,000 {{XP}}. This is in reference to an inside joke within his songs & music videos that the number [https://weirdal.fandom.com/wiki/27 27] appears frequently.
+**In some regions (namely the United Kingdom), the Loony Legendary bundle released alongside Alcordion costs £27.00, which might also be a reference to the same thing.
+*The accordion it holds is modeled after the 1950s style Balearica accordion, only missing the branding and the stripe on the mid section. The Balearica is Al's primary accordion style.
+*The ClassicAL Coutenance costume is designed to resemble Weird Al prior to changing his look in 1998 (also known as the “Pre-LASIK era” among Al fans), with shorter hair and glasses. Its plumage in this costume is specifically based on the shirt Weird Al wore on the album cover for ''"Weird Al" Yankovic in 3-D''.
+*The reason Alcordion likes [[Stoowarb]] is a reference to Weird Al's real name, as Stoowarb is voiced by [[Matt Stewart|Matthew Stewart]] and Weird Al's middle name is “Matthew.”
+*Alcordion's red and yellow feathers are a reference to the hawaiian shirts Weird Al usually wears.
+*According to a page on Big Blue Bubble's official website, Weird Al was the #1 fan-requested creative partner for My Singing Monsters.
+
+{{Navbox Monsters|Legendary|Other}}
+[[Category:Air Island]]
+[[Category:Collaborations]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[ru:Элкордеон]]
+[[Category:4 Beds]]
+[[Category:Monsters with Costumes]]
+[[category:clubbox]]

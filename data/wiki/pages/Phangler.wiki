@@ -1,0 +1,233 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Phangler
+|image                 = <gallery>
+Phangler.png|Normal
+Phangler (Vessel).png|Vessel
+</gallery>
+|element1              = Water
+|element2              = Fire
+|class                 = Fire Monsters{{!}}Fire
+|egg                   = {{Egg|Phangler}}
+|msm portrait          = Phangler
+|release date          = 2019-06-19
+|release version       = 2.3.0
+|available             = Level 9
+|island(s)             = {{IslandsList|Fire Oasis|Psychic Island|Bone Island|Amber Island|Mirror Psychic Island|Mirror Bone Island}}
+|beds required         = 2
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Congle|Potbelly|Thrumble|Ziggurab|Sooza|Krillby|Candelavra|Leafy Sea Dragon|Squeed Statue|Bass String Bridge}}
+|liked by              = {{LikesList|Potbelly|Boskus|Thrumble|Yelmut|Krillby|Drummidary|Rare Phangler|Rare Barrb|Rare Tring|Epic Boskus|Epic Barrb|Epic Sneyser|Epic Bisonorus|Epic Krillby|Epic Clackula}}
+|wublin inventory      = {{EggInventoryInfobox}}
+|buying price relics   = 50
+|buying price relics 2 = '''Amber:'''<br>10
+|fill price gem        = 640
+|fill price wildcard   = 24
+|selling price coin    = 112,500
+|selling price relic   = '''Amber:'''<br>5
+|placement xp          = 5,000
+|monster names         = {{List|infobox=True|Anat|Douglas|Finatra|Finzo|Gillgul|Glorp|Irving|Mortimer|Ottotuna|Tallulah}}
+|first discovered      = dirt168
+|rare version          = {{Imagelink|Rare Phangler}}
+|epic version          = {{Imagelink|Epic Phangler}}
+|dawn of fire version  = {{Imagelink/DoF|Phangler|Young}}
+|costumes              = {{CostumesList|Sumpter Net}}
+}}
+{{Quote|Phanglers are destined for a life in the limelight! These Natural-born crooners live to perform, and their dulcet tones are frequently employees at all manner of shindigs. Don't get caught without live entertainment at your [[Anniversary Month]] party: book Phangler today!|Monster Bio}}
+
+==Description==
+'''Phangler''' is a Double-Element [[Fire Monsters|Fire Monster]] that is first unlocked on either [[Fire Oasis]], [[Psychic Island]], or [[Bone Island]]. It was added on June 19th, 2019, during the {{Version|2.3.0}} Fire Oasis update. It is best obtained by breeding [[Toe Jammer]] and [[Kayna]]. By default, its breeding time is 10 hours long. As a Double-Elemental, Phangler does not have a high Coin production. The [[Goals|Goal]] for placing your first Phangler rewards the player with 25,000 Coins ({{Coins}}) and 2 Relics ({{Relics}}).
+
+On [[Amber Island]], Phangler is only available at select times. When available, it is obtained by purchasing in the Market for 10 {{Relics}} as a Vessel, which then can be revitalized by zapping eggs into it. As a Double-Elemental, Phangler does not have a high Relic production.
+
+==Song==
+Audio Sample:
+[[File:Phangler Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]] ([[Fire Oasis|Oasis]], [[Psychic Island|Psychic]], [[Bone Island|Bone]]. On [[Amber Island]], its voice is sampled from archival recordings, likely unreleased ones)
+
+Phangler sounds a little similar to [[Phangler/DoF|Dawn of Fire]] on the [[Continent]]. It sings "na" in a faster pace. It sings with [[Whaddle]] and [[Woolabee]] until the end of its part on Fire Oasis, with [[Kayna]], [[Oaktopus]], [[Rooba]], [[Bonkers]], and [[Rootitoot]] on [[Psychic Island]], with [[Denchuhs]], [[Peckidna]], and [[Banjaw]] on [[Bone Island]], and with only [[Kayna]] until [[Stogg]] can play for Phangler on [[Amber Island]].
+
+{{VSTHeader}}
+
+; '''Effects (Fire and Magical Islands)'''
+
+VST: Cubase VariAudio
+
+==Breeding==
+'''Phangler''' is bred with the elements [[Water Element|Water]] and [[Fire Element|Fire]].
+{{BreedingCombo|Toe Jammer|Kayna}}
+Note that unlike [[My Singing Monsters: Dawn of Fire|Dawn of Fire]], breeding Double Element Fire Monsters is not a guaranteed success.
+
+If you already have a Phangler, these breeding combinations are more efficient.
+{{BreedingCombo|Phangler|Gloptic|Top}}
+{{BreedingCombo/Entry|Phangler|Plinkajou}}
+{{BreedingCombo/Entry|Phangler|Rare Phangler|End}}
+(Best choices, 100% chance of a Phangler if [[Rare Phangler]], [[Epic Potbelly]], and [[Epic Noggin]] are unavailable)
+
+Note: Avoid using Phangler and [[Sneyser]] on [[Fire Oasis]], due to being the breeding combo for [[Epic Kayna]], which has a higher chance of a Sneyser.
+{{BreedingCombo|Phangler|Toe Jammer}} 
+(Good choice, if [[Toe Jammer]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Mammott|Wynq}}
+{{UsedInBreeding/Entry|Mammott|Rare Wynq}}
+{{UsedInBreeding/Entry|Tweedle|Whaddle}}
+{{UsedInBreeding/Entry|Tweedle|Rare Whaddle}}
+{{UsedInBreeding/Entry|Potbelly|Rootitoot}}
+{{UsedInBreeding/Entry|Potbelly|Rare Rootitoot}}
+{{UsedInBreeding/Entry|Theremind|Periscorp}}
+{{UsedInBreeding/Entry|Theremind|Rare Periscorp}}
+{{UsedInBreeding/Entry|Noggin|Thrumble}}
+{{UsedInBreeding/Entry|Noggin|Rare Thrumble}}
+{{UsedInBreeding/Entry|Clackula|Banjaw}}
+{{UsedInBreeding/Entry|Clackula|Rare Banjaw}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Pango|Sneyser}}
+{{UsedInBreeding/Entry|Pango|Rare Sneyser}}
+{{UsedInBreeding/Entry|Bonkers|Gloptic}}
+{{UsedInBreeding/Entry|Bonkers|Rare Gloptic}}
+{{UsedInBreeding/Entry|Peckidna|Plinkajou}}
+{{UsedInBreeding/Entry|Peckidna|Rare Plinkajou}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Gloptic|Epic Potbelly}}
+{{UsedInBreeding/Entry|Plinkajou|Epic Noggin}}
+{{UsedInBreeding/Entry|Sneyser|Epic Kayna}}
+{{UsedInBreeding/Entry|Withur|Epic Stogg}}
+{{UsedInBreeding/Entry|Congle|Epic Whaddle}}
+{{UsedInBreeding/Entry|Woolabee|Epic Sneyser}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Phangler|Congle|7|{{LikesIslands|Fire Oasis}}|Potbelly|9|{{LikesIslands|Psychic Island}}|Thrumble|9|{{LikesIslands|Bone Island}}|Ziggurab|9|{{LikesIslands|Amber Island}}|Sooza|9|{{LikesIslands|Amber Island}}|Krillby|9|{{LikesIslands|Amber Island}}|Candelavra|9|{{LikesIslands|Amber Island|mystery=true}}|Leafy Sea Dragon|20|{{LikesIslands|Fire Oasis|Psychic Island|Bone Island}}|Squeed Statue|16|{{LikesIslands|Fire Oasis|Psychic Island|Bone Island}}|Bass String Bridge|19|{{LikesIslands|Fire Oasis|Psychic Island|Bone Island|mystery=true}}}}
+
+''Note: Phangler only likes [[Thrumble]] on Bone Island, and not on Amber Island. Also, on Amber Island, all of Phangler's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Phangler's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Phangler|Boskus|{{LikesIslands|Fire Oasis|Amber Island}}|Potbelly|{{LikesIslands|Psychic Island}}|Thrumble|{{LikesIslands|Bone Island|Amber Island}}|Yelmut|{{LikesIslands|Amber Island}}|Krillby|{{LikesIslands|Amber Island}}|Drummidary|{{LikesIslands|Amber Island}}|Rare Phangler||Rare Barrb|{{LikesIslands|Amber Island}}|Rare Tring|{{LikesIslands|Amber Island}}|Epic Boskus|{{LikesIslands|Fire Oasis}}|Epic Barrb|{{LikesIslands|Amber Island}}|Epic Sneyser|{{LikesIslands|Fire Oasis|Amber Island}}|Epic Bisonorus|{{LikesIslands|Psychic Island|Amber Island}}|Epic Krillby|{{LikesIslands|Amber Island}}|Epic Clackula|{{LikesIslands|Bone Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Phangler|Sumpter Net|Eggs-Travaganza}}||20 {{Diamonds}}||37,500 {{Coins}}<br>1 {{Relics}}||March 27th, 2024<br>{{Version|4.2.0}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Shellbeat|1|Pummel|1|Spunge|1|Whaddle|1|Rootitoot|1|Banjaw|1|Quibble|2|Oaktopus|2|Fwog|2|Stogg|1|Boskus|1|Kayna|2}}
+{{DiamondFilling|Amber|640|24}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire/Magical Islands====
+{{IncomeTable|Coins
+|6|7|9|10|12|500
+|9|11|13|15|18|786
+|14|17|21|24|28|1,215
+|19|23|28|33|38|1,608
+|24|30|36|42|48|2,001
+|29|36|43|50|58|2,394
+|34|42|51|59|68|2,787
+|39|48|58|68|78|3,216
+|44|55|66|77|88|3,609
+|49|61|73|85|98|4,002
+|54|67|81|94|108|4,395
+|59|73|88|103|118|4,788
+|64|80|96|112|128|5,217
+|69|86|103|120|138|5,610
+|74|92|111|129|148|6,008
+|78|97|117|136|156|6,308
+|81|101|121|141|162|6,558
+|83|103|124|145|166|6,746
+|85|106|127|148|170|6,884
+|86|107|129|150|172|6,960
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.32|1.65|1.98|2.31|2.64|2
+|1.41|1.76|2.12|2.47|2.82|2
+|1.46|1.83|2.19|2.56|2.92|2
+|1.51|1.89|2.27|2.64|3.02|2
+|1.57|1.96|2.36|2.75|3.14|2
+|1.62|2.03|2.43|2.84|3.24|2
+|1.68|2.10|2.52|2.94|3.36|2
+|1.74|2.18|2.61|3.05|3.48|2
+|1.80|2.25|2.70|3.15|3.60|2
+|1.86|2.33|2.79|3.26|3.72|2
+|1.93|2.41|2.90|3.38|3.86|2
+|1.99|2.49|2.99|3.48|3.98|2
+|2.06|2.58|3.09|3.61|4.12|2
+|2.14|2.68|3.21|3.75|4.28|3
+|2.21|2.76|3.32|3.87|4.42|3
+|2.29|2.86|3.44|4.01|4.58|3
+|2.37|2.96|3.56|4.15|4.74|3
+|2.45|3.06|3.68|4.29|4.90|3
+|2.54|3.18|3.81|4.45|5.08|3
+|2.63|3.29|3.95|4.60|5.26|3
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Vessels|end=True|Boskus|3|Stogg|3|Flowah|2|Rootitoot|5|Barrb|4|Ziggurab|3|Thrumble|3|Flum Ox|4|Tiawa|4|Sneyser|3|Candelavra|3|Bowhead|3}}
+
+==Gallery==
+===In-Game===
+<gallery>
+PhanglerIdle.gif|[[Idle Animations|Idle animation]]
+MutedPhangler.gif|[[Mute]]d Phangler
+Phangler Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 88 (Stick(l)er for Detail).png|Sticker 88 (Stick(l)er for Detail)
+Sticker 80 (Winter Stickerland).png|Sticker 80 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Phangler Oasis.png|Phangler smiling and looking at one of its microphones
+Pop Quiz - Phangler (11.11.23).jpg|Phangler presenting the Monsterple Choice pop quiz
+Monster Mythos S1E3 - DJ Phangler.jpg|Phangler as a DJ in [[Monster Mythos]]
+</gallery>
+
+==Notes==
+*Phangler's name is a portmanteau of the words "Micro'''ph'''one" and "'''Angler'''fish". It might also come from the word "dangle", which is what its microphones do.
+*Phangler was revealed to be reintroduced in the [[Fire Oasis]] reveal.
+*Since the release of Amber Island, Phangler's animations are slightly messed up. One foot twitches on Oasis and the same foot changes positions instantly when it's not supposed to. It's especially noticeable on Fire Oasis and Psychic Island.
+*Oddly, Phangler only likes [[Thrumble]] on Bone Island, despite it also being available on Amber Island. This is likely an error.
+**However, this is not something exclusive to Phangler, as monsters like [[Shugabush]], [[Rare Mammott]], [[Rare Potbelly]], [[Epic Mammott]], and [[Epic Oaktopus]] have like items that, despite being available on the other islands they are present on, are only liked by them on [[Shugabush Island]].
+*Phangler has the ability to withdraw its legs, as seen in its Playground appearance and in the "A Trench in the Works" trailer.
+*If you listen closely to Phangler on Bone Island, you can hear Whaddle and an old Noggin sound in the background, the latter of which has the same beat as Hawlo. And on Psychic Island, you can hear an old recording of Repatillo. The instrument patch for this Repatillo sound seems to be a slightly edited version of "Chart Pop 03 - 115" from the the B-Box pack in the HALion VST.
+*Phangler is the last Double-Element [[Fire Monsters|Fire Monster]] to receive a [[Costumes|Costume]].
+*Phangler is the last Fire Monster on [[Fire Oasis]], and Double-Element Fire Monster in general, to receive its [[Epic Monsters|Epic]] variant.
+*The part of Phangler's bio about booking it for [[Anniversary Month]] is inaccurate. Anniversary Month is celebrated on [[Gold Island]], but Phangler cannot go there due to it being a Fire Monster, and no monsters with the [[Fire Element]] can exist on Gold Island.
+*Phangler's "Sumpter Net" costume comes from [[wikipedia:Sump|Sump]], referring to Phangler's [[Water Element]] and Nest, as in a nest of eggs, and possibly the word Monster may be in there.
+
+{{Navbox Monsters|Fire|Double}}
+[[Category:Water Element]]
+[[Category:Fire Element]]
+[[Category:Double Element Monsters]]
+[[Category:Fire Monsters]]
+[[Category:Psychic Island]]
+[[Category:Bone Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Amber Island]]
+[[Category:Common Monsters]]
+[[Category:2 Beds]]
+[[ru:Фанглер]]
+[[Category:Monsters with Costumes]]
+[[Category:Fire Oasis]]

@@ -1,0 +1,215 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Floogull
+|image                 = <gallery>
+Floogull.png|Normal
+Floogull (Vessel).png|Vessel
+</gallery>
+|element1              = Air
+|element2              = Earth
+|element3              = Fire
+|class                 = Fire Monsters{{!}}Fire
+|egg                   = {{Egg|Floogull}}
+|msm portrait          = Floogull
+|release date          = 2018-11-21
+|release version       = 2.2.4
+|island(s)             = {{IslandsList|Fire Haven|Amber Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Repatillo|Yelmut|Thrumble|Incisaur|Tree Forte Tower|Bloofi Tree|Fossil-osaurus}}
+|liked by              = {{LikesList|Kayna|Rootitoot|Incisaur|Rare Floogull|Rare Whaddle|Rare Wynq|Rare Krillby|Epic Stogg|Epic Rootitoot|Epic Woolabee|Epic PongPing|Epic Tuskski}}
+|wublin inventory      = {{EggInventoryInfobox}}
+|buying price relics   = 100
+|buying price relics 2 = '''Amber:'''<br>20
+|fill price gem        = 1,000
+|fill price wildcard   = 40
+|selling price coin    = 225,000
+|selling price relic   = '''Amber:'''<br>10
+|costumes              = {{CostumesList|Appetizing Apron}}
+|placement xp          = 18,000
+|monster names         = {{List|infobox=True|Anil|Aria|Cornelius|Dizzy|Gorm|Ilma|Keren|Miles|Moreez|Rudolph}}
+|first discovered      = Nik 7ing
+|rare version          = {{Imagelink|Rare Floogull}}
+|epic version          = {{Imagelink|Epic Floogull}}
+|dawn of fire version  = {{Imagelink/DoF|Floogull|Young}}
+}}
+{{Quote|Floogull is the paragon of nosiness. This curious critter's protracted proboscis may excel at sniffing out lost items, but it also tends to find its way into other Monsters' private affairs. Remembering not to meddle is a tough lesson every Floogull learns the hard way.|Monster Bio}}
+
+==Description==
+'''Floogull''' is a Triple-Element [[Fire Monsters|Fire Monster]] that goes to [[Fire Haven]] and [[Amber Island]]. It was added on November 21st, 2018, during the {{Version|2.2.4}} Fire Haven update. It is best obtained by breeding [[Noggin]] and [[Glowl]]. By default, its breeding time is 20 hours long. As a Fire Triple-Elemental, Floogull has decent Coin production, though [[Tring]] is recommended. The [[Goals|Goal]] for placing your first Floogull rewards the player with 50,000 Coins ({{Coins}}) and 3 Relics ({{Relics}}).
+
+On [[Amber Island]], Floogull is only available at select times. When available, it is obtained by purchasing in the Market for 20 {{Relics}} as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Fire Triple-Elemental, Floogull has decent Relic production.
+
+==Song==
+Audio Sample:
+[[File:Floogull Memory Sample.mp3]]
+
+Instrument: Trumpet
+
+Floogull makes a trumpet sound when [[Kayna]] and [[Glowl]] are singing.
+
+{{VSTHeader}}
+;Fire Haven
+VST: Kontakt 6<br>
+Sound library: Kontakt Factory Library 1<br>
+Path: Orchestral > 3 - VSL Brass<br>
+Preset: Trumpet (''uses the "Sforzando" articulation'')
+
+The exact preset used for Floogull on Amber Island has not yet been found.
+
+==Breeding==
+'''Floogull''' can be bred with the elements [[Air Element|Air]], [[Earth Element|Earth]], and [[Fire Element|Fire]]. There are three different breeding combinations:
+{{BreedingCombo|Cybop|Kayna|Top}}
+{{BreedingCombo/Entry|Stogg|Tweedle}}
+{{BreedingCombo/Entry|Glowl|Noggin|End}}
+:''Of these, [[Glowl]]+[[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly.''
+
+Floogull can also be bred in a breeding failures. Some combinations that result in a Floogull in a breeding failure include:
+{{BreedingCombo|Floogull|Tring|Top}}
+{{BreedingCombo/Entry|Floogull|Rare Floogull|End}}
+(Best choices, 100% chance of a Floogull if [[Rare Floogull]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Potbelly|Tring}}
+{{UsedInBreeding/Entry|Potbelly|Rare Tring}}
+{{UsedInBreeding/Entry|Barrb|Rare Tweedle}}
+{{UsedInBreeding/Entry|Barrb|Rare Kayna}}
+{{UsedInBreeding/Entry|Repatillo|Rare Noggin}}
+{{UsedInBreeding/Entry|Repatillo|Rare Kayna}}
+{{UsedInBreeding/Entry|Reedling|Rare Noggin}}
+{{UsedInBreeding/Entry|Reedling|Rare Tweedle}}
+{{UsedInBreeding/Entry|Dandidoo|Epic Glowl}}
+{{UsedInBreeding/Entry|Shrubb|Epic Barrb}}
+{{UsedInBreeding/Entry|Flowah|Epic Repatillo}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Floogull|Repatillo|9||Yelmut|9|{{LikesIslands|Amber Island}}|Thrumble|9|{{LikesIslands|Amber Island}}|Incisaur|9|{{LikesIslands|Amber Island|mystery=true}}|Tree Forte Tower|17|{{LikesIslands|Fire Haven}}|Bloofi Tree|12|{{LikesIslands|Fire Haven}}|Fossil-osaurus|17|{{LikesIslands|Fire Haven|mystery=true}}}}
+
+''Note: On Amber Island, all of Floogull's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Floogull's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Floogull|Kayna||Rootitoot|{{LikesIslands|Amber Island}}|Incisaur|{{LikesIslands|Amber Island}}|Rare Floogull||Rare Whaddle|{{LikesIslands|Amber Island}}|Rare Wynq|{{LikesIslands|Amber Island}}|Rare Krillby|{{LikesIslands|Amber Island}}|Epic Stogg|{{LikesIslands|Fire Haven}}|Epic Rootitoot|{{LikesIslands|Amber Island}}|Epic Woolabee|{{LikesIslands|Amber Island}}|Epic PongPing|{{LikesIslands|Amber Island}}|Epic Tuskski|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Floogull|Appetizing Apron|Feast-Ember}}||25 {{Diamonds}}||45,875 {{Coins}}<br>1 {{Relics}}||November 16th, 2022<br>{{Version|3.7.2}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Entbrat|1|Reedling|2|Scups|1|Woolabee|1|Repatillo|1|Uuduk|1|Cybop|4|Drumpler|3|Glowl|3|Stogg|3|HippityHop|3|Kayna|2}}
+{{DiamondFilling|Amber|1,000|40}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire Haven====
+{{IncomeTable|Coins
+|14|17|21|24|28|6,235
+|22|27|33|38|44|9,798
+|34|42|51|59|68|15,142
+|45|56|67|78|90|20,041
+|56|70|84|98|112|24,940
+|67|83|100|117|134|29,839
+|78|97|117|136|156|34,738
+|90|112|135|157|180|40,082
+|101|126|151|176|202|44,981
+|112|140|168|196|224|49,880
+|123|153|184|215|246|54,779
+|134|167|201|234|268|59,678
+|146|182|219|255|292|65,022
+|157|196|235|274|314|69,921
+|168|210|252|294|336|74,885
+|176|220|264|308|352|78,629
+|183|228|274|320|366|81,743
+|188|235|282|329|376|84,081
+|192|240|288|336|384|85,796
+|194|242|291|339|388|86,740
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|1.64|2.05|2.46|2.87|3.28|2
+|1.76|2.20|2.64|3.08|3.52|2
+|1.82|2.28|2.73|3.19|3.64|2
+|1.88|2.35|2.82|3.29|3.76|2
+|1.95|2.44|2.93|3.41|3.90|2
+|2.02|2.53|3.03|3.54|4.04|2
+|2.09|2.61|3.14|3.66|4.18|2
+|2.16|2.70|3.24|3.78|4.32|3
+|2.24|2.80|3.36|3.92|4.48|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.75|3.44|4.13|4.81|5.50|3
+|2.84|3.55|4.26|4.97|5.68|3
+|2.94|3.68|4.41|5.15|5.88|3
+|3.05|3.81|4.58|5.34|6.10|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+}}
+
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Celestials|Furnoss|4|Galvana|2}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|1|Adult Galvana|2}}
+{{ZappingEggs|Vessels|end=True|Boskus|1|Sooza|2|Barrb|2|Whaddle|2|Wynq|1|Krillby|2|Tiawa|1|Candelavra|1|Drummidary|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+FloogullIdle.gif|[[Idle Animations|Idle animation]]
+MutedFloogull.gif|[[Mute]]d Floogull
+Floogull Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 52 (Sticker Symphony).png|Sticker 52 (Sticker Symphony)
+Sticker 24 (Summery Stickers).png|Sticker 24 (Summery Stickers)
+Sticker 154 (Stick(l)er for Detail).png|Sticker 154 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Floogull Concept Art.png|Concept art
+</gallery>
+
+==Notes==
+*Floogull's name is derived from ''flugel''horn, a type of instrument, and gull, a type of bird, based on its bird-like appearance. However, Floogull also seems to take heavy design inspiration from types of mosquitos and other insectoids.
+**Despite being named after a gull, Floogull resembles closer to a [[wikipedia:Kererū|Kererū]], with a white abdomen and a green plumage.
+*Floogull's design and sound may be a reference to the American musical group [[wikipedia:Earth, Wind & Fire|Earth, Wind, & Fire]], who often feature horn sections in their music. This could be referencing to its element combination, Earth, ''Air'', & Fire.
+*There was a glitch where if you mute all Monsters except for Floogull on Amber Island, it would sound completely loud and bass boosted.
+*Floogull was the only Triple-Element Fire Monster to ''not'' be required for activating a vessel on Amber Island when Amber Island was first released.
+*Floogull's beak is improperly aligned during its idle animation and playing animation on Fire Haven, however this is not the case for its playing animation on Amber Island, where it is aligned properly.
+*Floogull and [[Ziggurab]] are the first Triple-Element monsters to be released on [[Amber Island]].
+
+{{Navbox Monsters|Fire|Triple}}
+[[Category:Fire Element]]
+[[Category:Earth Element]]
+[[Category:Air Element]]
+[[Category:Fire Monsters]]
+[[Category:Fire Haven]]
+[[Category:Common Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Amber Island]]
+[[Category:Monsters with Costumes]]
+[[Category:3 Beds]]
+[[ru:Трубачайка]]

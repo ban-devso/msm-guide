@@ -1,0 +1,110 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Glaishur
+|image                 = <gallery>
+Glaishur.png|Reborn
+Glaishur (Dormant).png|Dormant
+</gallery>
+|msm portrait          = Glaishur
+|release date          = 2018-06-27
+|release version       = 2.2.1
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=10}}
+|buying price keys     = 10
+|discount price keys   = '''60% Off:'''<br>4
+|fill price gem        = 3,480
+|fill price wildcard   = 87
+|selling sleeping      = 40,000
+|selling awake         = 998,256
+|placement xp          = 1
+|limit                 = 5<br>(Shared with Adults)
+|monster names         = {{List|infobox=True|Beeda|Brumble|Buffy|Fluffy|Frooze|Mamment|Monumott|Ogr|Yetis}}
+|first discovered      = !Reedu -Jade45
+|adult version         = {{Imagelink|Adult Glaishur}}
+|dawn of fire version  = {{Imagelink/DoF|Glaishur}}
+}}
+{{Quote|Glaishur's rebirth has given it a perspective on life that is as new and bright as freshly fallen snow. The cheerfully chill [[Celestials|Celestial]] is embracing its newfound joie de vivre by taking up a creative hobby: snow sculpture! Many of this frosty giant's oeuvres are meticulously sculpted in the image of the [[Cold Element]]als who revere it, but these Monsterpieces do not last long. Once a sculpture is complete, it is then toppled and molded anew, representing an eternal circle of life.|Monster Bio}}
+
+==Description==
+'''Glaishur''' is a [[Celestial Monsters|Celestial Monster]] representing the [[Cold Element]] and the month of March. It was added alongside [[Hornacle]], [[Blasoom]], [[Torrt]], and [[Attmoz]] on June 27th, 2018, during [[version 2.2.1]]. Glaishur is obtained by being purchased in the [[Market]] for 10 Keys ({{Keys}}) as an inactive statue, which can be revived by zapping all required Monster eggs into it. It has the same Currency production rate as the other young Celestial Monsters. The [[Goals|Goal]] for placing your first Glaishur rewards the player with 10 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample:
+[[File:Glaishur Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]]<br>Instrument: Tom drum
+
+Glaishur plays an echoing drum rhythm (which is heard in the trailer) with the whole song, and eventually, it sings, "Rootitoot! Rootitootoo toododo doo!" along with its drums and eventually repeats this song without the drums.
+
+{{VSTHeader}}
+
+VST: HALion<br>
+Sound Library: HALion Sonic Factory<br>
+Preset: Independent Rock Kit
+
+==Reviving==
+The allotted time to fill a Glaishur in order to activate is 10 days. If the inventory is not completed in the time the Glaishur resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Deedge|4|Thumpies|2|PomPom|3|Congle|2|Clamble|1|Bowgart|3|T-Rox|2|Pango|8|Furcorn|10|Drumpler|7|Maw|5|Mammott|40}}
+{{DiamondFilling|Celestial|3,480|87}}
+
+==Income==
+Glaishur, like all other Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), and Shards ({{Shards}}), but at no specified rate, although always less than a day. Multiple Glaishurs may produce any of these Currencies independently from each other.
+
+==Strategy==
+This Celestial is possible to revive with no [[Mirror Islands]], but you need to have 2 Breeding Structures on Plant, and Cold, and also having Magical Islands, Fire Islands, and Shugabush Island available. All Breeding Structures must be upgraded. [[Water Island]], [[Fire Haven]], [[Psychic Island]], and [[Bone Island]] are useless for this Celestial, as all eggs have the Cold Element.
+
+You should start with going for [[Deedge]], as it is the hardest Monster to obtain, and should be the only thing being bred on Cold and Shugabush Island. The best way to get them would be breeding [[Deedge]] with [[Rare Deedge]], but if Rare Deedge is not available, you should instead use [[Bowgart]], [[Congle]], or [[Thumpies]] with their missing single Element on [[Cold Island]], as those three are also required for Glaishur. Meanwhile, utilize [[Plant Island]] to breed [[Clamble]], as well as [[Earth Island|Earth]], [[Light Island|Light]], and [[Shugabush Island]] to breed [[Furcorn]]. Once you have obtained Deedge, you should get Bowgart on Plant Island, [[PomPom]] on [[Air Island|Air]] and Shugabush, Congle on [[Fire Oasis|Oasis]], Thumpies on Earth, with Cold being used for any missing Furcorn and [[Pango]]. Once you are done with Air and Plant, use them to breed [[T-Rox]]. Once you are done will all the 3 Elements, breed the Double Elements on different Islands until you have all of them. Lastly, [[Mammott]] should be done in one sitting with all of its Islands empty, as all 40 can be zapped in around 15 minutes if you breed them on all of the Islands it is obtainable in.
+
+==Gallery==
+===In-Game===
+<gallery>
+GlaishurIdle.gif|[[Idle Animations|Idle animation]]
+GlaishurRevival.gif|Revive animation
+MutedGlaishur.gif|[[Mute]]d Glaishur
+Glaishur Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 134 (Sticker Symphony).png|Sticker 134 (Sticker Symphony)
+Sticker 133 (Summery Stickers).png|Sticker 133 (Summery Stickers)
+</gallery>
+
+====Promotions====
+<gallery>
+Celestial Island Release Promo.png|Release Promo, alongside [[Celestial Island]] and 4 other Celestials
+Glaishur Lucky Star Sale Promo (March 2022).jpg|Lucky Star 2022 Promotion
+Glaishur Last Chance Sale Promo (March 2022).jpg|Last Chance 2022 Promotion (Updated Celestial Sigil)
+Glaishur Last Chance Sale Promo (March 2024).png|Last Chance 2024 Promotion (Sales from this point on are 60% off instead of 20% off and Celestial cost while on sale is excluded)
+</gallery>
+
+===Other===
+<gallery>
+Frosty the Snowman TV Show Parody (December 2021).jpg|A ''[[wikipedia:Frosty the Snowman (TV special)|Frosty the Snowman]]'' parody.
+SummerSong 2019 - Glaishur Dabbing.png|Glaishur dabbing in the SummerSong 2019 [[Trailers|trailer]].
+</gallery>
+
+==Notes==
+*Glaishur's name is a corruption of the word "glacier," which is a snowy, cold habitat.
+*Since the initial release of [[Loodvigg]], and until the 25th of October, Glaishur was discounted to 76 Diamonds.
+*Some of Glaishur's default names in the original MSM game reference [[Mammott]], the Single Elemental of Cold.
+*Glaishur is the only Celestial whose dormant form does ''not'' look like its sleeping animation on [[Starhenge]]. Instead, it looks like its Starhenge ''playing'' animation.
+*Glaishur and [[Attmoz]] are the only two Celestials to both play an instrument and sing.
+*Prior to [[Version History#Version 5.0.0|version 5.0.0]], all Celestials cost Diamonds in the Market. Glaishur's price was 95 Diamonds ({{Diamonds}}).
+**The goal reward for placing your first of each Celestial was also a different amount of Diamonds, Glaishur's being 25 Diamonds ({{Diamonds}}).
+
+{{Navbox Monsters|Celestial|Young}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Cold Element]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Ледник]]
+[[Category:Common Monsters]]

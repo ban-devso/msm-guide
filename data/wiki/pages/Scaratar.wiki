@@ -1,0 +1,270 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Scaratar
+|image                 = <gallery>
+Scaratar.png|Reborn
+Scaratar (Dormant).png|Dormant
+</gallery>
+|msm portrait          = Scaratar
+|release date          = 2018-08-29
+|release version       = 2.2.2
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=9}}
+|buying price keys     = 9
+|discount price keys   = '''60% Off:'''<br>4
+|fill price gem        = 4,920
+|fill price wildcard   = 123
+|selling sleeping      = 44,000
+|selling awake         = 748,578
+|placement xp          = 1
+|limit                 = 5<br>(Shared with Adults)
+|monster names         = {{List|infobox=True|Beetar|Clawb|Drigal|Kadu|Kalnood|Nikto|Orrean|Shankar|Tarr|Theenke|Toxtrum|Vizend|Zither}}
+|first discovered      = @ahmedmsm0
+|adult version         = {{Imagelink|Adult Scaratar}}
+|dawn of fire version  = {{Imagelink/DoF|Scaratar}}
+}}
+{{Quote|While Scaratar may reign over the element of [[Poison Element|Poison]], the serene [[Celestials|Celestial]] wouldn't hurt a [[Humbug]]. The only thing that this pacifist prods with its surprisingly venomous forelegs is its instrument, whose harmonious sound echoes throughout the Monster World like an antidote coursing through the body. Despite its tranquil nature, it's certainly wise not to sneak up on a Scaratar: if it pricks you by surprise, you may be left with an embarrassing case of Tweedle Pox.|Monster Bio}}
+
+==Description==
+'''Scaratar''' is a [[Celestial Monsters|Celestial Monster]] representing the [[Poison Element]] and the month of August. It was added on August 29th, 2018, during [[version 2.2.2]]. Scaratar is obtained by being purchased in the [[Market]] for 9 Keys ({{Keys}}) as an inactive statue, which can be revived by zapping all required Monster eggs into it. It has the same Currency production rate as the other young Celestial Monsters. The [[Goals|Goal]] for placing your first Scaratar rewards the player with 9 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Samples:
+[[File:Scaratar Memory Sample.mp3]]
+
+Instrument: Sitar
+
+Scaratar, unlike in DoF, plays a Sitar instead of a Baglama. Unlike [[Scaratar/DoF|its Dawn of Fire counterpart]], the reborn Scaratar only plays simple, individual notes, instead of various chords layered with synth effects that could support itself. Scaratar plays in the beginning with [[Blasoom]] playing the same notes.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Celestial Island}}
+|
+*Track 1: F, G F C♯, D♯ C♯ C, C♯ C A, A♯ A.
+*Track 2: F, G F C♯, D♯ C♯ C, C♯ C A.
+|}
+{{VSTHeader}}
+VST: Kontakt<br>
+Sound library: Kontakt Factory 1/2<br>
+Path: World (Factory 1)/Acoustic (Factory 2) > 6 - Strings (Factory 1)/5 - Lutes (Factory 2)<br>
+Preset: Sitar
+
+;Effects
+DAW: Cubase<br>
+Stock plugin: Phaser
+
+==Reviving==
+The allotted time to fill a Dormant Scaratar in order to activate is 9 days. If the inventory is not completed in the time, the Scaratar resets to an empty statue, and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Quarrister|2|Reedling|2|Thumpies|4|PomPom|1|Clamble|3|Dandidoo|5|Cybop|3|Pango|3|Shrubb|6|Furcorn|7|Drumpler|4|Tweedle|6|Potbelly|16|Noggin|36|Mammott|25}}
+{{DiamondFilling|Celestial|4,920|123}}
+
+==Ascension==
+:''See: [[Adult Scaratar]]''
+During the month of August, Scaratar can ascend to its adult form.
+
+==Income==
+Young Scaratar, like all other young Celestials, will produce Coins ({{Coins}}), Treats ({{Treats}}), Shards ({{Shards}}), and Diamonds ({{Diamonds}}), but at no specified rate, although always between 6 and 12 hours. Multiple Scaratars may produce any of these Currencies independently from each other.
+
+==Strategy==
+:''The following section details strategy for powering up Scaratar, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+Players with high level Monsters and permanent [[Wishing Torch]]es should avoid using a breeding combination of a Quad-Element and a Triple-Element Monster to get a Triple-Element Monster egg, because the chances of obtaining an Ethereal Monster that will block the Breeding Structure for a long time are high. Unless a respective Rare Monster is available, it is better to breed Three-Element Monster with another Single, Double or Triple-Element Monster consumed by Scaratar. Here is a possible strategy listed below:
+
+*This strategy requires all 5 [[Natural Islands|Natural]] and [[Mirror Islands#Mirror Natural Islands|Mirror Natural Islands]] (except for Mirror Water Island and Mirror Earth Island), the [[Fire Islands]] and the [[Magical Islands]], as well as [[Breeding Structure#Bonus Breeding Structure|Bonus Breeding Structures]] on every Island (except for Faerie Island and Bone Island (optional)).
+*All or no [[Breeding Structure]]s are assumed to be Enhanced in order to synchronize new breeding starts.
+*The Breeding process is assumed to only be done during [[Encore Events#Baking Blast|Baking Blast]], since ideally you would want to maximize your Encore during the [[Encore Events]] and you'd most likely want to do the Breeding process during Baking Blast because of this.
+*Each column is 2 hours (or 1 hr 30 mins with Enhanced Breeding Structures).
+*For Monsters with a breeding time shorter than one column, multiples are listed.
+*It takes exactly 1 day to complete (or 18 hours with Enhanced Breeding Structures), compared to Scaratar's time limit (9 days).
+*The reason why the Triple-Element Monsters are at the end of the chart is because the breeding happens during your sleep.
+{|class="mw-collapsible mw-collapsed center fandom-table"
+!colspan="12"|<b>Breeding Table</b>
+|-
+|2h<br>(1h 30m)||4h<br>(3h)||6h<br>(4h 30m)||8h<br>(6h)||10h<br>(7h 30m)||12h<br>(9h)||14h<br>(10h 30m)||16h<br>(12h)||18h<br>(13h 30m)||20h<br>(15h)||22h<br>(16h 30m)||24h<br>(18h)
+|-
+!colspan="12"|Plant Islands
+|-
+|colspan="4"|{{Image|Furcorn|size=30px}}
+|colspan="2"|
+|colspan="6"|{{Image|Clamble|size=30px}}
+|-
+|colspan="4"|{{Image|Furcorn|size=30px}}
+|colspan="2"|
+|colspan="6"|{{Image|Clamble|size=30px}}
+|-
+|colspan="4"|{{Image|Furcorn|size=30px}}
+|colspan="2"|
+|colspan="6"|{{Image|Clamble|size=30px}}
+|-
+|colspan="12"|<i>Use this Breeding Structure for zapping Mammott eggs</i>
+|-
+!colspan="12"|Cold Islands
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Pango|size=30px}}
+|
+|colspan="6"|{{Image|Thumpies|size=30px}}
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Dandidoo|size=30px}}
+|
+|colspan="6"|{{Image|Thumpies|size=30px}}
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Dandidoo|size=30px}}
+|
+|colspan="6"|{{Image|Thumpies|size=30px}}
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Dandidoo|size=30px}}
+|
+|colspan="6"|{{Image|Thumpies|size=30px}}
+|-
+!colspan="12"|Air Islands
+|-
+|colspan="2"|{{Image|Tweedle|size=30px}}
+|colspan="4"|{{Image|Cybop|size=30px}}
+|colspan="6"|{{Image|PomPom|size=30px}}
+|-
+|colspan="2"|{{Image|Tweedle|size=30px}}
+|colspan="4"|{{Image|Cybop|size=30px}}
+|colspan="4"|{{Image|Cybop|size=30px}}
+|colspan="2"|
+|-
+|colspan="2"|{{Image|Tweedle|size=30px}}
+|colspan="4"|{{Image|Pango|size=30px}}
+|colspan="6"|
+|-
+|colspan="2"|{{Image|Tweedle|size=30px}}
+|colspan="4"|{{Image|Pango|size=30px}}
+|colspan="6"|
+|-
+!colspan="12"|Water Island
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Dandidoo|size=30px}}
+|
+|colspan="6"|{{Image|Reedling|size=30px}}
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Dandidoo|size=30px}}
+|
+|colspan="6"|{{Image|Reedling|size=30px}}
+|-
+!colspan="12"|Earth Island
+|-
+|colspan="12"|{{Image|Quarrister|size=30px}}
+|-
+|colspan="12"|{{Image|Quarrister|size=30px}}
+|-
+!colspan="12"|Fire Haven
+|-
+|colspan="4"|{{Image|Shrubb|size=30px}}
+|colspan="4"|{{Image|Shrubb|size=30px}}
+|colspan="4"|{{Image|Shrubb|size=30px}}
+|-
+|colspan="4"|{{Image|Shrubb|size=30px}}
+|colspan="4"|{{Image|Shrubb|size=30px}}
+|colspan="4"|{{Image|Shrubb|size=30px}}
+|-
+!colspan="12"|Fire Oasis
+|-
+|colspan="2"|{{Image|Tweedle|size=30px}}
+|colspan="10"|
+|-
+|colspan="2"|{{Image|Tweedle|size=30px}}
+|colspan="10"|
+|-
+!colspan="12"|Light Island
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Furcorn|size=30px}}
+|colspan="4"|{{Image|Furcorn|size=30px}}
+|colspan="3"|
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Furcorn|size=30px}}
+|colspan="4"|{{Image|Furcorn|size=30px}}
+|colspan="3"|
+|-
+!colspan="12"|Psychic Island
+|-
+|{{Image|Potbelly|size=30px}}
+|{{Image|Potbelly|size=30px}}
+|{{Image|Potbelly|size=30px}}
+|{{Image|Potbelly|size=30px}}
+|colspan="8"|
+|-
+|{{Image|Potbelly|size=30px}}
+|{{Image|Potbelly|size=30px}}
+|{{Image|Potbelly|size=30px}}
+|{{Image|Potbelly|size=30px}}
+|colspan="8"|
+|-
+!colspan="12"|Faerie Island
+|-
+|{{Image|Drumpler|size=30px}}<sub>x4</sub>
+|colspan="11"|
+|-
+!colspan="12"|Bone Island
+|-
+|colspan="12"|<i>Use this Island for zapping Noggin eggs</i>
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+ScaratarIdle.gif|[[Idle Animations|Idle animation]]
+ScaratarRevival.gif|Revive animation
+MutedScaratar.gif|[[Mute]]d Scaratar
+Scaratar Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 131 (Sticker Symphony).png|Sticker 131 (Sticker Symphony)
+Sticker 70 (Stick(l)er for Detail).png|Sticker 70 (Stick(l)er for Detail)
+Scartar eye bug.jpeg|Scaratar eye bug
+</gallery>
+====Promotions====
+<gallery>
+Scaratar Lucky Star Sale Promo (August 2022).jpg|Lucky Star 2022 Promotion (Updated Celestial Sigil)
+Scaratar Lucky Star Sale Promo (August 2023).jpg|Lucky Star 2023 Promotion (Sales from this point on are 60% off instead of 20% off)
+Scaratar Last Chance Sale Promo (August 2023).jpg|Last Chance 2023 Promotion (Sales from this point on are 60% off instead of 20% off and Celestial cost while on sale is excluded)
+Anniversary Month 2018 Offer Wall Promo.jpg|Anniversary Month 2018 [[Reward Offer Wall|Offer Wall]] Promotion
+</gallery>
+===Other===
+<gallery>
+Yesterday Film Parody.jpg|A ''[[wikipedia:Yesterday (2019 film)|Yesterday]]'' parody: Scaratarday
+Pop Quiz - Young Scaratar (8.5.23).jpg|Young Scaratar presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Scaratar's name is a portmanteau of scarab and sitar.
+*The little scarabs around Scaratar are presumed to be the [[critters]] on [[Celestial Island]].
+*Scaratar, like all Celestials that represent an Ethereal Element, requires all of the Natural Monsters from its respective [[Ethereal Monsters|Ethereal]]'s Island - in this case being [[Earth Island]].
+*Scaratar was the first Celestial to get an adult form in the original game.
+*As Scaratar grows up, its eye colors seem to change; brown in its young form, one green and one brown in its adult form, and green in Dawn of Fire.
+*In Scaratar's revival animation, the glowing cracks that appear have the same positioning and shape as [[Torrt]]'s revival animation.
+*"Tweedle pox" mentioned in its bio is a nod to chickenpox.
+*Prior to [[Version History#Version 5.0.0|version 5.0.0]], all Celestials cost Diamonds in the Market. Scaratar's price was 100 Diamonds ({{Diamonds}}).
+**The goal reward for placing your first of each Celestial was also a different amount of Diamonds, Scaratar's being 25 Diamonds ({{Diamonds}}).
+
+{{Navbox Monsters|Celestial|Young}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Poison Element]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Скараситар]]
+[[Category:Common Monsters]]

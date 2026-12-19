@@ -1,0 +1,172 @@
+{{Infobox Monster
+|title              = Rare Hoola
+|image              = Rare Hoola.png
+|element1           = SummerSong
+|class              = Rare
+|subclass           = Seasonal
+|egg                = {{Egg|Rare Hoola}}
+|msm portrait       = Rare Hoola
+|release date       = 2016-07-16
+|release version    = 1.4.3
+|available          = Level 9
+|island(s)          = {{IslandsList|Air Island|Earth Island|Gold Island|Seasonal Shanty|Mirror Air Island|Mirror Earth Island}}
+|beds required      = 1
+|size               = 2 x 2
+|breeding           ={{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Hoola|Squeed Statue|Flappy Flag|Leafy Sea Dragon}}
+|buying price gem   = '''Air/Earth:'''<br>500
+|buying price gem 2 = '''Seasonal:'''<br>625
+|selling price coin = 375,000
+|costumes           = {{CostumesList|Track Star}}
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Bejork|Cliffart|Flear|Hupetryx|Karakus|Knotzo|Loopla|Piper|Sassilí Yōn|Shayy|Spike|Spinnme|Uzzo|Yiri}}
+|first discovered   = Svetlana
+|regular version    = {{Imagelink|Hoola}}
+|epic version       = {{Imagelink|Epic Hoola}}
+}}
+{{Quote|Rare Hoolas are what happen when these mischeivous {{Sic}} [[Seasonal Monsters|Seasonals]] adhere to the diet of their [[PomPom]] cousins! True to form, however, they usually overdo it and become a garish shade of red in the process. This makes it a little more difficult to sneak up on other Monsters or to pull pranks, so the Rare Hoola compensates by adding an extra hoop to distract them using sleight of hand... or in this case, sleight of hoop.|Monster Bio}}
+
+==Description==
+'''Rare Hoola''' is a [[Rare Monsters|Rare]] Seasonal Monster that celebrates the [[SummerSong]] season and is found on [[Air Island]], [[Earth Island]], [[Gold Island]], and [[Seasonal Shanty]]. It was added on July 16th, 2016, during [[version 1.4.3]]. As a Rare Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[PomPom]] and [[Pango]]. By default, its breeding time is 1 day, 7 hours, and 45 minutes long. Although Rare Hoola does not have good Coin production when collecting once per day, when collecting multiple times it can rival [[Earth Island#Strategy|other Monsters]] such as Ethereals or Quad-Elements.
+
+Rare Hoola can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with the same combination as its Common counterpart. Rare Hoola has a high Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+Rare Hoola like all [[Seasonals]] is only available for breeding during short time periods announced in the game.
+
+There is currently only one combination:
+{{BreedingCombo|PomPom|Pango}}
+
+On [[Seasonal Shanty]], breeding a [[Hoola]] with any other Monster can result in a Rare Hoola instead of a Common [[Hoola]]. However, breeding a Hoola with an Aux. Seasonal is preferable, as it has a higher chance of getting another Hoola than that of getting an Aux. Seasonal:
+{{BreedingCombo|Hoola|Gobbleygourd|Top}}
+{{BreedingCombo/Entry|Hoola|Clavavera}}
+{{BreedingCombo/Entry|Hoola|Viveine}}
+{{BreedingCombo/Entry|Hoola|Jam Boree}}
+{{BreedingCombo/Entry|Hoola|Carillong}}
+{{BreedingCombo/Entry|Hoola|Whiz-bang}}
+{{BreedingCombo/Entry|Hoola|Monculus}}
+{{BreedingCombo/Entry|Hoola|Ffidyll}}
+{{BreedingCombo/Entry|Hoola|Boo'qwurm}}
+{{BreedingCombo/Entry|Hoola|Spurrit|End}}
+
+Out of these, Hoola + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in a Rare Hoola. Hoola + [[Spurrit]] and Hoola + [[Gobbleygourd]] are also good combinations, but they have slightly longer waiting times compared to Hoola + Monculus. Once a Rare Hoola is obtained, breeding it with a regular Hoola can make it easier to breed another Rare Hoola.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Likes==
+{{MonsterLikes|Rare Hoola|Hoola|9||Squeed Statue|16||Flappy Flag|9||Leafy Sea Dragon|20|{{LikesIslands|mystery=true}}}}
+
+''Note: On Air and Earth Island, [[Hoola]] is only obtainable for a limited time, and it may not be possible to get Rare Hoola to 100% happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rare Hoola|Track Star|SummerSong}}||Purchase the Silver Pack or All Packs<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||July 15th, 2026<br>{{Version|5.5.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|8|10|12|14|16|4,500
+|13|16|19|22|26|7,200
+|18|22|27|31|36|10,800
+|24|30|36|42|48|14,400
+|30|37|45|52|60|18,000
+|37|46|55|64|74|21,600
+|43|53|64|75|86|25,200
+|48|60|72|84|96|28,800
+|54|67|81|94|108|32,400
+|60|75|90|105|120|36,000
+|67|83|100|117|134|39,600
+|73|91|109|127|146|43,200
+|78|97|117|136|156|46,800
+|84|105|126|147|168|50,400
+|90|112|135|157|180|54,000
+|94|117|141|164|188|56,700
+|98|122|147|171|196|58,968
+|101|126|151|176|202|60,737
+|103|128|154|180|206|61,951
+|104|130|156|182|208|62,571
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareHoolaIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareHoola.gif|[[Mute]]d Rare Hoola
+Rare Hoola Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Hoola Release Promo.png|Release Promo
+SummerSong 2021 Rarin' to Go! 2 Sale Promo.jpg|Rare Hoola in the [[Hot Tub]] (Promo Image)
+Rare Hoola Return 2018 Parting Gift.png|Rare Hoola leaving [[Diamonds]] in the [[Mailbox]].
+Rare Hoola Clipping bug.jpeg|Hula hoop clips in the dress/body
+Rare Hoola Coming Soon Promo (July 2016).png|Promo from 2016 confirming its return
+Rare Hoola Sale Promo (July 2016).png|Last appearance in 2016 Promo
+Hoola + Rare Hoola Return 2017.png|2017 Promo
+Hoola + Rare Hoola Sale Promo (July 2017).png|2017 Promo
+Rare Hoola Sale Promo (July 2018).png|2018 Promo
+Summer 2016 Last Chance Sale Promo.png|Summer 2016 Last Chance Promo
+Sticker 126 (Summery Stickers).png|Sticker 126 (Summery Stickers)
+Sticker 50 (Stick(l)er for Detail).png|Sticker 50 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Rare Hoola Concept Art.png|Rare Hoola's Appearance on Facebook
+Early Rare Hoola.png|Another shot of an early version of Rare Hoola
+</gallery>
+===Other===
+<gallery>
+Hoola Return 2016.png|Teaser
+Rare Hoola Teaser.png|Rare Hoola's Letter (promotional teaser)
+Ring-Jumping Reedling.jpg|Ring-Jumping Reedling
+SummerSong 2020 - Hoolas in Pools.png|Hoolas dancing in pools in the SummerSong 2020 [[Trailers|trailer]].
+</gallery>
+
+==Notes==
+*Rare Hoola was the first Rare Seasonal Monster to be introduced to the game.
+**The fact that it was only available for three hours made it controversial, as many complained about the persisting need for in-app purchases in order to obtain every single Monster, as well as the fact that some people could have been sleeping during the Rare Hoola's first availability. With enough support from players, the Rare Hoola was made available again.<ref>https://www.facebook.com/MySingingMonsters/photos/a.282855425149137.49453.277649252336421/814727955295212/?type=3&theater</ref>
+**Fittingly enough, the Common Hoola itself was the last Seasonal Monster to be added to the Natural Islands. 
+*The teaser for Rare Hoola was present in a promotional image announcing Hoola's return in 2016. 
+*Although their Common counterparts have different breeding times, the Rare Hoola shares the same breeding time as the [[Rare Punkleton]].
+*Rare Hoola is the only Rare Seasonal that formerly was not available on its respective Mirror Islands.
+*If you used the now defunct Facebook sharing feature after hatching a Rare Hoola, the picture of Rare Hoola in the post will look slightly different, having a gap in its teeth, and a different colored mouth.
+**Curiously, this version of Rare Hoola accidentally made a cameo appearance in [https://twitter.com/SingingMonsters/status/1683553272177520642 this tweet]'s video, preceding the final design's in-game idle animation, being revealed by Big Blue Bubble to be an early version of the Monster.
+**This image of Rare Hoola was mistakenly used in the Book of Monsters in version 4.4.
+*It and [[Rare Reebro]] have the same three Decorations as likes.
+*Rare Hoola, Rare Punkleton, and Rare Clavavera all share the same breeding/incubating times.
+*When Rare Hoola is in its Mute animation there are two frames in which the hula hoop clips within the red dress/body
+
+==References==
+<references/>
+
+{{Navbox Monsters|Seasonal|Core|Rare}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Хула#Редкая]]

@@ -1,0 +1,130 @@
+{{Infobox_Monster 
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png 
+|element1           = Eggs-Travaganza
+|class              = Epic
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2019-04-17
+|release version    = 2.2.8
+|available          = Level 9
+|island(s)          = {{IslandsList|Water Island|Gold Island|Seasonal Shanty|Mirror Water Island}}
+|beds required      = 1
+|size               = 2 x 2 
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Ginormous Carrot|Rotten Egg|Floofy Basket|Multiversal Phabberjay}}
+|buying price gem   = '''Water:'''<br>1,000
+|buying price gem 2 = '''Seasonal:'''<br>1,225
+|selling price coin = 750,000
+|costumes           = {{CostumesList|Velvety Bunnyhug}}
+|placement xp       = 220,000
+|monster names      = {{List|infobox=True|Bammbee|Cervinae|Doh|Galivantler|Hasenbock|Haer|Jackblabbit|Jacko|Kawtun Tale|Lopey}}
+|first discovered   = MSMPokeGamer
+|regular version    = {{Imagelink|Blabbit}}
+|rare version       = {{Imagelink|Rare Blabbit}}
+}}
+
+{{Quote|For many years, the Epic Blabbit was nothing more than a tall tale whispered conspiratorially between young Monsters. Many claimed to have spotted the blurry silhouette of this horned creature as it dashed across their path, or heard the faraway clip-clop of its hooves while it hopped down its trail. Tired of the gossip and unflattering photography, Epic Blabbit has finally come out of hiding to prove its existence once and for all!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] Seasonal Monster that celebrates the [[Eggs-Travaganza]] season and is found on [[Water Island]], [[Seasonal Shanty]], and [[Gold Island]]. It was added on April 17th, 2019, during [[version 2.2.8]]. As an Epic Seasonal Monster, it is only available at certain times. It is obtained by breeding [[Shellbeat]] and [[Oaktopus]]. By default, its breeding time is 1 day, 1 hour, and 22 minutes long. Although {{PAGENAME}} does not have a good coin production when collecting once per day, when collecting multiple times it can rival [[Water Island#Strategy|other Monsters]] such as [[Jeeode]] or [[Shellbeat]].
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Punkleton]] and [[Yool]]. {{PAGENAME}} has a decent coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events. It is available to breed near the end of [[Eggs-Travaganza]].
+
+The combination to breed Epic Blabbit is different for each island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Water Island|Shellbeat|Oaktopus|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Punkleton|Yool|End|note=May result in a [[Gobbleygourd]]. Can also result in a [[Rare Gobbleygourd]] if available}}
+Note that unlike most Quad + Double combinations on the Natural Islands, Epic Seasonal combinations also have a chance of resulting in a Quad.
+
+===Availability===
+{{Availability|Epic Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Ginormous Carrot|9||Rotten Egg|9||Floofy Basket|9||Multiversal Phabberjay|9|{{LikesIslands|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes are only obtainable for a limited time.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic Blabbit|Velvety Bunnyhug|Eggs-Travaganza}}||Purchase the Gold Pack or All Packs<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||April 2nd, 2026<br>{{Version|5.3.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|4,320
+|16|20|24|28|32|6,789
+|25|31|37|43|50|10,492
+|33|41|49|57|66|13,886
+|41|51|61|71|82|17,280
+|49|61|73|85|98|20,674
+|57|71|85|99|114|24,068
+|66|82|99|115|132|27,771
+|74|92|111|129|148|31,165
+|82|102|123|143|164|34,559
+|90|112|135|157|180|37,953
+|98|122|147|171|196|41,347
+|107|133|160|187|214|45,050
+|115|143|172|201|230|48,444
+|123|153|184|215|246|51,884
+|129|161|193|225|258|54,478
+|134|167|201|234|268|56,635
+|138|172|207|241|276|58,255
+|141|176|211|246|282|59,443
+|143|178|214|250|286|60,097
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicBlabbitIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicBlabbit.gif|[[Mute]]d Epic Blabbit
+Epic Blabbit Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 61 (Sticker Symphony).png|Sticker 61 (Sticker Symphony)
+Epic Blabbit Release Promo.png|Release Promo
+Eggs-Travaganza 2019 Login Screen.png|[[Login Screen]] Teaser (Bottom center behind an Obstacle)
+</gallery>
+
+===Other===
+<gallery>
+Epic Blabbit Reveal.png|Epic Blabbit's reveal
+</gallery>
+
+==Notes==
+*Epic Blabbit's appearance is similar to the mythical [[wikipedia:Jackalope|Jackalope]] creature.
+*Epic Blabbit was revealed in [[Following the Trail]].
+*Epic Blabbit was the first Seasonal variant to be released in a different month from its Common version.
+
+{{Navbox Monsters|Seasonal|Core|Epic}}
+[[Category:Water Island]]
+[[Category:Gold Island]]
+[[Category:Epic Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:1 Bed]]
+[[Category:Monsters with Families]]
+[[ru:Пузаяц#Эпический]]
+[[Category:Monsters with Costumes]]

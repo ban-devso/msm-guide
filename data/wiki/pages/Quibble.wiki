@@ -1,0 +1,256 @@
+{{MonsterTabs|Battle|DoF}}{{Infobox Monster
+|title               = Quibble
+|image               = <gallery>
+Quibble.png|Normal
+Quibble (Shugabush Island).png|Shugabush Island
+</gallery>
+|element1            = Air
+|element2            = Water
+|class               = Natural
+|egg                 = {{Egg|Quibble}}
+|msm portrait        = Quibble
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Cold Island|Air Island|Water Island|Shugabush Island|The Colossingum|Gold Island|Fire Oasis|Tribal Island|Composer Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island}}
+|available           = Level 7
+|beds required       = 2
+|size                = 3 x 3
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Mammott|Scups|Fossil-osaurus|Trumplite|Castanevine}}
+|liked by            = {{LikesList|Mammott|Scups|Shugajo|Rare Quibble|Epic Phangler|Epic Deedge}}
+|buying price gem    = 30
+|buying price gem 2  = '''Shugabush:'''<br>300
+|buying price gem 3  = '''Colossingum:'''<br>35
+|buying price coin 4 = '''Composer:'''<br>4,000
+|selling price coin  = 11,250
+|selling price coin 2= '''Composer:'''<br>3,000
+|costumes            = {{CostumesList|Dyad Hatters|Valiant Visors|Beaky Clean|Miner Key|1derland Draconic|Torrtle Doves|Chokkolit Keys|Sakura Corsage}}
+|placement xp        = 4,000
+|monster names       = {{List|infobox=True|Accalia|Adelynn|Anyuta|Cobham|Galtero|Gannet|Hizz & Hurzz|Lepht & Rhyth|Odila|Pokey|Pollox|Shada|Swanton|Tarleton|Thys & Thatt}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Quibble}}
+|epic version        = {{Imagelink|Epic Quibble}}
+|dawn of fire version= {{Imagelink/DoF|Quibble|Young}}
+|composer version    = {{Imagelink|Quibble|Composer}}
+}}
+{{Quote|Soaring high above, Quibbles are able to spot and collect resonant rocks with which to build their clever keyboards. This happens only occasionally of course, when the two Quibble minds are able to agree on a single purpose.|Monster Bio}}
+
+==Description==
+'''Quibble''' is a Double-Element Monster that is first unlocked on [[Cold Island]]. It is best obtained by breeding [[Tweedle]] and [[Toe Jammer]]. By default, its breeding time is 8 hours long. As a Double-Elemental, Quibble does not have a high Coin production. The [[Goals|Goal]] for placing your first Quibble rewards the player with 10,000 Coins ({{Coins}}). Additionally, placing a Quibble on [[Gold Island]] for the first time rewards the player with 1,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:Quibble Memory Sample.mp3]]
+
+Instrument: Grand piano
+
+Quibble's contribution to an Island's song is the sound of an upright grand piano. On [[Cold Island]], it plays the same bass notes as the [[Thumpies]], but not the exact rhythm. Each head is responsible for playing the notes on the instrument. One plays the lower notes, while the other one plays the higher notes, yet the difference is an octave.
+
+{{VSTHeader}}
+;Shugabush Island
+VST: Kontakt<br>
+Sound library: The Giant<br>
+Preset: The Giant - Modern Studio
+
+;Fire Oasis
+VST: Kontakt<br>
+Sound library: The Grandeur<br>
+Preset: The Granduer<br>
+
+;Tribal Island
+VST: HALion 5<br>
+Sound library: HALion Sonic Factory Content<br>
+Preset: Bright Natural Grand
+
+;Gold Island (My Singing Monsters Soundtrack - Vol. 1
+VST: HALion 5
+Sound library: HS SE Basic<br>
+Preset: [GM 001] Acoustic Grand Piano
+
+The VSTs for the Cold, Air, Water and Gold Island have yet to be found.
+
+==Breeding==
+'''Quibble''' can be produced by breeding Monsters with the Elements of [[Air Element|Air]] and [[Water Element|Water]].
+{{BreedingCombo|Tweedle|Toe Jammer}}
+
+On [[Shugabush Island]], Quibble must either be purchased with Diamonds or teleported from any other Island it is found on (It can't be teleported from [[Fire Oasis]]) once it reaches level 15.
+{{BreedingCombo|Shugabush|Quibble}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Mammott|Congle}}
+{{UsedInBreeding/Entry|Mammott|Rare Congle}}
+{{UsedInBreeding/Entry|Potbelly|Spunge}}
+{{UsedInBreeding/Entry|Potbelly|Rare Spunge}}
+{{UsedInBreeding/Entry|Noggin|Scups}}
+{{UsedInBreeding/Entry|Noggin|Rare Scups}}
+{{UsedInBreeding/Entry|Kayna|Whaddle}}
+{{UsedInBreeding/Entry|Kayna|Rare Whaddle}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Furcorn|Deedge}}
+{{UsedInBreeding/Entry|Furcorn|Rare Deedge}}
+{{UsedInBreeding/Entry|Drumpler|Riff}}
+{{UsedInBreeding/Entry|Drumpler|Rare Riff}}
+{{UsedInBreeding/Entry|Shrubb|Shellbeat}}
+{{UsedInBreeding/Entry|Shrubb|Rare Shellbeat}}
+{{UsedInBreeding/Entry|Boskus|Sneyser}}
+{{UsedInBreeding/Entry|Boskus|Rare Sneyser}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Deedge|Epic Toe Jammer}}
+{{UsedInBreeding/Entry|Shellbeat|Epic Tweedle}}
+{{UsedInBreeding/Entry|Sneyser|Epic Mammott}}
+{{UsedInBreeding/Entry|T-Rox|Epic Maw}}
+{{UsedInBreeding/Entry|Reedling|Epic Shrubb}}
+{{UsedInBreeding/Entry|Bowgart|Epic Dandidoo}}
+{{UsedInBreeding/Entry|Thumpies|Epic Spunge}}
+{{UsedInBreeding/Entry|Woolabee|Epic Congle}}
+{{UsedInBreeding/Entry|PomPom|Epic Riff}}
+{{UsedInBreeding/Entry|Riff|Epic Schmoochle}}
+{{UsedInBreeding/Entry|Pummel|Epic Jeeode}}
+{{UsedInBreeding/Entry|Shugabush|Epic Oaktopus}}
+{{UsedInBreeding/Entry|Wynq|Epic Glowl}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Shugabush|Shugabuzz}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Quibble|Mammott|2|{{LikesIslands|Cold Island|Air Island|Fire Oasis|Shugabush Island}}|Scups|7|{{LikesIslands|Air Island|Water Island}}|Fossil-osaurus|17||Trumplite|11||Castanevine|18|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Quibble|Mammott|{{LikesIslands|Cold Island|Air Island|Fire Oasis|Shugabush Island}}|Scups|{{LikesIslands|Air Island|Water Island}}|Shugajo|{{LikesIslands|Shugabush Island}}|Rare Quibble||Epic Phangler|{{LikesIslands|Fire Oasis}}|Epic Deedge|{{LikesIslands|Cold Island|Shugabush Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Quibble|Valiant Visors}}||'''Full'''<br>30 {{Diamonds}}<br>100 {{Medals}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||October 16th, 2020<br>{{Version|3.0.1}}
+|-
+|{{Imagelink|Quibble|Dyad Hatters}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||September 14th, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Quibble|Beaky Clean}}||'''Full'''<br>15 {{Diamonds}}<br>'''Discounted'''<br>10 {{Diamonds}}||18,750 {{Coins}}||April 13th, 2022<br>{{version|3.4.1}}
+|-
+|{{Imagelink|Quibble|Miner Key}}||'''Full'''<br>45 {{Diamonds}}<br>'''Discounted'''<br>30 {{Diamonds}}||56,250 {{Coins}}||August 13th, 2021<br>{{version|3.2.2}}
+|-
+|{{Imagelink|Quibble|1derland Draconic}}||Complete "Year 10" in [[Sticker Album|Stick(l)er for Detail]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||September 2nd, 2026<br>{{version|5.7.0}}
+|-
+|{{Imagelink|Quibble|Torrtle Doves|Festival of Yay}}||20 {{Diamonds}}||37,500 {{Coins}}||December 11th, 2024<br>{{version|4.6.0}}
+|-
+|{{Imagelink|Quibble|Chokkolit Keys|Season of Love}}||20 {{Diamonds}}||37,500 {{Coins}}||January 26th, 2022<br>{{version|3.3.4}}
+|-
+|{{Imagelink|Quibble|Sakura Corsage|Eggs-Travaganza}}||20 {{Diamonds}}||37,500 {{Coins}}||March 30th, 2022<br>{{version|3.4.1}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 3| 3| 4| 5| 6|  225
+| 5| 6| 7| 8|10|  360
+| 7| 8|10|12|14|  540
+|10|12|15|17|20|  720
+|12|15|18|21|24|  900
+|14|17|21|24|28|1,080
+|17|21|25|29|34|1,260
+|19|23|28|33|38|1,440
+|22|27|33|38|44|1,620
+|24|30|36|42|48|1,800
+|26|32|39|45|52|1,980
+|29|36|43|50|58|2,160
+|31|38|46|54|62|2,340
+|34|42|51|59|68|2,520
+|36|45|54|63|72|2,700
+|37|46|55|64|74|2,835
+|39|48|58|68|78|2,948
+|40|50|60|70|80|3,036
+|41|51|61|71|82|3,097
+|41|51|61|71|82|3,128
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Creepuscule|10|Screemu|6|Thwok|4}}
+{{ZappingEggs|Celestials|Hornacle|8|Attmoz|6|Syncopite|6|Vhamp|5|Galvana|4|Loodvigg|4}}
+{{ZappingEggs|Adult Celestials|Adult Hornacle|3|Adult Syncopite|3|Adult Vhamp|3|Adult Loodvigg|3|Adult Attmoz|3}}
+{{ZappingEggs|Vessels|end=True|Glowl|2|Phangler|2|Sooza|6|Barrb|6|Wynq|6|Tiawa|7|Bowhead|3}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+QuibbleIdle.gif|[[Idle Animations|Idle animation]]
+MutedQuibble.gif|[[Mute]]d Quibble
+Quibble Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Stickers===
+<gallery>
+Sticker 122 (Sticker Symphony).png|Sticker 122 (Sticker Symphony)
+Sticker 104 (Stick(l)er for Detail).png|Sticker 104 (Stick(l)er for Detail)
+Sticker 113 (Winter Stickerland).png|Sticker 113 (Winter Stickerland)
+</gallery>
+===Merchandise===
+<gallery>
+Commonwealth Quibble Plush Prototype.jpg|Unreleased Commonwealth plush
+</gallery>
+===Parodies===
+<gallery>
+Sour Patch Kids Food Parody (May 2023).jpg|A ''[[wikipedia:Sour Patch Kids|Sour Patch Kids]]'' parody: Sour Patch Quibbs
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Quibble.jpg|[[Meet the Monsters]]
+Quibble Board Game Promo Card (Rock-Collector).png|Promo Card
+Quibble Board Game Promo Card (Dyad Hatters).png|Promo Card 2
+Quibble Board Game Concept Art Promo Card.png|Promo Card with concept art
+Quibble (Furcorn's Jelly Dreams).png|Furcorn's Jelly Dreams artwork
+Quibble iOS sticker.gif|iOS Sticker
+Quibble (Valiant Visors) (Glitched).png|A bug with the costume "Valiant Visors"
+Monsters Getting Awards (Yelmut Teaser).jpg|Quibble won the "best Monster duo" award!
+Pi Day.png|Pi Day
+National Pet a Bird Day.jpg|National Pet a Bird Day
+</gallery>
+
+==Notes==
+*Quibble's name comes from the English verb "to quibble," meaning to argue insistently about an irrelevant subject.
+*Quibble is the only non-vocal Double-Element Natural Monster with the Water Element.
+*In the YouTube trailer for [[Fire Oasis]], it is possible to see a Quibble from the back, from the side, flying, and even with its wings extended. The trailer also showed that Quibbles tend to grab objects with their beaks, though sometimes with their wings.
+*Quibbles do have legs, and they simply tuck them in for comfort.<ref>Via a Twitter reply by My Singing Monsters on February 7, 2017</ref>
+*Quibble and [[Rare Dandidoo]] have been confirmed to be related.<ref>https://twitter.com/SingingMonsters/status/1295798057334976512/photo/1</ref>
+*Quibble plays throughout the entirety of the most songs in the original game, with four songs: [[Cold Island]] (along with the [[Castle]]), [[Air Island]] (along with [[T-Rox]]), [[Gold Island]] (along with [[Bowgart]], [[Clamble]], and [[Epic Wubbox]]), and [[Mirror Cold Island]] (along with the Castle).
+*Quibble received the [[Air Island]] [[Critters|Critter]] on [[Shugabush Island]] during [[Echoes of Eco|Echoes of Eco 2023]].
+*Quibble is the only Double-Element Natural Monster to take up a 3x3 grid.
+*Quibble is the only Monster to have both of its [[Rare Quibble|Rare]] and [[Epic Quibble|Epic]] variants related to Dawn of Fire.
+*Quibble is the only Natural Monster on [[Shugabush Island]] to not be required for revitalizing [[Kayna]] on [[Amber Island]].
+*When [[Composer Island]] first released, Quibble used to have a different sound. In {{version|2.0.4}}, it was later changed to its current sound.
+*There is currently a visual bug where Quibble does not show its playing animation on the half of its third track on [[Mirror Cold Island]].
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Double}}
+[[Category:Air Element]]
+[[Category:Water Element]]
+[[Category:Double Element Monsters]]
+[[Category:Gold Island]]
+[[Category:Shugabush Island]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Composer Island]]
+[[Category:Common Monsters]]
+[[Category:Tribal Island]]
+[[Category:Fire Oasis]]
+[[Category:Natural Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Instrumental Monsters]]
+[[Category:2 Beds]]
+[[Category:Monsters with Families]]
+[[ru:Клавмный]]

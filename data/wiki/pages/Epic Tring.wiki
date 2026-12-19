@@ -1,0 +1,151 @@
+{{Infobox Monster
+|title                    = Epic Tring
+|image                    = Epic Tring.png
+|element1                 = Air
+|element2                 = Plant
+|element3                 = Earth
+|element4                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Epic Tring}}
+|msm portrait             = Epic Tring
+|release date             = 2021-12-08
+|release version          = 3.3.3
+|available                = Level 9
+|island(s)                = {{IslandsList|Fire Haven|Amber Island}}
+|beds required            = 4
+|size                     = 3 x 3
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|Epic Tring|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|breeding                 = {{BreedingCombosInfobox}}
+|likes                    = {{LikesList|Sol|Boskus|Sooza|Krillby|Bowhead|Boss Monument|Dragon Tower|Cold Globe}}
+|buying price gem         = 1,000
+|unlock price key         = 8
+|unlock price relic       = 24
+|selling price coin       = 750,000
+|selling price relic      = '''Amber:'''<br>25
+|placement xp             = 180,000
+|monster names            = {{List|infobox=True|Anjoo|Beliard|Cinola|Creet|Hogart|Holstine|Rakkelton|Shedu|Velder|Zimental}}
+|first discovered         = NathanGames YT
+|regular version          = {{Imagelink|Tring}}
+|rare version             = {{Imagelink|Rare Tring}}
+}}
+{{Quote|During the long interval between the end of the [[My Singing Monsters: Dawn of Fire|Dawn of Fire]] and the rediscovery of [[Fire Haven]], few Monsters ever ventured out into the labyrinthine network of caves and tunnels that surrounded the hidden sanctuary. Those who did, however, reported that they never felt lost because they sensed a presence that helped them along the way. This very presence turned out to be none other than the piebald Epic Tring! The Fire Quad's cloven feet help it to find sure footing in the dark, and its unique globular crystals supposedly grant advanced night vision, too! Not sure why it eschews the traditional triangular nose ring in favor of a circular one, though - would it make more sense to call this Monster an Epic 'Ring' instead?|Monster Bio}}
+
+==Description==
+'''Epic Tring''' is a Quad-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]]. It was added alongside [[Cold Island]] [[Epic Wubbox]] on December 8th, 2021, during [[Version 3.3.3]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Barrb]] and [[Stogg]]. By default, its breeding time is 1 day and 21 hours long. Epic Tring has the best Coin production on [[Fire Haven]], with a rate comparable to [[Rare Candelavra]] (though Rare Candelavra takes up more Beds). Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, Epic Tring can only be obtained by successfully evolving a [[Tring]] or a [[Rare Tring]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 21 hours long. Epic Tring has a high Relic production compared to other Monsters on Amber Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Tring''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an Epic Tring.
+{{BreedingCombo|Barrb|Stogg}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|Epic Tring|Sol|10|{{LikesIslands|Fire Haven}}|Boss Monument|18|{{LikesIslands|Fire Haven}}|Dragon Tower|20|{{LikesIslands|Fire Haven}}|Cold Globe|16|{{LikesIslands|Fire Haven|mystery=true}}|Sooza|9|{{LikesIslands|Amber Island}}|Boskus|9|{{LikesIslands|Amber Island}}|Krillby|9|{{LikesIslands|Amber Island}}|Bowhead|9|{{LikesIslands|Amber Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Epic Tring's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Epic Tring's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Fire Haven====
+{{IncomeTable|Coins
+|30|37|45|52|60|31,929
+|47|58|70|82|94|50,174
+|73|91|110|127|146|77,542
+|97|121|146|169|194|102,629
+|121|151|181|211|242|127,716
+|145|181|222|253|290|152,803
+|169|211|253|295|338|177,890
+|195|243|292|341|390|205,258
+|219|273|328|383|438|230,345
+|243|303|364|425|486|255,432
+|267|333|400|467|534|280,519
+|291|363|436|509|582|305,606
+|317|396|475|554|634|332,974
+|341|426|511|596|682|358,061
+|365|456|547|638|730|383,483
+|383|478|574|670|766|402,657
+|398|497|597|696|796|418,602
+|409|511|613|715|818|430,574
+|417|521|625|729|834|439,358
+|422|527|633|738|844|444,191
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.94|3.68|4.41|5.15|5.88|4
+|3.15|3.95|4.73|5.52|6.30|4
+|3.26|4.07|4.89|5.70|6.51|4
+|3.38|4.22|5.07|5.91|6.75|4
+|3.50|4.37|5.25|6.12|6.99|4
+|3.62|4.52|5.43|6.33|7.23|4
+|3.74|4.67|5.61|6.54|7.47|4
+|3.87|4.85|5.81|6.78|7.74|5
+|4.01|5.01|6.02|7.01|8.01|5
+|4.14|5.18|6.21|7.25|8.28|5
+|4.29|5.37|6.44|7.52|8.58|5
+|4.44|5.55|6.66|7.77|8.88|5
+|4.61|5.76|6.91|8.06|9.21|5
+|4.76|5.94|7.14|8.32|9.51|5
+|4.92|6.15|7.38|8.61|9.84|5
+|5.10|6.38|7.65|8.93|10.20|5
+|5.28|6.60|7.92|9.24|10.56|6
+|5.46|6.83|8.19|9.56|10.92|6
+|5.66|7.07|8.49|9.90|11.32|6
+|5.85|7.32|8.78|10.25|11.70|6
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Dwumrohl|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+<gallery>
+EpicTringIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicTring.gif|[[Mute]]d Epic Tring
+EpicTringEvolution.gif|[[Evolution]] animation
+Epic Tring Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Tring Release Promo.jpg|Release Promo
+</gallery>
+
+==Notes==
+*Epic Tring was the first Epic Fire Quad Monster to release.
+*Epic Tring was teased in the 2021 Festival of Yay Trailer.
+*Indicated by its appearance and bio, Epic Tring may be inspired by the Minotaur of classical mythology.
+*Epic Tring was the first Epic Fire Monster to be released before its [[Tring/DoF|Prismatic form]], later followed by [[Epic Sneyser]] and its respective [[Sneyser/DoF|Prismatic form]].
+*Epic Tring and [[Cold Island]] [[Epic Wubbox]] are the first Epic Monsters to release as a duo since [[Epic Reebro]] and [[Plant Island]] Epic Wubbox.
+*Epic Tring was the last Epic Monster, and the very last Monster in general to be released in 2021.
+
+{{Navbox Monsters|Fire|Quad|Epic}}
+[[Category:Fire Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Fire Haven]]
+[[Category:Air Element]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Fire Element]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Amber Island]]
+[[Category:4 Beds]]
+[[ru:Треуг#Эпический]]

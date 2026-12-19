@@ -1,0 +1,113 @@
+{{Infobox Monster
+|title                = Shugajo
+|image                = Shugajo.png
+|element1             = Legendary
+|class                = Legendary
+|subclass             = Shugafam
+|egg                  = {{Egg|Shugajo}}
+|msm portrait         = Shugajo
+|release date         = 2013-12-10
+|release version      = 1.2.4
+|island(s)            = {{IslandsList|Shugabush Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Quibble|Fuzzle Tree|Dragon Tower|Pipes of Cicado}}
+|liked by             = {{LikesList|Epic Quibble}}
+|buying price gem     = 700
+|discount price gem   = '''50% Off:'''<br>350
+|selling price coin   = 525,000
+|placement xp         = 50,000
+|monster names        = {{List|infobox=True|Bart|Bishline|Capek|Deering|Eucalypt|Hatfield|Huss|Kinley|Louzee|Marcier|Ome|Samick|Tranjo|Wyatt}}
+|first discovered     = The Handler-Helper Community
+}}
+{{Quote|The perfectionist of the Shugafam, this fastidious fellow values precision and detail above all else. It follows that the Shugajo is the namesake of an instrument that requires a finely-honed technique. The secret to its success? Soothing daily mudbaths, which keep the mind clear and the limbs limber (and tinted a rich, chocolatey brown). |Monster Bio}}
+
+==Description==
+'''Shugajo''' is a member of the [[Legendary Monsters|Legendary]] [[Shugafam]] class of Monsters, and is exclusive to [[Shugabush Island]]. It was added on December 10th, 2013 during [[Version 1.2.4]]. It is best obtained by breeding [[Shugabush]] and [[Oaktopus]]. By default, its incubation time is 1 day and 11 hours long. Despite being an elusive Legendary Monster, Shugajo does not have a high Coin production. The [[Goals|Goal]] for placing your first Shugajo rewards the player with 100,000 {{Coins}}.
+
+==Song==
+Audio sample: Used in "Love or Money" by Kristian Bush
+
+[[File:Shugajo Memory Sample.mp3]]
+
+Instrument: Banjo
+
+This monster's contribution to its island's song is playing its banjo in rhythm with [[Shugabush]].
+
+==Breeding==
+Shugajo is only available for purchase or breeding on [[Shugabush Island]].
+{{BreedingCombo|Shugabush|Oaktopus|note=Can also result in a [[Viveine]], [[Rare Viveine]], or [[Epic Mammott]] if any are available}}
+
+==Likes==
+{{MonsterLikes|Shugajo|Quibble|7||Fuzzle Tree|13||Dragon Tower|20||Pipes of Cicado|10|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Shugajo|Epic Quibble|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 11| 13| 16| 19| 22| 3,762
+| 18| 22| 27| 31| 36| 6,019
+| 26| 32| 39| 45| 52| 9,029
+| 35| 43| 52| 61| 70|12,038
+| 44| 55| 66| 77| 88|15,048
+| 53| 66| 79| 92|106|18,058
+| 62| 77| 93|108|124|21,067
+| 70| 87|105|122|140|24,077
+| 79| 98|118|138|158|27,086
+| 88|110|132|154|176|30,096
+|100|125|150|175|200|33,105
+|112|140|168|196|224|36,115
+|123|153|184|215|246|39,124
+|134|167|201|234|268|42,134
+|145|181|217|253|290|45,143
+|152|190|228|266|304|47,400
+|158|197|237|276|316|49,296
+|163|203|244|285|326|50,775
+|166|207|249|290|332|51,790
+|168|210|252|294|336|52,308
+}}
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+ShugajoIdle.gif|[[Idle Animations|Idle animation]]
+MutedShugajo.gif|[[Mute]]d Shugajo
+Shugajo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 147 (Summery Stickers).png|Sticker 147 (Summery Stickers)
+Sticker 150 (Summery Stickers).png|Sticker 150 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Shugajo.jpg|[[Meet the Monsters]]
+Shugajo Examines an Instrument.png|Shugajo examining [[Epic Bowgart]]'s instrument
+</gallery>
+
+==Notes==
+*The name "'''Shugajo'''" is a portmanteau of the band "[http://en.wikipedia.org/wiki/Sugarland Sugarland]" and the instrument in which it plays, "[http://en.wikipedia.org/wiki/Banjo Banjo]".
+*Shugajo and [[Shugarock]] are the only members of the Shugafam to have visible ears.
+*Shugajo is currently the only Monster on Shugabush Island to share a breeding combo with a Common Monster on that Island, with that Common Monster being [[Viveine]].
+**[[Yool]] and [[Grumpyre]] ''also'' used to share a breeding combination. However, this was changed in 2014.
+
+{{Navbox Monsters|Legendary|Shugafam}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Collaborations]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Shugabush Island]]
+[[Category:Single Element Monsters]]
+[[ru:Сабанджо]]
+[[Category:Common Monsters]]

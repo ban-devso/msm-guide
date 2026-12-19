@@ -1,0 +1,232 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Bowhead
+|image                = <gallery>
+Bowhead.png|Normal
+Bowhead (Vessel).png|Vessel
+</gallery>
+|element1             = Air
+|element2             = Plant
+|element3             = Water
+|element4             = Cold
+|element5             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Bowhead}}
+|msm portrait         = Bowhead
+|release date         = 2023-01-11
+|release version      = 3.8.1
+|island(s)            = {{IslandsList|Psychic Island|Amber Island|Mirror Psychic Island}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 3x3
+|breeding time        = {{BreedingTime}} 
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Gloptic|Flum Ox|Stogg|Woolabee|Drummidary|Thumpies Totem, Too|Spatial Sapling|Cold Globe}}
+|liked by             = {{LikesList|Flowah|Whaddle|Candelavra|Rare Bowhead|Rare Boskus|Rare Glowl|Epic Phangler|Epic Thrumble|Epic Tring|Epic Tuskski}} 
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 500
+|buying price relics 2= '''Amber:'''<br>40
+|discount price relics= 1,125,000<br>'''50% Off'''<br>562,500
+|fill price gem       = 1,720
+|fill price wildcard  = 75
+|selling price coin   =  1,125,000<br>'''50% Off'''<br>562,500
+|selling price relic  = '''Amber:'''<br>20
+|placement xp         = 360,000
+|monster names        = {{List|infobox=True|Balayna|Bhafin|Boforte|Brenndun|Chuchkii|Frayzur|George|Hummback|Ockhotzk|Okonol|Steapl|Svalbur}}
+|first discovered     = A Man MSM
+|costumes             = {{CostumesList|Tale of a Whale}}
+|rare version         = {{Imagelink|Rare Bowhead}}
+|epic version         = {{Imagelink|Epic Bowhead}}
+|dawn of fire version = {{Imagelink/DoF|Bowhead|Young}}
+}}
+{{Quote|One of the deepest-diving denizens of [[Monster World#The Living Ocean|the living ocean]], the majestic Bowhead breaches above the surface and harnesses miraculous ocean currents to levitate ashore and show everyone a whale of a time. By listening closely to the low-pitched, infrasonic sounds echoing along these currents, this [[:Category:Quint Element Monsters|Quint-Element Monster]] memorizes and masters their resonant melodies. Gliding tubercled flippers across its baleen, the Bowhead produces superb, euphonious bass and always gives a 'kriller' performance! It's believed that some of the [[Water Element|Water]] Top Boss's most identifiable traits are also expressed in a [[Bowgart|land-dwelling cousin]].|Monster Bio}}
+
+==Description==
+'''Bowhead''' is a Quint-Element [[Fire Monsters|Fire Monster]] that is found on [[Psychic Island]] and [[Amber Island]].  It was added alongside [[Rare Flum Ox]] on January 11th, 2023, during [[version 3.8.1]]. As a Quint-Element Fire Monster on a Magical Island, Bowhead is only available at select times. When available, it is obtained by purchasing in the Market for 500 Relics ({{Relics}}). By default, its incubation time is 3 days and 8 hours long. As a Quint-Elemental, Bowhead has excellent Coin production on Psychic Island, although Quads and their variants are more efficient in maximum income per bed. The [[Goals|Goal]] for placing your first Bowhead rewards the player with 250,000 Coins ({{Coins}}) and 5 Relics ({{Relics}}).
+
+On [[Amber Island]], Bowhead is only available at select times. When available, it is obtained by purchasing in the Market for 40 Relics ({{Relics}}) as a Vessel, which then can be revitalized by zapping eggs into it. As a Fire Quint-Elemental, Bowhead has a great Relic production.
+
+Unlike in [[My Singing Monsters: Dawn of Fire]], Bowhead ''cannot'' be obtained through breeding.
+
+==Song==
+Audio: [[File:Bowhead Memory Sample.mp3]]
+
+Instrument: Cello
+
+Bowhead plays a cello-like sound with its baleen.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Islands
+!Notes
+|-
+|{{Psychic Island|size=80px}}<br>[[Psychic Island]]
+|
+*Track 1: A4, D5 E5, D5 E5 F5, E5, D5 E5, E4.
+*Track 2: A4, G♯4 A4, A♯4 A4, G♯4 A4.
+*Track 3: B4 D5 F5, B5, A5, C6 B5 A5 G5 D5, B4 D5 F5, A5, G5. 
+|-
+|{{Amber Island|size=80px}}<br>[[Amber Island]]
+|
+*Track 1: F♯2 G2, D2 D♯2.
+*Track 2: D2 D♯2 A2 G2, C2 D♯2.
+|}
+{{VSTHeader}}
+VST: PLAY/OPUS<br>Sound library: EastWest Hollywood Solo Cello<br>
+
+;'''Long Note Articulation 1 (Psychic Island only)'''
+Path: 04 Legato<br>
+Preset: Solo Cello Leg Slur
+
+;'''Long Note Articulation 2'''
+Path: 02 Long<br>
+Preset:  Solo Cello Sus LtVib
+
+;'''Long Note Articulation 3 (Psychic Island only)'''
+Path: 02 Long<br>
+Preset: Solo Cello Lyr Vib
+
+;'''Long Note Articulation 4 (Amber Island only)'''
+Path: 01 Long Solo<br>
+Preset: Solo Cello Sus Non Vib Solo
+
+;'''Stacatto Articulation (Psychic Island only)'''
+Path: 03 Short<br>
+Preset: Solo Cello Marc Shrt RRx4
+
+==Likes==
+{{MonsterLikes|Bowhead|Gloptic|9|{{LikesIslands|Psychic Island}}|Thumpies Totem, Too|10|{{LikesIslands|Psychic Island}}|Spatial Sapling|21|{{LikesIslands|Psychic Island}}|Cold Globe|16|{{LikesIslands|Psychic Island|mystery=true}}|Flum Ox|9|{{LikesIslands|Amber Island}}|Stogg|9|{{LikesIslands|Amber Island}}|Woolabee|9|{{LikesIslands|Amber Island}}|Drummidary|9|{{LikesIslands|Amber Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Bowhead's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Bowhead's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Bowhead|Flowah|{{LikesIslands|Amber Island}}|Whaddle|{{LikesIslands|Amber Island}}|Candelavra|{{LikesIslands|Amber Island}}|Rare Bowhead||Rare Boskus|{{LikesIslands|Amber Island}}|Rare Glowl|{{LikesIslands|Amber Island}}|Epic Phangler|{{LikesIslands|Amber Island}}|Epic Thrumble|{{LikesIslands|Amber Island}}|Epic Tring|{{LikesIslands|Amber Island}}|Epic Tuskski|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Bowhead|Tale of a Whale|MindBoggle}}||35 {{Diamonds}}||65,625 {{Coins}}<br>1 {{Relics}}||August 7th, 2024<br>{{Version|4.3.3}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Shellbeat|2|Deedge|1|Riff|1|Entbrat|1|Sneyser|1|Gloptic|1|Plinkajou|1|Pummel|1|Spunge|1|Scups|1|Congle|1|Bowgart|1|T-Rox|1|Whaddle|1|Rootitoot|1|Thrumble|1|Wynq|1|Tapricorn|1|Withur|1|Periscorp|1|Banjaw|1|Quibble|3|Oaktopus|3|Fwog|3|Maw|3|Phangler|3|Poppette|2|Denchuhs|2|Kayna|2}}
+{{DiamondFilling|Amber|1,720|75}}
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Psychic Island====
+{{IncomeTable|Coins
+|23|28|34|40|46|24,116
+|36|45|54|63|72|37,897
+|56|70|84|98|112|58,568
+|74|92|111|129|148|77,516
+|92|115|138|161|184|96,464
+|110|137|165|192|220|115,412
+|128|160|192|224|256|134,360
+|148|185|222|259|296|155,031
+|166|207|249|290|332|173,979
+|184|230|276|322|368|192,927
+|202|252|303|353|404|211,875
+|220|275|330|385|440|230,823
+|240|300|360|420|480|251,494
+|258|322|387|451|516|270,442
+|276|345|414|483|552|289,643
+|290|362|435|507|580|304,125
+|301|376|451|526|602|316,168
+|310|387|465|542|620|325,210
+|316|395|474|553|632|331,844
+|319|398|478|558|638|335,494
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|2.16|2.70|3.24|3.78|4.32|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.74|3.43|4.11|4.80|5.48|3
+|2.84|3.55|4.26|4.97|5.68|4
+|2.94|3.68|4.41|5.15|5.88|4
+|3.04|3.80|4.56|5.32|6.08|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+|3.38|4.23|5.07|5.92|6.76|4
+|3.49|4.36|5.24|6.11|6.98|4
+|3.61|4.51|5.42|6.32|7.22|4
+|3.74|4.68|5.61|6.55|7.48|5
+|3.87|4.84|5.81|6.77|7.74|5
+|4.00|5.00|6.00|7.00|8.00|5
+|4.15|5.19|6.23|7.26|8.30|5
+|4.29|5.36|6.44|7.51|8.58|5
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+BowheadIdle.gif|[[Idle Animations|Idle animation]]
+MutedBowhead.gif|[[Mute]]d Bowhead
+Bowhead Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Amber Island Wave 11 Release Promo.png|Release Promo
+Festival of Yay 2022 The More the Merrier Sale Promo.png|"The More The Merrier" promotion teasing Bowhead
+Bowhead Cave Painting.png|Bowhead looking at a cave painting of its young form
+Sticker 159 (Summery Stickers).png|Sticker 159 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Bowhead Teaser.gif|Amber Island teaser
+Bowhead Video Promo.png|Bowhead jumping over [[Kayna]] in the introductory short
+Pop Quiz - Bowhead (1.14.23).jpg|Bowhead presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Bowhead's name is a pun on "bow" and "bowhead," with the latter being a species of baleen whale.
+*Bowhead, along with [[Rare Flum Ox]], were the first two Monsters to release in 2023.
+**Bowhead was also the first unique Monsters in ''general'' to release in 2023.
+*Bowhead is the second Fire Monster to be released in My Singing Monsters before being released in [[My Singing Monsters: Dawn of Fire]]. The first is [[Kayna]].
+*Similarly to the other Quint Element Monsters, Bowhead requires the egg of every Monster with a specific Element. In this case, it requires the egg of every Monster with the [[Water Element]]. This excludes [[Toe Jammer]], however.
+**[[Hornacle]] ''also'' requires only Monsters with the Water Element, but it does '''not''' require the other Natural Quads with the Water Element, Fire Monsters, or Magical Monsters.
+*Bowhead is the first 3x3 Quint to be added to the base game.
+*Even though it's the Water Quint, it has [[Cold Island]]'s Elements, as well as Fire. This is because [[Candelavra]] had already taken [[Water Island]]'s Elements plus Fire, and [[Tuskski]] had already taken [[Air Island]]'s Elements plus Fire.
+**The [[Cold Globe]] being its secret like on Psychic Island most likely references this.
+*It was released in the month of January, which is the month of the Ocean's Tears constellation according to [[Starhenge]].
+*When Bowhead first released, there were no Monsters that liked it. This was fixed with the release of Wave 12.
+*Bowhead's "land-dwelling cousin" that its bio is referring to is [[Bowgart]], because of them having four arms, their base instruments being the same, and the Elements of Plant, Water, and Cold, along with the word "bow" in their names.
+*Bowhead's scroll could be seen in a promotional teaser before it was released. It was teased in a promotional image for the 2022 'The More The Merrier' sale. [[Epic Ghazt]], [[Carillong]], and [[Rare Bridg-it]] had been previously teased in the same way.
+*Bowhead is the first and only Monster to have the [[Cold Element]] on [[Psychic Island]]. It is also one of only two Monsters to have the [[Air Element]] on [[Psychic Island]]. The other is [[Bisonorus]].
+*Despite Bowhead's bio mentioning that it plays a double bass, the instrument patches it uses is actually a cello, just like its relative, Bowgart.
+*Its baleen looks smaller in-game compared to its Fan Kit image.
+*The "Tale of a Whale" Costume may be a reference to Moby Dick, a sperm whale that appears in the novel of the same name. The Costume name is also a reference to young Bowhead's bio from Dawn of Fire.
+
+{{Navbox Monsters|Fire|Quint}}
+[[Category:3x3 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Air Element]]
+[[Category:Amber Island]]
+[[Category:Common Monsters]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Fire Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Plant Element]]
+[[Category:Psychic Island]]
+[[Category:Quint Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Water Element]]
+[[ru:Смычокит]]

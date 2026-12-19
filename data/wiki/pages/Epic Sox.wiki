@@ -1,0 +1,107 @@
+{{Infobox Monster
+|title              = Epic Sox
+|image              = Epic Sox.png
+|element1           = Plasma
+|element2           = Crystal
+|class              = Epic
+|subclass           = Ethereal
+|egg                = {{Egg|Epic Sox}}
+|msm portrait       = Epic Sox
+|release date       = 2024-02-14
+|release version    = 4.1.3
+|island(s)          = {{IslandsList|Ethereal Island}}{{IslandsList|upcoming=true|Plasma Islet|Crystal Islet}}
+|available          = Level 9
+|beds required      = 10
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Dragong|Givutawai Tree|Castanevine|Mount Knottshurr}}
+|buying price gem   = 3,500
+|placement xp       = 110,000
+|selling price shard= 2,400
+|monster names      = {{List|infobox=True|Ackamant|Donna|Gawshad|Kieran|Kozo|Neko|Obake|Taengoo|Yuri|Zash}}
+|first discovered   = AimeePlaysMSM
+|regular version    = {{Imagelink|Sox}}
+|rare version       = {{Imagelink|Rare Sox}}
+}}
+{{Quote|Epic Soxes are reputed to be able to shapeshift into ghost-like apparitions, but this is a misconception - the truth is far more unusual. These vulpine [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereals]] actually straddle parallel realities, and have multiple traits to reflect this: they possess two tails, one from each continuity; the horned outgrowth that covers their heads and arms never occurs symmetrically; and their coloration calls forth imagery of suspicious spirits. In [[Those Singing Monsters|one of Epic Soxes' timelines]], there's a thriving tourism industry in the Monster World (for some reason), and the 'soup of the day' is the most popular subject for small talk. The Monsters won't provide any further context for these cryptic clues, but they often perform soulful ditties that guess at what might have been, if that reality had ever merged with the main one.|Monster Bio}}
+
+==Description==
+'''Epic Sox''' is a Double-Element [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal Monster]] that is found on [[Ethereal Island]]. It was added alongside [[Piplash]], [[Vhenshun]], [[Epic Woolabee]], and [[Rare Boo'qwurm]] on February 14th, 2024, during [[version 4.1.3]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Jellbilly]] and [[Bellowfish]]. By default, its breeding time is 1 day and 12 hours long. Like all Epic Ethereals, Epic Sox has a high Shard production. Also note, that unlike their Common and Rare counterparts, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Sox''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an Epic Sox.
+{{BreedingCombo|Jellbilly|Bellowfish}}
+
+===Availability===
+{{Availability|Epic Ethereal}}
+
+==Likes==
+{{MonsterLikes|Epic Sox|Dragong|9||Givutawai Tree|9||Castanevine|18||Mount Knottshurr|16|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|48
+|8|10|12|14|16|75
+|12|15|18|21|24|116
+|16|20|24|28|32|154
+|20|25|30|35|40|192
+|24|30|36|42|48|230
+|28|35|42|49|56|268
+|32|40|48|56|64|309
+|36|45|54|63|72|347
+|40|50|60|70|80|385
+|44|55|66|77|88|423
+|48|60|72|84|96|461
+|52|65|78|91|104|502
+|56|70|84|98|112|540
+|60|75|90|105|120|578
+|63|78|94|110|126|607
+|65|81|97|113|130|631
+|67|83|100|117|134|649
+|68|85|102|119|136|662
+|69|86|103|120|138|669
+}}
+
+===Feeding Monsters===
+{{Feeding|40}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicSoxIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicSox.gif|[[Mute]]d Epic Sox
+Epic Sox Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 59 (Sticker Symphony).png|Sticker 59 (Sticker Symphony)
+Epic Sox Release Promo.png|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+National Saxophone Day.jpg|National Saxophone Day
+</gallery>
+
+==Notes==
+*The bio of Epic Sox references a cancelled television show centered around My Singing Monsters, titled [[Those Singing Monsters (Canceled Series)|Those Singing Monsters]].
+**This is likely because [[Rare Sox]] was planned to be a character in Those Singing Monsters.
+*Epic Sox is tied with [[Epic Dragong]] for having the shortest breeding time out of any Double-Element Epic Ethereals, at 1 day and 12 hours.
+
+{{Navbox Monsters|Ethereal|Double|Epic}} 
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Plasma Element]]
+[[Category:Crystal Element]]
+[[Category:Ethereal Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Лисакс#Эпический]]

@@ -1,0 +1,92 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Electricity
+|class                 = Epic
+|subclass              = Supernatural
+|msm portrait          = {{PAGENAME}}
+|release date          = 2025-12-10
+|release version       = 5.2.0
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 3 x 3
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|negative polarity from= Epic Dermit
+|positive polarity from= Epic Tympa
+|negative polarity to  = Unreleased
+|positive polarity to  = Epic Zynth
+|wublin inventory      = {{EggInventoryInfobox}}
+|unlock price key      = 7
+|fill price gem        = 1,600
+|fill price wildcard   = 60
+|selling price coin    = 5,563,500
+|limit                 = 1
+|monster names         = See [[Gheegur]]
+|first discovered      = WILL
+|regular version       = {{Imagelink|Gheegur}}
+|rare version          = {{Imagelink|Rare Gheegur}}
+}}
+{{Quote|The custom of [[Toy Factory|crafting]] and gifting stuffed animals is a timed-honored tradition, dating back to the days of the [[My Singing Monsters: Dawn of Fire|Dawn of Fire]]. Those ones usually weren't possessed by a rambunctious [[Wublins|Wublin]] spirit, however - this Epic attempt to cutesify the [[Gheegur]] can be considered successful IF and only if you subscribe to [[Supernatural Monsters|Supernatural]] design sensibilities. Then, it's head and shoulders above the others.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Fandhul]], [[eRmA gUrDy]], [[bbli$zard]], [[Epic Rooba]], and [[Epic Cranchee]] on December 10th, 2025, during [[version 5.2.0]]. As an Epic Wublin, it is obtained by evolving a [[Rare Gheegur]] by spending 7 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Epic Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+{{PAGENAME}} is obtained by evolving its [[Rare Gheegur|Rare variant]] using 7 Keys ({{Keys}}). Then, you will be able to fill up the Rare Wublin again, using eggs of the Epic variant of the Common Monster, plus some Epic Fire Monster eggs. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Epic Cybop|1|Epic Reedling|1|Epic Scups|1|Epic PomPom|1|Epic Riff|1|Epic Sooza|1|Epic Thrumble|1|Epic Sneyser|1}}
+{{DiamondFilling|Epic Wublin|1,600|60}}
+
+==Income==
+{{IncomeHeader/Wublin|epic|3x3}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for {{PAGENAME}} is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |{{PAGENAME}}'s Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|TBD%
+|TBD%
+|TBD%
+|TBD%
+|TBD
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Epic Dermit|Epic Tympa|Unreleased|Epic Zynth}}
+
+==Gallery==
+<gallery>
+EpicGheegurIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicGheegur.gif|[[Mute]]d Epic Gheegur
+EpicGheegurEvolution.gif|[[Activating#Evolution|Evolution]] animation
+Epic Gheegur Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Gheegur Release Promo.png|Release Promo
+Secret Sauce 2025 Sale Promo (Epic Gheegur).png|"Secret Sauce" Promo
+</gallery>
+
+==Notes==
+*When Epic Gheegur was first released, [[Rare Sneyser]] was mistakenly seen in its Secret Sauce promo instead of [[Epic Sneyser|its Epic counterpart]].
+
+{{Navbox Monsters|Supernatural|Epic|Wublin}}
+[[Category:3x3 Sized Monsters]]
+[[Category:Electricity Element]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Unbreedable]]
+[[Category:Wublin Island]]
+[[ru:Гигаер#Эпический]]

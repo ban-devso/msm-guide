@@ -1,0 +1,140 @@
+{{Infobox_Monster
+|title             = {{PAGENAME}}
+|image             = {{PAGENAME}}.png
+|element1          = Plant
+|element2          = Earth
+|element3          = Water
+|element4          = Cold
+|class             = Epic
+|subclass          = Natural
+|egg               = {{Egg|{{PAGENAME}}}}
+|msm portrait      = {{PAGENAME}}
+|release date      = 2018-09-12
+|release version   = 2.2.2
+|island(s)         = {{IslandsList|Plant Island|Gold Island|Mirror Plant Island}}
+|available         = Level 9
+|beds required     = 4
+|size              = 3 x 3
+|breeding          = {{BreedingCombosInfobox}}
+|breeding time     = {{BreedingTime}}
+|enhanced time     = {{EnhancedBreedingTime}}
+|likes             = {{LikesList|Boss Monument|Spatial Sapling|Cozee Cabin|The Thunker}}
+|buying price gem  = 750
+|selling price coin= 562,500
+|placement xp      = 110,000
+|monster names     = {{List|infobox=True|Blite|Brackynne|Dawn|Husk|Mowld|Pawntypoole|Redfeeld|Shaun|Stickly|Wylt}}
+|first discovered  = mblase
+|regular version   = {{Imagelink|Entbrat}}
+|rare version      = {{Imagelink|Rare Entbrat}}
+|costumes          = {{CostumesList|Zombie-ie-ie}}
+|}}
+{{Quote|Yikes! The Epic Entbrat is a truly terrifying sight for anyone familiar with its hearty [[Entbrat|Common cousin]]. No need for alarm, however - we can assure you that this Epic is in a perfectly healthy state. It may be pale, frail, and honestly a little creepy, but this is simply the appearance of a Monster that prefers the comforting darkness of a [[Cozee Cabin]] to the shining rays of the great outdoors.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Epic Monsters|Epic Monster]] found on [[Plant Island]]. It was added alongside [[Epic Tweedle]] on September 12th, 2018, during the {{Version|2.2.2}} 6th Anniversary update. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[T-Rox]] and [[Shrubb]]. By default, its breeding time is 1 day and 21 hours long. {{PAGENAME}} has a great Coin production, which is comparable to [[Rare Ghazt]], and is only beaten by Monsters with [[Plant Island#Strategy|higher Coin production]] like [[Epic Ghazt]], [[Werdos]], and [[Rare Wubbox]]. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|T-Rox|Shrubb}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Boss Monument|18||Cozee Cabin|19||Spatial Sapling|21||The Thunker|30|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Zombie-ie-ie|Spooktacle}}||40 {{Diamonds}}||75,000 {{Coins}}||October 16th, 2024<br>{{Version|4.5.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|18|22|27|31|36|16,848
+|29|36|43|50|58|26,956
+|44|55|66|77|88|40,435
+|57|71|85|99|114|53,913
+|72|90|108|126|144|67,392
+|87|108|130|152|174|80,871
+|101|126|151|176|202|94,333
+|116|145|174|203|232|107,827
+|129|161|193|225|258|121,305
+|144|180|216|252|288|134,784
+|159|198|238|278|318|148,263
+|173|216|259|302|346|161,740
+|188|235|282|329|376|175,219
+|201|251|301|351|402|188,683
+|216|270|324|378|432|202,176
+|227|283|340|397|454|212,284
+|236|295|354|413|472|220,776
+|242|302|363|423|484|227,398
+|248|310|372|434|496|231,946
+|250|312|375|437|500|234,265
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Thwok|1|Epic Dwumrohl|1|Epic Zuuker|1|Epic Dermit|1|Epic Pixolotl|1|Epic Bona-Petite|1|Epic Maulch|1|Epic Monculus|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicEntbratIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicEntbrat.gif|[[Mute]]d Epic Entbrat
+Epic Entbrat Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Tweedle and Epic Entbrat Release Promo.png|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Epic Entbrat Reveal
+Fyre Oasys Festyval - Epic Entbrat and Kid Monster-Handler Tyson.png|Epic Entbrat vibing with [[Tyson McGavin|Monster-Handler Tyson]] from the 'Would you dare sing a song?" ad in the [[Fyre Oasys Festyval]].
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was originally revealed by WbangcaHD, as Big Blue Bubble asked William to reveal it on YouTube.<ref>https://www.youtube.com/watch?v=ccnn_JBMc6I</ref> It was put across My Singing Monsters' social media pages including Facebook and Twitter, at 12:00 Eastern Time (ET) on Monday (September 10th).
+*{{PAGENAME}} is the first Epic Quad-Element Monster to be added to the game.
+*The three Entbrat variants match three of the four seasons; [[Entbrat|Common Entbrat]] being spring, [[Rare Entbrat]] being autumn, and {{PAGENAME}} being winter.
+*{{PAGENAME}} is actually a Rare Entbrat without its foliage, evidenced by the horns and autumn-colored leaves.
+*{{PAGENAME}} is one of the two Epic Quad-Element Monsters that does not have a Monster as one of its likes, the other being [[Epic Quarrister]].
+*{{PAGENAME}} appears to have less foliage due to it always being indoors, meaning photosynthesis will not occur as much, unlike for Common Entbrat. Its leaves and beard possibly depend on exposure from the sun and how much water it takes.
+*{{PAGENAME}} was featured in an advertisement for the game where it ate a young, MSM-ified version of [[Tyson McGavin|Monster-Handler Tyson]], and then battled him in a [[The Colossingum|Colossingum]]-like arena in its stomach. Afterwards, it burped and said, "Would you dare to sing a song?" in Monstrous. Most people in the community found this very odd.
+**The advertisement was made to make fun of late 2010s mobile game ads.
+**{{PAGENAME}} later met the kid version of Tyson again during the [[Fyre Oasys Festyval]].
+*{{PAGENAME}}'s Zombie-ie-ie Costume is a reference to the song "[[Wikipedia:Zombie (The Cranberries song)|Zombie]]" by [[Wikipedia:The Cranberries|The Cranberries]].
+*{{PAGENAME}} is the first Epic Quad to get a Costume.
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Quad|Epic}}
+[[Category:3x3 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Epic Monsters]]
+[[Category:Gold Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Natural Monsters]]
+[[Category:Plant Element]]
+[[Category:Plant Island]]
+[[Category:Quad Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Element]]
+[[ru:Избалолист#Эпический]]

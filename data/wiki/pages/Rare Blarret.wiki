@@ -1,0 +1,128 @@
+{{Infobox Monster
+|title                          = {{PAGENAME}}
+|image                          = {{PAGENAME}}.png
+|element1                       = Plasma
+|element2                       = Shadow
+|element3                       = Poison
+|class                          = Rare
+|subclass                       = Ethereal
+|egg                            = {{Egg|{{PAGENAME}}}}
+|msm portrait                   = {{PAGENAME}}
+|release date                   = 2025-09-03<br>2025-09-24 (first availability)
+|release version                = 4.9.0
+|island(s)                      = {{IslandsList|Ethereal Workshop|Plasma Islet|Shadow Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available                      = Level 19
+|breeding time                  = {{BreedingTime}}
+|beds required                  = 15
+|size                           = 2 x 2
+|tune up                        = {{SimpleTuneUpCombo|Rare|Plasma|Shadow|Poison}}
+|boosted time                   = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                          = {{LikesList|Blarret|Rare Auglur|Rare Ghazt|Rare Grumpyre|Rare Whisp|Rare Kazilleon|Trumplite|Harpsitree|Tub Fountain}}
+|liked by                       = {{LikesList|Auglur|Rare Auglur|Rare Ghazt|Rare Kazilleon|Rare Boodoo|Rare Whaill}}
+|buying price gem               = '''Workshop:'''<br>3,200
+|buying price gem 2             = '''Islets:'''<br>3,500
+|selling price shard            = '''Workshop:'''<br>350
+|selling price shard 2          = '''Islets:'''<br>550
+|dish-harmonization price shard = 6,000
+|placement xp                   = 250,000
+|monster names                  = {{List|infobox=True|Abbafur|Joffie|Kokabbi|Larrael|Narii|Nohplaad|Oytom|Tytama|Ye'ryus|Zeraff}}
+|first discovered               = Alto Celro
+|regular version                = {{Imagelink|Blarret}}
+}}
+{{Quote|Amateur Monster World explorers often misidentify and misclassify Monsters when encountering them for the first time in the field, and few have fallen victim to this more often than the Rare Blarret. Hurried sketches and blurry images of this misty Monster have been found alongside other [[Zworaffe|long-necked (and often purely fabricated) 'discoveries']] in the field journals. Rather than poking its long neck out of the earth and coughing out a tune, the Rare Blarret has its head in the clouds. Drawing more on its [[Shadow Element|Shadow-]] and [[Poison Element|Poison-Element]] lineage, this airy Rarethereal feels particularly ephemeral, like it can billow up out of nowhere and blow away with the breeze.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element Rarethereal Monster found on [[Ethereal Workshop]] and the [[Ethereal Islets]]. It was added alongside [[Rare Yooreek]], [[Rare Meebkin]], [[Rare Gaddzooks]] and [[Rare Auglur]] on September 3rd, 2025 during [[version 4.9.0]], though it was first made available on September 24th, 2025. As a Rarethereal on Ethereal Workshop, it is obtained by evolving a [[Blarret|Common Blarret]] by tuning up all of its elements using the Rarefied [[Attunement Structure]]. As a Triple-Element Rarethereal, {{PAGENAME}} has a great Shard production compared to [[Ethereal Workshop#Strategy|other Monsters]] on Ethereal Workshop.
+
+On [[Plasma Islet]] and [[Shadow Islet]], Rare Blarret is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. As a Triple-Element Rarethereal, {{PAGENAME}} has a great shard production compared to other Monsters on Plasma Islet.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Tuning Up==
+A [[Blarret|Common Blarret]] can be evolved into a {{PAGENAME}} by tuning up all of its Elements using the Rarefied [[Attunement Structure]]. Ethereal Elements can only be tuned up when their corresponding Mirror Islands are farthest away from the Island sync.
+{{TuneUpCombo|Rare|Plasma|Shadow|Poison}}
+
+On the [[Ethereal Islets]], {{PAGENAME}} is only available during short time periods announced in the game. When available, it can be obtained randomly through Dish-Harmonization using the Rarefied [[Dish-Harmonizer]].
+
+===Used in Synthesis===
+{{SeeCommonVersion|Used in Synthesis}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Blarret|19||Rare Auglur|19|{{LikesIslands|Plasma Islet}}|Rare Ghazt|9|{{LikesIslands|Plasma Islet}}|Rare Grumpyre|9|{{LikesIslands|Shadow Islet}}|Rare Whisp|9|{{LikesIslands|Plasma Islet|Shadow Islet}}|Rare Kazilleon|9|{{LikesIslands|Shadow Islet|mystery=true}}|Trumplite|11|{{LikesIslands|Ethereal Workshop}}|Harpsitree|14|{{LikesIslands|Ethereal Workshop}}|Tub Fountain|26|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+Mystery Like ({{Mystery Like}}) of '''Rare Blarret''' varies by Island:
+
+*[[Tub Fountain]] on {{Ethereal Workshop}}
+*[[Rare Whisp]] on {{Plasma Islet}}
+*[[Rare Kazilleon]] on {{Shadow Islet}}
+
+''Note: All of {{PAGENAME}}'s likes on the Ethereal Islets (except [[Blarret]]) are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|{{PAGENAME}}|Rare Ghazt|{{LikesIslands|Plasma Islet}}|Rare Kazilleon|{{LikesIslands|Shadow Islet}}|Rare Boodoo|{{LikesIslands|Shadow Islet}}|Rare Auglur|{{LikesIslands|Plasma Islet}}|Rare Whaill|{{LikesIslands|Plasma Islet}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|6|7|9|10|12|45
+|9|11|13|15|18|71
+|15|18|22|26|30|109
+|19|23|28|33|38|145
+|24|30|36|42|48|180
+|29|36|43|50|58|215
+|33|41|49|57|66|251
+|39|48|58|68|78|289
+|43|53|64|75|86|325
+|48|60|72|84|96|360
+|53|66|79|92|106|395
+|57|71|85|99|114|431
+|63|78|94|110|126|469
+|67|83|100|117|134|505
+|72|90|108|126|144|540
+|76|95|114|133|152|567
+|79|98|118|138|158|590
+|81|101|121|141|162|607
+|83|103|124|145|166|619
+|83|103|124|145|166|626
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+<gallery>
+RareBlarretIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareBlarret.gif|[[Mute]]d Rare Blarret
+RareBlarretEvolution.gif|[[Evolution]] animation
+Rare Blarret Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 79 (Sticker Symphony).png|Sticker 79 (Sticker Symphony)
+Rare Blarret Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Rare Blarret's bio makes reference to Zworaffe, a monster that was designed by YES TV, who made an episode on the game, in association with the Monster Handlers themselves, who also animated this monster.<ref>https://m.youtube.com/watch?v=UDAbaudRoIQ</ref>
+**This can be seen by the mention of a monster that pokes its long neck out of the earth and coughs out a tune, similar to what Zworaffe does.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Ethereal|Triple|Rare}}
+[[Category:6 or More Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Plasma Element]]
+[[Category:Plasma Islet]]
+[[Category:Poison Element]]
+[[Category:Rare Monsters]]
+[[Category:Shadow Element]]
+[[Category:Shadow Islet]]
+[[Category:Triple Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Громоворёк#Редкий]]

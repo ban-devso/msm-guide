@@ -1,0 +1,107 @@
+{{Infobox Monster
+|title              = Epic Withur
+|image              = Epic Withur.png
+|element1           = Earth
+|element2           = Water
+|element3           = Bone
+|class              = Epic
+|subclass           = Magical
+|egg                = {{Egg|Epic Withur}}
+|msm portrait       = Epic Withur
+|release date       = 2026-10-28
+|release version    = 5.7.4
+|island(s)          = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|La|Reflecting Pool|Smunkin Patch|Optiglowbe}}
+|buying price gem   = 1,000
+|transpose price gem= 40
+|selling price coin = 750,000
+|selling price shard= '''Nexus:'''<br>9,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Ababau|Aridia|Byhryl|Ciercei|Ferinze|Gowdee|Lutze|Mahjo|Totooba|Yahmahbah|Zoffi}}
+|first discovered   = LoganPeters756
+|regular version    = {{Imagelink|Withur}}
+|rare version       = {{Imagelink|Rare Withur}}
+}}
+{{Quote|While it's known that the spiritual nature of every Withur allows the Monster to phase through solid objects, in the case of the Epic Withur, it's probably more accurate to say that it is itself going through a phase. Of course, the [[Epic Monsters|Epic]] [[Magical Monsters|Magical]] would reject this assertion vehemently, while playing its haunting melodies on the skeletal remains of its Lyrodocus Max. Unlike its [[Withur|Common]] and [[Rare Withur|Rare cousins]], the Epic Withur insists that these bones are no mere fiberglass model, but the remains of its partner and companion who valiantly sacrificed itself to give the Monster the instrument it needed to defeat the Dee-Mon Lord and... Ah, it seems that in addition to crafting models, the Epic Withur also has a talent for fan-fiction.|Monster Bio}}
+
+==Description==
+'''Epic Withur''' is a Triple-Element [[Epic Monsters|Epic]] [[Magical Monsters|Magical Monster]]. It was added alongside [[STRingmaster]], [[bb$ynth]], [[bb$ervo]], [[Terrene Sol]], and [[Bishop Mi]] on October 28th, 2026, during [[version 5.7.4]] As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Thrumble]] and [[Hawlo]]. By default, its breeding time is 2 days, 2 hours, and 11 minutes long. As an Epic Monster, Epic Withur has a rather good Coin production. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On [[Magical Nexus]], Epic Withur is obtained by transposing by spending 40 Diamonds ({{Diamonds}}) once fed to level 18. Its transposing time is 2 days, 20 hours, and 11 minutes long. Unlike Bone Island, Epic Withur does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Withur''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an Epic Withur.
+{{BreedingCombo|Thrumble|Hawlo}}
+
+===Availability===
+{{Availability|Epic Magical}}
+
+==Likes==
+{{MonsterLikes|Epic Withur|La|10||Reflecting Pool|6||Smunkin Patch|11||Optiglowbe|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|17|21|25|29|34|10,980
+|27|33|40|47|54|17,254
+|41|51|61|71|82|26,666
+|55|68|82|96|110|35,293
+|68|85|102|119|136|43,920
+|81|101|121|141|162|52,547
+|95|118|142|166|190|61,174
+|109|136|163|190|218|70,586
+|123|153|184|215|246|79,213
+|136|170|204|238|272|87,840
+|149|186|223|260|298|96,467
+|163|203|244|285|326|105,094
+|177|221|265|309|354|114,506
+|191|238|286|334|382|123,133
+|204|255|306|357|408|131,875
+|214|267|321|374|428|138,469
+|223|278|334|390|446|143,952
+|229|286|343|400|458|148,069
+|234|292|351|409|468|151,090
+|237|296|355|414|474|152,752
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+<gallery>
+EpicWithurIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicWithur.gif|[[Mute]]d Epic Withur
+Epic Withur Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Withur Release Promo.png|Release Promo
+October 2026 Lookahead - Epic Withur Design Hint.png|October 2026 Lookahead Design Hint
+</gallery>
+
+==Notes==
+*Epic Withur's design was first teased in the October 2026 Lookahead video, where its Lyrodocus Max was shown, while Epic Withur itself was not shown.
+
+{{Navbox Monsters|Magical|Triple|Epic}}
+[[Category:3 Beds]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Bone Element]]
+[[Category:Bone Island]]
+[[Category:Earth Element]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Monsters with Families]]
+[[Category:Triple Element Monsters]]
+[[Category:Water Element]]
+[[ru:Завяда#Эпическая]]

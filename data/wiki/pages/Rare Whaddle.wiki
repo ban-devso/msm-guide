@@ -1,0 +1,163 @@
+{{Infobox Monster
+|title                    = Rare Whaddle
+|image                    = Rare Whaddle.png
+|element1                 = Air
+|element2                 = Water
+|element3                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Rare Whaddle}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2020-04-24
+|release version          = 2.3.9 
+|island(s)                = {{IslandsList|Fire Oasis|Amber Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Whaddle|Floogull|Thrumble|Tuskski|Harpsitree|Toob|Bloofi Tree}}
+|liked by                 = {{LikesList|Toe Jammer|Flum Ox|Edamimi|Tiawa|Gobbleygourd|Rare Rootitoot|Rare Barrb|Rare Incisaur|Rare Candelavra|Epic Stogg|Epic Floogull}}
+|buying price gem         = 500
+|buying price starpower   = 5,000
+|discount price starpower = '''50% Off:'''<br>2,500
+|unlock price key         = 3
+|unlock price relic       = 2-12
+|selling price coin       = 375,000
+|selling price relic      = '''Amber:'''<br>15
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Kenosha|Mahllo|Marsha|Ostanek|Pohka|Polinski|Polkagris|Schmenge|Sturr|Verssatone}}
+|first discovered         = Championchip
+|regular version          = {{Imagelink|Whaddle}}
+|epic version             = {{Imagelink|Epic Whaddle}} 
+}}
+{{Quote|You may know that the crooning of a [[Whaddle]] sounds sweeter and softer than marshmallow. But did you know that the Rare Whaddle, in pale marshmallow-white, actually has spongy spots that squish just like the sweet treat? Shockingly, these poke-a-dots are not named for Rare Whaddle's talent for dancing the polka, but rather for their velvety texture. This dancing [[Rare Monsters|Rare]] IS a polka master, though, using its pronged ears to dance with two partners at once.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Fire Oasis]] and [[Amber Island]]. It was added on April 24th, 2020 during [[Version History#2.3.9|Version 2.3.9]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Glowl]] and [[Toe Jammer]]. By default, its breeding time is 1 day, 2 hours, and 30 minutes long. As a Fire Triple-Elemental, {{PAGENAME}} has decent coin production, though [[Sneyser]] is recommended.
+
+On [[Amber Island]], Rare Whaddle can only be obtained by successfully evolving a Common [[Whaddle]] that is at least level 4 via the [[Crucible]]. Its successful evolution time is 1 day, 2 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Whaddle]]. The combinations are:
+{{BreedingCombo|Quibble|Kayna|Top}}
+{{BreedingCombo/Entry|Phangler|Tweedle}}
+{{BreedingCombo/Entry|Glowl|Toe Jammer|End}}
+Any kind of breeding attempt which includes a Common Whaddle may fail, and give a {{PAGENAME}} as a result instead of the Common Whaddle. This includes all of the breeding combinations that can't ever work in the usual way. In particular:
+{{BreedingCombo|Whaddle|Sneyser}}
+''(Best choice, 100% chance of a Whaddle)''
+{{BreedingCombo|Whaddle|Toe Jammer}}
+''(Good choice, if [[Toe Jammer]] eggs can be safely disposed into a [[Nursery]], [[Wublin]] or [[Celestials|Celestial]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Fire}}
+
+==Likes==
+{{MonsterLikes|Rare Whaddle|Whaddle|9||Floogull|9|{{LikesIslands|Amber Island}}|Thrumble|9|{{LikesIslands|Amber Island}}|Tuskski|9|{{LikesIslands|Amber Island|mystery=true}}|Harpsitree|14|{{LikesIslands|Fire Oasis}}|Toob|10|{{LikesIslands|Fire Oasis}}|Bloofi Tree|12|{{LikesIslands|Fire Oasis|mystery=true}}}}
+
+''Note: On Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Fire Oasis====
+{{IncomeTable|Coins
+| 22| 27| 33| 38| 44|  8,771
+| 35| 43| 52| 61| 70| 13,783
+| 54| 67| 81| 94|108| 21,301
+| 71| 88|106|124|142| 28,192
+| 88|110|132|154|176| 35,083
+|105|131|157|183|210| 41,974
+|122|152|183|213|244| 48,865
+|141|176|211|246|282| 56,383
+|158|197|237|276|316| 63,274
+|175|218|262|306|350| 70,165
+|192|240|288|336|384| 77,056
+|209|261|313|365|418| 83,947
+|228|285|342|399|456| 91,465
+|245|306|367|428|490| 98,356
+|262|327|393|458|524|105,339
+|275|343|412|481|550|110,606
+|286|357|429|500|572|114,986
+|294|367|441|514|588|118,275
+|300|375|450|525|600|120,688
+|303|378|454|530|606|122,016
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.05|2.56|3.08|3.59|4.10|2
+|2.20|2.75|3.30|3.85|4.40|2
+|2.27|2.84|3.41|3.97|4.54|2
+|2.35|2.94|3.53|4.11|4.70|3
+|2.43|3.04|3.65|4.25|4.86|3
+|2.52|3.15|3.78|4.41|5.04|3
+|2.61|3.26|3.92|4.57|5.22|3
+|2.70|3.38|4.05|4.73|5.40|3
+|2.80|3.50|4.20|4.90|5.60|3
+|2.89|3.61|4.34|5.06|5.78|3
+|3.00|3.75|4.50|5.25|6.00|4
+|3.10|3.88|4.65|5.43|6.20|4
+|3.21|4.01|4.82|5.62|6.42|4
+|3.32|4.15|4.98|5.81|6.64|4
+|3.43|4.29|5.15|6.00|6.86|4
+|3.55|4.44|5.33|6.21|7.10|4
+|3.68|4.60|5.52|6.44|7.36|4
+|3.81|4.76|5.72|6.67|7.62|5
+|3.94|4.93|5.91|6.90|7.88|5
+|4.08|5.10|6.12|7.14|8.16|5
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1|Adult Furnoss|1|Adult Syncopite|1|Adult Scaratar|1|Adult Plixie|1|Adult Attmoz|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareWhaddleIdle.gif|[[Idle Animations|Idle animation]]
+RareWhaddleEvolution.gif|[[Evolution]] animation
+MutedRareWhaddle.gif|[[Mute]]d Rare Whaddle
+Rare Whaddle Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Whaddle Release Promo.png|Release Promo
+Amber Island Rare Repatillo and Whaddle Release Promo.jpg|Release Promo on Amber Island
+</gallery>
+===Other===
+<gallery>
+Rare Whaddle Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*Unlike Common [[Whaddle]], {{PAGENAME}} can be seen hopping near the end of its singing animation on Fire Oasis.
+**This also happens with [[Epic Whaddle]].
+
+{{Navbox Monsters|Fire|Triple|Rare}}
+[[ru:Утолапа#Редкая]]
+[[Category:Air Element]]
+[[Category:Water Element]]
+[[Category:Fire Element]]
+[[Category:Rare Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Fire Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Amber Island]]
+[[Category:3 Beds]]
+[[Category:StarShop]]

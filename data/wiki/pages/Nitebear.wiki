@@ -1,0 +1,192 @@
+{{Infobox Monster
+|title                 = Nitebear
+|image                 = Nitebear.png
+|element1              = Shadow
+|element2              = Mech
+|element3              = Crystal
+|class                 = Ethereal
+|egg                   = {{Egg|Nitebear}}
+|msm portrait          = Nitebear
+|release date          = 2023-12-13
+|release version       = 4.1.2
+|island(s)             = {{IslandsList|Ethereal Workshop|Mech Islet|Shadow Islet|Crystal Islet}}
+|available             = Level 19
+|beds required         = 15
+|size                  = 2x2
+|synthesis             = {{SimpleSynthesisCombo|Shadow|Mech|Crystal}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|breeding time         = {{BreedingTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|Flasque|Arackulele|Reebro|Bellowfish|Bogle|Grumpyre|Boodoo|Fandhul|Droah|Meldablend|Wubbox Stockpile|Reflecting Pool}}
+|liked by              = {{LikesList|Flasque|Reebro|Arackulele|Bogle|Grumpyre|Fandhul|Bellowfish|Droah|Rare Nitebear}}
+|buying price gem      = '''Workshop:'''<br>2,100
+|buying price gem 2    = '''Mech:'''<br>3,000
+|selling price shard   = '''Workshop:'''<br>350
+|selling price shard 2 = '''Mech:'''<br>500
+|synthesis price shard = 2,500
+|dish-harmonization price shard = 6,000
+|placement xp          = 350,000
+|monster names         = {{List|infobox=True|Ben|Furcicle|Mewowski|Noo-noo-noo|Nooty|Sadbär|Shux|Whump|Youckno|Yowler}}
+|first discovered      = DeltaTheWildCard
+|rare version          = {{Imagelink|Rare Nitebear}}
+}}
+{{Quote|Hello, hello? Hello! Behind the laughter and mirth of the majority of the [[Ethereal Workshop|Workshop's]] inhabitants lurks the Nitebear. A mishmash of multiple ideas, the leading theory is that it's secretly powered by quirky animatronics (hence the cables sticking out of its head). To avoid going purple in the face (and so that its servos don't lock up), the Monster must routinely express itself via a string of groans and moans. It's important for the Nitebear to socialize, even though its melancholic disposition often dampens the party atmosphere. The [[Ethereal Monsters|Ethereal]] asserts that it's going to stop killing the mood with the others and isolate itself... but it always comes back.|Monster Bio}}
+
+==Description==
+'''Nitebear''' is a Triple-Element Ethereal Monster that is found on [[Ethereal Workshop]], [[Mech Islet]], [[Shadow Islet]], and [[Crystal Islet]]. It was added alongside [[Flasque]], [[Whaill]], [[Rare Monculus]], [[Rare Scargo]], and [[Epic Bellowfish]] on December 13th, 2023 during [[version 4.1.2]]. As a Triple-Element Ethereal on Ethereal Workshop, it is obtained by successfully extracting the energies of a [[Shadow Element|Shadow]] [[Meebs|Meeb]], a [[Mech Element|Mech]] Meeb, and a [[Crystal Element|Crystal]] Meeb, using the Refined [[Synthesizer]] by spending 2,500 {{Shards}}. Its successful Synthesis time is 1 day and 6 hours long. As a Triple-Element Ethereal, Nitebear does not have a high Shard production. The [[Goals|Goal]] for placing your first Nitebear rewards the player with 100 {{Shards}}.
+
+On [[Mech Islet]], [[Shadow Islet]], and [[Crystal Islet]], Nitebear can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 1 day and 6 hours long. As a Triple-Element Ethereal Monster, Nitebear has a decent Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Audio: [[File:Nitebear Memory Sample.mp3]]
+
+Voice actor: [[Monster-Handlers#Ben Lamond|Ben Lamond]] ({{Ethereal Workshop}},{{Mech Islet}},{{Shadow Islet}}); [[Dylan Cole]] ({{Crystal Islet}})
+
+Nitebear's contribution to the song is an autotuned vocal.
+
+On [[Ethereal Workshop]], Nitebear sings "Yo-yo-yo---yo yo yo--yooo---------yoo-yooo" in a distressed way. It plays at the end with [[Yooreek]], [[Meebkin]], [[Blarret]], [[Auglur]], and [[Flasque]].
+
+On [[Mech Islet]], Nitebear sings "Yo-yo---yo-yo-yoo----yooo----yooo" in a melancholic way. It plays in the verse that has only [[Arackulele]], [[Bellowfish]], [[Dragong]], and [[Auglur]].
+
+On [[Shadow Islet]], Nitebear sings “Yuhyayayuhyo––––––––––yo––––––––––––––yuhyayayuhyo–––––nyayanyuhyo–yo-yo–––––––––––nyuhyayayuhyo––––yow–yo–––––nnnnn” in a mostly atonal way, almost in a rap-like manner. It plays in the final verse with [[Whisp]], [[Boodoo]], [[Kazilleon]], [[Meebkin]], [[Blarret]], [[X'rt]], and [[Fandhul]].
+
+On [[Crystal Islet]], Nitebear sings “Nyooo————nyooo—————nyooo————nyooo——nyoon————nyoooooooooo” in a syncopated melody. It plays in the climax where most, then later every, monster plays.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Ethereal Workshop|size=80px}}<br>[[Ethereal Workshop]]
+|Track 1: F♯ E D, E D C♯, B, B A.
+|-
+|{{Mech Islet|size=80px}}<br>[[Mech Islet]]
+|Track 1: G♭ F, C'''♭''' F E♭, C♭, B♭.
+|-
+|{{Crystal Islet|size=80px}}<br>[[Crystal Islet]]
+|Track 1: F, E♭, D, C, D, A.
+|}
+Commas indicate when a Monster stops singing in the middle of their track.
+
+{{VSTHeader}}
+; '''Effects (Ethereal Workshop & Shadow Islet)'''
+
+VST: Waves Audio SoundShifter
+
+'''Effects (Mech Islet)'''
+
+VST: Soundtoys Little AlterBoy
+
+==Synthesizing==
+Nitebear is only available for purchase or synthesizing on [[Ethereal Workshop]]. This requires using three [[Meebs]] in the Refined [[Synthesizer]] attuned to the Elements of [[Shadow Element|Shadow]], [[Mech Element|Mech]] and [[Crystal Element|Crystal]], with each Meeb carrying one Element.
+{{SynthesisCombo|Shadow|Mech|Crystal}}
+
+===Used in Synthesis===
+{{UsedInSynthesis}}
+{{UsedInSynthesis/Entry|Plasma|Whaill}}
+{{UsedInSynthesis/Entry|Poison|Oogiddy|End}}
+
+==Likes==
+{{MonsterLikes|Nitebear|Flasque|19|{{LikesIslands|Ethereal Workshop|Crystal Islet}}|Arackulele|19|{{LikesIslands|Mech Islet|Shadow Islet}}|Reebro|19|{{LikesIslands|Mech Islet}}|Bellowfish|19|{{LikesIslands|Mech Islet|Crystal Islet}}|Bogle|19|{{LikesIslands|Mech Islet|mystery=true}}|Grumpyre|19|{{LikesIslands|Shadow Islet}}|Boodoo|19|{{LikesIslands|Shadow Islet|Crystal Islet}}|Fandhul|19|{{LikesIslands|Shadow Islet|mystery=true}}|Droah|19|{{LikesIslands|Crystal Islet|mystery=true}}|Meldablend|5|{{LikesIslands|Ethereal Workshop}}|Wubbox Stockpile|20|{{LikesIslands|Ethereal Workshop}}|Reflecting Pool|9|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Nitebear|Flasque|{{LikesIslands|Ethereal Workshop|Crystal Islet}}|Reebro|{{LikesIslands|Mech Islet}}|Arackulele|{{LikesIslands|Mech Islet|Shadow Islet}}|Bellowfish|{{LikesIslands|Mech Islet|Crystal Islet}}|Bogle|{{LikesIslands|Mech Islet}}|Grumpyre|{{LikesIslands|Shadow Islet}}|Fandhul|{{LikesIslands|Shadow Islet}}|Droah|{{LikesIslands|Crystal Islet}}|Rare Nitebear|}}
+
+It is unknown as to why [[Bellowfish]] only likes [[Nitebear]] on [[Crystal Islet]], but not on [[Mech Islet]] as well.
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|50
+|8|10|12|14|16|76
+|11|13|16|19|22|102
+|14|17|21|24|28|128
+|17|21|25|29|34|154
+|20|25|30|35|40|180
+|23|28|34|40|46|206
+|26|32|39|45|52|232
+|29|36|43|50|58|258
+|32|40|48|56|64|284
+|35|43|52|61|70|310
+|38|47|57|66|76|336
+|41|51|61|71|82|362
+|44|55|66|77|88|388
+|47|58|70|82|94|414
+|50|62|75|87|100|440
+|53|66|79|92|106|466
+|56|70|84|98|112|492
+|59|73|88|103|118|518
+|62|77|93|108|124|544
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+NitebearIdle.gif|[[Idle Animations|Idle animation]]
+MutedNitebear.gif|[[Mute]]d Nitebear
+Nitebear Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Ethereal Workshop Wave 2 Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Nitebear Concept Art.png|Concept art
+</gallery>
+
+=== Other ===
+<gallery>
+Sadnitebear.png|The :sadnitebear: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes== 
+*Nitebear's name is a portmanteau of "nightmare" and "bear."
+*Nitebear is: 
+**The first and most stable Triple-Element Ethereal Monster to ''not'' have the [[Plasma Element]].
+**Tied with [[Whaill]] for being the first Monster with the [[Crystal Element]] to be a vocalist.
+**The only Monster on [[Mech Islet]] to play once. It is also the only monster on [[Mech Islet]] to not play with the [[Dish-Harmonizer]].
+**The only ethereal to be liked by the Primordial of every islet they go to.
+*Nitebear references the indie horror franchise ''[[wikipedia:Five Nights at Freddy's|Five Nights at Freddy's]]'' in several ways:
+**The bio's opening line "Hello, hello? Hello!" is how the character Phone Guy introduces himself.
+**"Behind the laughter" likely references the line "the man behind the slaughter" from ''It's Been So Long'', a FNAF fan song made by The Living Tombstone.
+**"So that its servos don't lock up" is a reference to Phone Guy's speech in the first game, where he states that the animatronics' servos lock up if turned off for too long.
+**Nitebear's bio mentions "quirky animatronics," which is based off ''another'' Phone Guy line, where he says, "The animatronic characters here do get a bit quirky at night."
+**The bio also mentions how Nitebear will "avoid going purple in the face" and "always coming back," referencing the series' antagonist William Afton, known for his nickname "Purple Guy" and his iconic catchphrase, "I always come back." 
+***The bio also mentions Nitebear "killing the mood," which may be a blunt reference to the fact that Purple Guy is an infamous serial killer within the series.
+**The bio also brings attention to the Monster "dampening the atmosphere." This may be referencing the "springlock suits" from the series, which are prone to failure by a damp atmosphere.
+***Additionally, the bio specifically mentions "party atmospheres," likely referring to birthday parties, which are prevalent in the FNAF lore.
+**The "groans and moans" it makes could be referring to the sounds made by Bonnie and Chica when they are standing near the office doors in the first game.
+**Nitebear is a portmanteau of nightmare, which is the group name and name of one of the animatronics that appear in ''Five Nights at Freddy's 4''. It specifically seems to be a shortening of the name "Nightmare Fredbear," which is another FNAF 4 animatronic.
+**The bio mentions a "Leading theory," which is most likely a reference to Game Theory, a YouTube channel known for its FNAF theories.
+**"A mishmash of multiple ideas" is likely a reference to Ennard, a major antagonist from FNAF: Sister Location and a literal mishmash of the animatronics present in said game. It could also be a jab at the FNAF franchise's infamy for having a convoluted and generally hard to follow lore/storyline.
+***The endoskeletons in Sister Location are additionally made mostly out of wires, hence the "cables sticking out of its head."
+*Nitebear may also be a reference to [[wikipedia:Monokuma|Monokuma]], a character from the ''Danganronpa'' series. Both resemble teddy bears whose bodies are divided by the center into two different parts, and both are robotic on the inside.
+*Nitebear appears to also double as an alternative power source due to them being part-machine, as Vhenshun plugs their makeshift transmitter into one of Nitebear's exposed cables on their head in the [[SummerSong]] 2024 trailer.
+*Nitebear is the first and currently only Monster to be voiced by [[Monster-Handlers#Ben Lamond AKA "Monster-Handler Ben"|Monster-Handler Ben]].
+**One of Nitebear's possible default names is "Ben."
+*Despite being composed of the [[Shadow Element]], [[Mech Element]], and the [[Crystal Element]], Nitebear cannot be used to synthesize the [[Pentumbra|Shadow Quad]], the [[Vhenshun|Mech Quad]], or the [[Rhysmuth|Crystal Quad]].
+**This is a similar case to that of [[Dandidoo]] and [[T-Rox]], both of whom are not available on any [[Natural Islands]] associated with their Elements.
+*Nitebear will be one of the Ethereal Monsters that would require the missing meebs on every Islets it appears in, the other is [[Jellbilly]].
+**Because of this, it is unlikely to be encountered on any Islet with a Quad for which it can be used in synthesis.
+
+{{Navbox Monsters|Ethereal|Triple}}
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Shadow Islet]]
+[[Category:Mech Islet]]
+[[Category:Shadow Element]]
+[[Category:Mech Element]]
+[[Category:Crystal Element]]
+[[Category:Triple Element Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Common Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Unbreedable]]
+[[ru:Медмар]]
+[[Category:Crystal Islet]]

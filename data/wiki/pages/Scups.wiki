@@ -1,0 +1,278 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Scups
+|image               = Scups.png
+|element1            = Air
+|element2            = Earth
+|element3            = Water
+|class               = Natural
+|egg                 = {{Egg|Scups}}
+|msm portrait        = Scups
+|release date        = 2012-09-12
+|release version     = 1.0.2
+|clubbox portrait    = {{PAGENAME}}
+|island(s)           = {{IslandsList|Air Island|Water Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Air Island|Mirror Water Island}}
+|available           = Level 7
+|beds required       = 3
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Quibble|Harpsitree|Castanevine|Dragon Tower}}
+|liked by            = {{LikesList|Quibble|Yawstrich|Rare Scups}}
+|act(s)              = [[Albuquirky!]]
+|buying price gem    = 50
+|buying price gem 2  = '''Colossingum:'''<br>60
+|buying price coin 4 = '''Composer:'''<br>8,000
+|selling price coin  = 18,750
+|selling price coin 2= '''Composer:'''<br>6,000
+|costumes            = {{CostumesList|Space Ploddity|Plug Lyfe|Aloof Leaf|Plans for Nigel|1derland Chirper|Ruddy Rednose|Shape of You|Nest Egg|Oompah Bugler|Wired Noisemaker|Clubhouse Scuppet}}
+|placement xp        = 12,500
+|monster names       = {{List|infobox=True|Azure|Clingle|Gorman|Mankato|Rigel|Shimmy|Skooch|Skwee|Sog|Stickles|Suckie|Sukshun|Teal|Wedgie|Woad}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Scups}}
+|epic version        = {{Imagelink|Epic Scups}}
+|dawn of fire version= {{Imagelink/DoF|Scups|Young}}
+|composer version    = {{Imagelink|Scups|Composer}}
+}}
+{{Quote|Versatile Scups can readily adhere to most any surface when the need arises. Generally, it prefers to remain on the [[Earth Element|Earth]], as its [[Water Element|Water]]-filled body is quite heavy. The Scups' remarkable feet use [[Air Element|Air]] to produce a call that can travel vast distances.|Monster Bio}}
+
+==Description==
+'''Scups''' is a Triple-Element Monster that is first unlocked on [[Air Island]]. It was added alongside [[Cybop]], [[PomPom]], and [[Riff]] on September 12th, 2012, during [[version 1.0.2]]. It is best obtained by breeding two Monsters that have the combined Elements of [[Earth Element|Earth]], [[Water Element|Water]], and [[Air Element|Air]]. By default, its breeding time is 12 hours long. As a Triple-Elemental, Scups does not have a high Coin production. The [[Goals|Goal]] for placing your first Scups rewards the player with 75,000 Coins ({{Coins}}). Additionally, placing a Scups on [[Gold Island]] for the first time rewards the player with 2,000,000 Coins ({{Coins}}).
+
+{{PAGENAME}} can also be found in the [[Clubbox]], being one of the performers of the [[Albuquirky!]] Act. It is the first performer unlocked, obtained after completing the Hype bar on Level 1.
+
+==Song==
+Memory sample: [[File:Scups Memory Sample.mp3]]
+
+Brass and Flexatone Sample (Oompah): [[File:Scups Albuquirky! Sample (Oompah Bugler).mp3]]
+
+Brass and Flexatone Sample (Wired): [[File:Scups Albuquirky! Sample (Wired Noisemaker).mp3]]
+
+Brass and Flexatone Sample (Clubhouse): [[File:Scups Albuquirky! Sample (Clubhouse Scuppet).mp3]]
+
+Instrument(s): Ja-Ru Flarp Noise Putty/Suction cups/Plungers/Brass ensemble/Flexatone
+
+Performer: Maggie Park (Natural, Gold, and Tribal Islands)
+
+Scups' sounds are recordings of "a goopy substance in a cup" according to Dave Kerr. These recordings have existed since at least 2011, as one of the samples used for Scups was used for a sound effect in another Big Blue Bubble game called "Fling a Thing". In "Albuquirky!", Scups uses its horns to make a brass melody, and shakes them to sound like a flexatone.
+
+{{VSTHeader}}
+;Clubbox Act - Albuquirky! (Oompah; trumpet)
+VST: PLAY/Opus<br>
+Sound library: EastWest Goliath<br>
+Path: Pop Brass > Trumpet<br>
+Presets: TP minidamoocha, TP stacfort MOD
+
+;Clubbox Act - Albuquirky! (Clubhouse; brass)
+VST: PLAY/Opus<br>
+Sound library: EastWest Goliath<br>
+Path: Pop Brass<br>
+'''Salsa Trumpet:'''<br>
+Path: Salsa Trumpet<br>
+Preset: Salsa Tpt stac RR<br>
+'''Trumpet:'''<br>
+Path: Trumpet<br>
+Preset: TP minidamoocha<br>
+'''Trombone:'''<br>
+Path: Bone<br>
+Presets: TB stac, TP mpvib
+
+The rest of the VSTs used for Scups in the Albuquirky! Clubbox Act have not yet been found.
+
+==Breeding==
+'''Scups''' can be bred using Monsters that combine to provide all the Elements of [[Air Element|Air]], [[Earth Element|Earth]] and [[Water Element|Water]]. Possible combinations:
+{{BreedingCombo|Tweedle|Fwog|Top}}
+{{BreedingCombo/Entry|Quibble|Noggin}}
+{{BreedingCombo/Entry|Cybop|Toe Jammer|End}}
+:''Of these, [[Noggin]] + [[Quibble]]  is the best combination, as failing and breeding a [[Noggin]] lets you retry the combo almost instantly. [[Tweedle]] + [[Fwog]] is a close second, because it has the lowest average waiting times in case of breeding failure.''
+
+Scups can also be bred in breeding failures. Some combinations that result in a Scups in a breeding failure include:
+{{BreedingCombo|Scups|Rare Scups}}
+(Best choice, 100% chance of a Scups if Rare Scups is unavailable)
+{{BreedingCombo|Scups|Riff|Top}}
+{{BreedingCombo/Entry|Scups|Shellbeat|End}}
+(Good choice, 1% chance of a [[Reebro]]/[[Jeeode]])
+{{BreedingCombo|Scups|Noggin}}
+(Good choice, slight chance of Scups but Noggin takes 5 seconds)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Mammott|Riff}}
+{{UsedInBreeding/Entry|Mammott|Rare Riff}}
+{{UsedInBreeding/Entry|Potbelly|Shellbeat}}
+{{UsedInBreeding/Entry|Potbelly|Rare Shellbeat}}
+<!-- Ethereals -->
+{{UsedInBreeding/Entry|Riff|Reebro}}
+{{UsedInBreeding/Entry|Riff|Rare Reebro}}
+{{UsedInBreeding/Entry|Shellbeat|Jeeode}}
+{{UsedInBreeding/Entry|Shellbeat|Rare Jeeode}}
+<!-- Rare Singles -->
+{{UsedInBreeding/Entry|T-Rox|Rare Noggin}}
+{{UsedInBreeding/Entry|T-Rox|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Congle|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Congle|Rare Tweedle}}
+{{UsedInBreeding/Entry|PomPom|Rare Tweedle}}
+{{UsedInBreeding/Entry|PomPom|Rare Noggin}}
+{{UsedInBreeding/Entry|Pummel|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Pummel|Rare Noggin}}
+{{UsedInBreeding/Entry|Spunge|Rare Tweedle}}
+{{UsedInBreeding/Entry|Spunge|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Reedling|Rare Tweedle}}
+{{UsedInBreeding/Entry|Reedling|Rare Noggin}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Pango|Epic Fwog}}
+{{UsedInBreeding/Entry|Maw|Epic Quibble}}
+{{UsedInBreeding/Entry|Dandidoo|Epic Cybop}}
+{{UsedInBreeding/Entry|Shrubb|Epic Pummel}}
+{{UsedInBreeding/Entry|Oaktopus|Epic Spunge}}
+{{UsedInBreeding/Entry|Drumpler|Epic Congle}}
+<!-- Others -->
+{{UsedInBreeding/Entry|T-Rox|Yawstrich}}
+{{UsedInBreeding/Entry|T-Rox|Rare Yawstrich}}
+{{UsedInBreeding/Entry|Pummel|Anglow}}
+{{UsedInBreeding/Entry|Pummel|Rare Anglow}}
+{{UsedInBreeding/Entry|Spunge|Blabbit}}
+{{UsedInBreeding/Entry|Spunge|Rare Blabbit}}
+{{UsedInBreeding/Entry|PomPom|Alcordion}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Scups|Quibble|7||Harpsitree|14||Castanevine|18||Dragon Tower|20|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Scups|Quibble||Yawstrich|{{LikesIslands|Air Island}}|Rare Scups|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Scups|Space Ploddity}}||'''Full'''<br>56,250 {{Coins}}<br>75 {{Medals}}<br>'''Discounted'''<br>37,500 {{Coins}}||28,125 {{Coins}}||November 9th, 2020<br>{{Version|3.0.2}}
+|-
+|{{Imagelink|Scups|Plug Lyfe}}||'''Full'''<br>37 {{Diamonds}}<br>'''Discounted'''<br>25 {{Diamonds}}||45,875 {{Coins}}||November 6th, 2020<br>{{version|3.0.2}}
+|-
+|{{Imagelink|Scups|Plans for Nigel}}||'''Full'''<br>60 {{Diamonds}}<br>300 {{medals}}<br>'''Discounted'''<br>40 {{Diamonds}}||75,000 {{Coins}}||December 18th, 2020<br>{{Version|3.0.3}}
+|-
+|{{Imagelink|Scups|Aloof Leaf}}||'''Full'''<br>15 {{Diamonds}}<br>'''Discounted'''<br>10 {{Diamonds}}||18,750 {{Coins}}||April 3rd, 2025<br>{{version|4.7.2}}
+|-
+|{{Imagelink|Scups|1derland Chirper}}||Complete "MindBoggle" in [[Sticker Album|Summery Stickers]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||May 28th, 2026<br>{{version|5.4.2}}
+|-
+|{{Imagelink|Scups|Ruddy Rednose|Festival of Yay}}||25 {{Diamonds}}||45,875 {{Coins}}||December 8th, 2021<br>{{version|3.3.3}}
+|-
+|{{Imagelink|Scups|Shape of You|Season of Love}}||25 {{Diamonds}}||45,875 {{Coins}}||February 7th, 2024<br>{{version|4.1.3}}
+|-
+|{{Imagelink|Scups|Nest Egg|Eggs-Travaganza}}||25 {{Diamonds}}||45,875 {{Coins}}||March 30th, 2022<br>{{version|3.4.1}}
+|-
+|{{Imagelink|Scups|Oompah Bugler}}||Reach Hype level 6 in Albuquirky!||183,500 {{Coins}}||December 9th, 2026<br>{{version|5.8.0}}
+|-
+|{{Imagelink|Scups|Wired Noisemaker}}||Reach Hype level 13 in Albuquirky!||183,500 {{Coins}}||December 9th, 2026<br>{{version|5.8.0}}
+|-
+|{{Imagelink|Scups|Clubhouse Scuppet}}||Reach Hype level 29 in Albuquirky!||183,500 {{Coins}}||December 9th, 2026<br>{{version|5.8.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 7|  8| 10| 12| 14| 2,856
+|11| 13| 16| 19| 22| 4,570
+|17| 21| 25| 29| 34| 6,854
+|22| 27| 33| 38| 44| 9,139
+|28| 35| 42| 49| 56|11,424
+|34| 42| 51| 59| 68|13,709
+|39| 48| 58| 68| 78|15,994
+|45| 56| 67| 78| 90|18,278
+|50| 62| 75| 87|100|20,563
+|56| 70| 84| 98|112|22,848
+|62| 77| 93|108|124|25,133
+|67| 83|100|117|134|27,418
+|73| 91|109|127|146|29,702
+|78| 97|117|136|156|31,987
+|84|105|126|147|168|34,272
+|88|110|132|154|176|35,985
+|91|113|136|159|182|37,425
+|94|117|141|164|188|38,547
+|96|120|144|168|192|39,318
+|97|121|145|169|194|39,711
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Pixolotl|10|Astropod|8|Dermit|4|Gheegur|4|Dwumrohl|2|Poewk|1}}
+{{ZappingEggs|Celestials|Hornacle|4|Galvana|3|Syncopite|3|Vhamp|3|Attmoz|2|Torrt|1}}
+{{ZappingEggs|Adult Celestials|Adult Hornacle|2|Adult Syncopite|2|Adult Vhamp|2|Adult Galvana|2|Adult Torrt|2|Adult Attmoz|2}}
+{{ZappingEggs|Vessels|end=True|Kayna|6|Whaddle|5|Sooza|4|Thrumble|4|Floogull|1|Bowhead|1|Drummidary|1|Viveine|2}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+ScupsIdle.gif|[[Idle Animations|Idle animation]]
+MutedScups.gif|[[Mute]]d Scups
+Scups Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Stickers===
+<gallery>
+Sticker 51 (Sticker Symphony).png|Sticker 51 (Sticker Symphony)
+Sticker 3 (Winter Stickerland).png|Sticker 3 (Winter Stickerland)
+Sticker 47 (Winter Stickerland).png|Sticker 47 (Winter Stickerland)
+Sticker 146 (Winter Stickerland).png|Sticker 146 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Scups Egg Concept Art.png|Egg concept art
+Scups Concept Art.png|A early version of Scups without a mouth
+</gallery>
+===Parodies===
+<gallery>
+Cuphead Video Game Parody (August 2021).png|A ''[[wikipedia:Cuphead|Cuphead]]'' parody: Scuphead
+Sonic the Hedgehog Film Parody (February 2020).jpg|A ''[[wikipedia:Sonic the Hedgehog (film)|Sonic the Hedgehog]]'' parody: Scups the Monster
+Rudolph the Red-Nosed Reindeer TV Show Parody (December 2018).jpg|A ''[[wikipedia:Rudolph the Red-Nosed Reindeer (TV special)|Rudolph the Red-Nosed Reindeer]]'' parody: Scups the Red-Nosed Monster
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Scups.jpg|[[Meet the Monsters]]
+Scups Board Game Promo Card (Plug Lyfe).png|Promo Card
+Scups Board Game Concept Art Promo Card.png|Promo Card with concept art
+Scups iOS sticker.gif|Sad Scups (iOS Sticker)
+</gallery>
+
+==Notes==
+*Scups' name is a portmanteau of [[wikipedia:Suction cup|'''s'''uction '''cups''']] and "scoop", as referenced from how it makes its sound.
+*Scups is depicted way smaller in the [[Book of Monsters]] than it actually is when placed. 
+**The same situation applies to other Monsters, with [[Potbelly]] and [[Reedling]] being other notable examples.
+*The original Scups egg can still be seen in-game, as part of the image at the top of the Goals list and the Hotel menu.
+*The plural of Scups is Scups (e.g.: "too many scups").{{Cite}}
+*A group of Scups is called a "plumb," which is short for ''plumber,'' also being based off of the fact that Scups' feet are suction cups, which are commonly used by plumbers.
+*According to [[Dave Kerr]], Scups' sound sample existed before he was employed at [[Big Blue Bubble Inc.|Big Blue Bubble]].<ref>[[File:Screenshot 2024-09-09 3.14.21 PM.png|500px]]</ref>
+*Scups' eyes do not blink in its Book of Monsters/Market idle animation, although it does during its Island idle animations.
+*The Scups costume 'Shape of You' is a reference to one of Ed Sheeran's songs with the same name.
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Triple}}
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Gold Island]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:Common Monsters]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[ru:Лапага]]
+[[Category:Clubbox]]

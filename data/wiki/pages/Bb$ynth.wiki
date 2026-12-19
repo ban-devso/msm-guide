@@ -1,0 +1,115 @@
+{{LowercaseTitle}}
+{{Infobox Monster
+|title                = bb$ynth
+|image                = bb$ynth.png
+|element1             = Legendary
+|class                = Legendary
+|subclass             = bb$quad
+|egg                  = {{Egg|bb$ynth}}
+|msm portrait         = bb$ynth
+|release date         = 2026-10-28
+|release version      = 5.7.4
+|island(s)            = {{IslandsList|bbli$zard Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank -->
+|enhanced+boosted time= <!-- intentionally blank -->
+|likes                = {{LikesList|Pango|Beeyoot Tree|Givutawai Tree|Orb of Aklino}}
+|liked by             = {{LikesList|Tweedle|Riff}}
+|buying price gem     = 700
+|selling price coin   = 525,000
+|placement xp         = 50,000
+|monster names        = {{List|infobox=True|0BRRX|0RFlK4|bbrrheim|dx$vn|eMulaTor|K0R6|M006|o$car|PurpleKey|R0L4ND}}
+|first discovered     = Xx_L0rd_F3rm3dbus_xX
+}}
+{{Quote|Envied by all for its impressive pompadour, this Legendary experimented with multiple monikers - bbkey$ and bbca$io, to name a couple - before settling on bb$ynth. Despite the fact that it makes it look effortless now, the bb$ynth's early days of learning the piano were hampered by the confounding complexity of music theory. Today, the Monster's affinity with its keytar is so strong, it rivals that of [[Riff|Riff's]] with its living guitar (the two love jamming together)!|Monster Bio}}
+
+==Description==
+'''bb$ynth''' is a member of the [[Legendary Monsters|Legendary]] [[bb$quad]] class of Monsters, and is exclusive to [[bbli$zard Island]]. It was added alongside [[STRingmaster]], [[bb$ervo]], [[Epic Withur]], [[Terrene Sol]], and [[Bishop Mi]] on October 28th, 2026, during [[version 5.7.4]]. By default, its incubation time is 1 day and 11 hours long. Despite being an elusive Legendary Monster, bb$ynth does not have a high Coin production. The [[Goals|Goal]] for placing your first bb$ynth rewards the player with 100,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:bb$ynth Memory Sample.mp3]]
+
+Instrument: Keytar
+
+bb$ynth's contribution to its island's song is a keytar sound and an orchestral hit.
+
+{{VSTHeader}}
+The VST for bb$ynth has not yet been found.
+
+==Breeding==
+bb$ynth is only available for purchase or breeding on [[bbli$zard Island]]. The breeding combination is:
+{{BreedingCombo|bbli$zard|Pango}}
+
+==Likes==
+{{MonsterLikes|bb$ynth|Pango|7||Beeyoot Tree|8||Givutawai Tree|9||Orb of Aklino|20|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|bb$ynth|Tweedle||Riff|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|4,062
+|20|25|30|35|40|6,383
+|32|40|48|56|64|9,865
+|42|52|63|73|84|13,056
+|52|65|78|91|104|16,248
+|62|77|93|108|124|19,440
+|72|90|108|126|144|22,631
+|84|105|126|147|168|26,113
+|94|117|141|164|188|29,304
+|104|130|156|182|208|32,496
+|114|142|171|199|228|35,688
+|124|155|186|217|248|38,879
+|136|170|204|238|272|42,361
+|146|182|219|255|292|45,552
+|156|195|234|273|312|48,787
+|164|205|246|287|328|51,226
+|170|212|255|297|340|53,255
+|175|218|262|306|350|54,778
+|179|223|268|313|358|55,895
+|181|226|271|316|362|56,510
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+<gallery>
+bb$ynthIdle.gif|[[Idle Animations|Idle animation]]
+Mutedbb$ynth.gif|[[Mute]]d bb$ynth
+bb$ynth Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Bbli$zard Island Wave 4 Release Promo.png|bbli$zard Island Wave 4 Promo including bb$ynth among other monsters.
+Sticker 98 (Winter Stickerland).png|Sticker 98 (Winter Stickerland)
+Sticker 100 (Winter Stickerland).png|Sticker 100 (Winter Stickerland)
+bb$ynth (bbli$zard Island Music Video).png|bb$ynth, as it appeared in the [[bbli$zard Island]] music video
+</gallery>
+
+==Notes==
+*bb$ynth's name is a portmanteau of '''bb'''no'''$''' and s'''ynth'''.
+**bb$ynth's other names in its bio are other portmanteaus, with bbkey$ being a portmanteau of '''bb'''no'''$''' and '''key'''s (the parts of keyboard instruments that create the sound), and bbca$io possibly being a portmanteau of '''bb'''no'''$''' and '''CA'''S'''IO''' (an electronics company).
+*bb$ynth and [[bb$kinbash]] are the only [[bb$quad]] members that are instrumental Monsters.
+**They are also the only pair of Monsters in the bb$quad to not like each other on [[bbli$zard Island]], and instead like the Natural Monsters used in their respective breeding combinations.
+*bb$ynth built [[bb$ervo]] to teach it how to play the keytar properly, as it was a little rusty on the keytar when it first started out.<ref>https://www.youtube.com/watch?v=jjqqRHDdO04&t=62s</ref>
+
+==References==
+<references/>
+
+{{Navbox Monsters|Legendary|bb$quad}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:bbli$zard Island]]
+[[Category:Collaborations]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Single Element Monsters]]
+[[ru:bb-$инт]]
+[[Category:Instrumental Monsters]]

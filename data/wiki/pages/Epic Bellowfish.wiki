@@ -1,0 +1,117 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Mech
+|element2           = Crystal
+|class              = Epic
+|subclass           = Ethereal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2023-12-13
+|release version    = 4.1.2
+|island(s)          = {{IslandsList|Ethereal Island}}{{IslandsList|upcoming=true|Mech Islet|Crystal Islet}}
+|available          = Level 9
+|beds required      = 10
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Wubbox|PU System|Boss Monument|Piney Tree}}
+|buying price gem   = 3,500
+|placement xp       = 110,000
+|selling price shard= 2,400
+|monster names      = {{List|infobox=True|Bawgdan|Chukk|Hamlyn|Hartwul|Lalow|Mayhyoo|Nottcho|Pwynne|Vharg|Wecksler}}
+|first discovered   = Jaymz Cannon
+|regular version    = {{Imagelink|size=60px|Bellowfish}}
+|rare version       = {{Imagelink|size=60px|Rare Bellowfish}}
+}}
+{{Quote|Even though it's cracked like that of its [[Rare Bellowfish|Rare counterpart]], the crystal of the Epic Bellowfish's suit is chemically pure and stable (with no adulerants {{Sic}} like Monsterling formula or chili powder). However, contrary to the mechanized suit of its [[Bellowfish|Common cousin]], the Epic's is actually made of rubber and extends beyond its torso and 'arms' to include its legs as well. The Epic Ethereal asserts that it's to defend against foreign contaminants, like the buzzing [[Critters|dragonflies]] of the pocket dimension - but the embarrassing truth is that it has a sensitivity to aquaslime and must be shielded at all times. This is an open secret among the other Ethereals, but they pretend not to know to safeguard the Epic Bellowfish's dignity - s'all good, Monster.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal Monster]] that is found on [[Ethereal Island]]. It was added alongside [[Flasque]], [[Nitebear]], [[Whaill]], [[Rare Monculus]], and [[Rare Scargo]] on December 13th, 2023 during [[Version 4.1.2]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Whisp]] and [[Dragong]]. By default, its breeding time 1 day and 22 hours long. Like all Epic Ethereals, {{PAGENAME}} has a high Shard production. Also note, that unlike their Common and Rare variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Whisp|Dragong}}
+
+===Availability===
+{{Availability|Epic Ethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Wubbox|20||PU System|26||Boss Monument|18||Piney Tree|13|{{LikesIslands|mystery=true}}}}
+
+''Note: A [[Wubbox]] must be powered up before it counts towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|47
+|8|10|12|14|16|74
+|12|15|18|21|24|114
+|16|20|24|28|32|151
+|20|25|30|35|40|188
+|24|30|36|42|48|225
+|28|35|42|49|56|262
+|32|40|48|56|64|302
+|36|45|54|63|72|339
+|40|50|60|70|80|376
+|44|55|66|77|88|413
+|48|60|72|84|96|450
+|52|65|78|91|104|490
+|56|70|84|98|112|527
+|60|75|90|105|120|564
+|63|78|94|110|126|592
+|65|81|97|113|130|615
+|67|83|100|117|134|633
+|68|85|102|119|136|646
+|69|86|103|120|138|653
+}}
+
+===Feeding Monsters===
+{{Feeding|40}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicBellowfishIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicBellowfish.gif|[[Mute]]d Epic Bellowfish
+Epic Bellowfish Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Bellowfish Release Promo.png|Release Promo
+</gallery>
+===Parodies===
+<gallery>
+Fallout Video Game Parody.jpg|A ''[[wikipedia:Fallout (franchise)|Fallout]]'' parody: Monsters
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s face seems to resemble a [[wikipedia:Psychrolutes_marcidus|blobfish]], more specifically one that has suffered tissue damage from having been brought to the surface from its deep ocean home.
+**This is apparently because its body is sensitive to aquaslime.
+*Unlike in promotional images and the Fan Kit, {{PAGENAME}}'s mouth was off-center in-game. This was later fixed.
+*Like its Common and Rare variants, {{PAGENAME}} has some references to the television series [[wikipedia:Breaking_Bad|Breaking Bad]], but also a reference to its spin-off series, [[wikipedia:Better_Call_Saul|Better Call Saul]].
+**Its suit resembles the yellow hazmat suits that [[wikipedia:Walter_White_(Breaking_Bad)|Walter White]] and [[wikipedia:Jesse_Pinkman|Jesse Pinkman]] wear to make crystal meth.
+**Its resemblance to a blobfish makes it similar in appearance to Walter White.
+**"The crystal of the {{PAGENAME}}'s suit is chemically pure and stable" in {{PAGENAME}}'s bio is a reference to Walter White saying, "We will produce a chemically pure and stable product that performs as advertised".
+**"With no adulterants like Monsterling formula or chili powder" in {{PAGENAME}}'s bio is a reference to Jesse Pinkman's signature meth recipe, which contained baby formula and chili powder.
+**"Foreign contaminants, like the buzzing dragonflies of the pocket dimension" in {{PAGENAME}}'s bio references a Breaking Bad episode in which Walter White attempts (and fails) to kill a fly, deeming it a "contaminant".
+**"S'all good, Monster" in {{PAGENAME}}'s bio is a reference to the line "S'all good, man," said by [[wikipedia:Saul_Goodman|Saul Goodman]].
+**{{PAGENAME}}’s sensitivity to aquaslime is a reference to [[wikipedia:Chuck_McGill|Chuck McGill]], Saul's brother who ostensibly has electromagnetic hypersensitivity. 
+**Its default names reference characters from Breaking Bad and Better Call Saul.
+*{{PAGENAME}} has the longest breeding time out of any Epic Double-Element Ethereal Monster, at 46 hours.
+
+{{Navbox Monsters|Ethereal|Double|Epic}} 
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Mech Element]]
+[[Category:Crystal Element]]
+[[Category:Ethereal Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Волбрюхий#Эпический]]

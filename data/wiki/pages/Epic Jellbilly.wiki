@@ -1,0 +1,114 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Plasma
+|element2           = Poison
+|class              = Epic
+|subclass           = Ethereal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-04–10
+|release version    = 4.2.0
+|island(s)          = {{IslandsList|Ethereal Island}}{{IslandsList|upcoming=true|Plasma Islet|Poison Islet}}
+|available          = Level 9
+|beds required      = 10
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Mi|Optiglowbe|Swurlee Tree|Jarhead}}
+|buying price gem   = 3,500
+|selling price shard= 2,400
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Awzumaht|Freend|Jellfrey|Lenny|Momohige|Pearold|Phyllard|Qualahmari|Shuggath|Sirranuhn}}
+|first discovered   = Versace <3
+|regular version    = {{Imagelink|Jellbilly}}
+|rare version       = {{Imagelink|Rare Jellbilly}}
+}}
+{{Quote|Even though very little of them have been explored, there are in fact substantial bodies of water in the [[Pocket Dimension|pocket dimension]], and that's where the Epic Jellbilly resides. Its straight and pointed orthocone shell is distinct from the soft gelatinous bodies of other subspecies of [[Jellbilly]] family. In a classic case of rarity oneupMonship, the [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal]] has 3 eyes instead of 1 or 2... but they are all in the physiological position where the brain should be, so this Monster is understood to actually be more primitive than the others. Some have disputed that this Monster is misclassified and only has a superficial resemblance to other Jellbillies is coincidental {{Template:Sic}}, but calling out the presence of sensorial stachacles quickly refutes such claims.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal Monster]] that is found on [[Ethereal Island]]. It was added alongside [[Epic Flowah]] and [[Epic Barrb]] on April 10th, 2024 during [[version 4.2.0]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Arackulele]] and [[Fung Pray]]. By default, its breeding time is 1 day and 14 hours long. Like all Epic Ethereals, {{PAGENAME}} has a high Shard production. Also note, that unlike their Common and Rare variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Arackulele|Fung Pray}}
+
+===Availability===
+{{Availability|Epic Ethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Mi|10||Optiglowbe|10||Swurlee Tree|17||Jarhead|21|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|45
+|8|10|12|14|16|71
+|12|15|18|21|24|109
+|16|20|24|28|32|145
+|20|25|30|35|40|180
+|24|30|36|42|48|215
+|28|35|42|49|56|251
+|32|40|48|56|64|289
+|36|45|54|63|72|325
+|40|50|60|70|80|360
+|44|55|66|77|88|395
+|48|60|72|84|96|431
+|52|65|78|91|104|469
+|56|70|84|98|112|505
+|60|75|90|105|120|540
+|63|78|94|110|126|567
+|66|82|99|115|132|590
+|67|83|100|117|134|607
+|69|86|103|120|138|619
+|70|87|105|122|140|626
+}}
+
+===Feeding Monsters===
+{{Feeding|40}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicJellbillyIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicJellbilly.gif|[[Mute]]d Epic Jellbilly
+Epic Jellbilly Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Jellbilly Release Promo.png|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Epic Jellbilly Eggs-Travaganza Short Teaser.png|Teaser in the Eggs-Travaganza 2024 Monster-Handler Short
+Epic Jellbilly Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*A drawing of {{PAGENAME}}'s eyes and tentacle can be seen in the Eggs-Travaganza 2024 Monster-Handler Short two weeks before its release.
+*{{PAGENAME}} was the first Epic Double-Element Ethereal to have the [[Poison Element]].
+*{{PAGENAME}}, [[Epic Flowah]], and [[Epic Barrb]] were the first three Epic Monsters to all release at once.
+*{{PAGENAME}} was the first Ethereal Monster from [[Ethereal Island]] to like a PS Vita Decoration, as well as the first to like a [[Creator Experience]] Decoration.
+*{{PAGENAME}}'s design may draw inspiration from [[wikipedia:Orthoceras|Orthoceras]], an extinct cephalopod from the Ordovician period, hinted by the mention of its orthocone in its bio.
+*{{PAGENAME}} is the only Jellbilly variant to not mention [[Cybop]] in its bio.
+**However, its bio mentions "superficial", which is the title of a Triple-Element [[Paironormal Monsters|Paironormal Monster]], [[Unklaw]], whose spotted patterns on its carapace bear resemblance to Epic Jellbilly's. This similarity is noted by the Monster Handlers to be the result of convergent evolution.<ref>https://www.youtube.com/live/pefZCEsQ988?t=1687s</ref>
+
+==References==
+<references/>
+
+{{Navbox Monsters|Ethereal|Double|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Plasma Element]]
+[[Category:Poison Element]]
+[[Category:Ethereal Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Гордуза#Эпическая]]

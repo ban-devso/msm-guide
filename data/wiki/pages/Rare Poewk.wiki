@@ -1,0 +1,90 @@
+{{Infobox Monster
+|title                 = Rare Poewk
+|image                 = Rare Poewk.png
+|msm portrait          = Rare Poewk
+|release date          = 2023-04-05
+|release version       = 3.9.0
+|available             = Level 13
+|island(s)             = {{IslandsList|Wublin Island}}
+|beds required         = N/A
+|element1              = Electricity
+|class                 = Rare
+|subclass              = Supernatural
+|size                  = 3 x 3
+|selling price coin    = 718,251
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. --> 
+|wublin inventory      = {{EggInventoryInfobox}}
+|negative polarity from= Rare Bona-Petite
+|positive polarity from= Rare Brump
+|negative polarity to  = Rare Maulch
+|positive polarity to  = Rare Tympa
+|unlock price key      = 5
+|fill price gem        = 900
+|fill price wildcard   = 24
+|limit                 = 3
+|monster names         = See [[Poewk]]
+|first discovered      = 777
+|regular version       = {{Imagelink|Poewk}}
+|epic version          = {{Imagelink|Epic Poewk}}
+}}
+{{Quote|The debate rages on as to whether Poewk's head features a mask or a face - the Rare of the species has an equally disquieting countenance. Everything about the Rare Poewk extols a return to nature: a covering of crimson feathers, the twisting, bending pipes encircled around it, the dirt-patch it insists upon for its clawed foot-stomping performance.|Monster Bio}}
+
+==Description==
+Rare Poewk is a [[Rare Monsters|Rare]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Anglow]], [[Pinghound]], [[Rare Brump]], [[Rare Zynth]], [[Rare Thwok]], and [[Rare Dwumrohl]] on April 5th, 2023, during [[version 3.9.0]]. As a Rare Wublin, it is obtained by evolving an awakened Common [[Poewk]] by spending 5 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Rare Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+Rare Poewk is obtained by evolving its Common variant using 5 Keys ({{Keys}}). Then, you will be able to fill up the Wublin again, using eggs of the Rare variants of the Common Monster. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Rare Shellbeat|1|Rare Reedling|1|Rare Scups|1|Rare PomPom|1|Rare Clamble|1|Rare Dandidoo|1|Rare Pango|1|Rare Shrubb|1|Rare Oaktopus|1}}
+{{DiamondFilling|Rare Wublin|900|24}}
+
+==Income==
+{{IncomeHeader/Wublin|rare|3x3}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Rare Poewk is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Rare Poewk's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|29.41%
+|31.97% 
+|33.15%
+|5.47%
+|1,955
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Rare Bona-Petite|Rare Brump|Rare Maulch|Rare Tympa}}
+
+==Gallery==
+<gallery>
+RarePoewkIdle.gif|[[Idle Animations|Idle animation]]
+RarePoewkEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedRarePoewk.gif|[[Mute]]d Rare Poewk
+Rare Poewk Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+
+==Notes==
+*Rare Poewk was the first Rare Wublin to have one of its polarities upon release.
+
+{{Navbox Monsters|Supernatural|Rare}}
+[[Category:Supernatural Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[ru:Повек#Редкий]]

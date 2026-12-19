@@ -1,0 +1,176 @@
+{{Infobox Monster
+|title                    = Rare Stogg
+|image                    = Rare Stogg.png
+|element1                 = Earth
+|element2                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Rare Stogg}}
+|msm portrait             = Rare Stogg
+|release date             = 2019-05-24
+|release version          = 2.2.9
+|island(s)                = {{IslandsList|Fire Haven|Faerie Island|Bone Island|Amber Island|Mirror Faerie Island|Mirror Bone Island}}
+|available                = Level 9
+|beds required            = 2
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|Rare Stogg|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Stogg|Flum Ox|Sneyser|Bisonorus|Crumpler Tree|Spurrit Statue|Travelers' Sign}}
+|liked by                 = {{LikesList|Tring|Mammott|Withur|Woolabee|Yelmut|Bowhead|Rare Tuskski|Epic Phangler|Epic Whaddle|Epic Sooza|Epic PongPing}}
+|buying price gem         = 250
+|buying price starpower   = 2,500
+|discount price starpower = '''50% Off:'''<br>1,250
+|unlock price key         = 2
+|unlock price relic       = 2-12
+|selling price coin       = 187,500
+|selling price relic      = '''Amber:'''<br>10
+|placement xp             = 5,000
+|monster names            = {{List|infobox=True|Awckyoolus|Eyeriss|Fohtoh|Geckosaurus|Knee Yonnn|Opto|Pew Pill|Peepers|Reteena|Stecko|Eyeball Paul (removed)|Peeps (removed)}}
+|first discovered         = DoggoAddSteam
+|regular version          = {{Imagelink|Stogg}}
+|epic version             = {{Imagelink|Epic Stogg}} 
+}}
+{{Quote|What does the all-seeing Rare Stogg perceive with those glorious peepers, you may ask? A shining symphony of sound waves and light, more beautiful than anything its [[Stogg|Common cousins]] could imagine. In an effort to share its experience, Rare Stoggs have taken to creating abstract illustrations using bioluminescent paints.|Monster Bio}}
+
+==Description==
+'''Rare Stogg''' is a Double-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] and was the first Rare Fire Monster to be added. It was added on May 24th, 2019, during [[version 2.2.9]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Noggin]] and [[Kayna]], or by purchasing from the [[StarShop]]. By default, its breeding time is 13 hours and 30 minutes long. Although a Rare Monster, Rare Stogg does not have high Coin production.
+
+On [[Amber Island]], Rare Stogg can only be obtained by successfully evolving a Common [[Stogg]] that is at least level 4 via the [[Crucible]]. Its successful evolution time is 13 hours and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Stogg''' can be bred the same way as a Common [[Stogg]]. The combination is:
+{{BreedingCombo|Noggin|Kayna}}
+
+Any kind of breeding attempt which includes a Common Stogg may fail, and give a Rare Stogg as a result instead of the Common Stogg. This includes all of the breeding combinations that can't ever work in the usual way. In particular:
+{{BreedingCombo|Stogg|Pladdie|Top}}
+{{BreedingCombo/Entry|Stogg|Plinkajou|End}}
+''(Best choices, 100% chance of a Stogg if [[Epic Mammott]] and [[Epic Toe Jammer]] are unavailable.)''
+
+Note: Avoid using Stogg and [[Tring]] on [[Fire Haven]], due to being the breeding combo for [[Epic Kayna]], which has a higher chance of a Tring.
+{{BreedingCombo|Stogg|Noggin}}
+''(Good choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]] or [[Vessel]])''
+
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Stogg and a Common Stogg together. The outcome will always be a Stogg and if a Rare Stogg is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Fire}}
+
+==Likes==
+{{MonsterLikes|Rare Stogg|Stogg|9||Flum Ox|9|{{LikesIslands|Amber Island}}|Sneyser|9|{{LikesIslands|Amber Island}}|Bisonorus|9|{{LikesIslands|Amber Island|mystery=true}}|Crumpler Tree|19|{{LikesIslands|Fire Haven|Faerie Island|Bone Island}}|Spurrit Statue|15|{{LikesIslands|Fire Haven|Faerie Island|Bone Island}}|Travelers' Sign|7|{{LikesIslands|Fire Haven|Faerie Island|Bone Island|mystery=true}}}}
+
+''Note: Rare Stogg only likes [[Flum Ox]] on Amber Island, and not on Bone Island. Also, on Amber Island, all of Rare Stogg's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Rare Stogg's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Coins====
+{{IncomeTable|Coins
+|9|11|13|15|18|500
+|14|17|21|24|28|786
+|22|27|33|38|44|1,215
+|29|36|43|50|58|1,608
+|36|45|54|63|72|2,001
+|43|53|64|75|86|2,394
+|50|62|75|87|100|2,787
+|58|72|87|101|116|3,216
+|65|81|97|113|130|3,609
+|72|90|108|126|144|4,002
+|79|98|118|138|158|4,395
+|86|107|129|150|172|4,788
+|94|117|141|164|188|5,217
+|101|126|151|176|202|5,610
+|108|135|162|189|216|6,008
+|113|141|169|197|226|6,308
+|117|146|175|204|234|6,558
+|120|150|180|210|240|6,746
+|122|152|183|213|244|6,884
+|123|153|184|215|246|6,960
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.65|2.06|2.48|2.89|3.30|2
+|1.76|2.20|2.64|3.08|3.52|2
+|1.82|2.28|2.73|3.19|3.64|2
+|1.89|2.36|2.84|3.31|3.78|2
+|1.96|2.45|2.94|3.43|3.92|2
+|2.03|2.54|3.05|3.55|4.06|3
+|2.10|2.63|3.15|3.68|4.20|3
+|2.18|2.73|3.27|3.82|4.36|3
+|2.25|2.81|3.38|3.94|4.50|3
+|2.36|2.95|3.54|4.13|4.72|3
+|2.41|3.01|3.62|4.22|4.82|3
+|2.49|3.11|3.74|4.36|4.98|3
+|2.58|3.23|3.87|4.52|5.16|3
+|2.68|3.35|4.02|4.69|5.36|4
+|2.76|3.45|4.14|4.83|5.52|4
+|2.86|3.58|4.29|5.01|5.72|4
+|2.96|3.70|4.44|5.18|5.92|4
+|3.06|3.83|4.59|5.36|6.12|4
+|3.18|3.98|4.77|5.57|6.36|4
+|3.29|4.11|4.94|5.76|6.58|4
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Torrt|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Stogg is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareStoggIdle.gif|[[Idle Animations|Idle animation]]
+RareStoggEvolution.gif|[[Evolution]] animation
+MutedRareStogg.gif|[[Mute]]d Rare Stogg
+Rare Stogg Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Stogg Release Promo.png|Release Promo
+Rare Trio Rare Pango, Pummel, Stogg 2023.png|Rare Trio featuring Rare Pango, Rare Pummel, and Rare Stogg
+Anniversary Month 2024 Island Spotlight 1.png|Anniversary promotion with Rare Stogg and many Rares and Epics and [[Incisaur]]
+Sticker 87 (Stick(l)er for Detail).png|Sticker 87 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Rare Stogg Teaser.gif|Teaser
+Rare Stogg Social Spotlight Teaser.jpg|Teaser promo
+Rare Stogg Seeing the World as Sound Waves.jpg|Rare Stogg perceiving the Monster World as glowing sound waves
+Stogg Sprite Sheet.png|[[Stogg]] and Rare Stogg's sprite sheet. This is one of the few sprite sheets officially shared by Big Blue Bubble<ref>https://youtu.be/8EUWrPMGzTU</ref>
+</gallery>
+
+==Notes==
+*Rare Stogg was teased [https://twitter.com/SingingMonsters/status/1131636664571441152 on Twitter] on May 23rd, 2019.
+*Monster-Handler Matt speculated in MSM Live #29 that the Rare Stogg could use their gecko-like feet to climb walls. Real-world lizards accomplish this feat by use of [[wikipedia:Gecko_feet|Van der Waals forces]] between tiny hairs on their feet and the wall surface.
+*Rare Stogg was the first Rare Monster released since [[Rare Whisp]] in over 2 years.
+
+==References==
+<references />
+
+{{Navbox Monsters|Fire|Double|Rare}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Amber Island]]
+[[Category:Bone Island]]
+[[Category:Double Element Monsters]]
+[[Category:Earth Element]]
+[[Category:Faerie Island]]
+[[Category:Fire Element]]
+[[Category:Fire Haven]]
+[[Category:Fire Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Rare Monsters]]
+[[Category:StarShop]]
+[[ru:Стегобака#Редкая]]

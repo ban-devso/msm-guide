@@ -1,0 +1,133 @@
+{{Infobox Monster
+|title               = {{PAGENAME}}
+|image               = {{PAGENAME}}.png
+|element1            = Plasma
+|element2            = Poison
+|class               = Rare
+|subclass            = Ethereal
+|egg                 = {{Egg|{{PAGENAME}}}}
+|msm portrait        = {{PAGENAME}}
+|release date        = 2017-02-17
+|release version     = 2.0.3
+|island(s)           = {{IslandsList|Ethereal Island|Plasma Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available           = Level 9
+|beds required       = 10
+|size                = 2x2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = '''Ethereal:'''<br>{{BreedingTime}}<br>'''Islets:'''<br>{{BreedingTime|{{PAGENAME}} (Islets)}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Jellbilly|Rare Sox|Rare Auglur|Rare Whaill|Bottomless Pit|Hollow Log|Tub Fountain}}
+|liked by            = {{LikesList|Rare Flasque|Rare Whaill|Epic Whisp}}
+|buying price gem    = '''Ethereal:'''<br>2,000
+|buying price gem 2  = '''Islets:'''<br>2,500
+|selling price shard = '''Ethereal:'''<br>1,200
+|selling price shard 2= '''Islets:'''<br>350
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Caruki|Chrysa|Clampett|Drizdayl|Flatt|Halthawai|Jethro|Mnemi|Nomura|Pelagia|Phyllos|Scoggins|Scruggs}}
+|first discovered    = Shadow Monkey
+|regular version     = {{Imagelink|Jellbilly}}
+|epic version        = {{Imagelink|Epic Jellbilly}}
+}}
+{{Quote|Imagine the surprise of [[Cybop]] admirers everywhere when the Rare Jellbilly first appeared! This Monster's sensorial 'stachacles' grow above two beady eyes, instead of below just one, producing an altogether different vibe. In turn, Cybops scampered to update their own look, but the [[Ethereal Monsters#Rarethereals|Rarethereal]] was quick to dissuade them, insisting that it's best to stay true to oneself. Wise words for Monsters of all [[Elements]] and [[Classes]].|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Ethereal Monsters#Rarethereals|Rarethereal Monster]] that is found on [[Ethereal Island]] and [[Plasma Islet]]. It was added on February 17th, 2017 during [[Version 2.0.3]]. As a Rare Monster, it is only available at select times. It is bred using the same combination as its Common variant, being [[Ghazt]] and [[Humbug]]. By default, its breeding time is 2 days, 4 hours, and 30 minutes long. As a Rare Double-Element Ethereal, {{PAGENAME}} has a decent Shard production, although Single-Element Ethereals are recommended.
+
+On [[Plasma Islet]], {{PAGENAME}} is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. It's incubation time is 1 day and 1 hour long. As a Double-Element Rarethereal, {{PAGENAME}} does not have a high shard production compared to other Monsters on Plasma Islet.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Jellbilly]]. The combination is:
+{{BreedingCombo|Ghazt|Humbug}}
+
+Any kind of breeding attempt which includes a Common Jellbilly may fail, and give a {{PAGENAME}} as a result instead of the Common Jellbilly. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Jellbilly|Ghazt|Top}}
+{{BreedingCombo/Entry|Jellbilly|Grumpyre}}
+{{BreedingCombo/Entry|Jellbilly|Reebro}}
+{{BreedingCombo/Entry|Jellbilly|Jeeode}}
+{{BreedingCombo/Entry|Jellbilly|Humbug|End}}
+''(Good choice, if Single-Element Ethereal eggs can be safely disposed of to [[Nursery]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common Jellbilly together. The outcome will always be a Jellbilly and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Jellbilly|9||Rare Sox|9|{{LikesIslands|Plasma Islet}}|Rare Auglur|19|{{LikesIslands|Plasma Islet}}|Rare Whaill|19|{{LikesIslands|Plasma Islet|mystery=true}}|Bottomless Pit|18|{{LikesIslands|Ethereal Island}}|Hollow Log|12|{{LikesIslands|Ethereal Island}}|Tub Fountain|26|{{LikesIslands|Ethereal Island|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes on the Ethereal Islets (except [[Jellbilly]]) are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare Jellbilly|Rare Flasque|{{LikesIslands|Plasma Islet}}|Rare Whaill|{{LikesIslands|Plasma Islet}}|Epic Whisp|{{LikesIslands|Ethereal Island}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|4|5|6|7|8|38
+|6|7|9|10|12|60
+|9|11|13|15|18|90
+|13|16|19|22|26|120
+|15|18|22|26|30|150
+|18|22|27|31|36|180
+|21|26|31|36|42|210
+|24|30|36|42|48|240
+|28|35|42|49|56|270
+|30|37|45|52|60|300
+|33|41|49|57|66|330
+|36|45|54|63|72|360
+|39|48|58|68|78|390
+|43|53|64|75|86|420
+|45|56|67|78|90|450
+|47|58|70|82|94|472
+|49|61|73|85|98|491
+|50|62|75|87|100|506
+|51|63|76|89|102|516
+|52|65|78|91|104|521
+}}
+
+===Feeding Monsters===
+{{Feeding|40|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareJellbillyIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareJellbilly.gif|[[Mute]]d Rare Jellbilly
+Rare Jellbilly Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Jellbilly Release Promo.png|Release Promo
+Rarethereal Research Rare Jellbilly.png|Rarethereal Research
+</gallery>
+===Other===
+<gallery>
+Coloring Book Rare Jellbilly Teaser.jpg|A Rare Jellbilly teaser in the [[My Singing Monsters: Coloring Book]] app
+Coloring Book Rare Jellbilly Teaser 2.png|Another Rare Jellbilly teaser, from the [[My Singing Monsters: Coloring Book]] app
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was teased in the [[My Singing Monsters: Coloring Book]] app. It appeared in a coloring page in the 'Rare' section.
+**It was later teased again on social media with a GIF showing it writing back to fans in the [[Monstrous]] alphabet, and to what seem to be Cybop. The GIF revealed that its arms are green.
+*According to [[Rarethereal Research]], {{PAGENAME}} feels music through the auditory spines all over its body.<ref>https://twitter.com/SingingMonsters/status/833033429256196096</ref>
+*{{PAGENAME}} shares the name "Scruggs" with [[Banjaw]].
+*The color of {{PAGENAME}}'s brain is different between in the game and in its official render.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Ethereal|Double|Rare}}
+[[ru:Гордуза#Редкая]]
+[[Category:Rare Monsters]]
+[[Category:Ethereal Island]]
+[[Category:Ethereal Monsters]]
+[[Category:Plasma Element]]
+[[Category:Poison Element]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Plasma Islet]]

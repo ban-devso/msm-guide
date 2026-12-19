@@ -1,0 +1,134 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Feast-Ember
+|class              = Rare
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2021-05-26
+|release version    = 3.1.1
+|island(s)          = {{IslandsList|Fire Haven|Fire Oasis|Seasonal Shanty}}
+|available          = Level 9
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Gobbleygourd|Piney Tree|Castanevine|Tub Fountain}}
+|buying price gem   = '''Haven/Oasis:'''<br>500
+|buying price gem 2 = '''Seasonal:'''<br>625
+|selling price coin = 375,000
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Accipy|Akweela|Bootayo|Ernie|Haliae|Leuca|Melvuss|Rraptuh|Sanverd|Schtellar}}
+|first discovered   = HOOPLA
+|regular version    = {{Imagelink|Gobbleygourd}}
+|epic version       = {{Imagelink|Epic Gobbleygourd}}
+|liked by           = {{LikesList|Mimic|Monculus}}
+}}
+{{Quote|All [[Gobbleygourd|Gobbleygourds]] are aeronautically challenged - any time you might have seen one hurtling through the air, it probably just jumped from a high height and hoped for the best. That hasn't stopped one particular rafter of Gobbleygourds from trying to improve their chances by any means possible - losing their snoods, evolving white head feathers to emulate the aquiline ideal and studying textbooks on flight dynamics. It's all wishful thinking, of course - but Rare Gobbleygourds are possessed of an indomitable will that isn't easily discouraged!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] Seasonal Monster that celebrates the [[Feast-Ember]] season and is found on [[Fire Haven]], [[Fire Oasis]], and [[Seasonal Shanty]]. It was added alongside [[Mushaboom]] on May 26th, 2021, during [[version 3.1.1]]. As a Rare Seasonal Monster, it is only available at certain times across all islands. It is best obtained by breeding [[Kayna]] and [[Glowl]]. By default, its breeding time is 1 day, 7 hours, and 45 minutes long. {{PAGENAME}} does not have a high Coin production.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with the same combination as its Common counterpart. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}}, like all [[Seasonals]], is only available for breeding during short time periods announced in the game. It can be bred in the same way as a Common [[Gobbleygourd]]. The combinations are:
+{{BreedingCombo|header=True|island=Fire Islands|Kayna|Glowl|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Punkleton|Yool|End|note=Can also result in an [[Epic Blabbit]] if available}}
+
+Additionally, on [[Seasonal Shanty]], breeding [[Gobbleygourd]] with any other Monster can result in a {{PAGENAME}}. In particular:
+{{BreedingCombo|Gobbleygourd|Monculus}}
+*''Best choice, higher chance to produce Gobbleygourd''
+{{BreedingCombo|Gobbleygourd|Punkleton}}
+*''Lowest breeding time, lower chance to produce Gobbleygourd''
+
+Gobbleygourd + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in a {{PAGENAME}}. Gobbleygourd + [[Spurrit]] is also a good combination, but it has a slightly longer waiting time compared to Gobbleygourd + Monculus.
+
+Once a {{PAGENAME}} is obtained, breeding it with a Common Gobbleygourd can make it easier to breed another {{PAGENAME}}.
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Gobbleygourd|9||Piney Tree|13||Castanevine|18||Tub Fountain|26|{{LikesIslands|mystery=true}}}}
+
+''Note: On Fire Haven and Fire Oasis, [[Gobbleygourd]] is only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|2,389
+|16|20|24|28|32|3,754
+|25|31|37|43|50|5,802
+|33|41|49|57|66|7,679
+|41|51|61|71|82|9,556
+|49|61|73|85|98|11,433
+|57|71|85|99|114|13,310
+|66|82|99|115|132|15,358
+|74|92|111|129|148|17,235
+|82|102|123|143|164|19,112
+|90|112|135|157|180|20,989
+|98|122|147|171|196|22,866
+|107|133|160|187|214|24,914
+|115|143|172|201|230|26,791
+|123|153|184|215|246|28,693
+|129|161|193|225|258|30,128
+|134|167|201|234|268|31,321
+|138|172|207|241|276|32,217
+|141|176|211|246|282|32,874
+|143|178|214|250|286|33,236
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareGobbleygourdIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareGobbleygourd.gif|[[Mute]]d Rare Gobbleygourd
+Rare Gobbleygourd Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Gobbleygourd Release Promo.jpg|Release Promo
+Sticker 158 (Stick(l)er for Detail).png|Sticker 158 (Stick(l)er for Detail)
+</gallery>
+===Parodies===
+<gallery>
+Free Birds Film Parody.jpg|A ''[[wikipedia:Free Birds|Free Birds]]'' parody: Free Gourds
+</gallery>
+===Other===
+<gallery>
+Rare Gobbleygourd Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was released exactly six months after Thanksgiving Day 2020.
+**It was also the first Rare Seasonal to release in its [[Out of Season Events|Out of Season Event]].
+**Since then, every Rare Aux. Seasonal has followed this pattern, all releasing 1 year and 6 months after their Common variants.
+*{{PAGENAME}}’s design is based on a Bald Eagle - this may be a reference to an urban legend about how Benjamin Franklin originally wanted the turkey to be the national bird of the United States.
+*{{PAGENAME}} was teased in a [https://twitter.com/SingingMonsters/status/1397266312582344705 Twitter post] on May 25th, 2021.
+*Although their Common counterparts have different breeding times, {{PAGENAME}} shares the same breeding time as [[Rare Punkleton]] and [[Rare Hoola]].
+*{{PAGENAME}} and Epic Gobbleygourd used to have  have the most letters in their name out of any other Monster name in the main game, however this changed with the release of [[Cruv'laaphtian Crocus]].
+*When it was first made available on [[Seasonal Shanty]], some players were unable to teleport it to Seasonal Shanty.<ref>https://www.reddit.com/r/MySingingMonsters/comments/qrvvea/seasonal_shanty_glitch</ref>
+*In the Book of Monsters, {{PAGENAME}}'s silhouette and outline are positioned higher than its image. This is only noticeable when it is available and if players don’t have it added to their collection.
+*{{PAGENAME}} is the only Rare Monster to have a better coin generation rate then its Epic version.
+
+==References==
+<References />
+
+{{Navbox Monsters|Seasonal|Aux|Rare}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Редкий Кулдыкалабас]]

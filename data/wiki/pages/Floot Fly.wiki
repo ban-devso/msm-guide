@@ -1,0 +1,225 @@
+{{Infobox Monster
+|title                 = Floot Fly
+|image                 = Floot Fly.png
+|element1              = Faerie 
+|class                 = Magical
+|egg                   = {{Egg|Floot Fly}}
+|msm portrait          = Floot Fly
+|release date          = 2019-12-11
+|release version       = 2.3.5
+|island(s)             = {{IslandsList|Faerie Island|Magical Sanctum|Magical Nexus|Mirror Faerie Island}}
+|available             = Level 9 
+|beds required         = 1 
+|size                  = 2 x 2
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Clavi Gnat|Knucklehead|Bass String Bridge|Zuffle Tree|Tree Hut}}
+|liked by              = {{LikesList|Clavi Gnat|Knucklehead|Rare Floot Fly|Rare Noggin|Rare Mammott|Rare Kayna|Epic Boskus}}
+|orb incubation time   = {{TransposeTime}}
+|transpose price coin  = 1,000,000
+|buying price coin     = '''Faerie:''' 30,000
+|buying price gem      = '''Sanctum:''' 325 
+|buying price gem 2    = '''Nexus:''' 1,800
+|discount price gem    = '''18% Off<br>(Nexus):'''<br>1,476
+|selling price coin    = '''Faerie:''' 22,500
+|selling price shard   = '''Sanctum:''' 10
+|selling price shard 2 = '''Nexus:''' 1,000
+|costumes              = {{CostumesList|The Green Mon}}
+|placement xp          = 1,000
+|monster names         = {{List|infobox=True|Droso|Fauxrrister|Flaut|Goodwind|Nimph|Pantoot|Piccoco|Siku|Syrinx|Zampona}}
+|rare version          = {{Imagelink|Rare Floot Fly}}
+|epic version          = {{Imagelink|Epic Floot Fly}}
+}}
+{{Quote|Long-believed to be little more than myth, the Monsters were all aflutter to find that this mysterious [[Magical Monsters|Magical]] isn't just make-believe! The Floot Fly's mask holds much more than melodious musings: it also holds the [[Faerie Element|Faerie Elemental's]] deepest secrets. The best chance to catch this Monster unmasked is during its nightly skinny dip in a [[Bass String Bridge|tinkling freshet]], but that's a sight you simply can't unsee.|Monster Bio}}
+
+==Description==
+'''Floot Fly''' is the Single-Element of [[Faerie Element|Faerie]] and is found on [[Faerie Island]], [[Magical Sanctum]], and [[Magical Nexus]]. This [[Magical Monsters|Magical Monster]] was added on December 11th, 2019, during [[version 2.3.5]]. It is best obtained by purchasing from the Market for 30,000 Coins ({{Coins}}). By default, its incubation time is 4 hours long. As a Single-Elemental on Faerie Island, Floot Fly does not have a high Coin production. The [[Goals|Goal]] for placing your first Floot Fly rewards the player with 5,000 {{Coins}} and 1,000 Treats ({{Treats}}).
+
+On [[Magical Sanctum]], Floot Fly is best obtained by teleporting when reaching level 15. It is one of the best Shard producers, only being outmatched by the Single-Elemental [[Rare Monsters]].
+
+On [[Magical Nexus]], Floot Fly is obtained by Transposing from Faerie Island by spending 1,000,000 {{Coins}} once fed to level 18. Its Transposing time is 22 hours long. Unlike Faerie Island and Magical Sanctum, Floot Fly does not produce currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Floot Fly Memory Sample.mp3]]
+
+Instrument: Pan flute
+
+Floot Fly makes the sound of a pan flute.
+
+{{VSTHeader}}
+;Faerie Island / Magical Sanctum
+
+VST: PLAY<br>
+Sound library: EastWest RA<br>
+Path: Americas > Wind > Pan Flute > Elements<br>
+Preset: Pan Flute Non Vib
+
+;Magical Nexus
+
+VST: PLAY<br>
+Sound library: EastWest Goliath<br>
+Path: Ethnic Pitched<br>
+Preset: Pan Flute MOD FX
+
+==Breeding==
+Being a Single-Elemental, Floot Fly has no specific breeding combination. Instead, it is purchasable in the [[Market]] at Level 9. After a Floot Fly is owned, another Floot Fly may be bred as a result of breeding failure while trying to breed a Floot Fly with another monster. Although any other Monster may be used, combinations using a Quad-Elemental will result in a Floot Fly almost every time. However, unlike with Natural Singles, these combinations still have a chance to result in a Quad Elemental. Examples of this include:
+{{BreedingCombo|Pladdie|Floot Fly|note=Can result in a [[Ffidyll]], a [[Rare Ffidyll]], or an [[Epic PongPing]] if any are available|Top}}
+{{BreedingCombo/Entry|Enchantling|Floot Fly|End}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant; and much like most Rares, a Floot Fly can breed with its Rare counterpart, which will always result in another Floot Fly. This combination will never result in another Rare Floot Fly.
+{{BreedingCombo|Floot Fly|Rare Floot Fly}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Noggin|HippityHop}}
+{{UsedInBreeding/Entry|Noggin|Rare HippityHop}}
+{{UsedInBreeding/Entry|Mammott|Squot}}
+{{UsedInBreeding/Entry|Mammott|Rare Squot}}
+{{UsedInBreeding/Entry|Kayna|Wimmzies}}
+{{UsedInBreeding/Entry|Kayna|Rare Wimmzies}}
+{{UsedInBreeding/Entry|Theremind|Déjà-Jin}}
+{{UsedInBreeding/Entry|Theremind|Rare Déjà-Jin}}
+{{UsedInBreeding/Entry|Clackula|Osstax}}
+{{UsedInBreeding/Entry|Clackula|Rare Osstax}}
+{{UsedInBreeding/Entry|Fluoress|Knucklehead}}
+{{UsedInBreeding/Entry|Fluoress|Rare Knucklehead}}
+{{UsedInBreeding/Entry|Drumpler|Cantorell}}
+{{UsedInBreeding/Entry|Drumpler|Rare Cantorell}}
+{{UsedInBreeding/Entry|Stogg|Bridg-it}}
+{{UsedInBreeding/Entry|Stogg|Rare Bridg-it}}
+{{UsedInBreeding/Entry|Boskus|Clavi Gnat}}
+{{UsedInBreeding/Entry|Boskus|Rare Clavi Gnat}}
+{{UsedInBreeding/Entry|Xyster|Larvaluss}}
+{{UsedInBreeding/Entry|Xyster|Rare Larvaluss}}
+{{UsedInBreeding/Entry|Cahoot|Frondley}}
+{{UsedInBreeding/Entry|Cahoot|Rare Frondley}}
+{{UsedInBreeding/Entry|Roarick|Mushaboom}}
+{{UsedInBreeding/Entry|Roarick|Rare Mushaboom}}
+{{UsedInBreeding/Entry|Ziggurab|Pladdie}}
+{{UsedInBreeding/Entry|Ziggurab|Rare Pladdie}}
+{{UsedInBreeding/Entry|G'day|Enchantling}}
+{{UsedInBreeding/Entry|G'day|Rare Enchantling}}
+{{UsedInBreeding/Entry|Pladdie|Ffidyll}}
+{{UsedInBreeding/Entry|Pladdie|Rare Ffidyll}}
+{{UsedInBreeding/Entry|Pladdie|Epic PongPing}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Floot Fly|Clavi Gnat|9|{{LikesIslands|Faerie Island}}|Knucklehead|9|{{LikesIslands|Magical Sanctum}}|Bass String Bridge|19||Zuffle Tree|20||Tree Hut|17|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Floot Fly|Clavi Gnat|{{LikesIslands|Faerie Island}}|Knucklehead|{{LikesIslands|Magical Sanctum}}|Rare Floot Fly||Rare Noggin|{{LikesIslands|Faerie Island}}|Rare Mammott|{{LikesIslands|Faerie Island}}|Rare Kayna|{{LikesIslands|Faerie Island}}|Epic Boskus|{{LikesIslands|Faerie Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Floot Fly|The Green Mon|Cloverspell}}||20 {{Diamonds}}||37,500 {{Coins}}<br>4 {{Shards}}||March 12th, 2025<br>{{Version|4.7.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Faerie Island====
+{{IncomeTable|Coins 
+| 3| 3| 4| 5|  6| 62
+| 5| 6| 7| 8| 10| 97
+| 8|10|12|14| 16|150
+|11|13|16|19| 22|199
+|14|17|21|24| 28|248
+|17|21|25|29| 34|297
+|20|25|30|35| 40|346
+|23|28|34|40| 46|399
+|26|32|39|45| 52|448
+|29|36|43|50| 58|497
+|32|40|48|56| 64|546
+|35|43|52|61| 70|595
+|38|47|57|66| 76|648
+|41|51|61|71| 82|697
+|44|55|66|77| 88|746
+|46|57|69|80| 92|783
+|48|60|72|84| 96|814
+|49|61|73|85| 98|837
+|50|62|75|87|100|854
+|51|63|76|89|102|863
+}}
+====Magical Sanctum====
+{{IncomeTable|Shards
+|2|2|3|3|4|21
+|3|3|4|5|6|33
+|4|5|6|7|8|51
+|5|6|7|8|10|67
+|7|8|10|12|14|83
+|9|11|13|15|18|99
+|10|12|15|17|20|115
+|12|15|18|21|24|133
+|13|16|19|22|26|149
+|14|17|21|24|28|165
+|15|18|22|26|30|181
+|16|20|24|28|32|197
+|17|21|25|29|34|215
+|18|22|27|31|36|231
+|19|23|28|33|38|247
+|20|25|30|35|40|259
+|21|26|31|36|42|269
+|22|27|33|38|44|277
+|22|27|33|38|44|283
+|22|27|33|38|44|286
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Scaratar|5}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+FlootFlyIdle.gif|[[Idle Animations|Idle animation]]
+MutedFlootFly.gif|[[Mute]]d Floot Fly
+Floot Fly Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 28 (Sticker Symphony).png|Sticker 28 (Sticker Symphony)
+Sticker 22 (Summery Stickers).png|Sticker 22 (Summery Stickers)
+Sticker 94 (Stick(l)er for Detail).png|Sticker 94 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Floot Fly Concept Art.png|Floot Fly as shown in the December 9th, 2019 'Monsterpiece Monday' BBB social media post.
+</gallery>
+===Other===
+<gallery>
+Floot Fly Unmasked.png|Floot Fly with its mask taken off during the Magical Sanctum trailer
+Flootpoint.png|The :flootpoint: emoji from the My Singing Monsters Official Discord Server.
+</gallery>
+
+==Notes==
+*Floot Fly's name is a pun on "[[wikipedia:Drosophila_melanogaster|fruit fly]]" and the fact that it plays a kind of flute. Its name may also be based off of the Flu Fly (also called the Goofus bird).
+*Floot Fly was originally a scrapped Monster meant to have [[Quarrister]]'s elements, but it was reintroduced on December 11, 2019, as a Magical Monster. Because of this, Floot Fly and Quarrister both have the same decorations as [[Likes]]: The [[Tree Hut]], the [[Bass String Bridge]], and the [[Zuffle Tree]].
+**Without counting Rare Magicals, this makes Floot Fly the only Magical Monster to not like ''any'' of the PS Vita decorations.
+*In some trailers and teasers, Floot Fly is shown without its mask, showing a green face on its head.
+*On [[Faerie Island]], Floot Fly plays the same melody that [[Dandidoo/DoF|Dandidoo]] sings on the [[Continent]] in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]], but in a different key and tempo.
+*It has been hinted that the face of the [[Seasonal Monster]] [[Ffidyll]] inspired the design of Floot Fly's mask, thus modeling it in its likeness.
+*Floot Fly is one of four Monsters on [[Magical Sanctum]] that do not play in the final verse, the others being [[Osstax]], [[Carillong]], and the [[Dipsters]].
+*Floot Fly has an animation error on [[Magical Nexus]], where its shadow inverts when it gets to a certain height.
+*Out of all the [[Feeding#Natural_Triples,_Fire_and_Magical_Singles_and_Doubles,_Common_and_Rare_Seasonals,_and_Common_and_Rare_non-Dream_Element_Mythicals|other Monsters that take the same amount of Treats to feed]], Floot Fly and [[Fluoress]] have the lowest Coin earning rate at Level 20 and 100% Happiness, although Fluoress has a lower Max Income.
+
+{{Navbox Monsters|Magical|Single}}
+[[Category:Faerie Island]]
+[[Category:Faerie Element]]
+[[Category:Magical Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Common Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Magical Nexus]]
+[[Category:Instrumental Monsters]]
+[[Category:1 Bed]]
+[[Category:Monsters with Costumes]]
+[[ru:Мухофлейт]]
+[[Category:Concepts]]

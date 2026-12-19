@@ -1,0 +1,133 @@
+{{Infobox Monster
+|title               = Epic Wubbox
+|subtitle            = Air Island
+|image               = <gallery>
+Epic Wubbox (Air Island).png|Active
+Epic Wubbox Inactive (Air Island).png|Inactive
+</gallery>
+|egg                  = {{Egg|Epic Wubbox|Air Island}}
+|msm portrait         = Epic Wubbox (Air Island)
+|release date         = 2022-03-16
+|release version      = 3.4.1
+|available            = Level 20
+|island(s)            = {{IslandsList|Air Island|Mirror Air Island}}
+|beds required        = 10
+|element1             = Electricity
+|class                = Epic
+|subclass             = Supernatural
+|size                 = 4 x 4
+|breeding time        = N/A
+|enhanced time        = N/A
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Yawstrich|Star Rocks (Air Island)|Dragon Tower|Innertuba}}
+|selling price coin   = '''Inactive:''' 2,500
+|placement xp         = 375
+|buying price gem     = 1
+|selling price coin 2 = '''Active:''' 3,490,000
+|monster names         = {{List|infobox=True|Archey|Cayley|Celebi|Daeda|Eilmer|Finci|Firnnas|Kavus|Mozii|Nooton|Ruith|Seccio|Vimana|Wryght}}
+|first discovered      = N/A
+|previous              = {{Imagelink|Epic Wubbox|Cold Island|island=Cold Island}}
+|next                  = {{Imagelink|Epic Wubbox|Water Island|island=Water Island}}
+}}
+{{Quote|Could it be? It is! It's the Epic Wubbox! This is what happens when select cubic specimens are allowed to 'ripen' in the underground vault where this species was first discovered. While still preserving its connection with the [[Electricity Element]] and acting like a neuron for its slumbering [[Colossals|Colossal]], the powered down form of this Monster has been affected by extended exposure to the ambient environment of its Island home. We're anxious to discover what it looks and sounds like, but a significant consequence of its elemental transformation is the selection of Monsters required to power it up...
+
+This Monster is the pickiest of them all! Neither Commons nor Rares will suffice - only [[Natural Monsters|Natural]] [[Epic Monsters|Epics]] can be boxed within it.|Inactive Bio on the [[Natural Islands]]}}
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show Active Bio" data-collapsetext="Hide Active Bio">
+<br>
+{{Quote|The Epic Wubbox is the antithesis of the [[Rare Wubbox|Rare]] variant, who traveled abroad and became more in step with the technologies and forms of communication of the human world. Instead, it communes more deeply with its host [[Colossals|Colossal's]] Elemental affiliation than any of its cousins, which is reflected both in its appearance and in its musical performance. The [[Epic Monsters|Epics]] who shrunk down and are now living inside it attest that the virtual world of [[the Playground]] has never been more enjoyable, with a slew of endlessly entertaining Monster games to choose from. Wouldn't it be neat if we could somehow experience the fun and friendly competition of a [[My Singing Monsters Playground|Wubbox's Playground]] ourselves? We wonder...|Active Bio on the [[Natural Islands]]}}
+</div>
+
+==Description==
+The '''Air Island Epic Wubbox''' is a variant of Epic Wubbox obtained on [[Air Island]]. It was added on March 16th, 2022, during [[version 3.4.1]]. It is purchased in the Market for 1 Diamond ({{Diamonds}}). When placed, it is placed as its Box form, which is activated by boxing all required [[Epic Monsters]].
+
+Epic Wubbox has a decent Coin production, comparable to a [[Ethereal Monsters|Rarethereal]] when collecting once per day, or to a Common Ethereal Monster when collecting twice per day. Its maximum income is the highest of any Monster, taking more than a day to reach at 100% happiness. Due to its large size and increased bed count, it is less efficient compared to its [[Wubbox|Common]] and especially its [[Rare Wubbox|Rare]] counterparts, it is not recommended for farming Coins.
+
+At level 15, the Air Island Epic Wubbox can be placed on [[Gold Island]], where it becomes a [[Epic Wubbox/Gold Island|Gold Island Epic Wubbox]].
+
+==Song==
+Audio Sample: [[File:Epic_Wubbox_(Air) Memory Sample.mp3]]
+
+Instrument: Steam whistles and hisses, mechanical clacking and bass drums, distorted baritone saxophone
+
+Similar to Epic Wubbox's other sounds, this Epic Wubbox makes percussive sounds. On this Island, however, it has different sounds: a steam whistle is heard, accompanied by hissing steam. It also makes some mechanical clacks that almost sound like clocks ticking. It retains the synth growls from its counterparts, however, it does NOT have a pure percussion part on this Island.
+
+{{VSTHeader}}
+;Synth Growl
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library<br>
+Path: Band > Horns<br>
+Preset: Baritone Sax
+
+;Steam Whistle
+Sound library: General Series 6000<br>
+Sound effect used: 57 - Train. Steam Whistle. On Board Moving Train. Many Blasts
+
+;Clap
+VST: PLAY/Opus<br>
+Sound library: EastWest Stormdrum 2<br>
+Path: Woods and Shakers<br>
+Preset: Clacks
+
+;Bass Drum
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Drums<br>
+Preset: 32in Gretsch Bass Drum
+
+;Kick Drum
+VST: PLAY<br>
+Sound library: EastWest Goliath<br>
+Path: Acoustic Drumkits<br>
+Preset: Rock Kit 1
+
+;Effects (Synth Growl)
+VST: kHs Ring Mod
+
+==Activation==
+:''See [[Epic Wubbox#Activation]].''
+
+==Likes==
+{{MonsterLikes|Epic Wubbox|Yawstrich|9||Star Rocks|12||Dragon Tower|20||Innertuba|20|{{LikesIslands|mystery=true}}|starrocks=Air Island}}
+
+==Statistics==
+:''See [[Epic Wubbox#Statistics]].''
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicWubboxIdle (Air Island).gif|Idle animation
+MutedEpicWubbox (Air Island).gif|Muted Epic Wubbox
+EpicWubboxPoweringUp (Air Island).gif|Powering Up
+Epic Wubbox Discovery Screen (Air Island).png|[[Discovery Screens|Discovery Screen]]
+Sticker 146 (Sticker Symphony).png|Sticker 146 (Sticker Symphony)
+Air Island Epic Wubbox Release Promo.jpg|Release Promo
+Epic Wubbox Wordmark (Air Island).png|Wordmark
+</gallery>
+
+===Other===
+<gallery>
+Air Island Epic Wubbox Teaser.gif|Air Island Epic Wubbox teaser
+Air Epic Wubbox carrying Clubbox.png|Air Island Epic Wubbox carrying Clubbox
+</gallery>
+
+==Notes==
+*Air Island Epic Wubbox has a unique Memory Game sound.
+*Air Epic Wubbox has the least tracks of any Epic Wubbox, with only one.
+*The official name for the inactive form of Air Island Epic Wubbox is Metal Hangar.<ref>https://www.youtube.com/live/N6dB5CGbr74?si=c3hS8l8nThOEkL9l&t=2150</ref>
+*The Air Island & Fire Haven Epic Wubboxes are the only two that don't have tracks of only percussion.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Supernatural|Epic|Wubbox}}
+[[Category:Electricity Element]]
+[[Category:Epic Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Air Island]]
+[[Category:4x4 Sized Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Instrumental Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Коробас#Эпический]]

@@ -1,0 +1,164 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = Rare Viveine.png
+|element1                 = Echoes of Eco
+|class                    = Rare
+|subclass                 = Seasonal
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2023-10-25
+|release version          = 4.1.0
+|island(s)                = {{IslandsList|Shugabush Island|Seasonal Shanty|Amber Island}}
+|available                = Level 9
+|beds required            = 1
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|boosted time             = <!-- intentionally blank, this Monster cannot be bred nor incubated on Amber Island and Seasonal Shanty and Shugabush Island don't have skin boosts. -->
+|enhanced+boosted time    = <!-- intentionally blank, this Monster cannot be bred nor incubated on Amber Island and Seasonal Shanty and Shugabush Island don't have skin boosts. -->
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{AutoBreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Viveine|Digger|Tree Hut|Reflecting Pool}}
+|buying price gem         = '''Shugabush:'''<br>500
+|buying price gem 2       = '''Seasonal:'''<br>625
+|first discovered         = '''Amber:''' KindaCrunchy
+|unlock price key         = 1
+|unlock price relic       = 2-12
+|selling price coin       = 375,000
+|selling price relic      = '''Amber:'''<br>12
+|placement xp             = 110,000
+|monster names            = {{List|infobox=True|Aardiane|Carana|Knimm|Kyupin|Makeert|Mixtle|Nighcha|Quoll|Sirol|Tevic}}
+|regular version          = {{Imagelink|Viveine}}
+|epic version             = {{Imagelink|Epic Viveine}}
+}}
+{{Quote|Every organism has its place in the ecosystem, but you can't deny that some of them could be classified as "unlovely" - the creepy-crawly, the many-legged, and the like. This doesn't make them any less worthy of care or affection, though, and that's where the Rare Viveine sidles in. Accompanied by the faithful indigo Wingaling, this Seasonal gathers all unconventionally cute critters to its side and hosts little 'show-and-tell' soirées for other Monsters to get up close and personal with them. In this way, the Rare Viveine hopes to make Monsters comfortable with all forms of life and expand their appreciation for the natural world all around them.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Echoes of Eco]] season and is found on [[Shugabush Island]], [[Seasonal Shanty]], and [[Amber Island]]. It was added alongside [[Epic Boodoo]] on October 25th, 2023, during [[version 4.1.0]]. As a Rare Seasonal Monster, it is only available at certain times across all Islands. On Shugabush Island, it is best obtained by breeding [[Shugabush]] and [[Oaktopus]]. By default, its breeding time is 1 day, 7 hours, and 45 minutes long. {{PAGENAME}} has a high Coin production.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to Seasonal Shanty once fed to level 15, or bred with the same combination as its Common counterpart. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+On [[Amber Island]], {{PAGENAME}} can only be obtained by successfully evolving a Common [[Viveine]] that is at least level 4 via the [[Crucible]]. Its successful evolution time is 1 day 7 hours, and 45 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}}, like all [[Seasonals]], is only available for breeding during short time periods announced in the game. It can be bred in the same way as a Common [[Viveine]]. The combinations are:
+{{BreedingCombo|header=True|island=Shugabush Island|Shugabush|Oaktopus|Top|note=May result in a [[Shugajo]]. Can also result in a [[Epic Mammott]] if available}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Punkleton|Blabbit|End}}
+
+Additionally, on [[Seasonal Shanty]], breeding [[Viveine]] with any other Monster can result in a {{PAGENAME}}. In particular:
+{{BreedingCombo|Viveine|Monculus}}
+*''Best choice, higher chance to produce Viveine''
+{{BreedingCombo|Viveine|Punkleton}}
+*''Lowest breeding time, lower chance to produce Viveine''
+
+Viveine + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in a {{PAGENAME}}. Viveine + [[Gobbleygourd]] is also good combination, but it has a slightly longer waiting time compared to Viveine + Monculus.
+
+Once a {{PAGENAME}} is obtained, breeding it with a Common Viveine can make it easier to breed another {{PAGENAME}}.
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Viveine|9||Digger|15||Tree Hut|17||Reflecting Pool|6|{{LikesIslands|mystery=true}}}}
+
+''Note: On Shugabush and Amber Island, [[Viveine]] is only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Coins====
+{{IncomeTable|Coins
+|6|7|9|10|12|5,250
+|9|11|13|15|18|8,250
+|14|17|21|24|28|12,750
+|19|23|28|33|38|16,875
+|24|30|36|42|48|21,000
+|29|36|43|50|58|25,125
+|34|42|51|59|68|29,250
+|39|48|58|68|78|33,750
+|44|55|66|77|88|37,875
+|49|61|73|85|98|42,000
+|54|67|81|94|108|46,125
+|59|73|88|103|118|50,250
+|64|80|96|112|128|54,750
+|69|86|103|120|138|58,875
+|74|92|111|129|148|63,055
+|78|97|117|136|156|66,208
+|81|101|121|141|162|68,830
+|83|103|124|145|166|70,799
+|85|106|127|148|170|72,243
+|86|107|129|150|172|73,038
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.05|2.56|3.08|3.59|4.10|2
+|2.20|2.75|3.30|3.85|4.40|2
+|2.27|2.84|3.41|3.97|4.54|2
+|2.35|2.94|3.53|4.11|4.70|3
+|2.43|3.04|3.65|4.25|4.86|3
+|2.52|3.15|3.78|4.41|5.04|3
+|2.61|3.26|3.92|4.57|5.22|3
+|2.70|3.38|4.05|4.73|5.40|3
+|2.80|3.50|4.20|4.90|5.60|3
+|2.89|3.61|4.34|5.06|5.78|3
+|3.00|3.75|4.50|5.25|6.00|4
+|3.10|3.88|4.65|5.43|6.20|4
+|3.21|4.01|4.82|5.62|6.42|4
+|3.32|4.15|4.98|5.81|6.64|4
+|3.43|4.29|5.15|6.00|6.86|4
+|3.55|4.44|5.33|6.21|7.10|4
+|3.68|4.60|5.52|6.44|7.36|4
+|3.81|4.76|5.72|6.67|7.62|5
+|3.94|4.93|5.91|6.90|7.88|5
+|4.08|5.10|6.12|7.14|8.16|5
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareViveineIdle.gif|[[Idle Animations|Idle animation]]
+RareViveineEvolution.gif|[[Evolution]] animation
+MutedRareViveine.gif|[[Mute]]d Rare Viveine
+Rare Viveine Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 91 (Sticker Symphony).png|Sticker 91 (Sticker Symphony)
+Rare Viveine Release Promo.png|Release Promo
+Echoes of Eco 2024 The Nurturare Sale Promo.png|"The Nurturare" promotional image
+Echoes of Eco Out of Season 2023 Sale Promo.png|Out of Season promotion with its Common variant (2023)
+Echoes of Eco Out of Season 2024 Sale Promo.png|Out of Season promotion with its Common and Epic variants (2024)
+</gallery>
+===Other===
+<gallery>
+Rare Viveine and Epic Boodoo Teaser.gif|Teaser
+Echoes of Eco 2024 Social Media Promo.jpg|Official post made on the same day as Echoes of Eco 2024
+</gallery>
+
+==Notes==
+*Like all Rare Aux. Seasonals, {{PAGENAME}} was released 6 months after its Seasonal Event.
+*{{PAGENAME}} was teased in the [[Spooktacle]] 2023 [[Login Screen|loading screen]] a week before its release.
+*{{PAGENAME}}'s critter partners include an indigo Wingaling, three "beetles" from [[Air Island]], and a "jellyfish" from [[Water Island]].
+*When it first released, {{PAGENAME}}'s fan-kit and promotional images included the incorrect teeth sprite, and differently colored fingers.
+*{{PAGENAME}} is the only Rare to share the same selling price as its Common variant, both selling for 12 Relics ({{Relics}}) on Amber Island.
+*In the [[Book of Monsters]], {{PAGENAME}} lacks the "jellyfish" from [[Water Island]], and the red outline around it includes some extra shapes around its head similar to extra leaves. Like the fan-kit image, {{PAGENAME}}'s fingers are also colored differently. This was changed in [[version 4.4.0]] where its fingers are now colored correctly and it now has Water Island's jellyfish critter on its head.
+*Because of [[Amber Island]]'s [[Crucible]], {{PAGENAME}} is one of only two Rare Seasonals outside of [[Gold Island]] to not be time limited on an Island, with the other being [[Rare Monculus]] on [[Wublin Island]].
+
+{{Navbox Monsters|Seasonal|Aux|Rare}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Amber Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Shugabush Island]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Живербена#Редкая]]

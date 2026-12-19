@@ -1,0 +1,171 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title               = Jellbilly
+|image               = Jellbilly.png
+|element1            = Plasma
+|element2            = Poison
+|class               = Ethereal
+|egg                 = {{Egg|Jellbilly}}
+|msm portrait        = Jellbilly
+|release date        = 2014-06-18
+|release version     = 1.2.8
+|island(s)           = {{IslandsList|Ethereal Island|The Colossingum|Plasma Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available           = Level 9
+|beds required       = 10
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = '''Ethereal:'''<br>{{BreedingTime}}<br>'''Islets:'''<br>{{BreedingTime|Jellbilly (Islets)}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Sox|Whaill|Auglur|Flasque|Leafy Sea Dragon|Flappy Flag|Squeed Statue}}
+|liked by            = {{LikesList|Blarret|Auglur|Flasque|Whaill|Lowb|Rare Jellbilly|Epic Whisp}}
+|buying price gem    = '''Ethereal:'''<br>1,250
+|buying price gem 2  = '''Islets:'''<br>2,000
+|buying price gem 3  = '''Colossingum:'''<br>1,350
+|discount price gem  = '''50% Off<br>(Ethereal):'''<br>625
+|discount price gem 2= '''50% Off<br>(Colossingum):'''<br>675
+|dish-harmonization price shard = 4,000
+|selling price shard = '''Ethereal:'''<br>600
+|selling price shard 2 = '''Islets:'''<br>250
+|selling price coin 4= '''Colossingum:'''<br>937,500
+|costumes            = {{CostumesList|Propeller Beanie|Think Tank|Refrain Conductor|Revisionist History}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Billydee|Cnid|Gellie|Lonestarr|Paulyp|Skwishy|Squiggl|Stachio|Tackel|Teks|Vakero|Wavee|Wrang|Yihaw}}
+|first discovered    = Monstermash
+|rare version        = {{Imagelink|Rare Jellbilly}}
+|epic version        = {{Imagelink|Epic Jellbilly}}
+|composer version    = {{Imagelink|Jellbilly|Composer}}
+}}
+{{Quote|This rootin'-tootin' [[Ethereal Monsters|Ethereal]] is something of a legend to the scavenging [[Cybop|Cybops]] of the neighboring dimension. Their cycloptic vision and distinctive vocal twang are modeled after the Jellbilly's own. Even though they may never meet face-to-face, Jellbillies generously return every piece of Cybop fan mail they receive, taking advantage of their many tentacles to write several replies at once.|Monster Bio}}
+
+==Description==
+'''Jellbilly''' is a Double-Element [[Ethereal Monsters|Ethereal Monster]] that is found on [[Ethereal Island]] and [[Plasma Islet]]. It was added on June 18th, 2014, during [[version 1.2.8]]. It is best obtained by breeding [[Ghazt]] and [[Humbug]]. By default, its breeding time is 1 day and 18 hours long. As a Double-Element Ethereal, Jellbilly does not have a high Shard production. The [[Goals|Goal]] for placing your first Jellbilly rewards the player with 5 Diamonds ({{Diamonds}}).
+
+On [[Plasma Islet]], Jellbilly can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 20 hours long. As a Double-Element Ethereal Monster, Jellbilly does not have a high Shard production compared to other Monsters on Plasma Islet.
+
+==Song==
+Audio sample: [[File:Jellbilly Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]] ([[Ethereal Island]]), [[Celestyn]] ([[Plasma Islet]])
+
+Jellbilly has a song very similar to [[Cybop]] on [[Earth Island]], scat-singing, but with a slight hillbilly accent. On Ethereal island, it sings "''Ayn'' ''bop ba-doo daht ba-dee dot day day, Ayn bop a-doo bop dee daht dow''." 
+
+On Plasma Islet, It sings, "Ayn bop doo daht day-a.", in varying pitches.
+
+==Breeding==
+'''Jellbilly''' can be bred using a combination of two Single-Element [[Ethereal Monsters]]. The combination is:
+{{BreedingCombo|Ghazt|Humbug}}
+
+Jellbilly can also be bred in breeding failures. Some combinations that result in a Jellbilly in a breeding failure include:
+{{BreedingCombo|Jellbilly|Rare Jellbilly}}
+(Best choice, 100% chance of a Jellbilly if [[Rare Jellbilly]] is unavailable)
+
+Jellbilly can also be bred with a Single-Element Ethereal Monster if you already own it.
+{{BreedingCombo|Jellbilly|Ghazt|Top}}
+{{BreedingCombo/Entry|Jellbilly|Grumpyre}}
+{{BreedingCombo/Entry|Jellbilly|Reebro}}
+{{BreedingCombo/Entry|Jellbilly|Jeeode}}
+{{BreedingCombo/Entry|Jellbilly|Humbug|End}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Arackulele|Epic Jeeode|island=Ethereal Island}}
+{{UsedInBreeding/Entry|Bellowfish|Epic Sox}}
+{{UsedInBreeding/Entry|Boodoo|Epic Nebulob}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Jellbilly|Sox|9||Whaill|19|{{LikesIslands|Plasma Islet}}|Auglur|19|{{LikesIslands|Plasma Islet}}|Flasque|19|{{LikesIslands|Plasma Islet|mystery=true}}|Leafy Sea Dragon|20|{{LikesIslands|Ethereal Island}}|Flappy Flag|9|{{LikesIslands|Ethereal Island}}|Squeed Statue|16|{{LikesIslands|Ethereal Island|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Jellbilly|Blarret|{{LikesIslands|Plasma Islet}}|Auglur|{{LikesIslands|Plasma Islet}}|Flasque|{{LikesIslands|Plasma Islet}}|Whaill|{{LikesIslands|Plasma Islet}}|Lowb|{{LikesIslands|Plasma Islet}}|Rare Jellbilly||Epic Whisp|{{LikesIslands|Ethereal Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Jellbilly|Propeller Beanie}}||'''Full'''<br>75 {{Shards}}<br>200 {{medals}}<br>'''Discounted'''<br>50 {{Shards}}||75,000 {{coins}}<br>8 {{Shards}}||October 11th, 2023<br>{{version|4.1.0}}
+|-
+|{{Imagelink|Jellbilly|Think Tank}}||'''Full'''<br>22 {{diamonds}}<br>'''Discounted'''<br>15 {{diamonds}}||28,125 {{Coins}}<br>3 {{shards}}||October 12th, 2023<br>{{version|4.1.0}}
+|-
+|{{Imagelink|Jellbilly|Refrain Conductor}}||'''Full'''<br>82 {{diamonds}}<br>275 {{medals}}<br>'''Discounted'''<br>55 {{diamonds}}||103,125 {{Coins}}<br>11 {{shards}}||December 14th, 2023<br>{{version|4.1.2}}
+|-
+|{{Imagelink|Jellbilly|Revisionist History|Life-Formula}}||40 {{Diamonds}}||75,000 {{coins}}<br>8 {{Shards}}||June 4th, 2025<br>{{Version|4.8.3}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|30
+|5|6|7|8|10|48
+|7|8|10|12|14|72
+|10|12|15|17|20|96
+|12|15|18|21|24|120
+|14|17|21|24|28|144
+|17|21|25|29|34|168
+|19|23|28|33|38|192
+|22|27|33|38|44|216
+|24|30|36|42|48|240
+|26|32|39|45|52|264
+|29|36|43|50|58|288
+|31|38|46|54|62|312
+|34|42|51|59|68|336
+|36|45|54|63|72|360
+|37|46|55|64|74|378
+|39|48|58|68|78|393
+|40|50|60|70|80|404
+|41|51|61|71|82|413
+|41|51|61|71|82|417
+}}
+
+===Feeding Monsters===
+{{Feeding|40|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+JellbillyIdle.gif|[[Idle Animations|Idle animation]]
+MutedJellbilly.gif|[[Mute]]d Jellbilly
+Jellbilly Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 84 (Summery Stickers).png|Sticker 84 (Summery Stickers)
+Sticker 16 (Stick(l)er for Detail).png|Sticker 16 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Jellbilly Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Jellbilly.jpg|[[Meet the Monsters]]
+Promo Jellbilly Teaser.png|Teaser
+Ethereal Group Photo.png|All pre-Workshop Ethereals together
+Jell Billy.jpg|Jell Billy, replacing Jelly Roll in the [[Fyre Oasys Festyval]].
+Jellbilly Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Jellbilly's name is a portmanteau of "jellyfish" and "hillbilly".
+*Jellbilly was released to PC (via Big Fish Games) on June 20th, 2014.
+*Jellbilly, as well as [[Bellowfish]], were teased in a Facebook banner of [[Water Island]]. Other Double-Element Ethereals were teased in this manner.
+*The only places outside of trailers and teasers where a Jellbilly and a Cybop can meet face-to-face are on [[The Colossingum|the Colossingum]] and in [[My Singing Monsters: Composer]].
+*Despite having the Plasma and Poison Elements, neither [[Whaill|the Plasma Quad]] nor [[Oogiddy|the Poison Quad]] have Jellbilly's elements.
+*Jellbilly was released exactly 10 years before [[Teeter-Tauter]] and [[Rhysmuth]].
+*Jellbilly will be one of the Ethereal Monsters that would require the missing meebs on every islets it appears in, the other is Nitebear.
+*Jellbilly's Revisionist History costume resembles [[Cybop|Cybop's]] concept art design, which was eventually used for [[Rare Cybop]].
+
+{{Navbox Monsters|Ethereal|Double}}
+[[ru:Гордуза]]
+[[Category:Ethereal Monsters]]
+[[Category:Plasma Element]]
+[[Category:Poison Element]]
+[[Category:Ethereal Island]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Common Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Monsters with Costumes]]
+[[Category:Plasma Islet]]

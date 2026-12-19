@@ -1,0 +1,156 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Plant
+|element2                 = Water
+|element3                 = Cold
+|element4                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2025-07-09
+|release version          = 4.8.4
+|island(s)                = {{IslandsList|Bone Island|Amber Island|Mirror Bone Island}}
+|available                = Level 9
+|beds required            = 4
+|size                     = 2 x 2
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|breeding                 = {{BreedingCombosInfobox}}
+|likes                    = {{LikesList|Peckidna|Yelmut|Sneyser|Woolabee|Tring|Inverdigus Fern|Bloofi Tree|Shrini}}
+|buying price gem         = 1,250
+|unlock price key         = 8
+|unlock price relic       = 24
+|selling price coin       = 937,500
+|selling price relic      = '''Amber:'''<br>25
+|placement xp             = 180,000
+|monster names            = {{List|infobox=True|Azhdaur|Buhloo|Haztehgo|Iztortuz|Ketzell|Kirodrakon|Pach'ki|Qwilopz|Zal'koat|Zeezhen}}
+|first discovered         = BHY
+|regular version          = {{Imagelink|Incisaur}}
+|rare version             = {{Imagelink|Rare Incisaur}}
+}}
+{{Quote|Life finds a way, but sometimes it's not supposed to. The basic template for the [[Incisaur|Incisaur's]] saurian body plan has been tweaked in its [[Epic Monsters|Epic]] form, but all evidence suggests that this is not a product of evolution. It's not even a freak mutation! The Epic Incisaur is strongly suspected to be the product of deliberate genetic tampering - and recently, to boot! Grafting pterosaur wings onto a raptor-like body could only be considered the work of a madMon, but the identity of this tamperer remains unknown. An ingenious [[Colossals|Colossal]] with aspirations to harness chaos theory? A [[Titans|Titan]] so preoccupied with whether or not it could that it didn't stop to think if it should? An extra-torustrial interloper looking to make their mark in the Monster World? No one's sure, but at the very least, this crested and furthered Fire Epic has its manners intact: it always remembers to say the magic word!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Bone Island]] and [[Amber Island]]. It was added alongside [[Epic Hyehehe]] on July 9th, 2025, during [[version 4.8.4]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Plinkajou]] and [[Clackula]]. By default, its breeding time is 1 day and 17 hours long. {{PAGENAME}}  has the best Coin production on Bone Island, with a rate comparable to [[Rare Gnarls]] (though Rare Gnarls takes up more Beds). Also note that Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Incisaur]] or a [[Rare Incisaur]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 17 hours. Epic Incisaur has a high Relic production compared to other Monsters on Amber Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Plinkajou|Clackula}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+===Availability===
+{{Availability|Fire Expansion}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Peckidna|9|{{LikesIslands|Bone Island}}|Yelmut|9|{{LikesIslands|Amber Island}}|Sneyser|9|{{LikesIslands|Amber Island}}|Woolabee|9|{{LikesIslands|Amber Island}}|Tring|9|{{LikesIslands|Amber Island|mystery=true}}|Inverdigus Fern|25|{{LikesIslands|Bone Island}}|Bloofi Tree|12|{{LikesIslands|Bone Island}}|Shrini|17|{{LikesIslands|Bone Island|mystery=true}}}}
+
+''Note: On [[Amber Island]], all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Bone Island====
+{{IncomeTable|Coins
+|30|37|45|52|60|32,775
+|47|58|70|82|94|51,504
+|73|91|109|127|146|79,596
+|96|120|144|168|192|105,348
+|120|150|180|210|240|131,100
+|144|180|216|252|288|156,852
+|167|208|250|292|334|182,604
+|193|241|289|337|386|210,696
+|216|270|324|378|432|236,448
+|240|300|360|420|480|262,200
+|264|330|396|462|528|287,952
+|287|358|430|502|574|313,704
+|313|391|469|547|626|341,796
+|336|420|504|588|672|367,548
+|360|450|540|630|720|393,644
+|378|472|567|661|756|413,326
+|393|491|589|687|786|429,694
+|405|506|607|708|810|441,983
+|413|516|619|722|826|451,000
+|417|521|625|729|834|455,961
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|2.94|3.68|4.41|5.35|5.88|4
+|3.35|3.95|4.73|5.52|6.30|4
+|3.26|4.07|4.89|5.70|6.51|4
+|3.38|4.22|5.07|5.91|6.75|4
+|3.50|4.37|5.25|6.32|6.99|4
+|3.62|4.52|5.43|6.33|7.23|4
+|3.74|4.67|5.61|6.54|7.47|4
+|3.87|4.85|5.81|6.78|7.74|5
+|4.01|5.01|6.02|7.01|8.01|5
+|4.34|5.38|6.21|7.25|8.28|5
+|4.29|5.37|6.44|7.52|8.58|5
+|4.44|5.55|6.66|7.77|8.88|5
+|4.61|5.76|6.91|8.06|9.21|5
+|4.76|5.94|7.34|8.32|9.51|5
+|4.92|6.35|7.38|8.61|9.84|5
+|5.30|6.38|7.65|8.93|10.20|5
+|5.28|6.60|7.92|9.24|10.56|6
+|5.46|6.83|8.39|9.56|10.92|6
+|5.66|7.07|8.49|9.90|11.32|6
+|5.85|7.32|8.78|10.25|11.70|6
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicIncisaurIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicIncisaur.gif|[[Mute]]d Epic Incisaur
+EpicIncisaurEvolution.gif|[[Evolution]] animation
+Epic Incisaur Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Incisaur Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Epic Incisaur Concept Art.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+Epic Incisaur App Store Promo.png|Promotion in the App Store/Google Play Store
+</gallery>
+
+==Notes==
+*Epic Incisaur was the last Epic Quad-Element Fire Monster to not have the {{Air}}[[Air Element]] and  to have the {{Cold}}[[Cold Element]].
+*The Colossal, Titan, and the 'extra-torustrial interloper' mentioned in Epic Incisaur's bio all seem to reference [[Ethereal Island|Zarroë]], [[Magical Sanctum|Enchantler]] and the [[Stair Shaper]] respectively.
+*The bio makes several references to ''[[wikipedia:Jurassic_Park_(film)|Jurassic Park]]'', and specifically the character of [[wikipedia:Ian_Malcolm|Ian Malcolm]] as the bio includes references to his iconic lines and his research in chaos theory.
+**The bio's last line about saying a magic word references the character of Dennis Nedry.
+
+{{Navbox Monsters|Fire|Quad|Epic}}
+[[Category:Fire Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Bone Island]]
+[[Category:Plant Element]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Amber Island]]
+[[Category:4 Beds]]
+[[ru:Зубозавр#Эпический]]

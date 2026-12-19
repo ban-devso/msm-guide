@@ -1,0 +1,137 @@
+{{Infobox Monster
+|title              = Rare Squot
+|image              = Rare Squot.png
+|element1           = Cold
+|element2           = Faerie
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|Rare Squot}}
+|msm portrait       = Rare Squot
+|release date       = 2025-06-25
+|release version    = 4.8.4
+|island(s)          = {{IslandsList|Faerie Island|Magical Nexus|Mirror Faerie Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Squot|Bloofi Tree|Ockulo Tree|Striking Bulbs}}
+|liked by           = {{LikesList|Cantorell|Owlesque|Epic Ziggurab}}
+|buying price gem   = 250
+|transpose price gem= 10
+|selling price coin = 187,500
+|selling price shard= '''Nexus:'''<br>4,000
+|placement xp       = 5,000
+|monster names      = {{List|infobox=True|Chyve|Kalchott|Kallion|Nionz|Nongio|Ollini|Ratana|S'owllott|Stirfly|Vidali'ya}}
+|first discovered   = WILL
+|regular version    = {{Imagelink|Squot}}
+}}
+{{Quote|If you're wondering - no, that's not a Playphid resting on the Rare Squot... it's a Slapscallion! But the general idea is practically identical. This [[Rare Monsters|Rare]] [[Magical Monsters|Magical]] and its pint-sized partner are very alliaceous in appearance, and the similarities don't end there - they give off a wonderfully oniony aroma as well! Before you ask - no, no one has had the gumption (or the foolishness) to inquire whether they taste like onions as well. As far as having 'layers' is concerned... well, this Monster would certainly like to think so, in the figurative sense. The truth is that there isn't a ton of nuance when it comes to the Rare Squot - squot you see is squot you get.|Monster Bio}}
+
+==Description==
+'''Rare Squot''' is a Double-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Bogle]] on June 25th, 2025, during [[version 4.8.4]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 12 hours and 30 minutes long. Although a Rare Monster, Rare Squot still does not have high Coin production.
+
+On [[Magical Nexus]], Rare Squot is obtained by Transposing by spending 10 Diamonds ({{Diamonds}}) once fed to level 18. Its Transposing time is 1 day, 6 hours, and 30 minutes long. Unlike Faerie Island, Rare Squot does not produce Currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Squot''' can be bred the same way as a Common [[Squot]]. The combination is:
+{{BreedingCombo|Mammott|Floot Fly}}
+
+Any kind of breeding attempt which includes a Common Squot may fail, and give a Rare Squot as a result instead of the Common Squot. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Squot|Pladdie}}
+''(Best choice, slight chance of getting a [[Pladdie]]. Can also result in [[Epic Floot Fly]] if available.)''
+{{BreedingCombo|Squot|Mammott}} 
+''(Good choice, if [[Mammott]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a Rare Squot and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Squot is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|Rare Squot|Squot|9||Bloofi Tree|12||Ockulo Tree|13||Striking Bulbs|25|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|6|7|9|10|12|640
+|9|11|13|15|18|1,006
+|15|18|26|26|30|1,554
+|19|23|28|33|38|2,057
+|24|30|36|42|48|2,560
+|29|36|43|50|58|3,063
+|33|41|49|57|66|3,566
+|39|48|58|68|78|4,114
+|43|53|64|75|86|4,617
+|48|60|72|84|96|5,120
+|53|66|79|92|106|5,623
+|57|71|85|99|114|6,126
+|63|78|94|110|126|6,674
+|67|83|100|117|134|7,177
+|72|90|108|126|144|7,687
+|76|95|114|133|152|8,071
+|79|98|118|138|158|8,391
+|81|101|121|141|162|8,631
+|83|103|124|145|166|8,807
+|83|103|124|145|166|8,904
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Glaishur|2|Adult Scaratar|2|Adult Loodvigg|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, Rare Squot is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareSquotIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareSquot.gif|[[Mute]]d Rare Squot
+Rare Squot Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Squot Release Promo.png|Release Promo
+Mech Islet Currency Sale Promo (June 2025).png|Currency promotion, featuring Rare Squot
+</gallery>
+===Concept Art===
+<gallery>
+Rare Squot Concept Art.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+Rare Squot App Store Promo.png|Promotion in the App Store/Google Play Store
+Slapscallions Artwork (MoMA 2025).png|Artwork of Slapscallions in Museum of Monster Art Audio Tour: Part 2
+</gallery>
+
+==Notes==
+*Rare Squot was the last Rare [[Magical Monsters|Magical Monster]] to be released on [[Faerie Island]].
+**This makes Faerie Island the first Magical Island to have Rare forms of the 15 base Monsters.
+*Rare Squot's design is onion-like, since it released two days before National Onion Day.<ref>https://www.youtube.com/watch?v=s9UpAGOTt3M&t=856s</ref>
+**[[Rare Denchuhs]] and [[Rare Roarick]] are also themed around national holidays of when they released.
+*The Slapscallion's name is a combination of "slap", referring to Squot's method of play, "rapscallion", meaning someone mischievous, and "scallion", a green onion.
+*The question of having "layers" in its bio may be a reference to an iconic line from ''Shrek.''
+
+==References==
+<references/>
+
+{{Navbox Monsters|Magical|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Faerie Island]]
+[[Category:Cold Element]]
+[[Category:Faerie Element]]
+[[Category:Double Element Monsters]]
+[[Category:Magical Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Nexus]]
+[[Category:2 Beds]]
+[[ru:Хватень#Редкий]]

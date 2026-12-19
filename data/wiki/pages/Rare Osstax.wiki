@@ -1,0 +1,125 @@
+{{Infobox Monster
+|title              = Rare Osstax
+|image              = <gallery>
+Rare Osstax.png|Idle
+Rare Osstax (Playing).png|Playing
+</gallery>
+|element1           = Bone
+|element2           = Faerie
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|Rare Osstax}}
+|msm portrait       = Rare Osstax
+|release date       = 2024-10-30
+|release version    = 4.5.0
+|island(s)          = {{IslandsList|Magical Sanctum}}
+|available          = Level 9
+|beds required      = 2
+|size               = 1 x 1
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Osstax|Orb of Aklino|Miniature Island Complex|Thumpies Totem, Too}}
+|liked by           = {{LikesList|G'day}}
+|buying price gem   = 300
+|selling price shard= 200
+|placement xp       = 50,000
+|monster names      = {{List|infobox=True|Bostakz|Cerae|Chaleece|Heihuum|Kankarr|Labrehm|Staxzeran|Thuxor|Xirl|Yviot}}
+|first discovered   = dorbital
+|regular version    = {{Imagelink|Osstax}}
+}}
+{{Quote|[[Osstax]] rarely travel long distances, as their towers tend to take a tumble and topple in transit. Instead, curious ones learn about the [[Monster World]] from the writings of their idols: the great Stone Scribes who share a similarly stoney exterior. After reading [[Temple of Hahoo|Hahoo's]] ancient engravings, Common Osstax are known to achieve intellectual enlightenment, transforming into Rares that mimic their mentor's intricate appearance. If only they had hands with which to write legends of their own!|Monster Bio}}
+
+==Description==
+'''Rare Osstax''' is a Double-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]].  It was added alongside [[Rare Uuduk]] and [[Epic Arackulele]] on October 30th, 2024 during [[version 4.5.0]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 2 hours, and 30 minutes long. Although a Rare Monster, Rare Osstax still does not have high Shard production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Osstax''' can be bred the same way as a Common [[Osstax]]. The combination is:
+{{BreedingCombo|Clackula|Floot Fly}}
+
+Any kind of breeding attempt which includes a Common Osstax may fail, and give a Rare Osstax as a result instead of the Common Osstax. This includes all of the breeding combinations that cannot ever work in the usual way.
+In particular:
+{{BreedingCombo|Osstax|Enchantling}}
+''(Best choice, 100% chance of an Osstax if [[Epic Clackula]] is unavailable.)''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a Rare Osstax and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Osstax is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|Rare Osstax|Osstax|9||Orb of Aklino|20||Miniature Island Complex|15||Thumpies Totem, Too|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|4|5|6|7|8|33
+|6|7|9|10|12|52
+|10|12|15|17|20|80
+|13|16|19|33|26|106
+|16|20|24|28|32|132
+|19|23|28|33|38|158
+|22|27|33|38|44|184
+|26|32|39|45|52|212
+|29|36|43|50|58|238
+|32|40|48|56|64|264
+|35|43|52|61|70|290
+|38|47|57|66|76|316
+|42|52|63|73|84|344
+|45|56|67|78|90|370
+|48|60|72|84|96|396
+|50|62|75|87|100|416
+|52|65|78|91|104|433
+|54|67|81|94|108|445
+|55|68|82|96|110|454
+|56|70|84|98|112|459
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Syncopite|2|Adult Scaratar|2|Adult Loodvigg|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Osstax is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareOsstaxIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareOsstax.gif|[[Mute]]d Rare Osstax
+Rare Osstax Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Osstax Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+Rare Osstax Spectogram Teaser.png|Teaser
+</gallery>
+
+==Notes==
+*Rare Osstax was first teased as the [[wikipedia:Spectrogram|spectrogram]] of a sound in the video [[Department of Monster Anomalies#Department_of_Monstrous_Anomalies:_"Subspace_Safe"_(Presentation_01.3)|Department of Monstrous Anomalies: "Subspace Safe"]].<ref>https://www.youtube.com/watch?v=SF0ssgBqbxQ&t=127s</ref>
+*Rare Osstax was the first Rare [[Magical_Sanctum#Indigenous_Monsters|Pure Magical hybrid]] to be released outside of [[Crescendo Moon]].
+*Rare Osstax and [[Rare Uuduk]] were the first Rare Magicals to be released in the same update. However, Rare Uuduk did not become available until after Rare Osstax released.
+*Rare Osstax has read Hahoo's ancient engravings, despite the [[Temple of Hahoo]] bio stating that the engravings are in a language known only to Hahoo itself.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Magical|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Magical Monsters]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Faerie Element]]
+[[Category:Bone Element]]
+[[Category:Magical Sanctum]]
+[[Category:Endemic Monsters]]
+[[Category:2 Beds]]
+[[ru:Столпкости#Редкие]]

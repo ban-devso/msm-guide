@@ -1,0 +1,95 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Electricity
+|class                 = Epic
+|subclass              = Supernatural
+|msm portrait          = {{PAGENAME}}
+|release date          = 2026-08-05
+|release version       = 5.6.0
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|negative polarity from= Epic Brump
+|positive polarity from= Epic Bona-Petite
+|negative polarity to  = Epic Zynth
+|positive polarity to  = Epic Dwumrohl
+|wublin inventory      = {{EggInventoryInfobox}}
+|unlock price key      = 10
+|fill price gem        = 1,600
+|fill price wildcard   = 58
+|selling price coin    = 6,755,625
+|limit                 = 1
+|monster names         = See [[Astropod]]
+|first discovered      = Mr.L
+|regular version       = {{Imagelink|Astropod}}
+|rare version          = {{Imagelink|Rare Astropod}}
+}}
+{{Quote|The days during which the stars of [[Poison]]'s Mark hang in the sky remind many of their first interactions with the iconic [[Celestial]]s. The [[Wubbox]] assuredly had "space on the brain" when the Epic Astropod's design was conceived, but you can't argue that the [[Wublin]]'s name has never been more fitting than for this ultimate evolved form.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Vitreous Ti]], [[King Do]], [[Superno-Fa]], [[Rare X'rt]], [[Alcordion]], and [[Epic Theremind]] on August 5th, 2026, during [[version 5.6.0]]. As an Epic Wublin, it is obtained by evolving a [[Rare Astropod]] by spending 10 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Epic Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+{{PAGENAME}} is obtained by evolving its [[Rare Astropod|Rare variant]] using 10 Keys ({{Keys}}). Then, you will be able to fill up the Rare Wublin again, using eggs of the Epic variant of the Common Monster, plus some Epic Fire Monster eggs. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Epic Toe Jammer|1|Epic Reedling|1|Epic Spunge|1|Epic Scups|1|Epic Shellbeat|1|Epic Whaddle|1|Epic Rootitoot|1|Epic Flum Ox|1}}
+{{DiamondFilling|Epic Wublin|1,600|58}}
+
+==Income==
+{{IncomeHeader/Wublin|epic|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for {{PAGENAME}} is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |{{PAGENAME}}'s Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|TBD%
+|TBD%
+|TBD%
+|TBD%
+|TBD
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Epic Brump|Epic Bona-Petite|Epic Zynth|Epic Dwumrohl}}
+
+==Gallery==
+<gallery>
+EpicAstropodIdle.gif|[[Idle Animations|Idle animation]]
+EpicAstropodEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedEpicAstropod.gif|[[Mute]]d Epic Astropod
+Epic Astropod Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Astropod Release Promo.png|Release Promo
+Secret Sauce 2026 Sale Promo (Epic Astropod).png|"Secret Sauce" Promo
+August 2026 Lookahead - Epic Monster Moodboard.png|Moodboard from August 2026 Lookahead, teasing Epic Astropod's design
+</gallery>
+
+==Notes==
+*Epic Astropod was first teased in the August 2026 Lookahead through a moodboard which features various cosmic landscapes, stars, and an eye.
+*Epic Astropod was the first Epic Wublin that does not require the Epic version of an egg from its Common and Rare counterparts, as it does not require an [[Epic Deedge]] egg.
+*There is a bug where Epic Astropod takes the [[Monster Names|Monster name]] pool from [[Nebulob]], instead of its Common variant.
+
+{{Navbox Monsters|Supernatural|Epic|Wublin}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Electricity Element]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Unbreedable]]
+[[Category:Wublin Island]]
+[[ru:Астропода#Эпическая]]

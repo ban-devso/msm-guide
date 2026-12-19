@@ -1,0 +1,234 @@
+{{Infobox Monster
+|title                = Fluoress
+|image                = <gallery>
+Fluoress.png|Normal
+Fluoress (Playing).png|Playing
+</gallery> 
+|element1             = Light
+|class                = Magical
+|egg                  = {{Egg|Fluoress}}
+|msm portrait         = Fluoress
+|release date         = 2020-09-30 
+|release version      = 3.0.1 
+|island(s)            = {{IslandsList|Light Island|Magical Sanctum|Magical Nexus|Mirror Light Island}}
+|available            = Level 9 
+|beds required        = 1
+|size                 = 2 x 2
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Flowah|Frondley|Inverdigus Fern|Tree Forte Tower|Fuzzle Tree}}
+|liked by             = {{LikesList|Flowah|Theremind|Whiz-bang|Rare Fluoress|Rare Potbelly|Rare Mammott|Rare Kayna}}
+|orb incubation time  = {{TransposeTime}}
+|transpose price coin = 1,000,000
+|buying price coin    = '''Light:''' 30,000 
+|buying price gem     = '''Sanctum:''' 325
+|buying price gem 2   = '''Nexus:''' 1,800
+|discount price gem   = '''18% Off<br>(Nexus):'''<br>1,476
+|selling price coin   = '''Light:''' 22,500 
+|selling price shard  = '''Sanctum:''' 10
+|selling price shard 2= '''Nexus:''' 1,000
+|costumes             = {{CostumesList|Pride and Precious Fits}}
+|placement xp         = 1,000 
+|monster names        = {{List|infobox=True|Eclipse|Fluora|Glimber|Gloomen|Glossom|Glowria|Moperetta|Radiant|Rainglow|Sparktrum|UltraVyolet|Xylotone}}
+|rare version         = {{Imagelink|Rare Fluoress}}
+|epic version         = {{Imagelink|Epic Fluoress}}
+}}
+{{Quote|A dimmed Fluoress exudes a gloomy aura, but the moment it joins the Monster chorus, the demure avatar of [[Light Element|Light]] shines with all the fluorescent radiance of its Element! Each panel of a Fluoress's 'skirt' is packed with Fluorophyll, a [[Magical Monsters|Magically]]-occurring chemical that responds to sudden agitation with a luminous light show that's designed to draw in new friends when a Fluoress is feeling much too bashful.|Monster Bio}}
+
+==Description==
+'''Fluoress''' is the Single-Element of [[Light Element|Light]] and is found on [[Light Island]], [[Magical Sanctum]], and [[Magical Nexus]]. This [[Magical Monsters|Magical Monster]] was added on September 30th, 2020, during [[version 3.0.1]]. It is best obtained by purchasing from the Market for 30,000 Coins ({{Coins}}). By default, its incubation time is 2 hours long. As a Single-Elemental on Light Island, Fluoress does not have a high Coin production. The [[Goals|Goal]] for placing your first Fluoress rewards the player with 5,000 {{Coins}} and 1,000 Treats ({{Treats}}).
+
+On [[Magical Sanctum]], Fluoress is best obtained by teleporting when reaching level 15. It is one of the best Shard producers, only being outmatched by the Single-Elemental [[Rare Monsters]].
+
+On [[Magical Nexus]], Fluoress is obtained by Transposing from Light Island by spending 1,000,000 {{Coins}} once fed to level 18. Its Transposing time is 20 hours long. Unlike Light Island and Magical Sanctum, Fluoress does not produce currency on Magical Nexus.
+
+==Song==
+Audio Samples: 
+
+Music Box (Memory Game): [[File:Fluoress Memory Sample.mp3]]
+
+Choir: [[File:Fluoress Choir.mp3]]
+
+Instruments: Music Box and Female Choir
+
+Fluoress taps on its skirt to make the sound of a music box. At the near end of each note, it will sing a high-pitched, synthesized female choir, similar to [[Candelavra/DoF|Candelavra]].
+
+On [[Magical Sanctum]], Fluoress' voice is deeper than on Light Island.
+
+{{VSTHeader}}
+;Music Box
+VST: Kontakt 6<br>
+Sound library: Kontakt Factory Library 1<br>
+Path: World > 7 - Metallophones<br>
+Preset: Music Box
+
+;Choir
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library 1/2<br>
+Path: Choir > 3 - Choir<br>
+Preset: Choir [a]
+
+==Breeding==
+Being a Single Elemental, Fluoress has no specific breeding combination. Instead, it is purchasable in the [[Market]] at Level 9. After a Fluoress is owned, another Fluoress may be bred as a result of breeding failure while trying to breed a Fluoress with another monster. Although any other monster may be used, combinations using a Quad Elemental will result in a Fluoress almost every time. However, unlike with Natural Singles, these combinations still have a chance to result in a Quad Elemental.
+{{BreedingCombo|Blow't|Fluoress|Top}}
+{{BreedingCombo/Entry|Enchantling|Fluoress|End}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant; and much like most Rares, a Fluoress can breed with its Rare counterpart, which will always result in another Fluoress. Also note that this combination will never result in another Rare Fluoress.
+{{BreedingCombo|Fluoress|Rare Fluoress}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Potbelly|Gob}}
+{{UsedInBreeding/Entry|Potbelly|Rare Gob}}
+{{UsedInBreeding/Entry|Mammott|Bulbo}}
+{{UsedInBreeding/Entry|Mammott|Rare Bulbo}}
+{{UsedInBreeding/Entry|Kayna|Pluckbill}}
+{{UsedInBreeding/Entry|Kayna|Rare Pluckbill}}
+{{UsedInBreeding/Entry|Theremind|Cahoot}}
+{{UsedInBreeding/Entry|Theremind|Rare Cahoot}}
+{{UsedInBreeding/Entry|Clackula|Roarick}}
+{{UsedInBreeding/Entry|Clackula|Rare Roarick}}
+{{UsedInBreeding/Entry|Floot Fly|Knucklehead}}
+{{UsedInBreeding/Entry|Floot Fly|Rare Knucklehead}}
+{{UsedInBreeding/Entry|Furcorn|Spytrap}}
+{{UsedInBreeding/Entry|Furcorn|Rare Spytrap}}
+{{UsedInBreeding/Entry|Flowah|TooToo}}
+{{UsedInBreeding/Entry|Flowah|Rare TooToo}}
+{{UsedInBreeding/Entry|Boskus|Fiddlement}}
+{{UsedInBreeding/Entry|Boskus|Rare Fiddlement}}
+{{UsedInBreeding/Entry|Xyster|G'day}}
+{{UsedInBreeding/Entry|Xyster|Rare G'day}}
+{{UsedInBreeding/Entry|Déjà-Jin|Frondley}}
+{{UsedInBreeding/Entry|Déjà-Jin|Rare Frondley}}
+{{UsedInBreeding/Entry|Osstax|Mushaboom}}
+{{UsedInBreeding/Entry|Osstax|Rare Mushaboom}}
+{{UsedInBreeding/Entry|Sooza|Blow't}}
+{{UsedInBreeding/Entry|Sooza|Rare Blow't}}
+{{UsedInBreeding/Entry|Larvaluss|Enchantling}}
+{{UsedInBreeding/Entry|Larvaluss|Rare Enchantling}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Fluoress|Flowah|9|{{LikesIslands|Light Island}}|Frondley|9|{{LikesIslands|Magical Sanctum}}|Inverdigus Fern|25||Tree Forte Tower|17||Fuzzle Tree|13|{{LikesIslands|mystery=true}}|}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Fluoress|Flowah|{{LikesIslands|Light Island}}|Theremind|{{LikesIslands|Magical Sanctum}}|Whiz-bang|{{LikesIslands|Light Island}}|Rare Fluoress||Rare Mammott|{{LikesIslands|Light Island}}|Rare Potbelly|{{LikesIslands|Light Island}}|Rare Kayna|{{LikesIslands|Light Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Fluoress|Pride and Precious Fits|SkyPainting}}||20 {{Diamonds}}||37,500 {{Coins}}<br>4 {{Shards}}||June 26th, 2024<br>{{Version|4.3.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Light Island====
+{{IncomeTable|Coins 
+|3|3|4|5|6|60
+|5|6|7|8|10|94
+|8|10|12|14|16|145
+|11|13|16|19|22|192
+|14|17|21|24|28|239
+|17|21|25|29|34|286
+|20|25|30|35|40|333
+|23|28|34|40|46|384
+|26|32|39|45|52|431
+|29|36|43|50|58|478
+|32|40|48|56|64|525
+|35|43|52|61|70|572
+|38|47|57|66|76|623
+|41|51|61|71|82|670
+|44|55|66|77|88|718
+|46|57|69|80|92|754
+|48|60|72|84|96|784
+|49|61|73|85|98|806
+|50|62|75|87|100|822
+|51|63|76|89|102|831
+}}
+====Magical Sanctum====
+{{IncomeTable|Shards
+|2|2|3|3|4|20
+|3|3|4|5|6|31
+|4|5|6|7|8|48
+|5|6|7|8|10|64
+|7|8|10|12|14|80
+|9|11|13|15|18|96
+|10|12|15|17|20|112
+|12|15|18|21|24|129
+|13|16|19|22|26|145
+|14|17|21|24|28|161
+|15|18|22|26|30|177
+|16|20|24|28|32|193
+|17|21|25|29|34|210
+|18|22|27|31|36|226
+|19|23|28|33|38|242
+|20|25|30|35|40|254
+|21|26|31|36|42|264
+|22|27|33|38|44|272
+|22|27|33|38|44|278
+|22|27|33|38|44|281
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|5}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+FluoressIdle.gif|[[Idle Animations|Idle animation]]
+MutedFluoress.gif|[[Mute]]d Fluoress
+Fluoress Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 129 (Sticker Symphony).png|Sticker 129 (Sticker Symphony)
+Sticker 105 (Summery Stickers).png|Sticker 105 (Summery Stickers)
+Sticker 101 (Stick(l)er for Detail).png|Sticker 101 (Stick(l)er for Detail)
+</gallery>
+===Parodies===
+<gallery>
+The Princess and the Frog Film Parody (April 2023).jpg|A ''[[wikipedia:The Princess and the Frog|The Princess and the Frog]]'' parody: Fluoress and the Fwog
+Cruella Film Parody.jpg|A ''[[wikipedia:Cruella (film)|Cruella]]'' parody.
+</gallery>
+===Other===
+<gallery>
+Fluoress and the Light Element.png|Promotional image of Fluoress holding the Light Element sigil
+Fluoress Glow2.png|Fluoress glowing with pink hair
+Fluoress lying down.png|Fluoress seen lying down in the Magical Sanctum [[Trailers|trailer]].
+</gallery>
+
+== Notes==
+*Fluoress' name is a portmanteau of "fluorescent" and "dress."
+*Fluoress was the first Monster to be released with the Light Element.  
+**The rest of the Light Elementals were released each Wednesday after the release of Light Island.
+*As shown by [[Fiddlement]]'s teaser, Fluoress represents the color green.
+*Fluoress is the only Magical vocal Monster on [[Light Island]].
+*When [[Magical Sanctum]] first released, Fluoress' skirt did not emit its light waves while it played. This was eventually fixed.
+*The [[Book of Monsters]] image and breeding portrait for Fluoress depict an earlier version of its design, having slightly less detail than the final design.
+*When Fluoress first released, it was the only Single-Element Monster to be able to breed with other Monsters, but was unable to produce any new Monsters.
+*The "Fluorophyll" mentioned in its bio may be based on [[wikipedia:Chlorophyll|chlorophyll]], a pigment in plants that give them their green color, similar to how "Flourophyll" allows Fluoress' dress panels to glow. This may also be why Fluoress represents the color green.
+*On [[Magical Nexus]], Fluoress' hairpiece does not light up correctly when playing its first track. This has yet to be fixed.
+*The costume "Pride and Precious Fits" is possibly a reference to the novel "[[wikipedia:Pride and Prejudice|Pride and Prejudice]]" by Jane Austen.
+*Out of all the [[Feeding#Feeding Rate 10|other Monsters that take the same amount of Treats to feed]], Fluoress and [[Floot Fly]] have the lowest Coin earning rate at Level 20 and 100% Happiness, although Fluoress has a lower Max Income.
+
+{{Navbox Monsters|Magical|Single}}
+[[Category:Magical Monsters]]
+[[Category:Light Element]]
+[[Category:Light Island]]
+[[Category:Single Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Common Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Instrumental Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:1 Bed]]
+[[Category:Monsters with Costumes]]
+[[ru:Флуорес]]

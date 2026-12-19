@@ -1,0 +1,172 @@
+{{Infobox Monster
+|title                 = Piplash
+|image                 = Piplash.png
+|element1              = Shadow
+|element2              = Mech
+|element3              = Poison
+|class                 = Ethereal
+|egg                   = {{Egg|Piplash}}
+|msm portrait          = Piplash
+|release date          = 2024-02-14
+|release version       = 4.1.3
+|island(s)             = {{IslandsList|Ethereal Workshop|Mech Islet|Shadow Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available             = Level 19
+|beds required         = 15
+|size                  = 2x2
+|synthesis             = {{SimpleSynthesisCombo|Shadow|Mech|Poison}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|breeding time         = {{BreedingTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|Vhenshun|Dragong|Reebro|Arackulele|Grumpyre|Kazilleon|Boodoo|Puffle Tree|Odd-o-Mobile|Fuzzle Tree}}
+|liked by              = {{LikesList|Vhenshun|Arackulele|Bellowfish|Dragong|Grumpyre|Fandhul|Rare Piplash}}
+|buying price gem      = '''Workshop:'''<br>2,200
+|buying price gem 2    = '''Islets:'''<br>3,000
+|selling price shard   = '''Workshop:'''<br>375
+|selling price shard 2 = '''Islets:'''<br>500
+|synthesis price shard = 2,500
+|dish-harmonization price shard = 6,000
+|placement xp          = 375,000
+|monster names         = {{List|infobox=True|Bawp|Cliffbur|D'awwson|Heddi|MopMop|Ozzy|Springstop|Suuphie|Twinkul|Wipplemina}}
+|first discovered      = zj
+|rare version          = {{Imagelink|Rare Piplash}}
+}}
+{{Quote|Wow! This Triple-Element Ethereal is... not what we were expecting. In a class of Monsters that includes some of the more unsightly species, the Piplash exists in stark and striking contrast. It's so cute and endearing! Even its headbanging, stereotypically associated with hardcore genres, is absolutely delightful. What precisely is going on here?! Is the Piplash harboring some secret, putting up a front, concealing a side we can't see? Could the Monster possibly be as wholesome as it outwardly seems? This is driving us crazy!!!|Monster Bio}}
+
+==Description==
+'''Piplash''' is a Triple-Element Ethereal Monster that is found on [[Ethereal Workshop]], [[Mech Islet]], and [[Shadow Islet]]. It was added alongside [[Vhenshun]], [[Epic Woolabee]], [[Rare Boo'qwurm]], and [[Epic Sox]] on February 14th, 2024, during [[version 4.1.3]]. As a Triple-Element Ethereal on Ethereal Workshop, Piplash is obtained by successfully extracting the energies of a [[Shadow Element|Shadow]] [[Meebs|Meeb]], a [[Mech Element|Mech]] Meeb, and a [[Poison Element|Poison]] Meeb, using the Hyper-Refined [[Synthesizer]] by spending 2,500 {{Shards}}. Its successful Synthesis time is 1 day and 6 hours long. As a Triple-Element Ethereal, Piplash does not have a high Shard Production. The [[Goals|Goal]] for placing your first Piplash rewards the player with 100 {{Shards}}.
+
+On [[Mech Islet]] and [[Shadow Islet]], Piplash can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 1 day and 6 hours long. As a Triple-Element Ethereal Monster, Piplash has a decent Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Audio: [[File:Piplash Memory Sample.mp3]]
+
+Instrument: Synthesized Muted Electric Guitar/Violin
+
+Piplash plays a synthesized muted electric guitar. A violin sound is also layered in. 
+
+On [[Ethereal Workshop]], it plays alongside [[Meebkin]], [[Gaddzooks]], [[Auglur]], and [[Pentumbra]].
+
+On [[Mech Islet]], it plays alongside [[Bellowfish]], Auglur, and  [[Teeter-Tauter]].
+
+On [[Shadow Islet]], it plays alongside [[Whisp]], [[Kazilleon]], and [[Fandhul]].
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Ethereal Workshop}}
+|Track 1: G A, A, A, A F♯, A. G A A, G A, A, A, A G, F♯.
+|}
+{{VSTHeader}}
+;Instrument 1
+VST: PLAY/Opus<br>
+Sound library: EastWest Guitar and Bass<br>
+Path: Power Chug<br>
+Preset: Power Chug
+;Instrument 2
+VST: PLAY/Opus<br>
+Sound library: EastWest Goliath<br>
+Path: Electric Guitar<br>
+Preset: Heavy GTR Chords RR
+;Instrument 3
+VST: PLAY/Opus<br>
+Sound library: EastWest Goliath<br>
+Path: Orchestra<br>
+Preset: Solo Violin Aggressive
+;Effects (delay, Shadow Islet)
+VST: Soundtoys - PrimalTap
+
+The exact effect used for Piplash on Ethereal Workshop and Mech Islet has yet to be discovered.
+
+==Synthesizing==
+Piplash is only available for purchase or synthesizing on [[Ethereal Workshop]]. This requires using three [[Meebs]] in the Hyper-Refined [[Synthesizer]] attuned to the Elements of [[Shadow Element|Shadow]], [[Mech Element|Mech]] and [[Poison Element|Poison]], with each Meeb carrying one Element.
+{{SynthesisCombo|Shadow|Mech|Poison}}
+
+===Used in Synthesis===
+{{UsedInSynthesis}}
+{{UsedInSynthesis/Entry|Plasma|Vhenshun}}
+{{UsedInSynthesis/Entry|Crystal|Oogiddy|End}}
+
+==Likes==
+{{MonsterLikes|Piplash|Vhenshun|19|{{LikesIslands|Ethereal Workshop|Mech Islet}}|Dragong|19|{{LikesIslands|Mech Islet}}|Reebro|19|{{LikesIslands|Mech Islet}}|Arackulele|19|{{LikesIslands|Mech Islet|Shadow Islet}}|Grumpyre|19|{{LikesIslands|Shadow Islet}}|Kazilleon|19|{{LikesIslands|Shadow Islet}}|Boodoo|19|{{LikesIslands|Shadow Islet|mystery=true}}|Puffle Tree|14|{{LikesIslands|Ethereal Workshop}}|Odd-o-Mobile|15|{{LikesIslands|Ethereal Workshop}}|Fuzzle Tree|13|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+Mystery Like ({{Mystery Like}}) of '''Piplash''' varies by Island:
+
+*[[Fuzzle Tree]] on {{Ethereal Workshop}}
+*[[Arackulele]] on {{Mech Islet}}
+*[[Boodoo]] on {{Shadow Islet}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Piplash|Vhenshun|{{LikesIslands|Ethereal Workshop|Mech Islet}}|Arackulele|{{LikesIslands|Mech Islet|Shadow Islet}}|Bellowfish|{{LikesIslands|Mech Islet}}|Dragong|{{LikesIslands|Mech Islet}}|Grumpyre|{{LikesIslands|Shadow Islet}}|Fandhul|{{LikesIslands|Shadow Islet}}|Rare Piplash}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|56
+|8|10|12|14|16|82
+|11|13|16|19|22|108
+|14|17|21|24|28|134
+|17|21|25|29|34|160
+|20|25|30|35|40|186
+|23|28|34|40|46|212
+|26|32|39|45|52|238
+|29|36|43|50|58|264
+|32|40|48|56|64|290
+|35|43|52|61|70|316
+|38|47|57|66|76|342
+|41|51|61|71|82|368
+|44|55|66|77|88|394
+|47|58|70|82|94|420
+|50|62|75|87|100|446
+|53|66|79|92|106|472
+|56|70|84|98|112|498
+|59|73|88|103|118|524
+|62|77|93|108|124|550
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+PiplashIdle.gif|[[Idle Animations|Idle animation]]
+MutedPiplash.gif|[[Mute]]d Piplash
+Piplash Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Ethereal Workshop Wave 3 Release Promo.png|Release Promo
+Season of Love 2024 Login Screen.png|[[Login Screen]] Teaser (Top center)
+</gallery>
+
+===Other===
+<gallery>
+Pop Quiz - Piplash (2.17.24).jpg|Piplash presenting the Monsterple Choice pop quiz
+Piplashlove.png|The :piplashlove: emoji from the My Singing Monsters Official Discord Server
+Piplash Discord Sticker.gif|Piplash GIF from the My Singing Monsters Offiicial Discord Server
+</gallery>
+
+==Notes==
+
+* Piplash's name is a portmanteau of "pip" and "whiplash".
+* Piplash was the first Triple-Element Ethereal to not release with any ''other'' Triple-Element Ethereals, followed by [[X'rt]] and [[Teeter-Tauter]].
+* Piplash released in the same update as [[Epic Sox]], which has the ''opposite'' Ethereal elements of Piplash.
+* Piplash is the only Triple-Element Ethereal to unlock in the third [[Synthesizer]] upgrade.
+{{Navbox Monsters|Ethereal|Triple}}
+[[ru:Кнутоха]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Shadow Islet]]
+[[Category:Mech Islet]]
+[[Category:Shadow Element]]
+[[Category:Mech Element]]
+[[Category:Poison Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Unbreedable]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]

@@ -1,0 +1,143 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png 
+|element1           = Faerie 
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2022-06-15
+|release version    = 3.5.0
+|island(s)          = {{IslandsList|Faerie Island|Magical Sanctum|Magical Nexus|Mirror Faerie Island}}
+|available          = Level 9 
+|beds required      = 1 
+|size               = 2 x 2 
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Floot Fly|Spatial Sapling|Saggle Tree|Striking Bulbs}}
+|liked by           = {{LikesList|Clavi Gnat|Knucklehead|Rare Noggin|Rare Mammott|Rare Kayna|Epic Boskus}}
+|transpose price gem= 5
+|buying price gem   = '''Faerie:'''<br>150 
+|buying price gem 2 = '''Sanctum:'''<br>375
+|selling price coin = '''Faerie:'''<br>112,500
+|selling price shard= '''Sanctum:'''<br>20
+|selling price shard 2= '''Nexus:'''<br>3,000
+|placement xp       = 1,000
+|monster names      = {{List|infobox=True|Ardenz|Beisteg|Carlisle|Ducal|Dwoses|Morrisco|Touloul|Troomun|Vandy|Ziana}}
+|first discovered   = Dillon
+|regular version    = {{Imagelink|Floot Fly}}
+|epic version    = {{Imagelink|Epic Floot Fly}}
+}}
+{{Quote|This winged Monster is rarely seen, but often heard, as it glides swiftly across the evening sky and flutes its fanciful tune on nights that host a full moon. The Rare Floot Fly's compositions nimbly whirl through the beak of its precious porcelain mask, tranquilizing even the most frenzied creatures of the night. Decorated to the nines with magnificent golden cuffs, the triple-horned Monster may have the appearance of a well-to-do guest at a fancy masquerade ball, but looks can be deceiving.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added on June 15th, 2022 during [[Version 3.5.0|version 3.5.0]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding two Triple-Element Monsters that have the [[Faerie Element]]. By default, its breeding time is 8 hours long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+On [[Magical Sanctum]], {{PAGENAME}} is best obtained by teleporting when reaching level 15 or by breeding two Triple-Element Monsters that have the Faerie Element. {{PAGENAME}} has a high Shard production compared to [[Magical Sanctum#Strategy|other Monsters]] on Magical Sanctum.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 5 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 2 hours long. Unlike Faerie Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}} can be bred with any combination of Triple-Element Monsters that include the Faerie Element:
+{{BreedingCombo/RareSingle|header=True|island=Faerie Island|Cantorell|Bridg-it|Clavi Gnat|Top}}
+{{BreedingCombo/RareSingle/Entry|island=Magical Sanctum|Larvaluss|Frondley|Mushaboom|End}}
+Like all other Rare Single-Element Monsters, it cannot be bred through breeding failure.
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}}.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Floot Fly|9||Spatial Sapling|21||Saggle Tree|8||Striking Bulbs|25|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+====Faerie Island====
+{{IncomeTable|Coins 
+|4|5|6|7|8|77
+|6|7|9|10|12|121
+|9|11|13|15|18|187
+|12|15|18|21|24|247
+|15|18|22|26|30|307
+|18|22|27|31|36|367
+|21|26|31|36|42|427
+|24|30|36|42|48|493
+|27|33|40|47|54|553
+|30|37|45|52|60|613
+|33|41|49|57|66|673
+|36|45|54|63|72|733
+|39|48|58|68|78|799
+|42|52|63|73|84|859
+|45|56|67|78|90|920
+|47|58|70|82|94|966
+|49|61|73|85|98|1,004
+|50|62|75|87|100|1,033
+|51|63|76|89|102|1,054
+|52|65|78|91|104|1,066
+}}
+====Magical Sanctum====
+{{IncomeTable|Shards
+|3|3|4|5|6|26
+|4|5|6|7|8|41
+|6|7|9|10|12|63
+|8|10|12|14|16|83
+|10|12|15|17|20|103
+|13|16|19|22|26|123
+|15|18|22|26|30|143
+|17|21|25|29|34|165
+|19|23|28|33|38|185
+|21|26|31|36|42|205
+|23|28|34|40|46|225
+|25|31|37|43|50|245
+|27|33|40|47|54|267
+|29|36|43|50|58|287
+|31|38|46|54|62|307
+|33|41|49|57|66|322
+|34|42|51|59|68|335
+|35|43|52|61|70|345
+|36|45|54|63|72|352
+|36|45|54|63|72|356
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareFlootFlyIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareFlootFly.gif|[[Mute]]d Rare Floot Fly
+Rare Floot Fly Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 86 (Sticker Symphony).png|Sticker 86 (Sticker Symphony)
+Sticker 52 (Summery Stickers).png|Sticker 52 (Summery Stickers)
+Rare Floot Fly Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+Rare Floot Fly Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the first [[Magical Monsters#Rare Magicals|Rare Magical]] Single Elemental to release in June, followed by [[Rare Fluoress]] in 2023, and [[Rare Clackula]] in 2024.
+
+{{Navbox Monsters|Magical|Single|Rare}}
+[[ru:Мухофлейт#Редкий]]
+[[Category:Rare Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Faerie Island]]
+[[Category:Faerie Element]]
+[[Category:Magical Sanctum]]
+[[Category:Magical Nexus]]
+[[Category:1 Bed]]

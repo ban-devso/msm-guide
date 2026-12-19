@@ -1,0 +1,172 @@
+{{Infobox Monster
+|title               = Whiz-bang
+|image               = Whiz-bang.png
+|element1            = SkyPainting
+|class               = Aux. Seasonal
+|subclass            = SkyPainting
+|egg                 = {{Egg|Whiz-bang}}
+|msm portrait        = Whiz-bang
+|release date        = 2022-06-22
+|release version     = 3.5.0
+|island(s)           = {{IslandsList|Light Island|Seasonal Shanty|Mirror Light Island}}
+|available           = Level 9
+|beds required       = 1
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Fluoress|Carillong|Cozee Cabin|Fire Bush|Wild Bagpipe}}
+|liked by            = {{LikesList|Clavavera|Rare Whiz-bang}}
+|buying price gem    = '''Light:'''<br>225
+|buying price gem 2  = '''Seasonal:'''<br>500
+|discount price gem  = '''50% Off<br>(Seasonal):'''<br>250
+|selling price coin  = 168,750
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Awqka|Bister|Ceyrill|Crymsun|Kwoise|Moav|Onicks|Rozeeit|Tishan|Veredi|Xanthh}}
+|first discovered    = Restart 2022
+|rare version        = {{Imagelink|Rare Whiz-bang}}
+|epic version        = {{Imagelink|Epic Whiz-bang}}
+}}
+{{Quote|What happens when an individual from the flashy yet mute race of [[Glowbes]] yearns to cast off its 'honorary' Singing Monster status and find a voice of its own? A Whiz-bang, that's what! There's only so much a silent being can stand living among loud and boisterous creatures before it transforms and devises a sound of its own... and talk about a distinctive sound! Previously confined to just one hue, Whiz-bangs proudly cycle through all the colors of the spectrum as they see fit. During the longest days of the year, these Seasonals congregate and cooperate to 'paint' the sky with explosions and every color imaginable - and all of the Monster World is welcome to join the celebration!|Monster Bio}}
+
+==Description==
+'''Whiz-bang''' is a [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[SkyPainting]] season and is found on [[Light Island]] and [[Seasonal Shanty]]. It was added on June 22nd, 2022, during [[version 3.5.0]]. As a Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[Blow't]] and [[Spytrap]]. By default, its breeding time is 1 day, 4 hours, and 6 minutes long. Whiz-bang has a high Coin production compared to [[Light Island#Strategy|other Monsters]] on Light Island.
+
+Whiz-bang can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Yool]] and [[Blabbit]]. Whiz-bang has a high Coin production rate, but low maximum income when compared to [[Seasonal Shanty#Strategy|other Monsters]]. The [[Goals|Goal]] for placing a Whiz-bang on Seasonal Shanty rewards the player with 5 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio sample:  [[File:Whiz-bang Memory Sample.mp3]]<br>
+
+Instrument: Fireworks
+
+True to its name, Whiz-bang spins and makes a quick whizzing sound, then makes several loud bangs, similar to that of a firework.
+On Seasonal Shanty, each explosion is on beat with [[Carillong]], and on Light Island, each explosion is on beat with the start of [[TooToo]] and [[Flowah]]'s verse
+
+{{VSTHeader}}
+;
+Hissing sound (Light Island only)
+
+<nowiki>Sound pack: General Series 6000</nowiki><br>
+<nowiki>Sound effect used: 30 - fireworks hissing. sizzling. close up. explosion</nowiki>
+
+Whistling sound
+
+Sound pack: General Series 6000<br>
+Sound effect used: 26 - fireworks whistling, screaming, sizzling. explosion
+
+Neither the sounds of Whiz-bang's explosions on Seasonal Shanty or Light Island have been identified.
+
+==Breeding==
+'''Whiz-bang''' can only be bred for a limited time during the [[SkyPainting]] season on [[Light Island]], or anytime on [[Seasonal Shanty]]. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|header=True|island=Light Island|Blow't|Spytrap|Top|note=Can also result in a [[Shhimmer]] if available}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Yool|Blabbit|End}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+Whiz-bang can also be bred in breeding failures on [[Seasonal Shanty]]. Some combinations that result in a Whiz-bang in a breeding failure include:
+{{BreedingCombo|Whiz-bang|Rare Whiz-bang}}
+(Best choice, 100% chance of a Whiz-bang if [[Rare Whiz-bang]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Viveine|Epic Clavavera}}
+{{UsedInBreeding/Entry|Monculus|Epic Carillong}}
+{{UsedInBreeding/End}}
+
+===Availability===
+{{Availability|Seasonal}}
+
+'''NOTE''': ''Whiz-bang can only be bred or purchased on Light Island during the available dates. Any Whiz-bangs on Light Island that are obtained during that time will stay unless they are sold. However, as stated before, Whiz-bang can be bought or bred on Seasonal Shanty at any time, though it is discounted when it is available on other islands. Whiz-bang is also obtainable via weekly [[Scratch Ticket|Scratch Tickets]] on Light Island.''
+
+==Likes==
+{{MonsterLikes|Whiz-bang|Fluoress|9|{{LikesIslands|Light Island}}|Carillong|9|{{LikesIslands|Seasonal Shanty}}|Cozee Cabin|19||Fire Bush|5||Wild Bagpipe|7|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Whiz-bang|Clavavera|{{LikesIslands|Seasonal Shanty}}|Rare Whiz-bang|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|1,970
+|14|17|21|24|28|3,096
+|22|27|33|38|44|4,785
+|29|36|43|50|58|6,333
+|36|45|54|63|72|7,881
+|43|53|64|75|86|9,429
+|50|62|75|87|100|10,977
+|58|72|87|101|116|12,666
+|65|81|97|113|130|14,214
+|72|90|108|126|144|15,762
+|79|98|118|138|158|17,310
+|86|107|129|150|172|18,858
+|94|117|141|164|188|20,547
+|101|126|151|176|202|22,095
+|108|135|162|189|216|23,664
+|113|141|169|197|226|24,847
+|117|146|175|204|234|25,831
+|120|150|180|210|240|26,570
+|122|152|183|213|244|27,112
+|123|153|184|215|246|27,410
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Loodvigg|1}}
+Also note that [[Seasonal Monsters]], like Whiz-bang, cannot be zapped from [[Seasonal Shanty]].
+
+==Gallery==
+===In-Game===
+<gallery>
+Whiz-bangIdle.gif|[[Idle Animations|Idle animation]]
+MutedWhiz-bang.gif|[[Mute]]d Whiz-bang
+Whiz-bang Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Whiz-bang Release Promo.png|Release Promo on Seasonal Shanty
+SkyPainting 2023 Promo.png|Release Promo on Light Island
+</gallery>
+===Stickers===
+<gallery>
+Sticker 53 (Summery Stickers).png|Sticker 53 (Summery Stickers)
+Sticker 105 (Summery Stickers).png|Sticker 105 (Summery Stickers)
+Sticker 112 (Summery Stickers).png|Sticker 112 (Summery Stickers)
+Sticker 130 (Stick(l)er for Detail).png|Sticker 130 (Stick(l)er for Detail)
+</gallery>
+===Parodies===
+<gallery>
+Skittles Food Parody.jpg|A ''[[wikipedia:Skittles (confectionary|Skittles]]'' parody: Whiz-bangs
+</gallery>
+===Other===
+<gallery>
+Whiz-bang (Glowbe).png|Whiz-bang as a Glowbe.
+Whiz-bang Transformation.gif|A Glowbe transforming into a Whiz-bang in the SkyPainting 2023 Trailer
+Pop Quiz - Whiz-bang (7.1.23).jpg|Whiz-bang presenting the Monsterple Choice pop quiz
+Pop Quiz - Whiz-bang (6.25.22).jpg|Whiz-bang presenting another Monsterple Choice pop quiz
+Monster Mythos S1E2 - Whiz-bang Notices.png|Suprised Whiz-bang in [[Monster Mythos]]
+Whiz-bang Artwork (MoMA 2025).png|Black and white artwork of Whiz-bang in Museum of Monster Art Audio Tour: Part 2
+WhizBangMad.png|The :WhizBangMad: emoji from the My Singing Monsters Official Discord Server
+MSM Discord whizheart.webp|The :whizheart: emoji from the My Singing Monsters Official Discord Server
+Whizsad.png|The :whizsad: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Whiz-bang's name is an onomatopoeia for its sound. It may also come from the preexisting word, "whiz-bang," meaning lively, sensation or fast-paced.
+*Due to Whiz-bang's bio stating that it was a former Glowbe (meaning that it changed classes from Spectral to Seasonal), Whiz-bang is the second Monster to have changed its own class, excluding any Rare or Epic Evolutions (the first being [[Kayna]], when it changed from "Natural" to "Fire").
+**Whiz-bang's transformation from a mute "honorary Monster" to a colorful Monster with a sound may be an allusion to the process of [[Wikipedia:Gender transition|gender transitioning]] and, more broadly, "[[Wikipedia:Coming out|coming out of the closet]]" as LGBT.
+*Whiz-bang's regular breeding time of 28 hours and 6 minutes, and base Currency production maximum of 1,970 Coins ({{Coins}}), is a reference to Pride Day, which takes place on 6/28 (28/6) to celebrate the first ever [[Wikipedia:Pride parade|pride parade]], which was held all the way back in 1970.
+*When Whiz-bang was initially released on Seasonal Shanty, there was a bug where [[Monculus]] would not play its part at all. This was fixed swiftly after Whiz-bang's release.
+*Whiz-bang is one of three seasonal monsters to share breeding a combination with another monster, sharing a breeding combination with [[Shhimmer]].
+**Another seasonal with this trait is [[Viveine]], who shares a breeding combination with [[Shugajo]].
+**Another seasonal with this trait is [[Yool]], who shares a breeding combination with [[bbli$zard]].
+
+{{Navbox Monsters|Seasonal|Aux}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Light Island]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Common Monsters]]
+[[ru:Вжух-Бах]]

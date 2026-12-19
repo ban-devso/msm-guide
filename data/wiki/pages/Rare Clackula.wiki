@@ -1,0 +1,146 @@
+{{Infobox Monster
+|title                = {{PAGENAME}}
+|image                = {{PAGENAME}}.png
+|element1             = Bone
+|class                = Rare
+|subclass             = Magical
+|egg                  = {{Egg|{{PAGENAME}}}}
+|msm portrait         = {{PAGENAME}}
+|release date         = 2024-06-18<br>2024-06-19 (first availability)
+|release version      = 4.3.1
+|island(s)            = {{IslandsList|Bone Island|Magical Sanctum|Magical Nexus|Mirror Bone Island}}
+|available            = Level 9
+|beds required        = 1
+|size                 = 1 x 1
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|orb incubation time  = {{TransposeTime}}
+|likes                = {{LikesList|Clackula|Macho Monument|Sweetstreamz Tree|Yum Yum Tree}}
+|liked by             = {{LikesList|Plinkajou|Xyster|Incisaur|Rare Noggin|Rare Toe Jammer|Rare Kayna}}
+|buying price gem     = '''Bone:'''<br>150 
+|buying price gem 2   = '''Sanctum:'''<br>375
+|transpose price gem  = 5
+|selling price coin   = '''Bone:'''<br>112,500
+|selling price shard  = '''Sanctum:'''<br>20
+|placement xp         = 1,000
+|selling price shard 2= '''Nexus:'''<br>3,000
+|monster names        = {{List|infobox=True|Bonekechi|Bruuku|Hanberus|Heryrum|Lumbrook|Marllus|Peytroid|Rammust|Sourokin|Thornic}}
+|first discovered     = LeYeetEg
+|regular version      = {{Imagelink|Clackula}}
+|epic version         = {{Imagelink|Epic Clackula}}
+}}
+{{Quote|The blue-blooded Rare Clackula has an aristocratic air, believing itself to be of exceptionally Rare breeding. While factually correct, this haughty [[Bone Element|Bone-Elemental]] is nonetheless of equal status to its peers, thanks to the equitable hierarchy present in Monster society. This does not stop Rare Clackula from making ostentatious displays such as altering its distractingly high collar to draw attention. Curious Monsters often consult this dignified [[Rare Monsters|Rare]] [[Magical Monsters|Magical]] for etiquette lessons.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]] found on [[Bone Island]], [[Magical Sanctum]], and [[Magical Nexus]]. It was added alongside [[Rare Pixolotl]], [[Teeter-Tauter]], and [[Rhysmuth]] on June 18th, 2024, during [[version 4.3.1]], though it was first made available alongside [[Rare Anglow]] on June 19th, 2024. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding two Triple-Element Monsters that have the [[Bone Element]]. By default, its breeding time is 8 hours long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+On [[Magical Sanctum]], {{PAGENAME}} is best obtained by teleporting when reaching level 15 or by breeding two Triple-Element Monsters that have the Bone Element. {{PAGENAME}} has a high Shard production compared to [[Magical Sanctum#Strategy|other Monsters]] on Magical Sanctum.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 5 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day and 2 hours long. Unlike Bone Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}} can be bred with any combination of Triple-Element Monsters that include the Bone Element:
+{{BreedingCombo/RareSingle|header=True|island=Bone Island|Withur|Uuduk|Banjaw|Top}}
+{{BreedingCombo/RareSingle/Entry|island=Magical Sanctum|G'day|Larvaluss|Mushaboom|End}}
+Like all other Rare Single-Element Monsters, it cannot be bred through breeding failure.
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}}.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Clackula|9||Macho Monument|23||Sweetstreamz Tree|23||Yum Yum Tree|18|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+====Bone Island====
+{{IncomeTable|Coins 
+|5|6|7|8|10|71
+|8|10|12|14|16|112
+|12|15|18|20|24|172
+|16|20|24|28|32|228
+|20|25|30|35|40|284
+|24|30|36|40|48|340
+|28|35|42|49|56|396
+|32|40|48|56|64|456
+|36|45|54|63|72|512
+|40|50|60|70|80|568
+|44|55|66|77|88|624
+|48|60|72|84|96|680
+|52|65|78|91|104|740
+|56|70|84|98|112|796
+|60|75|90|105|120|853
+|63|78|94|110|126|895
+|66|82|99|115|132|931
+|67|83|100|117|134|957
+|69|86|103|120|138|977
+|70|87|105|122|140|988
+}}
+====Magical Sanctum====
+{{IncomeTable|Shards
+|3|3|4|5|6|26
+|5|6|7|8|10|41
+|7|8|10|12|14|63
+|10|12|15|17|20|84
+|12|15|18|21|24|104
+|14|17|21|24|28|124
+|17|21|25|29|34|145
+|19|23|28|33|38|167
+|22|27|33|38|44|188
+|24|30|36|42|48|208
+|26|32|39|45|52|228
+|29|36|43|50|58|249
+|31|38|46|54|62|271
+|34|42|51|59|68|292
+|36|45|54|63|72|312
+|38|47|57|66|76|328
+|39|48|58|68|78|341
+|40|50|60|70|80|351
+|41|51|61|71|82|358
+|42|52|63|73|84|362
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareClackulaIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareClackula.gif|[[Mute]]d Rare Clackula
+Rare Clackula Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Clackula Release Promo.png|Release Promo
+Sticker 59 (Summery Stickers).png|Sticker 59 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Rare anglow in trailer.png|Rare Clackula with [[Rare Anglow]] and [[Rare Pixolotl]] in Month of the Mythical 3 Kickoff
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last [[Magical Monsters#Rare_Magicals|Rare Single-Element Magical]] Monster to be released in the game.
+*{{PAGENAME}}'s design seems to be inspired by [[Month of the Mythical]], due to it being released during the third and final [[Month of the Mythical]].
+*{{PAGENAME}} was the only Rare Magical to release on three Islands simultaneously.
+
+{{Navbox Monsters|Magical|Single|Rare}}
+
+[[Category:Rare Monsters]]
+[[Category:Magical Monsters]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Bone Island]]
+[[Category:Bone Element]]
+[[Category:Magical Sanctum]]
+[[Category:Magical Nexus]]
+[[Category:1 Bed]]
+[[Category:Monsters with Families]]
+[[ru:Цокула#Редкий]]

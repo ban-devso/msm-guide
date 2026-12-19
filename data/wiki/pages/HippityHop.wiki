@@ -1,0 +1,163 @@
+{{Infobox Monster
+|title               = HippityHop
+|image               = HippityHop.png 
+|element1            = Earth
+|element2            = Faerie 
+|class               = Magical
+|egg                 = {{Egg|HippityHop}}
+|msm portrait        = HippityHop
+|release date        = 2019-12-11
+|release version     = 2.3.5
+|island(s)           = {{IslandsList|Faerie Island|Magical Nexus|Mirror Faerie Island}}
+|available           = Level 9 
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Ziggurab|Bottomless Pit|Fossil-osaurus|Jarhead}}
+|liked by            = {{LikesList|Ziggurab|Rare HippityHop|Epic Mammott}}
+|orb incubation time = {{TransposeTime}}
+|transpose price coin= 2,000,000
+|buying price gem    = 150
+|selling price coin  = 84,375
+|selling price shard = '''Nexus:'''<br>2,000
+|costumes            = {{CostumesList|Peanut Gallery}}
+|placement xp        = 5,000
+|monster names       = {{List|infobox=True|BeetBop|BurroeBro|DiggyDuggy|HareEeokee|HoppiteeHip|MoldWarp|PiggeeBakk|ShrewCrew|TalpiDae|VibriSae}}
+|first discovered    = Gameplay #
+|rare version        = {{Imagelink|Rare HippityHop}}
+}}
+{{Quote|HippityHops hippy to the hop, and they don't stop! The conjoined siblings Hippity and Hop act as each other's hypeMon during the day, cheering on one another's mouthy beats. During cold nights, they burrow deep underground to their subterranean home, using only echolocation and the sensory organs topping their ears and arms to navigate the pitch black tunnels. Together HippityHops symbolize the harmonious duality of vocals and percussion.|Monster Bio}} 
+
+==Description==
+'''HippityHop''' is a Double-Element [[Magical Monsters|Magical Monster]] that is found on [[Faerie Island]] and [[Magical Nexus]]. It was added on December 11th, 2019, during [[version 2.3.5]]. It is best obtained by breeding [[Noggin]] and [[Floot Fly]]. By default, its breeding time is 9 hours long. As a Double-Elemental, HippityHop does not have a high Coin production. The [[Goals|Goal]] for placing your first HippityHop rewards the player with 25,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], HippityHop is obtained by Transposing by spending 2,000,000 {{Coins}} once fed to level 18. Its Transposing time is 1 day, 3 hours long. Unlike Faerie Island, HippityHop does not produce currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:HippityHop Memory Sample.mp3]]
+
+Voice actor: [[Sam Clark]] ([[Faerie Island|Faerie]]), [[Tom Meikle]]<ref>https://youtu.be/NqaDQvzqKoE?si=K8xeHC7JWur0GwaR</ref> ([[Magical Nexus|Nexus]])
+
+HippityHop scats and beatboxes in unison, making a vocal percussion sound, with one producing an extremely deep voice and the other producing a feminine high voice. A series of "oots" and "dahts" and "dows" can be heard in their sound.
+
+On Faerie Island, they go "Oon-titi-kah-ti-oon-ti-oon-KEAH, oon-titi-kah-tih-oon-ti-dah-down!"
+
+On Magical Nexus, they go "Oon-chika-da-da-Chika-dah! Oon-chicka-da-da-dah-down!"
+
+{{VSTHeader}}
+
+'''Effects (Faerie Island)'''
+
+VST: Waves Audio SoundShifter
+
+==Breeding==
+'''HippityHop''' can be bred with the elements [[Earth]] ({{Earth}}) and [[Faerie]] ({{Faerie}}). There is only one breeding combination:
+{{BreedingCombo|Noggin|Floot Fly}}
+Note that breeding a Double-Element Faerie Elemental is not a guaranteed success, as with all other Fire/Magical Double-Elementals.
+
+HippityHop can also be bred in breeding failures. Some combinations that result in a HippityHop in a breeding failure include:
+{{BreedingCombo|HippityHop|Rare HippityHop}}
+(Best choice, 100% chance of a HippityHop if [[Rare HippityHop]] is unavailable)
+{{BreedingCombo|HippityHop|Pladdie}}
+(Good choice, very small chance of getting Pladdie, may result in [[Epic Ffidyll]] if available.)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Mammott|Cantorell}}
+{{UsedInBreeding/Entry|Mammott|Rare Cantorell}}
+{{UsedInBreeding/Entry|Kayna|Bridg-it}}
+{{UsedInBreeding/Entry|Kayna|Rare Bridg-it}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Boskus|Pladdie}}
+{{UsedInBreeding/Entry|Boskus|Rare Pladdie}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Ziggurab|Epic Drumpler}}
+{{UsedInBreeding/Entry|Clavi Gnat|Epic Cantorell}}
+{{UsedInBreeding/Entry|Pladdie|Epic Ffidyll}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|HippityHop|Ziggurab|9||Bottomless Pit|18||Fossil-osaurus|17||Jarhead|21|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|HippityHop|Ziggurab||Rare HippityHop||Epic Mammott|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|HippityHop|Peanut Gallery|Eggs-Travaganza}}||20 {{Diamonds}}||37,500 {{Coins}}<br>4 {{Shards}}||April 2nd, 2025<br>{{Version|4.7.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins 
+|7|8|10|12|14|437
+|11|13|16|19|22|687
+|17|21|25|29|34|1,062
+|22|27|33|38|44|1,406
+|27|33|40|47|54|1,750
+|32|40|48|56|64|2,094
+|37|46|55|64|74|2,438
+|43|53|64|75|86|2,813
+|48|60|72|84|96|3,157
+|53|66|79|92|106|3,501
+|58|72|87|101|116|3,845
+|63|78|94|110|126|4,189
+|69|86|103|120|138|4,564
+|74|92|111|129|148|4,908
+|79|98|118|138|158|5,256
+|83|103|124|145|166|5,519
+|86|107|129|150|172|5,738
+|88|110|132|154|176|5,902
+|90|112|135|157|180|6,022
+|91|113|136|159|182|6,088
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Scaratar|3}}
+{{ZappingEggs|Vessels|end=True|Floogull|3|Thrumble|1|Drummidary|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+<gallery>
+HippityHopIdle.gif|[[Idle Animations|Idle animation]]
+MutedHippityHop.gif|[[Mute]]d HippityHop
+HippityHop Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 79 (Winter Stickerland).png|Sticker 79 (Winter Stickerland)
+</gallery>
+
+==Notes==
+*HippityHop's name is based on "Hip Hop" (the music genre) and alluding to jump-like behavior (since they're lagomorphs).
+*The opening line of HippityHop's bio is most likely a reference to lyrics sung in The Sugarhill Gang's song "Rapper's Delight."
+*Which conjoined Monster is Hippity and which is Hop varies by each pair.<ref>https://youtu.be/2M9JholSciA</ref>
+*Strangely, each time HippityHop sings, a wooden block being hit can be faintly heard in the background. This is likely a metronome.
+*The "Peanut Gallery" costume is a reference to the ''[[wikipedia:Peanuts|Peanuts]]'' franchise, with the pink Monster now resembling Snoopy and the blue one resembling Woodstock, both characters from the series.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Magical|Double}}
+[[ru:Хиппити-хоп]]
+[[Category:Faerie Element]]
+[[Category:Earth Element]]
+[[Category:Faerie Island]]
+[[Category:Common Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Magical Nexus]]
+[[Category:2 Beds]]
+[[Category:Monsters with Costumes]]

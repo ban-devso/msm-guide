@@ -1,0 +1,200 @@
+{{LowercaseTitle}}
+{{For|Monster|Island|bbli$zard Island}}
+{{Infobox Monster
+|title               = bbli$zard
+|subtitle            = The Loquacious Legendary
+|image               = <gallery>
+Bbli$zard.png|Normal
+Bbli$zard (Spitting Fire).png|Spitting Fire
+</gallery>
+|element1            = Legendary
+|class               = Legendary
+|subclass            = bb$quad
+|egg                 = {{Egg|bbli$zard}}
+|msm portrait        = bbli$zard
+|release date        = 2025-12-10
+|release version     = 5.2.0
+|island(s)           = {{IslandsList|Cold Island|bbli$zard Island|Mirror Cold Island}}
+|available           = Level 9
+|beds required       = 2
+|size                = 2x2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|La|bb$ervo|Macho Monument|Flappy Flag|Odd-o-Mobile}}
+|liked by            = {{LikesList|bb$ervo}}
+|buying price gem    = '''Cold:'''<br>200
+|buying price gem 2  = '''bb$quad:'''<br>700
+|selling price coin  = 150,000
+|costumes            = {{CostumesList|OK @ Karaoke}}
+|placement xp        = 50,000
+|monster names       = {{List|infobox=True|$andurrlur|Alik$andr|Bibinos|Gekkucheen|Iono|Lalala|Li$'Zirr|Nomoolah|Prettiboi|REOW|Yi$'Zirr}}
+|first discovered    = Polystacalight
+|karaoke version     = {{Imagelink|bbli$zard|Karaoke}}
+}}
+{{Quote|Why settle for being a sophisticated, musical champion in one universe when you can make moves to conquer another? That's exactly the kind of thinking that yielded bbli$zard, a debonair and unapologetically kooky creature whose flow is unstoppable and whose moves are as sweet as a bag of honey Dijon chips. Even though this Legendary Monster is famous for spitting straight fire, it can usually be found chilling in colder environments, like the Monster World's own [[Cold Island]]. Just as a member of the [[Monster Families|Armor-Clade]] sheds its skin, the bbli$zard is always reinventing itself and searching for a new look. Its love of collaborating with other Monsters and going on side quests has given it a 'Rap'-utation of being a one-of-a-kind word-weaver throughout the human and Monster Worlds alike. Whether it's singing a simple "Lalala" (or "Dadada," as the case may be), or devising unexpected, earwormy rhymes, you can always expect an out-of-control melody to leave you feeling good!|Monster Bio}}
+
+==Description==
+'''bbli$zard''' is a member of the [[Legendary Monsters|Legendary]] [[bb$quad]] class of Monsters, and is found on [[Cold Island]]. It was added alongside [[Fandhul]], [[eRmA gUrDy]], [[Epic Gheegur]], [[Epic Rooba]], and [[Epic Cranchee]] on December 10th, 2025, during [[version 5.2.0]]. bbli$zard was created in collaboration with the Canadian rapper [[wikipedia:Bbno$|bbno$]].
+
+It can be obtained by breeding [[Thumpies]] and [[Congle]]. By default, its incubation time is 1 day and 11 hours long. Despite being an elusive Legendary Monster, bbli$zard does not have a high Coin production. The [[Goals|Goal]] for placing your first bbli$zard rewards the player with 100,000 Coins ({{Coins}}).
+
+When fed to level 15, it can be [[Teleporting|teleported]] to [[bbli$zard Island]]. bbli$zard is required for all breeding combinations on its namesake Island.
+
+==Song==
+Audio Sample: [[File:bbli$zard Memory Sample.mp3]]
+
+Voice actor: [https://en.wikipedia.org/wiki/Bbno$ Alex "bbno$" Gumuchian]
+
+bbli$zard contributes to Cold Island with non-lyrical vocalizations, singing alongside [[Tawkerr]] and [[Maggpi]]. During verse 1, it sings "Da da dadadada" followed by gibberish: "Icommaleesemon" and "Icommateetemon," after each of Tawkerr's sentences. During the bridge, it says "Yezzir it's cold outside" three times and echoing by using its fire breath, then ends with a last "Yezzir," although said more unintelligibly, sounding more like "yellow".
+
+On bbli$zard Island, bbli$zard contributes to the island song by singing gibberish lyrics similar to the lyrics of ''two'' by bbno$:
+
+''Bee bee no wummy, gah wummy yummy''<br>
+''Tee too dum diddly''<br>
+
+''Mamaza [[Kazilleon]] (Yucks)''<br>
+''Pappity pakippautux''<br>
+
+''Bun tilla benny, two billy tug''<br>
+''Gotta triple double flip and a triple frebba joe''
+
+==Breeding==
+bbli$zard can be obtained by breeding Thumpies and Congle. Note that it's not a 100% success rate, so multiple breeding attempts may be required. The chances can also be improved with [[Wishing Torch]]es and/or during Special Breeding Events.
+{{BreedingCombo|Thumpies|Congle|note=Can result in a [[Yool]], [[Rare Yool]], [[Rare Mammott]], or [[Rare Tweedle]] if any are available}}
+
+On [[bbli$zard Island]], there is not a specific combination to breed a bbli$zard, so it instead needs to be teleported from [[Cold Island]] once it reaches level 15 or purchased in bbli$zard Island's [[Market]] for [[Diamonds]]. Once a bbli$zard is obtained, another bbli$zard may be bred as a result of breeding failure while trying to breed a pre-existing bb$quad member. Examples of this are:
+{{BreedingCombo|bbli$zard|Tweedle|Top|note=May result in [[bbjunior$]].}}
+{{BreedingCombo/Entry|bbli$zard|Mammott|note=May result in a [[bb$enior]].}}
+{{BreedingCombo/Entry|bbli$zard|Pango|note=May result in a [[bb$ynth]].}}
+{{BreedingCombo/Entry|bbli$zard|Fwog|note=May result in a [[bb$kinbash]].}}
+{{BreedingCombo/Entry|bbli$zard|Drumpler|note=May result in a [[bbdek$tr]].}}
+{{BreedingCombo/Entry|bbli$zard|Spunge|note=May result in a [[bb$inistr]].}}
+{{BreedingCombo/Entry|bbli$zard|Riff|note=May result in a [[bb$ervo]].|End}}
+Out of these, bbli$zard + [[Mammott]] is the best combination for a failure, as it has the lowest average waiting time in case of not resulting in another bbli$zard or the bb$quad member specific to this combination.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Tweedle|bbjunior$}}
+{{UsedInBreeding/Entry|Mammott|bb$enior}}
+{{UsedInBreeding/Entry|Pango|bb$ynth}}
+{{UsedInBreeding/Entry|Fwog|bb$kinbash}}
+{{UsedInBreeding/Entry|Drumpler|bbdek$tr}}
+{{UsedInBreeding/Entry|Spunge|bb$inistr}}
+{{UsedInBreeding/Entry|Riff|bb$ervo}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|bbli$zard|La|10|{{LikesIslands|Cold Island}}|bb$ervo|9|{{LikesIslands|bbli$zard Island}}|Macho Monument|23||Flappy Flag|9||Odd-o-Mobile|15|{{LikesIslands|mystery=True}}}}
+
+
+==Monsters Who Like It==
+{{MonsterLikedBy|bbli$zard|bb$ervo|{{LikesIslands|bbli$zard Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|bbli$zard|OK @ Karaoke}}||Purchase the Loquacious Legendary Bundle Pack<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||August 19, 2026<br>{{Version|5.6.0}}
+|}
+
+It cannot be teleported to [[the Colossingum]], so its Costumes are purely cosmetic.
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|4,062
+|20|25|30|35|40|6,383
+|32|40|48|56|64|9,865
+|42|52|63|73|84|13,056
+|52|65|78|91|104|16,248
+|62|77|93|108|124|19,440
+|72|90|108|126|144|22,631
+|84|105|126|147|168|26,113
+|94|117|141|164|188|29,304
+|104|130|156|182|208|32,496
+|114|142|171|199|228|35,688
+|124|155|186|217|248|38,879
+|136|170|204|238|272|42,361
+|146|182|219|255|292|45,552
+|156|195|234|273|312|48,787
+|164|205|246|287|328|51,226
+|170|212|255|297|340|53,255
+|175|218|262|306|350|54,778
+|179|223|268|313|358|55,895
+|181|226|271|316|362|56,510
+}}
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+Bbli$zardIdle.gif|[[Idle Animations|Idle animation]]
+Mutedbbli$zard.gif|[[Mute]]d bbli$zard
+Bbli$zard Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Bbli$zard Release Promo.png|Release Promo
+Fan Choice 2026 Sale Promo.png|"Fan Choice" Promo
+OK @ Karaoke Release Promo.png|"OK @ Karaoke" Costume Release Promo
+bbli$zard Island Release Promo.png|bbli$zard Island Release Promo including bbli$zard among other monsters.
+</gallery>
+===Stickers===
+<gallery>
+Sticker 173 (Stick(l)er for Detail).png|Sticker 173 (Stick(l)er for Detail)
+Sticker 91 (Winter Stickerland).png|Sticker 91 (Winter Stickerland)
+Sticker 100 (Winter Stickerland).png|Sticker 100 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Bbli$zard Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+Bbli$zard App Store Promo.png|App Store/Google Play Store Promo
+Bbli$zard (bbli$zard Island Music Video).png|bbli$zard, as it appeared in the [[bbli$zard Island]] music video
+Tearful Bbli$zard.jpeg|bbli$zard crying near the end of the bbli$zard Island trailer upon reuniting with the [[bb$quad]]
+MSM Discord yezzir.png|The :yezzir: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*bbli$zard's name comes from the name of its voice actor '''bbno$''', "lizard," and "blizzard."
+**It could also be combining the word "'''b'''a'''b'''y" in the beginning of its name.
+*Contrary to popular belief, bbli$zard is not a member of the [[Monster Families#Armor-Clade|Armor-Clade]]. Its bio states that it sheds skin like the family, not that it is a member.
+*bbli$zard (along with [[eRmA gUrDy]]) is the second Monster to not have its name start with a capital letter, with the first one being [[shLep]].
+**It is the first Monster to not have any capital letters '''at all''' in its name, with the others being the rest of the [[bb$quad]].
+**Technically, the dollar sign ($) could be considered a capital 'S,' but in terms of normal letters, it is ''completely'' uncapitalized because the dollar sign ($) is a symbol.
+*bbli$zard was the first [[Legendary Monsters|Legendary Monster]] added to the game since [[Stoowarb]] in 2019, and the first one to be breedable on a Natural Island since [[Shugabush]] in 2013.
+*A bbli$zard and one Natural Monster are needed for breeding ''any'' other Monster on bbli$zard Island.
+*bbli$zard is the first non-Epic Monster to like a [[Dipsters|Dipster]].
+**This marks the second instance of one guest artist voicing two Monsters, as bbno$ also voices Scallyrags; the first being Kristian Bush, who voices Shugabush and Shugavox.
+*The "Dadada" sounds in bbli$zard's first track is a reference to bbno$'s most popular song, "Lalala."
+**The bio also references the song, in the line "Whether it's singing a simple "Lalala" (or "Dadada," as the case may be)."
+**The fact that La is one of its likes is also a reference to the song.
+*The "Yezzir" in its second track is a reference to bbno$'s song, "Yezzir."
+*Its idle animation references the YouTube Shorts teasers for [[Paironormal Carnival]], in which bbno$ is seen with his hands pressed together in a scheming fashion.
+*Not counting the [[Coloss-Eye]]s, the gap between bbli$zard and the previous song-contributing Monster on the Natural Islands, [[Anglow]], is the longest in the game’s history at 980 days.
+*bbli$zard's Costume, Ok @ Karaoke costume is based on the outfit that bbno$ wore when he recorded bbli$zard's MSM Karaoke sound.
+*According to the Monster-Handlers, all pronunciations of its name are correct, with officially used pronunciations including: '{{HoverText|hovertext=/ˈbeɪbi ˈlɪzɚd/|text=baby lizard}},' '{{HoverText|hovertext=/ˈbi ˈblɪz.əd/|text=b-blizzard}},' '{{HoverText|hovertext=/ˈblɪz.əd/|text=blizzard}},' and '{{HoverText|hovertext=/ˈbibi ˈlɪzəd/|text=bb lizard}}.'
+*Around when bbli$zard was released, the article "[https://bigbluebubblesupport.helpshift.com/hc/en/4-my-singing-monsters/faq/219-which-monsters-can-i-place-on-gold-island/ Which Monsters can I place on Gold Island?]" on the [[Help Center]] was updated to add bbli$zard to the list of Monsters that can be placed on [[Gold Island]] from somewhere other than a [[Natural Islands|Natural Island]]. This may indicate that bbli$zard will be on Gold Island.
+**However, bbli$zard was not added to the list of Monsters that can be placed on Gold Island in the first place.<ref>https://www.youtube.com/watch?v=nFkT7ka1RG8</ref>
+*When [[bbli$zard Island]] was released, bbli$zard could not be bred from any combination of it and another Monster, and the only way to get more bbli$zards was by buying them or teleporting them. When bbli$zard Island wave 3 released, bbli$zard + [[Tweedle]] became the only combination that could result in bbli$zard, and when wave 4 released, bbli$zard was retroactively added as a result to all the other combinations.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Legendary|bb$quad}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Bbli$zard Island]]
+[[Category:Cold Island]]
+[[Category:Collaborations]]
+[[Category:Common Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:bb-ящерит$а]]

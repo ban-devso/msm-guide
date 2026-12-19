@@ -1,0 +1,176 @@
+{{Infobox Monster
+|title                  = STRingmaster
+|subtitle               = The Entanglement Paironormal
+|image                  = <gallery>
+STRingmaster (Major).png|Major
+STRingmaster (Minor).png|Minor
+</gallery>
+|element1               = Control
+|element2               = Hoax
+|element3               = Ruin
+|element4               = Depths
+|class                  = Paironormal
+|egg                    = {{Egg|STRingmaster}}
+|msm portrait           = STRingmaster (Major)
+|msm portrait 2         = STRingmaster (Minor)
+|release date           = 2026-10-28
+|release version        = 5.7.4
+|island(s)              = {{IslandsList|Paironormal Carnival}}
+|available              = Level 22
+|beds required          = 8
+|size                   = 4x4
+|breeding               = {{BreedingCombosInfobox}}
+|breeding time          = {{BreedingTime}}
+|enhanced time          = {{EnhancedBreedingTime}}
+|boosted time           = <!-- intentionally blank. -->
+|enhanced+boosted time  = <!-- intentionally blank. -->
+|fuguing time           = {{BreedingTime}}
+|fuguing fail time      = 22h
+|buying price gem       = 5,000
+|fuguing price starpower= 800
+|selling price coin     = 3,750,000 (Unpaired)<br>7,500,000 (Paired)
+|placement xp           = 1,760,000
+|limit                  = 1
+|monster names          = {{List|infobox=True|Barnam|Cho'Roosch|DiZz|Do'Montio|Hatoresu|Hokhol|Kakkul|Law'Karht|O'teur|Ostroketto|TAHPOTTE|YeltZap}}
+|first discovered       = '''Major & Minor:''' [[Department of Monstrous Anomalies|DOMA]]
+}}
+{{Quote|Not all Monsters are first discovered by Monster-Handlers or their Helpers. In the case of the STRingmaster, that dubious honor fell... erm, falls... or, will fall?!... to a well-intentioned but ultimately bumbling organization from the human world called the [[Department of Monstrous Anomalies]] (DOMA). Puzzled? We'll explain. The [[Paironormal Carnival|Carnival]]'s paramount powerhouse has spent lifetimes playfully taunting and provoking the agents of DOMA, who long remained ignorant of its true nature. Reports theorized that the STRingmaster was the Possession [[Paironormal Monsters|Paironormal]], little more than the Carnival [[Critters|critter]] indwelling a lumbering mishmash of instruments and debris from the island's orbit. However, the STRingmaster is more - so much more. Its name gives us a clue: the capitalized S and T are actually initialisms for space and time; ergo, the SpaceTime Ringmaster. It is the Entanglement Paironormal, gifted (some might say cursed) with an inescapable connection to the many timelines and universes of reality. The STRingmaster has learned to subtly manipulate this talent when it combines it with music - the guitar-like instrument it brandishes helps channel the power with a technique called STRing theory. Much like strings can get entangled, use of the STRingmaster's spacetime subversion sometimes fuses the guitar with its own body, resulting in the Monster's unsettling Minor form. This temporal power has been exercised variously throughout history - an [[Encapsulator|ancient piece]] of [[Monster World]] technology ([[Time Machine|later repurposed]] for the modern age), as well as the Carnival's own [[Centri-Fugue]], are believed to be its handiwork. The Monster is even suspected of tampering with timelines, passing back and forth between the past, the present, and even the future. It remains to be seen how the STRingmaster will next utilize its power, but all we can hope for in the meantime is that this formidable figure will continue to cast a favorable gaze upon all of our realities.|Monster Bio}}
+
+==Description==
+'''STRingmaster''' is a Quad-Element [[Paironormal Monsters|Paironormal]] Monster found on [[Paironormal Carnival]]. It was added alongside [[bb$ynth]], [[bb$ervo]], [[Epic Withur]], [[Terrene Sol]], and [[Bishop Mi]] on October 28th, 2026, during [[version 5.7.4]]. It is best obtained by breeding [[Jerm]] and [[Shhimmer]]. By default, its breeding time is 2 days and 19 hours. As a Quad-Element Paironormal, STRingmaster has excellent [[Starpower]] production, but you are limited to only having one of it. The [[Goals|Goal]] for placing your first STRingmaster rewards the player with 30 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample (Major): [[File:STRingmaster (Major) Memory Sample.mp3]]
+
+Audio Sample (Minor): [[File:STRingmaster (Minor) Memory Sample.mp3]]
+
+Voice actor: TBA<br>
+Performer: TBA<br>
+Instrument: Acoustic Guitar
+
+STRingmaster's contribution to the song is an acoustic guitar and a high-pitched vocal with laughing and trilling. In its Major form, its laughs are somewhat melodic, while in its Minor form, they sound akin to cackles. In addition, it produces more solo notes in said Minor form when playing its instrument, with some delays and dissonance near its last track.
+
+==Breeding==
+'''STRingmaster''' can be bred using Monsters that combine to provide the following elements; [[Control Element|Control]] ({{Control}}), [[Hoax Element|Hoax]] ({{Hoax}}), [[Ruin Element|Ruin]] ({{Ruin}}), and [[Depths Element|Depths]] ({{Depths}}), without repeating any.
+{{BreedingCombo|Scallyrags|Vawk|Top}}
+{{BreedingCombo/Entry|Raqsoun|The Inflatterer}}
+{{BreedingCombo/Entry|eRmA gUrDy|Dakktyl|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success for getting a STRingmaster instead of one of the parents as the outcome:
+{{BreedingCombo|Jerm|Shhimmer|Top}}
+{{BreedingCombo/Entry|Galymph|Arcorina}}
+{{BreedingCombo/Entry|Unklaw|Owlesque}}
+{{BreedingCombo/Entry|Illoost|Hairionette|End}}
+:''Of these, [[Jerm]]+[[Shhimmer]] is the best combination, as it has the shortest wait time per failed attempt.''
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/End}}
+
+==Statistics==
+{{IncomeHeader|Starpower}}
+====Major Paironormal Carnival====
+{{IncomeTable/Starpower
+|5|15|10
+|5.2|15.6|10
+|5.4|16.2|10
+|5.6|16.8|11
+|5.8|17.4|11
+|6|18|12
+|6|18|12
+|6.4|19.2|12
+|6.6|19.8|13
+|6.8|20.4|13
+|7|21|14
+|7.2|21.6|14
+|7.4|22.2|14
+|7.6|22.8|15
+|7.8|23.4|15
+|8|24|16
+|8.2|24.6|16
+|8.4|25.2|16
+|8.6|25.8|17
+|9|27|18
+}}
+
+====Minor Paironormal Carnival====
+Minor STRingmaster, like all other minor Paironormals on [[Paironormal Carnival]] Minor Mode, will produce [[Wildcards]] ({{Wildcards}}), with the chances of producing a Wildcard per day increasing by adding more Quad-Element Monsters to the group.
+{{IncomeTable/Wildcard|8.5|12.5<ref>Although only ''one'' STRingmaster can be obtained, some conditions may result in having two, giving the listed chance %</ref>}}
+
+===Feeding Monsters===
+{{Feeding|176}}
+
+==Gallery==
+===In-Game===
+====Major====
+<gallery>
+STRingmasterIdle (Major).gif|[[Idle Animations|Idle animation]]
+MutedSTRingmaster (Major).gif|[[Mute]]d STRingmaster
+STRingmaster Discovery Screen (Major).png|[[Discovery Screens|Discovery screen]]
+Sticker 29 (Winter Stickerland).png|Sticker 29 (Winter Stickerland)
+</gallery>
+====Minor====
+<gallery>
+STRingmasterIdle (Minor).gif|[[Idle Animations|Idle animation]]
+MutedSTRingmaster (Minor).gif|[[Mute]]d STRingmaster
+STRingmaster Discovery Screen (Minor).png|Discovery Screen
+Sticker 30 (Winter Stickerland).png|Sticker 30 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+STRingmaster Concept Art.png|Concept art
+STRingmaster Concept Art 2.png|Concept art 2
+</gallery>
+===Other===
+<gallery>
+STRingmaster Release Promo.png|Release Promo
+STRingmaster (Major & Minor).png|Both forms of STRingmaster together.
+</gallery>
+
+==Notes==
+*STRingmaster is the first Monster:
+**to start with more than one capital letter in its name.
+**as a Quad Element Monster to have a limit when placed onto an Island (unlike most Quads, you can only have one), and to take up a 4x4 grid space.
+***STRingmaster is also the first (and so far only) limited Monster to be part of a class that is usually unlimited, and the first limited Monster to be obtained via breeding.
+***STRingmaster is also the only Paironormal that uses the 4x4 Paironormal Projection.
+**that requires more than 100 million [[Treats]] to be fed up to Level 20.
+**that takes up a 4x4 grid space to be obtained via breeding. The [[Wubbox|Wubboxes]] and [[Titansouls]] are all bought directly from the Market, and [[BeMeebEth]] is obtained through [[Synthesizer|a different method]].
+*STRingmaster is the second monster to have a First Discoverer that's not been discovered by ''The Handler-Helper Community'' nor any of the players itself. The first was [[T-Pirainha]].
+*STRingmaster is the last common Paironormal Monster to be added to the game.
+*STRingmaster has the highest food intake in the game, requiring 125,615,414 total Treats to reach level 20.
+*STRingmaster's name is a portmanteau of "string", "ringmaster", and "ST" as initials for "Space-Time".
+*Like the [[Psychic Element|Psychic Monsters]] and [[BeMeebEth]], STRingmaster was released during the video submission of Play Your Part.
+**This marks the third time a [[Contests#Play Your Part (2015, 2019, 2024)|Play Your Part]] contest revealed Monster(s), the first being the [[Psychic]] Monsters (and by extension, the [[Magical Monsters]]<nowiki/> as a whole) in the [[Fire Frontier]] Play Your Part and [[BeMeebEth]] on [[Ethereal Workshop]].
+*STRingmaster was first teased through the "Analyst & Quantization Reports" section of the [[Department of Monstrous Anomalies|D.O.M.A]] website. The [https://doma.company/report-ma4222xx.html sixth report]'s title, "'''Calabi-Yau'''", when combined with the file's type "'''Manifold'''", refers to the [[wikipedia:Calabi–Yau_manifold|Calabi-Yau manifold]]. In addition, the report features a bunch of math equations with the values '''S''' and '''T''', referring to the abbreviation within its name.
+**When its report first released, the official DOMA website changed in appearance, with a red and white striped backdrop and countdown added. Upon further inspection, it's labelled "[[wikipedia:World_line|wordlines]]". In addition, there a gif behind the website's design with the filename "STRing".
+**However, its instrument is completely different from what was proposed in the 6th report. Said report has the number "4222xx" in the URL. Instruments classified under the Hornbostel-Sachs number 422.2 are reedpipes with single reeds, which include the clarinet, the bagpipes, the octavin, the saxophone, the sneng, the tárogató, and the zummara.
+***Due to STRingmaster’s nature of messing with DOMA, this could be intentional.
+*It is heavily implied that STRingmaster created the [[Encapsulator]] and the [[Centri-Fugue]].
+*In promotional material, STRingmaster's name uses the pre-2023 font instead of the current one (OpenDyslexic).
+**This was done intentionally due to STRingmaster's relation with time travel.
+*The theorized title for {{PAGENAME}} is actually a reference to its development, wherein it was originally meant to be the "Possession Paironormal" before evolving into its current title of the "Entanglement Paironormal".<ref>https://www.youtube.com/watch?v=zoFT9z2rdr4&t=461s</ref>
+*The [[Critters|Critter]] that Major STRingmaster interacts with, despite, at first glance, looking like it is from the Minor mode of Paironormal Carnival, takes on the appearance of the Major critter flipped upside down, noted by the starry eyes being on the bottom and the oval eyes on the top. 
+**Minor STRingmaster's hat is similar to the critter of the Major mode.
+*STRingmaster is made up of parts that you can find on the [[Paironormal Carnival]] map.
+*As revealed by Monster-Handler Matt on Former Monster-Handler Eric's 2026 Extra Life livestream, STRingmaster was originally known as "STRingleader" during development.
+*STRingmaster's gloves are a reference to old cartoon characters created in the early 20th century, like Mickey Mouse.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Paironormal|Quad}}
+
+[[Category:4x4 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Common Monsters]]
+[[Category:Control Element]]
+[[Category:Depths Element]]
+[[Category:Endemic Monsters]]
+[[Category:Hoax Element]]
+[[Category:Paironormal Carnival]]
+[[Category:Paironormal Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Ruin Element]]
+[[ru:Инспектор Манежа]]
+[[Category:Instrumental Monsters]]
+[[Category:Vocalist Monsters]]

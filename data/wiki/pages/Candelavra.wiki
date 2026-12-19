@@ -1,0 +1,225 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Candelavra
+|image                = <gallery>
+Candelavra.png|Normal
+Candelavra (Vessel).png|Vessel
+</gallery>
+|element1             = Air
+|element2             = Plant
+|element3             = Earth
+|element4             = Water
+|element5             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Candelavra}}
+|msm portrait         = Candelavra
+|clubbox portrait     = Candelavra
+|release date         = 2022-08-03
+|release version      = 3.6.0 (288)
+|island(s)            = {{IslandsList|Fire Haven|Amber Island}}
+|act(s)               = *[[LVX LVMENZ]]
+|available            = Level 9
+|beds required        = 5
+|size                 = 2 x 2
+|breeding time        = {{BreedingTime}} 
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Repatillo|Boskus|Wynq|Bowhead|Smunkit|Freed Thing|The Thunker}}
+|liked by             = {{LikesList|Ziggurab|Phangler|Wynq|Tuskski|Rare Candelavra|Rare Kayna|Rare Woolabee|Rare Edamimi|Rare Tiawa|Epic Phangler|Epic Rootitoot|Epic Yelmut|Epic Flum Ox}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 500
+|buying price relics 2= '''Amber:'''<br>40
+|discount price relics= '''50% Off<br>(Haven):'''<br>250
+|fill price gem       = 1,800
+|fill price wildcard  = 118
+|selling price coin   =  1,125,000<br>'''50% Off'''<br>562,500
+|selling price relic  = '''Amber:'''<br>20
+|costumes             = {{CostumesList|Gobbley Idolater|Drift Diva|Metro Flapper}}
+|placement xp         = 360,000
+|monster names        = {{List|infobox=True|Beaca|Chandler|Flamba|Luma|Tapera|Therma|Wick}}
+|first discovered     = Dichi
+|dawn of fire version = {{Imagelink/DoF|Candelavra|Young}}
+|rare version         = {{Imagelink|Rare Candelavra}}
+|epic version         = {{Imagelink|Epic Candelavra}}
+}}
+{{Quote|The strong amalgam of five precious [[Elements]] is what creates the fierce flame shining elegantly atop Candelavra's opulent frame. In particular, the blue flame signet set in the forehead of the [[Fire Element|Fire]] [[:Category:Quint Element Monsters|Top Boss]] represents the figurative 'complete combustion' of this Monster's indomitable spirit. If ever a Monster feels adrift in the vast macrocosm of the Monster World, it need only gaze upon the horizons for the warm flame of Candelavra, and let it be the shining beacon that guides them to their destination, wherever that may be.|Monster Bio}}
+
+==Description==
+'''Candelavra''' is a Quint-Element [[Fire Monsters|Fire Monster]] that is found on [[Fire Haven]] and [[Amber Island]]. It was added alongside [[Tiawa]] on August 3rd, 2022, during [[version 3.6.0]]. As a Quint-Element Fire Monster on Fire Haven, Candelavra is only available at select times. When available, it is obtained by purchasing in the Market for 500 Relics ({{Relics}}). By default, its incubation time is 3 days and 8 hours long. As a Quint-Elemental, Candelavra has excellent Coin production, although it is less efficient per bed than [[Tring]]. The [[Goals|Goal]] for placing your first Candelavra rewards the player with 250,000 Coins ({{Coins}}) and 5 Relics ({{Relics}}).
+
+On [[Amber Island]], Candelavra is only available at select times. When available, it is obtained by purchasing in the Market for 40 Relics {{Relics}} as a Vessel, which then can be revitalized by zapping eggs into it. As a Fire Quint-Elemental, Candelavra has a superb Relic production.
+
+Candelavra can also be found in the [[Clubbox]], being one of the performers of the [[LVX LVMENZ]] Act. It will already be present on the stage when first starting the Act.
+
+Unlike in [[My Singing Monsters: Dawn of Fire]], Candelavra ''cannot'' be obtained through breeding.
+
+==Song==
+Sound samples: 
+
+Amber Island (Memory Sample): [[File:Candelavra Memory Sample.mp3]]
+
+LVX LVMENZ (Drift Diva): [[File:Candelavra LVX LVMENZ Sample (Drift Diva).mp3]]
+
+LVX LVMENZ (Metro Flapper): [[File:Candelavra LVX LVMENZ Sample (Metro Flapper).mp3]]
+
+Instrument: Female choir (Fire Haven, Amber Island)
+
+Voice actor: Unknown ([[Clubbox]])
+
+Candelavra sings in a manner similar to a synthesised female choir. On [[Amber Island]], it sings alongside [[Flum Ox]], [[Krillby]], [[Rootitoot]], [[Drummidary]], [[Gnarls]], and [[Boskus]] in the beat drop.
+
+On [[Fire Haven]], it sings alongside [[Kayna]], [[Tweedle]], and [[Glowl]]. It starts singing during [[Rare Wubbox]]'s part and continues on from there, but then stops at the very end when [[Gobbleygourd]] starts to sing.
+
+On [[LVX LVMENZ]], instead of it being a synthesized female choir, it sings in a more human-like matter, with autotune and effects.
+
+{{VSTHeader}}
+VST: Padshop<br>
+Path: Factory<br>
+Preset: Glory Oohs
+
+==Likes==
+{{MonsterLikes|Candelavra|Repatillo|9||Boskus|9|{{LikesIslands|Amber Island}}|Wynq|9|{{LikesIslands|Amber Island}}|Bowhead|9|{{LikesIslands|Amber Island|mystery=true}}|Smunkit|11|{{LikesIslands|Fire Haven}}|Freed Thing|14|{{LikesIslands|Fire Haven}}|The Thunker|30|{{LikesIslands|Fire Haven|mystery=true}}}}
+
+''Note: All of Candelavra's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Candelavra's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Candelavra|Phangler|{{LikesIslands|Amber Island}}|Wynq|{{LikesIslands|Amber Island}}|Ziggurab|{{LikesIslands|Amber Island}}|Tuskski|{{LikesIslands|Amber Island}}|Rare Candelavra||Rare Kayna|{{LikesIslands|Amber Island}}|Rare Woolabee|{{LikesIslands|Amber Island}}|Rare Edamimi|{{LikesIslands|Amber Island}}|Rare Tiawa|{{LikesIslands|Amber Island}}|Epic Phangler|{{LikesIslands|Amber Island}}|Epic Rootitoot|{{LikesIslands|Amber Island}}|Epic Yelmut|{{LikesIslands|Amber Island}}|Epic Flum Ox|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Gobbley Idolater|Feast-Ember}}||35 {{Diamonds}}||65,625 {{Coins}}<br>1 {{Relics}}||November 13th, 2024<br>{{Version|4.5.2}}
+|-
+|{{Imagelink|{{PAGENAME}}|Drift Diva}}||Redeem in the [[Mailbox]] when [[LVX LVMENZ]] is active||183,500 {{Coins}}<br>1 {{Relics}}||July 15th, 2026<br>{{Version|5.5.0}}
+|-
+|{{Imagelink|{{PAGENAME}}|Metro Flapper}}||Reach Hype level 16 in [[LVX LVMENZ]]||183,500 {{Coins}}<br>1 {{Relics}}||July 15th, 2026<br>{{Version|5.5.0}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Tring|1|Sneyser|1|Gloptic|1|Blow't|1|Pladdie|1|Plinkajou|1|Barrb|1|Floogull|1|Whaddle|1|Woolabee|1|Repatillo|1|Rootitoot|1|Sooza|1|Thrumble|1|Ziggurab|1|Wynq|1|Rooba|1|TooToo|1|Uuduk|1|Bridg-it|1|Periscorp|1|Banjaw|1|Fiddlement|1|Clavi Gnat|1|Wimmzies|1|Glowl|3|Flowah|3|Stogg|3|Phangler|3|Boskus|3|Yuggler|1|Hawlo|1|Pluckbill|1|Kayna|2}}
+{{DiamondFilling|Amber|1,800|118}}
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire Haven====
+{{IncomeTable|Coins
+|25|31|37|43|50|23,123
+|39|48|58|68|78|36,336
+|60|75|90|105|120|56,156
+|79|98|118|138|158|74,324
+|98|122|147|171|196|92,492
+|117|146|175|204|234|110,660
+|136|170|204|238|272|128,828
+|157|196|235|274|314|148,648
+|176|220|264|308|352|166,816
+|195|243|292|341|390|184,984
+|214|267|321|374|428|203,152
+|233|291|349|407|466|221,320
+|254|317|381|444|508|241,140
+|273|341|409|477|546|259,308
+|292|365|438|511|584|277,719
+|307|383|460|537|614|291,605
+|319|398|478|558|638|303,153
+|328|410|492|574|656|311,823
+|335|418|502|586|670|318,184
+|339|423|508|593|678|321,684
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.16|2.70|3.24|3.78|4.32|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.74|3.43|4.11|4.80|5.48|3
+|2.84|3.55|4.26|4.97|5.68|4
+|2.94|3.68|4.41|5.15|5.88|4
+|3.04|3.80|4.56|5.32|6.08|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+|3.38|4.23|5.07|5.92|6.76|4
+|3.49|4.36|5.24|6.11|6.98|4
+|3.61|4.51|5.42|6.32|7.22|4
+|3.74|4.68|5.61|6.55|7.48|5
+|3.87|4.84|5.81|6.77|7.74|5
+|4.00|5.00|6.00|7.00|8.00|5
+|4.15|5.19|6.23|7.26|8.30|5
+|4.29|5.36|6.44|7.51|8.58|5
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+CandelavraIdle.gif|[[Idle Animations|Idle animation]]
+MutedCandelavra.gif|[[Mute]]d Candelavra
+Candelavra Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Wild Fires Sale Promo (May 2024).png|[[Mimic]] disguised as Candelavra
+</gallery>
+===Stickers===
+<gallery>
+Sticker 159 (Stick(l)er for Detail).png|Sticker 159 (Stick(l)er for Detail)
+Sticker 124 (Winter Stickerland).png|Sticker 124 (Winter Stickerland)
+Sticker 128 (Winter Stickerland).png|Sticker 128 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Candelavra Concept Art.png|Concept Art
+</gallery>
+===Parodies===
+<gallery>
+Sleeping Beauty Film Parody.jpg|A ''[[wikipedia:Sleeping Beauty (1959 film)|Sleeping Beauty]]'' parody.
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Candelavra (8.26.23).jpg|Candelavra presenting the Monsterple Choice pop quiz
+Pop Quiz - Candelavra (8.6.22).jpg|Candelavra presenting another Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Candelavra's name seems to be a portmanteau of "candelabra" and "lava."
+*Candelavra was the first [[:Category:Quint Element Monsters|Quint-Element Monster]] to appear in both the original game and [[My Singing Monsters: Dawn of Fire|DoF]].
+*Candelavra requires the most eggs out of all the [[Fire Monsters]] on [[Amber Island]].
+**It requires the egg of every Monster with the [[Fire Element]], including [[Kayna]].
+*When Candelavra was first released, its vessel's symbols were in the wrong order.
+*Even though it's the Fire Quint, it has [[Water Island]]'s Elements plus Fire. This is because there is one less Natural Island than the Elements in Dawn of Fire (unless you count [[Fire Haven]], which is not a Natural Island, but does have four of Candelavra's Elements and Candelavra itself).
+**Candelavra having Water Island's Elements is accurate, as Water Island lacks the [[Cold Element]], and Fire is the "opposite" Element of Cold, despite the amount of Fire Monsters (every Monster that shares [[Boskus]]' Elements, either Fire or Magical) that have the Cold Element.
+*A group of Candelavras is called a mint. This is shown in [[Rare Candelavra]]'s bio.
+*Candelavra is significantly louder on [[Fire Haven]] than on [[Amber Island]].
+*Prior to [[version 4.1.4]], the flames on Candelavra's hands were less visible. This was changed to be more noticeable, alongside [[Rare Candelavra|its Rare variant]].
+*Being the Fire Quint, Candelavra represents the Fire Element most prominently in its appearance, despite it having [[Water Island]]'s Elements.
+**As of now, Candelavra is also the only Quint to be on an Island that appropriately matches both its Element ''and'' its appearance, that being Fire Haven.
+*Candelavra and Drummidary are the only Quint-Element Monsters to not be on the Magical Island that's in replace of the its Outer Island(s). This is likely because in [[Dawn of Fire]], Candelavra is on two Outer Islands instead of one, those being [[Party Island]] and [[Space Island]].
+*Candelavra is first seen and/or heard using its voice besides a synthesized choir in the video, "My Singing Monsters - Feast-Ember 2024," specifically at the 24-second mark.
+*None of the Natural Islands are required to revitalize Candelavra on Amber Island, not taking into account the fact Natural Islands are required for the Fire Islands, and in turn Magical Islands.
+*Candelavra, as well as Drummidary, are the only Quint-Element Monsters to be discovered and known to the Monster World before the release of Amber Island.
+*Despite only releasing on Fire Haven in-game in Feast-Ember 2023, it, as well as all other fire monsters, still lived on Fire Haven and the living core before then canonically.
+
+{{Navbox Monsters|Fire|Quint}}
+[[Category:2x2 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Air Element]]
+[[Category:Amber Island]]
+[[Category:Clubbox]]
+[[Category:Earth Element]]
+[[Category:Fire Element]]
+[[Category:Fire Haven]]
+[[Category:Fire Monsters]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Plant Element]]
+[[Category:Quint Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Element]]
+[[ru:Канделявра]]

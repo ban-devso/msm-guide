@@ -1,0 +1,208 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Plant
+|element2                 = Water
+|element3                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2020-05-08
+|release version          = 2.3.9 
+|clubbox portrait         = {{PAGENAME}}
+|island(s)                = {{IslandsList|Psychic Island|Amber Island|Mirror Psychic Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|act(s)                   = [[Albuquirky!]]
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Rootitoot|Whaddle|Sneyser|Wynq|Fuzzle Tree|Stritch Skin|Pipes of Cicado}}
+|liked by                 = {{LikesList|Oaktopus|Glowl|Sooza|Woolabee|Wynq|Rare Floogull|Rare PongPing|Rare Candelavra|Epic Kayna|Epic Boskus|Epic Barrb|Epic Flum Ox}}
+|buying price gem         = 500
+|buying price starpower   = 5,000
+|discount price starpower = '''50% Off:'''<br>2,500
+|unlock price key         = 3
+|unlock price relic       = 2-12
+|selling price coin       = 375,000
+|selling price relic      = '''Amber:'''<br>15
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Daucus|Joosser|Karotine|Laytoos|Phloem|Starrch|Taptoot|Tooburr|Xylem|Zanaho}}
+|costumes            = {{CostumesList|Oompah Reedy|Wired Soundboard|Clubhouse Craftwork}}
+|first discovered         = Finn
+|regular version          = {{Imagelink|Rootitoot}}
+|epic version             = {{Imagelink|Epic Rootitoot}}
+}}
+{{Quote|Rare Rootitoot loves to radiate a healthy glow, but too many roastings in its tanning bed have caramelized it to a golden orange shade quite unlike that of its [[Rootitoot|Common cousin]]! Nonetheless, the Fiery-hued Rare is rolling with its new look and embracing the root veggie vibe with a leafy do. As they always say, Rare Rootitoots are good for your eyes!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Psychic Island]] and [[Amber Island]]. It was added on May 8th, 2020 during [[Version 2.3.9]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Flowah]] and [[Toe Jammer]]. By default, its breeding time is 1 day, 2 hours, and 30 minutes long. As a Fire Triple-Elemental, {{PAGENAME}} has a fairly high Coin production, though [[Gloptic]] is recommended.
+
+On [[Amber Island]], {{PAGENAME}} can only be obtained by successfully evolving a Common [[Rootitoot]] that is at least level 4 via the [[Crucible]]. Its successful evolution time is 1 day, 2 hours, and 30 minutes long.
+
+{{PAGENAME}} can also be found in the [[Clubbox]], being one of the performers of the [[Albuquirky!]] Act. It is the second performer unlocked, obtained after completing the Hype bar on Level 2.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+=== Clubbox ===
+Instrument: Clarinet/Synthesized flute/Piccolo
+
+Albuquirky! Sample (Oompah): [[File:Rare Rootitoot Albuquirky! Sample (Oompah Reedy).mp3]]
+
+Albuquirky! Sample (Wired): [[File:Rare Rootitoot Albuquirky! Sample (Wired Soundbored).mp3]]
+
+Albuquirky! Sample (Clubhouse): [[File:Rare Rootitoot Albuquirky! Sample (Clubhouse Craftwork).mp3]]
+
+As heard in "Albuquirky!", Rare Rootitoot plays a clarinet-like sound. The "Wired" costume creates synthesized flute sounds, and the "Clubhouse" costume sounds like a piccolo.
+
+The VSTs for Rare Rootitoot in the Clubbox Act “Albuquirky!” have not been found yet but they could be live recordings.
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as Common [[Rootitoot]]. The combinations are:
+{{BreedingCombo|Oaktopus|Kayna|Top}}
+{{BreedingCombo/Entry|Flowah|Toe Jammer}}
+{{BreedingCombo/Entry|Phangler|Potbelly|End}}
+Any kind of breeding attempt which includes a Common [[Rootitoot]] may fail, and give a {{PAGENAME}} as a result instead of the Common Rootitoot. This includes all of the breeding combinations that can't ever work in the usual way. In particular:
+{{BreedingCombo|Rootitoot|Gloptic}}
+''(Best choice, 100% chance of a Rootitoot if [[Hairionette]] is unavailable)''
+{{BreedingCombo|Rootitoot|Toe Jammer}}
+''(Good choice, if [[Toe Jammer]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or [[Celestials|Celestial]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Fire}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Rootitoot|9||Whaddle|9|{{LikesIslands|Amber Island}}|Wynq|9|{{LikesIslands|Amber Island}}|Sneyser|9|{{LikesIslands|Amber Island|mystery=true}}|Fuzzle Tree|13|{{LikesIslands|Psychic Island}}|Stritch Skin|6|{{LikesIslands|Psychic Island}}|Pipes of Cicado|10|{{LikesIslands|Psychic Island|mystery=true}}}}
+
+''Note: On Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rare Rootitoot|Oompah Reedy}}||Reach Hype level 1 in Albuquirky!||183,500 {{Coins}}<bR>1 {{Relics}}||December 9th, 2026<br>{{version|5.8.0}}
+|-
+|{{Imagelink|Rare Rootitoot|Wired Soundbored}}||Reach Hype level 17 in Albuquirky!||183,500 {{Coins}}<bR>1 {{Relics}}||December 9th, 2026<br>{{version|5.8.0}}
+|-
+|{{Imagelink|Rare Rootitoot|Clubhouse Craftwork}}||Reach Hype level 23 in Albuquirky!||183,500 {{Coins}}<bR>1 {{Relics}}||December 9th, 2026<br>{{version|5.8.0}}
+|}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Psychic Island====
+{{IncomeTable|Coins
+| 17| 21| 25| 29| 34|  8,895
+| 27| 33| 40| 47| 54| 13,978
+| 42| 52| 63| 73| 84| 21,602
+| 56| 70| 84| 98|112| 28,591
+| 70| 87|105|122|140| 35,580
+| 84|105|126|147|168| 42,569
+| 98|122|147|171|196| 49,558
+|113|141|169|197|226| 57,182
+|127|158|190|222|254| 64,171
+|141|176|211|246|282| 71,160
+|155|193|232|271|310| 78,149
+|169|211|253|295|338| 85,138
+|184|230|276|322|368| 92,762
+|198|247|297|346|396| 99,751
+|212|265|318|371|424|106,833
+|223|278|334|390|446|112,175
+|232|290|348|406|464|116,617
+|239|298|358|418|478|119,952
+|244|305|366|427|488|122,399
+|247|308|370|432|494|123,745
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.05|2.56|3.08|3.59|4.10|2
+|2.20|2.75|3.30|3.85|4.40|2
+|2.27|2.84|3.41|3.97|4.54|2
+|2.35|2.94|3.53|4.11|4.70|3
+|2.43|3.04|3.65|4.25|4.86|3
+|2.52|3.15|3.78|4.41|5.04|3
+|2.61|3.26|3.92|4.57|5.22|3
+|2.70|3.38|4.05|4.73|5.40|3
+|2.80|3.50|4.20|4.90|5.60|3
+|2.89|3.61|4.34|5.06|5.78|3
+|3.00|3.75|4.50|5.25|6.00|4
+|3.10|3.88|4.65|5.43|6.20|4
+|3.21|4.01|4.82|5.62|6.42|4
+|3.32|4.15|4.98|5.81|6.64|4
+|3.43|4.29|5.15|6.00|6.86|4
+|3.55|4.44|5.33|6.21|7.10|4
+|3.68|4.60|5.52|6.44|7.36|4
+|3.81|4.76|5.72|6.67|7.62|5
+|3.94|4.93|5.91|6.90|7.88|5
+|4.08|5.10|6.12|7.14|8.16|5
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1|Adult Furnoss|1|Adult Blasoom|1|Adult Syncopite|1|Adult Scaratar|1|Adult Plixie|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareRootitootIdle.gif|[[Idle Animations|Idle animation]]
+RareRootitootEvolution.gif|[[Evolution]] animation
+MutedRareRootitoot.gif|[[Mute]]d Rare Rootitoot
+Rare Rootitoot Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Rootitoot Release Promo.png|Release Promo
+Rare Trio Rare Shrubb, Congle, Rootitoot 2024.png|Rare Trio featuring Rare Shrubb, Rare Congle, and Rare Rootitoot
+</gallery>
+===Stickers===
+<gallery>
+Sticker 83 (Sticker Symphony).png|Sticker 83 (Sticker Symphony)
+Sticker 144 (Winter Stickerland).png|Sticker 144 (Winter Stickerland)
+Sticker 148 (Winter Stickerland).png|Sticker 148 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Rare Rootitoot Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the first Rare Triple-Element Monster to appear on a [[Magical Islands|Magical Island]].
+*{{PAGENAME}} resembles a carrot.
+**The leaves of the {{PAGENAME}} that are supposed to look like hair are actually from the [[Ginormous Carrot]] Decoration.
+*The teaser for {{PAGENAME}} showed a supernova occurring on [[Psychic Island]].
+*Rare Rootitoot is the first Variant monster to play a different instrument in a [[Clubbox]] Act unlike their original.
+*Rare Rootitoot is the second Monster to play the Clarinet instrument. The first being [[Owlesque]] who plays the bass clarinet.
+
+{{Navbox Monsters|Fire|Triple|Rare}}
+[[Category:Plant Element]]
+[[Category:Water Element]]
+[[Category:Fire Element]]
+[[Category:Psychic Island]]
+[[Category:Amber Island]]
+[[Category:Rare Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Fire Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:StarShop]]
+[[ru:Корнедуд#Редкий]]
+[[Category:Clubbox]]
+[[Category:Monsters with Costumes]]

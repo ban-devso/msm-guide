@@ -1,0 +1,157 @@
+{{Infobox Monster
+|title                = Rare Jeeode
+|image                = Rare Jeeode.png
+|element1             = Crystal
+|class                = Rare
+|subclass             = Ethereal
+|egg                  = {{Egg|Rare Jeeode}}
+|msm portrait         = Rare Jeeode
+|release date         = 2016-09-16
+|release version      = 2.0.0
+|island(s)            = {{IslandsList|Water Island|Ethereal Island|Mirror Water Island|Crystal Islet}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = '''Water:'''<br>{{BreedingTime}}<br>'''Ethereal/Crystal:'''<br>{{BreedingTime|Rare Jeeode|ethereal}}
+|enhanced time        = '''Water:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Jeeode|ethereal+enhanced}}
+|boosted time         = '''Water:'''<br>{{BreedingTime|Rare Jeeode|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Jeeode|ethereal+boosted}}
+|enhanced+boosted time= '''Water:'''<br>{{BreedingTime|Rare Jeeode|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Rare Jeeode|ethereal+enhanced+boosted}}
+|likes                = {{LikesList|Jeeode|Rare Boodoo|Rare Flasque|Rare Gaddzooks|Bottomless Pit|Babayag Tower|Wild Bagpipe}}
+|liked by             = {{LikesList|Dragong|Rare Boodoo|Rare X'rt}}
+|buying price gem     = '''Water/Crystal:'''<br>1,500
+|buying price gem 2   = '''Ethereal:'''<br>1,900
+|selling price coin   = '''Water:'''<br>1,125,000
+|selling price shard  = '''Ethereal/Crystal:'''<br>200
+|placement xp         = 375,000
+|monster names        = {{List|infobox=True|Anoot|Clorum|Druhn|Fuco|Keptis|Nervana|Panopp|Peez|Simitiere|Ssilb|Sssok|Zartruh|Zeena}}
+|first discovered     = MegaWatt
+|regular version      = {{Imagelink|Jeeode}}
+|epic version         = {{Imagelink|Epic Jeeode}}
+}}
+{{Quote|In the pursuit of pure impartiality, the Rare Jeeode has achieved near-perfection. Its commitment to resolving conflicts between fellow monsters is so strong, it even endows fragments of itself with all-seeing eyes. Perhaps this is taking the idea of 'seeing' both sides of story too literally. They can, at times, be a little creepy.|Monster Bio}}
+
+==Description==
+'''Rare Jeeode''' is a Single-Element [[Rarethereal|Rarethereal Monster]]. It was added alongside [[Rare Reebro]] on September 16th, 2016, during [[version 2.0]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding [[Shellbeat]] and a Triple-Element Monster. By default, its breeding time is 1 day, 21 hours, and 30 minutes long. Rare Jeeode has a great Coin production on Water Island that is bested by [[Water Island#Strategy|very few Monsters]]. It has Coin rates comparable with [[Rare Shellbeat]] to [[Epic Shellbeat]] depending on your Coin collection schedule.
+
+Rare Jeeode can either be [[Teleporting|teleported]] to [[Ethereal Island]] when fed to level 15, or bred there with any combination that would result in a Rare Jeeode. It will take 12 hours, 38 minutes, and 20 seconds to breed. Like all Rare Single-Element Ethereals, Rare Jeeode has excellent Shard production, bested only by Epic Monsters.
+
+On [[Crystal Islet]], Rare Jeeode is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. As a Single-Element Rarethereal, Rare Jeeode does not have a high shard production compared to other Monsters on Crystal Islet.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+Like all other Rares, '''Rare Jeeode''' is only available for breeding during short time periods announced in the game.
+
+===Breeding on Water Island===
+Like its Common counterpart, Rare Jeeode can be bred on [[Water Island]] using a combination of [[Shellbeat]] and a Triple-Element Monster. Possible combinations:
+{{BreedingCombo|Shellbeat|Reedling|Top}}
+{{BreedingCombo/Entry|Shellbeat|Spunge}}
+{{BreedingCombo/Entry|Shellbeat|Scups}}
+{{BreedingCombo/Entry|Shellbeat|Pummel|End}}
+
+Failed breeding results are one of the parent Monsters, or a normal Jeeode. Rare Jeeode's chances of breeding are less than the Common Jeeode's. Wishing Torches will increase the chance of success, and so will using high level Monsters. The [[Rare Monsters|Rare]] variant of any Monster can be used for breeding instead of the Common variant.
+
+===Breeding on Ethereal Island===
+On [[Ethereal Island]], breeding a [[Jeeode]] with any other Monster can result in a Rare Jeeode instead of a Common [[Jeeode]]. Note that it is better to breed Jeeode with another Single-Element Ethereal rather than a Double-Element Ethereal, as this gives less chance of getting a Double-Element Ethereal, which takes a long time to breed and incubate. Possible combinations:
+{{BreedingCombo|Jeeode|Ghazt|Top}}
+{{BreedingCombo/Entry|Jeeode|Grumpyre}}
+{{BreedingCombo/Entry|Jeeode|Reebro}}
+{{BreedingCombo/Entry|Jeeode|Humbug|End}}
+
+Once a Rare Jeeode is obtained, breeding it with a Common Jeeode to get more Rare Jeeodes will avoid getting Single-Element or Double-Element Ethereals in the way, as long as Rare Jeeode is still available.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|Rare Jeeode|Jeeode|9||Rare Boodoo|9|{{LikesIslands|Crystal Islet}}|Rare Flasque|19|{{LikesIslands|Crystal Islet}}|Rare Gaddzooks|19|{{LikesIslands|Crystal Islet|mystery=true}}|Bottomless Pit|18|{{LikesIslands|Water Island|Ethereal Island}}|Babayag Tower|15|{{LikesIslands|Water Island|Ethereal Island}}|Wild Bagpipe|7|{{LikesIslands|Water Island|Ethereal Island|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare Jeeode|Dragong|{{LikesIslands|Ethereal Island}}|Rare Boodoo|{{LikesIslands|Crystal Islet}}|Rare X'rt|{{LikesIslands|Crystal Islet}}}}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Water Island====
+{{IncomeTable|Coins
+|16|20|24|28|32|31,250
+|26|32|39|45|52|50,000
+|39|48|58|68|78|75,000
+|53|66|79|92|106|100,000
+|65|81|97|113|130|125,000
+|78|97|117|136|156|150,000
+|91|113|136|159|182|175,000
+|104|130|156|182|208|200,000
+|118|147|177|206|236|225,000
+|130|162|195|227|260|250,000
+|143|178|214|250|286|275,000
+|156|195|234|273|312|300,000
+|169|211|253|295|338|325,000
+|183|228|274|320|366|350,000
+|195|243|292|341|390|375,000
+|204|255|306|357|408|393,750
+|212|265|318|371|424|409,500
+|219|273|328|383|438|421,785
+|223|278|334|390|446|430,220
+|225|281|337|393|450|434,522
+}}
+====Ethereal Island====
+{{IncomeTable|Shards
+|3|3|4|5|6|31
+|4|5|6|7|8|50
+|6|7|9|10|12|75
+|8|10|12|14|16|100
+|10|12|15|17|20|125
+|13|16|19|22|26|150
+|14|17|21|24|28|175
+|16|20|24|28|32|200
+|18|22|27|31|36|225
+|20|25|30|35|40|250
+|23|28|34|40|46|275
+|24|30|36|42|48|300
+|26|32|39|45|52|325
+|28|35|42|49|56|350
+|30|37|45|52|60|375
+|31|38|46|54|62|393
+|32|40|48|56|64|409
+|33|41|49|57|66|421
+|34|42|51|59|68|430
+|34|42|51|59|68|434
+}}
+
+===Feeding Monsters===
+{{Feeding|20|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareJeeodeIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareJeeode.gif|[[Mute]]d Rare Jeeode
+Rare Jeeode Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Anniversary Month 2016 Rarethereal Rising.png|Rarethereal Rising promo, featuring tease of Rare Jeeode
+</gallery>
+===Other===
+<gallery>
+Anniversary Month 2016 Rarethereal Rising (Square).png|Rarethereal Rising promo, featuring tease of Rare Jeeode
+Rarethereal Research Rare Jeeode and Reebro.png|Rarethereal Research
+</gallery>
+
+==Notes==
+*After being voted to become available in 22nd October 2016, [https://www.facebook.com/MySingingMonsters/posts/876679462433394 a post surrounding the concept Jeeodes had been shown].
+*Rare Jeeode's egg is one of the only Eggs to have an eye. This trait is only shared with [[Epic Ghazt]]'s egg, who is coincidentally also an Ethereal.
+
+{{Navbox Monsters|Ethereal|Single|Rare}}[[Category:Rare Monsters]]
+[[Category:Crystal Element]]
+[[Category:Ethereal Island]]
+[[Category:Ethereal Monsters]]
+[[Category:Water Island]]
+[[Category:Single Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:5 Beds]]
+[[ru:Геода#Редкая]]
+[[Category:Crystal Islet]]

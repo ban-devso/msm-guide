@@ -1,0 +1,326 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title                = Ghazt
+|image                = Ghazt.png
+|element1             = Plasma
+|class                = Ethereal
+|egg                  = {{Egg|Ghazt}}
+|msm portrait         = Ghazt
+|clubbox portrait     = Ghazt
+|release date         = 2013-06-14
+|release version      = 1.1.6
+|island(s)            = {{IslandsList|Plant Island|The Colossingum|Ethereal Island|Composer Island|Mirror Plant Island|Plasma Islet}}
+|act(s)               = *[[Waveform]]
+|available            = Level 9
+|beds required        = 5
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = '''Plant:'''<br>{{BreedingTime}}<br>'''Ethereal/<br>Plasma:'''<br>{{BreedingTime|Ghazt|ethereal}}
+|enhanced time        = '''Plant:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Ghazt|ethereal+enhanced}}
+|boosted time         = '''Plant:'''<br>{{BreedingTime|Ghazt|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Ghazt|ethereal+boosted}}
+|enhanced+boosted time= '''Plant:'''<br>{{BreedingTime|Ghazt|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Ghazt|ethereal+enhanced+boosted}}
+|likes                = {{LikesList|Entbrat|Whisp|Blarret|Auglur|Flasque|Babayag Tower|Squeed Statue|Crumpler Tree}}
+|liked by             = {{LikesList|Arackulele|Bellowfish|Yooreek|Meebkin|Blarret|Gaddzooks|Auglur|Flasque|Whaill|Rare Ghazt}}
+|buying price gem     = '''Plant/Plasma:'''<br>1,000
+|buying price gem 2   = '''Colossingum:'''<br>1,050
+|buying price gem 3   = '''Ethereal:'''<br>1,500
+|buying price coin 4  = '''Composer:'''<br>2,000
+|discount price gem   = '''50% Off<br>(Plant):'''<br>500
+|discount price gem 2 = '''50% Off<br>(Ethereal):'''<br>750
+|discount price gem 3 = '''50% Off<br>(Colossingum):'''<br>525
+|dish-harmonization price shard = 4,000
+|selling price coin   = '''Plant/<br>Colossingum:'''<br>750,000
+|selling price shard  = '''Ethereal/<br>Plasma:'''<br>100
+|selling price coin 4 = '''Composer:'''<br>1,500
+|costumes             = {{CostumesList|GKO|Blinded with Science|1derland Lemonade|Seus-spicious|Med-Hiss-inal|Kinda Sketchy|Splashy Portalist|Flashy PLURalist|Steamy Aetherist}}
+|placement xp         = '''Plant:'''<br>375,000
+|placement xp 2       = '''Ethereal/<br>Plasma:''' <br>10,125
+|placement xp 3       = '''Composer:'''<br>150
+|monster names        = {{List|infobox=True|Aethuri-awl|Ailura|Astral|Crattler|Glowb|Klowder|Orbz|Plooo|Puttinz|Salaman|Seethroo|Skurm|Vibriss|Wyska|Xander}}
+|first discovered     = The Handler-Helper Community
+|rare version         = {{Imagelink|Rare Ghazt}}
+|epic version         = {{Imagelink|Epic Ghazt}}
+|composer version     = {{Imagelink|Ghazt|Composer}}
+}}
+{{Quote|The extraordinary Ghazt only manifests itself when conditions are absolutely perfect. Imbued with the [[Ethereal Monsters|Ethereal]] power of [[Plasma Element|Plasma]], its sleek frame and ability to become intangible are ideal for slipping in and out of places unnoticed. However, these traits also make it vulnerable to accidental interdimensional travel. It plays well with the other Monsters, but just like a cat, it sometimes prefers to be alone... or in the company of [[Ethereal Monsters|others of its kind]].|Monster Bio}}
+
+==Description==
+'''Ghazt''' is a Single-Element [[Ethereal Monsters|Ethereal Monster]] with the [[Plasma Element]]. It is found on [[Plant Island]] and can be [[Teleporting|teleported]] to either [[Ethereal Island]] or [[The Colossingum]] once fed to level 15. It is also found on [[Plasma Islet]]. Ghazt was added on June 14th, 2013 during [[Version 1.1.6]]. It is best obtained by breeding [[Entbrat]] and [[T-Rox]]. By default, its breeding time is 1 day and 12 hours long. Ghazt has a great Coin production on Plant Island and is comparable to [[Rare Entbrat]]. Although it is recommended to get other Monsters with [[Plant Island#Strategy|higher Coin production]]. The [[Goals|Goal]] for placing your first Ghazt rewards the player with 5,000 Coins ({{Coins}}) and 50 Treats ({{Treats}}).
+
+After feeding a Plant Island Ghazt to level 15, you can teleport it to Ethereal Island, where the incubation time is 10 hours. You can then breed it with any other Monster to get more. Like all Single-Element Ethereals, Ghazt has excellent Shard production, bested only by other Single-Element Rare and Epic Monsters. Note that Ghazt has a slightly lower rate than [[Reebro]], [[Jeeode]], and [[Humbug]].
+
+On [[Plasma Islet]], Ghazt can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 10 hours long. As a Single-Element Ethereal Monster, Ghazt does not have a high Shard production compared to other Monsters on Plasma Islet.
+
+Ghazt can also be found in the [[Clubbox]], being one of the performers of the [[Waveform]] Act. It is the second performer unlocked, obtained after completing the Hype bar on Level 1.
+
+==Song==
+Audio samples:
+
+Lead (Memory Game; Plant Island): [[File:Ghazt Memory Sample.mp3]]
+
+Pad (Plant Island): [[File:Ghazt Pad.mp3]]
+
+Waveform Sample (Splashy): [[File:Ghazt Waveform Sample (Splashy Portalist).mp3]]
+
+Waveform Sample (Flashy): [[File:Ghazt Waveform Sample (Flashy PLURalist).mp3]]
+
+Waveform Sample (Steamy): [[File:Ghazt Waveform Sample (Steamy Aetherist).mp3]]
+
+Instrument: Electronic keyboard
+
+Ghazt makes an electronic keyboard sound. However, on Ethereal Island, it plays a string + synth like sound with damping, also containing a quiet “twinkling” sound.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Plant Island|size=80px}}<br>[[Plant Island]]
+|
+* '''Track 1:''' C C D E♭ F G, C D E♭ F G F E♭ D C, C C D E♭ F G G, C C D E♭ F E♭ D E♭ D C.
+* '''Track 2:''' C C C D E♭ C, C C D E♭ F G, G F E♭ G, G G F E♭, C C C D E♭ C, C C D E♭ G, G G F E♭ G, G G F E♭ D.
+|}
+Commas indicate when a Monster stops singing in the middle of their track.
+
+{{VSTHeader}}
+;Plant Island, Plasma Islet, and Clubbox Act - Waveform (Lead)
+VST: Retrologue 2<br>
+Path: Retrologue 1 Factory Content > Synth Comp<br>
+Preset: Drops
+
+;Plant Island and Plasma Islet (Pad)
+VST: Padshop<br>
+Path: Factory > Synth Pad<br>
+Preset: Dancing Sponges
+
+;Ethereal Island and Clubbox Act - Waveform (Pad)
+VST: Padshop<br>
+Path: Factory > Synth Pad<br>
+Preset: Dreamesque
+
+==Breeding==
+'''Ghazt''' can be bred using a combination of an [[Entbrat]] and one Triple-Element Monster. Possible combinations:
+{{BreedingCombo|Entbrat|Pummel|Top}}
+{{BreedingCombo/Entry|Entbrat|Clamble}}
+{{BreedingCombo/Entry|Entbrat|Bowgart}}
+{{BreedingCombo/Entry|Entbrat|T-Rox|End}}
+
+There is roughly a [[User_blog:BunsenH/Ghazt_Stats_Phase_2,_Report_3|1% chance]] of breeding a Ghazt successfully, but out of all of the combinations shown above, '''Entbrat + T-Rox''' is the best combination out of them all, as T-Rox has a shorter waiting time compared to the other Triples. T-Rox eggs can also be zapped to a [[Zynth]], which is the cheapest Wublin that requires eggs from Plant Island Triples. According to statistics, doing 70 attempts gives you a 50% chance of successfully breeding at least one Ghazt; and doing 690 attempts gives you a 99.9% chance of successfully breeding at least one Ghazt. The Ethereal [[Breeding Bonanza|Breeding Bonanzas]] improve your chances of breeding a Ghazt.
+(There are chances of breeding a Rare Triple-Element Monster.)
+The [[Rare Monsters|Rare]] variant of any Monster can be used for breeding instead of the Common variant.
+{{BreedingCombo|island=Ethereal Island|Ghazt|Rare Ghazt}}
+(Best choice, 100% chance of a Ghazt if [[Rare Ghazt]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Grumpyre|Whisp}}
+{{UsedInBreeding/Entry|Grumpyre|Rare Whisp}}
+{{UsedInBreeding/Entry|Reebro|Nebulob}}
+{{UsedInBreeding/Entry|Reebro|Rare Nebulob}}
+{{UsedInBreeding/Entry|Jeeode|Sox}}
+{{UsedInBreeding/Entry|Jeeode|Rare Sox}}
+{{UsedInBreeding/Entry|Humbug|Jellbilly}}
+{{UsedInBreeding/Entry|Humbug|Rare Jellbilly}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Ghazt|Entbrat|9|{{LikesIslands|Plant Island}}|Whisp|9|{{LikesIslands|Ethereal Island|Plasma Islet}}|Blarret|19|{{LikesIslands|Plasma Islet}}|Auglur|19|{{LikesIslands|Plasma Islet}}|Flasque|19|{{LikesIslands|Plasma Islet|mystery=true}}|Babayag Tower|15|{{LikesIslands|Plant Island|Ethereal Island}}|Squeed Statue|16|{{LikesIslands|Plant Island|Ethereal Island}}|Crumpler Tree|19|{{LikesIslands|Plant Island|Ethereal Island|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Ghazt|Arackulele|{{LikesIslands|Ethereal Island}}|Bellowfish|{{LikesIslands|Ethereal Island}}|Yooreek|{{LikesIslands|Plasma Islet}}|Meebkin|{{LikesIslands|Plasma Islet}}|Blarret|{{LikesIslands|Plasma Islet}}|Gaddzooks|{{LikesIslands|Plasma Islet}}|Auglur|{{LikesIslands|Plasma Islet}}|Flasque|{{LikesIslands|Plasma Islet}}|Whaill|{{LikesIslands|Plasma Islet}}|Rare Ghazt|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Ghazt|GKO}}||'''Full'''<br>131,250 {{Coins}}<br>64 {{Shards}}<br>175 {{Medals}}<br>'''Discounted'''<br>85,500 {{Coins}}<br>43 {{Shards}}||65,625 {{Coins}}<br>7 {{Shards}}||June 21st, 2023<br>{{Version|3.9.3}}
+|-
+|{{Imagelink|Ghazt|Blinded with Science}}||'''Full'''<br>37 {{Diamonds}}<br>'''Discounted'''<br>25 {{Diamonds}}||45,875 {{Coins}}<br>5 {{Shards}}||June 21st, 2023<br>{{Version|3.9.3}}
+|-
+|{{Imagelink|Ghazt|1derland Lemonade}}||Complete "Wily Wubbox" in [[Sticker Album|Sticker Symphony]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}<br>16 {{Shards}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Ghazt|Seus-spicious|Spooktacle}}||40 {{Diamonds}}||75,000 {{Coins}}<br>8 {{Shards}}||October 16th, 2024<br>{{Version|4.5.0}}
+|-
+|{{Imagelink|Ghazt|Orbiting Ova|Eggs-Travaganza}}||40 {{Diamonds}}||75,000 {{Coins}}<br>8 {{Shards}}||March 25th, 2026<br>{{Version|5.3.2}}
+|-
+|{{Imagelink|Ghazt|Med-Hiss-inal|Crescendo Moon}}||40 {{Diamonds}}||75,000 {{Coins}}<br>8 {{Shards}}||January 22nd, 2025<br>{{Version|4.6.2}}
+|-
+|{{Imagelink|Ghazt|Kinda Sketchy|Life-Formula}}||40 {{Diamonds}}||75,000 {{Coins}}<br>8 {{Shards}}||June 5th, 2024<br>{{Version|4.3.0}}
+|-
+|{{Imagelink|Ghazt|Splashy Portalist}}||Reach Hype level 1 in [[Waveform]]||183,500 {{Coins}}<br>16 {{Shards}}||April 30th, 2026<br>{{Version|5.4.0}}
+|-
+|{{Imagelink|Ghazt|Flashy PLURalist}}||Reach Hype level 17 in [[Waveform]]||183,500 {{Coins}}<br>16 {{Shards}}||April 30th, 2026<br>{{Version|5.4.0}}
+|-
+|{{Imagelink|Ghazt|Steamy Aetherist}}||Reach Hype level 23 in [[Waveform]]||183,500 {{Coins}}<br>16 {{Shards}}||April 30th, 2026<br>{{Version|5.4.0}}
+|}
+
+===Costume Giveaways===
+The Kinda Sketchy Costume has been given away once as one of the original [[Encore Events|Encore Event]] prizes. It could be claimed in the [[Mailbox]] from February 10th, 2026 to February 17th, 2026.
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Plant Island====
+{{IncomeTable|Coins
+|14|17|21|24|28|24,000
+|22|27|33|38|44|38,400
+|33|41|49|57|66|57,600
+|44|55|66|77|88|76,800
+|56|70|84|98|112|96,000
+|67|83|100|117|134|115,200
+|78|97|117|136|156|134,400
+|89|111|133|155|178|153,600
+|100|125|150|175|200|172,800
+|112|140|168|196|224|192,000
+|123|153|184|215|246|211,200
+|134|167|201|234|268|230,400
+|145|181|217|253|290|249,600
+|156|195|234|273|312|268,800
+|168|210|252|294|336|288,000
+|176|220|264|308|352|302,400
+|183|228|274|320|366|314,496
+|188|235|282|329|376|323,930
+|192|240|288|336|384|330,409
+|194|242|291|339|388|333,713
+}}
+
+====Ethereal Island and Plasma Islet====
+{{IncomeTable|Shards
+|2|2|3|3|4|24
+|3|3|4|5|6|38
+|5|6|7|8|10|58
+|6|7|9|10|12|77
+|8|10|12|14|16|96
+|10|12|15|17|20|115
+|11|13|16|19|22|134
+|13|16|19|22|26|154
+|14|17|21|24|28|173
+|16|20|24|28|32|192
+|18|22|27|31|36|211
+|19|23|28|33|38|230
+|21|26|31|36|42|250
+|22|27|33|38|44|269
+|24|30|36|42|48|288
+|25|31|37|43|50|302
+|26|32|39|45|52|314
+|26|32|39|45|52|323
+|27|33|40|47|54|330
+|27|33|40|47|54|333
+}}
+
+===Feeding Monsters===
+{{Feeding|20|shards}}
+
+'''Note''': As of [[Version History/1.0#Version 1.2.0|version 1.2.0]], Single-Element Ethereals can be fed to level 15 on the [[Natural Islands]], at which time they can be teleported to [[Ethereal Island]] instead of being placed on [[Gold Island]].
+
+==Gallery==
+===In-Game===
+<gallery>
+GhaztIdle.gif|[[Idle Animations|Idle animation]]
+MutedGhazt.gif|[[Mute]]d Ghazt
+Ghazt Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Ghazt Discovery Screen (Composer App reward).png|Ghazt Discovery Screen (Composer App reward)
+Ghazt Discovery Screen (Clubbox).png|Discovery Screen ([[Clubbox]])
+Composer Island Ghazt Release Promo.png|Composer Island Release Promo
+</gallery>
+===Stickers===
+<gallery>
+Sticker 125 (Sticker Symphony).png|Sticker 125 (Sticker Symphony)
+Sticker 55 (Summery Stickers).png|Sticker 55 (Summery Stickers)
+Sticker 81 (Summery Stickers).png|Sticker 81 (Summery Stickers)
+Sticker 174 (Summery Stickers).png|Sticker 174 (Summery Stickers)
+Sticker 178 (Summery Stickers).png|Sticker 178 (Summery Stickers)
+Sticker 8 (Stick(l)er for Detail).png|Sticker 8 (Stick(l)er for Detail)
+Sticker 33 (Winter Stickerland).png|Sticker 33 (Winter Stickerland)
+Sticker 114 (Winter Stickerland).png|Sticker 114 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Ethereal Monsters Concept Art 2.png|Concept art
+</gallery>
+===Merchandise===
+<gallery>
+Ghazt T-Shirt.jpg|Ghazt T-Shirt, the design can be seen on the [[Beach Chair]]
+Ghostly Ghazt T-Shirt.jpg|Ghostly Ghazt T-shirt
+Commonwealth Ghazt Plush.jpg|Commonwealth plush
+</gallery>
+===Parodies===
+<gallery>
+The Amazing World of Gumball TV Show Parody.jpg|A ''[[wikipedia:The Amazing World of Gumball|The Amazing World of Gumball]]'' parody: The Amazing World of Ghaztball
+Cats Film Parody.jpg|A ''[[wikipedia:Cats (2019 film)|Cats]]'' parody: Ghazt
+</gallery>
+===Other===
+<gallery>
+Ghazt (Fan Kit).png|Ghazt's fan kit render
+Meet the Monsters Ghazt.jpg|[[Meet the Monsters]]
+Ghazt (Furcorn's Jelly Dreams).png|Furcorn's Jelly Dreams artwork
+Ghazt (Furcorn's Jelly Dreams Recreation).png|Ghazt's appearance in [[Furcorn's Jelly Dreams]]
+Rares Research Rare Dandidoo.png
+Ghazt Emoji iOS Sticker.png
+Ghaztface.png|The :ghaztface: emoji from the My Singing Monsters Official Discord Server.
+Epic Ghazt Reveal.png
+Monsters Getting Awards (Yelmut Teaser).jpg|Ghazt won the "best floating Monster" award!
+Pop Quiz - Ghazt (5.7.22).jpg|Ghazt presenting the Monsterple Choice pop quiz
+Jeeode Petting Ghazt.jpg|Ghazt being petted by [[Jeeode]].
+Gotta Hand It to You - Monsters Playing with Ghazt's Orbs.jpg|Ghazt without its orbs in the Plasma Islet [[Trailers|trailer]]
+Ethereal Group Photo.png|All pre-Workshop Ethereals together
+Scrambled Ghazt.jpg|A poorly rigged Ghazt.
+Ghazt Malone.jpg|Ghazt Malone, replacing Post Malone in the [[Fyre Oasys Festyval]].
+Twitter Wallpaper 8.jpg|Ghazt wallpaper
+Ghazt Release Promo.png|Release Promo
+Garfield Comic Parody (Page 1).jpg|A [[wikipedia:Garfield|Garfield]] parody before Ghazt's family was given a name. (1/3)
+Garfield Comic Parody (Page 2).jpg|(2/3)
+Garfield Comic Parody (Page 3).jpg|(3/3)
+</gallery>
+
+==Notes==
+*Ghazt's name comes from the middle-English word "[[wikt:ghast|ghast]]", meaning "to frighten" or "having a weird appearance." It's also related to the word "ghastly" and the spelling is also associated with the word "ghost," all possibly relevant to the Monster's appearance. Ghazt may also be based on Bast, the Egyptian cat god, which could be linked to its design.
+*Multiple aspects of Ghazt's bio were later changed:
+**The line '''''"The rare Ghazt only manifests itself when conditions are absolutely perfect."''''' was changed to '''''"The extraordinary Ghazt..."''''' in [[version 1.3.3]] to avoid confusion with the addition of [[Rare Ghazt]], which came in [[Version 1.4.0]].
+**The sentences '''''"All the Ghazt really wants to do is return home to... wherever it is it came from. No one is entirely sure."''''' were removed from the bio after the addition of its home, [[Ethereal Island]].
+**The sentence '''''"It plays well with the other Monsters, but can only breed with members of its own class."''''' was added at some point, but this was later changed to '''''"It plays well with the other Monsters, but just like a cat, it sometimes prefers to be alone... or in the company of others of its kind."'''''
+*Ghazt's image from the MSM Fan Kit is inaccurate, since its orbs are missing their swirls and its tail doesn't fade out.
+*The reward for placing a Ghazt is much lower than other Ethereals. While the rest reward either 50,000-100,000 Coins ({{Coins}}), or some Diamonds ({{Diamonds}}), Ghazt only rewards 5,000 Coins ({{Coins}}) and 50 Treats ({{Treats}}).
+*Between June 13th, 2018 and June 20th, 2018, Ghazt was discounted by 75% to celebrate its 5-year anniversary since its debut.
+*When Ghazt first came to the game, you were required to have a Ghazt on [[Gold Island]] to power up the Gold Island [[Wubbox]], however, you could only feed it to level 10 when you would receive the message "This Monster is satisfied for now, and will not eat any more food." This was shortly fixed, but the message remained.
+**Now, Ghazt is only required for the Wubbox on [[Ethereal Island]], and is not able to go to Gold Island, because Ethereal Monsters cannot go to Gold Island.
+*In the Light Island, Life-Formula 2023, and Ethereal Workshop trailers, Ghazt can be heard making cat-like "meow"s. This implies that Ghazts are able to meow like cats, since their appearance are based off of one.
+*A group of Ghazts is called a "maelstrom."<ref>Confirmed by [[Monster-Handler Matt]] in the BBB Extra Life 2020 stream</ref>
+*Ghazt was the first Ethereal to have an Epic variant.
+*Ghazt was the last Single-Element Ethereal to receive a [[Costumes|Costume]].
+**Ghazt was also the last Single-Element Ethereal to receive a Core Seasonal [[Costumes|Costume]] as well.
+*Ghazt is the first Monster to make its series debut on a Sunday, with the second Monster being [[Hornacle/DoF|Hornacle]] in Dawn of Fire, and the third Monster being [[adult Torrt]].
+**Ghazt is the only one of those three to not be a [[Celestials|Celestial]].
+*Ghazt can be unlocked on [[Composer Island]] if you buy the [[My Singing Monsters: Composer|My Singing Monsters Composer]] app. 
+**This makes it the only Ethereal Monster on [[Composer Island]].
+**Ghazt originally had complete sounds and animations for the Island that went unused, which partially inspired its addition.<ref>https://www.youtube.com/live/fajrxeYOaaA?si=UsHr1WQiSOj_TjNs&t=1418</ref>
+**Similarly, the [[Great Tree Bawnzi]] is obtained in a similar manner, instead being obtained via beating all levels for [[My Singing Monsters Thumpies]].
+*According to Monster-Handler Matt, the Ghazt has zoomies, which is an activity that animals partake in where the animal runs around quickly. However, in the Ghazt’s case, they are called “Plazoomies”.
+*Oddly enough, The product description for one of Ghazt's shirts on Amazon<ref>https://www.amazon.com/My-Singing-Monsters-Premium-T-Shirt/dp/B07RW85J1F?th=1&customId=B07536XX75&customizationToken=MC_Assembly_1%23B07536XX75&psc=1</ref> has questions on why it had disappeared in-game when Grumpyre came along. It reads as follows: ''"Did the Ghazt disappear when Grumpyre came along? I no longer see it in the Plant Island store. Is this a glitch or is only one Ethereal monster at a time available? Is the Ghazt coming back someday, or is it gone forever? I'm sort of upset because I saw no warning before it left, and I've been trying to breed one forever."'' This is inconsistent with how the Ethereal singles actually released in-game (Reebro came after Ghazt) and it implies that the Ethereal Monsters were available for a limited time. It can only be assumed that these were example FAQ questions from early on in development, but the actual purpose of this description is unclear.
+*Ghazt is currently the only ethereal to be on 7 islands/in-game songs; [[Plant Island]], [[Mirror Plant Island]], [[Ethereal Island]], [[Plasma Islet]], [[Composer Island]], [[The Colossingum|Collosingum]], and [[Waveform]]. (8 if the [[My Singing Monsters Composer|MSM Composer app]] is counted.)
+
+==References==
+<references/>
+
+{{Navbox Monsters|Ethereal|Single}}
+
+[[Category:2x2 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Composer Island]]
+[[Category:Ethereal Island]]
+[[Category:Common Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Plant Island]]
+[[Category:Plasma Element]]
+[[Category:Plasma Islet]]
+[[Category:Single Element Monsters]]
+[[ru:Вужас]]
+[[Category:Clubbox]]

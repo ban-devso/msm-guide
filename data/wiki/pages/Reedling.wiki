@@ -1,0 +1,271 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Reedling
+|image               = Reedling.png
+|element1            = Air
+|element2            = Plant
+|element3            = Earth
+|class               = Natural
+|egg                 = {{Egg|Reedling}}
+|msm portrait        = Reedling
+|release date        = 2012-10-10
+|release version     = 1.0.3
+|island(s)           = {{IslandsList|Water Island|Earth Island|The Colossingum|Gold Island|Fire Haven|Tribal Island|Composer Island|Mirror Water Island|Mirror Earth Island}}
+|available           = Level 9
+|beds required       = 3
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Potbelly|Shrubb|Beeyoot Tree|Pipes of Cicado|Squeed Statue}}
+|liked by            = {{LikesList|Potbelly|Shrubb|Rare Reedling|Epic Quibble}}
+|buying price gem    = 50
+|buying price gem 2  = '''Colossingum:'''<br>60
+|buying price coin 4 = '''Composer:'''<br>8,000
+|selling price coin  = 18,750
+|selling price coin 2= '''Composer:'''<br>6,000
+|costumes            = {{CostumesList|Breath Tweeter|Oni-rous Mask|In It To Fin It|Grassy Gnoll|1derland Horn|Smunkin Mask|Beetle Bounce|Hot Tropic}}
+|placement xp        = 11,000
+|monster names       = {{List|infobox=True|Creeech|Deftoosnark|Flitt|Fwoot|Itchy|Izit|Lókunn|Plootuft|Rddahtoot|Rhootoot|Sloo|Slump|Von|Weedle|Yardling}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Reedling}}
+|epic version        = {{Imagelink|Epic Reedling}}
+|dawn of fire version= {{Imagelink/DoF|Reedling|Young}}
+|composer version    = {{Imagelink|Reedling|Composer}}
+}}
+{{Quote|Reedlings live and breathe music - literally. Somewhere in their evolution they forgot how to breathe through mouths and noses, so they developed flute-like breathing spines. Reedlings sometimes release the odd toot in their sleep.|Monster Bio}}
+
+==Description==
+'''Reedling''' is a Triple-Element Monster that is first unlocked on [[Water Island]]. It was added alongside [[Shellbeat]] on October 10th, 2012, during [[version 1.0.3]]. It is best obtained by breeding [[Dandidoo]] and [[Noggin]]. By default, its breeding time is 12 hours long. As a Triple-Elemental, Reedling does not have a high Coin production. The [[Goals|Goal]] for placing your first Reedling rewards the player with 75,000 Coins ({{Coins}}). Additionally, placing a Reedling on [[Gold Island]] for the first time rewards the player with 2,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:Reedling Memory Sample.mp3]]
+
+Instrument: (Alto) Flute
+
+Reedling plays an alto flute, while on Fire Haven and Tribal Island, it plays a regular flute.
+
+{{VSTHeader}}
+;Natural and Gold Island
+CD-Rom/Sample library: Best Service - Peter Siedlaczek's Advanced Orchestra<br>
+'''Complete Orchestral Collection Version:'''<br>
+Path: Complete Classical Collection > Advanced Orchestra > AO Woodwinds<br>
+Preset: Alto Flute Staccato 02
+
+;Earth Island
+CD-Rom/Sample library: Best Service - Peter Siedlaczek's Advanced Orchestra<br>
+'''Complete Orchestral Collection Version:'''<br>
+Path: Complete Classical Collection > Advanced Orchestra > AO Woodwinds<br>
+Preset: Alto Flute Staccato 01
+
+;Fire Haven
+VST: Kontakt 6<br>
+Sound library: Kontakt Factory Library 1<br>
+Path: Orchestral > 2 - VSL Woodwinds<br>
+Preset: Flute
+
+;Tribal Island
+VST: HALion<br>
+Sound library: HS SE Basic<br>
+Preset: [GM 074] Flute (with reverb added to it)
+
+==Breeding==
+'''Reedling''' can be bred using Monsters that combine to provide all the Elements of [[Air Element|Air]], [[Plant Element|Plant]] and [[Earth Element|Earth]]. Possible combinations:
+{{BreedingCombo|Dandidoo|Noggin|Top}}
+{{BreedingCombo/Entry|Cybop|Potbelly}}
+{{BreedingCombo/Entry|Shrubb|Tweedle|End}}
+:''Of these, [[Dandidoo]] + [[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly.''
+
+Reedling can also be bred in breeding failures. Some combinations that result in a Reedling in a breeding failure include:
+{{BreedingCombo|Reedling|Rare Reedling}}
+(Best choice, 100% chance of a Reedling if Rare Reedling is unavailable)
+{{BreedingCombo|Reedling|Shellbeat|Top}}
+{{BreedingCombo/Entry|Reedling|Quarrister|End}}
+(Good choice, 1% chance of a [[Jeeode]]/[[Humbug]])
+{{BreedingCombo|Reedling|Noggin}}
+(Good choice, slight chance of Reedling but Noggin takes 5 seconds)
+{{BreedingCombo|Reedling|Tring}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Toe Jammer|Shellbeat}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Shellbeat}}
+{{UsedInBreeding/Entry|Mammott|Quarrister}}
+{{UsedInBreeding/Entry|Mammott|Rare Quarrister}}
+{{UsedInBreeding/Entry|Kayna|Tring}}
+{{UsedInBreeding/Entry|Kayna|Rare Tring}}
+<!-- Mythicals -->
+{{UsedInBreeding/Entry|Barrb|Buzzinga}}
+{{UsedInBreeding/Entry|Barrb|Rare Buzzinga}}
+<!-- Ethereals -->
+{{UsedInBreeding/Entry|Shellbeat|Jeeode}}
+{{UsedInBreeding/Entry|Shellbeat|Rare Jeeode}}
+{{UsedInBreeding/Entry|Quarrister|Humbug}}
+{{UsedInBreeding/Entry|Quarrister|Rare Humbug}}
+<!-- Rare Singles -->
+{{UsedInBreeding/Entry|Pummel|Rare Noggin}}
+{{UsedInBreeding/Entry|Pummel|Rare Potbelly}}
+{{UsedInBreeding/Entry|Spunge|Rare Tweedle}}
+{{UsedInBreeding/Entry|Spunge|Rare Potbelly}}
+{{UsedInBreeding/Entry|Scups|Rare Tweedle}}
+{{UsedInBreeding/Entry|Scups|Rare Noggin}}
+{{UsedInBreeding/Entry|Clamble|Rare Potbelly}}
+{{UsedInBreeding/Entry|Clamble|Rare Noggin}}
+{{UsedInBreeding/Entry|Thumpies|Rare Tweedle}}
+{{UsedInBreeding/Entry|Thumpies|Rare Potbelly}}
+{{UsedInBreeding/Entry|PomPom|Rare Noggin}}
+{{UsedInBreeding/Entry|PomPom|Rare Tweedle}}
+{{UsedInBreeding/Entry|Barrb|Rare Tweedle}}
+{{UsedInBreeding/Entry|Barrb|Rare Potbelly}}
+{{UsedInBreeding/Entry|Floogull|Rare Tweedle}}
+{{UsedInBreeding/Entry|Floogull|Rare Noggin}}
+{{UsedInBreeding/Entry|Repatillo|Rare Potbelly}}
+{{UsedInBreeding/Entry|Repatillo|Rare Noggin}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Fwog|Epic Oaktopus}}
+{{UsedInBreeding/Entry|Oaktopus|Epic Fwog}}
+{{UsedInBreeding/Entry|Quibble|Epic Shrubb}}
+{{UsedInBreeding/Entry|Drumpler|Epic PomPom}}
+{{UsedInBreeding/Entry|Furcorn|Epic Pango}}
+{{UsedInBreeding/Entry|Pango|Epic Thumpies}}
+{{UsedInBreeding/Entry|Flowah|Epic Dandidoo}}
+{{UsedInBreeding/Entry|Stogg|Epic Cybop}}
+{{UsedInBreeding/Entry|Glowl|Epic Floogull}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Reedling|Potbelly|9||Shrubb|9|{{LikesIslands|mystery=true}}|Beeyoot Tree|8||Pipes of Cicado|10||Squeed Statue|16|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Reedling|Potbelly||Shrubb||Rare Reedling||Epic Quibble|{{LikesIslands|Water Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Reedling|In It To Fin It}}||'''Full'''<br>45 {{Diamonds}}<br>'''Discounted'''<br>30 {{Diamonds}}||56,250 {{Coins}}||July 2nd, 2021<br>{{version|3.2.1}}
+|-
+|{{Imagelink|Reedling|Oni-rous Mask}}||'''Full'''<br>37 {{Diamonds}}<br>125 {{medals}}<br>'''Discounted'''<br>25 {{Diamonds}}||45,875 {{Coins}}||October 5th, 2020<br>{{version|3.0.1}}
+|-
+|{{Imagelink|Reedling|Breath Tweeter}}||'''Full'''<br>56,250 {{Coins}}<br>75 {{Medals}}<br>'''Discounted'''<br>37,500 {{Coins}}||28,125 {{Coins}}||November 9th, 2020<br>{{version|3.0.2}}
+|-
+|{{Imagelink|Reedling|Grassy Gnoll}}||'''Full'''<br>37 {{Diamonds}}<br>'''Discounted'''<br>25 {{Diamonds}}||45,875 {{Coins}}||April 3rd, 2025<br>{{version|4.7.2}}
+|-
+|{{Imagelink|Reedling|1derland Horn}}||Complete "Year 12" in [[Sticker Album|Stick(l)er for Detail]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||September 2nd, 2026<br>{{Version|5.7.0}}
+|-
+|{{Imagelink|Reedling|Smunkin Mask|Spooktacle}}||25 {{Diamonds}}||45,875 {{Coins}}||October 13th, 2021<br>{{version|3.3.1}}
+|-
+|{{Imagelink|Reedling|Beetle Bounce|Eggs-Travaganza}}||25 {{Diamonds}}||45,875 {{Coins}}||March 30th, 2022<br>{{version|3.4.1}}
+|-
+|{{Imagelink|Reedling|Hot Tropic|SummerSong}}||25 {{Diamonds}}||45,875 {{Coins}}||July 15th, 2026<br>{{Version|5.5.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|  8| 10| 12| 14| 16| 2,160
+| 13| 16| 19| 22| 26| 3,456
+| 19| 23| 28| 33| 38| 5,184
+| 26| 32| 39| 45| 52| 6,912
+| 32| 40| 48| 56| 64| 8,640
+| 38| 47| 57| 66| 76|10,368
+| 45| 56| 67| 78| 90|12,096
+| 51| 63| 76| 89|102|13,824
+| 58| 72| 87|101|116|15,552
+| 64| 80| 96|112|128|17,280
+| 70| 87|105|122|140|19,008
+| 77| 96|115|134|154|20,736
+| 83|103|124|145|166|22,464
+| 90|112|135|157|180|24,192
+| 96|120|144|168|192|25,920
+|100|125|150|175|200|27,216
+|104|130|156|182|208|28,304
+|107|133|160|187|214|29,153
+|110|137|165|192|220|29,736
+|111|138|166|194|222|30,034
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Whajje|10|Astropod|8|Gheegur|6|Dwumrohl|4|Fleechwurm|3|Poewk|1|Monculus|1}}
+{{ZappingEggs|Celestials|Blasoom|4|Syncopite|4|Furnoss|3|Galvana|3|Scaratar|2|Torrt|2|Attmoz|1}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|2|Adult Blasoom|2|Adult Syncopite|2|Adult Galvana|2|Adult Scaratar|2|Adult Torrt|2|Adult Attmoz|2}}
+{{ZappingEggs|Vessels|end=True|Stogg|2|Flowah|2|Floogull|2|Krillby|6|Flum Ox|4|Tring|1|Drummidary|1|Gnarls|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+ReedlingIdle.gif|[[Idle Animations|Idle animation]]
+MutedReedling.gif|[[Mute]]d Reedling
+Reedling Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+ComposerReedling.jpg|Composer Island Costume bug where Reedling's face is seen through the mask
+</gallery>
+===Concept Art===
+<gallery>
+Reedling Concept Art.png|Concept art
+Reedling and Quarrister Concept Art.png|Concept art #2
+Reedling Board Game Concept Art Promo Card.png|Concept art #3
+</gallery>
+===Parodies===
+<gallery>
+Us Film Parody.jpg|An ''[[wikipedia:Us (2019 film)|Us]]'' parody: My
+Lady and the Tramp Film Parody (February 2023).jpg|A ''[[wikipedia:Lady and the Tramp|Lady and the Tramp]]'' parody: Reedling and the Stogg
+This is Fine Meme Parody (January 2021).jpg|A parody of the "[https://knowyourmeme.com/memes/this-is-fine This Is Fine]" meme.
+Courage the Cowardly Dog TV Show Parody.jpg|A ''[[wikipedia:Courage the Cowardly Dog|Courage the Cowardly Dog]]'' parody: Reedling the Musical Dog
+</gallery>
+===Other===
+<gallery>
+Reedling Fan Kit.png|Reedling's fan kit render
+Meet the Monsters Reedling.jpg|[[Meet the Monsters]]
+Reedling iOS sticker.gif|Sad Reedling (iOS Sticker)|
+Reedling Board Game Promo Card (Oni-rous Mask).png|Promo Card
+MSM Discord reeddog.png|The :reeddog: emoji from the My Singing Monsters Official Discord Server
+MSM Discord sorryreedling.webp|The :sorryreedling: emoji from the Official My Singing Monsters Discord Server. It uses the first frame from Its iOS sticker.
+National Dog Day.png|National Dog Day
+</gallery>
+
+==Notes==
+*Reedling's name comes from the [[wikipedia:Reed (mouthpiece)|reed]] instrument.
+**Ironically, despite the recorder-like spines on its back, Reedling plays a concert flute instead, which does ''not'' have a reed.
+*Reedling is the only Monster to have an extra Like on every Island it appears on, as it likes both [[Potbelly]] and [[Shrubb]], with the latter being its first [[Mystery Likes|Mystery Like]].
+*Reedling is depicted way smaller in the collection book than it ''actually'' is when placed. The same situation applies to other Monsters, with Potbelly and [[Scups]] being other notable examples.
+*Reedling and [[Blabbit]] are said to share the same ancestor, known as [[The Toot-Suite]].
+*Reedling is the last of the Natural Triple-Element Monsters to be available upon buying a new Island, being Water Island.
+*On [[Composer Island]] during Spooktacle 2017, there was a bug where Reedling's face and ears appear in front of the Smunkin Mask Costume, rather than behind it. A similar thing happened to the [[Thumpies]] and [[Mammott]] at the same time.
+**Similarly, Reedling's face and ears appeared over its mask when wearing its Breath Tweeter Costume on [[Fire Haven]] during its singing animations. Its mouth also overlapped the Oni-rous Mask during the animation, but it was less noticeable.
+*Young Reedlings are called pups.
+*A group of Reedlings is called a "Romp."<ref>https://www.youtube.com/watch?v=j2kOPBgpNwA</ref>
+*Reedling is the only Triple-Element Monster to be on three consecutive Islands, those being [[Water Island]], [[Earth Island]], and [[Fire Haven]].
+*Reedling's fan kit render slightly differs from its appearance in game, as the fur at the top of its body is slightly longer and it has no drop shadow under its pupils.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Natural|Triple}}
+[[Category:Air Element]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Water Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:Fire Haven]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Families]]
+[[Category:Common Monsters]]
+[[ru:Зелынка]]

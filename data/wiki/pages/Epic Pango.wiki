@@ -1,0 +1,149 @@
+{{Infobox Monster
+|title              = Epic Pango
+|image              = Epic Pango.png
+|element1           = Air
+|element2           = Cold
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|Epic Pango}}
+|msm portrait       = Epic Pango
+|release date       = 2019-07-24
+|release version    = 2.3.0
+|island(s)          = {{IslandsList|Cold Island|Air Island|Earth Island|Gold Island|Fire Oasis|Mirror Cold Island|Mirror Air Island|Mirror Earth Island}}{{IslandsList|upcoming=True|bbli$zard Island}}
+|available          = Level 7
+|beds required      = 2
+|size               = 2 x 2
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|breeding           = {{BreedingCombosInfobox}}
+|likes              = {{LikesList|Wubbox|Boskus|PU System|Castanevine|Swurlee Tree}}
+|buying price gem   = 150
+|selling price coin = 112,500
+|costumes           = {{CostumesList|Cozy Heart}}
+|monster names      = {{List|infobox=True|CareStare|Chatterheart|Cresst|Eudyptes|Kowallskee|Macawroni|March|Phlegmperor|Rockhopper|Wheeezee}}
+|placement xp       = 4,000
+|first discovered   = magnit75
+|regular version    = {{Imagelink|Pango}}
+|rare version       = {{Imagelink|Rare Pango}}
+}}
+{{Quote|When a [[Rare Pango]] completes a particularly well-crafted, ice-sculpted self portrait, it feels a fleeting flash of self-confidence that flows into the very soul of its sculpture. These positive vibes animate the icy figure, giving life to an Epic Pango! Epic Pangos are exceptionally warm-hearted in spite of their chilling appearance, projecting their sweet disposition to the world through a [[Swurlee Tree|Swurlee Nut]]-flavored ice cream belly badge.|Monster Bio}}
+
+==Description==
+'''Epic Pango''' is a Double-Element [[Epic Monsters|Epic Monster]]. It was added on July 24th, 2019, during [[version 2.3.0]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 1 day and 3 hours long. Although an Epic Monster, Epic Pango does not have a high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Pango''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Pango is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Pango.
+{{BreedingCombo|header=True|island=Cold Island|Thumpies|Oaktopus|Top}}
+{{BreedingCombo/Entry|island=Air Island|Congle|Cybop}}
+{{BreedingCombo/Entry|island=Earth Island|Reedling|Furcorn}}
+{{BreedingCombo/Entry|island=Fire Oasis|Whaddle|Maw|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|Epic Pango|Wubbox|20|{{LikesIslands|Cold Island|Air Island|Earth Island}}|Boskus|9|{{LikesIslands|Fire Oasis}}|PU System|26||Castanevine|18||Swurlee Tree|17|{{LikesIslands|mystery=true}}}}
+
+''Note: A [[Wubbox]] must be powered up before it counts towards Epic Pango's happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic Pango|Cozy Heart|Season of Love}}||30 {{Diamonds}}||56,250 {{Coins}}||February 5th, 2025<br>{{version|4.6.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 6|  7|  9| 10| 12|   960
+| 9| 11| 13| 15| 18| 1,536
+|15| 18| 22| 26| 30| 2,304
+|20| 25| 30| 35| 40| 3,072
+|24| 30| 36| 42| 48| 3,840
+|29| 36| 43| 50| 58| 4,608
+|33| 41| 49| 57| 66| 5,376
+|39| 48| 58| 68| 78| 6,144
+|44| 55| 66| 77| 88| 6,912
+|48| 60| 72| 84| 96| 7,680
+|53| 66| 79| 92|106| 8,448
+|57| 71| 85| 99|114| 9,216
+|63| 78| 94|110|126| 9,984
+|68| 85|102|119|136|10,752
+|72| 90|108|126|144|11,520
+|75| 93|112|131|150|12,096
+|78| 97|117|136|156|12,576
+|80|100|120|140|160|12,956
+|83|103|124|145|166|13,216
+|83|103|124|145|166|13,348
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Zynth|1|Epic Poewk|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicPangoIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicPango.gif|[[Mute]]d Epic Pango
+Epic Pango Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Pango Release Promo.png|Release Promo
+Epic Pango (Legacy Festival of Yay).png|Epic Pango's legacy Yay Costume
+</gallery>
+===Parodies===
+<gallery>
+Cheetos Food Parody.jpg|A ''[[wikipedia:Cheetos|Cheetos]]'' parody: Pangos Chilly
+Care Bears TV Show Parody.jpg|A ''[[wikipedia:Care Bears (TV series)|Care Bears]]'' parody: Snow Bros
+</gallery>
+===Other===
+<gallery>
+Epic Pango Teaser.gif|Teaser
+Epic Pango Twitch Stream Promo.png|Epic Pango in a Twitch promotion
+Macaroni Day.png|Macaroni Day
+Ice Cream Month 2.png|Ice Cream Month
+</gallery>
+
+==Notes==
+*Besides a usual teaser, Epic Pango was additionally teased in the [[SummerSong]] 2019 [https://www.facebook.com/MySingingMonsters/videos/summersong-2019-my-singing-monsters/838081299895477/ video], and on the SummerSong [[Loading Screen]].
+*Epic Pango's internal body temperatures are comparable to Mars or Jupiter (about -81° C).<ref>https://x.com/SingingMonsters/status/1517533825546526722?cxt=HHwWhIC55au-ro8qAAAA</ref>
+*Epic Pango design is loosely based on the [[wikipedia:Macaroni_penguin|Macaroni Penguin]].<ref>https://www.instagram.com/p/CCWu6-slcFG/</ref>
+*The ice cream on Epic Pango's belly is similar to how the [[wikipedia:Care_Bears|Care Bears]] characters each possess their own unique symbol on their bellies.
+**Furthermore, Epic Pango's [[Season of Love]] Costume is an explicit reference to the Care Bears character [[:w:c:carebears:Cozy Heart Penguin|Cozy Heart Penguin]], with an identical belly badge, name, and other features similar to the character such as her white face, red heart on her beak, and yellow beak and feet.
+*When 4.4.0 first released, Epic Pango mistakenly used its legacy Yay Costume in the Book of Monsters. This was later fixed.
+*Despite the ice cream badge on Epic Pango's belly being Swurlee Nut flavored, the [[Swurlee Tree]]'s description claims its fruits dissolve the moment they touch the ground, thus making them impossible to harvest.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Natural|Double|Epic}}
+[[Category:Air Element]]
+[[Category:Cold Element]]
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Air Island]]
+[[Category:Cold Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Natural Monsters]]
+[[Category:Fire Oasis]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:2 Beds]]
+[[ru:Пингван#Эпический]]
+[[Category:Monsters with Costumes]]

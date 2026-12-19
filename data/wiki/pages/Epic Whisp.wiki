@@ -1,0 +1,107 @@
+{{Infobox Monster
+|title              = Epic Whisp
+|image              = <gallery>
+Epic Whisp.png|Normal
+Epic Whisp (Visible Wings).png|Open Wings
+</gallery>
+|element1           = Plasma
+|element2           = Shadow
+|class              = Epic
+|subclass           = Ethereal
+|egg                = {{Egg|Epic Whisp}}
+|msm portrait       = Epic Whisp
+|release date       = 2023-06-07
+|release version    =  3.9.2
+|island(s)          = {{IslandsList|Ethereal Island}}{{IslandsList|upcoming=true|Plasma Islet|Shadow Islet}}
+|available          = Level 9
+|beds required      = 10
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Jellbilly|Sweetstreamz Tree|Stritch Skin|Ockulo Tree}}
+|buying price gem   = 3,500
+|placement xp       = 110,000
+|selling price shard= 2,400
+|monster names      = {{List|infobox=True|Baredd|Billie|Dren|Eyelizh|Finnea|Hylund|Ockunull|Polley|Pyratt|Slitelee}}
+|first discovered   = JohnVic
+|regular version    = {{Imagelink|Whisp}}
+|rare version       = {{Imagelink|Rare Whisp}}
+}}
+{{Quote|The Epic Whisp straddles the line between macabre and lovely, morose and bewitching - no doubt due to its dual parentage of [[Plasma Element|Plasma]] and [[Shadow Element|Shadow]]. It harbors a secret that very few in the Monster World know about, and will only reveal it to those who have been completely hypnotized by its 'potion eyes'. The Epic Ethereal tends to behave like a wallflower at social gatherings, but when the party's over, it's been known to participate in playful impishness. But the Epic Whisp is not a bad guy; when given the chance to lead, you should see it in a crown.|Monster Bio}}
+
+==Description==
+'''Epic Whisp''' is a Double-Element [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal Monster]] that is found on [[Ethereal Island]]. It was added alongside [[Rare Blipsqueak]] on June 7th, 2023, during [[version 3.9.2]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Nebulob]] and [[Kazilleon]]. By default, its breeding time is 1 day and 16 hours long. Like all Epic Ethereals, Epic Whisp has a high Shard production. Also note, that unlike their Common and Rare variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Whisp''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an Epic Whisp.
+{{BreedingCombo|Nebulob|Kazilleon}}
+
+===Availability===
+{{Availability|Epic Ethereal}}
+
+==Likes==
+{{MonsterLikes|Epic Whisp|Jellbilly|9||Sweetstreamz Tree|23||Stritch Skin|6||Ockulo Tree|13|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|48
+|8|10|12|14|16|75
+|12|15|18|21|24|116
+|16|20|24|28|32|154
+|20|25|30|35|40|192
+|24|30|36|42|48|230
+|28|35|42|49|56|268
+|32|40|48|56|64|309
+|36|45|54|63|72|347
+|40|50|60|70|80|385
+|44|55|66|77|88|423
+|48|60|72|84|96|461
+|52|65|78|91|104|502
+|56|70|84|98|112|540
+|60|75|90|105|120|578
+|63|78|94|110|126|607
+|65|81|97|113|130|631
+|67|83|100|117|134|649
+|68|85|102|119|136|662
+|69|86|103|120|138|669
+}}
+
+===Feeding Monsters===
+{{Feeding|40}}
+
+==Gallery==
+<gallery>
+EpicWhispIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicWhisp.gif|[[Mute]]d Epic Whisp
+Epic Whisp Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 77 (Sticker Symphony).png|Sticker 77 (Sticker Symphony)
+Sticker 54 (Summery Stickers).png|Sticker 54 (Summery Stickers)
+Epic Whisp Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Epic Whisp was the first Double-Element Epic Ethereal to be released in game.
+*The bio references several [[wikipedia:Billie Eilish|Billie Eilish]] songs, namely "Lovely", "Ocean Eyes", "When the Party's Over", "Bad Guy" and "You Should See Me in a Crown".
+**Half of its default names reference Billie Eilish's full name (Billie, Eyelizh, Pyratt, Baredd, Ockunull).
+*When playing their sound, Epic Whisp reveals four wings behind their back.
+
+{{Navbox Monsters|Ethereal|Double|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Plasma Element]]
+[[Category:Shadow Element]]
+[[Category:Ethereal Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Monsters with Families]]
+[[ru:Шепа#Эпическая]]

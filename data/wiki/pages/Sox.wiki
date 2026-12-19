@@ -1,0 +1,204 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title               = Sox
+|image               = Sox.png
+|element1            = Plasma
+|element2            = Crystal
+|class               = Ethereal
+|egg                 = {{Egg|Sox}}
+|msm portrait        = Sox
+|release date        = 2014-01-10
+|release version     = 1.2.4
+|island(s)           = {{IslandsList|Ethereal Island|The Colossingum|Plasma Islet|Crystal Islet}}
+|available           = Level 9
+|beds required       = 10
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = '''Ethereal:'''<br>{{BreedingTime}}<br>'''Islets:'''<br>{{BreedingTime|Sox (Islets)}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Grumpyre|Whaill|Meebkin|Gaddzooks|Lowb|X'rt|Droah|Bloofi Tree|Cozee Cabin|Spurrit Statue}}
+|liked by            = {{LikesList|Jellbilly|Meebkin|Gaddzooks|Flasque|Rhysmuth|Rare Sox}}
+|buying price gem    = '''Ethereal:'''<br>1,250
+|buying price gem 2  = '''Islets:'''<br>2,000
+|buying price gem 3  = '''Colossingum:'''<br>1,350
+|discount price gem  = '''50% Off<br>(Ethereal):'''<br>625
+|discount price gem 2= '''50% Off<br>(Colossingum):'''<br>675
+|dish-harmonization price shard = 4,000
+|selling price shard = '''Ethereal:'''<br>600
+|selling price shard 2 = '''Islets:'''<br>250
+|selling price coin 4= '''Colossingum:'''<br>937,500
+|costumes            = {{CostumesList|Business Casual|What Big Eyes|Forest Cloak|Careless Kit}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Ahee|Alto|Crevan|Dweedum|Elvis|Fee|Hatee|Kakakow|Maawiya|Nastas|Phony|Refr|Reynard|Ringding|Samafone|Tchoff|Todd|Vix|Wapapow|Yip}}
+|first discovered    = Culbaby13
+|rare version        = {{Imagelink|Rare Sox}}
+|epic version        = {{Imagelink|Epic Sox}}
+|composer version    = {{Imagelink|Sox|Composer}}
+|karaoke version     = {{Imagelink|Sox|Karaoke}}
+}}
+{{Quote|According to monster lore, the ancestors of the Sox were self-conscious of the gaping holes in their tails. Over time, it was discovered that eating precious stones spurred the growth of peculiar metal pads over the holes. Quite by accident, Soxes learned they could use them, along with their tube-like snouts, to create smooth musical riffs! The age-old mystery of 'What does the Sox say' has now been solved.|Monster Bio}}
+
+==Description==
+'''Sox''' is a Double-Element [[Ethereal Monsters|Ethereal Monster]] that is found on [[Ethereal Island]], [[Plasma Islet]] and [[Crystal Islet]]. It was added on January 10th, 2014, during [[version 1.2.4]]. It is best obtained by breeding [[Ghazt]] and [[Jeeode]]. By default, its breeding time is 1 day and 18 hours long. As a Double-Element Ethereal, Sox does not have a high Shard production. The [[Goals|Goal]] for placing your first Sox rewards the player with 100,000 Coins ({{Coins}}).
+
+On [[Plasma Islet]] and [[Crystal Islet]], Sox can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 20 hours long. As a Double-Element Ethereal Monster, Sox does not have a high Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Audio samples:
+
+VST (Memory Game; Ethereal Island): [[File:Sox Memory Sample.mp3]]
+
+Live recording (Plasma Islet): [[File:Sox Live.mp3]]
+
+Instrument: Tenor Saxophone (Ethereal Island)
+
+Alto Saxophone (Plasma Islet)
+
+Baritone Saxophone (Crystal Islet)
+
+<br>Performer: [[Celestyn]] (Ethereal Islets)<ref>https://bsky.app/profile/celestynwav.bsky.social/post/3liillznack2q</ref>
+
+Sox's instrument is a saxophone, but to be exact, a tenor sax on Ethereal, an alto sax on Plasma, and a baritone in Crystal. On Ethereal Island, Sox plays the saxophone like any digital instrument, but on Plasma Islet and Crystal Islet, Sox plays the saxophone in a more realistic manner.
+
+{{VSTHeader}}
+;Ethereal Island
+VST: HALion<br>
+Sound library: HS SE Pro<br>
+Preset: Bright Tenor Sax NoteExp
+
+'''Effects (Plasma Islet)'''
+
+VST: Waves Audio Tune-Real Time
+
+==Breeding==
+'''Sox''' can be bred using a combination of two Single-Element [[Ethereal Monsters]]. The combination is:
+{{BreedingCombo|Ghazt|Jeeode}}
+
+Sox can also be bred in breeding failures. Some combinations that result in a Sox in a breeding failure include:
+{{BreedingCombo|Sox|Rare Sox}}
+(Best choice, 100% chance of a Sox if [[Rare Sox]] is unavailable)
+
+Sox can also be bred with a Single-Element Ethereal Monster if you already own it.
+{{BreedingCombo|Sox|Ghazt|Top}}
+{{BreedingCombo/Entry|Sox|Grumpyre}}
+{{BreedingCombo/Entry|Sox|Reebro}}
+{{BreedingCombo/Entry|Sox|Jeeode}}
+{{BreedingCombo/Entry|Sox|Humbug|End}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Kazilleon|Epic Reebro|island=Ethereal Island}}
+{{UsedInBreeding/Entry|Arackulele|Epic Kazilleon}}
+{{UsedInBreeding/Entry|Dragong|Epic Arackulele}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Sox|Grumpyre|9|{{LikesIslands|Ethereal Island}}|Whaill|19|{{LikesIslands|Plasma Islet}}|Meebkin|19|{{LikesIslands|Plasma Islet|Crystal Islet}}|Gaddzooks|19|{{LikesIslands|Plasma Islet|Crystal Islet}}|X'rt|19|{{LikesIslands|Crystal Islet}}|Lowb|19|{{LikesIslands|Plasma Islet|mystery=true}}|Droah|19|{{LikesIslands|Crystal Islet|mystery=true}}|Bloofi Tree|12|{{LikesIslands|Ethereal Island}}|Cozee Cabin|19|{{LikesIslands|Ethereal Island}}|Spurrit Statue|15|{{LikesIslands|Ethereal Island|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Sox|Jellbilly|{{LikesIslands|Ethereal Island|Plasma Islet}}|Meebkin|{{LikesIslands|Plasma Islet|Crystal Islet}}|Gaddzooks|{{LikesIslands|Plasma Islet|Crystal Islet}}|Flasque|{{LikesIslands|Plasma Islet|Crystal Islet}}|Rhysmuth|{{LikesIslands|Crystal Islet}}|Rare Sox|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Sox|Business Casual}}||'''Full'''<br>75 {{Shards}}<br>200 {{medals}}<br>'''Discounted'''<br>50 {{Shards}}||75,000 {{coins}}<br>8 {{Shards}}||October 11th, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|Sox|What Big Eyes}}||'''Full'''<br>75 {{diamonds}}<br>250 {{medals}}<br>'''Discounted'''<br>50 {{diamonds}}||93,750 {{Coins}}<br>10 {{shards}}||October 11th, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|Sox|Forest Cloak}}||'''Full'''<br>52 {{diamonds}}<br>'''Discounted'''<br>35 {{diamonds}}||65,625 {{Coins}}<br>7 {{shards}}||November 9th, 2023<br>{{version|4.1.0}}
+|-
+|{{Imagelink|Sox|Careless Kit|Season of Love}}||40 {{Diamonds}}||75,000 {{coins}}<br>8 {{Shards}}||February 7th, 2024<br>{{version|4.1.3}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|32
+|5|6|7|8|10|51
+|7|8|10|12|14|77
+|10|12|15|17|20|102
+|12|15|18|21|24|128
+|14|17|21|24|28|154
+|17|21|25|29|34|179
+|19|23|28|33|38|205
+|22|27|33|38|44|230
+|24|30|36|42|48|256
+|26|32|39|45|52|282
+|29|36|43|50|58|307
+|31|38|46|54|62|333
+|34|42|51|59|68|358
+|36|45|54|63|72|384
+|37|46|55|64|74|403
+|39|48|58|68|78|419
+|40|50|60|70|80|431
+|41|51|61|71|82|440
+|41|51|61|71|82|444
+}}
+
+===Feeding Monsters===
+{{Feeding|40|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+SoxIdle.gif|[[Idle Animations|Idle animation]]
+MutedSox.gif|[[Mute]]d Sox
+Sox Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 53 (Sticker Symphony).png|Sticker 53 (Sticker Symphony)
+Sticker 65 (Winter Stickerland).png|Sticker 65 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Sox Concept Art.png|Concept art
+Ethereal Monsters Concept Art 2.png|More Concept art
+</gallery>
+===Parodies===
+<gallery>
+Undertale Video Game Parody.jpg|An ''[[wikipedia:Undertale|Undertale]]'' parody: Monstertale
+Zootopia Film Parody.jpg|A ''[[wikipedia:Zootopia|Zootopia]]'' parody: Monstertopia
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Sox.jpg|[[Meet the Monsters]]
+Sox Teaser.png|Teaser
+Sox Big Fish Games Banner Promo.jpg|Promotional image from the now-discontinued Big Fish Games version's website
+Pop Quiz - Sox (3.25.23).jpg|Sox presenting the Monsterple Choice pop quiz
+Ethereal Group Photo.png|All pre-Workshop Ethereals together
+Sox Release Promo.png|Release Promo
+National Saxophone Day.jpg|National Saxophone Day
+Gotta Hand It to You - Sox and Blarret Meet.jpg|Sox and Blarret meeting in the Gotta Hand It To You [[Trailers|trailer]].
+</gallery>
+
+==Notes==
+*Sox's name is a portmanteau of "fox" and "sax," since the creature resembles a cross between a fox and a saxophone.
+*Sox is a direct reference to the music video [[wikipedia:The Fox (What Does the Fox Say?)|"What Does The Fox Say?"]], hence its bio saying "What Does The Sox Say?".
+**A teaser for Sox includes a play on some lyrics of ''What Does the Fox Say?''. <ref>https://www.facebook.com/MySingingMonsters/photos/a.282855425149137.49453.277649252336421/449709311797080/</ref>
+*Sox's name may also be a reference to "Fox In Socks"
+*Sox never seems to use the key at the very bottom of its tail.
+*Sox's [[Season of Love]] Costume, Careless Kit, is a reference to the song [[wikipedia:Careless Whisper|Careless Whisper]] by [[wikipedia:George_Michael|George Michael]].
+*Sox is the second fastest Monster following [[Whajje]].<ref>https://www.facebook.com/MySingingMonsters/photos/a.282855425149137/4298800310221275/</ref>
+*On both of its Ethereal Islets, Sox has a track playing the same melody as another Monster on the Islet, however it never plays that track at the same time as the Monster they copy.
+**This is done with [[Auglur]] on Plasma Islet and [[Fung Pray]] on Crystal Islet.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Ethereal|Double}}
+[[Category:Ethereal Monsters]]
+[[Category:Plasma Element]]
+[[Category:Crystal Element]]
+[[Category:Ethereal Island]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Лисакс]]
+[[Category:Common Monsters]]
+[[Category:Plasma Islet]]
+[[Category:Crystal Islet]]

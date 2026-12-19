@@ -1,0 +1,103 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png 
+|element1           = Psychic
+|element2           = Bone
+|element3           = Faerie
+|class              = Epic
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2026-10-07<br>2026-10-14 (first availability)
+|release version    = 5.7.2
+|island(s)          = {{IslandsList|Magical Sanctum}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Re|Smunkit|Bass String Bridge|Shrini}}
+|buying price gem   = 1,200
+|selling price shard= 800
+|placement xp       = 100,000
+|monster names      = {{List|infobox=True|Adzookee|FawVaw|Gweem|JetiBeti|LawbLawb|Mawkawrawto|Nowzhe|Oi'bin|Trommollo|Yagoom}}
+|first discovered   = Platypus:D
+|regular version    = {{Imagelink|Larvaluss}}
+|rare version       = {{Imagelink|Rare Larvaluss}}
+}}
+{{Quote|The curiously self-conscious Epic Larvaluss is a big believer in words of affirmation, flashing a toothy grin from ear to ear... or maybe, nostril to nostril? Ever seeking adulation, this [[Epic Monsters|Epic]] [[Magical Monsters|Magical]] will ask you more than once if you find its colorful and chromatic expressions enticing, or its ossified radula enthralling. The Epic Larvaluss's crystalline dorsal digit plucks at kaleidoscopic hairs fanning out from their nasal home. Like rays of light refracting after a storm, or perhaps a sneeze, these rainbow-colored flagella are unexpectedly beautiful. For nose hairs. "What's that, Epic Larvaluss? Why yes, your smile is lovely as well... if a bit unsettling."|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Epic Monsters|Epic]] [[Magical Monsters|Magical Monster]]. It was added alongside [[AnomaLee]], [[bbjunior$]], and [[Epic Pixolotl]] on October 7th, 2026, during [[Version 5.7.2]], though it was first made available on October 14th, 2026. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Mushaboom]] and [[Déjà-Jin]]. By default, its breeding time is 1 day, 20 hours, and 22 minutes long. As an Epic Monster, {{PAGENAME}} has a rather good Shard production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Mushaboom|Déjà-Jin}}
+
+===Availability===
+{{Availability|Epic Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Re|10||Smunkit|11||Bass String Bridge|19||Shrini|17|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|50
+|8|10|12|14|16|79
+|12|15|18|21|24|121
+|16|20|24|28|32|161
+|20|25|30|35|40|200
+|24|30|36|42|48|239
+|28|35|42|49|56|279
+|32|40|48|56|64|321
+|36|45|54|63|72|361
+|40|50|60|70|80|400
+|44|55|66|77|88|439
+|48|60|72|84|96|479
+|52|65|78|91|104|521
+|56|70|84|98|112|561
+|60|75|90|105|120|601
+|63|78|94|110|126|631
+|66|82|99|115|132|656
+|67|83|100|117|134|674
+|69|86|103|120|138|688
+|70|87|105|122|140|696
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+<gallery>
+EpicLarvalussIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicLarvaluss.gif|[[Mute]]d Epic Larvaluss
+Epic Larvaluss Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Larvaluss Release Promo.png|Release Promo
+October 2026 Lookahead - Epic Monster Moodboard.png|Moodboard from October 2026 Lookahead, teasing Epic Larvaluss's design
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s design was first teased in the October 2026 Lookahead video, through a moodboard which featured various rainbows, crystals, threads, ropes, a crocodile, a sea lion, and a [[wikipedia:Cereal leaf beetle|cereal leaf beetle]].
+*{{PAGENAME}}'s breeding combination was accidentally leaked in the possible results section early before its release, unlike most newly added Epic Monsters.
+*Epic Larvaluss seem to reference the Japanese Urban Legend Kuchisake-onna because of its design and bio.
+
+{{Navbox Monsters|Magical|Triple|Epic}}
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Bone Element]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Faerie Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Psychic Element]]
+[[Category:Triple Element Monsters]]
+[[ru:Личинкус#Эпический]]

@@ -1,0 +1,180 @@
+{{Infobox Monster
+|title                    = Rare Tring
+|image                    = Rare Tring.png
+|element1                 = Air
+|element2                 = Plant
+|element3                 = Earth
+|element4                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Rare Tring}}
+|msm portrait             = Rare Tring
+|release date             = 2020-01-24
+|release version          = 2.3.5
+|island(s)                = {{IslandsList|Fire Haven|Amber Island}}
+|available                = Level 9
+|beds required            = 4
+|size                     = 3 x 3
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{AutoBreedingTime|Rare Tring|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Tring|Phangler|Edamimi|Tiawa|Harpsitree|Yum Yum Tree|Cozee Cabin}}
+|liked by                 = {{LikesList|Stogg|Yelmut|Gnarls|Rare Phangler|Rare Wynq|Rare Sneyser|Epic Sooza|Epic Rootitoot|Epic Bisonorus|Epic Incisaur}}
+|buying price gem         = 750
+|buying price starpower   = 7,500
+|discount price starpower = '''50% Off:'''<br>3,750
+|unlock price key         = 4
+|unlock price relic       = 2-12
+|selling price coin       = 562,500
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 180,000
+|monster names            = {{List|infobox=True|AteBawl|Clair|Divina|Forchuna|Ohmun|Orrakul|Propho|Scry|Sooth|Taroh}}
+|first discovered         = TheSingingPocket
+|regular version          = {{Imagelink|Tring}}
+|epic version             = {{Imagelink|Epic Tring}}
+}}
+{{Quote|The colorful crystals encrusted in the canary-yellow body of Rare Tring reveal visions of the future to all who gaze within. Its bulbous head is swimming with ominous omens and precious prophecies, which the fortune teller will happily reveal... for the small fee of one serving of [[Yum Yum Tree|Yum Yum taffy]].|Monster Bio}}
+
+==Description==
+'''Rare Tring''' is a Quad-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Fire Haven]] and [[Amber Island]]. It was added on January 24th, 2020 during [[Version 2.3.5]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding or by purchasing from the [[StarShop]]. Its breeding combination is the same as its Common variant. By default, its breeding time is 2 days, 4 hours, and 30 minutes long. Rare Tring has excellent Coin production, only being surpassed by its [[Epic Tring|Epic variant]].
+
+On [[Amber Island]], Rare Tring can only be obtained by successfully evolving a Common [[Tring]] that is at least level 4 via the [[Crucible]]. Its successful evolution time is 2 days, 4 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+Rare Tring can be bred like its Common variant, using Monsters that combine to provide all the elements [[Air]], [[Plant]], [[Earth]] and [[Fire]] without repeating any.
+
+The following pairs of Double-Element Monsters can be used to breed a Rare Tring:
+{{BreedingCombo|Stogg|Dandidoo|Top}}
+{{BreedingCombo/Entry|Shrubb|Glowl}}
+{{BreedingCombo/Entry|Flowah|Cybop|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success:
+{{BreedingCombo|Reedling|Kayna|Top}}
+{{BreedingCombo/Entry|Floogull|Potbelly}}
+{{BreedingCombo/Entry|Barrb|Noggin}}
+{{BreedingCombo/Entry|Repatillo|Tweedle|End}}
+:''Of these, [[Barrb]]+[[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly. [[Reedling]]+[[Kayna]] is a close second, because it has low average times in case of failure.''
+{{BreedingCombo|Tring|Stogg}}
+Breeding a Tring with a Stogg has an increased chance of getting a Tring, due to being the breeding combo for [[Epic Kayna]], thus having a higher chance of getting Rare Tring. However, this combination may also result in an Epic Kayna if it is available.
+
+There is also a small chance of producing a Tring or Rare Tring from a failed breeding attempt, using an Tring and a non-Single-Element Monster.
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Tring and a Common Tring together.  The outcome will always be a Tring, and if a Rare Tring is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Fire}}
+
+==Likes==
+{{MonsterLikes|Rare Tring|Tring|9||Phangler|9|{{LikesIslands|Amber Island}}|Edamimi|9|{{LikesIslands|Amber Island}}|Tiawa|9|{{LikesIslands|Amber Island|mystery=true}}|Harpsitree|14|{{LikesIslands|Fire Haven}}|Yum Yum Tree|18|{{LikesIslands|Fire Haven}}|Cozee Cabin|19|{{LikesIslands|Fire Haven|mystery=true}}}}
+
+''Note: On Amber Island, all of Rare Tring's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Rare Tring's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Fire Haven====
+{{IncomeTable|Coins
+| 25| 31| 37| 43| 50| 26,608
+| 39| 48| 58| 68| 78| 41,813
+| 60| 75| 90|105|120| 64,620
+| 79| 98|118|138|158| 85,526
+| 98|122|147|171|196|106,432
+|117|146|175|204|234|127,338
+|136|170|204|238|272|148,244
+|157|196|235|274|314|171,051
+|176|220|264|308|352|191,957
+|195|243|292|341|390|212,863
+|214|267|321|374|428|233,769
+|233|291|349|407|466|254,675
+|254|317|381|444|508|277,482
+|273|341|409|477|546|298,388
+|292|365|438|511|584|319,574
+|307|383|460|537|614|335,553
+|319|398|478|558|638|348,841
+|328|410|492|574|656|358,818
+|335|418|502|586|670|366,138
+|339|423|508|593|678|370,166
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.45|3.06|3.68|4.29|4.90|3
+|2.63|3.29|3.95|4.60|5.26|3
+|2.71|3.39|4.07|4.74|5.42|3
+|2.81|3.51|4.22|4.92|5.62|3
+|2.91|3.64|4.37|5.09|5.82|3
+|3.01|3.76|4.52|5.27|6.02|4
+|3.11|3.89|4.67|5.44|6.22|4
+|3.23|4.04|4.85|5.65|6.46|4
+|3.34|4.18|5.01|5.85|6.68|4
+|3.45|4.31|5.18|6.04|6.90|4
+|3.58|4.48|5.37|6.27|7.16|4
+|3.70|4.63|5.55|6.48|7.40|4
+|3.84|4.80|5.76|6.72|7.68|4
+|3.96|4.95|5.94|6.93|7.92|5
+|4.10|5.13|6.15|7.18|8.20|5
+|4.25|5.31|6.38|7.44|8.50|5
+|4.40|5.50|6.60|7.70|8.80|5
+|4.55|5.69|6.83|7.96|9.10|5
+|4.71|5.89|7.07|8.24|9.42|5
+|4.88|6.10|7.32|8.54|9.76|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Galvana|3|Adult Blasoom|1|Adult Vhamp|2|Adult Torrt|1|Adult Attmoz|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Tring is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareTringIdle.gif|[[Idle Animations|Idle animation]]
+RareTringEvolution.gif|[[Evolution]] animation
+MutedRareTring.gif|[[Mute]]d Rare Tring
+Rare Tring Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Tring Release Promo.png|Release Promo
+Amber Island Wave 8 Release Promo.jpg|Amber Island promotional image
+Rare Trio Rare Kayna, Tring, Sneyser 2023.png|Rare Trio featuring Rare Kayna, Rare Tring, and Rare Sneyser
+Rare Tring Red Foot.jpg|Red foot glitch
+Sticker 158 (Stick(l)er for Detail).png|Sticker 158 (Stick(l)er for Detail)
+</gallery>
+
+===Other===
+<gallery>
+Rare Tring Teaser.gif|Teaser
+Tug of War Day.png|Tug of War Day
+</gallery>
+
+==Notes==
+*In-game, one of Rare Tring's feet (depending on which way it is facing) was colored yellow, but red just as the common Tring. In official images and promotions, both feet are yellow. This was fixed in Update 2.3.9.
+*Rare Tring was the first Rare Fire Quad element to be introduced, as well as the first Rare Quad to be added to [[Amber Island]].
+*Although noted by the Monster-Handlers that swirls found in the Monster World don’t correlate with the [[Psychic Element]], Rare Tring appears to have the swirl and the symbol for the [[Faerie Element]]. Perhaps this eludes to its magical powers.
+*Rare Tring and its [[Tring|Common variant]] were added to [[Amber Island]] on the same day. It is the first Rare Monster since [[Rare Theremind]] to be added to an Island alongside its Common form.
+
+{{Navbox Monsters|Fire|Quad|Rare}}
+[[ru:Треуг#Редкий]]
+[[Category:Rare Monsters]]
+[[Category:Air Element]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Fire Element]]
+[[Category:Quad Element Monsters]]
+[[Category:Fire Haven]]
+[[Category:Fire Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Amber Island]]
+[[Category:4 Beds]]
+[[Category:StarShop]]

@@ -1,0 +1,159 @@
+{{Infobox Monster
+|title              = Squot
+|image              = Squot.png
+|element1           = Cold
+|element2           = Faerie
+|class              = Magical
+|egg                = {{Egg|Squot}}
+|msm portrait       = Squot
+|release date       = 2019-12-11
+|release version    = 2.3.5
+|island(s)          = {{IslandsList|Faerie Island|Magical Nexus|Mirror Faerie Island}}
+|available          = Level 9 
+|beds required      = 2
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Cantorell|Thumpies Totem|Reflecting Pool|Squeed Statue}}
+|liked by           = {{LikesList|Cantorell|Owlesque|Owlesque (Minor)|Rare Squot|Epic Ziggurab}}
+|orb incubation time= {{TransposeTime}}
+|transpose price coin= 2,000,000
+|buying price gem   = 150
+|selling price coin = 84,375
+|selling price shard= '''Nexus:'''<br>2,000
+|costumes           = {{CostumesList|I Knew You Were Truffle}}
+|placement xp       = 5,000
+|monster names      = {{List|infobox=True|Agarik|Amaneeta|Babaya|Babushk|Dapperling|Morrtar|Nokturna|Pessle|Webbcap|Yaga}}
+|first discovered   = tizzum
+|rare version       = {{Imagelink|Rare Squot}}
+}}
+{{Quote|Squots are toadstool-like Monsters that creep about in the old dark corners of forested areas, nestling into the damp moss or lying in wait beneath a toppled log. At night, these unusual Monsters truly come alive! Using their spindly arms, Squots reach into hollow tree trunks to pluck out fluorescent Playphids and use them as instruments in their percussive pursuits. Despite knocking politely on their tiny doors, Playphids are nonetheless quite timorous when in the presence of a Squot.|Monster Bio}}
+
+==Description==
+'''Squot''' is a Double-Element [[Magical Monsters|Magical Monster]] that is found on [[Faerie Island]] and [[Magical Nexus]]. It was added on December 11th, 2019, during [[Version 2.3.5]]. It is best obtained by breeding [[Mammott]] and [[Floot Fly]]. By default, its breeding time is 9 hours long. As a Double-Elemental, Squot does not have a high Coin production. The [[Goals|Goal]] for placing your first Squot rewards the player with 25,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Squot is obtained by Transposing by spending 2,000,000 Coins ({{Coins}}) once fed to level 18. Its Transposing time is 1 day, 3 hours long. Unlike on Faerie Island, Squot does not produce Currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Squot Memory Sample.mp3]]
+
+Instrument: Timbales
+
+Squot produces the sound of the Timbales.
+
+{{VSTHeader}}
+VST: Kontakt<br/>
+Sound library: Kontakt Factory Library 1/2<br/>
+Path: World (Factory 1)/Acoustic (Factory 2) > 8 - Percussion (Factory 1)/9 - Percussion (Factory 2)<br/>
+Preset: Timbales
+
+==Breeding==
+'''Squot''' can be bred with the Elements [[Cold]] ({{Cold}}) and [[Faerie]] ({{Faerie}}). There is only one breeding combination:
+{{BreedingCombo|Mammott|Floot Fly}}
+Note that breeding a Double-Element Faerie Elemental is not a guaranteed success, as with all other Fire/Magical Double-Elementals.
+
+Squot can also be bred in a breeding failures. Some combinations that result in a Squot in a breeding failure include:
+{{BreedingCombo|Squot|Rare Squot}}
+(Best choice, 100% chance of a Squot if [[Rare Squot]] is unavailable)
+{{BreedingCombo|Squot|Pladdie}}
+(Good choice, very small chance of getting Pladdie. Can also result in [[Epic Floot Fly]] if available.)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Noggin|Cantorell}}
+{{UsedInBreeding/Entry|Noggin|Rare Cantorell}}
+{{UsedInBreeding/Entry|Kayna|Clavi Gnat}}
+{{UsedInBreeding/Entry|Kayna|Rare Clavi Gnat}}
+{{UsedInBreeding/Entry|Stogg|Pladdie}}
+{{UsedInBreeding/Entry|Stogg|Rare Pladdie}}
+{{UsedInBreeding/Entry|Pladdie|Epic Floot Fly}}
+{{UsedInBreeding/Entry|Bridg-it|Epic Stogg}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Squot|Cantorell|9||Thumpies Totem|14||Reflecting Pool|9||Squeed Statue|16|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Squot|Cantorell||Owlesque||Rare Squot||Epic Ziggurab}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Squot|I Knew You Were Truffle|Season of Love}}||20 {{Diamonds}}||37,500 {{Coins}}<br>4 {{Shards}}||February 11th, 2026<br>{{Version|5.2.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins 
+| 5| 6|  7|  8| 10|  512
+| 8|10| 12| 14| 16|  805
+|12|15| 18| 21| 24|1,244
+|16|20| 24| 28| 32|1,646
+|20|25| 30| 35| 40|2,048
+|24|30| 36| 42| 48|2,450
+|28|35| 42| 49| 56|2,852
+|32|40| 48| 56| 64|3,291
+|36|45| 54| 63| 72|3,693
+|40|50| 60| 70| 80|4,095
+|44|55| 66| 77| 88|4,497
+|48|60| 72| 84| 96|4,899
+|52|65| 78| 91|104|5,338
+|56|70| 84| 98|112|5,740
+|60|75| 90|105|120|6,148
+|63|78| 94|110|126|6,455
+|65|81| 97|113|130|6,711
+|67|83|100|117|134|6,903
+|68|85|102|119|136|7,044
+|69|86|103|120|138|7,121
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Scaratar|3}}
+{{ZappingEggs|Vessels|end=True|Sooza|3|Woolabee|1|Wynq|1|Tuskski|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+SquotIdle.gif|[[Idle Animations|Idle animation]]
+MutedSquot.gif|[[Mute]]d Squot
+Squot Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+
+===Other===
+<gallery>
+SquotWithOrb.png|Squot holding an orb from [[Magical Nexus]]
+National Mushroom Day.png|National Mushroom Day
+</gallery>
+
+==Notes==
+*Squot's name may be based off of the word "Squat," considering the fact that it's laying on the ground.
+*Squot occasionally opens some of its eyes when muted. This is likely to keep an eye on its Playphid so it doesn't escape.
+**The Playphid curls in a ball and shivers in fear when Squot is muted.
+*Squot is the only Magical Double-Element Monster on [[Faerie Island]] to be an instrumentalist, as [[Wimmzies]] and [[HippityHop]] are both vocalists.
+*Squot was the last Magical Monster on Faerie Island to receive a [[Rare Squot|Rare variant]].
+*The name of Squot's costume, "I Knew You Were Truffle", is a reference to a song by Taylor Swift, called "I Knew You Were Trouble".
+
+{{Navbox Monsters|Magical|Double}}
+[[ru:Хватень]]
+[[Category:Faerie Element]]
+[[Category:Cold Element]]
+[[Category:Faerie Island]]
+[[Category:Magical Monsters]]
+[[Category:Common Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Instrumental Monsters]]
+[[Category:2 Beds]]
+[[Category:Monsters with Costumes]]

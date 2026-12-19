@@ -1,0 +1,127 @@
+{{Infobox Monster
+|title               = Epic Wubbox
+|subtitle            = Ethereal Island
+|image               = <gallery>
+Epic Wubbox (Ethereal Island).png|Active
+Epic Wubbox Inactive (Ethereal Island).png|Inactive
+</gallery>
+|egg                  = {{Egg|Epic Wubbox|Ethereal Island}}
+|msm portrait         = Epic Wubbox (Ethereal Island)
+|release date         = 2025-04-16
+|release version      = 4.8.0
+|available            = Level 20
+|island(s)            = {{IslandsList|Ethereal Island}}
+|beds required        = 25
+|element1             = Electricity
+|class                = Epic
+|subclass             = Supernatural Monsters{{!}}'Superethereal'
+|size                 = 4 x 4
+|breeding time        = N/A
+|enhanced time        = N/A
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Monculus|Star Rocks (Ethereal Island)|Orb of Aklino|Wubbox Stockpile}}
+|placement xp         = 375
+|buying price gem     = 1
+|selling price shard = '''Active:''' 3,852
+|monster names        = {{List|infobox=True|1nfern0Bb0x|Aut0h4uNt|Dr1szt|Dr34m34t3r|M1dn1tezVe1l|N1T3M4R3Dancer|Ph4nT0mzZ|Sh4d0wc0R3|Sh4d0wzxEdge|Shadd0Shuffle|Shr0wdMystri|T3hWubz0Rz|Tw1sTedWub|V0idW4ltzer|xX4sak3nXx}}
+|first discovered     = N/A
+|previous             = {{Imagelink|Epic Wubbox|Gold Island|island=Gold Island}}
+|next                 = {{Imagelink|Epic Wubbox|Fire Haven|island=Fire Haven}}
+}}
+{{Quote|The [[Wubbox]] was first developed as an experimental project deep [[Ethereal Workshop|"underground"]] on [[Ethereal Island]] in the pocket dimension, long before the contemporary era of the Monster World. In a crowded workspace, however, even the most diligent of creators can sometimes misplace a few early prototypes. This is what happened with the "Epic" Wubbox of Ethereal Island, the subspecies representing the earliest, most primitive version of the Hex-Elemental. Consigned to dwell in darkened corners and forgotten nooks, it 'ripened' under the unending influence of the host Colossal's brainpower - and as [[Ethereal Island|Zarroë]] is an inventor in their own right, it was only natural... sorry, it was only ETHEREAL for some of those traits to be passed on...
+
+This Monster is the pickiest of them all! Neither Commons nor Rares will suffice - only Ethereal Epics can be boxed within it.|Inactive Bio}}
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show Active Bio" data-collapsetext="Hide Active Bio">
+<br>
+{{Quote|Once it achieves its powered up form, it's obvious at a glance that the Ethereal Epic Wubbox is a bit... different. It has taken on the mantle of a hermetic outsider, recalling its wayward beginnings as the prototype form on which all future Wubbox would be based. The asymmetry and haphazard placement of its physical moving parts suggest a consciousness that is disordered and chaotic - but that is anything but the truth. A mastermind that could rival Zarroë themselves, this caped and kooky edgelord installed itself as the owner and operator of the World Wide Wub (or Wubnet), the virtual network accessible to all Wubbox. There it lurks, occasionally venturing into the chat to cryptically comment on the conversations of its fellow Supernaturals and Superethereals.|Active Bio}}
+</div>
+
+==Description==
+The '''Ethereal Island Epic Wubbox''' is a variant of Epic Wubbox obtained on [[Ethereal Island]]. It was added on April 16th, 2025, during [[version 4.8.0]]. It is purchased in the Market for 1 Diamond ({{Diamonds}}). When placed, it is placed as its Box form, which is activated by boxing all required [[Epic Monsters]].
+
+Epic Wubbox has a decent Coin production, comparable to a [[Ethereal Monsters|Rarethereal]] when collecting once per day, or to a Common Ethereal Monster when collecting twice per day. Due to its large size, and its increased bed count making it less efficient compared to its [[Wubbox|Common]] and especially its [[Rare Wubbox|Rare]] counterparts, it is not recommended for farming Coins.
+
+==Song==
+Audio Sample: [[File:Epic_Wubbox_(Ethereal) Memory Sample.mp3]]
+
+Instruments: Distorted baritone saxophone, bass drum, electrical sounds
+
+Along with the usual synth growls and percussive sounds, Epic Wubbox also emits electrical sounds via its arms, emitting rounded balls of electricity from its elbows.
+
+{{VSTHeader}}
+;Synth Growl
+VST: Kontakt<br/>
+Sound library: Kontakt Factory Library<br>
+Path: Band > Horns<br>
+Preset: Baritone Sax
+
+;Bass Drum
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Drums<br>
+Preset: 32in Gretsch Bass Drum
+
+;Ambience
+Sample pack: Boom Library - Magic<br>
+Path: Designed<br>
+Sample used: MADS Healing Light (''reversed'')
+
+;Effects (Synth Growl)
+VST: kHs Ring Mod
+
+The samples used for the rest of Epic Wubbox on Ethereal Island have not yet been found.
+
+==Activation==
+:''See [[Epic Wubbox#Activation]].''
+
+==Likes==
+{{MonsterLikes|Epic Wubbox|Monculus|9||Star Rocks|12||Orb of Aklino|20||Wubbox Stockpile|20|{{LikesIslands|mystery=true}}|starrocks=Ethereal Island}}
+
+==Statistics==
+:''See [[Epic Wubbox#Statistics]].''
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicWubboxIdle (Ethereal Island).gif|[[Idle Animations|Idle animation]]
+MutedEpicWubbox (Ethereal Island).gif|[[Mute]]d Epic Wubbox
+EpicWubboxPoweringUp (Ethereal Island).gif|[[Activating|Powering Up]]
+Epic Wubbox Discovery Screen (Ethereal Island).png|[[Discovery Screens|Discovery Screen]]
+Ethereal Island Epic Wubbox Release Promo.png|Release Promo
+</gallery>
+===Stickers===
+<gallery>
+Sticker 149 (Sticker Symphony).png|Sticker 149 (Sticker Symphony)
+Sticker 168 (Stick(l)er for Detail).png|Sticker 168 (Stick(l)er for Detail)
+Sticker 120 (Winter Stickerland).png|Sticker 120 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Epic Wubbox Wordmark (Ethereal Island).png|Wordmark
+Elden Ring Nightreign Video Game Parody.png|An ''[[wikipedia:Elden Ring Nightreign|Elden Ring Nightreign]]'' parody: Ethereal Sing Wubbox
+</gallery>
+
+==Notes==
+*Plant Island Epic Wubbox's mouth texture is reused for the Ethereal Island Epic Wubbox.
+*Epic Wubbox's individual sounds on [[Ethereal Island]] were teased in the visual novel video game [[Doma Days]].
+**However, it's completely different and has more beats than the final version.
+*[[Ethereal Island]] Epic Wubbox is shown to moderate what appears to be the Official MSM Discord, as shown in the 4.8 trailer.
+*Ethereal Island Epic Wubbox is the first Wubbox in general to have [[wikipedia:Heterochromia iridum|Heterochromia]], a condition where both of its irises have different colors.
+**It is the sixth Monster overall to have heterochromia, following [[Blabbit]], [[Rare Toe Jammer]], [[Barrb]], [[Jam Boree]] and [[Adult Scaratar]].
+*Ethereal Island Epic Wubbox is the second Epic Wubbox to play a note that is impossible to reach if live recorded on a Baritone Saxophone, the first being Water Island Epic Wubbox. Without a bell extension or covering the bell, it is impossible to reach a low G sharp.
+*Unlike the other Island variants, Ethereal Island Epic Wubbox has a noticeable lazy eye, most specifically being exotropia.
+*Fire Oasis and Ethereal Island Epic Wubbox are the only ones to not have a Decoration from the [[Starshop]] as their secret like.
+*Ethereal Island Epic Wubbox is currently missing its portrait in the [[Fan Kit]].
+
+{{Navbox Monsters|Supernatural|Epic|Wubbox}}
+[[Category:Electricity Element]]
+[[Category:Epic Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Ethereal Island]]
+[[Category:4x4 Sized Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Instrumental Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Коробас#Эпический]]

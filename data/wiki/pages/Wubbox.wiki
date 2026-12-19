@@ -1,0 +1,646 @@
+{{Infobox Monster
+|title                  = Wubbox
+|image                  = <gallery>
+Wubbox.png|Active
+Wubbox (Inactive).png|Inactive
+</gallery>
+|element1               = Electricity
+|class                  = Supernatural
+|alt. class             = <br>{{Class|Superethereal}} ({{Ethereal Island}})
+|egg                    = {{Egg|Wubbox}}
+|msm portrait           = Wubbox
+|release date           = 2013-05-09
+|release version        = 1.1.6
+|island(s)              = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Gold Island|Ethereal Island|Fire Haven|Fire Oasis|Wublin Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island}}
+|available              = Level 20
+|beds required          = 6 (<small>non-{{Ethereal Island}}</small>) or<br>15 ({{Ethereal Island}})
+|size                   = 4 x 4
+|breeding time          = {{BreedingTime}}
+|enhanced time          = {{EnhancedBreedingTime}}
+|likes                  = {{LikesList|Toob|Digger|Ambered Thing|Tub Fountain}}
+|liked by               = {{LikesList|Epic Mammott|Epic Pango|Epic Cybop|Epic Bellowfish}}
+|buying price coin      = <span style="white-space:nowrap">75,000,000</span>
+|discount price coin    = '''50% Off:'''<br>37,500,000
+|discount price shards  ='''50% Off<br>(Ethereal):'''<br>75,000
+|discount price coin 2  = '''75% Off:'''<br>18,750,000
+|discount price shards 2= '''75% Off<br>(Ethereal):'''<br>37,500
+|selling price coin     = '''Inactive:'''<br><span style="white-space:nowrap">56,250,000</span><br>'''Active:''' Price Varies
+|buying price shards    = '''Ethereal Island:''' 150,000
+|fill price gem         = '''Natural:''' 450 {{Diamonds}}<br>'''Fire:''' 450 {{Diamonds}}<br>'''Gold:''' 9,000 {{Diamonds}}<br>'''Ethereal:''' 12,000 {{Diamonds}}<br>'''Wublin:''' 19,000
+|fill price wildcard    = '''Natural:''' 15 {{Wildcards}}<br>'''Fire:''' 23 {{Wildcards}}<br>'''Gold:''' 30 {{Wildcards}}<br>'''Ethereal:''' 75 {{Wildcards}}<br>'''Wublin:''' 285
+|selling price shard    = '''Ethereal Island:'''<br>112,500
+|salenote               = Note: See [[#Sales|Sales]]
+|costumes               = {{CostumesList|1derland Prime|Boomerkrang|En-Ginger-eering|Hey Wubberboy|In Da Club}}
+|placement xp           = 37,500,000
+|placement xp 2         = '''Wublin Island:'''<br>1
+|monster names          = {{List|infobox=True|Bowhaus|Drawp|Ephex|Flo|Gullit|Jolthead|Quork|Reeferb|Serkett|Steppe|Subsaanik|Thrawn|Vaka|Wibbler|Xillerks|Zyphur}}
+|first discovered     = '''Wublin:''' EXTENDED FAMILY
+|rare version           = {{Imagelink|Rare Wubbox}}
+|epic version           = {{Imagelink|Epic Wubbox}}
+}}
+<tabber>
+|-|Inactive Bios =
+{{Quote|One day as the Monsters were tunneling underground, they stumbled upon an immense vault containing several of the mysterious objects known as the Wubbox. Very little is known of their origin or purpose, save a few observations: after being incubated in the [[Nursery]], sample analysis of the box's exterior indicates that it shares traits with every known [[Natural Monsters|Natural Monster]] species - in fact, it even has specialized compartments with an otherworldly shrinking technology. The box is also imbued with an elemental energy unfamiliar to those on the surface - a shocking discovery, to say the least.
+
+Gather some intrepid Monster volunteers and see what happens when you 'box' them!|Inactive Bio on the [[Natural Islands]]}}
+<br>
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show All Bios" data-collapsetext="Hide Other Bios">
+{{Quote|In a startling turn of events that none in the Monster World could have predicted, more of the mysterious Wubbox have been discovered deep in the subterranean recesses of [[Ethereal Island]]. This discovery, which flies in the face of the Monster's previous designation as [[Supernatural Monsters|Supernatural]], has sparked intense debate among Monster classifiers, with some proposing a new theoretical 'Superethereal' class be created.
+
+Beyond a shadow of a doubt, however, is that this Wubbox variant is powered up in the same way as its [[Natural Islands|Natural island]] counterparts... by 'boxing' other Monster species inside!
+
+Gather some intrepid Monster volunteers and see what happens when you 'box' them!|Inactive Bio on [[Ethereal Island]]}}
+<br>
+{{Quote|Depending on who you ask, [[Fire]] is either a [[Natural Monsters|Natural]] [[Elements|Element]] existing alongside its fellow five, or an outlier enjoying a special elevated status more akin to the [[Supernatural Monsters|Supernatural]] Element of [[Electricity]]. No matter where you fall on that debate, it still came as a surprise to discover more of the mysterious Wubbox in the remains of the living core. Curiously, the Power up requirements for these specimens is a mixture of Monsters from multiple classes (a first for the Wubbox) suggesting that whomever placed them in this location in the first place was hoping for a reunion of the two families someday...
+
+Gather some intrepid Monster volunteers and see what happens when you 'box' them!|Inactive Bio on the [[Fire Islands]]}}
+<br>
+{{Quote|What many have suspected for a while has finally been confirmed - the Wubbox is indeed the creator of the [[Wublins]]! This Monster admitted to being inspired to create life based on remembrances of an [[Galvana/DoF|otherworldly visitor]] that seemed to come from the [[Starhenge|heavens above]]. Yearning to create a [[Supernatural Monsters|Supernatural]] family of its very own, it tapped into its instrinsic elemental [[Electricity]] to harness the power to [[Zapping|Zap]] Monster eggs. Content with the diversity and number of [[Wublins]] it had created, the Wubbox has settled in to become a permanent resident of [[Wublin Island]] and has invited its brethren to share in the experience of being Boxed, just like [[Natural Monsters|Natural]] and [[Ethereal Monsters]] before them!
+
+Only [[Wublins]] that have been awoken may be Boxed.|Inactive Bio on [[Wublin Island]]}}
+</div>
+|-|Active Bios =
+{{Quote|Eureka! The Wubbox awakes!
+
+As it turns out, this extraordinary [[Electricity Element|Electric Elemental]] is vital to the life processes of the [[Colossals|Colossal]] island spirits that the other singing denizens call home. The shrunken Monsters used to power up the creature report that the inside is as fun as any [[My Singing Monsters Playground|Playground]] they've ever seen, so they are happy to stay indefinitely.
+
+The robotic chirps and whistles it uses to express itself can take some getting used to, but eventually become a beloved and inextricable part of the island's tune. Besides, it's all the rage in 'current' music.|Active Bio on the [[Natural Islands]]}}
+<br>
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show All Bios" data-collapsetext="Hide Other Bios">
+{{Quote|Eureka! The Wubbox awakes!
+
+While this 'Superethereal' Monster retains the Elemental affiliation with [[Electricity]], its very presence on [[Ethereal Island]] is baffling at best. This finding could have far-reaching implications for the Monster World, suggesting a closer relationship between [[Ethereal Island]] and the other islands than previously imagined. Was [[Ethereal Island]] ever part of the main dimension? Could it be that all of the [[Colossals]] once lived together in a state of unity and harmony?
+
+As these and other mysteries continue to tantalize, the Wubbox enthusiastically sings and dances alongside its [[Ethereal Monsters|Ethereal]] friends, and even produces [[Shards]] too!|Active Bio on [[Ethereal Island]]}}
+<br>
+{{Quote|Eureka! The Wubbox awakes!
+
+With a Wubbox now powered up on a [[Fire Islands|Fire Island]], it begs the question: was this Monster stowed away in secret, as were the others around the time of the formation of the [[Natural Islands]]? Or was it instead the first to be placed by its [[Galvana|creator]] back in the waning days of the [[My Singing Monsters: Dawn of Fire|Dawn of Fire era]]? Perhaps inadvertently squirrelled away alongside other valuables as the [[Fire Monsters]] fled the prehistoric [[Continent]] and sought refuge in the living core? We may never know for sure, but what's certain is that it's supremely satisfying to reunite the partnering [[Elements]] of [[Fire]] and [[Electricity]] in such stupendous fashion!|Active Bio on the [[Fire Islands]]}}
+<br>
+{{Quote|Eureka! The Wubbox awakes!
+
+Upon being powered up, the Wubbox inspected [[Wublin Island]] from up close for the first time, as it only ever done so before through secretive, arcane methods. Pleased with the [[Electricity]]-themed décor of the island but deciding it needed a little sprucing up, the Wubbox made it possible for [[Decorations]] to be placed on [[Wublin Island]] for the first time. It also lifted the limit on the number of unique [[Wublins|Wublin]] statues on the island at a time, so multiples of the same [[Wublins|Wublin]] can exist. When not cavorting with its Supernatural family, the Wubbox can be found wistfully carving the initials W.B. + [[Galvana|G.V.]] in nooks and crannies out of sight... not sure what that's about.|Active Bio on [[Wublin Island]]}}
+</div>
+</tabber>
+
+==Description==
+'''Wubbox''' is a [[Supernatural Monsters|Supernatural Monster]] available on all [[Natural Islands]], both [[Fire Islands]], [[Ethereal Island]], [[Wublin Island]], and [[Gold Island]]. It was added on May 9th, 2013, during [[version 1.1.6]], although it has been added to each Island on [[Wubbox#Version History|separate dates]]. Wubbox is obtained in a way unlike other Monsters. It is purchased in the [[Market]] for 75,000,000 Coins ({{Coins}}) (or 150,000 Shards ({{Shards}}) on Ethereal Island), and then takes 2 days to incubate. When hatched, it is placed as its box form, which is activated by boxing all required Monsters.
+
+On the Natural and Fire Islands, Wubbox has a high Coin production, comparable to Rare or Epic [[:Category:Quad Element Monsters|Quads]] and [[Ethereal Monsters]]. On Ethereal Island, it has the lowest Shard production. On Wublin Island, it produces Currency similarly to the Wublins. The [[Goals]] for boxing your first Wubbox on Plant Island, Cold Island, and Air Island only reward the player with 10 Diamonds ({{Diamonds}}) each while boxing your first Wubbox on Gold Island rewards the player with 20 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio samples:
+
+Wub/bass (Memory Game; Gold Island): [[File:Wubbox Memory Sample.mp3]]
+
+Percussion + bass (Cold Island): [[File:Wubbox Cold.mp3]]
+
+New gen (Fire Haven): [[File:Wubbox Haven.mp3]]
+
+Just percussion (Wublin Island): [[File:Wubbox Wublin.mp3]]
+
+Wink (Gold Island) (quiet audio): [[File:Wubbox Gold Wink.mp3]]
+
+Idle (first second cut off) (quiet audio): [[File:Wubbox Idle.mp3]]
+
+Instrument: Dubstep kit
+
+Wubbox's song is a loud and vibrant electronic dubstep that makes a big difference to the song of the Island it is on (for Track 1).
+
+While on its idle animation, it will still make other sounds. If you listen closely, the Wubbox will make a brief hi-hat cymbal sound, a thump, or an electric sound.
+
+On Gold Island, the sound is shorter and becomes more harmonious with those of the other Monsters. On Ethereal Island, Wubbox plays only once in the whole song.
+
+{{VSTHeader}}
+;'''Most Islands'''
+Loop pack: RankinAudio - Ultimate Dubstep 3
+
+;'''Plant Island'''
+Samples used: UD3_Bass_Loop_101_Fm_Glitch and UD3_Bass_Loop_102_Fm_Glitch (a part of it is 2 semitones high)
+
+;'''Cold Island'''
+Samples used: UD3_Drum_Loops_5, UD3_Drum_Loops_34_Glitch, UD3_Bass_Loop_75_Fm_140 and UD3_Bass_Loop_27_Fm _140
+
+; '''Air Island'''
+Samples used: UD3_Drum_Loops_4, UD3_Bass_Loop_76_Fm_140 and UD3_Bass_Loop_77_Fm _140
+
+;'''Water Island'''
+Samples used: UD3_Drum_Loops_10, UD3_Drum_Loops_3, UD3_Bass_Loop_5_Fm_140 and UD3_Bass_Loop_9_Fm _140
+
+;'''Earth Island'''
+Sample used: UD3_Combi_Loop_3
+
+;'''Gold Island'''
+Samples used: UD3_Bass_Loop_12_Fm_140 (2 semitones low) and UD3_Bass_Loop_30_Fm_140
+
+;'''Ethereal Island'''
+Samples used: UD3_Drum_Loops_31_Glitch and UD3_Bass_Loop_8_Fm
+
+;'''Fire Haven'''
+Samples used: UD3_Drum_Loops_16, UD3_Bass_Loop_16_Fm_140, UD3_Bass_Loop_100_Fm_Glitch_140, UD3_Bass_Loop_45_Fm_140, UD3_Bass_Loop_39_Fm_140 and UD3_Bass_Loop_40_Fm_140 (all bass samples are 5 semitones high)
+
+;'''Fire Oasis'''
+Samples used: UD3_Drum_Loops_16, UD3_Bass_Loop_6_Fm_140 (1 semitone low), UD3_Perc_Loop_140_4, UD3_Drum_Single_Kick_1, UD3_Drum_Single_Kick_9, UD3_Drum_Loops_32_Glitch, UD3_Drum_Single_Kick_3, UD3_Drum_Loops_27, UD3_Drum_Single_Snare_1, UD3_Drum_Loops_17, UD3_Drum_Single_Snare_6, UD3_Drum_Loops_30, UD3_Bass_Loop_16_Fm_140, UD3_Bass_Loop_1_Fm_140, UD3_Bass_Single_36_Fm_140, UD3_Bass_Loop_103_Fm_Glitch_140, UD3_Bass_Loop_24_Fm_140, UD3_Bass_Loop_3_Fm_140, UD3_Bass_Loop_28_Fm_140, UD3_Bass_Loop_36_Fm_140 and UD3_Bass_Loop_66_Fm_140, UD3_Music_Loop_7_Fm_140
+
+;'''Wublin Island'''
+Samples used: UD3_Drum_Loops_31_Glitch and UD3_Drum_Loops_32_Glitch
+
+;'''Fire Oasis (crash cymbal)'''
+Loop pack: Vengeance Essential Dubstep Vol. 3<br/>
+Path: VDUB3 Cymbals<br/>
+Sample used: VDUB3 Crash 019
+
+==Activation==
+When first placed on an Island, Wubbox takes the form of a box that makes no sound and earns no Currency. It must be activated by "boxing" all of the required Monsters into it. Wubbox requires all Common Monsters of the breeding class of the Island. However, this does not change on Islands that function differently. For example, Wubbox can ''not'' be teleported to [[Ethereal Island]] like [[Ethereals]] can, and on Wublin Island, Wubbox does not have a time limit or need zapped eggs.
+
+When all required Monsters are boxed, you can then select the "Power up" option in the Monster's menu. After its activation animation plays, it functions like any other Monster.
+
+Only one inactive Wubbox may be placed on any one Island at a time.
+
+===Requirements===
+{|class="article-table"
+|-
+!scope="col"|'''Island'''
+!scope="col"|'''Required Monsters'''
+|-
+|[[Natural Islands]]
+|All 15 [[Natural Monsters]]
+|-
+|[[Gold Island]]
+|All 30 [[Natural Monsters]]
+|-
+|[[Ethereal Island]]
+|All 15 [[Ethereal Monsters]]
+|-
+|[[Fire Islands]]
+|All 7 Natural Monsters except [[Mimic]] <br>and all 8 [[Fire Monsters]] except [[Candelavra]]
+|-
+|[[Wublin Island]]
+|All 19 ''activated'' [[Wublins]]
+|}
+
+===Boxing Monsters===
+After a Wubbox is placed on an Island, a new "Box It" menu option will appear for all Monsters on the Island. This can be seen when first placing a Monster from the [[Nursery]], or when selecting a Monster from your Island. This menu option will appear for Monsters that cannot be boxed, or are no longer needed. Trying to box a Monster that isn't needed will '''not''' box the Monster and result in a popup message stating "This Monster type is not required!"
+
+After a Monster has been boxed, for all intents and purposes, it is '''gone''' and cannot be retrieved from Wubbox. It will no longer earn Currency and won't count towards the happiness of other Monsters, even with the help of a [[Unity Tree]]. It will also be removed from Gold Island if it was placed there, and any Costumes it had will be lost.
+
+===Using Diamonds / Wildcards===
+Instead of boxing Monsters, you can use [[Diamonds]] or [[Wildcards]]. These can be used while having no Monsters boxed, or while already having some. Each Monster boxed reduces the price. Each Monster equals the same amount of {{Diamonds}}, despite some being harder to obtain. For example, the full price to box 15 Monsters on Plant Island is 450 Diamonds ({{Diamonds}}), and the price to box only 7 Monsters is 210 Diamonds ({{Diamonds}}). Due to Wubbox's high Diamond / Wildcard cost, it is recommended to use this method sparingly.
+{|class="article-table"
+|-
+!scope="col"|'''Island'''
+!scope="col"|'''Total Cost'''
+!scope="col"|'''Cost per Monster'''
+|-
+|[[Natural Islands]]
+|450 {{Diamonds}}<br>or<br>15{{Wildcards}}
+|30 {{Diamonds}} each<br>or<br>1{{Wildcards}} each
+|-
+|[[Fire Islands]]
+|450 {{Diamonds}}<br>or<br>23{{Wildcards}}
+|30 {{Diamonds}} each<br>or<br>1{{Wildcards}} each (Natural)<br>2{{Wildcards}} each (Fire)
+|-
+|[[Gold Island]]
+|9,000 {{Diamonds}}<br>or<br>30{{Wildcards}}
+|300 {{Diamonds}} each<br>or<br>1{{Wildcards}} each
+|-
+|[[Ethereal Island]]
+|12,000 {{Diamonds}}<br>or<br>75{{Wildcards}}
+|800 {{Diamonds}} each<br>or<br>3{{Wildcards}} per Element
+|-
+|[[Wublin Island]]
+|19,000 {{Diamonds}}<br>or<br>285{{Wildcards}}
+|1,000 {{Diamonds}} each<br>or<br>15{{Wildcards}} each
+|}
+
+===Gold Island Activation===
+Unlike other Islands, [[Gold Island]] has some important differences to keep in mind. Although placing a Wubbox on Gold Island retains its level, name, and [[Biggify|size]], it must still be activated from box form. It does, however, remain activated on its original Island. It is important to keep activated Wubboxes on Gold Island, because if an activated Wubbox is removed, it returns to its box form and must be re-activated when placed again.
+
+In order to box Monsters on Gold Island, they must be placed on the Island - unlike the Nursery, there is no option to select it from the list of unplaced Monsters. This is not an issue for bed management since Gold Island has unlimited beds, but clearing the physical space for Monsters on very crowded and populated Gold Islands could be a concern.
+
+Just as any Monster placed in Wubbox is removed from their Island permanently (and on Gold Island) - Gold Island Monsters placed in  Wubbox are ''also'' removed from Gold Island (and their home Islands).
+
+It is not suggested for casual players to attempt the Gold Island Wubbox, due to time needed to get this far, as well as the fact that it produces no Currency.
+
+==Likes==
+{{MonsterLikes|Wubbox|Digger|15||Toob|10||Ambered Thing|22||Tub Fountain|26|{{LikesIslands|mystery=true}}}}
+
+''Note: on [[Wublin Island]], the Wubbox does not have any likes. Placing these Decorations near the Wubbox will not affect the Currency it generates.''
+
+==Monsters Who Like It ==
+{{MonsterLikedBy|Wubbox|Epic Mammott|{{LikesIslands|Plant Island|Cold Island|Air Island|Earth Island}}|Epic Cybop|{{LikesIslands|Air Island|Water Island|Earth Island}}|Epic Pango|{{LikesIslands|Cold Island|Air Island|Earth Island}}|Epic Bellowfish|{{LikesIslands|Ethereal Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+Note: This costume will only apply to the active form of Wubbox.
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Wubbox|1derland Prime}}||Complete all of [[Sticker Album|Sticker Symphony]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}<br>16 {{Shards}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Wubbox|Boomerkrang|Spooktacle}}||'''Full'''<br>75 {{Diamonds}}<br>'''Discounted'''<br>50 {{Diamonds}}||137,625 {{Coins}}<br>12 {{Shards}}||October 15th, 2025<br>{{Version|5.0.0}}
+|-
+|{{Imagelink|Wubbox|En-Ginger-eering|Festival of Yay}}||'''Full'''<br>75 {{Diamonds}}<br>'''Discounted'''<br>50 {{Diamonds}}||137,625 {{Coins}}<br>12 {{Shards}}||December 10th, 2025<br>{{Version|5.2.0}}
+|-
+|{{Imagelink|Wubbox|Hey Wubberboy|Season of Love}}||'''Full'''<br>75 {{Diamonds}}<br>'''Discounted'''<br>50 {{Diamonds}}||137,625 {{Coins}}<br>12 {{Shards}}||February 11th, 2026<br>{{Version|5.2.0}}
+|-
+|{{Imagelink|Wubbox|Mmmetallized|Eggs-Travaganza}}||'''Full'''<br>75 {{Diamonds}}<br>'''Discounted'''<br>50 {{Diamonds}}||137,625 {{Coins}}<br>12 {{Shards}}||March 25th, 2026<br>{{Version|5.3.2}}
+|-
+|{{Imagelink|Wubbox|In Da Club|SummerSong}}||'''Full'''<br>75 {{Diamonds}}<br>'''Discounted'''<br>50 {{Diamonds}}||137,625 {{Coins}}<br>12 {{Shards}}||July 12th, 2023<br>{{Version|3.9.3}}
+|}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+Only activated Wubbox produce Currency.
+
+====Natural and Fire Islands====
+{{IncomeTable|Coins
+|15|18|21|26|30|43,200
+|24|30|36|42|48|69,120
+|36|45|54|63|72|103,680
+|48|60|72|84|96|138,240
+|60|75|90|105|120|172,800
+|72|90|108|126|144|207,360
+|84|105|126|147|168|241,920
+|96|120|144|168|192|276,480
+|108|135|162|189|216|311,040
+|120|150|180|210|240|345,600
+|132|165|198|231|264|380,160
+|144|180|216|252|288|414,720
+|156|195|234|273|312|449,280
+|168|210|252|294|336|483,840
+|180|225|270|315|360|518,400
+|189|236|283|330|378|544,320
+|196|245|294|343|392|566,092
+|202|252|303|353|404|583,075
+|206|257|309|360|412|594,737
+|208|260|312|364|416|600,684
+}}
+
+====Ethereal Island====
+{{IncomeTable|Shards
+|4|5|6|7|8|43
+|7|8|10|12|14|69
+|11|13|16|19|22|104
+|14|17|21|24|28|138
+|18|22|27|31|36|173
+|22|27|33|38|44|207
+|25|31|37|43|50|242
+|29|36|43|50|58|276
+|32|40|48|56|64|311
+|36|45|54|63|72|346
+|40|50|60|70|80|380
+|43|53|64|75|86|415
+|47|58|70|82|94|449
+|50|62|75|87|100|484
+|54|67|81|94|108|518
+|56|70|84|98|112|543
+|58|72|87|101|116|565
+|60|75|90|105|120|582
+|61|76|91|106|122|594
+|62|77|93|108|124|600
+}}
+
+===Wublin Island===
+{{IncomeHeader/Wublin|wubbox}}
+
+====Currency Distribution====
+{{Main|Wublins#Currency Type Distribution}}
+The Currency for Wubbox is randomly selected from the 4 Currencies it can produce. The chances to get each Currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{|class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+style="text-align:center"|Wubbox's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds
+!Datapoints
+|-
+|27.06%
+|32.34%
+|29.36%
+|11.24%
+|436
+|}
+
+''Please do not edit this table. The data is taken from the [[Wublins#Currency_Type_Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+===Feeding Monsters===
+{{Feeding|20}}
+Wubbox cannot be fed on Wublin Island, and it is already at level 15 size when activated.
+
+==Sales==
+Wubbox goes on sale multiple times per year, with sales typically being 50% off, and as high as 75% off (usually during [[Cyber Week]]), which can be well worth waiting for.
+
+A Wubbox bought while on sale will have its [[Sell|Selling]] price reduced by the same percentage. For example, an empty Wubbox bought outside of sales for 75,000,000 Coins ({{Coins}}) would sell for 56,250,000 Coins ({{Coins}}), 75% of its purchase price. That same Wubbox bought during a 50% off event for 37,500,000 Coins ({{Coins}}) will instead Sell for 28,125,000 Coins ({{Coins}}), 75% of its purchase price.
+
+===Selling===
+Wubbox's selling price varies drastically depending on what Island it is on and whether or not it was bought on sale. An empty Wubbox is worth 56,250,000 Coins ({{Coins}}). The selling price of an active Wubbox includes approximately the total selling cost of each of the Monsters within if they had been sold separately. Wubbox was the only Monster to have a different selling price from its Rare variant prior to version 3.3.0 that released at the start of Anniversary Month 2021, which changed the sell prices of basically every Monster in the game.
+
+The selling price of a full and activated Wubbox thus depends on several factors:
+
+{| class="article-table" style="text-align:center"
+! style="text-align:center"|Island
+! style="text-align:center"|Selling price (bought at full price)
+! style="text-align:center"|Selling price (bought at 50% off)
+! style="text-align:center"|Selling price (bought at 75% off)
+! style="text-align:center"|Contained Monsters' worth
+|-
+|Inactive<br>(Naturals, Fires, and Wublin Island)
+|56,250,000 {{Coins}}
+|28,125,000 {{Coins}}
+|14,062,500 {{Coins}}
+|0 {{Coins}}
+|-
+|Inactive<br>(Ethereal Island)
+|112,500 {{Shards}}
+|56,250 {{Shards}}
+|28,125 {{Shards}}
+|0 {{Shards}}
+|-
+|{{IslandLink|Plant Island}}
+|56,448,078 {{Coins}}
+|28,323,078 {{Coins}}
+|14,260,578 {{Coins}}
+|198,075 {{Coins}}
+|-
+|{{IslandLink|Cold Island}}
+|56,488,575 {{Coins}}
+|28,363,575 {{Coins}}
+|14,301,075 {{Coins}}
+|238,575 {{Coins}}
+|-
+|{{IslandLink|Air Island}}
+|56,480,113 {{Coins}}
+|28,355,113 {{Coins}}
+|14,292,613 {{Coins}}
+|230,112 {{Coins}}
+|-
+|{{IslandLink|Water Island}}
+|56,488,575 {{Coins}}
+|28,363,575 {{Coins}}
+|14,301,075 {{Coins}}
+|238,575 {{Coins}}
+|-
+|{{IslandLink|Earth Island}}
+|56,488,613 {{Coins}}
+|28,363,613 {{Coins}}
+|14,301,113 {{Coins}}
+|238,612 {{Coins}}
+|-
+|{{IslandLink|Gold Island}}
+| colspan="3"|Cannot be sold
+|805,800 {{Coins}}
+|-
+|{{IslandLink|Ethereal Island}}
+|114,806 {{Shards}}
+|58,556 {{Shards}}
+|30,431 {{Shards}}
+|2,300 {{Shards}}
+|-
+|{{IslandLink|Fire Haven}}
+|57,784,387 {{Coins}}
+|29,659,387 {{Coins}}
+|15,596,887 {{Coins}}
+|1,534,387 {{Coins}}
+|-
+|{{IslandLink|Fire Oasis}}
+|57,781,137 {{Coins}}
+|29,656,137 {{Coins}}
+|15,593,637 {{Coins}}
+|1,531,137 {{Coins}}
+|-
+|{{IslandLink|Wublin Island}}
+|56,460,750 {{Coins}}
+|28,335,750 {{Coins}}
+|14,273,250 {{Coins}}
+|19,822,104 {{Coins}}
+|}
+
+Note: If any Costume has been purchased for Wubbox, its selling price will not change. This is different from other Costumes, which add to the Monster's selling price.
+
+==Version History==
+Wubbox was originally only available on Plant Island and Gold Island, but it has since been introduced to 9 more Islands.
+{|class="article-table"
+|-
+!Date
+!Islands Released to
+!Version
+|-
+|May 9th, 2013
+|{{Plant Island}} [[Plant Island]]<br>{{Gold Island}} [[Gold Island]]
+|rowspan="2"|{{Version|1.1.6}}
+|-
+|May 30th, 2013
+|{{Cold Island}} [[Cold Island]]
+|-
+|November 18th, 2013
+|{{Air Island}} [[Air Island]]
+|{{Version|1.2.0}}
+|-
+|March 12th, 2014
+|{{Water Island}} [[Water Island]]
+|rowspan="2"|{{Version|1.2.6}}
+|-
+|May 8th, 2014
+|{{Earth Island}} [[Earth Island]]
+|-
+|October 6th, 2014
+|{{Ethereal Island}} [[Ethereal Island]]
+|{{Version|1.3.0}}
+|-
+|August 30th, 2017
+|{{Wublin Island}} [[Wublin Island]]
+|{{Version|2.1.0}}
+|-
+|November 23rd, 2022
+|{{Fire Haven}} [[Fire Haven]]
+|{{Version|3.7.2}}
+|-
+|May 15th, 2024
+|{{Fire Oasis}} [[Fire Oasis]]
+|{{Version|4.3.0}}
+|}
+
+==Lore==
+''For more information on the game's lore, see [[Timeline of the Monster World]].''
+
+Wubbox was created by [[Galvana/DoF|Galvana]] near the end of the Dawn of Fire, right before the [[Timeline of the Monster World#Cataclysm|Cataclysm]] that split the [[Continent]] apart. Vaults containing the Wubbox were placed on numerous Islands, with the true number still yet to be determined. Galvana created it to act as batteries for the newly formed [[Natural Islands]], after the separation of the Continent, perhaps to aid the [[Colossals]] in possessing the Islands. Wubbox's presence on other Islands is mysterious, as why they are found there is not completely explained. Its presence on Ethereal Island might suggest that the Ethereal Island Colossal may not have always resided in the [[Pocket Dimension]]. Wubbox's discovery on Fire Haven has yielded the most theories. It may have been stowed away at the same time as the others on the Natural Islands, or perhaps it was the first Wubbox to be placed. Wubbox's Bio also reveals that it may have been squirreled away during the Cataclysm, just like the Crystals of the Continent were. It has been hinted that Galvana may have gained access to [[Ethereal Workshop]], where it conducted experiments to create the Wubbox, Wubbox presence on the Ethereal Island has now been explained, It was stated in The Explanatory Compendium Monstrology video during Perplexplore 2024 that during Wubbox Origin, Galvana was looking to create a monster that carries the spark of life, and the electricity element, experiments were done with the five natural elements, but without success, Galvana added the fire element, which resulted in the electricity element, Wubbox being considered the Hex Elemental in the Monster World ever since.
+
+May of 2013 was the first time Monsters entered the Wubbox. Although in-game, Monsters are forever lost when boxed, the lore reveals that the Monsters are very much alive (and happy). The interior of the Wubbox uses some sort of technology or magic to shrink Monsters and transport them to a virtual world known as [[The Playground]]. The Playground is one world accessible from any Wubbox (presumably only those in box form).
+
+In 2015, the [[Rare Wubbox]] was discovered. Rare Wubbox forms when a Common Wubbox, in an attempt to explore the multiverse, travels to the human world to learn about it. There, Wubbox learn about computers, error messages, and vocoders, as they transform their song and appearance into the Rare Wubbox.
+
+In 2016, Wubbox designed and created the [[Wublins]] and [[Wublin Island]]. The Wublins were created out of some sort of stone and brought to life via The Spark of Life. The rest of the Monster World discovered Wublin Island in March of 2016 through [[Blabbit's Scroll]], which revealed a map of the Island. Wubbox continued to create new Wublins until July 2017, until Wubbox joined the Island's song itself in August. Before the Wubbox joined Wublin Island, the creator of the Wublins was a mystery. Later down the line, the Wubbox also decided to design [[Rare Monsters|Rare]] [[Wublins]] as evolutions of the original Wublins.
+
+In 2021, the [[Epic Wubbox]] was discovered. Unlike the Rare Wubbox, Epic Wubbox forms when a Wubbox is allowed to 'ripen' inside of its vault, where it develops a closer Elemental connection with its Colossal host. Epic Wubbox vary in design based on what Island they are on.
+
+==Gallery==
+===In-Game===
+<gallery>
+WubboxIdle.gif|[[Idle Animations|Idle animation]]
+WubboxPoweringUp.gif|[[Activating|Powering Up]]
+MutedWubbox.gif|[[Mute]]d Wubbox
+Wubbox Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Wubbox Discovery Screen (Ethereal Island).png|Discovery Screen (Ethereal Island)
+Wubbox inventory.PNG|Wubbox Inventory
+Wubbox power all ready.PNG|Wubbox inventory full, and ready to be activated
+Award for wubbox.PNG|Goal for Wubbox
+Box It Button.png|The "Box It" button used for sending monsters into Wubbox
+Box It Button (Old).png|Pre 4.6 Box It button 
+Box It Button (Original).png|Pre 2.0 Box It button 
+Inventory Button (Monsters).png|The inventory button for boxing monsters
+Fill Button (Monsters).png|The fill button for boxing monsters
+Monster with extra button.PNG|[[Thumpies]] with a "Box it" button
+Ethereal Wubbox Gold Island Message.png|The message that appears when selecting a Wubbox from [[Ethereal Island]] on [[Gold Island]].
+Wublin Island Wubbox Release Promo.png|Wublin Island Release Promo
+Fire Haven Wubbox Release Promo.png|Fire Haven Release Promo
+Fire Oasis Wubbox Release Promo.png|Fire Oasis Release Promo
+Electric Feel Sale Promo (July 2024).jpg|Electric Feel promotion July 2024 (75% off)
+</gallery>
+===Stickers===
+<gallery>
+Sticker 150 (Sticker Symphony).png|Sticker 150  (Sticker Symphony)
+Sticker 88 (Summery Stickers).png|Sticker 88 (Summery Stickers)
+Sticker 7 (Stick(l)er for Detail).png|Sticker 7 (Stick(l)er for Detail)
+Sticker 17 (Stick(l)er for Detail).png|Sticker 17 (Stick(l)er for Detail)
+Sticker 21 (Stick(l)er for Detail).png|Sticker 21 (Stick(l)er for Detail)
+Sticker 78 (Stick(l)er for Detail).png|Sticker 78 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Wubbox Concept Art 3.jpeg|The first concept art for Wubbox
+Wubbox Concept Art.png|Wubbox concept art
+Wubbox Inactive (Wublin Island).png|Concept boxed form for Wubbox on Wublin Island
+Wubbox Concept Art 2.png|Two concepts for Wubbox. The one on the right would later become Epic Wubbox
+Wubbox Concept Art 4.jpg|Ditto.
+</gallery>
+===Parodies===
+<gallery>
+Spider-Man Across the Spider-Verse Film Parody.png|A ''[[wikipedia:Spider-Man: Across the Spider-Verse|Spider-Man: Across the Spider-Verse]]'' parody: Wubbox: Across the Wubbox-Verse
+Roblox Video Game Parody.jpeg|A ''[[wikipedia:Roblox|Roblox]]'' parody: Wubblox
+The Iron Giant Film Parody.jpg|A ''[[wikipedia:The Iron Giant|The Iron Giant]]'' parody: The Steptanium Giant
+WALL-E Film Parody (July 2019).jpg|A ''[[wikipedia:WALL-E|WALL-E]]'' parody: Wub-Box
+</gallery>
+===Merchandise===
+<gallery>
+Makeship Wubbox Plush.png|Makeship plush
+Makeship Wubbox Plush Social Media Promo 1.jpg|Makeship plush promo 1
+Makeship Wubbox Plush Social Media Promo 2.jpg|Makeship plush promo 2
+Makeship Wubbox Plush Teaser.png|Makeship plush teaser
+Makeship Wubbox Plushie Merch Promo.jpg|Makeship plush in-game promo
+Makeship Wubbox Plushie Last Chance Promo.jpg|Makeship plush in-game promo (Extension)
+</gallery>
+===Other===
+<gallery>
+Wubbox Active.png|Alternate render
+Meet the Monsters Wubbox.jpg|[[Meet the Monsters]]
+Wubbox Release Promo.png|Release Promo
+Cold Island Wubbox Release Promo.png|Cold Island Release Promo
+Air Island Wubbox Release Promo.png|Air Island Release Promo
+Water Island Wubbox Release Promo.png|Water Island Release Promo
+Earth Island Wubbox Release Promo.png|Earth Island Release Promo
+Ethereal Island Wubbox Release Promo.jpg|Ethereal Island Release Promo
+Wubbox Level Change + Sale Promo.png|A sale for Wubbox announcing it's now unlocked at level 27
+Wubbox Teaser.png|First Wubbox teaser
+Wubbox Teaser 2.png|Second Wubbox teaser
+Wubbox Teaser 3.png|Third and final Wubbox teaser
+Water Island Wubbox Teaser.png|Teaser for Wubbox on Water Island
+Variouswubboxexpressions.png|Various Wubbox expressions. Its "Sneaky" face would be used again in a later post.
+Interview with the Wubbox.png|"Interview with the Wubbox", reusing Wubbox's "Sneaky" face, hinting at a connection to the Wublins. Also teases [[Zuuker]] & [[Screemu]].
+Fire Haven Wubbox Teaser Enhanced.png|An enhanced version of the teaser for Wubbox on Fire Haven. The [[Fire]] sigil was lost after jpeg compression.
+Wublin Island Wubbox Teaser.gif|Teaser for Wubbox on Wublin Island
+Inside the Wubbox? Promo.jpeg|Promotional image from 2015, before the release of [[My Singing Monsters Playground]]
+Wubbox Makeship Plushie Website Teaser.png|Upcoming [https://www.makeship.com/products/my-singing-monsters-wubbox-plushie Wubbox plush] on Makeship (Release date: July 17th)
+Wubbox_Dance.gif|Wubbox performing the Carson Shearer dance (A sticker in the MSM Discord Server)
+Wubboxgriddy.gif|Wubbox hitting the griddy (A sticker in the MSM Discord Server)
+Surprise_Wubbox.gif|Surprised Wubbox (A sticker in the MSM Discord Server)
+Wubbox Wordmark.png|Wubbox's Wordmark
+MSM Discord wubpog.webp|The :wubpog: emoji from the Official My Singing Monsters Discord Server
+Static Electricity Day.png|Static Electricity Day
+Parents Day.jpeg|Parents Day
+Twitter Wallpaper 2.jpg|Wubbox wallpaper
+Wubbox T-Pose Render.png|T-Pose of the model used in "[[Break out the Box]]" as seen in the model public release
+</gallery>
+
+==Notes==
+*Wubbox's name is a portmanteau of the words "wub," (an onomatopoeia for some dubstep sounds, referencing the Monster's music) and box (due to the Monster's unique post-hatching behavior).
+*Wubbox was the first Monster released to take up a 4x4 space and for a long time technically the only monster until the release of [[BeMeebEth]] and then later [[Titansouls]].
+*Wubbox was the first Monster to not have the common egg shape of Monsters, having a cube-shaped egg, rather than a round one.
+*Wubbox was the first [[Supernatural Monsters|Supernatural Monster]] to get a costume.
+*Once the player hatches a Wubbox, they immediately receive a goal for placing Monsters inside of it.
+**Strangely enough, there are only [[Goals]] for boxing all Monsters on Plant, Cold, Air, and Gold Islands. There are no goals for activating a Wubbox on any Islands after Water Island.
+*Originally, when checking an inactive Common, Rare, or Epic Wubbox into a hotel, it would become its active form while moving. It also played its Plant Island singing animation if doing this on Plant Island.
+*While idle, Wubbox on the Natural Islands will make a very quiet sound when hitting its pistons together and while the core orbits Wubbox itself.
+**This makes Wubbox the only Monster to make sound in its idle animation.
+**Rare and Epic Wubbox do not share this trait.
+**Because Wubbox’s idle animation counts as a track in the Recording Studio, it technically plays through the entire song on the Natural Islands.
+*The sell price of Wubbox increases with each additional Monster boxed, although not exactly by an amount equal to the sell price of the boxed Monster.
+*Wubbox is the only Monster that has different sounding Rare and Epic variants. It is also the only Common Monster with a Rare variant that has a different animation than it.
+*If a Wubbox is inactive, but has some Monsters boxed, the spirals and orbs on its arms will occasionally glow a faint blue.
+*The Wubbox featured in its [[Monster Portraits|portrait]] is actually an early concept of it.
+**Wubbox was the first Monster to have its concept art used for its portrait. The second is [[Whaill]].
+*Wubbox is the creator of the [[Wublins]], as confirmed by its inactive bio on Wublin Island.
+**Part of its Wublin Island active description says it writes W.B. + G.V, which stand for Wubbox and [[Galvana]] respectively. This is written because they share a close kinship, since Galvana created Wubbox.<ref>Confirmed in the September 2021 [[Handler Hangout]].</ref>
+*Wubbox is officially considered to be the "True Hex" Monster<ref>https://www.bigbluebubble.com/perplexed-lore-contest/ "'''We are not looking for theories that would rewrite existing lore''' (ie. Don’t write a story about the Wubbox not being the true hex)."</ref> or "Hex-Element Monster", which would refer to a Monster with six Elements (specifically the Natural and Fire Elements). This is due to the five [[Natural Monsters|Natural Elements]] and the Fire Element all configuring into the Element of [[Electricity Element|Electricity]].<ref>https://www.youtube.com/live/yab3X2nBjc0?si=4KyQOpFOX1ftAveh&t=337</ref> However, a visual display of the six corresponding Elemental sigils is currently not present in-game.
+*At its initial release, Wubbox liked the [[Spurrit Statue]] and [[Oaktopus]], making it the only monster to have 6 likes. This was changed during its Cold Island release.
+*When Wubbox first came out, it was only available at level 30. It was later changed to level 27 on July 8, 2013, and with the 1.2.8 app update on June 18, 2014, it is unlocked at level 20.
+*Wubbox's electric arcs and blue sphere used to be translucent and have an additive color property, which means that, in lighter backgrounds, it would become white, and in darker backgrounds, it became blue. However, this was removed, and Wubbox's electricity and orb are now a solid blue color with no transparency.<ref>https://www.youtube.com/watch?v=CKZyTLWqTt4&ab_channel=DianeDelsig</ref>
+*The description of the inactive Wubbox used to mention the old Mine: "Just as the Monsters were phasing out production of the [[Mini-Mine|old mines]], they stumbled upon [...]"
+*On [[Wublin Island]], Wubbox formerly costed 5,000 {{Coins}}. However, on April 5th, 2023, its price was raised to 75,000,000 {{Coins}}, matching all other Wubbox that cost Coins.
+**If you bought a Wubbox before the price increase, you can now sell it for it's current sell price, giving you 56,245,000 {{Coins}} more than what you originally purchased it for when empty.
+*Before the additions of the [[Magical Islands]], Wubbox appeared on the most Islands out of any Monster in the game. As of now, however, that title has been given to the [[Dipsters]].
+*Both "Wubbox" and "Wubboxes" are acceptable plural forms for the Wubbox species name.<ref>https://www.youtube.com/live/6BC-XzRoj_s?si=NjTwjZ5pXpN5xt5y&t=650</ref>
+*In Big Blue Bubble's 2018 Extra Life stream, Monster-Handler Matt said that Wubbox was made after the era of Dawn of Fire, and therefore, it would be impossible for both Wubbox ''and'' the Wublins to be in it.
+*During Big Blue Bubble's 2019 Extra Life stream, it was confirmed that Wubboxes are, on average, 4 meters, or 13.1 feet tall, making them the tallest Monsters in the game.
+*Before Wubbox's addition to Fire Haven during Feast-Ember 2022, the Monster-Handlers teased that it could come to the [[Fire Islands]] in a livestream for Anniversary Month 2022.<ref>https://youtu.be/skHsOytaYSs?t=490</ref>
+*Wubbox’s inactive form on Wublin Island was originally going to be statue-like, similar to the Wublins, but this idea was scrapped, and the regular look of an inactive Wubbox was used instead.<ref>https://twitter.com/SingingMonsters/status/1441484092474802176</ref>
+*According to Monster-Handler Matt, Wubbox's favorite food is actually cookies.<ref>https://www.youtube.com/watch?v=lSwaFOnJlNo&t=1483s</ref>
+*Wubbox's song on Fire Haven was composed by Dave Kerr at the same time as the rest of the Fire Haven song in 2018. The Monster-Handlers waited on releasing Wubbox until they had figured out the lore behind it being on the island.<ref>https://youtu.be/RkG-2je3-ds?t=607</ref>
+*In the trailer for Wubbox on Fire Haven, Wubbox was put under a pile of leaves - a seemingly obvious place - to reference that it had actually been on Fire Haven all along.<ref>https://www.youtube.com/live/RkG-2je3-ds?si=pQre9s6XJO07Ad14&t=713</ref>
+*Wubbox is made out of a [[Monster_World_Minerals|material]] called [[Steptanium]], which likely comes from 'dubstep,' referencing Wubbox's sound, and 'titanium,' a type of metal.<ref>https://twitter.com/SingingMonsters/status/1650877731725365248</ref>
+*Using the "Currency Menu" and converting Coins to USD, it can be determined that a Wubbox would be worth around USD$73 (there is a 200,000-ish Coins net gain for every Coin package tier).
+*The powered down Common Wubbox is extremely expensive when compared to the powered down Rare Wubbox and Epic Wubbox. This is likely to compensate with the added difficulty of powering up the latter two.
+*It is unclear how awake and aware a Wubbox is when it is powered down in the underground vault.
+*According to the [[Wubbox Stockpile]] bio, Wubbox is part organic.
+**This means that Wubbox could technically be classified as a cyborg due to having organic parts, but it was still made by a Monster as a robot instead of gaining robotic parts.
+*In the [[My Singing Monsters (game)#PlayStation Vita Port|PlayStation Vita version]] of the game, Wubbox's design has two errors: the core is replaced by a white circle outline, and its electricity is completely missing. These errors are not present in Wubbox on Cold Island. Additionally, these errors are not present on a Gold Island Wubbox if it was placed from Cold Island.
+**Also in the PlayStation Vita version, Wubbox on Earth Island does not produce any sound.
+*Clubbox is a location with a name and design inspired by Wubbox; it has been featured in several official My Singing Monsters trailers, particularly during SummerSong. The "In Da Club" Costume for Wubbox makes reference to Clubbox. A popular misconception holds that content creator GHOSTYMPA created the concept.
+*Wubbox's idle animation on [[Fire Oasis]] is slightly faster than 120 BPM, making it appear to freeze for a split second at the end of the idle loop. Since Rare and Epic Wubbox are timed correctly, this causes Wubbox to be slightly out of sync with them.
+*Wubbox is the first Monster to have a Makeship plush, with the other ones being [[Hyehehe]], [[Blarret]], and [[Buzzinga]].
+*The "Box It" button first appeared in Version 1.1.3. This was resolved in a hotfix, and was retroactively deemed a "sneak peek".<ref>https://www.facebook.com/MySingingMonsters/posts/hey-everyone-some-notes-about-the-113-update1-some-of-you-were-fast-enough-to-no/338538982914114/</ref>
+*Similarly to [[Whaill]], Wubbox and the Plant Island [[Epic Wubbox]] use their concept art drawings in the Memory game. (See 13.2)
+*For the longest time, Wubbox was the only known monster to take 6 beds. This has since changed with the release of [[Jerm]] in [[Version 5.0.0]].
+*Wubbox for whatever reason is the only monster able to be placed on [[Gold Island]] from [[Ethereal Island]].
+**When attempting to place an Ethereal Island Wubbox on Gold Island however, a message pops up stating that this "[[Ethereal Monsters|Ethereal Monster]]" doesn't belong here and would rather stay on Ethereal Island. Despite this you can still place the Wubbox down on Gold Island and it will stay there.
+*In the product description for one of Wubbox's shirts on Amazon<ref>https://www.amazon.com/My-Singing-Monsters-Premium-T-Shirt/dp/B07RV729LC?th=1&customId=B07536XX75&customizationToken=MC_Assembly_1%23B07536XX75&psc=1</ref>, it seems to feature an early revision of its Bio with details shared in both it's Inactive and Active bios. It reads as follows:  ''"The Wubbox is an extraordinary Electric elemental that is vital to the life processes of the colossal island monsters that the other singing denizens call home. It shares traits with every known Natural monster species and even has specialized compartments equipped with an otherworldly shrinking technology. The shrunken monsters used to powerup this creature report that the inside is as fun as any [[My Singing Monsters Playground|playground]] they've ever seen."''  Also of note is the phrasing of "colossal island ''monsters''", rather than "colossal island ''spirits''".
+*Wubbox is made out of a material called “Steptanium” and Steptanium is said to have “Unique metaphysical properties”
+*The December 2026 episode of My Singing Monsters Live reveals that Wubbox's blue orb is a synthetic version of Galvana's orb, having the same properties.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Supernatural}}
+[[Category:Electricity Element]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Gold Island]]
+[[Category:Supernatural Monsters]]
+[[Category:Earth Island]]
+[[Category:Common Monsters]]
+[[Category:Ethereal Island]]
+[[Category:Wublin Island]]
+[[Category:4x4 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Monsters with Costumes]]
+[[ru:Коробас]]

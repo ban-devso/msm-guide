@@ -1,0 +1,141 @@
+{{Infobox Monster
+|title               = Rare Whisp
+|image               = Rare Whisp.png
+|element1            = Plasma
+|element2            = Shadow
+|class               = Rare
+|subclass            = Ethereal
+|egg                 = {{Egg|Rare Whisp}}
+|msm portrait        = Rare Whisp
+|release date        = 2017-05-12
+|release version     = 2.0.6
+|island(s)           = {{IslandsList|Ethereal Island|Plasma Islet|Shadow Islet}}
+|available           = Level 9
+|beds required       = 10
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = '''Ethereal:'''<br>{{BreedingTime}}<br>'''Islets:'''<br>{{BreedingTime|Rare Whisp (Islets)}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Whisp|Rare Yooreek|Rare Meebkin|Rare Whaill|Rare Pentumbra|Travelers' Sign|Toob|Reflecting Pool}}
+|liked by            = {{LikesList|Ghazt|Rare Ghazt|Rare Yooreek|Rare Meebkin|Rare Blarret|Rare X'rt}}
+|buying price gem    = '''Ethereal:'''<br>2,000
+|buying price gem 2  = '''Islets:'''<br>2,500
+|selling price shard = '''Ethereal:'''<br>1,200
+|selling price shard 2= '''Islets:'''<br>350
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Badb|Bakhtak|Batibat|Cailleach|Grindilo|Hexe|Kikimora|Maera|Morrigan|Nixie|Padurii|Sheela|Yagga}}
+|first discovered    = Cyraxgreen #
+|regular version     = {{Imagelink|Whisp}}
+|epic version        = {{Imagelink|Epic Whisp}}
+}}
+{{Quote|Most Monsters would trade an arm and a leg for a chance to improve their performance skills... the Rare Whisp seems to have done the opposite and grown some! Or maybe all Whisps have limbs tucked under their flowing, dress-like bodies and only the [[Rare Monsters|Rares]] choose to let it all hang out? Either way, these Rarethereals are convinced their elongated bodies give their singing range a boost... but in truth, their [[Whisp|Common cousins]] seem just as talented.|Monster Bio}}
+
+==Description==
+'''Rare Whisp''' is a Double-Element [[Rarethereal|Rarethereal Monster]] that is found on [[Ethereal Island]], [[Plasma Islet]] and [[Shadow Islet]]. It was added on May 12th, 2017, during [[version 2.0.6]]. As a Rare Monster, it is only available at select times. It is bred using the same combination as its Common variant, being [[Ghazt]] and [[Grumpyre]]. By default, its breeding time is 2 days, 4 hours, and 30 minutes long. As a Rare Double-Element Ethereal, Rare Whisp has a decent Shard production, although Single-Element Ethereals are recommended.
+
+On [[Plasma Islet]] and [[Shadow Islet]], {{PAGENAME}} is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. It's incubation time is 1 day and 1 hour long. As a Double-Element Rarethereal, {{PAGENAME}} does not have a high shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Whisp''' can be bred the same way as a Common [[Whisp]]. The combination is:
+{{BreedingCombo|Ghazt|Grumpyre}}
+
+Any kind of breeding attempt which includes a Common Whisp may fail, and give a Rare Whisp as a result instead of the Common Whisp. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Whisp|Ghazt|Top}}
+{{BreedingCombo/Entry|Whisp|Grumpyre}}
+{{BreedingCombo/Entry|Whisp|Reebro}}
+{{BreedingCombo/Entry|Whisp|Jeeode}}
+{{BreedingCombo/Entry|Whisp|Humbug|note=Can also result in an [[Epic Monculus]] if available.|End}}
+''(Good choice, if Single-Element Ethereal eggs can be safely disposed of to [[Nursery]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a Rare Whisp and a Common Whisp together. The outcome will always be a Whisp and if a Rare Whisp is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|Rare Whisp|Whisp|9||Rare Yooreek|19|{{LikesIslands|Plasma Islet|Shadow Islet}}|Rare Meebkin|19|{{LikesIslands|Plasma Islet|Shadow Islet}}|Rare Whaill|19|{{LikesIslands|Plasma Islet|mystery=true}}|Rare Pentumbra|19|{{LikesIslands|Shadow Islet|mystery=true}}|Travelers' Sign|7|{{LikesIslands|Ethereal Island}}|Toob|10|{{LikesIslands|Ethereal Island}}|Reflecting Pool|6|{{LikesIslands|Ethereal Island|mystery=true}}}}
+
+''Note: Rare Whisp has an [[Unreleased Like]] on [[Shadow Islet]]. Judging by the common version's likes, it is most likely reserved for [[Upcoming Features|Rare Pentumbra]]. Also, all of Rare Whisp's likes on the Ethereal Islets (except [[Whisp]]) are only obtainable for a limited time, and it may not be possible to get Rare Whisp to 100% happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare Whisp|Ghazt|{{LikesIslands|Ethereal Island}}|Rare Ghazt|{{LikesIslands|Plasma Islet}}|Rare Yooreek|{{LikesIslands|Plasma Islet|Shadow Islet}}|Rare Meebkin|{{LikesIslands|Plasma Islet|Shadow Islet}}|Rare Blarret|{{LikesIslands|Plasma Islet|Shadow Islet}}|Rare X'rt|{{LikesIslands|Shadow Islet}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|4|5|6|7|8|40
+|6|7|9|10|12|64
+|9|11|13|15|18|96
+|13|16|19|22|26|128
+|15|18|22|26|30|160
+|18|22|27|31|36|193
+|21|26|31|36|42|224
+|24|30|36|42|48|256
+|28|35|42|49|56|288
+|30|37|45|52|60|320
+|33|41|49|57|66|353
+|36|45|54|63|72|384
+|39|48|58|68|78|416
+|43|53|64|75|86|448
+|45|56|67|78|90|480
+|47|58|70|82|94|504
+|49|61|73|85|98|524
+|50|62|75|87|100|539
+|51|63|76|89|102|550
+|52|65|78|91|104|556
+}}
+
+===Feeding Monsters===
+{{Feeding|40|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareWhispIdle.gif|[[Idle Animations|Idle animation]]
+RareWhispIdle (Alternate).gif|Alternate idle animation on [[Ethereal Island]]
+MutedRareWhisp.gif|[[Mute]]d Rare Whisp
+Rare Whisp Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Whisp Release Promo.jpg|Release Promo
+Rarethereal Research Rare Whisp.png|Rarethereal Research
+Rare Whisp Error.PNG|A glitched Rare Whisp
+</gallery>
+
+===Other===
+<gallery>
+File:Rare Whisp (Legacy Spooktacle).png|Rare Whisp’s legacy Spooktacle Costume
+File:Rare Whisp Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*Rare Whisp was the last Double-Element [[Rare Monsters|Rare]][[Ethereal Monsters|thereal]] [[Monsters|Monster]] to be released. 
+*Rare Whisp never seems to close its mouth during its animation on Ethereal Island.
+*The sprites used for Rare Whisp's collars on its neck and limbs were originally made for the collar on common Whisp's Spooktacle costume in 2015.
+**It's possible that the black hair was also inspired by Whisp's Spooktacle costume.
+*There was a short time during Spooktacle 2017, where Rare Whisp's textures were glitched, though this was quickly fixed.
+*Rare Whisp is one of the only Rare Monsters to have animation changes not related to additional or removed body parts. This includes squinting during its [[Idle Animations|idle animation]], and having a constantly open mouth, which are not seen with the [[Whisp|Common variant]].
+*Rare Whisp was the last Rare Monster to release until 2019, when [[Rare Stogg]] released.
+*Rare Whisp's hair appears slightly more blue in-game while in its [[Fan Kit]] image, it is completely greyscale.
+*Rare Whisp was the last Rarethereal to be added for nearly 8 years.
+*Rare Whisp has a slightly different idle animation between its appearance on Ethereal Island, in the store, and in its info menu. On Ethereal Island, halfway through the animation, it smiles and squints while looking to the left. In the store, it still smiles but doesn't squint. In its info menu, it doesn't smile or squint.
+**The version used in Rare Whisp's info menu is used for its idle on [[Plasma Islet]] and [[Shadow Islet]].
+
+{{Navbox Monsters|Ethereal|Double|Rare}}
+[[Category:6 or More Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Island]]
+[[Category:Ethereal Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Plasma Element]]
+[[Category:Plasma Islet]]
+[[Category:Rare Monsters]]
+[[Category:Shadow Element]]
+[[Category:Shadow Islet]]
+[[Category:Vocalist Monsters]]
+[[ru:Шепа#Редкая]]

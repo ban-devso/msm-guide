@@ -1,0 +1,272 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = T-Rox
+|image               = <gallery>
+T-Rox.png|Idle
+T-Rox (Playing).png|Playing
+</gallery>
+|element1            = Earth
+|element2            = Water
+|element3            = Cold
+|class               = Natural
+|egg                 = {{Egg|T-Rox}}
+|msm portrait        = T-Rox
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Plant Island|Air Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Plant Island|Mirror Air Island}}
+|available           = Level 7
+|beds required       = 3
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Potbelly|Congle|Piney Tree|Bloofi Tree|Dragoon Statue}}
+|liked by            = {{LikesList|Potbelly|Congle|Rare T-Rox|Epic Quibble}}
+|buying price gem    = 50
+|buying price gem 2  = '''Colossingum:'''<br>60
+|buying price coin 4 = '''Composer:'''<br>8,000
+|selling price coin  = 14,000
+|selling price coin 2= '''Composer:'''<br>6,000
+|costumes            = {{CostumesList|Construction, a Head|Gilded Pauldrons|Cinderfella|Fossil Faucet|1derland Bamboo|Piñata T-Rox|Gamma Guise|Chain Reaction|Summer Blockbuster}}
+|placement xp        = 7,000
+|monster names       = {{List|infobox=True|Basher|Basilio|Bites|Chomp|Cosmos|Deegz|Doon|Kinser|Merle|Quake|Saxon|Steppz|Stomp|Thorda|Thudd|Toebegon}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare T-Rox}}
+|epic version        = {{Imagelink|Epic T-Rox}}
+|dawn of fire version= {{Imagelink/DoF|T-Rox|Young}}
+|composer version    = {{Imagelink|T-Rox|Composer}}
+}}
+{{Quote|The T-Rox exudes enthusiasm and energy, displaying flashing spikelets and chomping jaws. Monsters with toes should steer well clear of the T-Rox.|Monster Bio}}
+
+==Description==
+'''T-Rox''' is a Triple-Element Monster that is first unlocked on [[Plant Island]]. It is best obtained by breeding [[Maw]] and [[Noggin]]. By default, its breeding time is 8 hours long. As a Triple-Elemental, T-Rox does not have a high Coin production. The [[Goals|Goal]] for placing your first T-Rox rewards the player with 5,000 Coins ({{Coins}}) and 50 Treats ({{Treats}}). Additionally, placing a T-Rox on [[Gold Island]] for the first time rewards the player with 2,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio samples:
+
+Plant Island (Memory Game):  [[File:T-Rox Memory Sample.mp3]]
+
+Air Island: [[File:T-Rox Air.mp3]]
+
+Gold Island: [[File:T-Rox Gold.mp3]]
+
+Tribal Island: [[File:T-Rox Tribal.mp3]]
+
+Instrument: Electric drum kit
+
+T-Rox's contribution to an island's song is akin to synthesized drumming. It produces a strong electric kick sound by stomping the ground, and an electric snare via biting. It also plays an electric hi-hat on [[Plant Island]].
+
+{{VSTHeader}}
+;Plant, Air, and Gold Islands
+DAW: Cubase<br>
+Loops & Samples Set: Dubstep<br>
+'''Plant Island'''<br>
+Loops: Delaurian_Beat 1, Dubstitution_Bass Drum 1<br>
+'''Air Island:'''<br>
+Loops: Dubstitution_Snare Drum 1 and Dubstitution_Bass Drum 1<br>
+'''Gold Island'''<br>
+Loops: Shettectronic_Bass Drum 1 and Shettectronic_Snare Drum 1
+
+;Tribal Island
+Sample pack: RankinAudio - Ultimate Dubstep III<br>
+'''Kick'''<br>
+Path: UD3_Drum_Singles > UD3_Drum Singles_Kicks<br>
+Sample: UD3_Drum_Single_Kick_3<br>
+'''Snare'''<br>
+Path: UD3_Drum_Singles > UD3_Drum Singles_Snares<br>
+Sample: UD3_Drum_Single_Snare_18
+
+==Breeding==
+'''T-Rox''' can be bred using Monsters that combine to provide the Elements of [[Earth Element|Earth]], [[Water Element|Water]] and [[Cold Element|Cold]]. Possible combination(s):
+{{BreedingCombo|Maw|Noggin|Top}}
+{{BreedingCombo/Entry|Drumpler|Toe Jammer}}
+{{BreedingCombo/Entry|Fwog|Mammott|End}}
+:''Of these, [[Maw]]+[[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly. [[Drumpler]]+[[Toe Jammer]] is a close second.''
+
+T-Rox can also be bred in breeding failures. Some combinations that result in a T-Rox in a breeding failure include:
+{{BreedingCombo|T-Rox|Rare T-Rox}}
+(Best choice, 100% chance of a T-Rox if Rare T-Rox is unavailable)
+{{BreedingCombo|T-Rox|Entbrat|Top}}
+{{BreedingCombo/Entry|T-Rox|Riff|End}}
+(Good choice, 1% chance of a [[Ghazt]]/[[Reebro]])
+{{BreedingCombo|T-Rox|Noggin}}
+(Good choice, slight chance of T-Rox but Noggin takes 5 seconds)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Potbelly|Entbrat}}
+{{UsedInBreeding/Entry|Potbelly|Rare Entbrat}}
+{{UsedInBreeding/Entry|Tweedle|Riff}}
+{{UsedInBreeding/Entry|Tweedle|Rare Riff}}
+<!-- Ethereals -->
+{{UsedInBreeding/Entry|Entbrat|Ghazt}}
+{{UsedInBreeding/Entry|Entbrat|Rare Ghazt}}
+{{UsedInBreeding/Entry|Riff|Reebro}}
+{{UsedInBreeding/Entry|Riff|Rare Reebro}}
+<!-- Rare Singles -->
+{{UsedInBreeding/Entry|Clamble|Rare Noggin}}
+{{UsedInBreeding/Entry|Clamble|Rare Mammott}}
+{{UsedInBreeding/Entry|Pummel|Rare Noggin}}
+{{UsedInBreeding/Entry|Pummel|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Bowgart|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Bowgart|Rare Mammott}}
+{{UsedInBreeding/Entry|Scups|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Scups|Rare Noggin}}
+{{UsedInBreeding/Entry|Congle|Rare Mammott}}
+{{UsedInBreeding/Entry|Congle|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|PomPom|Rare Noggin}}
+{{UsedInBreeding/Entry|PomPom|Rare Mammott}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Shrubb|Epic Entbrat}}
+{{UsedInBreeding/Entry|Oaktopus|Epic Shrubb}}
+{{UsedInBreeding/Entry|Cybop|Epic PomPom}}
+{{UsedInBreeding/Entry|Quibble|Epic Maw}}
+{{UsedInBreeding/Entry|Furcorn|Epic Ghazt}}
+{{UsedInBreeding/Entry|Pango|Epic Reebro}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Pummel|G'joob}}
+{{UsedInBreeding/Entry|Pummel|Rare G'joob}}
+{{UsedInBreeding/Entry|Scups|Yawstrich}}
+{{UsedInBreeding/Entry|Scups|Rare Yawstrich}}
+{{UsedInBreeding/Entry|Bowgart|Punkleton}}
+{{UsedInBreeding/Entry|Bowgart|Rare Punkleton}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|T-Rox|Potbelly|9|{{LikesIslands|Plant Island}}|Congle|7|{{LikesIslands|Air Island}}|Piney Tree|13||Bloofi Tree|12||Dragoon Statue|16|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|T-Rox|Potbelly|{{LikesIslands|Plant Island}}|Congle|{{LikesIslands|Air Island}}|Rare T-Rox||Epic Quibble|{{LikesIslands|Air Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|T-Rox|Construction, a Head}}||'''Full'''<br>56,250 {{Coins}}<br>75 {{Medals}}<br>'''Discounted'''<br>37,500 {{Coins}}||28,125 {{Coins}}||September 3rd, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|T-Rox|Gilded Pauldrons}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||18,750 {{coins}}||September 3rd, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|T-Rox|Cinderfella}}||'''Full'''<br>45 {{Diamonds}}<br>'''Discounted'''<br>30 {{Diamonds}}||56,250 {{coins}}||September 25th, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|T-Rox|Fossil Faucet}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||18,750 {{coins}}||February 6th, 2025<br>{{version|4.6.2}}
+|-
+|{{Imagelink|T-Rox|1derland Bamboo}}||Complete "Sweet as Shuga" in [[Sticker Album|Summery Stickers]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||May 28th, 2026<br>{{version|5.4.2}}
+|-
+|{{Imagelink|T-Rox|Piñata T-Rox|Creator}}||25,000 {{Coins}}<br>50 {{medals}}||18,750 {{coins}}||October 1st, 2025<br>{{version|5.0.0}}
+|-
+|{{Imagelink|T-Rox|Gamma Guise|Spooktacle}}||25 {{Diamonds}}||45,875 {{Coins}}||October 13th, 2021<br>{{version|3.3.1}}
+|-
+|{{Imagelink|T-Rox|Chain Reaction|Season of Love}}||25 {{Diamonds}}||45,875 {{Coins}}||February 1st, 2023<br>{{version|3.8.2}}
+|-
+|{{Imagelink|T-Rox|Summer Blockbuster|SummerSong}}||25 {{Diamonds}}||45,875 {{Coins}}||July 9th, 2025<br>{{version|4.8.4}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|  8| 10| 12| 14| 16| 2,160
+| 13| 16| 19| 22| 26| 3,456
+| 19| 23| 28| 33| 38| 5,184
+| 26| 32| 39| 45| 52| 6,912
+| 32| 40| 48| 56| 64| 8,640
+| 38| 47| 57| 66| 76|10,368
+| 45| 56| 67| 78| 90|12,096
+| 51| 63| 76| 89|102|13,824
+| 58| 72| 87|101|116|15,552
+| 64| 80| 96|112|128|17,280
+| 70| 87|105|122|140|19,008
+| 77| 96|115|134|154|20,736
+| 83|103|124|145|166|22,464
+| 90|112|135|157|180|24,192
+| 96|120|144|168|192|25,920
+|100|125|150|175|200|27,216
+|104|130|156|182|208|28,304
+|107|133|160|187|214|29,153
+|110|137|165|192|220|29,736
+|111|138|166|194|222|30,034
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Tympa|12|Pixolotl|8|Blipsqueak|6|Bona-Petite|6|Creepuscule|6|Zuuker|6|Zynth|1|Monculus|1}}
+{{ZappingEggs|Celestials|Torrt|6|Plixie|4|Vhamp|4|Galvana|3|Glaishur|2|Hornacle|2}}
+{{ZappingEggs|Adult Celestials|Adult Hornacle|2|Adult Glaishur|2|Adult Vhamp|2|Adult Galvana|2|Adult Torrt|2|Adult Plixie|2}}
+{{ZappingEggs|Vessels|end=True|Kayna|6|Stogg|2|Boskus|2|Repatillo|4|Ziggurab|1|Krillby|5|Tring|1|Tuskski|1|Bowhead|1|Drummidary|1|Viveine|2}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+T-RoxIdle.gif|[[Idle Animations|Idle animation]]
+MutedT-Rox.gif|[[Mute]]d T-Rox
+T-Rox Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+T-Rox (Chain Reaction) (Playing).png|T-Rox's Chain Reaction costume with its crystals lit up
+</gallery>
+===Stickers===
+<gallery>
+Sticker 76 (Summery Stickers).png|Sticker 76 (Summery Stickers)
+Sticker 124 (Summery Stickers).png|Sticker 124 (Summery Stickers)
+</gallery>
+===Concept Art===
+<gallery>
+Bowgart and T-Rox Concept Art.gif|Concept art alongside [[Bowgart]].
+Sticker 48 (Winter Stickerland).png|Sticker 48 (Winter Stickerland)
+</gallery>
+===Parodies===
+<gallery>
+Super Mario 3D World + Bowser's Fury Video Game Parody.png|A ''[[wikipedia:Super Mario 3D World#Super Mario 3D World + Bowser's Fury|Super Mario 3D World + Bowser's Fury]]'' parody.
+</gallery>
+===Other===
+<gallery>
+T-Rox (Fan Kit).png|T-Rox prior to the release of Rare T-Rox.
+Meet the Monsters T-Rox.jpg|[[Meet the Monsters]]
+T-Rox Board Game Concept Art Promo Card.png|Promo Card with concept art
+T-Rox Board Game Promo Card (Construction, a Head).png|Promo Card
+T-Rox iOS sticker.gif|iOS Sticker
+</gallery>
+
+==Notes==
+*T-Rox's name is a portmanteau of the words "[[wikipedia:Tyrannosaurus|t-rex]]" ''(Tyrannosaurus rex)'', a dinosaur from the Cretaceous period, and "rocks."
+*The name "T-Rox" remains the same in almost every [[Translations/Monsters|translated version]] of the game.
+*T-Rox is the only Triple-Element Natural Monster that does not require 12 hours of breeding/incubating, taking only 8 hours. This is particularly useful for breeding the Ethereals [[Ghazt]] and [[Reebro]] on [[Plant Island|Plant]] and [[Air Island|Air]] Islands.
+*T-Rox, along with [[Mimic]] and [[Dandidoo]], are the only Natural Monsters to not be on the Island that one of their Elements represent.
+*Despite the fact that T-Roxes only finish being bred/incubated in 8 hours, it still has a higher maximum Coin income compared to the other three-Element Monsters on Plant Island.
+*In the Plant Island BGM of [[My Singing Monsters Live]], T-Rox sounded different.
+*T-Rox is, strangely, one of [[Hyehehe]]'s default names.
+**This itself may be a reference to a bug from ''[[My Singing Monsters: Dawn of Fire|Dawn of Fire]]'' when T-Rox first released, in which a newly hatched T-Rox would always be named either "T-Rox" or "New Monster."
+*T-Rox and [[Entbrat]] are the only two Monsters that are needed to wake up/revitalize both Seasonal Monsters on [[zapping]] Islands, which are [[Viveine]] and [[Monculus]].
+*Young T-Roxes are called pups.
+*Due to their excavator-like mouth and feet, T-Roxes are great for digging-related projects. They are also known to dig just for fun.<ref>https://www.youtube.com/watch?v=q3nPOAyJuUs</ref>
+*T-Rox does not play its third track at any point on [[Mirror Air Island]], though it does play the track on [[Air Island]].
+*As of the game's fifth anniversary, T-Rox was the most bred Monster in the game with 95,826,971 T-Roxes being bred up to that point.<ref>https://www.bigbluebubble.com/five-years-of-my-singing-monsters/</ref>
+*Prior to the release of Rare T-Rox, T-Rox's left foot had a different appearance from its right foot. This version of its left foot can still be seen in its fan kit render.
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Triple}}
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Plant Island]]
+[[Category:Air Island]]
+[[Category:Common Monsters]]
+[[Category:Gold Island]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[ru:Ти-Рокс]]
+[[Category:Collaborations]]

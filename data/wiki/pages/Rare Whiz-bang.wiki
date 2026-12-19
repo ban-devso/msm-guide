@@ -1,0 +1,130 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = SkyPainting
+|class              = Rare
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2023-12-27
+|release version    = 4.1.2
+|island(s)          = {{IslandsList|Light Island|Seasonal Shanty|Mirror Light Island}}
+|available          = Level 9
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Whiz-bang|Beeyoot Tree|Ambered Thing|Toob}}
+|liked by           = {{LikesList|Clavavera}}
+|buying price gem   = '''Light:'''<br>500
+|buying price gem 2 = '''Seasonal:'''<br>625
+|selling price coin = 375,000
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Amoreena|Benjet|Danyull|Greyseel|Honckat|Levon|Molimaha|Nikita|Stillstan|Yersawng}}
+|first discovered   = King Wither
+|regular version    = {{Imagelink|Whiz-bang}}
+|epic version       = {{Imagelink|Epic Whiz-bang}}
+}}
+{{Quote|When are you gonna come down? When are you going to land? Such are the questions asked of the Rare Whiz-bang, whose aeronautical ambitions stretch higher and further than the [[Whiz-bang|Common Glowbe-turned-Seasonal]]. It combines all of the various bands of the spectrum into one, but mystifyingly, its outward appearance contradicts the laws of color theory. Typically, you'd expect all colors of light to combine into white, but the Rare Whiz-bang glows instead with an emphatic golden yellow. This phenomenon is still being researched, but in the mean time, it makes for a stunning chromatic display near the year's end, augmented by the multicolored streamers, goggles and cape the Rare Seasonal dons for the occasion.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[SkyPainting]] season and is found on [[Light Island]] and [[Seasonal Shanty]]. It was added alongside [[Adult Hornacle]] on December 27th, 2023, during [[version 4.1.2]]. As a Rare Seasonal Monster, it is only available at certain times across all Islands. On Light Island, it is best obtained by breeding [[Blow't]] and [[Spytrap]]. By default, its breeding time is 1 day, 7 hours, and 45 minutes long. {{PAGENAME}} has a high Coin production.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to Seasonal Shanty once fed to level 15, or bred with the same combination as its Common counterpart. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}}, like all [[Seasonals]], is only available for breeding during short time periods announced in the game. It can be bred in the same way as a Common [[Whiz-bang]]. The combinations are:
+{{BreedingCombo|header=True|island=Light Island|Blow't|Spytrap|Top|note=Can also result in a [[Shhimmer]] if available}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Yool|Blabbit|End}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+Additionally, on [[Seasonal Shanty]], breeding [[Whiz-bang]] with any other Monster can result in a {{PAGENAME}}. In particular:
+{{BreedingCombo|Whiz-bang|Monculus}}
+*''Best choice, higher chance to produce Whiz-bang, may result in an [[Epic Carillong]] if available''
+{{BreedingCombo|Whiz-bang|Spurrit}}
+*''Best choice if Epic Carillong is available''
+{{BreedingCombo|Whiz-bang|Punkleton}}
+*''Lowest breeding time, lower chance to produce Whiz-bang''
+
+Whiz-bang + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in a {{PAGENAME}}. Whiz-bang + [[Spurrit]] and Whiz-bang + [[Gobbleygourd]] are also good combinations, but they have slightly longer waiting times compared to Whiz-bang + Monculus.
+
+Once a {{PAGENAME}} is obtained, breeding it with a Common Whiz-bang can make it easier to breed another {{PAGENAME}}.
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Whiz-bang|9||Beeyoot Tree|8||Ambered Thing|22||Toob|10|{{LikesIslands|mystery=true}}}}
+
+''Note: On Light Island, [[Whiz-bang]] is only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|11|13|16|19|22| 2,462
+|17|21|25|29|34|3,869
+|26|32|39|45|52|5,979
+|34|42|51|59|68|7,913
+|42|52|63|73|84|9,847
+|50|62|75|87|100|11,781
+|58|72|87|101|116|13,715
+|67|83|100|117|134|15,825
+|75|93|112|131|150|17,759
+|83|103|124|145|166|19,693
+|91|113|136|159|182|21,627
+|99|123|148|173|198|23,561
+|108|135|162|189|216|25,671
+|116|145|174|203|232|27,605
+|124|155|186|217|248|29,565
+|130|162|195|227|260|31,043
+|135|168|202|236|270|32,272
+|139|173|208|243|278|33,195
+|142|177|213|248|284|33,872
+|144|180|216|252|288|34,245
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareWhiz-bangIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareWhiz-bang.gif|[[Mute]]d Rare Whiz-bang
+Rare Whiz-bang Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Whiz-bang Release Promo.png|Release Promo
+SkyPainting Out of Season 2023 Sale Promo.png|Out of Season promotion with its Common variant (2023)
+SkyPainting Out of Season 2023 Offer Wall Promo.jpg|Rare Whiz-bang changing its goggles to its 2024 New Years glasses
+SkyPainting 2024 A Rare Opus Sale Promo.png|"A Rare Opus" promotion
+Festival of Yay 2023 Song in Your Heart Sale Promo.png|"Song in Your Heart" promotion teasing Rare Whiz-bang
+Sticker 108 (Summery Stickers).png|Sticker 108 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Rare Whiz-bang (12.30.23).jpg|Rare Whiz-bang presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Like all Rare Aux. Seasonals, {{PAGENAME}} was released 6 months after its Seasonal Event.
+*{{PAGENAME}} was teased in the 2023 "Song In Your Heart" promotion.
+*{{PAGENAME}} was the last Monster to release in 2023.
+*{{PAGENAME}} is the latest Monster to release in a year across both games, releasing December 27th, 2023, and beating [[Toe Jammer/DoF|Prismatic Toe Jammer]] by two days.
+*The line "When are you gonna come down? When are you going to land?" in {{PAGENAME}}'s bio is a reference to the song "[[Wikipedia:Goodbye Yellow Brick Road|Goodbye Yellow Brick Road]]" by [[Wikipedia:Elton John|Elton John]], a popular LGBT singer.
+*The colors of {{PAGENAME}}'s explosions (orange, red, purple, blue) are the complementary colors to the respective colors of the Common variant's explosions (blue, green, yellow, orange).
+*{{PAGENAME}} is the penultimate Rare Seasonal to be released, with the last one being [[Rare Boo'qwurm]].
+
+{{Navbox Monsters|Seasonal|Aux|Rare}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Light Island]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[ru:Вжух-Бах#Редкий]]

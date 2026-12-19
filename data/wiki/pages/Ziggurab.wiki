@@ -1,0 +1,222 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Ziggurab
+|image                = <gallery>
+Ziggurab.png|Normal
+Ziggurab (Vessel).png|Vessel
+</gallery>
+|element1             = Earth
+|element2             = Cold
+|element3             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Ziggurab}}
+|msm portrait         = Ziggurab
+|release date         = 2019-12-11
+|release version      = 2.3.5
+|island(s)            = {{IslandsList|Faerie Island|Amber Island|Mirror Faerie Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|HippityHop|Glowl|Candelavra|Wynq|Bisonorus|Yum Yum Tree|Hollow Log|Tree Forte Tower}}
+|liked by             = {{LikesList|HippityHop|Glowl|Phangler|Rootitoot|Krillby|Drummidary|Rare Ziggurab|Rare Floogull|Rare Repatillo|Rare Bisonorus|Epic Kayna|Epic Flowah|Epic Yelmut|Epic Gnarl}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 100
+|buying price relics 2='''Amber:'''<br>20
+|fill price gem       = 1,000
+|fill price wildcard  = 40
+|selling price coin   = 225,000
+|selling price relic  = '''Amber:'''<br>10
+|costumes             = {{CostumesList|Heart of Gold}}
+|placement xp         = 18,000
+|monster names        = {{List|infobox=True|Clawbo|Dunstan|Ebenezer|Scuttle|Sinkopa|Talon|Torsten|Wystan}}
+|first discovered     = .Cow
+|rare version         = {{Imagelink|Rare Ziggurab}}
+|epic version         = {{Imagelink|Epic Ziggurab}}
+|dawn of fire version = {{Imagelink/DoF|Ziggurab|Young}}
+}}
+{{Quote|Ziggurab's pinchers aren't just snappy sound-makers. They're also multi-purpose tools perfect for chopping veggies, wood, or wrapping paper. You could say Ziggurab is quite the handyMon - literally! When it's not slicing and dicing, this not-so-crabby Monster loves to take a snooze with its head buried deep in its soundproof body chamber.|Monster Bio}}
+
+==Description==
+'''Ziggurab''' is a Triple-Element [[Fire Monsters|Fire Monster]] found on [[Faerie Island]] and [[Amber Island]]. It was added on December 11th, 2019, during the {{Version|2.3.5}} Faerie Island update. It is best obtained by breeding [[Boskus]] and [[Noggin]]. By default, its breeding time is 20 hours long. As a Fire Triple-Elemental, Ziggurab has decent Coin production, though [[Pladdie]] is recommended. The [[Goals|Goal]] for placing your first Ziggurab rewards the player with 50,000 Coins ({{Coins}}) and 3 Relics ({{Relics}}).
+
+On [[Amber Island]], Ziggurab is only available at select times. When available, it is obtained by purchasing in the Market for 20 {{Relics}} as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Fire Triple-Elemental, Ziggurab has decent Relic production.
+
+==Song==
+Audio Samples: 
+
+Faerie Island (Memory Game): [[File:Ziggurab Memory Sample.mp3]]
+
+Amber Island: [[File:Ziggurab Amber.mp3]]
+
+Instrument: Synthesized drum kit
+
+Much like [[Ziggurab/DoF|in Dawn of Fire]], Ziggurab makes beats that sound like a synthesized drum kit.
+
+{{VSTHeader}}
+;Faerie Island
+VST: HALion 6<br>
+Sound library: B-Box<br>
+Preset: Dusty House 03
+
+;Amber Island
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library 1/2<br>
+Path: Vintage > 3 - Drum Machines (Factory 1)/Drum Machines (Factory 2)<br>
+Preset: CR-78 Kit
+
+==Breeding==
+'''Ziggurab''' requires the elements of [[Earth Element|Earth]], [[Cold Element|Cold]], and [[Fire Element|Fire]]. Breeding combinations are as follows:
+{{BreedingCombo|Drumpler|Kayna|Top}}
+{{BreedingCombo/Entry|Stogg|Mammott}}
+{{BreedingCombo/Entry|Boskus|Noggin|End}}
+:''Of these, [[Boskus]] + [[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly. [[Drumpler]] + [[Kayna]] is a close second, because it has low average times in case of breeding failure.''
+
+Ziggurab can also be bred in a breeding failures. Some combinations that result in a Ziggurab in a breeding failure include:
+{{BreedingCombo|Ziggurab|Pladdie|Top}}
+{{BreedingCombo/Entry|Ziggurab|Rare Ziggurab|End}}
+(Best choices, 100% chance of a Ziggurab if [[Rare Ziggurab]] and [[Owlesque]] are unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Floot Fly|Pladdie}}
+{{UsedInBreeding/Entry|Floot Fly|Rare Pladdie}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Pladdie|Owlesque}}
+<!-- Rare Singles -->
+{{UsedInBreeding/Entry|Cantorell|Rare Mammott}}
+{{UsedInBreeding/Entry|Cantorell|Rare Noggin}}
+{{UsedInBreeding/Entry|Bridg-it|Rare Noggin}}
+{{UsedInBreeding/Entry|Bridg-it|Rare Kayna}}
+{{UsedInBreeding/Entry|Clavi Gnat|Rare Mammott}}
+{{UsedInBreeding/Entry|Clavi Gnat|Rare Kayna}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|HippityHop|Epic Drumpler}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Ziggurab|HippityHop|9|{{LikesIslands|Faerie Island}}|Glowl|9|{{LikesIslands|Amber Island}}|Candelavra|9|{{LikesIslands|Amber Island}}|Wynq|9|{{LikesIslands|Amber Island}}|Bisonorus|9|{{LikesIslands|Amber Island|mystery=true}}|Yum Yum Tree|18|{{LikesIslands|Faerie Island}}|Hollow Log|12|{{LikesIslands|Faerie Island}}|Tree Forte Tower|17|{{LikesIslands|Faerie Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Ziggurab's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Ziggurab's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Ziggurab|Krillby||HippityHop|{{LikesIslands|Faerie Island}}|Glowl|{{LikesIslands|Amber Island}}|Phangler|{{LikesIslands|Amber Island}}|Rootitoot|{{LikesIslands|Amber Island}}|Drummidary|{{LikesIslands|Amber Island}}|Rare Ziggurab||Rare Floogull|{{LikesIslands|Amber Island}}|Rare Repatillo|{{LikesIslands|Amber Island}}|Rare Bisonorus|{{LikesIslands|Amber Island}}|Epic Kayna||Epic Flowah|{{LikesIslands|Amber Island}}|Epic Yelmut|{{LikesIslands|Amber Island}}|Epic Gnarl|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Ziggurab|Heart of Gold|Cloverspell}}||25 {{Diamonds}}||45,875 {{Coins}}<br>1 {{Relics}}||March 12th, 2025<br>{{Version|4.7.2}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Quarrister|1|PomPom|2|T-Rox|1|Thrumble|1|Wynq|1|Cantorell|1|Shrubb|3|Drumpler|4|Phangler|3|Boskus|3|Bulbo|3|Kayna|2}}
+{{DiamondFilling|Amber|1,000|40}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Faerie Island====
+{{IncomeTable|Coins
+|13|16|19|22|26|6,218
+|20|25|30|35|40|9,771
+|31|38|46|54|62|15,101
+|41|51|61|71|82|19,987
+|51|63|76|89|102|24,873
+|61|76|91|106|122|29,759
+|71|88|106|124|142|34,645
+|82|102|123|143|164|39,975
+|92|115|138|161|184|44,861
+|102|127|153|178|204|49,747
+|112|140|168|196|224|54,633
+|122|152|183|213|244|59,519
+|133|166|199|232|266|64,849
+|143|178|214|250|286|69,735
+|153|191|229|267|306|74,686
+|161|201|241|281|322|78,420
+|167|208|250|292|334|81,525
+|172|215|258|301|344|83,857
+|176|220|264|308|352|85,568
+|178|222|267|311|356|86,509
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.64|2.05|2.46|2.87|3.28|2
+|1.76|2.20|2.64|3.08|3.52|2
+|1.82|2.28|2.73|3.19|3.64|2
+|1.88|2.35|2.82|3.29|3.76|2
+|1.95|2.44|2.93|3.41|3.90|2
+|2.02|2.53|3.03|3.54|4.04|2
+|2.09|2.61|3.14|3.66|4.18|2
+|2.16|2.70|3.24|3.78|4.32|3
+|2.24|2.80|3.36|3.92|4.48|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.75|3.44|4.13|4.81|5.50|3
+|2.84|3.55|4.26|4.97|5.68|3
+|2.94|3.68|4.41|5.15|5.88|3
+|3.05|3.81|4.58|5.34|6.10|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Vessels|end=True|Yelmut|2|Candelavra|1|Drummidary|1|Tuskski|1}}
+
+==Gallery==
+===In-Game===
+<gallery>
+ZiggurabIdle.gif|[[Idle Animations|Idle animation]]
+MutedZiggurab.gif|[[Mute]]d Ziggurab
+Ziggurab Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 24 (Sticker Symphony).png|Sticker 24 (Sticker Symphony)
+Sticker 79 (Winter Stickerland).png|Sticker 79 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Ziggurab Concept Art.jpg|Concept Art (note how one of the concepts inspired [[Epic Ziggurab|its Epic variant]])
+</gallery>
+===Other===
+<gallery>
+Twitter Wallpaper 20.jpg|Ziggurab wallpaper
+</gallery>
+
+==Notes== 
+*Ziggurab's name is a portmanteau on ''Ziggurat'' (massive temples from the times of ancient Mesopotamia), and ''crab''.
+*Ziggurab was the first Monster on Amber Island to be re-released.
+*Up until the release of Amber Island Wave 2, Ziggurab played throughout the entire song. [[Flum Ox]] and [[Boskus]] caused the song on Amber Island to update with an extended part, in which Ziggurab did not play at all. Waves 4, 5 and 14 also added new verses that Ziggurab did not play in.
+*The official name for Ziggurab’s bi-levels are Crab Stacks.
+*In the [[Book of Monsters]], Ziggurab used to have it's Dawn of Fire design. This was fixed in a later update.
+
+{{Navbox Monsters|Fire|Triple}}
+[[Category:Fire Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Earth Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Faerie Island]]
+[[Category:Amber Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Common Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Зиккураб]]

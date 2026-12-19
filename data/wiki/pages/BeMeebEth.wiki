@@ -1,0 +1,217 @@
+{{Infobox Monster
+|title                 = BeMeebEth
+|image                 = BeMeebEth.png
+|element1              = Plasma
+|element2              = Shadow
+|element3              = Mech
+|element4              = Crystal
+|element5              = Poison
+|class                 = Ethereal
+|egg                   = {{Egg|BeMeebEth}}
+|msm portrait          = BeMeebEth
+|release date          = 2024-09-04
+|release version       = 4.4.0
+|island(s)             = {{IslandsList|Ethereal Workshop}}
+|available             = Level 19
+|beds required         = 25
+|size                  = 4x4
+|synthesis             = {{SimpleSynthesisCombo|Plasma|Shadow|Mech|Crystal|Poison}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|Cozee Cabin|Spurrit Statue|Dragon Tower|Jarhead}}
+|buying price gem      = 5,555
+|selling price shard   = 1,111
+|synthesis price shard = 11,111
+|costumes              = {{CostumesList|Planetarium Voyager}}
+|placement xp          = 1,111,111
+|monster names         = {{List|infobox=True|Aludon|Askyw|Beeres|Hedxis|Ravvuh|Reileta|Sumaets|Talpsiah|Tihcark|Xolbradne}}
+|first discovered      = StarCam
+}}
+{{Quote|"It's alive!" Not since the creation of the [[Wubbox]] has Monsterkind witnessed such a significant scientific achievement.  The gargantuan BeMeebEth represents the pinnacle of [[Ethereal Island|Zarroë's]] mad tinkering and endless experimentation. The [[Ethereal Monsters|Ethereal]] Quint towers over the other denizens of the [[Ethereal Workshop]], inspiring awe and apprehension in equal measure. Visible in its unstable composition are all five Ethereal [[Elements]]: [[Plasma Element|Plasmic]] tentacles, [[Shadow Element|Shadowy]] claws, [[Crystal Element|Crystalline]] cartilage, pockmarked [[Poison Element|Poisonous]] spines, and the [[Mech Element|Mech-nical]] jaw that houses its mighty brain. From the moment it erupted from the [[Synthesizer]]'s upper bulb, there was no question that this Monster was the Top Boss of the Workshop.|Monster Bio}}
+
+==Description==
+'''BeMeebEth''' is a Quint-Element Ethereal Monster that is found on [[Ethereal Workshop]]. It was added alongside [[Epic G'joob]], [[Epic Yawstrich]], and [[Rare Wubbox]] on [[Wublin Island]] on September 4th, 2024, during [[version 4.4.0]]. As a Quint-Element Ethereal on Ethereal Workshop, it is obtained by successfully extracting the energies of a [[Plasma]] [[Meeb]], a [[Shadow]] Meeb, a [[Mech]] Meeb, a [[Crystal]] Meeb, and a [[Poison]] Meeb, using the Ultra-Mega-Super-Hyper-Refined [[Synthesizer]]. Its successful Synthesis time is 2 days and 7 hours. As a Quint-Element Ethereal, BeMeebEth has a great Shard production, but a large bed count. The [[Goals|Goal]] for placing your first BeMeebEth rewards the player with 100 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio sample: [[File:BeMeebEth Memory Sample.mp3]]
+
+Voice Actor: [https://www.youtube.com/@LandenPurifoy Landen Purifoy]
+
+Instrument: [[Wikipedia:Talk box|Talkbox]]
+
+BeMeebEth sings in a synthesized voice while harmonizing with other Monsters on Ethereal Workshop, such as [[Yooreek]], [[Piplash]], and [[Auglur]]. It sings a combination of English lyrics and non-lyrical vocalizations:<blockquote><poem>
+''[Track 1]''
+Creations of a [[Ethereal Island|mastermind]],
+we are the [[Ethereal Workshop|workshop]]!
+Monstrosities to [[Monsters|monster]] kind, stay here!
+Our song is simply too unstable!
+
+''[Track 2]''
+Do do do do do doo do
+Oh-oh-oh-oh-oh-oh-oh-oh-oh-oh
+How do I become?
+Aye aye ah-ah oh oh oh oh oh oh
+Can't separate!
+Ow ow woaaaaaaah-ow!
+
+''[Track 4]''
+Ooooh yeah!</poem></blockquote>
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Ethereal Workshop}}
+|
+*Track 1: A B C♯ D E F♯ E E. B, F♯ E F♯, A. A B C♯ D E F♯ E E, D C♯. C♯ D E E D C♯ D D C♯.
+*Track 2: C♯ D D D E F♯ E, F♯ A F♯ A B D E D F♯, B B D B B, D A D E D B C♯ D E B B F♯ E D A, B B F♯ B E F♯ F♯ D E F♯ F♯ B F♯ A B.
+*Track 3: B B B D B, C♯ D E F♯ D E F♯ D C♯ B C♯ D D E E E E D D C♯ C♯ D D D D C♯ C♯.
+*Track 4: B B B B B.
+|}
+
+===History===
+BeMeebEth has had a lot of contention towards their lyrics with a slew of varying interpretations.
+
+A bit after the release of BeMeebEth, on October 19th, Landen said in his video [https://youtu.be/aeRiCuLMSdE?t=278 "YouTubers React to MY Monster! (BeMeebEth)"] that he will reveal the lyrics once they are all figured out by the community. At the time he stated that there was still 2-3 missing lyrics.
+
+Later, on December 28th, in his video "[https://www.youtube.com/watch?v=alh6Bcthe1A&t=514 Most Liked My Singing Monsters Videos]" at 8:34, Landen revealed the lines "How do I become" and "Can't separate."
+
+On April 22nd, [[Matt Stewart|Monster-Handler Matt]] revealed in the video [https://www.youtube.com/watch?v=b6_uUtKE2NI 2025 DeBunker event] that one of its lyrics was actually "stay here" and not "sing here."
+
+Lastly, on May 10th, Landen released "[https://youtu.be/gSy4mEwkPGA The OFFICIAL BeMeebEth Lyrics!!]," containing the full lyrics.
+
+{{VSTHeader}}
+Hardware: KORG Monologue Analog Synthesizer
+
+==Synthesizing==
+BeMeebEth is only available for purchase or synthesizing on [[Ethereal Workshop]]. As a Quint-Element Ethereal, it requires a pre-existing Quad-Element Ethereal to "build upon." BeMeebEth, being a Quint-Element Ethereal, requires three of each [[Meebs]] attuned to each of the Quad-Element Ethereal's Elements, and four Meebs attuned to the fifth Element in the Ultra-Mega-Super-Hyper-Refined [[Synthesizer]]. After a successful synthesis, the Synthesizer will be on cool-down for 2 days before another BeMeebEth can be obtained. The following Quad-Elementals can be used to synthesize BeMeebEth:
+{{SynthesisCombo|Monster=Whaill|Poison|Top}}
+{{SynthesisCombo|Monster=Vhenshun|Crystal|Entry}}
+{{SynthesisCombo|Monster=Pentumbra|Mech|Entry}}
+{{SynthesisCombo|Monster=Rhysmuth|Shadow|Entry}}
+{{SynthesisCombo|Monster=Oogiddy|Plasma|End}}
+:''There is no indication that Synthesis chances are affected by what combination is used. Of the five Quad-Element Monsters you can use, [[Whaill]] is the easiest to obtain, as it is the most stable out of the five combinations.''
+'''Note that the successful synthesis of BeMeebEth will result in the Quad-Element Ethereal Monster being lost in the process.'''
+
+==Likes==
+{{MonsterLikes|BeMeebEth|Cozee Cabin|19||Spurrit Statue|15||Dragon Tower|20||Jarhead|21|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|BeMeebEth|Planetarium Voyager|Creator}}||12 {{Shards}}||2 {{Shards}}||June 4th, 2025<br>{{Version|4.8.3}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|10|12|15|17|20|155
+|15|18|22|26|30|190
+|20|25|30|35|40|225
+|25|31|37|43|50|260
+|30|37|45|52|60|295
+|35|43|52|61|70|330
+|40|50|60|70|80|365
+|45|56|67|78|90|400
+|50|62|75|87|100|435
+|55|68|82|96|110|470
+|60|75|90|105|120|505
+|65|81|97|113|130|540
+|70|87|105|122|140|575
+|75|93|112|131|150|610
+|80|100|120|140|160|645
+|85|106|127|148|170|680
+|90|112|135|157|180|715
+|95|118|142|166|190|750
+|100|125|150|175|200|785
+|111|138|166|194|222|820
+}}
+
+===Feeding Monsters===
+{{Feeding|111|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+BeMeebEthIdle.gif|[[Idle Animations|Idle animation]]
+MutedBeMeebEth.gif|[[Mute]]d BeMeebEth
+BeMeebEth Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+BeMeebEth Release Promo.png|Release Promo. Also features Landen Purifoy guest starring BeMeebEth's voice
+Sticker 80 (Summery Stickers).png|Sticker 80 (Summery Stickers)
+Sticker 38 (Stick(l)er for Detail).png|Sticker 38 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+BeMeebEth Wordmark.png|BeMeebEth's Wordmark
+BeMeebEth Promo Art.png|Promotion in Play Your Part 2024
+Old and New Comparison Social Media Post.jpeg|The evolution of My Singing Monsters from 2012 to 2024, with BeMeebEth being the latest Monster released to date and [[Mammott]] being one of the first.
+MSM Discord BeMeebEth.png|The :BeMeebEth: emoji from the My Singing Monsters Official Discord Server.
+Bemeebpoint.png|The :bemeebpoint: emoji from the My Singing Monsters Official Discord Server.
+Skibidi BeMeebEth.gif|BeMeebEth parodying Skibidi Toilet in a sticker from the My Singing Monsters Official Discord Server.
+</gallery>
+
+==Notes==
+*BeMeebEth's name is a portmanteau of "'''[[wikipedia:Behemoth|Behemoth]]'''," "'''[[Meebs|Meeb]]'''," and [[Ethereal Monsters|"'''Eth'''"ereal]].
+*BeMeebEth is one of the two most unstable Ethereal Monsters, tied with [[Oogiddy]] with an instability score of 120.
+*BeMeebEth is tied with [[Ethereal Island|Ethereal Island's]] [[Epic Wubbox]] for taking up the most beds out of any Monster, taking up a total of 25.
+*BeMeebEth, as a Common Monster, is:
+**the second to take up a 4x4 grid space. The first was [[Wubbox]].
+**the last Ethereal Monster to be added to the game.
+*BeMeebEth is the only Quint-Element Monster:
+**in the Ethereal class who sings English lyrics.
+**to not be classified as a [[Natural Monsters|Natural]] or [[Fire Monsters|Fire Monster]].
+**in the base game to not be exclusive to limited-time events.
+**on [[Ethereal Workshop]] to exclusively like Decorations, not be liked by any other Monster, and get a Creator Series costume, "Planetarium Voyager".
+***Interestingly, its Planetarium Voyager Costume cycles through all five of its Elements in the order [[Crystal Element|Crystal]] - [[Plasma Element|Plasma]] - [[Mech Element|Mech]] - [[Poison Element|Poison]] - [[Shadow Element|Shadow]].
+**and first non-Epic Quint who does not have to be purchased from the Market to be collected.
+**to not be in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]].
+**for now to have no [[Rare]] and [[Epic]] Variant.
+**taking up 4 x 4 grid spaces as the rest only take 3 x 3.
+*BeMeebEth is the most expensive Monster available in the [[Market]], being purchasable at 5,555 Diamonds ({{Diamonds}}).
+*BeMeebEth has the second highest food intake in the game, requiring 79,222,476 total Treats to reach level 20.
+**However, it's one of the only Monsters, alongside all [[Paironormal Monsters]], to not have feeding requirements that are multiples of 5.
+*BeMeebEth is one of very few Monsters to have a unique wordmark, as most wordmarks are only given to Islands or in-game features/mechanics.
+*BeMeebEth marks the second time a [[Contests#Play Your Part (2015, 2019, 2024)|Play Your Part]] contest revealed Monster(s), the first being the [[Psychic]] Monsters (and by extension, the [[Magical Monsters]]) in the [[Fire Frontier]] Play Your Part and the third being [[STRingmaster]] on [[Paironormal Carnival]].
+*Prior to Ethereal Workshop's release, Landen Purifoy, BeMeebEth's voice actor, teased [[Auglur]]'s sound and silhouette in a video.
+**Landen also appeared in the August 2024 Handler Hangout on August 1st, before BeMeebEth was revealed. He did a [[Nitebear]] impression on his talkbox in the Hangout.
+*For unknown reasons, BeMeebEth has a consistent relation with [[Wikipedia:Repdigit|repdigits]].
+**Its Diamond cost is 5,555 Diamonds ({{Diamonds}}).
+**Its synthesis price is 11,111 Shards ({{Shards}}).
+**Its successful synthesis time is 55 hours.
+**Its failed synthesis time is 22 hours.
+**Its selling price is 1,111 Shards ({{Shards}}).
+**Its feeding requirements are multiples of 111.
+**Its earning rate at level 20 is 111 at 0% happiness and 222 at 100% happiness.
+**The [[Experience]] gained from placing it is 1,111,111 {{XP}}.
+*The phrase "Ooh yeah!" at the end of BeMeebEth's final track is a catchphrase of its voice actor, Landen Purifoy.
+*BeMeebEth's top mouth sings its high notes, while the bottom sings its lower notes, as revealed by its voice actor.
+*BeMeebEth was released exactly 11 years after [[Ethereal Island]] and 12 years after the release of My Singing Monsters.
+
+{{Navbox Monsters|Ethereal|Quint}}
+[[Category:4x4 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Collaborations]]
+[[Category:Crystal Element]]
+[[Category:Endemic Monsters]]
+[[Category:Common Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Mech Element]]
+[[Category:Monsters with Costumes]]
+[[Category:Plasma Element]]
+[[Category:Poison Element]]
+[[Category:Quint Element Monsters]]
+[[Category:Shadow Element]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:БеМибЭф]]

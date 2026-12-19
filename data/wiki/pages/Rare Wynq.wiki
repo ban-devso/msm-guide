@@ -1,0 +1,180 @@
+{{Infobox Monster
+|title                    = Rare Wynq
+|image                    = Rare Wynq.png
+|element1                 = Water
+|element2                 = Cold
+|element3                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Rare Wynq}}
+|msm portrait             = Rare Wynq
+|release date             = 2019-11-08
+|release version          = 2.3.3
+|island(s)                = {{IslandsList|Fire Oasis|Amber Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = 10 hours
+|boosted evolution success= {{AutoBreedingTime|Rare Wynq|boosted}}
+|boosted evolution fail   = 9 hours
+|likes                    = {{LikesList|Wynq|Floogull|Tring|Drummidary|Barbloo Statue|Flappy Flag|Yum Yum Tree}}
+|liked by                 = {{LikesList|Tweedle|Candelavra|Ziggurab|Flum Ox|Rare Rootitoot|Rare Drummidary|Rare Tuskski|Epic Kayna|Epic Thrumble|Epic Yelmut|Epic Tiawa}}
+|buying price gem         = 500
+|buying price starpower   = 5,000
+|discount price starpower = '''50% Off:'''<br>2,500
+|unlock price key         = 3
+|unlock price relic       = 2-12
+|selling price coin       = 375,000
+|selling price relic      = '''Amber:'''<br>15
+|costumes                 = {{CostumesList|Horpustrip}}
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Barrburr|Chap|Cheereeoh|Grewm|Handellbarr|JentleMon|Knobull|Monokul|Stash|Wwiskers}}
+|first discovered         = jimbo
+|regular version          = {{Imagelink|Wynq}}
+|epic version             = {{Imagelink|Epic Wynq}}
+}}
+{{Quote|Well I say! Rare Wynq is a dashing Monster indeed, boldly sporting its finely-groomed fluffstache and distinguished bouffante at every gala this socialite graciously graces. Its appearance befits the Rare's aristocratic status: it is universally respected and revered by its peers for its poise, sophistication, and regal refinement. It's simply good breeding!|Monster Bio}}
+
+==Description==
+'''Rare Wynq''' is a Triple-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Fire Oasis]] and [[Amber Island]]. It was added on November 8th, 2019 during [[Version 2.3.3]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Boskus]] and [[Toe Jammer]]. By default, its breeding time is 1 day, 2 hours, and 30 minutes long. As a Fire Triple-Elemental, Rare Wynq has a fairly high Coin production, though [[Sneyser]] is recommended.
+
+On [[Amber Island]], Rare Wynq can only be obtained by successfully evolving a Common [[Wynq]] that is at least level 4 via the [[Crucible]]. Its successful evolution time is 1 day, 2 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Wynq''' can be bred the same way as a Common [[Wynq]]. The combinations are:
+{{BreedingCombo|Maw|Kayna|Top}}
+{{BreedingCombo/Entry|Boskus|Toe Jammer}}
+{{BreedingCombo/Entry|Phangler|Mammott|End}}
+Any kind of breeding attempt which includes a Common Wynq may fail, and give a Rare Wynq as a result instead of the Common Wynq. This includes all of the breeding combinations that can't ever work in the usual way. In particular:
+{{BreedingCombo|Wynq|Sneyser}}
+''(Best choice, 100% chance of a Wynq)''
+{{BreedingCombo|Wynq|Toe Jammer}}
+''(Good choice, if [[Toe Jammer]] eggs can be safely disposed into a [[Nursery]], [[Wublin]] or [[Celestials|Celestial]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Wynq and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Wynq is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Fire}}
+
+==Likes==
+{{MonsterLikes|Rare Wynq|Wynq|9||Floogull|9|{{LikesIslands|Amber Island}}|Tring|9|{{LikesIslands|Amber Island}}|Drummidary|9|{{LikesIslands|Amber Island|mystery=true}}|Barbloo Statue|13|{{LikesIslands|Fire Oasis}}|Flappy Flag|9|{{LikesIslands|Fire Oasis}}|Yum Yum Tree|18|{{LikesIslands|Fire Oasis|mystery=true}}}}
+
+''Note: On Amber Island, all of Rare Wynq's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Rare Wynq's happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rare Wynq|Horpustrip|Creator}}||25,000 {{Coins}}||18,750 {{Coins}}<br>1 {{Relics}}||June 10th, 2026<br>{{Version|5.4.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Fire Oasis====
+{{IncomeTable|Coins
+| 20| 25| 30| 35| 40|  8,898
+| 31| 38| 46| 54| 62| 13,983
+| 48| 60| 72| 84| 96| 21,610
+| 64| 80| 96|112|128| 28,601
+| 80|100|120|140|160| 35,592
+| 96|120|144|168|192| 42,583
+|112|140|168|196|224| 49,574
+|129|161|193|225|258| 57,201
+|145|181|217|253|290| 64,192
+|161|201|241|281|322| 71,183
+|177|221|265|309|354| 78,174
+|193|241|289|337|386| 85,165
+|210|262|315|367|420| 92,792
+|226|282|339|395|452| 99,783
+|242|302|363|423|484|106,868
+|254|317|381|444|508|112,211
+|264|330|396|462|528|116,655
+|272|340|408|476|544|119,991
+|278|347|417|486|556|122,439
+|281|351|421|491|562|123,786
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.05|2.56|3.08|3.59|4.10|2
+|2.20|2.75|3.30|3.85|4.40|2
+|2.27|2.84|3.41|3.97|4.54|2
+|2.35|2.94|3.53|4.11|4.70|3
+|2.43|3.04|3.65|4.25|4.86|3
+|2.52|3.15|3.78|4.41|5.04|3
+|2.61|3.26|3.92|4.57|5.22|3
+|2.70|3.38|4.05|4.73|5.40|3
+|2.80|3.50|4.20|4.90|5.60|3
+|2.89|3.61|4.34|5.06|5.78|3
+|3.00|3.75|4.50|5.25|6.00|4
+|3.10|3.88|4.65|5.43|6.20|4
+|3.21|4.01|4.82|5.62|6.42|4
+|3.32|4.15|4.98|5.81|6.64|4
+|3.43|4.29|5.15|6.00|6.86|4
+|3.55|4.44|5.33|6.21|7.10|4
+|3.68|4.60|5.52|6.44|7.36|4
+|3.81|4.76|5.72|6.67|7.62|5
+|3.94|4.93|5.91|6.90|7.88|5
+|4.08|5.10|6.12|7.14|8.16|5
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1|Adult Furnoss|1|Adult Glaishur|1|Adult Syncopite|1|Adult Scaratar|1|Adult Plixie|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Wynq is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareWynqIdle.gif|[[Idle Animations|Idle animation]]
+RareWynqEvolution.gif|[[Evolution]] animation
+MutedRareWynq.gif|[[Mute]]d Rare Wynq
+Rare Wynq Discovery Screen.png|[[Discovery Screens|Discovery screen]]
+Rare Wynq Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+Rare Wynq Social Spotlight Teaser.png|Teaser promotion
+Rare Wynq Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*The teaser for Rare Wynq features a [[Sox]], [[Boskus]], [[Bona-Petite]], [[PomPom]] and two [[Toe Jammer|Toe Jammers]] put together to fit the silhouette of it.
+*Rare Wynq is the second Triple-Element Fire Elemental Rare to be released in the game and the fifth Rare Fire Elemental.
+*Unlike its Common variant, Rare Wynq's feet don't have a different sprite for when they jump during their singing animation.
+*Some of Rare Wynq's default names are references to types of moustaches.
+*Rare Wynq is the only Rare monster to appear on the Steam banner for the game.
+
+{{Navbox Monsters|Fire|Triple|Rare}}
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Fire Oasis]]
+[[Category:Rare Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Fire Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Amber Island]]
+[[Category:3 Beds]]
+[[Category:StarShop]]
+[[Category:Monsters with Costumes]]
+[[ru:Винкер#Редкий]]
+[[Category:Collaborations]]

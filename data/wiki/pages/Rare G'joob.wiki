@@ -1,0 +1,123 @@
+{{Infobox Monster
+|title              = Rare G'joob
+|image              = Rare G'joob.png
+|element1           = Mythical
+|class              = Rare
+|subclass           = Mythical
+|egg                = {{Egg|Rare G'joob}}
+|msm portrait       = Rare G'joob
+|release date       = 2022-10-12
+|release version    = 3.7.1
+|island(s)          = {{IslandsList|Plant Island|Mythical Island|Mirror Plant Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|G'joob|Shrini|Harpsitree|Mountain Morsel}}
+|liked by           = {{LikesList|Yawstrich|Bleatnik|Epic Wubbox (Plant Island)}}
+|buying price gem   = '''Plant:'''<br>500
+|buying price gem 2 = '''Mythical:'''<br>625
+|selling price coin = 375,000
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Bryton|Edith|Jensis|Lapointe|Leon|Lohng|Nniped|Osmunt|Parkz|Priklee|Smod|Soortay|Teddy|Tibbea}}
+|first discovered   = Vizgemy (Danik29)
+|regular version    = {{Imagelink|G'joob}}
+|epic version       = {{Imagelink|Epic G'joob}}
+}}
+{{Quote|Within any given gathering (or 'mersey') of [[G'joob|G'joobs]], there are always one or two Monsters that want to strike out on their own and be different. Over time, these 'solo acts' start manifesting unique traits to help them stand apart, like leopard spots and ornate horns. Most elaborate among these embellishments are no doubt the adornments on the [[Rare Monsters|Rare]] [[Mythical Monsters|Mythical]]'s respiratory tusks, and the wing-tipped moustache - nicknamed 'Wings' for short. Despite all these changes, some Monsters still prefer the look of the original. G'figure.|Monster Bio}}
+
+==Description==
+'''Rare G'joob''' is a [[Rare Monsters|Rare]] Mythical Monster that is found on [[Plant Island]]. It is the first Rare Mythical Monster to be added to the game. It was added alongside [[Cranchee]] and [[Amber Island]] Wave 8 on October 12th, 2022, during [[version 3.7.1]]. As a Rare Mythical Monster, it is only available at certain times. It is best obtained by breeding [[T-Rox]] and [[Pummel]]. By default, its breeding time is 22 hours and 30 minutes long. Rare G'joob has a decent Coin production compared to [[Plant Island#Strategy|other Monsters]] on Plant Island.
+
+On [[Mythical Island]], Rare G'joob is best obtained by [[teleporting]] when reaching to level 15, or by breeding with [[Cataliszt]] and [[G'joob]]. Rare G'joob has a decent Coin production compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+Rare G'joob, like all [[Rare Monsters]] is only available for breeding during short time periods announced in the game.
+
+There is only one combination in [[Plant Island]]:
+{{BreedingCombo|Pummel|T-Rox|note=Can also result in a [[Rare Noggin]] or [[Rare Toe Jammer]] if available}}
+
+On [[Mythical Island]], there is a small chance to get Rare G'joob in an unsuccessful breeding for [[Bleatnik]], which has only one combination:
+{{BreedingCombo|Cataliszt|G'joob|note=May result in a [[Bleatnik]]. Can also result in a [[Rare Bleatnik]], [[Epic Strombonin]] or [[Epic Knurv]] if any are available.}}
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Mythical}}
+
+==Likes==
+{{MonsterLikes|Rare G'joob|G'joob|9||Shrini|17||Harpsitree|14||Mountain Morsel|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Coins}}
+{{IncomeTable|Coins
+|9|11|13|15|18|3,570
+|14|17|21|24|28|5,610
+|22|27|33|38|44|8,670
+|29|36|43|50|58|11,475
+|36|45|54|63|72|14,280
+|43|53|64|75|86|17,085
+|50|62|75|87|100|19,890
+|58|72|87|101|116|22,950
+|65|81|97|113|130|25,755
+|72|90|108|126|144|28,560
+|79|98|118|138|158|31,365
+|86|107|129|150|172|34,170
+|94|117|141|164|188|37,230
+|101|126|151|176|202|40,035
+|108|135|162|189|216|42,877
+|113|141|169|197|226|45,021
+|117|146|175|204|234|46,804
+|120|150|180|210|240|48,143
+|122|152|183|213|244|49,125
+|123|153|184|215|246|49,665
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareG'joobIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareG'joob.gif|[[Mute]]d Rare G'joob
+Rare G’joob Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare G'joob Release Promo.png|Release Promo
+Anniversary Month 2024 Island Spotlight 1.png|Anniversary promotion with Rare G'joob and many Rares and Epics and [[Incisaur]]
+Sticker 115 (Summery Stickers).png|Sticker 115 (Summery Stickers)
+Sticker 131 (Stick(l)er for Detail).png|Sticker 131 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+A Friend in Need Art Parody (SkyPainting 2024 Short).jpg|"A Fiend in Need" from the SkyPainting 2024 Monster-Handler short. A parody of ''[[wikipedia:Dogs Playing Poker|A Friend in Need]]''.
+</gallery>
+
+==Notes==
+*Out of any Rare Monster, Rare G'joob has the second longest gap of time between its release date and the release date of its Common form, at 2,983 days.
+**[[Rare Yawstrich]] has the longest gap at 3,095 days.
+*Rare G'joob was the first Rare Monster that could be used for breeding, but couldn't be bred with its Common variant.
+**Rare G'joob was the second Rare Monster to be unable to breed with its Common form. The first was [[Rare Wubbox]].
+*A group of G'joobs being called a 'Mersey' in its bio is a reference to the [[wikipedia:River Mersey|River Mersey]], which runs through Liverpool, and by extension [[wikipedia:Beat music|Merseybeat]], the music genre popularized by the Beatles.
+*Rare G'joob's moustache being nicknamed "Wings" may be a reference to Paul McCartney and Wings (also known by its original name, Wings), formed by former Beatles member Paul McCartney, especially seeing how the nickname is capitalized.
+*The quote from its bio “G'figure.” is a reference to the expression “go figure” from Yiddish origin, which means something surprising or hard to believe.
+*The color scheme of Rare G'joob is that of the American album cover of the [[wikipedia:Magical_Mystery_Tour#/media/File:Magical_Mystery_Tour_US_Cover.jpeg|“Magical Mystery Tour”]] by the Beatles.
+*Its horns and flipper fingers are based off of some of G'joob's [[Concept Art|concept art]].
+
+{{Navbox Monsters|Mythical|Single|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Mythical Monsters]]
+[[Category:Mythical Island]]
+[[Category:Single Element Monsters]]
+[[Category:Plant Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Mythical Element]]
+[[Category:2x2 Sized Monsters]]
+[[ru:Гу-Джуб#Редкий]]
+[[Category:3 Beds]]

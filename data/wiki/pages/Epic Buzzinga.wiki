@@ -1,0 +1,106 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Mythical
+|class                 = Epic
+|subclass              = Mythical
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2024-11-27
+|release version       = 4.5.2
+|island(s)             = {{IslandsList|Fire Haven|Mythical Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 3x3
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|La|Pinghound|Wubbox Stockpile|Thumpies Totem, Too|Cave Crystal Teleporter}}
+|buying price gem      = '''Haven:'''<br>1,000
+|buying price gem 2    = '''Mythical:'''<br>1,225
+|selling price coin    = 750,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Azjaqurr|Banyuh|Clerus'dae|Dagarret|Falnax|Kajeda|Kneeves|Kourd|Ramorihs|Reiez}}
+|first discovered      = Claracal <nowiki>|</nowiki> Buggy Gal
+|regular version       = {{Imagelink|Buzzinga}}
+|rare version          = {{Imagelink|Rare Buzzinga}}
+}}
+{{Quote|Epic Buzzingas trade their fuzzy, pollen-collecting pelts for aerodynamic carapaces that allow them to flit through multiversal dimensions at speeds that would put a [[Buzzinga|Common]] to shame. This doesn't excuse the [[Epic Monsters|Epic]] [[Mythical Monsters|Mythical]] from its sworn duty as a pollinator for the flowers of the [[World Tree|Stablo Mjehurica World Tree]], however. Instead of collecting pollen in its fluff, Epic Buzzinga scoops it up with its impressive horn and stores its precious loot within! It has also evolved a predilection for delectable fruits ranging in origin across the multiverse, from Applecots to [[Zuffle Tree|Zuffles]]. With these sharp adaptations, Epic Buzzinga has earned itself a renowned reputation as a top-speed pollinator, in addition to racking up some serious frequent-flyer miles.|Monster Bio}}
+
+==Description==
+{{PAGENAME}} is an [[Epic Monsters|Epic]] [[Mythical Monsters|Mythical Monster]] found on [[Fire Haven]] and [[Mythical Island]].  It was added alongside [[Rare Knurv]] on November 27th, 2024, during [[version 4.5.2]]. As an Epic Mythical Monster, it is only available at certain times across all Islands. It is best obtained by breeding [[Tring]] and [[Glowl]]. By default, its breeding time is 1 day, 6 hours, and 34 minutes long. {{PAGENAME}} has a high Coin production compared to [[Fire Haven#Strategy|other Monsters]] on Fire Haven.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Mythical Island]] once fed to level 15, or bred with [[Cataliszt]] and [[Anglow]]. {{PAGENAME}} has a high Coin production compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Fire Haven|Tring|Glowl|Top}}
+{{BreedingCombo/Entry|island=Mythical Island|Cataliszt|Anglow|End|note=May result in a [[Pinghound]]. Can also result in a [[Rare Pinghound]] or an [[Epic Cranchee]] if any are available}}
+
+===Availability===
+{{Availability|Epic Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|La|10|{{LikesIslands|Fire Haven}}|Pinghound|12|{{LikesIslands|Mythical Island}}|Wubbox Stockpile|20||Thumpies Totem, Too|10||Cave Crystal Teleporter|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|11|13|16|19|22|4,284
+|17|21|25|29|34|6,732
+|27|33|40|47|54|10,404
+|35|43|52|61|70|13,770
+|44|55|66|77|88|17,136
+|53|66|79|92|106|20,502
+|61|76|91|106|122|23,868
+|71|88|106|124|142|27,540
+|79|98|118|138|158|30,906
+|88|110|132|154|176|34,272
+|97|121|145|169|194|37,638
+|105|131|157|183|210|41,004
+|115|143|172|201|230|44,676
+|123|153|184|215|246|48,042
+|132|165|198|231|264|51,453
+|139|173|208|243|278|54,026
+|144|180|216|252|288|56,165
+|148|185|222|259|296|57,771
+|151|188|226|264|302|58,950
+|153|191|229|267|306|59,598
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+<gallery>
+EpicBuzzingaIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicBuzzinga.gif|[[Mute]]d Epic Buzzinga
+Epic Buzzinga Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Buzzinga Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was first teased in the [[Feast-Ember]] 2024 [[Login Screen|loading screen]] 2 weeks before its release.
+*Out of any [[Epic Monsters|Epic Monster]], {{PAGENAME}} has the shortest gap of time between its release date and the release date of its Common form, at 448 days.
+**It also has the second shortest gap behind [[Sooza]] (in the main game) between its release date and the release date of its Rare form, at 154 days.
+*The Applecot mentioned in its bio is a reference to a tree in [[Greatfruit Grove]].
+
+{{Navbox Monsters|Mythical|Single|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Mythical Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Fire Haven]]
+[[Category:3x3 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Families]]
+[[ru:Бузчела#Эпическая]]

@@ -1,0 +1,217 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title               = Bellowfish
+|image               = Bellowfish.png
+|element1            = Mech
+|element2            = Crystal
+|class               = Ethereal
+|egg                 = {{Egg|Bellowfish}}
+|msm portrait        = Bellowfish
+|release date        = 2014-04-24
+|release version     = 1.2.6
+|island(s)           = {{IslandsList|Ethereal Island|The Colossingum|Mech Islet|Crystal Islet}}
+|available           = Level 9
+|beds required       = 10
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = '''Ethereal:'''<br>{{BreedingTime}}<br>'''Islets:'''<br>{{BreedingTime|Bellowfish (Islets)}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Ghazt|Auglur|Teeter-Tauter|Piplash|Yooreek|Nitebear|Rhysmuth|Droah|Meldablend|Tree Hut|Zuffle Tree}}
+|liked by            = {{LikesList|Fung Pray|Gaddzooks|Nitebear|Teeter-Tauter|Bogle|Rare Bellowfish|Epic Nebulob}}
+|buying price gem    = '''Ethereal:'''<br>1,250
+|buying price gem 2  = '''Islets:'''<br>2,000
+|buying price gem 3  = '''Colossingum:'''<br>1,350
+|discount price gem  = '''50% Off<br>(Ethereal):'''<br>625
+|discount price gem 2= '''50% Off<br>(Colossingum):'''<br>675
+|dish-harmonization price shard = 4,000
+|selling price shard = '''Ethereal:'''<br>600
+|selling price shard 2 = '''Islets:'''<br>250
+|selling price coin 4= '''Colossingum:'''<br>937,500
+|costumes            = {{CostumesList|Take the Plunge|Crystal Habit|Aquaslime Spout|1derland Firefighter|Bellow-blerite Belly}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Bajur|Bennicky|Burgg|Ehrmantrout|Elliott|Gale|Garmolis|Grinf|Heizen|Manca|Pinkmon|Roadart|Sawl|Shraduh|Skyylah}}
+|first discovered    = Pyrofighter40
+|rare version        = {{Imagelink|Rare Bellowfish}}
+|epic version        = {{Imagelink|Epic Bellowfish}}
+|composer version    = {{Imagelink|Bellowfish|Composer}}
+}}
+{{Quote|Indigenous to the aquaslime pools of [[Ethereal Island]], this blubberous beast always wants to be smack dab in the middle of the action. So that they never miss out on that action, Bellowfish cooperate to create each other's crystal-powered mechanized suits, which let them leave the water and join in the musical menagerie. That said, they're not particularly known for their punctuality; if there's a latecomer to a Monster party, it's safe to assume a Bellowfish is the one who knocks.|Monster Bio}}
+
+==Description==
+'''Bellowfish''' is a Double-Element [[Ethereal Monsters|Ethereal Monster]] on [[Ethereal Island]], [[Mech Islet]], and [[Crystal Islet]]. It was added on April 24th, 2014, during [[version 1.2.6]]. It is best obtained by breeding [[Reebro]] and [[Jeeode]]. By default, its breeding time is 1 day and 18 hours long. As a Double-Element Ethereal, Bellowfish does not have a high Shard production. The [[Goals|Goal]] for placing your first Bellowfish rewards the player with 100,000 Coins ({{Coins}}).
+
+On [[Mech Islet]] and [[Crystal Islet]], Bellowfish can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 20 hours long. As a Double-Element Ethereal Monster, Bellowfish does not have a high Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Samples:
+
+Standard Accordion (Memory; Ethereal Island): [[File:Bellowfish Memory Sample.mp3]]
+
+Tango Accordion (Mech Islet, Crystal Islet): [[File:Bellowfish Tango Accordion.mp3]]
+
+Instrument: Accordion
+
+Bellowfish's contribution to its Island's song is an accordion sound.
+
+{{VSTHeader}}
+;Ethereal Island
+VST: HAlion<br>
+Sound library: HAlion 4 Factory Content<br>
+Preset: 4.0 Accordion
+;Mech and Crystal Islets
+VST: PLAY/Opus<br>
+Sound library: EastWest Goliath<br>
+Path: GM Bank > 017-24 ORGAN<br>
+Preset: 24-Tango Accordion
+
+'''Effects (Crystal Islet)'''
+
+VST: kHs Filter
+
+==Breeding==
+'''Bellowfish''' can be bred using a combination of two Single-Element [[Ethereal Monsters]]. The combination is:
+{{BreedingCombo|Reebro|Jeeode}}
+
+Bellowfish can also be bred in breeding failures. Some combinations that result in a Bellowfish in a breeding failure include:
+{{BreedingCombo|Bellowfish|Rare Bellowfish}}
+(Best choice, 100% chance of a Bellowfish if [[Rare Bellowfish]] is unavailable)
+
+Bellowfish can also be bred with a Single-Element Ethereal Monster if you already own it.
+{{BreedingCombo|Bellowfish|Ghazt|Top}}
+{{BreedingCombo/Entry|Bellowfish|Grumpyre}}
+{{BreedingCombo/Entry|Bellowfish|Reebro}}
+{{BreedingCombo/Entry|Bellowfish|Jeeode}}
+{{BreedingCombo/Entry|Bellowfish|Humbug|End}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Whisp|Epic Humbug|island=Ethereal Island}}
+{{UsedInBreeding/Entry|Jellbilly|Epic Sox}}
+{{UsedInBreeding/Entry|Kazilleon|Epic Boodoo}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Bellowfish|Ghazt|9|{{LikesIslands|Ethereal Island}}|Auglur|19|{{LikesIslands|Mech Islet}}|Teeter-Tauter|19|{{LikesIslands|Mech Islet|Crystal Islet}}|Piplash|19|{{LikesIslands|Mech Islet}}|Yooreek|19|{{LikesIslands|Mech Islet|mystery=true}}|Nitebear|19|{{LikesIslands|Mech Islet|Crystal Islet}}|Rhysmuth|19|{{LikesIslands|Crystal Islet}}|Droah|19|{{LikesIslands|Crystal Islet|mystery=true}}|Meldablend|5|{{LikesIslands|Ethereal Island}}|Tree Hut|17|{{LikesIslands|Ethereal Island}}|Zuffle Tree|20|{{LikesIslands|Ethereal Island|mystery=true}}}}
+
+Mystery Like ({{Mystery Like}}) of '''Bellowfish''' varies by Island:
+
+*[[Zuffle Tree]] on {{Ethereal Island}}
+*[[Yooreek]] on {{Mech Islet}}
+*[[Nitebear]] on {{Mech Islet}}
+*[[Droah]] on {{Crystal Islet}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Bellowfish|Fung Pray|{{LikesIslands|Ethereal Island|Crystal Islet}}|Gaddzooks|{{LikesIslands|Mech Islet|Crystal Islet}}|Nitebear|{{LikesIslands|Mech Islet|Crystal Islet}}|Teeter-Tauter|{{LikesIslands|Mech Islet|Crystal Islet}}|Bogle|{{LikesIslands|Mech Islet}}|Rare Bellowfish||Epic Nebulob|{{LikesIslands|Ethereal Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Bellowfish|Take the Plunge}}||'''Full'''<br>75 {{Shards}}<br>200 {{medals}}<br>'''Discounted'''<br>50 {{Shards}}||75,000 {{coins}}<br>8 {{Shards}}||October 11th, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|Bellowfish|Crystal Habit}}||'''Full'''<br>60 {{diamonds}}<br>'''Discounted'''<br>40 {{diamonds}}||75,000 {{Coins}}<br>8 {{shards}}||October 11th, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|Bellowfish|Aquaslime Spout}}||'''Full'''<br>37 {{diamonds}}<br>'''Discounted'''<br>25 {{diamonds}}||45,875 {{Coins}}<br>5 {{shards}}||October 26th, 2023<br>{{version|4.1.0}}
+|-
+|{{Imagelink|Bellowfish|1derland Firefighter}}||N/A<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}<br>16 {{shards}}||TBD
+|-
+|{{Imagelink|Bellowfish|Bellow-blerite Belly|Life-Formula}}||40 {{Diamonds}}||75,000 {{coins}}<br>8 {{Shards}}||June 5th, 2024<br>{{Version|4.3.0}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|31
+|5|6|7|8|10|50
+|7|8|10|12|14|74
+|10|12|15|17|20|99
+|12|15|18|21|24|124
+|14|17|21|24|28|149
+|17|21|25|29|34|174
+|19|23|28|33|38|198
+|22|27|33|38|44|223
+|24|30|36|42|48|248
+|26|32|39|45|52|273
+|29|36|43|50|58|298
+|31|38|46|54|62|322
+|34|42|51|59|68|347
+|36|45|54|63|72|372
+|37|46|55|64|74|390
+|39|48|58|68|78|406
+|40|50|60|70|80|418
+|41|51|61|71|82|426
+|41|51|61|71|82|431
+}}
+
+===Feeding Monsters===
+{{Feeding|40|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+BellowfishIdle.gif|[[Idle Animations|Idle animation]]
+MutedBellowfish.gif|[[Mute]]d Bellowfish
+Bellowfish Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 87 (Summery Stickers).png|Sticker 87 (Summery Stickers)
+Sticker 16 (Stick(l)er for Detail).png|Sticker 16 (Stick(l)er for Detail)
+Sticker 82 (Winter Stickerland).png|Sticker 82 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Bellowfish Concept Art.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Breaking Bad TV Show Parody (February 2019).jpg|A ''[[wikipedia:Breaking Bad|Breaking Bad]]'' parody: Breaking Crystal
+</gallery>
+===Other===
+<gallery>
+Bellowfish Teaser (Breaking Bad TV Show Parody).png|Teaser
+Bellowfish Release Promo.png|Release Promo
+Meet the Monsters Bellowfish.jpg|[[Meet the Monsters]]
+Bellowfish Suit Production.png|Bellowfish's suit being made
+National Donut Day.png|Bellowfish grabbing a donut on National Donut Day, along with Fung Pray and Epic Monculus.
+Ethereal Group Photo.png|All pre-Workshop Ethereals together
+Camila Cabellowfish.png|Camila Cabellowfish, replacing Camila Cabello in the [[Fyre Oasys Festyval]]
+Bellowsmile.png|The :bellowsmile: emoji from the My Singing Monsters Official Discord Server.
+Bellowstare.png|The :bellowstare: emoji from the My Singing Monsters Official Discord Server.
+</gallery>
+
+==Notes==
+*Bellowfish's name is a portmanteau of "[[wikipedia:Bellows|bellows]]," from an [[wikipedia:Accordion|accordion]], and fish, an underwater animal. It may also be a pun on "[[wikipedia:Tetraodontidae|blowfish]]" or "[[wikipedia:Crested bellowsfish|crested bellowsfish]]."
+**Bellowfish's name may also be a portmanteau of the bellows in a forge considering the fact that its arms have a similar appearance, and also because of the crystal inside of the main chamber of its suit.
+*The "latecomer" line in Bellowfish's bio may be a reference to the fact that it was one of the later Double-Element Ethereal Monsters to be added. It was the sixth Double-Element Ethereal (after [[Kazilleon]], and before [[Dragong]]), completing the set comprised of the first four Ethereal Elements (Plasma, Shadow, Mech, and Crystal). Therefore, Bellowfish ''could'' have been added before [[Humbug]] and the Poison Element were available, but it wasn't, and therefore it might be considered "late."
+*The "coming soon" image is a clear reference to [[wikipedia:Breaking Bad|the Breaking Bad logo]]. Also, "[[Crystal Element|Crystal]] [[Mech Element|Mech]]" references an [https://www.healthdirect.gov.au/ice-crystal-meth illicit drug] prominent in the show.
+**The line in Bellowfish's description about it "being the one who knocks" is a reference to a famous line from Breaking Bad. In addition, ''all'' of Bellowfish's default names are misspellings of various characters from Breaking Bad.
+**In one scene from Breaking Bad, the main character, Walter White, compares Jesse Pinkman, another character, to a blowfish. However, this is likely coincidental.
+*Bellowfish, as well as [[Jellbilly]], were teased in a Facebook banner featuring [[Water Island]]. Other Double-Element Ethereals were ''also'' teased in this manner.
+*Despite the fact that Bellowfish is present in the Market in the PlayStation®Vita version of My Singing Monsters, its corresponding [[Goals|Goal]] is missing in that version of the game.
+**Bellowfish also uses [[Kazilleon]]'s nicknames in the PlayStation®Vita version, likely by mistake.
+**It has not been proven that Bellowfish is breedable on the PlayStation®Vita version of the game.
+*It takes about 5 hours for its suit to be made, and it takes a team of Bellowfish to create a new suit.{{Cite}}
+*Inside of Bellowfish's suit is a pair of artificial lungs that are connected to its respiratory system that fill with air whenever its accordion-like arms are stretched out. It then exhales the air when it pushes the accordion-like arms in, allowing the air to escape through its mouth, which is how the Monster produces its distinct accordion-like sound. However, it is unknown if it can use its mouth to talk.<ref>Confirmed on [https://www.youtube.com/watch?v=HTeF5HbAHsc "Quick Questions" Season One Finale with Monster-Handler Tyson (S01E07)]</ref>
+**However, it's shown to not use its mouth to produce its sound on Crystal Islet. It's unknown if this was intentional or not.
+*Bellowfish opens its mouth and follows its own sounds on every Island except [[Crystal Islet]], which instead closes its mouth.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Ethereal|Double}}
+[[Category:2x2 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Crystal Element]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Island]]
+[[Category:Common Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Element]]
+[[Category:Mech Islet]]
+[[Category:Monsters with Costumes]]
+[[Category:Common Monsters]]
+[[ru:Волбрюхий]]
+[[Category:Crystal Islet]]

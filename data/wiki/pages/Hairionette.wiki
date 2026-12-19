@@ -1,0 +1,221 @@
+{{Infobox Monster
+|title                 = Hairionette
+|subtitle              = The Control Paironormal
+|image                 = <gallery>
+Hairionette (Major).png|Major
+Hairionette (Minor) (Stringless).png|Minor
+Hairionette (Minor).png|Minor with Strings
+</gallery>
+|element1              = Control
+|class                 = Paironormal
+|egg                   = {{Egg|Hairionette}}
+|msm portrait          = Hairionette (Psychic Island)
+|msm portrait 2        = Hairionette (Minor)
+|release date          = 2024-12-11
+|release version       = 4.6.0
+|available             = Level 9 (Major)<br>Level 22 (Minor)
+|island(s)             = {{IslandsList|Psychic Island|Mirror Psychic Island|Paironormal Carnival}}
+|beds required         = 2 <small>(Unpaired)</small><br>4 <br><small>(Paired)</small>
+|size                  = 2x2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|fuguing time          = {{BreedingTime}}
+|fuguing fail time     = 22h
+|likes                 = {{LikesList|Theremind|Babayag Tower|Bottomless Pit|Star Rocks (Psychic Island)}}
+|transpose price coin  = 100,000
+|buying price gem      = '''Psychic:'''<br>700
+|buying price gem 2    = '''Paironormal:'''<br>3,500
+|fuguing price starpower= 100
+|selling price coin    = '''Psychic:'''<br>525,000
+|selling price coin 2  = '''Paironormal:'''<br>2,625,000 (Unpaired)<br>5,250,000 (Paired)
+|costumes              = {{CostumesList|Oz and Effect|Old-Fashioned}}
+|placement xp          = 220,000
+|monster names         = {{List|infobox=True|Aegnez|Anhkara|B'awwbah|Lullth|Marion|Maufette|Nell'onarm|Ongol'jant|Skeinma|Yamawya}}
+|first discovered      = '''Major:''' Munstinator<br>'''Minor:''' Jaymz Cannon
+}}
+{{Quote|The Hairionette's existence is defined by cruel irony: despite its status as the [[Control Element|Control]] Elemental, this [[Paironormal Monsters|Paironormal]] is convinced that its destiny is not its own to choose. Hairionette firmly believes that its every move is predetermined, pulled along its life path by the skeins of fate. It is driven by its overwhelming need to find just who is pulling the strings, never pausing to wonder whether it is in fact the mastermind behind its own designs. So just who is the true puppetmaster: a mysterious manipulator, or the hapless Hairionette itself? This Paironormal's Major and Minor forms reflect both existential options.|Monster Bio}}
+
+==Description==
+'''Hairionette''' is the Single-Element [[Paironormal Monsters|Paironormal]] Monster of the [[Control Element]], with its Major form found on [[Psychic Island]] and [[Paironormal Carnival]] (Major) and its Minor form found on [[Mirror Psychic Island]] and [[Paironormal Carnival]] (Minor). It was added alongside [[Rare Drummidary]], [[Epic Strombonin]], [[Rare Bulbo]], and [[Rare Cranchee]] on December 11th, 2024, during [[version 4.6.0]]. As a Paironormal Monster, its forms are available during different times of the day. When available, it is best obtained by breeding [[Gloptic]] and any Triple-Element Monsters. By default, its breeding time is 1 day and 8 hours. Hairionette has a high coin production, with an especially high income rate per Bed compared to other Monsters. The [[Goals|Goal]] for placing your first Hairionette rewards the player with 10 Diamonds ({{Diamonds}}).
+
+On [[Paironormal Carnival]], Hairionette is obtained by Transposing it for 100,000 Coins ({{Coins}}) when fed to level 18. As a Single-Element Paironormal, Hairionette has a low [[Starpower]] production. Hairionette can also be Fugued in the [[Centri-Fugue]] for 100 Starpower ({{Starpower}}) to fill its opposite form. Its successful Fuguing time is 1 day and 8 hours.
+
+==Song==
+Audio sample (Major):  [[File:Hairionette (Major) Memory Sample.mp3]]
+
+Audio sample (Minor):  [[File:Hairionette (Minor) Memory Sample.mp3]]
+
+Voice Actor: Amelia Fraser<ref>https://youtu.be/NqaDQvzqKoE?si=K8xeHC7JWur0GwaR</ref>
+
+Hairionette sings an "ah" vocal with heavy effects, sounding similar to that of a [[wikipedia:theremin|theremin]].
+
+On Psychic Island, it plays alongside [[Rootitoot]] and [[Rooba]]. On Mirror Psychic Island, it has two tracks, and plays in the [[Toe Jammer]] verses and the [[Bisonorus]] verse at the end. On Paironormal Carnival, it plays in the middle verses, and on the Minor Mode, the final verse.
+
+{{VSTHeader}}
+
+'''Effects'''
+
+VST: SoundToys Little AlterBoy
+
+==Breeding==
+Hairionette's forms are available during different times of the day, with its Major form being available from 6:00 AM to 8:00 PM (local time), while its Minor form is available from 6:00 PM to 8:00 AM (local time).
+
+When available, Hairionette can be bred using [[Gloptic]] and any Triple-Elemental Monster on Psychic Island.
+
+Note that these breeding possibilities are not guaranteed to produce a Hairionette.
+{{BreedingCombo|Gloptic|Rootitoot|Top}}
+{{BreedingCombo/Entry|Gloptic|Tapricorn}}
+{{BreedingCombo/Entry|Gloptic|Rooba}}
+{{BreedingCombo/Entry|Gloptic|Periscorp|note=Hairionette's breeding time is the same as Gloptic.|End}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+:''Of these, Gloptic + [[Rooba]] and Gloptic + [[Rootitoot]] are two of the best choices. While Rooba has a shorter breeding time than Rootitoot, Gloptic + Rooba may result in a Gloptic, whereas Gloptic + Rootitoot would only result with a Rootitoot as failure. In addition, Gloptic and Hairionette have the exact same breeding times, making it hard to tell with Gloptic + Rooba. Rooba's egg can be disposed to [[Flowah#Revitalizing|Flowah's Vessel]], while Rootitoot's egg can be disposed to [[Phangler#Revitalizing|Phangler's Vessel]], which are the cheapest Vessels, compared to the other Triple-Element combinations.''
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Owlesque|Scallyrags}}
+{{UsedInBreeding/Entry|Arcorina|Raqsoun}}
+{{UsedInBreeding/Entry|Shhimmer|eRmA gUrDy}}
+{{UsedInBreeding/Entry|Dakktyl|Jerm}}
+{{UsedInBreeding/Entry|The Inflatterer|Galymph}}
+{{UsedInBreeding/Entry|Vawk|Unklaw}}
+{{UsedInBreeding/Entry|Illoost|STRingmaster}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Hairionette|Theremind|9||Babayag Tower|15||Bottomless Pit|18||Star Rocks|12|{{LikesIslands|mystery=true}}|starrocks=Psychic Island}}
+
+''Note: on [[Paironormal Carnival]], Hairionette does not have any likes. Placing these Decorations near Hairionette will not affect the Currency it generates.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Hairionette|Oz and Effect|MindBoggle}}<br>{{Paironormal|Major}}||40 {{Diamonds}}||75,000 {{Coins}}||August 15th, 2026<br>{{Version|5.6.0}}
+|-
+|{{Imagelink|Hairionette|Old-Fashioned|Creator}}<br>{{Paironormal|Minor}}||25,000 {{Coins}}||18,750 {{Coins}}||June 10th, 2026<br>{{Version|5.4.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|CoinsAndStarpower}}
+====Psychic Island====
+{{IncomeTable|Coins
+|17|21|25|29|34|7,116
+|27|33|40|47|54|11,182
+|42|52|63|73|84|17,281
+|56|70|84|98|112|22,872
+|70|87|105|122|140|28,463
+|84|105|126|147|168|34,054
+|98|122|147|171|196|39,645
+|113|141|169|197|226|45,744
+|127|158|190|222|254|51,335
+|141|176|211|246|282|56,926
+|155|193|232|271|310|62,517
+|169|211|253|295|338|68,108
+|184|230|276|322|368|74,207
+|198|247|297|346|396|79,798
+|212|265|318|371|424|85,464
+|223|278|334|390|446|89,737
+|232|290|348|406|464|93,291
+|239|298|358|418|478|95,959
+|244|305|366|427|488|97,917
+|247|308|370|432|494|98,994
+}}
+====Major Paironormal Carnival====
+{{IncomeTable/Starpower
+|1|3|2
+|1.05|3.15|2
+|1.1|3.3|2
+|1.15|3.45|2
+|1.2|3.6|2
+|1.25|3.75|2
+|1.3|3.9|2
+|1.35|4.05|2
+|1.4|4.2|2
+|1.45|4.35|3
+|1.5|4.5|3
+|1.55|4.65|3
+|1.6|4.8|3
+|1.65|4.95|3
+|1.7|5.1|3
+|1.75|5.25|3
+|1.8|5.4|3
+|1.85|5.55|3
+|1.9|5.7|3
+|2|6|4
+}}
+====Minor Paironormal Carnival====
+Minor Hairionette, like all other minor Paironormals on [[Paironormal Carnival]] Minor Mode, will produce [[Wildcards]] ({{Wildcards}}), with the chances of producing a Wildcard per day increasing by adding more Single-Element Monsters to the group.
+{{IncomeTable/Wildcard|1.8|2.7|3.3|3.7|4|4.3|4.5|4.7|4.9|5.1|5.3|5.4|5.5|5.6|5.8|5.9|6|6|6|6}}
+
+===Feeding Monsters===
+{{Feeding|22}}
+
+==Gallery==
+===In-Game===
+====Major====
+<gallery>
+HairionetteIdle (Major).gif|[[Idle Animations|Idle animation]]
+MutedHairionette (Major).gif|[[Mute]]d Hairionette
+Hairionette Discovery Screen (Major).png|[[Discovery Screens|Discovery Screen]]
+Sticker 22 (Winter Stickerland).png|Sticker 22 (Winter Stickerland)
+</gallery>
+====Minor====
+<gallery>
+HairionetteIdle (Minor).gif|[[Idle Animations|Idle animation]]
+HairionetteMinorIdle (With all Stings).gif| With all Strings
+MutedHairionette (Minor).gif|[[Mute]]d Hairionette
+Hairionette Discovery Screen (Minor).png|[[Discovery Screens|Discovery screen]]
+Sticker 78 (Sticker Symphony).png|Sticker 78 (Sticker Symphony)
+Hairio bugged minor.jpeg|A bugged minor form.
+</gallery>
+===Concept Art===
+<gallery>
+Hairionette Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+Hairionette Release Promo.png|Release Promo
+Hairionette (Major & Minor).png|Both forms of Hairionette together
+National Puzzle Day.jpg|National Puzzle Day
+Sticker 164 (Stick(l)er for Detail).png|Sticker 164 (Stick(l)er for Detail)
+</gallery>
+
+==Notes ==
+*The name "Hairionette" is a portmanteau of the words "hair" and "marionette".
+*Hairionette is the first Monster:
+**to make its series debut on [[Mirror Psychic Island]], as all other monsters had been released before the island's discovery.
+**who has a form exclusive to, and entirely unique tracks on, a [[Mirror Islands|Mirror Island]].
+**to be released as a Paironormal, marking the debut of its class.
+**to have a costume being released for their Minor form before their Major form.
+*Hairionette, the rest of the [[Paironormal Monsters]], and [[BeMeebEth]] are the only monsters that do not consume [[Treats]] in multiples of 5 when fed. At Level 1, it consumes 22 Treats per Feeding, and this is multiplied accordingly as it levels up.
+*When [[version 4.6.0]] released, Minor Hairionette had a bug that caused long lumps to appear at the back of its head that appear to be the same sprites as the Major form's arms. This was fixed in the next update.
+*Hairionette is the only Paironormal Monster:
+**to be released in 2024.
+**to have more than one track on its home Magical Island in terms of its Minor form.
+*There was a bug where the strings on major Hairionette's arms would disappear while it sings on [[Paironormal Carnival]].
+*In Major [[Paironormal Carnival]], Haironette plays with every single monster except [[Owlesque]]. In Minor, Hairionette ''does'' play with Owlesque due to it having one more track there.
+*Hairionette's Minor form once had the same memory game sound as its Major form. In Season of Love 2026, this was updated, making Minor Hairionette's memory game sound a clip of its Paironormal Carnival track instead.
+*Along with the other Core Paironormals, Hairionette's sell price (except for paired ones on Paironormal Carnival) was halved during Week 3 of Jumpstart January.
+*Hairionette was first teased through a DOMA report titled "Mobius Shawl", where its appearance was hinted to in the transcript. Its Major Form's sound was also briefly heard.<ref>https://m.youtube.com/watch?v=fVMk-7Ei4J4</ref>
+
+{{Navbox Monsters|Paironormal|Single}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Control Element]]
+[[Category:Monsters with Costumes]]
+[[Category:Paironormal Carnival]]
+[[Category:Paironormal Monsters]]
+[[Category:Psychic Island]]
+[[Category:2 Beds]]
+[[Category:4 Beds]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Волосионетка]]
+<references />
+[[Category:Collaborations]]
+[[Category:Common Monsters]]

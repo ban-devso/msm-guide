@@ -1,0 +1,161 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Air
+|element2                 = Earth
+|element3                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2024-11-13
+|release version          = 4.5.2
+|island(s)                = {{IslandsList|Fire Haven|Amber Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2x2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Glowl|Whaddle|Bisonorus|Sooza|Hammock|Englobulated F.U.M.|Swurlee Tree}}
+|buying price gem         = 750
+|unlock price key         = 7
+|unlock price relic       = 24
+|selling price coin       = 562,500
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Alfert|Deeziee|Eyen|Flortimer|Frazz|Myerz|Truffaaz|Wazowwie|Woogulle|Yeerik}}
+|first discovered         = MFG345
+|regular version          = {{Imagelink|Floogull}}
+|rare version             = {{Imagelink|Rare Floogull}}
+}}
+{{Quote|(Is... is this Monster okay? Yes? You're SURE. Okay.) Ahem! Epic Floogulls live long, loooong beyond any [[Floogull|Common]] or [[Rare Floogull|Rare]]. They have seen it all, and though they may not look it, these wizened [[Fire Monsters|Fire]] [[Epic Monsters|Epics]] can remember every last moment. Epic Floogulls were there way back in the days when the [[Garden Patch]] was still green, and the [[Wishing Well]] was still wet, and the [[Wondermine]] still gleamed. They even heard the tree fall - the very last [[Barbapap Tree]] of them all! And while this grumpy old Epic may feel like it’s been there, done that, or that the good ol' days have come and gone, its eyes still light up whenever this Floogull hears a "floo."|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Fire Haven]] and [[Amber Island]]. It was added alongside [[Rare Fiddlement]] and [[Rare Clavi Gnat]] on November 13th, 2024, during [[version 4.5.2]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Reedling]] and [[Glowl]]. By default, its breeding time is 1 day and 13 hours long. As a Fire Triple-Elemental, {{PAGENAME}} has a fairly high Coin production, though [[Tring]] is recommended. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Floogull]] or a [[Rare Floogull]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 13 hours long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Reedling|Glowl}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Glowl|9||Whaddle|9|{{LikesIslands|Amber Island}}|Bisonorus|9|{{LikesIslands|Amber Island}}|Sooza|9|{{LikesIslands|Amber Island|mystery=true}}|Hammock|10|{{LikesIslands|Fire Haven}}|Englobulated F.U.M.|24|{{LikesIslands|Fire Haven}}|Swurlee Tree|17|{{LikesIslands|Fire Haven|mystery=true}}}}
+
+''Note: On [[Amber Island]], all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Fire Haven====
+{{IncomeTable|Coins
+|21|26|31|36|42|9,353
+|33|41|49|57|66|14,698
+|51|63|76|89|102|22,714
+|67|83|100|117|134|30,063
+|84|105|126|147|168|37,412
+|100|125|150|175|200|44,761
+|117|146|175|204|234|52,110
+|135|168|202|236|270|60,126
+|151|188|271|264|302|67,475
+|168|210|252|294|336|74,824
+|184|230|276|322|368|82,173
+|201|251|301|351|402|89,522
+|219|273|328|383|438|97,538
+|235|293|352|411|470|104,887
+|252|315|378|441|504|112,334
+|265|331|397|463|530|117,951
+|275|343|412|481|550|122,622
+|283|353|424|495|566|126,129
+|289|361|433|505|578|128,702
+|292|365|438|511|584|130,118
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|2.46|3.08|3.69|4.31|4.92|3
+|2.64|3.30|3.96|4.62|5.28|3
+|2.73|3.42|4.10|4.79|5.46|3
+|2.82|3.53|4.23|4.94|5.64|3
+|2.93|3.66|4.40|5.12|5.85|3
+|3.03|3.80|4.55|5.31|6.06|4
+|3.14|3.92|4.71|5.49|6.27|4
+|3.24|4.05|4.86|5.67|6.48|4
+|3.36|4.20|5.04|5.88|6.72|4
+|3.47|4.34|5.21|6.06|6.93|4
+|3.59|4.49|5.39|6.28|7.18|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|5
+|3.98|4.97|5.97|6.97|7.96|5
+|4.13|5.16|6.2|7.23|8.26|5
+|4.26|5.32|6.39|7.45|8.52|5
+|4.41|5.51|6.61|7.72|8.82|5
+|4.58|5.72|6.87|8.02|9.16|5
+|4.73|5.91|7.09|8.28|9.46|5
+|4.89|6.11|7.34|8.56|9.78|5
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Zuuker|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicFloogullIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicFloogull.gif|[[Mute]]d Epic Floogull
+EpicFloogullEvolution.gif|[[Evolution]] animation
+Epic Floogull Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Floogull Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Epic Floogull Concept Art.png|Concept art
+Epic Floogull Concept Art 2.png|Concept art 2
+Epic Floogull Concept Art 3.png|Concept art 3
+Epic Floogull Concept Art 4.png|Concept art 4
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last Triple-Element Epic [[Fire Monsters|Fire Monster]] to be added to the game.
+**It was also the last Epic [[Fire Monsters|Fire Monster]] to not be a Fire Expansion Monster.
+*{{PAGENAME}}'s Bio contains references to [[wikipedia:Dr._Seuss|Dr. Seuss]] books:
+**The line "They even heard the tree fall - the very last [[Barbapap Tree]] of them all!" is a reference to [[wikipedia:The_Lorax|the Lorax]] book and film.
+**The last line is a reference to [[wikipedia:Horton_Hears_a_Who!|Horton Hears a Who!]].
+**The lines rhyming may be a reference to Dr. Seuss' books in general which share a similar rhyme scheme.
+*When {{PAGENAME}} was first released, the Islands tab only displayed Fire Haven, and not Amber Island along with it.
+*The first line of {{PAGENAME}}'s bio is similar to the beginning of [[Epic Quibble]]'s bio with the parenthesis, whom is also said to have been around in the [[My Singing Monsters: Dawn of Fire|Dawn of Fire]].
+*{{PAGENAME}} has the shortest gap of time between its release and it being required by a [[Wubbox]]. [[Epic Wubbox]] on [[Fire Haven]] released only 2 weeks after it.
+
+{{Navbox Monsters|Fire|Triple|Epic}}
+[[Category:Fire Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Fire Element]]
+[[Category:Fire Haven]]
+[[Category:Amber Island]]
+[[Category:Epic Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[ru:Трубачайка#Эпическая]]

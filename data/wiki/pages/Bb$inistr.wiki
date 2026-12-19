@@ -1,0 +1,131 @@
+{{LowercaseTitle}}
+{{Infobox Monster
+|title                = bb$inistr
+|image                = bb$inistr.png
+|element1             = Legendary
+|class                = Legendary
+|subclass             = bb$quad
+|egg                  = {{Egg|bb$inistr}}
+|msm portrait         = bb$inistr
+|release date         = 2026-09-02
+|release version      = 5.7.0
+|island(s)            = {{IslandsList|bbli$zard Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank -->
+|enhanced+boosted time= <!-- intentionally blank -->
+|likes                = {{LikesList|bbdek$tr|Fuzzle Tree|Toob|Thumpies Totem}}
+|liked by             = {{LikesList|bbdek$tr}}
+|buying price gem     = 700
+|selling price coin   = 525,000
+|placement xp         = 50,000
+|monster names        = {{List|infobox=True|$ol|bbtommy|Gow$h|Lapi$|LeDee|Louie|Miq|PORT|ROM|Vin$ent}}
+|first discovered     = Kaido
+}}
+{{Quote|The bb$inistr and its [[bbdek$tr|chiral counterpart]] are two-of-a-kind. Wherever one goes, you can be sure that the other is not far behind. So close are these bros that they've been compared to two peas in a pod... specifically, the pods of an [[Edamimi]]? Fortunately, the Monster World is equally accessible to left-handed and right-handed beings, largely because it has to be accessible for beings without any hands at all! As a lefty, the bb$inistr shows moderately increased aptitudes for creative arts and complex problem-solving.|Monster Bio}}
+
+==Description==
+'''bb$inistr''' is a member of the [[Legendary Monsters|Legendary]] [[bb$quad]] class of Monsters, and is exclusive to [[bbli$zard Island]]. It was added alongside [[bb$enior]], [[bb$kinbash]], [[Unklaw]], [[Waxen La]], and [[Queen Re]] on September 2nd, 2026 during [[Version 5.7.0]]. It is best obtained by breeding [[bbli$zard]] and [[Spunge]]. By default, its incubation time is 1 day and 11 hours long. Despite being an elusive Legendary Monster, bb$inistr does not have a high Coin production. The [[Goals|Goal]] for placing your first bb$inistr rewards the player with 100,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:bb$inistr Memory Sample.mp3]]
+
+Voice actor: [https://en.wikipedia.org/wiki/Bbno$ Alex "bbno$" Gumuchian]
+
+bb$inistr's contribution to its island's song is by swinging its foam hand around and hopping into the air while singing gibberish adlib vocals much like the ones present in ''two'' by bbno$:
+<br>
+<br>
+''Yummy globberus''<br>
+<br>
+''[[Bisonorus]]''<br>
+<br>
+''Voo, va-voo''<br>
+<br>
+''That's fleb, fleb, fleb, go''
+
+==Breeding==
+bb$inistr is only available for purchase or breeding on [[bbli$zard Island]]. The breeding combination is:
+{{BreedingCombo|bbli$zard|Spunge}}
+
+==Likes==
+{{MonsterLikes|bb$inistr|bbdek$tr|9||Fuzzle Tree|13||Toob|10||Thumpies Totem|14|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|bb$inistr|bbdek$tr|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|4,062
+|20|25|30|35|40|6,383
+|32|40|48|56|64|9,865
+|42|52|63|73|84|13,056
+|52|65|78|91|104|16,248
+|62|77|93|108|124|19,440
+|72|90|108|126|144|22,631
+|84|105|126|147|168|26,113
+|94|117|141|164|188|29,304
+|104|130|156|182|208|32,496
+|114|142|171|199|228|35,688
+|124|155|186|217|248|38,879
+|136|170|204|238|272|42,361
+|146|182|219|255|292|45,552
+|156|195|234|273|312|48,787
+|164|205|246|287|328|51,226
+|170|212|255|297|340|53,255
+|175|218|262|306|350|54,778
+|179|223|268|313|358|55,895
+|181|226|271|316|362|56,510
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+bb$inistrIdle.gif|[[Idle Animations|Idle animation]]
+Mutedbb$inistr.gif|[[Mute]]d bb$inistr
+bb$inistr Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+bbli$zard Island Release Promo.png|bbli$zard Island Release Promo including bb$inistr among other monsters.
+Sticker 95 (Winter Stickerland).png|Sticker 95 (Winter Stickerland)
+Sticker 100 (Winter Stickerland).png|Sticker 100 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Bb$inistr (bbli$zard Island Music Video).png|bb$inistr, as it appeared in the [[bbli$zard Island]] music video
+the twins are not happy.jpeg|bbdek$ter and bb$inistr looking in at Monster-Handler Tyson, looking angry and upset respectively.
+Brothers being brothers.webp|bb$inistr and bbdek$tr looking at each other happily.
+</gallery>
+
+==Notes==
+*bb$inistr's name is a portmanteau of "'''bb'''no'''$'''" and the Latin word of "s'''inist'''e'''r'''", meaning "left".
+*bb$inistr's Memory Game audio sounds slightly different from the section of its second track that it's taken from.
+*bb$inistr's focus on left-handedness is due to it covering the "Left" lyric of the "Left, Right, Left, Right" verse of Two. It layers ad-libs and call-and-response with [[bbdek$tr]], its ''chiral counterpart''.
+*bb$inistr's likes are parallels of [[bbdek$tr]]'s likes:
+**bb$inistr like bbdek$tr themself and vise versa.
+**bb$inistr likes the [[Fuzzle Tree]] while bbdek$tr likes the [[Zuffle Tree]].
+**bb$inistr likes the [[Toob]] while bbdek$tr likes the [[Innertuba]].
+**bb$inistr likes the [[Thumpies Totem]] while bbdek$tr likes the [[Thumpies Totem, Too]].
+*bb$inistr and bbdek$tr's bio referring to "the pods of an [[Edamimi]]" is likely a reference to the 2021 bbno$ song "edamame".
+*bb$inistr and bbdek$tr's "''[[Bisonorus]]''" vocal comes directly after [[bbli$zard]]'s "''dum diddly"'' lyric, directly referencing the titular monster's form of vocalization.
+*Flipping a bb$inistr technically makes it right-handed, due to how the mechanic works.
+*bb$inistr has purple hands and wears a green foam finger on its left hand, while bbdek$tr, its ''chiral counterpart'', has the colors reversed and wears its foam finger on its right hand.
+*bb$inistr and its chiral counterpart, [[bbdek$tr]],  despite their similarities, uses the Natural Monster with the exact ''opposite'' elements in their breeding combinations. 
+*bb$inistr's pants colours are simply the inverted versions of bbdek$tr's pants colours, albeit slightly off.
+
+{{Navbox Monsters|Legendary|bb$quad}}
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Collaborations]]
+[[Category:Endemic Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:bbli$zard Island]]
+[[Category:Single Element Monsters]]
+[[Category:Common Monsters]]
+[[ru:bb-лев$ша]]

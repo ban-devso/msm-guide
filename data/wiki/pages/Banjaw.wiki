@@ -1,0 +1,163 @@
+{{Infobox Monster
+|title              = Banjaw
+|image              = Banjaw.png
+|element1           = Water
+|element2           = Fire
+|element3           = Bone
+|class              = Magical
+|egg                = {{Egg|Banjaw}}
+|msm portrait       = Banjaw
+|release date       = 2020-04-08
+|release version    = 2.3.9
+|available          = Level 9
+|island(s)          = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|beds required      = 3
+|size               = 1 x 1
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Fwog|Harpsitree|Inverdigus Fern|Meldablend}}
+|liked by           = {{LikesList|Fwog|Rare Banjaw}}
+|orb incubation time= {{TransposeTime}}
+|transpose price coin= 4,000,000
+|buying price gem   = 300
+|selling price coin = 168,750
+|selling price shard= '''Nexus:'''<br>4,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Akilleez|Dooel|Jamstring|Kartoolage|Ligamenta|Membrayn|Scruggs|Sinyoo|Sprayn|Twangus}}
+|first discovered   = Lorenz 4734
+|rare version       = {{Imagelink|Rare Banjaw}} 
+}}
+{{Quote|Banjaw's principle tendon is 37 times stretchier than a [[Stritch Skin]], 42 times tougher than a [[Diamonds|Diamond]], and 100 times twangier than, well - anything! Pulling back this durable tendon allows this skeletal character to slingshot anything (or any Monster) great distances. Just beware that you don't get too close to that mighty ring of chompers on your way.|Monster Bio}}
+
+==Description==
+'''Banjaw''' is a Triple-Element [[Magical Monsters|Magical Monster]] that is found on [[Bone Island]] and [[Magical Nexus]]. It was added on April 8th, 2020, during [[version 2.3.9]]. It is best obtained by breeding [[Hawlo]] and [[Toe Jammer]]. By default, its breeding time is 16 hours long. As a Triple-Elemental, Banjaw has a somewhat decent Coin production. The [[Goals|Goal]] for placing your first Banjaw rewards the player with 50,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Banjaw is obtained by Transposing by spending 4,000,000 Coins ({{Coins}}) once fed to level 18. Its Transposing time is 1 day, 10 hours long. Unlike Bone Island, Banjaw does not produce currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Banjaw Memory Sample.mp3]]
+
+Instrument: Banjo
+
+As its name suggests, Banjaw makes a banjo-like sound.
+
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest RA<br>
+Path: Americas > Plucked > Banjo<br>
+Preset: Banjo Bridge
+
+A similar preset is found in EastWest Goliath, simply called "Banjo".
+
+==Breeding==
+'''Banjaw''' requires the elements of [[Water]] ({{Water}}), [[Fire]] ({{Fire}}) and [[Bone]] ({{Bone}}). Breeding combinations are as follows:
+{{BreedingCombo|Hawlo|Toe Jammer|Top}}
+{{BreedingCombo/Entry|Denchuhs|Kayna}}
+{{BreedingCombo/Entry|Phangler|Clackula|End}}
+:''Of these, [[Hawlo]]+[[Toe Jammer]] is the best combination, as failing and breeding a Toe Jammer lets you retry the combo almost instantly.''
+
+Banjaw can also be bred in a breeding failures. Some combinations that result in a Banjaw in a breeding failure include:
+{{BreedingCombo|Banjaw|Rare Banjaw}}
+(Best choice, 100% chance of a Banjaw if [[Rare Banjaw]] is unavailable)
+{{BreedingCombo|Banjaw|Plinkajou}}
+(Good choice, very small chance of [[Plinkajou]], can also result in an [[Arcorina]] if available)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Noggin|Plinkajou}}
+{{UsedInBreeding/Entry|Noggin|Rare Plinkajou}}
+{{UsedInBreeding/Entry|Plinkajou|Arcorina}}
+{{UsedInBreeding/Entry|Withur|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Thrumble|Rare Kayna}}
+{{UsedInBreeding/Entry|Thrumble|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Withur|Rare Clackula}}
+{{UsedInBreeding/Entry|Uuduk|Rare Kayna}}
+{{UsedInBreeding/Entry|Uuduk|Rare Clackula}}
+{{UsedInBreeding/Entry|Peckidna|Epic Phangler}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Banjaw|Fwog|7||Harpsitree|14||Inverdigus Fern|25||Meldablend|5|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Banjaw|Fwog||Rare Banjaw|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins 
+| 12| 15| 18| 21| 24| 6,134
+| 19| 23| 28| 33| 38| 9,639
+| 29| 36| 43| 50| 58|14,897
+| 38| 47| 57| 66| 76|19,717
+| 47| 58| 70| 82| 94|24,537
+| 56| 70| 84| 98|112|29,357
+| 65| 81| 97|113|130|34,177
+| 75| 93|112|131|150|39,435
+| 84|105|126|147|168|44,255
+| 93|116|139|162|186|49,075
+|102|127|153|178|204|53,895
+|111|138|166|194|222|58,715
+|121|151|181|211|242|63,973
+|130|162|195|227|260|68,793
+|139|173|208|243|278|73,677
+|146|182|219|255|292|77,361
+|152|190|228|266|304|80,424
+|156|195|234|273|312|82,724
+|159|198|238|278|318|84,412
+|161|201|241|281|322|85,341
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Syncopite|2}}
+{{ZappingEggs|Vessels|end=True|Phangler|1|Candelavra|1|Bowhead|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+BanjawIdle.gif|[[Idle Animations|Idle animation]]
+MutedBanjaw.gif|[[Mute]]d Banjaw
+Banjaw Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Concept Art===
+<gallery>
+Banjaw Concept Art.png|Originally Banjaw only had one arm
+Bone Monsters Concept Art.png|Concept art of Banjaw, but with other potential Bone Monsters
+</gallery>
+===Other===
+<gallery>
+Banjaw Sheet Music.PNG|Banjaw's sheet music
+Stairway To Heaven - Pladdie Vs. Banjaw.jpg|Banjaw and [[Pladdie]] encountering each other in the Stairway to Heaven [[Trailers|trailer]]
+</gallery>
+
+==Notes==
+*Banjaw's name is a portmanteau of "[[wikipedia:Banjo|Banjo]]" and "Jaw."
+*Banjaw's bodily structure looks similar to the Quad-Elemental of Faerie Island, [[Pladdie]]. However, them being related was confirmed false in the "Magical Nexus Behind the Trailers video."<ref>https://www.youtube.com/watch?v=DGWXHIxCPsw</ref>
+**As seen in the trailer for [[Magical Nexus]], it and [[Pladdie]] seem to have some sort of rivalry. This was a reference to the popular fan theory that they were related.
+*In [https://www.youtube.com/watch?v=gyK1UnPG4DA My Singing Monsters Live - Episode #074], it was stated that Banjaw started as a Monster concept for [[Psychic Island]]. This iteration was said to saw a long, thin bone piece across its neck. [[Concept Art#Magical Monsters|This design]] was made for the Monster that would later become [[Rooba]], and Banjaw would end up becoming a [[Bone Island]] Monster instead.
+*Before [[Eggs-Travaganza]] 2021, [[Toe Jammer]] liked Banjaw. It was changed to [[Uuduk]] because no Monster had Uuduk as a like, and another Monster, [[Fwog]], already liked Banjaw.
+*In its description, the part of Banjaw that is plucked is referred to as a tendon, despite the fact that it connects a bone to another bone. The correct term for it would actually be a ligament, as tendons connect muscles to bones.
+*Banjaw's track sounds exactly the same as [[Peckidna]]'s second track. It also sounds very similar to [[Whaddle]]'s track on [[Amber Island]].
+*Banjaw and [[Cantorell]] are the only Triple-Element Magicals that have 1x1 size.
+*Banjaw is the only Monster with the [[Fire Element]] that has a 1x1 size.
+*Banjaw on [[Magical Nexus]] has an animation error where one of its arms is in the wrong position while playing its first track.
+*Banjaw's idle animation is bugged on Mirror Bone Island.
+
+{{Navbox Monsters|Magical|Triple}}
+[[Category:1x1 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Bone Element]]
+[[Category:Bone Island]]
+[[Category:Fire Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Triple Element Monsters]]
+[[Category:Water Element]]
+[[Category:Common Monsters]]
+[[ru:Банджуй]]

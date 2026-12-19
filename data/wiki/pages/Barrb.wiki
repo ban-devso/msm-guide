@@ -1,0 +1,231 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Barrb
+|image                 = <gallery>
+Barrb.png|Normal
+Barrb (Vessel).png|Vessel
+</gallery>
+|element1              = Air
+|element2              = Plant
+|element3              = Fire
+|class                 = Fire Monsters{{!}}Fire
+|egg                   = {{Egg|Barrb}}
+|msm portrait          = Barrb
+|release date          = 2018-11-21
+|release version       = 2.2.4
+|island(s)             = {{IslandsList|Fire Haven|Amber Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Flowah|Boskus|Sneyser|Gnarls|Barbloo Statue|Crumpler Tree|Puffle Tree}}
+|liked by              = {{LikesList|Flowah|Whaddle|Sneyser|Wynq|Gobbleygourd|Viveine|Rare Barrb|Rare Ziggurab|Rare Flum Ox|Rare Drummidary|Epic Boskus|Epic Edamimi|Epic Bowhead}}
+|wublin inventory      = {{EggInventoryInfobox}}
+|buying price relics   = 100
+|buying price relics 2 ='''Amber:'''<br>20
+|fill price gem        = 1,360
+|fill price wildcard   = 52
+|selling price coin    = 225,000
+|selling price relic   = '''Amber:'''<br>10
+|costumes              = {{CostumesList|Gourdness Gracious}}
+|placement xp          = 18,000
+|monster names         = {{List|infobox=True|Brambella|Brier|Burrt|Cacta|Nettie|Prongle|Quilly|Spike|Spurcle|Thistler}}
+|first discovered      = Katie
+|rare version          = {{Imagelink|Rare Barrb}}
+|epic version          = {{Imagelink|Epic Barrb}}
+|dawn of fire version  = {{Imagelink/DoF|Barrb|Young}}
+}}
+{{Quote|On a moonlit night when a Barrb has reached maturity, its elegant neck foliage, formerly chartreuse, blooms into a luscious collar in a fetching shade of magenta. This collar quickly becomes the Barrb's pride and joy, requiring frequent waterings and plenty of sunlight.|Monster Bio}}
+
+==Description==
+'''Barrb''' is a Triple-Element [[Fire Monsters|Fire Monster]] found on [[Fire Haven]] and [[Amber Island]]. It was added on November 21st, 2018, during the {{Version|2.2.4}} Fire Haven update. It is best obtained by breeding [[Glowl]] and [[Potbelly]]. By default, its breeding time is 20 hours long. As a Fire Triple-Elemental, Barrb has decent Coin production, though [[Tring]] is recommended. The [[Goals|Goal]] for placing your first Barrb rewards the player with 50,000 Coins ({{Coins}}) and 3 Relics ({{Relics}}).
+
+On [[Amber Island]], Barrb is only available at select times. When available, it is obtained by purchasing in the Market for 20 Relics ({{Relics}}) as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Fire Triple-Elemental, Barrb has decent Relic production
+
+==Song==
+Audio Sample:
+
+Chanting (Memory Game; Fire Haven):[[File:Barrb Memory Sample.mp3]]
+
+Singing (Amber Island):[[File:Barrb Amber.mp3]]
+
+Voice actors: [[Sarah Parsons]] ([[Fire Haven|Haven]]), [[Tom Meikle]] ([[Amber]])
+
+Barrb sings in a raspy and echoey voice with a series of "hoo" and "gah."
+
+Its voice is similar to [[Barrb/DoF|its DoF counterpart]], except higher in pitch and in a different pattern.
+
+{{VSTHeader}}
+;Fire Haven Only
+
+VST: Doubler 4
+
+==Breeding==
+'''Barrb''' can be bred with the Elements of [[Air Element|Air]], [[Plant Element|Plant]] and [[Fire Element|Fire]]. The usable combinations are:
+{{BreedingCombo|Dandidoo|Kayna|Top}}
+{{BreedingCombo/Entry|Flowah|Tweedle}}
+{{BreedingCombo/Entry|Glowl|Potbelly|End}}
+:''Of these, [[Glowl]] + [[Potbelly]] is the best combination, as it has the shortest wait time per failed attempt.''
+
+Barrb can also be bred in a breeding failures. Some combinations that result in a Barrb in a breeding failure include:
+{{BreedingCombo|Barrb|Tring|Top}}
+{{BreedingCombo/Entry|Barrb|Rare Barrb|End}}
+(Best choices, 100% chance of a Barrb if [[Rare Barrb]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Noggin|Tring}}
+{{UsedInBreeding/Entry|Noggin|Rare Tring}}
+{{UsedInBreeding/Entry|Reedling|Buzzinga}}
+{{UsedInBreeding/Entry|Reedling|Rare Buzzinga}}
+{{UsedInBreeding/Entry|Floogull|Rare Tweedle}}
+{{UsedInBreeding/Entry|Floogull|Rare Kayna}}
+{{UsedInBreeding/Entry|Repatillo|Rare Potbelly}}
+{{UsedInBreeding/Entry|Repatillo|Rare Kayna}}
+{{UsedInBreeding/Entry|Reedling|Rare Potbelly}}
+{{UsedInBreeding/Entry|Reedling|Rare Tweedle}}
+{{UsedInBreeding/Entry|Cybop|Epic Shrubb}}
+{{UsedInBreeding/Entry|Stogg|Epic Tring}}
+{{UsedInBreeding/Entry|Shrubb|Epic Flowah}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Barrb|Flowah|9||Boskus|9|{{LikesIslands|Amber Island}}|Sneyser|9|{{LikesIslands|Amber Island}}|Gnarls|9|{{LikesIslands|Amber Island|mystery=true}}|Barbloo Statue|13|{{LikesIslands|Fire Haven}}|Crumpler Tree|19|{{LikesIslands|Fire Haven}}|Puffle Tree|14|{{LikesIslands|Fire Haven|mystery=true}}}}
+
+''Note: On Amber Island, all of Barrb's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Barrb's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Barrb|Flowah||Whaddle|{{LikesIslands|Amber Island}}|Wynq|{{LikesIslands|Amber Island}}|Sneyser|{{LikesIslands|Amber Island}}|Gobbleygourd|{{LikesIslands|Fire Haven}}|Viveine|{{LikesIslands|Amber Island}}|Rare Barrb||Rare Ziggurab|{{LikesIslands|Amber Island}}|Rare Flum Ox|{{LikesIslands|Amber Island}}|Rare Drummidary|{{LikesIslands|Amber Island}}|Epic Boskus|{{LikesIslands|Amber Island}}|Epic Edamimi|{{LikesIslands|Amber Island}}|Epic Bowhead|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Barrb|Gourdness Gracious|Feast-Ember}}||25 {{Diamonds}}||45,875 {{Coins}}<br>1 {{Relics}}||November 16th, 2022<br>{{Version|3.7.2}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Shellbeat|1|Pummel|3|Clamble|3|Floogull|2|Rootitoot|1|Withur|1|Quibble|6|Fwog|5|Flowah|4|Phangler|4|Gob|2|Kayna|2}}
+{{DiamondFilling|Amber|1,360|52}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire Haven====
+{{IncomeTable|Coins
+|13|16|19|22|26|7,216
+|20|25|30|35|40|11,339
+|31|38|46|54|62|17,524
+|41|51|61|71|82|23,194
+|51|63|76|89|102|28,864
+|61|76|91|106|122|34,534
+|71|88|106|124|142|40,204
+|82|102|123|143|164|46,389
+|92|115|138|161|184|52,059
+|102|127|153|178|204|57,729
+|112|140|168|196|224|63,399
+|122|152|183|213|244|69,069
+|133|166|199|232|266|75,254
+|143|178|214|250|286|80,924
+|153|191|229|267|306|86,670
+|161|201|241|281|322|91,004
+|167|208|250|292|334|94,608
+|172|215|258|301|344|97,314
+|176|220|264|308|352|99,299
+|178|222|267|311|356|100,391
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|1.64|2.05|2.46|2.87|3.28|2
+|1.76|2.20|2.64|3.08|3.52|2
+|1.82|2.28|2.73|3.19|3.64|2
+|1.88|2.35|2.82|3.29|3.76|2
+|1.95|2.44|2.93|3.41|3.90|2
+|2.02|2.53|3.03|3.54|4.04|2
+|2.09|2.61|3.14|3.66|4.18|2
+|2.16|2.70|3.24|3.78|4.32|3
+|2.24|2.80|3.36|3.92|4.48|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.75|3.44|4.13|4.81|5.50|3
+|2.84|3.55|4.26|4.97|5.68|3
+|2.94|3.68|4.41|5.15|5.88|3
+|3.05|3.81|4.58|5.34|6.10|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Celestials|Furnoss|3|Galvana|2}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|1|Adult Galvana|2}}
+{{ZappingEggs|Vessels|end=True|Glowl|1|Flowah|1|Repatillo|2|Woolabee|1|Rootitoot|1|Edamimi|2|Bisonorus|2|Candelavra|1|Gnarls|1|Viveine|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+BarrbIdle.gif|[[Idle Animations|Idle animation]]
+MutedBarrb.gif|[[Mute]]d Barrb
+Barrb Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 154 (Stick(l)er for Detail).png|Sticker 154 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Barrb Concept Art.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Barbie Film Parody (April 2023).jpg|A ''[[wikipedia:Barbie (film)|Barbie]]'' parody: Barrb
+</gallery>
+===Other===
+<gallery>
+Twitter Wallpaper 4.jpg|[[Amber Island]] wallpaper
+Barrbwink.png|The :barrbwink: emoji from the My Singing Monsters Official Discord Server.
+</gallery>
+
+==Notes==
+*Barrb's name is a play on the word "barb," which is a backwards-facing point on a spine or fish hook.
+*Barrb also has [[wikipedia:Heterochromia iridum|heterochromia]] in the original My Singing Monsters game like [[Barrb/DoF|in Dawn of Fire]]. It can be seen more clearly in its Dawn of Fire design.
+*According to a [https://x.com/SingingMonsters/status/1466799479659671557 tweet by the Monster-Handlers], Barrb requires roughly 6 times more water to stay healthy than an average human, and can gladly absorb over 1200 gallons of water per calendar year through the magenta leaves on its collar.
+*Barrb has the longest breeding failure time out of any non-[[Magical Monsters|Magical]] Triple-Element Monster, as all of the Monsters that are used in its combinations take over an hour to breed.
+**This is not the case in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]], as [[Kayna/DoF|Kayna]] only takes 15 minutes to breed. In that game, the Monster with the longest breeding failure time is [[Spunge/DoF|Spunge]].
+*There was a bug where Barrb's [[Vessel]] required two [[Gobbleygourd]]s instead of 2 [[Gob]]s during its release. This was later fixed.
+**This incident was referred to as The Great Gobbleygourd Gob Snafu of 2022 in the 3.9.4 Showcase video.
+**When the bug occurred, Gobbleygourd was not yet available on [[Fire Haven]] or [[Fire Oasis]], but Gobbleygourd eggs could be zapped from [[Seasonal Shanty]]. This was before there was a rule that Seasonal Shanty's generator interferes with the ability to zap eggs.
+**The concept for zapping Seasonal eggs was reused for [[adult Celestials]], with [[adult Plixie]] requiring a Gobbleygourd egg.
+**This would later be referenced in the design and bio of [[Epic Gob]].
+*As revealed in the [https://youtu.be/Fi7W-BqGcwo?si=3UYCbhQrM3pFLrzc Unreleased Fire Island Songs] video from the Official My Singing Monsters YouTube channel, Barrb was originally planned to go onto [[Light Island]] (originally referred to as Fire Fantasia). Furthermore, their sound was going to be a melodic sound that accompanied Flowah.
+*Barrb is the only Monster to be liked by two [[Seasonal Monsters|Seasonals]].
+*Barrb was the first ever monster to have a new VA in spite of its former VA, [[Sarah Parsons|Sarah]], still working at BBB.
+*Barrb and Woolabee are the only Triple-Element Fire Monsters that are used to breed Mythical Monsters
+
+{{Navbox Monsters|Fire|Triple}}
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Air Element]]
+[[Category:Amber Island]]
+[[Category:Fire Element]]
+[[Category:Fire Haven]]
+[[Category:Fire Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Common Monsters]]
+[[Category:Plant Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Колючка]]

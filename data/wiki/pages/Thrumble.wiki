@@ -1,0 +1,218 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Thrumble
+|image                = <gallery>
+Thrumble.png|Normal
+Thrumble (Vessel).png|Vessel
+</gallery>
+|element1             = Earth
+|element2             = Water
+|element3             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Thrumble}}
+|msm portrait         = Thrumble
+|release date         = 2020-04-08
+|release version      = 2.3.9
+|island(s)            = {{IslandsList|Bone Island|Amber Island|Mirror Bone Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Phangler|Sooza|Bisonorus|Gnarls|Tub Fountain|Bottomless Pit|Dragon Tower}}
+|liked by             = {{LikesList|Phangler|Floogull|Repatillo|Krillby|Bisonorus|Drummidary|Rare Thrumble|Rare Whaddle|Rare Tiawa|Rare Bowhead|Epic Kayna|Epic Glowl|Epic Tiawa|Epic Candelavra}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 100
+|buying price relics 2='''Amber:'''<br>20
+|fill price gem       = 1,360
+|fill price wildcard  = 49
+|selling price coin   = 225,000
+|selling price relic  = '''Amber:'''<br>10
+|costumes             = {{CostumesList|If Looks Could Kill}}
+|placement xp         = 18,000
+|monster names        = {{List|infobox=True|Charybdis|Humdrum|Longinus|Nessie|Ninad|Ninny|Nobu|Sigmond|Trunko}}
+|first discovered     = Eagleray
+|rare version         = {{Imagelink|Rare Thrumble}}
+|epic version         = {{Imagelink|Epic Thrumble}}
+|dawn of fire version = {{Imagelink/DoF|Thrumble|Young}}
+}}
+{{Quote|Wide-mouthed and keen snackers, Thrumbles are prone to swallowing Treats whole. Their elongated gullets can squash and stretch to provide said Treats with ample time to be pulverized by the reverberations of this happy-go-lucky hummer's signature thrumming. When thrumming on an empty stomach, bubbling pockets of air can expand and prompt a sudden flurry of giggles!|Monster Bio}}
+
+==Description==
+'''Thrumble''' is a Triple-Element [[Fire Monsters|Fire Monster]] on [[Bone Island]] and [[Amber Island]]. It was added on April 8th, 2020, during the {{Version|2.3.9}} Bone Island update. It is best obtained by breeding [[Phangler]] and [[Noggin]]. By default, its breeding time is 20 hours long. As a Fire Triple-Elemental, Thrumble has decent Coin production, though [[Plinkajou]] is recommended. The [[Goals|Goal]] for placing your first Thrumble rewards the player with 50,000 Coins ({{Coins}}) and 3 Relics ({{Relics}}).
+
+On [[Amber Island]], Thrumble is only available at select times. When available, it is obtained by purchasing in the Market for 20 {{Relics}} as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Fire Triple-Elemental, Thrumble has decent Relic production.
+
+==Song==
+Audio sample: [[File:Thrumble Memory Sample.mp3]]
+
+Voice actor: Stephanie Richardson
+
+Just like [[Thrumble/DoF|in Dawn of Fire]], Thrumble sings by humming. On [[Bone Island]], it sings at the beginning with [[Toe Jammer]] and [[Peckidna]] (excluding [[Uuduk]]'s verse). On [[Amber Island]], it sings at the beginning with [[Glowl]] and [[Kayna]] and at the final verse with [[Flum Ox]].
+
+Thrumble usually sings "ho-hummmmmmm" on the islands it is on.
+
+==Breeding==
+'''Thrumble''' requires the elements of [[Earth Element|Earth]], [[Water Element|Water]], and [[Fire Element|Fire]]. Breeding combinations are as follows:
+{{BreedingCombo|Fwog|Kayna|Top}}
+{{BreedingCombo/Entry|Stogg|Toe Jammer}}
+{{BreedingCombo/Entry|Phangler|Noggin|End}}
+:''Of these, [[Phangler]]+[[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly. [[Fwog]] + [[Kayna]] is a close second, because it has low average times in case of breeding failure.''
+
+Thrumble can also be bred in a breeding failures. Some combinations that result in a Thrumble in a breeding failure include:
+{{BreedingCombo|Thrumble|Plinkajou|Top}}
+{{BreedingCombo/Entry|Thrumble|Rare Thrumble|End}}
+(Best choices, 100% chance of a Thrumble if [[Rare Thrumble]] and [[Arcorina]] are unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Clackula|Plinkajou}}
+{{UsedInBreeding/Entry|Clackula|Rare Plinkajou}}
+{{UsedInBreeding/Entry|Plinkajou|Arcorina}}
+{{UsedInBreeding/Entry|Banjaw|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Banjaw|Rare Kayna}}
+{{UsedInBreeding/Entry|Uuduk|Rare Noggin}}
+{{UsedInBreeding/Entry|Uuduk|Rare Kayna}}
+{{UsedInBreeding/Entry|Withur|Rare Noggin}}
+{{UsedInBreeding/Entry|Withur|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Denchuhs|Epic Fwog}}
+{{UsedInBreeding/Entry|Hawlo|Epic Withur}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Thrumble|Phangler|9||Sooza|9|{{LikesIslands|Amber Island}}|Bisonorus|9|{{LikesIslands|Amber Island}}|Gnarls|9|{{LikesIslands|Amber Island|mystery=true}}|Tub Fountain|26|{{LikesIslands|Bone Island}}|Bottomless Pit|18|{{LikesIslands|Bone Island}}|Dragon Tower|20|{{LikesIslands|Bone Island|mystery=true}}}}
+
+''Note: Thrumble only likes [[Gnarls]] on Amber Island, and not on Bone Island. Also, on Amber Island, all of Thrumble's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Thrumble's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Thrumble|Phangler|{{LikesIslands|Bone Island}}|Floogull|{{LikesIslands|Amber Island}}|Repatillo|{{LikesIslands|Amber Island}}|Krillby|{{LikesIslands|Amber Island}}|Bisonorus|{{LikesIslands|Amber Island}}|Drummidary|{{LikesIslands|Amber Island}}|Rare Thrumble||Rare Whaddle|{{LikesIslands|Amber Island}}|Rare Tiawa|{{LikesIslands|Amber Island}}|Rare Bowhead|{{LikesIslands|Amber Island}}|Epic Kayna||Epic Glowl|{{LikesIslands|Amber Island}}|Epic Tiawa|{{LikesIslands|Amber Island}}|Epic Candelavra|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Thrumble|If Looks Could Kill|Beat Hereafter}}||25 {{Diamonds}}||45,875 {{Coins}}<br>1 {{Relics}}||November 1st, 2023<br>{{Version|4.1.0}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Shellbeat|1|Scups|4|T-Rox|4|Repatillo|2|Whaddle|1|Withur|1|Fwog|6|Drumpler|6|Stogg|3|Phangler|3|HippityHop|1|Kayna|2}}
+{{DiamondFilling|Amber|1,360|49}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Bone Island====
+{{IncomeTable|Coins
+|12|15|18|21|24|6,205
+|19|23|28|33|38|9,751
+|29|36|43|50|58|15,070
+|38|47|57|66|76|19,946
+|47|58|70|82|94|24,822
+|56|70|84|98|112|29,698
+|65|81|97|113|130|34,574
+|75|93|112|131|150|39,893
+|84|105|126|147|168|44,769
+|93|116|139|162|186|49,645
+|102|127|153|178|204|54,521
+|111|138|166|194|222|59,397
+|121|151|181|211|242|64,716
+|130|162|195|227|260|69,592
+|139|173|208|243|278|74,533
+|146|182|219|255|292|78,260
+|152|190|228|266|304|81,359
+|156|195|234|273|312|83,686
+|159|198|238|278|318|85,393
+|161|201|241|281|322|86,332
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.64|2.05|2.46|2.87|3.28|2
+|1.76|2.20|2.64|3.08|3.52|2
+|1.82|2.28|2.73|3.19|3.64|2
+|1.88|2.35|2.82|3.29|3.76|2
+|1.95|2.44|2.93|3.41|3.90|2
+|2.02|2.53|3.03|3.54|4.04|2
+|2.09|2.61|3.14|3.66|4.18|2
+|2.16|2.70|3.24|3.78|4.32|3
+|2.24|2.80|3.36|3.92|4.48|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.75|3.44|4.13|4.81|5.50|3
+|2.84|3.55|4.26|4.97|5.68|3
+|2.94|3.68|4.41|5.15|5.88|3
+|3.05|3.81|4.58|5.34|6.10|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Vessels|end=True|Repatillo|2|Ziggurab|1|Candelavra|1|Bowhead|1|Drummidary|1}}
+
+==Gallery==
+===In-Game===
+<gallery>
+ThrumbleIdle.gif|[[Idle Animations|Idle animation]]
+MutedThrumble.gif|[[Mute]]d Thrumble
+Thrumble Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 97 (Stick(l)er for Detail).png|Sticker 97 (Stick(l)er for Detail)
+Sticker 80 (Winter Stickerland).png|Sticker 80 (Winter Stickerland)
+</gallery>
+===Parodies===
+<gallery>
+One Piece TV Show Parody (November 2022).jpg|A ''[[wikipedia:One Piece|One Piece]]'' parody: One Monster
+Sour Patch Kids Food Parody (October 2021).jpg|A ''[[wikipedia:Sour Patch Kids|Sour Patch Kids]]'' parody: Monsters Garden Patch Kids
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Thrumble (6.3.23).jpg|Thrumble presenting the Monsterple Choice pop quiz
+Thrumble Puppet.jpg|The Thrumble puppet from the official [[Fan Kit]]
+Wth is that Thrumble.png|Thrumble parodying [[Wikipedia:Skibidi Toilet|Skibidi Toilet]] in a My Singing Monsters ad
+MSM Discord ermactually.png|The :ermactually: emoji from the My Singing Monsters Official Discord Server.
+MSM Discord thrumblehuh.webp|The :thrumblehuh: emoji from the My Singing Monsters Official Discord Server.
+MSM Discord ummactually.png|The :ummactually: emoji from the My Singing Monsters Official Discord Server.
+Skibidi Thrumble.gif|Thrumble parodying Skibidi Toilet in a GIF from the My Singing Monsters Official Discord Server.
+Plucks of the Cradle - Thrumble Running.jpeg|Thrumble running in [[Community Collaboration|Plucks of the Cradle]]
+</gallery>
+
+==Notes==
+*Thrumble's name is a portmanteau between "Thrum" (a continuous humming sound) and "Rumble".
+*Its egg had a design change in which the fins went from orange (Dawn of Fire) to a pinkish color. (My Singing Monsters)
+**This is likely because Young Thrumble had orange fins, and Adult Thrumble has the same pinkish color as the egg.
+*[https://www.youtube.com/watch?v=sqRuXBO3pKs Season 2, Episode 1 of ''Quick Questions''] states various facts about Thrumble:
+**Thrumble's feet act as suction cups, although they are less developed than the ones found on [[Scups]].
+**Thrumble is capable of elongating its neck to survey its surroundings. To what extent it can do this is unknown.
+**Thrumble's hands share many similarities with the real world [[wikipedia:Sloth|sloth]], as they both share three sharply clawed fingers that they use to climb trees.
+*When Mirror Bone Island first released, there was a bug where Thrumble's idle animation was not playing and is replaced with its sound animation when [[Phangler]] first played. This was eventually fixed.
+*Thrumble, [[Flum Ox]] and [[Incisaur]] all inhabit the same Islands, even in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]].
+**All three also share every Island with [[Phangler]].
+*Following the release of Fire Oasis, the Monster Handlers planned 4 more islands (now the [[Magical Islands]]) for Monsters of the [[Fire Element|Fire Element.]] Had these Fire Islands come to fruition, Thrumble would have been the only Fire Triple of these 4 Fire Islands to appear twice; on Fire Frontier and on Fire Bastion, both now known as Psychic Island and Bone Island respectively).
+{{Navbox Monsters|Fire|Triple}}
+[[Category:Fire Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Fire Element]]
+[[Category:Common Monsters]]
+[[Category:Water Element]]
+[[Category:Earth Element]]
+[[Category:Bone Island]]
+[[Category:Amber Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Напевец]]

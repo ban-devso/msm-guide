@@ -1,0 +1,145 @@
+{{Infobox Monster
+|title              = {{PAGENAME}} 
+|image              = {{PAGENAME}}.png
+|element1           = Psychic 
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2021-02-24
+|release version    = 3.0.5
+|island(s)          = {{IslandsList|Psychic Island|Magical Sanctum|Magical Nexus|Mirror Psychic Island}}
+|available          = Level 9 
+|beds required      = 1 
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Theremind|Freed Thing|Stritch Skin|The Thunker}}
+|liked by           = {{LikesList|Tapricorn|Frondley|Rare Potbelly|Rare Toe Jammer|Rare Kayna}}
+|transpose price gem= 5
+|buying price gem   = '''Psychic:'''<br>150 
+|buying price gem 2 = '''Sanctum:'''<br>375
+|selling price coin = '''Psychic:'''<br>112,500
+|selling price shard= '''Sanctum:'''<br>20
+|selling price shard 2= '''Nexus:'''<br>3,000
+|placement xp       = 1,000
+|first discovered   = Arksomos
+|monster names      = {{List|infobox=True|Agamotto|Boyle|Chaney|ChriLee|Eckhart|Kaesillyus|Karloff|Lugosi|Mordo|Shelley}}
+|regular version    = {{Imagelink|Theremind}}
+|epic version={{Imagelink|Epic Theremind}}}}
+{{Quote|Science tells us that one day, we might be able to shed our physical forms and exist solely in our minds... but Rare Theremind may have gotten a little 'ahead' of itself. The well-intentioned but overly-ambitious [[Rare Monsters|Rare]] of this species attempted to speed up its evolution, outgrow its body, and live via astral projection. This endeavor was only half-successful, and the Monster was forced to resume occupancy of its former body with a little help from some [[Magical Monsters|Magical]] reanimation. A lesson to us all to exercise both our minds and our bodies.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was the first Rare Magical Monster to be added to the game. It was added on February 24th, 2021 during [[version 3.0.5]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding two Triple-Element Monsters that have the [[Psychic Element]]. By default, its breeding time is 8 hours long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+On [[Magical Sanctum]], {{PAGENAME}} is best obtained by teleporting when reaching level 15 or by breeding two Triple-Element Monsters that have the Psychic Element. {{PAGENAME}} has a high Shard production compared to [[Magical Sanctum#Strategy|other Monsters]] on Magical Sanctum.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 5 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 2 hours long. Unlike Psychic Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+== Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}} can be bred with any combination of Triple-Element Monsters that include the Psychic Element:
+{{BreedingCombo/RareSingle|header=True|island=Psychic Island|Tapricorn|Rooba|Periscorp|Top}}
+{{BreedingCombo/RareSingle/Entry|island=Magical Sanctum|G'day|Larvaluss|Frondley|End}}
+Like all other Rare Single-Element Monsters, it cannot be bred through breeding failure.
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}}.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Theremind|9||Freed Thing|14||Stritch Skin|6||The Thunker|30|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+====Psychic Island====
+{{IncomeTable|Coins 
+|5|6|7|8|10|64
+|8|10|12|14|16|101
+|12|15|18|21|24|156
+|16|20|24|28|32|206
+|20|25|30|35|40|256
+|24|30|36|42|48|306
+|28|35|42|49|56|356
+|32|40|48|56|64|411
+|36|45|54|63|72|461
+|40|50|60|70|80|511
+|44|55|66|77|88|561
+|48|60|72|84|96|611
+|52|65|78|91|104|666
+|56|70|84|98|112|716
+|60|75|90|105|120|767
+|63|78|94|110|126|805
+|65|81|97|113|130|837
+|67|83|100|117|134|861
+|68|85|102|119|136|879
+|69|86|103|120|138|889
+}}
+====Magical Sanctum====
+{{IncomeTable|Shards
+|3|3|4|5|6|25
+|4|5|6|7|8|39
+|6|7|9|10|12|60
+|8|10|12|14|16|79
+|10|12|15|17|20|98
+|13|16|19|22|26|117
+|15|18|22|26|30|136
+|17|21|25|29|34|157
+|19|23|28|33|38|176
+|21|26|31|36|42|195
+|23|28|34|40|46|214
+|25|31|37|43|50|233
+|27|33|40|47|54|254
+|29|36|43|50|58|273
+|31|38|46|54|62|292
+|33|41|49|57|66|307
+|34|42|51|59|68|319
+|35|43|52|61|70|328
+|36|45|54|63|72|335
+|36|45|54|63|72|339
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareTheremindIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareTheremind.gif|[[Mute]]d Rare Theremind
+Rare Theremind Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Theremind Release Promo.png|Release Promo
+Sticker 106 (Stick(l)er for Detail).png|Sticker 106 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Rare Theremind Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s appearance resembles and might be inspired by ''[https://en.wikipedia.org/wiki/Frankenstein's_monster Frankenstein's monster]''. This is shown with the bolts and the sewn stitches on different colors of skin.
+*{{PAGENAME}} was the first [https://mysingingmonsters.fandom.com/wiki/Magical_Monsters#Rare_Magicals Rare Magical] available on [[Magical Sanctum]]. 
+**{{PAGENAME}} is one of the first Rares ever to be available on a [[Magical Sanctum|new Island]] on the same day as the Island's release, but was only available via teleporting and could not be bred, due to the Island only having one [[Psychic Element|Psychic]] Triple-Elemental that was available, being [[Frondley]], and no promotion letting it be bred. {{PAGENAME}} became breedable with the release of [[Larvaluss]].
+**Unlike [[Rare Floot Fly]], [[Rare Fluoress]], and [[Rare Clackula]], it was the first and only [https://mysingingmonsters.fandom.com/wiki/Magical_Monsters#Rare_Magicals Rare Magical] to initially release exclusively on its [[Psychic Island|home Island]], as it was added before [[Magical Sanctum]] was released.
+*{{PAGENAME}} has the lowest maximum income out of all [[Rare Monsters]], for both [[Coins]] and [[Shards]]. This does not include [[Rare Wubbox]], which does not produce any currency when it is powered down.
+
+{{Navbox Monsters|Magical|Single|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Psychic Island]]
+[[Category:Psychic Element]]
+[[Category:Magical Sanctum]]
+[[Category:Magical Nexus]]
+[[Category:1 Bed]]
+[[ru:Терменум#Редкий]]

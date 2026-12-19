@@ -1,0 +1,207 @@
+{{Infobox Monster
+|title               = Mi
+|image               = <gallery>
+Mi.png|Normal
+Mi (Hole).png|Hole
+</gallery>
+|element1             = Dipster
+|class                = Dipster
+|subclass             = Tonal
+|door                 = Mi
+|msm portrait         = Mi
+|release date         = 2016-06-30
+|release version      = 1.4.2
+|island(s)            = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Ethereal Island|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Magical Sanctum|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|available            = Level 10
+|beds required        = Zero
+|size                 = 1 x 1
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Fuzzle Tree|Guitree|Tree Forte Tower|Babayag Tower}}
+|liked by              = {{LikesList|Epic Tweedle|Epic Fwog|Epic Reedling|Epic Ghazt|Epic Jellbilly|Epic Yawstrich|Epic Bowhead|Epic Floot Fly}}
+|buying price keys    = {{DipsterPrice}}
+|discount price keys  = 1
+|selling price coin   = 7,500
+|selling price shard  = 225
+|costumes             = {{CostumesList|Boo-in-the-Box Topper|Stocking Topper|Sweetheart Topper|Muscari Topper|Pineapple Topper}}
+|placement xp         = 1,500
+|limit                = 10
+|monster names        = See [[Dipsters]]
+|elemental version    = <!-- placeholder -->
+|royal version        = {{Imagelink|Bishop Mi}}
+|astral version       = <!-- placeholder -->
+|previous dipster     = {{Imagelink|Re}}
+|next dipster         = {{Imagelink|Fa}}
+}}
+{{Quote|Timid in the light, Dipsters make their homes underground. The muffled monster music from above gives Dipsters the courage to rise and join the harmonious melody! ... although it may only be one note at a time. Dipsters are resourceful creatures, and collect natural materials to disguise the entrances to their tunnels. No one knows how far down a Dipster hole goes.|Monster Bio}}
+
+==Description==
+'''Mi''' is the third of the seven [[Dipsters]] that can be unlocked. It was released with the other Dipsters on June 30th, 2016, in [[Version 1.4.2]].
+
+Each Dipster makes one sound in a particular pitch, which together form a melody. They are obtained by purchasing from the shop with [[Keys]], which the amount varies from Island to Island. Unlike other Monsters, the Dipsters take up no beds, but you are limited to 10 of each type per island. The [[Goals|Goal]] for placing Mi rewards the player with 2 {{Diamonds}}.
+
+==Song==
+[[File:Mi Memory Sample.mp3]]
+
+(This sample of Mi is that from Plant Island.)
+
+Mi will typically sing "dip" in the pitch mi, the mediant, also known as the third degree of the scale. It sings the following note on each of the following islands:
+
+*[[Plant Island]] - E♭4
+*[[Cold Island]] - E#/F4
+*[[Air Island]] - B3 and B4
+*[[Water Island]] - D#3 and D#4
+*[[Earth Island]] - E♭3, E3, and E♭4
+*[[Ethereal Island]] - D#4 and D#5
+*[[Fire Haven]] - D4
+*[[Fire Oasis]] - G3 and G4
+*[[Light Island]] - F3 and F4
+*[[Psychic Island]] - E4
+*[[Faerie Island]] - E3 and E4
+*[[Bone Island]] - B♭4
+*[[Magical Sanctum]] - G3 and G4
+
+Mi's contribution to an island's song is a single note, sung as "dip," that it sings as it pops out from the ground.
+
+==Obtaining==
+Like all Dipsters, Mi's cannot be bred. Instead, they are bought with [[Keys]] in the [[Market]] for:
+*1 {{Keys}} on Plant Island
+*2 {{Keys}} on Cold Island
+*3 {{Keys}} on Air Island, Fire Haven, and Fire Oasis
+*4 {{Keys}} on Water Island
+*5 {{Keys}} on Earth Island
+*6 {{Keys}} on Light Island, Psychic Island, Faerie Island, and Bone Island
+*7 {{Keys}} on Ethereal Island and Magical Sanctum
+The [[Mirror Islands|Mirror Island]] prices correspond with their main island prices. For example, purchasing Mi on Mirror Plant Island will cost 1 {{Keys}}.
+
+==Likes==
+{{MonsterLikes|Mi|Fuzzle Tree|13||Guitree|16||Tree Forte Tower|17||Babayag Tower|15|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Mi|Epic Tweedle|{{LikesIslands|Cold Island|Air Island|Water Island|Earth Island|Fire Haven|Fire Oasis}}|Epic Fwog|{{LikesIslands|Plant Island|Air Island|Water Island|Bone Island}}|Epic Reedling|{{LikesIslands|Water Island|Earth Island|Fire Haven}}|Epic Ghazt|{{LikesIslands|Plant Island|Ethereal Island}}|Epic Jellbilly|{{LikesIslands|Ethereal Island}}|Epic Yawstrich|{{LikesIslands|Air Island}}|Epic Bowhead|{{LikesIslands|Psychic Island}}|Epic Floot Fly|{{LikesIslands|Faerie Island|Magical Sanctum}}}}
+
+==Costumes==
+{{Main|Costumes}}
+Since Mi cannot be bred, the only way of obtaining its costumes is by buying them. You must buy these costumes for an already placed Mi, as it is impossible to buy a new Mi with the costume on it.
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Mi|Boo-in-the-Box Topper|Spooktacle}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|October 13th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|Mi|Stocking Topper|Festival of Yay}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|December 8th, 2021<br>{{Version|3.3.3}}
+|-
+|{{Imagelink|Mi|Sweetheart Topper|Season of Love}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|January 26th, 2022<br>{{Version|3.3.4}}
+|-
+|{{Imagelink|Mi|Muscari Topper|Eggs-Travaganza}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|March 30th, 2022<br>{{Version|3.4.1}}
+|-
+|{{Imagelink|Mi|Pineapple Topper|SummerSong}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|July 21st, 2021<br>{{Version|3.2.2}}
+|}
+
+==Strategy==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 5| 6|  7|  8| 10| 1,350
+| 8|10| 12| 14| 16| 2,160
+|12|15| 18| 21| 24| 3,240
+|16|20| 24| 28| 32| 4,320
+|20|25| 30| 35| 40| 5,400
+|24|30| 36| 42| 48| 6,480
+|28|35| 42| 49| 56| 7,560
+|32|40| 48| 56| 64| 8,640
+|36|45| 54| 63| 72| 9,720
+|40|50| 60| 70| 80|10,800
+|44|55| 66| 77| 88|11,880
+|48|60| 72| 84| 96|12,960
+|52|65| 78| 91|104|14,040
+|56|70| 84| 98|112|15,120
+|60|75| 90|105|120|16,200
+|63|78| 94|110|126|17,010
+|65|81| 97|113|130|17,690
+|67|83|100|117|134|18,221
+|68|85|102|119|136|18,585
+|69|86|103|120|138|18,771
+}}
+===Shards===
+{{IncomeTable|Shards
+|1|1|1|1|2|12
+|1|1|1|1|2|14
+|1|1|1|1|2|17
+|1|1|1|1|2|19
+|1|1|1|1|2|22
+|2|2|3|3|4|24
+|2|2|3|3|4|26
+|2|2|3|3|4|29
+|2|2|3|3|4|31
+|2|2|3|3|4|34
+|3|3|4|5|6|36
+|3|3|4|5|6|38
+|3|3|4|5|6|41
+|3|3|4|5|6|43
+|3|3|4|5|6|46
+|4|5|6|7|8|48
+|4|5|6|7|8|50
+|4|5|6|7|8|53
+|4|5|6|7|8|55
+|4|5|6|7|8|58
+}}
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+<gallery>
+MiIdle.gif|[[Idle Animations|Idle animation]]
+Dipster Hole.png|[[Mute]]
+Mi Discovery Screen.png|[[Discovery Screen]]
+Sticker 62 (Winter Stickerland).png|Sticker 62 (Winter Stickerland)
+</gallery>
+
+==Notes==
+*"Mi" refers to the third note of a scale, which Mi typically sings at.
+*Mi is the only Tonal Dipster with no fur, spots, or stripes.
+*In the "Bumpin' Basement" trailer, Mi is impaled by one of [[Gnarls|Gnarls's]] horns. This was caused by [[La]] pushing through Mi's Dipster hole, leading to the latter falling out.
+**Later, Mi is seen talking to [[Denchuhs]], and in a different trailer seen making up with Gnarls, suggesting that it survived, although this is never confirmed to be the same Mi. If it isn't the same one, then Mi could possibly be the first Monster to die onscreen in a trailer.
+*Mi on [[Ethereal Island]] and [[Re]] on [[Cold Island]] are tied for playing the highest note among Dipsters, being D#5.
+**[[Fa]] also once played D#5 on Ethereal Island, but it had been patched out.
+
+{{Navbox Monsters|Dipster|Tonal}}
+
+[[Category:1x1 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Bone Island]]
+[[Category:Cold Island]]
+[[Category:Dipsters]]
+[[Category:Earth Island]]
+[[Category:Ethereal Island]]
+[[Category:Faerie Island]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Light Island]]
+[[Category:Magical Sanctum]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Plant Island]]
+[[Category:Psychic Island]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Ми]]
+[[Category:Common Monsters]]

@@ -1,0 +1,95 @@
+:''For the elder Celestial found in Dawn of Fire, see: [[Vhamp/DoF]]''
+{{Infobox Monster
+|title                 = Adult Vhamp
+|image                 = Adult Vhamp.png
+|msm portrait          = Adult Vhamp
+|release date          = 2024-05-29<br>2024-06-01 (first availability)
+|release version       = 4.3.0
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=30}}
+|unlock price key      = 10
+|fill price gem        = 3,900
+|fill price wildcard   = 59
+|selling price coin    = 3,358,803
+|limit                 = 5<br>(Shared with Young)
+|monster names         = See [[Vhamp]]
+|first discovered      = gp
+|young version         = {{Imagelink|Vhamp}}
+|dawn of fire version  = {{Imagelink/DoF|Vhamp}}
+}}
+{{Quote|When a problem comes along, you must revamp it. Faced with the eventual deterioration of its physical form, the adult Vhamp invests endless time and energy into novelty mechanisms, doodads and paintjobs to try and stay youthful and relevant. 'Mech-nical' difficulties being an inevitable part of the future, the Celestial of [[Mech Element|Mech]] has attempted to distract itself from such concerns by taking up a new hobby: a keen interest in all things [[Mythical Monsters|Mythical]].|Monster Bio}}
+
+==Description==
+'''Adult Vhamp''' is an [[Celestials#Adult Celestials|adult Celestial Monster]] representing the [[Mech Element]] and the month of June. It was added alongside [[Rare Zuuker]] on May 29th, 2024, during [[version 4.3.0]], though it was not obtainable until June 1st, 2024. It is obtained by ascending an awakened [[Vhamp|young Vhamp]] during the month of June by zapping all of the required eggs and then using 10 [[Keys]] ({{Keys}}). Unlike young Celestials, adults can earn Keys as well.
+
+==Song==
+:''See [[Vhamp#Song|Vhamp]]''
+
+==Ascending==
+'''Adult Vhamp''' is obtained by zapping all of the required eggs into a [[Vhamp]] and then using 10 [[Keys]] ({{Keys}}) for it to ascend. It is only available for the month of June (30 days). If the inventory is not completed by that time, Vhamp will remain as a young Monster and all eggs inside are lost. Unlike [[Rare Monsters|Rare]] and [[Epic Monsters|Epic]] [[Wublins]], who are obtained in a similar method, the Vhamp remains awake and playing as its inventory is filled. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Cybop|3|Quibble|3|Pango|3|Fwog|3|Drumpler|3|Maw|3|Scups|2|PomPom|2|Congle|2|T-Rox|2|Riff|1|Tring|1|Sneyser|1|Monculus|1|Mythical Flex|3|Rare Fire Quad Flex|2}}
+{{DiamondFilling|Adult Celestial|3,900|59}}
+
+==Income==
+Adult Vhamp, like all other adult Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), Shards ({{Shards}}), and Keys ({{Keys}}), but at no specified rate, although always less than a day. Multiple adult Vhamps may produce any of these Currencies independently from each other.
+
+==Strategy==
+Before the start of June, breed as many Monsters in advance as you can. Start with the Mythicals on their respective Islands, it is noted that you cannot zap eggs from [[Mythical Island]]. Then breed [[Tring]], [[Sneyser]], and [[Riff]], as they have the longest breeding times. Then, simply breed the rest of the Monsters. It's recommended to breed [[Scups]] on [[Water Island]], [[PomPom]] on [[Earth Island]], [[Congle]] on [[Cold Island]], and [[T-Rox]] on [[Plant Island]] as to leave [[Air Island]] open for Riff, or any other Monster you might need because most of the Monsters adult Vhamp needs comes from there. [[Cybop]] can come from [[Fire Haven]], [[Quibble]], [[Pango]], [[Maw]], and Congle can come from [[Fire Oasis]], [[Drumpler]] can come from [[Faerie Island]], and [[Fwog]] can come from [[Bone Island]]. This covers all of the Monsters from Air Island that adult Vhamp needs.
+
+[[Monculus]] is arguably the most challenging Monster to obtain in the inventory, since it's only available to obtain on Ethereal Island, and you cannot zap eggs from [[Seasonal Shanty]]. Adult Vhamp doesn't need any eggs from Ethereal Island other than Monculus, so you should try as hard as you can to get one.
+
+It is likely that there will be a [[Mythical Monsters|Mythical]] [[Breeding Bonanza]] in June, which increases the chances of breeding Mythical Monsters. This is a good opportunity to breed the Mythicals for adult Vhamp if they are not bred beforehand.
+
+The [[Rare Monsters|Rares]] are a tough case as there is no concrete telling as to when a Rare Monster could be available. And unlike Rare [[Wublins]], the Rares are lost after the timer ends. The promotions "Loud and Proud" and "Four-Midable" will likely occur every June, so for candidates for the Flex Eggs, consider [[Rare Tring]] and [[Rare Sneyser]] (which you may obtain by accident while filling in the other inventory slots).
+
+==Gallery==
+===In-Game===
+<gallery>
+AdultVhampIdle.gif|[[Idle Animations|Idle animation]]
+MutedAdultVhamp.gif|[[Mute]]d adult Vhamp
+Adult Vhamp Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 137 (Sticker Symphony).png|Sticker 137 (Sticker Symphony)
+Adult Vhamp Release Promo.png|Release Promo
+Adult Vhamp Higher Power Sale Promo (June 2025).png|Higher Power promotion 2025
+Vhamp Last Chance Sale Promo (June 2024).png|Last Chance promotion 2024
+Rare Zuuker and Adult Vhamp Social Spotlight Teaser.png|Rare Zuuker and adult Vhamp in-game teaser
+Four-Midable 2025 Sale Promo.png|Adult Vhamp's eyes in a "Four-Midable" promo
+</gallery>
+===Other===
+<gallery>
+Adult Vhamp Teaser.gif|Teaser
+Pop Quiz - Adult Vhamp (6.1.24).jpg|Adult Vhamp presenting the Monsterple Choice
+Vhampstare.png|The :vhampstare: emoji from the My Singing Monsters Official Discord Server
+</gallery>
+
+==Notes==
+*Adult Vhamp is the penultimate adult Celestial to be released in the game, the last being [[adult Galvana]].
+**It also released alongside the penultimate Rare Wublin, [[Rare Zuuker]].
+*Adult Vhamp is the last adult Celestial released to:
+**Represent an Ethereal Elemental.
+**Be an instrumental on Celestial Island.
+*Adult Vhamp's appearance is a reference to the band [[wikipedia:Devo|Devo]], with its red cap resembling the band's [[wikipedia:Energy dome|energy dome hats]].
+**The first line in its bio also references the band's most popular song, [[wikipedia:Whip It (Devo song)|Whip It]], specifically the lyric "when a problem comes along, you must whip it."
+*Adult Vhamp is the only adult Celestial to have Mythical Flex Eggs in its inventory, and the only adult Celestial to require [[Mythical Monsters]] at all.
+**This also makes it the only adult Celestial to require Single Element Monsters as Flex Eggs, and to require non-Rare Flex Eggs.
+**This may be due to its obsession with Mythical Monsters, as mentioned in its bio, and the fact that it released in [[Month of the Mythical]].
+*Adult Vhamp was the first and currently only Monster with an inventory in the game that requires an egg from [[Ethereal Island]], that being [[Monculus]].
+
+{{Navbox Monsters|Celestial|Adult}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Element]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Латальщик#Взрослый]]
+[[Category:Rare Monsters]]

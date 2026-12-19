@@ -1,0 +1,140 @@
+{{Infobox Monster
+|title                 = Rare Scups
+|image                 = Rare Scups.png
+|element1              = Air
+|element2              = Earth
+|element3              = Water
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|Rare Scups}}
+|msm portrait          = Rare Scups
+|release date          = 2015-04-24
+|release version       = 1.3.3
+|island(s)             = {{IslandsList|Air Island|Water Island|Gold Island|Mirror Air Island|Mirror Water Island}}
+|available             = Level 7
+|beds required         = 3
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Scups|Eerie Remains|Bass String Bridge|Tree Hut}}
+|liked by              = {{LikesList|Quibble|Yawstrich}}
+|buying price gem      = 65
+|buying price starpower= 2,500
+|discount price starpower= '''50% Off:'''<br>1,250
+|selling price coin    = 48,750
+|placement xp          = 12,500
+|monster names         = {{List|infobox=True|Allsort|Daali|Dearp|Gorman|Groucho|Khurt|Kindra|Neeech|Paimay|Quorice|Reynold|Selikk|Shlink|Wilford|Yozemitte}}
+|first discovered      = Olivia and dad
+|regular version       = {{Imagelink|Scups}}
+|epic version          = {{Imagelink|Epic Scups}}
+|composer version      = {{Imagelink|Rare Scups|Composer}}
+}}
+{{Quote|The Rare Scups' bioluminescent spurs are perfectly suited to its predominantly noctural {{Sic}} lifestyle. Sure, it performs along nonchalantly during the day, but it's total mystery what it does after the sun sets. Every once in a while, a company of ambitious Monsters will resolve to stay up long enough to witness a Rare Scups in nighttime action, but the siren song of the [[Castle]]'s beds always proves too much to resist.|Monster Bio}}
+
+==Description==
+'''Rare Scups''' is a Triple-Element [[Rare Monsters|Rare Monster]]. It was added on April 24th, 2015, during [[version 1.3.3]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding or by purchasing from the [[StarShop]]. Its breeding combination is the same as its Common variant. By default, its breeding time is 15 hours and 30 minutes long. Although a Rare Monster, Rare Scups still does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Scups''' can be bred the same way as a Common [[Scups]], using Monsters that combine to provide all the Elements of [[Air Element|Air]], [[Earth Element|Earth]] and [[Water Element|Water]]. Possible combinations include:
+{{BreedingCombo|Tweedle|Fwog|Top}}
+{{BreedingCombo/Entry|Quibble|Noggin}}
+{{BreedingCombo/Entry|Cybop|Toe Jammer|End}}
+Because [[Tweedle]] and [[Fwog]] take much less time to hatch than both [[Quibble]] and [[Cybop]], the first combination will provide more breeding opportunities in the same time period (on average).
+
+Any kind of breeding attempt which includes a Common [[Scups]] may fail, and give a Rare Scups as a result instead of the Common Scups. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Scups|Riff|Top}}
+{{BreedingCombo/Entry|Scups|Shellbeat|End}}
+''(Could result in a [[Reebro]]/[[Jeeode]])''
+{{BreedingCombo|Scups|Noggin}}
+''(Best choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or [[Celestials|Celestial]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Scups and a regular {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Scups is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|Rare Scups|Scups|7||Eerie Remains|14||Bass String Bridge|19||Tree Hut|17|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|8|10|12|14|16|3,570
+|13|16|19|22|26|5,712
+|21|26|31|36|42|8,567
+|27|33|40|47|54|11,423
+|35|43|52|61|70|14,280
+|42|52|63|73|84|17,136
+|48|60|72|84|96|19,992
+|56|70|84|98|112|22,847
+|62|77|93|108|124|25,703
+|70|87|105|122|140|28,560
+|77|96|115|134|154|31,416
+|83|103|124|145|166|34,272
+|91|113|136|159|182|37,127
+|97|121|145|169|194|39,983
+|105|131|157|183|210|42,840
+|110|137|165|192|220|44,982
+|114|142|171|199|228|46,781
+|118|147|177|206|236|48,184
+|120|150|180|210|240|49,148
+|121|151|181|211|242|49,639
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Pixolotl|4|Rare Astropod|3|Rare Dermit|2|Rare Gheegur|2|Rare Poewk|1|Rare Dwumrohl|1}}
+{{ZappingEggs|Adult Celestials|end=True|Hornacle|1|Torrt|1|Attmoz|1}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Scups is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareScupsIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareScups.gif|[[Mute]]d Rare Scups
+Rare Scups Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Scups Release Promo.png|Release Promo
+Rare Trio Rare Furcorn, Scups, Phangler.jpg|Rare Trio featuring Rare Furcorn, Scups, and Phangler
+Rare Scups (Legacy Festival of Yay).png|Rare Scups' legacy Yay Costume
+</gallery>
+===Parodies===
+<gallery>
+GUTS Music Parody.png|A ''[[wikipedia:Guts (Olivia Rodrigo album)|GUTS]]'' parody: SCUPS
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Scups.jpg|[[Meet the Monsters]]
+Rare Rerun Winner Promo (Early April 2015).jpg|Weekend Special image that teases Rare Scups
+Rare Scups Teaser.png|Teaser
+Rares Research Rare Scups.png|Rare Scups glowing in the dark
+Rare Scups Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*Rare Scups was one of the last Monsters released in the [[StarShop]] as part of a Rare Duet. The other was [[Rare Furcorn]].
+
+{{Navbox Monsters|Natural|Triple|Rare}}
+[[ru:Лапага#Редкая]]
+[[Category:Rare Monsters]]
+[[Category:Water Island]]
+[[Category:Air Island]]
+[[Category:Gold Island]]
+[[Category:Earth Element]]
+[[Category:Air Element]]
+[[Category:Water Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:StarShop]]

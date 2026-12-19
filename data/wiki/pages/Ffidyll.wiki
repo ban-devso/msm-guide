@@ -1,0 +1,159 @@
+{{Infobox Monster
+|title               = Ffidyll
+|image               = Ffidyll.png
+|element1            = Cloverspell
+|class               = Aux. Seasonal
+|subclass            = Cloverspell
+|egg                 = {{Egg|Ffidyll}}
+|msm portrait        = Ffidyll
+|release date        = 2022-03-02
+|release version     = 3.4.0
+|island(s)           = {{IslandsList|Faerie Island|Seasonal Shanty|Mirror Faerie Island}}
+|available           = Level 9
+|beds required       = 1
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Pladdie|Clavavera|Babayag Tower|Fuzzle Tree|Guitree}}
+|liked by            = {{LikesList|Boo'qwurm|Rare Ffidyll}}
+|buying price gem    = '''Faerie:'''<br>225
+|buying price gem 2  = '''Seasonal:'''<br>500
+|discount price gem  = '''50% Off<br>(Seasonal):'''<br>250
+|selling price coin  = 168,750
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Caoimhín|Earrach|Egal|Fruhley|Kwinox|Mrok|Padrayg|Sliabh|Treuus|Vernn}}
+|first discovered    = Sam I Am
+|rare version        = {{Imagelink|Rare Ffidyll}}
+|epic version        = {{Imagelink|Epic Ffidyll}}
+}}
+{{Quote|Nestled cozily among the clovers is where you'll find the pocket-sized Ffidyll. A bright-eyed Seasonal with a talent for fiddling and a penchant for partying, it's nonetheless an uncommon sight for the majority of the year. It appears most active around the time of the vernal equinox, which makes sense considering its verdurous presentation. There's a rumor that Ffidyll's snout can be used to sniff out caches of [[Coins]], which it then generously distributes among its fellow Monsters. Even so, the snout's biggest claim to fame has supposedly been to serve as the inspiration for [[Floot Fly|another long-nosed facade]].|Monster Bio}}
+
+==Description==
+'''Ffidyll''' is a [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Cloverspell]] season and is found on [[Faerie Island]] and [[Seasonal Shanty]]. It was added alongside [[Rare Hawlo]] on March 2nd, 2022 during [[Version 3.4.0]]. As a Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[Pladdie]] and [[Floot Fly]]. By default, its breeding time is 22 hours and 44 minutes long. Ffidyll has a high Coin production compared to [[Faerie Island#Strategy|other Monsters]] on Faerie Island, but it has the lowest maximum income of any Seasonal.
+
+Ffidyll can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Schmoochle]] and [[Blabbit]]. Ffidyll has a high production rate, but low maximum income when compared to [[Seasonal Shanty#Strategy|other Monsters]]. The [[Goals|Goal]] for placing a Ffidyll on Seasonal Shanty rewards the player with 5 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample:
+[[File:Ffidyll Memory Sample.mp3]]
+
+Instrument: Celtic Fiddle
+
+Performer: Amelia Fraser
+
+Ffidyll's instrument makes a sound akin to a fiddle (or, more accurately, a Celtic fiddle), its namesake instrument.
+
+==Breeding==
+'''Ffidyll''' can only be bred for a limited time during the [[Cloverspell]] season on [[Faerie Island]], or anytime on [[Seasonal Shanty]]. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|header=True|island=Faerie Island|Pladdie|Floot Fly|Top|note=Can also result in [[Epic PongPing]] if available.}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Schmoochle|Blabbit|End|note=Can also result in an [[Epic Punkleton]] if available.}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+Ffidyll can also be bred in breeding failures on [[Seasonal Shanty]]. Some combinations that result in a Ffidyll in a breeding failure include:
+{{BreedingCombo|Ffidyll|Rare Ffidyll}}
+(Best choice, 100% chance of a Ffidyll if [[Rare Ffidyll]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Monculus|Epic Viveine}}
+{{UsedInBreeding/Entry|Carillong|Epic Monculus}}
+{{UsedInBreeding/End}}
+
+===Availability===
+{{Availability|Seasonal}}
+
+'''NOTE''': ''Ffidyll can only be bred or purchased on Faerie Island during the available dates. Any Ffidylls on Faerie Island that are obtained during that time will stay unless they are sold. However, as stated before, Ffidyll can be bought or bred on Seasonal Shanty at any time, though it is discounted when it is available on other islands. Ffidyll is also obtainable via weekly [[Scratch Ticket|Scratch Tickets]] on Faerie Island, and has a chance of being obtained as a gift for recovering a lost account.''
+
+==Likes==
+{{MonsterLikes|Ffidyll|Pladdie|9|{{LikesIslands|Faerie Island}}|Clavavera|9|{{LikesIslands|Seasonal Shanty}}|Babayag Tower|15||Fuzzle Tree|13||Guitree|16|{{LikesIslands|mystery=true}}|}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Ffidyll|Boo'qwurm|{{LikesIslands|Seasonal Shanty}}|Rare Ffidyll|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|1,733
+|14|17|21|24|28|2,723
+|22|27|33|38|44|4,208
+|29|36|43|50|58|5,569
+|36|45|54|63|72|6,930
+|43|53|64|75|86|8,291
+|50|62|75|87|100|9,652
+|58|72|87|101|116|11,137
+|65|81|97|113|130|12,498
+|72|90|108|126|144|13,859
+|79|98|118|138|158|15,520
+|86|107|129|150|172|16,581
+|94|117|141|164|188|18,066
+|101|126|151|176|202|19,427
+|108|135|162|189|216|20,806
+|113|141|169|197|226|21,846
+|117|146|175|204|234|22,711
+|120|150|180|210|240|23,361
+|122|152|183|213|244|23,838
+|123|153|184|215|246|24,100
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Glaishur|1}}
+Also note that [[Seasonal Monsters]], like Ffidyll, cannot be zapped from [[Seasonal Shanty]].
+
+==Gallery==
+===In-Game===
+<gallery>
+FfidyllIdle.gif|[[Idle Animations|Idle animation]]
+MutedFfidyll.gif|[[Mute]]d Ffidyll
+Ffidyll Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 21 (Sticker Symphony).png|Sticker 21 (Sticker Symphony) (Sticker Symphony)
+Sticker 22 (Sticker Symphony).png|Sticker 22 (Sticker Symphony)
+Sticker 127 (Stick(l)er for Detail).png|Sticker 127 (Stick(l)er for Detail)
+Ffidyll Release Promo.jpg|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Ffidyll Concept Art.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Lucky Charms Food Parody.jpg|A ''[[wikipedia:Lucky Charms|Lucky Charms]]'' parody: Ffidyll's Gold
+</gallery>
+===Other===
+<gallery>
+Ffidyll Teaser.gif|Teaser
+Pop Quiz - Ffidyll (3.16.24).jpg|Ffidyll presenting the Monsterple Choice pop quiz
+Pop Quiz - Ffidyll (3.11.23).jpg|Ffidyll presenting another Monsterple Choice pop quiz
+Ffidyll spot the difference.jpg|Spot the difference
+Twitter Wallpaper 3.jpg|[[Seasonal Shanty]] wallpaper
+</gallery>
+
+==Notes==
+*Ffidyll's name is a play on the word "Fiddle", the instrument which it plays, as well as the term "idyll", which means something extremely happy, peaceful, picturesque, carefree, or lighthearted.
+**It may also be a play on the Welsh word for "Fiddle", "Ffidil", being pronounced almost identical to the Monster's name. This may be due to the Celtic theme of the Faerie Island and Monsters.
+*Ffidyll's ability to sniff out coins is similar to the abilities of the Niffler in the Harry Potter series, as part of the Wizarding World franchise.
+*Ffidyll's bio stating that its snout has inspired another "long-nosed facade" seems to be a nod to [[Floot Fly]]'s appearance. Additionally, the word facade can mean to have a “deceptive outward appearance", and since [[Floot Fly]] doesn't actually have a long nose (as it is just part of its mask), it could have been inspired by Ffidyll.
+**This makes Ffidyll the second Monster to be an inspiration to another, the first being [[Jellbilly]], who inspired [[Cybop]].
+**This is further implied in Ffidyll's breeding combination on Faerie Island, where Floot Fly is one of the parents.
+*Ffidyll's enhanced breeding time is 17 hours and 3 minutes, referencing the fact that Saint Patrick's Day is celebrated on March 17th (3/17).
+**Its maximum Coin income at Level 1 is 1,733, which may also be a reference to this.
+*Ffidyll's release added a new verse to Seasonal Shanty’s song, which is now the only verse that [[Yool]] does not play in. It also changed a few other verses of the song, adding [[Punkleton]] to the fourth verse and removing the [[Castle]] bass from the beginning of the fifth verse.
+*According to the Monster-Handlers, Ffidyll’s tracks are recorded live by Amelia Fraser, the wife of [[Seasonal Shanty]]’s composer, [[Tom Meikle]].
+*A group of Ffidylls is called a "Cèilidh".
+*In Cloverspell 2026, Ffidyll was mistakenly not discounted on Seasonal Shanty. It was instead set to be made available as if it was a limited time monster, causing it to flash in the Book of Monsters if not collected yet.
+
+{{Navbox Monsters|Seasonal|Aux}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Faerie Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Common Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[ru:Склеверипка]]

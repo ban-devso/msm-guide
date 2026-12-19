@@ -1,0 +1,156 @@
+{{Infobox Monster
+|title              = Yuggler
+|image              = Yuggler.png
+|element1           = Fire
+|element2           = Psychic
+|class              = Magical
+|egg                = {{Egg|Yuggler}}
+|msm portrait       = Yuggler
+|release date       = 2019-09-25
+|release version    = 2.3.2
+|island(s)          = {{IslandsList|Psychic Island|Magical Nexus|Mirror Psychic Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Bonkers|Floofy Nest|Wubbox Stockpile|Digger}}
+|liked by           = {{LikesList|Bonkers|Rare Yuggler|Epic Toe Jammer}}
+|orb incubation time= {{TransposeTime}}
+|transpose price coin= 2,000,000
+|buying price gem   = 150
+|selling price coin = 84,375
+|selling price shard= '''Nexus:'''<br>2,000
+|costumes           = {{CostumesList|Puzzle Solver}}
+|placement xp       = 5,000
+|monster names      = {{List|infobox=True|Asanana|Baoding|Chyme|Jnana|Jumblur|Mawkshaw|NuhMuhStay|Svara|Yohgi|Yugulah}}
+|first discovered   = miguel henrique
+|rare version       = {{Imagelink|Rare Yuggler}}
+}}
+{{Quote|Most can only dream of being sound of mind, body, and soul as the Yuggler. The serene yogi juggles metallic orbs to create distinct dings that soothe the troubled minds in its own proprietary form of deep Med-Ding-Tation. This ritual fortifies pupils with an unshakable fortitude, undeterred by any mishap, meltdown, or misadventure!|Monster Bio}}
+
+==Description==
+'''Yuggler''' is a Double-Element [[Magical Monsters|Magical Monster]] that is found on [[Psychic Island]] and [[Magical Nexus]]. It was added on September 25th, 2019, during [[version 2.3.2]]. It is best obtained by breeding [[Kayna]] and [[Theremind]]. By default, its breeding time is 9 hours long. As a Double-Elemental, Yuggler does not have a high Coin production. The [[Goals|Goal]] for placing your first Yuggler rewards the player with 25,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Yuggler is obtained by Transposing by spending 2,000,000 {{Coins}} once fed to level 18. Its Transposing time is 1 day, 3 hours long. Unlike Psychic Island, Yuggler does not produce currency on Magical Nexus.
+
+==Song==
+Audio Sample:
+[[File:Yuggler Memory Sample.mp3]]
+
+Instrument: Brake drum
+
+Yuggler produces a sound similar to a brake drum. On Psychic Island, it enters the song on verse two along with [[Tapricorn]] and [[Potbelly]].
+
+{{VSTHeader}}
+VST: PLAY<br/>
+Sound library: EastWest Stormdrum 2<br/>
+Path: Ethnic Metals<br/>
+Preset: Brake Drum
+
+==Breeding==
+'''Yuggler''' can be bred with the elements [[Fire]] ({{Fire}}) and [[Psychic]] ({{Psychic}}). The breeding combinations include:
+{{BreedingCombo|Kayna|Theremind}}
+Note that breeding a Double-Element Psychic Elemental is not a guaranteed success, as with all other Fire/Magical Double-Elementals.
+
+Yuggler can also be bred in a breeding failures. Some combinations that result in a Yuggler in a breeding failure include:
+{{BreedingCombo|Yuggler|Rare Yuggler}}
+(Best choice, 100% chance of a Yuggler if [[Rare Yuggler]] is unavailable)
+{{BreedingCombo|Yuggler|Gloptic}}
+(Good choice, very small chance of getting Gloptic. Can also result in [[Epic Theremind]] if available.)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Potbelly|Rooba}}
+{{UsedInBreeding/Entry|Potbelly|Rare Rooba}}
+{{UsedInBreeding/Entry|Toe Jammer|Periscorp}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Periscorp}}
+{{UsedInBreeding/Entry|Oaktopus|Gloptic}}
+{{UsedInBreeding/Entry|Oaktopus|Rare Gloptic}}
+{{UsedInBreeding/Entry|Tapricorn|Epic Phangler}}
+{{UsedInBreeding/Entry|Gloptic|Epic Theremind}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Yuggler|Bonkers|9||Floofy Nest|24||Wubbox Stockpile|20||Digger|15|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Yuggler|Bonkers||Rare Yuggler|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center;"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Yuggler|Puzzle Solver|MindBoggle}}||20 {{Diamonds}}||37,500 {{Coins}}<br>4 {{Shards}}||August 6th, 2025<br>{{Version|4.8.6}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 7|  8| 10| 12| 14|  430
+|11| 13| 16| 19| 22|  675
+|17| 21| 25| 29| 34|1,045
+|22| 27| 33| 38| 44|1,383
+|27| 33| 40| 47| 54|1,721
+|32| 40| 48| 56| 64|2,059
+|37| 46| 55| 64| 74|2,397
+|43| 53| 64| 75| 86|2,766
+|48| 60| 72| 84| 96|3,104
+|53| 66| 79| 92|106|3,442
+|58| 72| 87|101|116|3,780
+|63| 78| 94|110|126|4,118
+|69| 86|103|120|138|4,487
+|74| 92|111|129|148|4,825
+|79| 98|118|138|158|5,168
+|83|103|124|145|166|5,426
+|86|107|129|150|172|5,641
+|88|110|132|154|176|5,802
+|90|112|135|157|180|5,920
+|91|113|136|159|182|5,985
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Plixie|3}}
+{{ZappingEggs|Vessels|end=True|Flum Ox|2|Candelavra|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+YugglerIdle.gif|[[Idle Animations|Idle animation]]
+MutedYuggler.gif|[[Mute]]d Yuggler
+Yuggler Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 154 (Summery Stickers).png|Sticker 154 (Summery Stickers)
+</gallery>
+===Concept Art===
+<gallery>
+Yuggler Concept Art.png|Concept art
+</gallery>
+
+==Notes==
+*Yuggler's name is a portmanteau of juggler, Yogi, and possibly Yo-Ki.
+*Yuggler's design was inspired by some previously made concept art of an orange bat with a gaping mouth.
+*Yugglers can grow to be between 7 to 8 feet tall (according to Monster-Handler Matt in episode 48 of [[My Singing Monsters Live]]).
+
+{{Navbox Monsters|Magical|Double}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Fire Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Psychic Element]]
+[[Category:Psychic Island]]
+[[ru:Йоглер]]

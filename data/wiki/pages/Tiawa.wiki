@@ -1,0 +1,187 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Tiawa
+|image                = <gallery>
+Tiawa.png|Normal
+Tiawa (Vessel).png|Vessel
+</gallery>
+|element1             = Earth
+|element2             = Water
+|element3             = Cold
+|element4             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Tiawa}}
+|msm portrait         = Tiawa
+|release date         = 2022-08-03
+|release version      = 3.6.0 (288)
+|island(s)            = {{IslandsList|Light Island|Amber Island|Mirror Light Island}}
+|available            = Level 9
+|beds required        = 4 
+|size                 = 3 x 3
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Flowah|Whaddle|Woolabee|Gnarls|Cold Globe|Swurlee Tree|Spatial Sapling}}
+|liked by             = {{LikesList|Repatillo|Edamimi|Gnarls|Rare Tiawa|Rare Boskus|Rare Thrumble|Rare Tring|Rare Incisaur|Epic Glowl|Epic Sneyser|Epic Krillby|Epic Edamimi}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 300
+|buying price relics 2= '''Amber:'''<br>30
+|discount price relics= '''50% Off<br>(Light):'''<br>150
+|fill price gem       = 1,560
+|fill price wildcard  = 58
+|selling price coin   = 675,000<br>'''50% Off:'''<br>337,500 
+|selling price relic  = '''Amber:'''<br>15
+|costumes             = {{CostumesList|Flash Prance}}
+|placement xp         = 180,000
+|monster names        = {{List|infobox=True|Kweeny|Mallitt|Merinda|Oozoola|Ploom|Regi|Rexa|Roi|Xyla|Zafumi}}
+|first discovered     = luisjose20023l
+|rare version         = {{Imagelink|Rare Tiawa}}
+|epic version         = {{Imagelink|Epic Tiawa}}
+|dawn of fire version = {{Imagelink/DoF|Tiawa|Young}}
+}}
+{{Quote|Proven as a keen leader, the Tiawa's very presence suggests a soothing sageness. In the face of adversity, the queenly Quad simply flourishes its crown of planks, and undertakes any situation or challenge with the help of its noble hearts (it grows a second one alongside a second eye as it ages). For many years, Monsters have followed the knowledgeable beat of Tiawa's drumming digits as it crafts subtle melodies. Even today, Tiawa continues to give priceless counsel to anyone, and will for generations to come.|Monster Bio}}
+
+==Description==
+'''Tiawa''' is a Quad-Element [[Fire Monsters|Fire Monster]] that is found on [[Light Island]] and [[Amber Island]]. It was added alongside [[Candelavra]] on August 3rd, 2022, during [[Version 3.6.0 (288)|version 3.6.0]]. As a Quad-Element Fire Monster on a Magical Island, Tiawa is only available at select times. When available, it is obtained by purchasing in the Market for 300 {{Relics}}. By default, its incubation time is 1 day and 16 hours long. Tiawa has a high Coin production on Light Island, comparable to [[Yelmut]] and [[Blow't]]. The [[Goals|Goal]] for placing your first Tiawa rewards the player with 100,000 Coins ({{Coins}}) and 4 Relics ({{Relics}}).
+
+On [[Amber Island]], Tiawa is only available at select times. When available, it is obtained by purchasing in the Market for 30 {{Relics}} as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Fire Quad-Elemental, Tiawa has an excellent Relic production.
+
+Unlike in [[My Singing Monsters: Dawn of Fire]], Tiawa ''cannot'' be obtained through breeding.
+
+==Song==
+Audio Sample: [[File:Tiawa Memory Sample.mp3]]
+
+Instrument: Marimba
+
+Like its [[Tiawa/DoF|Dawn of Fire counterpart]], Tiawa plays a marimba with an occasional trill. On [[Amber Island]], it plays alongside [[Woolabee]] and [[PongPing]], in both the first verse with [[Wynq]] and the second verse with [[Flowah]].
+
+On [[Light Island]], it plays alongside [[Fluoress]], [[Furcorn]], and the [[Dipsters]], as well as near the end of the song with [[Yelmut]], [[Drummidary]], and [[Pluckbill]].
+
+On [[Mirror Light Island]], it plays in verses with [[TooToo]], [[Boskus]], and [[Potbelly]], and cuts out right before the very end.
+
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest Hollywood Orchestral Percussion Diamond<br>
+Path: Wood<br>
+Presets: Marimba Rolls and Marimba Lite
+
+==Likes==
+{{MonsterLikes|Tiawa|Flowah|9||Whaddle|9|{{LikesIslands|Amber Island}}|Woolabee|9|{{LikesIslands|Amber Island}}|Gnarls|9|{{LikesIslands|Amber Island|mystery=true}}|Cold Globe|16|{{LikesIslands|Light Island}}|Swurlee Tree|17|{{LikesIslands|Light Island}}|Spatial Sapling|21|{{LikesIslands|Light Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Tiawa's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Tiawa's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Tiawa|Repatillo|{{LikesIslands|Amber Island}}|Edamimi|{{LikesIslands|Amber Island}}|Gnarls|{{LikesIslands|Amber Island}}|Rare Tiawa||Rare Boskus|{{LikesIslands|Amber Island}}|Rare Thrumble|{{LikesIslands|Amber Island}}|Rare Tring|{{LikesIslands|Amber Island}}|Rare Incisaur|{{LikesIslands|Amber Island}}|Epic Glowl|{{LikesIslands|Amber Island}}|Epic Sneyser|{{LikesIslands|Amber Island}}|Epic Krillby|{{LikesIslands|Amber Island}}|Epic Edamimi|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Tiawa|Flash Prance|SkyPainting}}||30 {{Diamonds}}||56,250 {{Coins}}<br>1 {{Relics}}||June 26th, 2024<br>{{Version|4.3.2}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Pladdie|1|PomPom|5|Bowgart|5|Floogull|1|Wynq|2|Spytrap|1|Quibble|7|Maw|7|Phangler|4|Peckidna|2|Pluckbill|2|Kayna|2}}
+{{DiamondFilling|Amber|1,560|58}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Light Island====
+{{IncomeTable|Coins
+|17|21|25|29|34|21,967
+|27|33|40|47|54|34,520
+|42|52|63|73|84|53,349
+|56|70|84|98|112|70,609
+|70|87|105|122|140|87,869
+|84|105|126|147|168|105,129
+|98|122|147|171|196|122,389
+|113|141|169|197|226|141,218
+|127|158|190|222|254|158,478
+|141|176|211|246|282|175,738
+|155|193|232|271|310|192,998
+|169|211|253|295|338|210,258
+|184|230|276|322|368|229,087
+|198|247|297|346|396|246,347
+|212|265|318|371|424|263,838
+|223|278|334|390|446|277,030
+|232|290|348|406|464|288,000
+|239|298|358|418|478|296,237
+|244|305|366|427|488|302,280
+|247|308|370|432|494|305,605
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.96|2.45|2.94|3.43|3.92|2
+|2.10|2.63|3.15|3.68|4.20|2
+|2.17|2.71|3.26|3.80|4.34|3
+|2.25|2.81|3.38|3.94|4.50|3
+|2.33|2.91|3.50|4.08|4.66|3
+|2.41|3.01|3.62|4.22|4.82|3
+|2.49|3.11|3.74|4.36|4.98|3
+|2.58|3.23|3.87|4.52|5.16|3
+|2.67|3.34|4.01|4.67|5.34|3
+|2.76|3.45|4.14|4.83|5.52|3
+|2.86|3.58|4.29|5.01|5.72|3
+|2.96|3.70|4.44|5.18|5.92|3
+|3.07|3.84|4.61|5.37|6.14|4
+|3.17|3.96|4.76|5.55|6.34|4
+|3.28|4.10|4.92|5.74|6.56|4
+|3.40|4.25|5.10|5.95|6.80|4
+|3.52|4.40|5.28|6.16|7.04|4
+|3.64|4.55|5.46|6.37|7.28|4
+|3.77|4.71|5.66|6.60|7.54|4
+|3.90|4.88|5.85|6.83|7.80|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+TiawaIdle.gif|[[Idle Animations|Idle animation]]
+MutedTiawa.gif|[[Mute]]d Tiawa
+Tiawa Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 107 (Summery Stickers).png|Sticker 107 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Tiawa Carpenter.jpg|Tiawa Carpenter, replacing Sabrina Carpenter in the [[Fyre Oasys Festyval]].
+Sleepytiawa.png|The :sleepytiawa: emoji from the My Singing Monsters Official Discord Server
+Peak.gif|Tiawa crying tears of joy with 'Peak!' above its head (A sticker from the My Singing Monsters Official Discord Server)
+</gallery>
+
+==Notes==
+*Tiawa's name is a corruption of the word [[wikipedia:Tiara|tiara]].
+*Tiawa was released on the same day as [[Candelavra]] and the [[Epic Wubbox]]es for [[Water Island|Water]] and [[Earth Island]].
+*One of its eyes is slightly smaller than the other, which is not seen in DoF. This may be referencing the fact that it grows a second eye, and thus is less developed, however, it could also just be a visual error.
+*Early on, this Monster was going to be called "Xylimba" (a portmanteau of "xylophone" and "marimba"). This name was decided against after the Monster-Handlers realized that only a ''few'' people knew how to pronounce it.
+*Tiawa is the first and only Monster to have the [[Water Element]] on [[Light Island]].
+**It's also one of the only two Monsters to have the [[Earth Element]] on Light Island, the other being [[Drummidary]].
+*If Tiawa had the “Flash Prance” costume on Amber Island, its hind leg would disappear during its playing animation. This bug has since been fixed.
+*Tiawa and [[Drummidary]] both inhabit the same Islands, even in [[My Singing Monsters: Dawn of Fire|Dawn of Fire]].
+
+{{Navbox Monsters|Fire|Quad}}
+[[Category:Fire Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Amber Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Common Monsters]]
+[[Category:Unbreedable]]
+[[Category:Light Island]]
+[[Category:4 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Диадама]]

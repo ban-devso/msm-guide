@@ -1,0 +1,269 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Syncopite
+|image                 = <gallery>
+Syncopite.png|Reborn
+Syncopite (Dormant).png|Dormant
+</gallery>
+|msm portrait          = Syncopite
+|release date          = 2018-07-26
+|release version       = 2.2.1
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=11}}
+|buying price keys     = 11
+|discount price keys   = '''60% Off:'''<br>4
+|fill price gem        = 6,960
+|fill price wildcard   = 174
+|selling sleeping      = 34,000
+|selling awake         = 907,605
+|placement xp          = 1
+|limit                 = 5<br>(Shared with Adults)
+|monster names         = {{List|infobox=True|Bezel|Brimm|Chip|Choy|Hedron|Jewelius|Quortez|Rundle|Shaardz|Stann}}
+|first discovered      = ! pnctdn !
+|adult version         = {{Imagelink|Adult Syncopite}}
+|dawn of fire version  = {{Imagelink/DoF|Syncopite}}
+}}
+{{Quote|Syncopite is a [[Diamonds|Diamond]] in the rough: unpolished and unrefined, yet glistening with an immense potential concealed inside its crude frame. The rugged [[Celestials|Celestial]] has a surprisingly magnetic personality, capable of uniting its fellow Monsters and forging rock-solid friendships. Unfortunately, this inherent magnetism can be troublesome for the mineralized Monster, whose thoughts are frequently interrupted by the sudden collision of stones against its crystalline cranium.|Monster Bio}}
+
+==Description==
+'''Syncopite''' is a [[Celestial Monsters|Celestial Monster]] representing the [[Crystal Element]] and the month of May. It was added on July 26th, 2018, during [[version 2.2.1]]. Syncopite is obtained by being purchased in the [[Market]] for 11 Keys ({{Keys}}) as an inactive statue, which can be revived by zapping all required Monster eggs into it. It has the same Currency production rate as the other young Celestial Monsters. The [[Goals|Goal]] for placing your first Syncopite rewards the player with 11 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Samples:
+[[File:Syncopite Memory Sample.mp3]]
+
+Instrument: Synthesized drum kit
+
+Syncopite's song is a series of rhythmic beats and a hi-hat type sound.
+
+{{VSTHeader}}
+
+DAW: Cubase<br>
+Loops & Samples Set: Drum Loop Expansion<br>
+Loop: 08 90.5 Drums
+
+==Reviving==
+The allotted time to fill a Syncopite in order to activate is 11 days. If the inventory is not completed in the time, the Syncopite resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Shellbeat|2|Reedling|4|Spunge|6|Scups|3|Pummel|4|Dandidoo|6|Quibble|6|Cybop|3|Shrubb|2|Oaktopus|5|Fwog|10|Tweedle|6|Potbelly|12|Noggin|75|Toe Jammer|30}}
+{{DiamondFilling|Celestial|6,960|174}}
+
+==Income==
+Syncopite, like all other Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), and Shards ({{Shards}}), but at no specified rate, although always less than a day. Multiple Syncopites may produce any of these Currencies independently from each other.
+
+==Strategy==
+Players with high level Monsters and permanent Wishing Torches should avoid using a breeding combination of a Four-Element and a Three-Element Monsters to get a Three-Element Monster egg, because the chances of obtaining an Ethereal Monster that will block the Breeding Structure for a long time are high. Unless a respective Rare Monster is available, it is better to breed Three-Element Monster with another 1, 2 or 3-Element Monster consumed by Syncopite. Here is a possible strategy listed below:
+
+*This strategy requires all 5 Natural and Mirror Islands, the Fire Islands, and the Magical Islands.
+*All or no Breeding Structures are assumed to be Enhanced in order to synchronize new breeding starts.
+*Each column is 2 hours (or 1 hr 30 mins with Enhanced Breeding Structures).
+*For Monsters with a breeding time shorter than one column, multiples are listed.
+*It takes slightly more than 1 day, less than a tenth of the Syncopite's time limit (11 days).
+*The reason why the Triple-Element Monsters are at the end of the chart is because the breeding happens during your sleep.
+*Before you start the breeding process on Cold and Plant Islands, use 8 Breeding Structures on those Islands to continuously breed Toe Jammers in a cycle.
+{|class="mw-collapsible mw-collapsed center fandom-table"
+!colspan="12"|<b>Breeding Table</b>
+|-
+|2h<br>(1h 30m)||4h<br>(3h)||6h<br>(4h 30m)||8h<br>(6h)||10h<br>(7h 30m)||12h<br>(9h)||14h<br>(10h 30m)||16h<br>(12h)||18h<br>(13h 30m)||20h<br>(15h)||22h<br>(16h 30m)||24h<br>(18h)
+|-
+!colspan="12"|Plant Islands
+|-
+|colspan="4"|{{Image|Oaktopus|size=30px}}
+|colspan="2"|
+|colspan="6"|{{Image|Pummel|size=30px}}
+|-
+|colspan="4"|{{Image|Oaktopus|size=30px}}
+|colspan="2"|
+|colspan="6"|{{Image|Pummel|size=30px}}
+|-
+|colspan="4"|{{Image|Oaktopus|size=30px}}
+|colspan="2"|
+|colspan="6"|{{Image|Pummel|size=30px}}
+|-
+|colspan="6"|
+|colspan="6"|{{Image|Pummel|size=30px}}
+|-
+!colspan="12"|Cold Islands
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Quibble|size=30px}}
+|
+|colspan="6"|{{Image|Spunge|size=30px}}
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Quibble|size=30px}}
+|
+|colspan="6"|{{Image|Spunge|size=30px}}
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Dandidoo|size=30px}}
+|
+|colspan="6"|{{Image|Spunge|size=30px}}
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Dandidoo|size=30px}}
+|
+|colspan="6"|{{Image|Spunge|size=30px}}
+|-
+!colspan="12"|Air Islands
+|-
+|colspan="2"|{{Image|Tweedle|size=30px}}
+|colspan="4"|{{Image|Cybop|size=30px}}
+|colspan="6"|{{Image|Scups|size=30px}}
+|-
+|colspan="2"|{{Image|Tweedle|size=30px}}
+|colspan="4"|{{Image|Cybop|size=30px}}
+|colspan="6"|{{Image|Scups|size=30px}}
+|-
+|colspan="2"|{{Image|Tweedle|size=30px}}
+|colspan="4"|{{Image|Cybop|size=30px}}
+|colspan="6"|{{Image|Scups|size=30px}}
+|-
+|colspan="2"|{{Image|Tweedle|size=30px}}
+|colspan="10"|
+|-
+!colspan="12"|Water Islands
+|-
+|colspan="12"|{{Image|Shellbeat|size=30px}}
+|-
+|colspan="12"|{{Image|Shellbeat|size=30px}}
+|-
+|colspan="4"|{{Image|Quibble|size=30px}}
+|colspan="2"|
+|colspan="6"|{{Image|Spunge|size=30px}}
+|-
+|colspan="4"|{{Image|Quibble|size=30px}}
+|colspan="2"|
+|colspan="6"|{{Image|Spunge|size=30px}}
+|-
+!colspan="12"|Earth Islands
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Dandidoo|size=30px}}
+|
+|colspan="6"|{{Image|Reedling|size=30px}}
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Dandidoo|size=30px}}
+|
+|colspan="6"|{{Image|Reedling|size=30px}}
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Dandidoo|size=30px}}
+|
+|colspan="6"|{{Image|Reedling|size=30px}}
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Dandidoo|size=30px}}
+|
+|colspan="6"|{{Image|Reedling|size=30px}}
+|-
+!colspan="12"|Fire Haven
+|-
+|colspan="4"|{{Image|Shrubb|size=30px}}
+|colspan="8"|
+|-
+|colspan="4"|{{Image|Shrubb|size=30px}}
+|colspan="8"|
+|-
+!colspan="12"|Fire Oasis
+|-
+|colspan="2"|{{Image|Tweedle|size=30px}}
+|colspan="4"|{{Image|Quibble|size=30px}}
+|colspan="6"|
+|-
+|colspan="2"|{{Image|Tweedle|size=30px}}
+|colspan="4"|{{Image|Quibble|size=30px}}
+|colspan="6"|
+|-
+!colspan="12"|Light Island
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="11"|
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="11"|
+|-
+!colspan="12"|Psychic Island
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Oaktopus|size=30px}}
+|colspan="7"|
+|-
+|{{Image|Potbelly|size=30px}}
+|colspan="4"|{{Image|Oaktopus|size=30px}}
+|colspan="7"|
+|-
+!colspan="12"|Faerie Island
+|-
+|colspan="12"|<i>Use this Island for zapping Noggin eggs</i>
+|-
+!colspan="12"|Bone Island
+|-
+|{{Image|Fwog|size=30px}}<sub>x4</sub>
+|{{Image|Fwog|size=30px}}
+|colspan="10"|
+|-
+|{{Image|Fwog|size=30px}}<sub>x4</sub>
+|{{Image|Fwog|size=30px}}
+|colspan="10"|
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+SyncopiteIdle.gif|[[Idle Animations|Idle animation]]
+SyncopiteRevival.gif|Revive animation
+MutedSyncopite.gif|[[Mute]]d Syncopite
+Syncopite Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 133 (Sticker Symphony).png|Sticker 133 (Sticker Symphony)
+Sticker 70 (Stick(l)er for Detail).png|Sticker 70 (Stick(l)er for Detail)
+</gallery>
+
+====Promotions====
+<gallery>
+Syncopite Release Promo.png|Release Promo
+Syncopite Lucky Star Sale Promo (May 2021).jpg|Lucky Star 2021 Promotion
+Syncopite Lucky Star Sale Promo (May 2022).jpg|Lucky Star 2022 Promotion (Updated Celestial Sigil)
+Syncopite Lucky Star Sale Promo (May 2024).png|Lucky Star 2024 Promotion (Sales from this point on are 60% off instead of 20% off)
+Syncopite Last Chance Sale Promo (May 2021).jpg|Last Chance 2021 Promotion
+Syncopite Last Chance Sale Promo (May 2022).jpg|Last Chance 2022 Promotion (Updated Celestial Sigil)
+</gallery>
+===Concept Art===
+<gallery>
+Young Syncopite Concept Art.png|Concept Art
+</gallery>
+
+===Other===
+<gallery>
+Syncopite Teaser.jpg|Teaser
+</gallery>
+
+==Notes==
+*Syncopite's name comes from "Sinciput," the scientific name for the forehead, [[Wikipedia:Syncopation|syncopation]], and -ite, a suffix that's usually used in the scientific names of minerals. It could also be based on "Cinco," which is the Spanish word for five, in which Syncopite represents the fifth month of the year, May.
+*Syncopite was first teased in the YouTube video, [https://m.youtube.com/watch?v=b4EoblnRslo The Preposterous Case Of The Pesky Prankster].
+*It, like all Celestials that represent an Ethereal Element, requires all of the Natural Monsters from its respective Ethereal's Island - in this case being [[Water Island]].
+**It was also the first Ethereal Celestial to be brought to the main game.
+*Syncopite requires the most eggs of a single Monster out of any Celestial, at 75 [[Noggin]]s.
+*Syncopite "was the result of the Primordial Cosmic Hush being compressed and collapsing under its own weight to form a dense luminous mass."
+*Syncopite can control time.{{Cite}}
+*Prior to [[Version History#Version 5.0.0|version 5.0.0]], all Celestials cost Diamonds in the Market. Syncopite's price was 90 Diamonds ({{Diamonds}}).
+**The goal reward for placing your first of each Celestial was also a different amount of Diamonds, Syncopite's being 25 Diamonds ({{Diamonds}}).
+
+{{Navbox Monsters|Celestial|Young}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Crystal Element]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Синкопит]]
+[[Category:Common Monsters]]

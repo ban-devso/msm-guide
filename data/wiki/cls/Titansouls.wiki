@@ -1,0 +1,182 @@
+{{LinkToCategory}}
+{{Infobar Update|Info on cost of linking/unliking Monsters}}
+{{Infobox Element
+|title                 = Titansouls
+|image                 = <gallery>
+Titansouls.png|Monsters
+Titansouls (Inactive).png|Inactive 
+Titansoul Element.png|Element
+</gallery>
+|imagecaption = Type: Titansoul
+|available             = After completing [[Earth Island]] [[Colossal Conundra|Colossal Conundrum]]
+|island(s)             = {{IslandsList|Light Island|Psychic Island|Faerie Island|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island}}{{IslandsList|upcoming=true|Bone Island|Mirror Bone Island}}
+}}
+{{Quote|This strange object defies conventional classification. Grown from a humble seedpod delivered from Beyond, it at once resembles a gigantic flower bud that has yet to bloom, and a chrysalis inside which... well, no one quite knows what's in there. It certainly looks like it belongs on this Magical Island - its color scheme and aesthetic make it look right at home among the rocks, trees and landscape of the resident Titan. An energy signature that is equal parts recognizable and alien seems to emanate from the bud, calling out to the diverse Monsters who observe from a distance and endlessly speculate about what it could be. There's no doubt that it's captured the 'soul' of the island, but perhaps in this case, that expression is more than figurative...
+Gather some intrepid Monster volunteers and see what happens when you establish a 'Soul Link' with this strange object!|Inactive Titansoul Bio}}
+
+==Description==
+'''Titansouls''' are a [[Classes|Class]] of [[Monsters]] in [[My Singing Monsters (game)|My Singing Monsters]] added on October 9th, 2024, during [[version 4.5.0]]. Purchased as an inactive Titansoul, they must be activated by increasing their Soul'er Power, which can be done by linking the Titansoul with other Monsters. They become available to buy in the market on their respective island after the player completes the Earth Island [[Colossal Conundra|Colossal Conundrum]].
+
+The Titansouls have an unique way of making music: They manipulate the environment around them. More parts of their song are unlocked as their Soul'er Power increase (as in the diamond shaped segments of the meter within the Soul'er Power menu), with each of them having 4 different tracks.
+
+==Soul'er Power==
+[[File:Titansoul Soul'er Power Menu.png|thumb|Soul'er Power menu]]
+
+Soul'er Power is a mechanic exclusive to the Titansouls. The Titansouls can be "Soul Linked" to up to twelve unique Monsters: four Commons (excluding the [[Dipsters]]), four Rares and four Epics. When a Monster is Soul Linked, it will stop producing Coins as normal, but will instead generate one of various currencies (see below), and will also contribute Soul'er Power to the Titansoul equal to its Coin production rate.
+
+Players can link and unlink a Monster to a Titansoul for free once per day. Further links or unlinks in a single day will cost an increasing amount of currency. The second link and unlink in a day will cost 10,000 [[Coins]] ({{Coins}}), the third will cost 100,000 Coins ({{Coins}}), the fourth will cost 5 [[Diamonds]] ({{Diamonds}}), and each past the fourth will cost an additional 5 Diamonds ({{Diamonds}}). Costs reset at 10 AM Eastern Standard Time.
+
+Once a Monster is linked to the Titansoul, it will awaken and start contributing to the song. When further milestones are reached in Soul'er Power, the Titansoul will start to contribute more to the song. At full Soul'er Power (reached when the total Coin rate of Monsters linked to the Titansoul is equal to 2,801 or more), the Island's Titan will awaken, but only if all 12 Soul Link slots are filled. The Titan will stay awake even if Soul Links are removed.
+
+===Currencies===
+
+{| class="mw-collapsible fandom-table"
+|+
+!Reward
+!Amount/Duration
+|-
+|Shards {{Shards}}
+|A percentage of Soul'er Power. At full Soul'er Power (2,801+ Coins/second linked), the reward ranges from 60% to 100%, lower Soul'er Power may have a lower range.<sup>*</sup>
+|-
+|Coins {{Coins}}
+|~4.5x - ~7.5x Soul'er Power<sup>*</sup>
+|-
+|[[Costumes|Costume]] breeding chance boost
+|50%, 24 hours
+|-
+|Reduced [[Bakery]] time boost
+|10%, 24 hours
+|-
+|Reduced Breeding time boost
+|25%, 24 hours
+|-
+|Reduced Incubation time boost
+|25%, 24 hours
+|}
+<sup>* These numbers are the subject of ongoing research</sup>
+
+<small>Note: Although the same boost item has yet to be observed to pop up as a reward twice at the same time (e.g. two Monsters both having a Breeding time boost available), on occasion you may encounter a situation where after collecting a Boost, you may recieve another one of the same kind before the current one expires (e.g. you collect a Titansoul Boost and less than 24 hours and another of the same type is generated, or obtain another of the same type of Boost from the Clubbox). In such a scenario, collecting that second Boost will add its duration to the active Boost.</small>
+
+==List of Titansouls==
+{| class="article-table" style="text-align:center; white-space:nowrap; width:100%"
+|-
+! scope="col" style="text-align:center;" |Monster
+! scope="col" style="text-align:center;" |Inactive Form
+! scope="col" style="text-align:center;" |Level
+! scope="col" style="text-align:center;" |Beds
+! scope="col" style="text-align:center;" |Size
+! scope="col" style="text-align:center;" |Cost
+! scope="col" style="text-align:center;" |Source(s)
+! scope="col" style="text-align:center;" |Incubation Time
+! scope="col" style="text-align:center;" |Island(s)
+|-
+| scope="col" style="text-align:center;" |{{ImagelinkElements|Phosphoran Phlox|size=75px}}
+|{{Image|Phosphoran Phlox|Inactive}}
+|N/A
+|10
+|{{SizeLookup|Phosphoran Phlox}}
+|10,000,000 {{Coins}}
+| rowspan="3" |Available in the Market<br>after completing the<br>[[Earth Island]]<br>Colossal Conundrum
+|{{TimeLookup|Phosphoran Phlox}}
+|{{IslandsList|Light Island|Mirror Light Island}}
+|-
+| scope="col" style="text-align:center;" |{{ImagelinkElements|Cruv'laaphtian Crocus|size=75px}}
+|{{Image|Cruv'laaphtian Crocus|Inactive}}
+|N/A
+|10
+|{{SizeLookup|Cruv'laaphtian Crocus}}
+|10,000,000 {{Coins}}
+|{{TimeLookup|Cruv'laaphtian Crocus}}
+|{{IslandsList|Psychic Island|Mirror Psychic Island}}
+|-
+| scope="col" style="text-align:center;" |{{ImagelinkElements|Faesoddoid Fungus|size=75px}}
+|{{Image|Faesoddoid Fungus|Inactive}}
+|N/A
+|10
+|{{SizeLookup|Faesoddoid Fungus}}
+|10,000,000 {{Coins}}
+|{{TimeLookup|Faesoddoid Fungus}}
+|{{IslandsList|Faerie Island|Mirror Faerie Island}}
+|}
+
+==Bone Island Titansoul==
+''Main Article: [[Upcoming Features]]''
+
+With the introduction of the Titansouls in October 2024, one last Titansoul will follow and arrive on [[Bone Island]] in a future update. It will have 4 different unlockable sounds.
+{| class="article-table" style="white-space: no wrap width:100%" text-align:center;"
+! colspan="1" |Upcoming Titansoul
+|-
+|<center>{{Bone Island|size=80px}}</center><br>Bone Titansoul<br>(Titan Name: Necrull) 
+|}
+It should be noted that, while not mentioned above, it is unknown whether [[Magical Sanctum]] will be getting a respective Titansoul added or not.
+
+==Gallery==
+===General===
+<gallery>
+Titansouls Wordmark.png|Wordmark
+Titansouls Release Promo.png|Release Promo
+Costume Boost Collection Icon.png|The collection icon for the Costume Boost
+Bakery Boost Collection Icon.png|The collection icon for the Bakery Boost
+Breeding Boost Collection Icon.png|The collection icon for the Breeding Boost
+Incubation Boost Collection Icon.png|The collection icon for the Incubation Boost
+Titansoul Costume Boost Pop-Up.png|The pop-up for the Costume Boost
+Titansoul Bakery Boost Pop-Up.png|The pop-up for the Bakery Boost
+Titansoul Breeding Boost Pop-Up.png|The pop-up for the Breeding Boost
+Titansoul Incubation Boost Pop-Up.png|The pop-up for the Incubation Boost
+Hide Links Button.png|Hide Links button
+Show Links Button.png|Show Links button
+Link Button.png|Link button
+Open Button (Titansoul).png|Open button
+Close Button (Titansoul).png|Close button
+Sticker 161 (Stick(l)er for Detail).png|Sticker 161 (Stick(l)er for Detail)
+Sticker 169 (Stick(l)er for Detail).png|Sticker 169 (Stick(l)er for Detail)
+Sticker 176 (Stick(l)er for Detail).png|Sticker 176 (Stick(l)er for Detail)
+</gallery>
+===Soulmates Stickers===
+<gallery>
+Sticker 161 (Summery Stickers).png|Sticker 161
+Sticker 162 (Summery Stickers).png|Sticker 162
+Sticker 163 (Summery Stickers).png|Sticker 163
+Sticker 164 (Summery Stickers).png|Sticker 164
+Sticker 165 (Summery Stickers).png|Sticker 165
+Sticker 166 (Summery Stickers).png|Sticker 166
+Sticker 167 (Summery Stickers).png|Sticker 167
+Sticker 168 (Summery Stickers).png|Sticker 168
+Sticker 169 (Summery Stickers).png|Sticker 169
+Sticker 170 (Summery Stickers).png|Sticker 170
+</gallery>
+==Notes==
+*Titansouls seem to mix the functionalities of the [[Wubbox]] and [[Coloss-Eye|Coloss-Eyes]], albeit with unique twists:
+**The Soul-linking mechanic of Titansouls is similar to the Boxing mechanic of the Wubbox, alongside both being 4x4 in size and have both inactive and active forms.
+**The process of linking Monsters to the Titansoul to unlock parts of the song and eventually wake up the Island's Titan is similar to the the process of collecting [[Colossal Conundra|Conundrum]] pieces to eventually activate a Coloss-Eye and wake up an Island's [[Colossals|Colossal]].
+*The Titansouls Wordmark's color scheme greatly resembles [[Rare Monculus]]' color scheme. It's unknown if this is purely coincidental or not.
+*The Titansoul Element is the first and currently only sigil to not have a circular border, instead being a diamond. 
+**The difference in border shape is also reflected in its Monster Egg shape, bearing a rhomboid shape instead of using a round base like most other Monster eggs.
+***Wubboxes also have atypically-shaped eggs, being cubes. Their similarity of both having geometric eggs instead of round ones may have been deliberate to reinforce the similarities between the Titansouls and the Wubbox, with both requiring other monsters to power them.
+*There was a 2-year gap between the release of the Titansoul Element and the Element that preceded it, the [[Dream Element]]. 
+**There was also a 5-year gap between the release of the Titansoul Class and the Class that preceded it (not counting sub-classes like Dreamythicals and Aux-Seasonals), the [[Magical Monsters|Magicals]].
+
+*The first two Titansoul's names seem to come from an aliteration from the titan host's name, mixing the Titan name's first 2 letters with a real life flower family that begins or has a relationship with the titan's name. '''Ph'''''osphora'' - '''Ph'''''osphoran'' '''Ph'''lox, '''Cr'''''uv'laapht'' - '''Cr'''''uv'laaphtian'' '''Cr'''ocus.
+**This is not the case with the release of [[Faesoddoid Fungus]], which broke the trend. It is unknown if Necrull will follow this trend.
+<nowiki/>
+*The term "Soul'er Power" is a play on "[https://en.wikipedia.org/wiki/Solar_power?useskin=vector Solar Power]".
+*Titansouls are the only Monsters in the game to:
+**Be unable to be sold when placed.
+***The Help menu of Titansouls says that ''"Titansouls cannot be sold. After all, selling a soul can have grave consequences!"'' 
+**Make different noises the more progress is made on every Island it's on.
+***[[Epic Wubbox]] also shares this trait, but only on [[Gold Island]].
+**Directly influence the appearance of an Island when playing its part.
+**Appear on the Common, Rare, and Epic [[Book of Monsters]] pages, while not having 'Rare' or 'Epic', respectively, in its name and not being a special [[Dipster]].
+**Be unable to be [[Biggify|biggified]].
+*The handlers sometimes do art jams where everyone tries to come up with a bunch of concepts, Paironormals and Titansouls in particular underwent such a process.
+*You must fill a segment in the Soul Link menu completely ''and'' have a small amount of power in the next segment to unlock the next track.
+*Prior to an update, the button to open and close the Titans' eyes used the same design as the button to open and close the [[Colossals]]' eyes.
+
+{{Navbox Classes|Common}}{{Navbox Elements|Other}}
+[[ru:Души Титанов]]
+[[Category:Titansouls| ]]
+[[Category:Light Island]]
+[[Category:Psychic Island]]
+[[Category:Faerie Island]]
+[[Category:Classes]]
+[[Category:Elements]]

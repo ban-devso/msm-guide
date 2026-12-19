@@ -1,0 +1,137 @@
+{{Infobox Monster
+|title                 = Rare Cybop
+|image                 = Rare Cybop.png
+|element1              = Air
+|element2              = Earth
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|Rare Cybop}}
+|msm portrait          = Rare Cybop
+|release date          = 2014-12-05
+|release version       = 1.3.1
+|island(s)             = {{IslandsList|Air Island|Water Island|Earth Island|Gold Island|Fire Haven|Mirror Air Island|Mirror Water Island|Mirror Earth Island}}
+|available             = Level 7
+|beds required         = 2
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Cybop|Babayag Tower|Meldablend|Flappy Flag}}
+|liked by              = {{LikesList|Tweedle|Reebro|Epic PomPom}}
+|buying price gem      = 40
+|buying price starpower= 1,500
+|discount price starpower= '''50% Off:'''<br>750
+|selling price coin    = 30,000
+|placement xp          = 3,250
+|monster names         = {{List|infobox=True|B'hold|Bronlonius|Chevalier|Chrimp|Chup|Eldritch|Gornn|Jumbu|Krake|Marty|Nebucharonious|Phuel|Thrust|Tuhnn|Velika|Vorr}}
+|first discovered      = Wubboxonator #1
+|regular version       = {{Imagelink|Cybop}}
+|epic version          = {{Imagelink|Epic Cybop}}
+}}
+{{Quote|Common [[Cybop]]s might idolize the [[Ethereal Monsters|Ethereal]] [[Jellbilly]], but the Rare Cybop is no such admirer! It stalwartly marches (or hovers) to the beat of a different drum, transfiguring its mechanical body to match ancient cave drawings of [[Cybop/DoF|early Cybops]]. Non-conformity comes with a price, though: the jostling of its twin engines sometimes results in motion sickness, hence its greenish complexion.|Monster Bio}}
+
+==Description==
+'''Rare Cybop''' is a Double-Element [[Rare Monsters|Rare Monster]]. It was added on December 5th, 2014, during [[version 1.3.1]]. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding [[Tweedle]] and [[Noggin]], or by purchasing from the [[StarShop]]. By default, its breeding time is 10 hours and 30 minutes long. Although a Rare Monster, Rare Cybop does not have a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Cybop''' can be bred the same way as a Common [[Cybop]]. The combination is:
+{{BreedingCombo|Tweedle|Noggin}}
+
+Any kind of breeding attempt which includes a Common Cybop may fail, and give a Rare Cybop as a result instead of the Common Cybop. This includes all of the breeding combinations that can't ever work in the usual way.
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Cybop and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Cybop is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|Rare Cybop|Cybop|7||Babayag Tower|15||Meldablend|5||Flappy Flag|9|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare Cybop|Tweedle||Reebro|{{LikesIslands|Air Island}}|Epic PomPom|{{LikesIslands|Air Island|Earth Island}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|6|7|9|10|12|375
+|10|12|15|17|20|600
+|15|18|22|26|30|900
+|20|25|30|35|40|1,200
+|25|31|37|43|50|1,500
+|30|37|45|52|60|1,800
+|35|43|52|61|70|2,100
+|40|50|60|70|80|2,400
+|45|56|67|78|90|2,700
+|50|62|75|87|100|3,000
+|55|68|82|96|110|3,300
+|60|75|90|105|120|3,600
+|65|81|97|113|130|3,900
+|70|87|105|122|140|4,200
+|75|93|112|131|150|4,500
+|78|97|117|136|156|4,725
+|81|101|121|141|162|4,914
+|84|105|126|147|168|5,061
+|86|107|129|150|172|5,162
+|86|107|129|150|172|5,214
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Whajje|4|Rare Pixolotl|4|Rare Gheegur|3|Rare Blipsqueak|3}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Torrt|2|Adult Attmoz|2}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Cybop is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareCybopIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareCybop.gif|[[Mute]]d Rare Cybop
+Rare Cybop Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Cybop Release Promo.png|Release Promo
+Rare Solo Rare Cybop 2018 Sale Promo.png|Rare solo 2018 promo
+Rare Solo Rare Cybop 2020 Sale Promo.png|Rare solo 2020 promo
+Rare Trio Rare Cybop, Bowgart, Boskus 2023.png|Rare Trio featuring Rare Cybop, Rare Bowgart, and Rare Boskus
+</gallery>
+
+===Concept Art===
+<gallery>
+Cybop Concept Art.jpeg|Cybop concept that was later used for Rare Cybop
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Cybop.jpg|[[Meet the Monsters]]
+Rare Cybop Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*In the Steam version and since {{Version|3.7.0}} of the mobile version, Rare Cybop uses Epic Cybop's mouth. When its mouth opens to sing, it uses the correct mouth, causing it to switch mouths back and forth.
+**This has since been fixed in {{Version|4.1.0}}, alongside its eyelids being red like the Common Cybop's instead of green.
+*As seen in the above gallery, Rare Cybop's design was based on a concept version of Cybop. This is also referenced in Rare Cybop's in-game bio.
+*The cave drawings referenced in Rare Cybop's bio are also mentioned in adult [[Cybop/DoF|Cybop]]'s bio from Dawn of Fire. Cybops from the Dawn of Fire had drawn these blueprints on walls, but didn't have the technology/know-how to pull off such a feat at the time.
+*In the game, Rare Cybop used Cybop's eyelids, which are colored orange, while in the Fan Kit, they are green. This was later fixed.
+
+{{Navbox Monsters|Natural|Double|Rare}}
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Double Element Monsters]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Rare Monsters]]
+[[Category:Fire Haven]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:2 Beds]]
+[[Category:StarShop]]
+[[ru:Пропеборг#Редкий]]

@@ -1,0 +1,203 @@
+[[File:Incubate Button.png|thumb|100px|the Incubate button used for revitalizing the Vessels]]
+
+{{Quote|This unique Vessel contains the essence of one of the Monsters chosen to inhabit Amber Island, and that might one day be made viable with a little help from the spark of life. Instead of sending them to the Nursery, zap the monster eggs you've bred on your other islands, and that might just be enough to revitalize the Vessel's contents and transform it into an Egg for use here on Amber Island. Only so many Vessels can be taken out of storage at once before their power dims, however, so don't delay.|Current In-game description}}{{Quote|This unique Vessel contains the potential for one of the Fire Monsters from the Dawn of Fire, that might one day be made viable with a little help from the spark of life. Instead of sending them to the Nursery, zap the monster eggs you've bred on your other islands, and that might just be enough to revitalize the Vessel's contents and transform it into an Egg for use here on Amber Island. Only so many Vessels can be taken out of storage at once before their power dims, however, so don't delay.|Description before Echoes of Eco 2023}}
+
+'''Vessels''' are structures which exist on [[Amber Island]]. They act as the main gimmick to obtain Monsters on said Island similar to [[Wublin Island]] and [[Celestial Island]].
+
+==Mechanics==
+Vessels work alike from [[Wublins|Wublin]] and [[Celestials|Celestial]] statues, in which you [[zap]] [[Eggs]]. They do however have the distinction of requiring to zap [[Magical Monsters|Magical]] Eggs as well. Unlike Wublin and Celestial Statues, the time limit starts the moment they are in the market (Except [[Kayna]]'s which has no time limit), and once the time limit is up, the Vessel loses its power, however you will get [[Relics]] and the appropriate amount of [[Coins]] depending on the Eggs to compensate. Also unlike Wublin and Celestial Statues, once a Vessel is activated, they transform into an [[Egg]] and transfer to an unoccupied [[Nursery]].
+[[Category:Game Mechanics]]
+[[Category:Amber Island]]
+
+==Vessels==
+{| class="article-table" style="text-align:center; white-space: nowrap" border="0" cellpadding="1" cellspacing="1"
+!style="text-align:center"|Monster
+!style="text-align:center"|Vessel Price
+!style="text-align:center"|Selling/Recoup Price
+!style="text-align:center"|Eggs
+|-
+|{{Imagelink|Kayna|Vessel}}
+|5 {{Relics}}
+|2 {{Relics}}
+|{{ZappingLookup|Kayna|break_rate=5}}
+|-
+|{{Imagelink|Glowl|Vessel}}
+|10 {{Relics}}
+|5 {{Relics}}
+|{{ZappingLookup|Glowl|break_rate=5}}
+|-
+|{{Imagelink|Flowah|Vessel}}
+|10 {{Relics}}
+|5 {{Relics}}
+|{{ZappingLookup|Flowah|break_rate=5}}
+|-
+|{{Imagelink|Stogg|Vessel}}
+|10 {{Relics}}
+|5 {{Relics}}
+|{{ZappingLookup|Stogg|break_rate=5}}
+|-
+|{{Imagelink|Phangler|Vessel}}
+|10 {{Relics}}
+|5 {{Relics}}
+|{{ZappingLookup|Phangler|break_rate=5}}
+|-
+|{{Imagelink|Boskus|Vessel}}
+|10 {{Relics}}
+|5 {{Relics}}
+|{{ZappingLookup|Boskus|break_rate=5}}
+|-
+|{{Imagelink|Barrb|Vessel}}
+|20 {{Relics}}
+|10 {{Relics}}
+|{{ZappingLookup|Barrb|break_rate=5}}
+|-
+|{{Imagelink|Floogull|Vessel}}
+|20 {{Relics}}
+|10 {{Relics}}
+|{{ZappingLookup|Floogull|break_rate=5}}
+|-
+|{{Imagelink|Whaddle|Vessel}}
+|20 {{Relics}}
+|10 {{Relics}}
+|{{ZappingLookup|Whaddle|break_rate=5}}
+|-
+|{{Imagelink|Woolabee|Vessel}}
+|20 {{Relics}}
+|10 {{Relics}}
+|{{ZappingLookup|Woolabee|break_rate=5}}
+|-
+|{{Imagelink|Repatillo|Vessel}}
+|20 {{Relics}}
+|10 {{Relics}}
+|{{ZappingLookup|Repatillo|break_rate=5}}
+|-
+|{{Imagelink|Rootitoot|Vessel}}
+|20 {{Relics}}
+|10 {{Relics}}
+|{{ZappingLookup|Rootitoot|break_rate=5}}
+|-
+|{{Imagelink|Sooza|Vessel}}
+|20 {{Relics}}
+|10 {{Relics}}
+|{{ZappingLookup|Sooza|break_rate=5}}
+|-
+|{{Imagelink|Thrumble|Vessel}}
+|20 {{Relics}}
+|10 {{Relics}}
+|{{ZappingLookup|Thrumble|break_rate=5}}
+|-
+|{{Imagelink|Ziggurab|Vessel}}
+|20 {{Relics}}
+|10 {{Relics}}
+|{{ZappingLookup|Ziggurab|break_rate=5}}
+|-
+|{{Imagelink|Wynq|Vessel}}
+|20 {{Relics}}
+|10 {{Relics}}
+|{{ZappingLookup|Wynq|break_rate=5}}
+|-
+|{{Imagelink|Tring|Vessel}}
+|30 {{Relics}}
+|15 {{Relics}}
+|{{ZappingLookup|Tring|break_rate=5}}
+|-
+|{{Imagelink|Bisonorus|Vessel}}
+|30 {{Relics}}
+|15 {{Relics}}
+|{{ZappingLookup|Bisonorus|break_rate=5}}
+|-
+|{{Imagelink|Yelmut|Vessel}}
+|30 {{Relics}}
+|15 {{Relics}}
+|{{ZappingLookup|Yelmut|break_rate=5}}
+|-
+|{{Imagelink|Flum Ox|Vessel}}
+|30 {{Relics}}
+|15 {{Relics}}
+|{{ZappingLookup|Flum Ox|break_rate=5}}
+|-
+|{{Imagelink|Krillby|Vessel}}
+|30 {{Relics}}
+|15 {{Relics}}
+|{{ZappingLookup|Krillby|break_rate=5}}
+|-
+|{{Imagelink|Sneyser|Vessel}}
+|30 {{Relics}}
+|15 {{Relics}}
+|{{ZappingLookup|Sneyser|break_rate=5}}
+|-
+|{{Imagelink|Edamimi|Vessel}}
+|30 {{Relics}}
+|15 {{Relics}}
+|{{ZappingLookup|Edamimi|break_rate=5}}
+|-
+|{{Imagelink|PongPing|Vessel}}
+|30 {{Relics}}
+|15 {{Relics}}
+|{{ZappingLookup|PongPing|break_rate=5}}
+|-
+|{{Imagelink|Incisaur|Vessel}}
+|30 {{Relics}}
+|15 {{Relics}}
+|{{ZappingLookup|Incisaur|break_rate=5}}
+|-
+|{{Imagelink|Tiawa|Vessel}}
+|30 {{Relics}}
+|15 {{Relics}}
+|{{ZappingLookup|Tiawa|break_rate=5}}
+|-
+|{{Imagelink|Candelavra|Vessel}}
+|40 {{Relics}}
+|20 {{Relics}}
+|{{ZappingLookup|Candelavra|break_rate=5}}
+|-
+|{{Imagelink|Drummidary|Vessel}}
+|40 {{Relics}}
+|20 {{Relics}}
+|{{ZappingLookup|Drummidary|break_rate=5}}
+|-
+|{{Imagelink|Bowhead|Vessel}}
+|40 {{Relics}}
+|20 {{Relics}}
+|{{ZappingLookup|Bowhead|break_rate=5}}
+|-
+|{{Imagelink|Tuskski|Vessel}}
+|40 {{Relics}}
+|20 {{Relics}}
+|{{ZappingLookup|Tuskski|break_rate=5}}
+|-
+|{{Imagelink|Gnarls|Vessel}}
+|40 {{Relics}}
+|20 {{Relics}}
+|{{ZappingLookup|Gnarls|break_rate=5}}
+|-
+|{{Imagelink|Viveine|Vessel}}
+|25 {{Relics}}
+|12 {{Relics}}
+|{{ZappingLookup|Viveine|break_rate=5}}
+|}
+
+==Gallery==
+<gallery>
+Completed Vessel Zapping Message.png|The message shown for finishing a Vessels inventory.
+Vessel Incubating Animation.gif|Animation of a revitalized Vessel
+Quintessence.png|Quintessence Vessel
+</gallery>
+
+==Notes==
+*Although somewhat rare, an egg incubated from a Vessel can contain a [[Costume]] pre-hatch.
+*None of the Vessels require eggs of single element Natural Monsters, except for Kayna.
+*All Quint element Vessels only require Monsters with the Element that quint represents (Ex. A [[Drummidary]] Vessel requires every Monster with the [[Earth Element]]).
+**Strangely, the Natural Element Quints don't need the single element monster of their type but [[Candelavra]] does.
+*It costs 780{{Relics}} in total to buy all vessels, including Viveine.
+*A Monster that Likes another Monster will not have its happiness increased by that Monster's Vessel and vise versa.
+*Vessels take up [[Castle]] beds. They don't need beds when the Vessel's egg is incubating but will require them again when the egg hatches.
+*A Vessel takes up the same amount of grid spaces as its monster, despite all vessels being the same size.
+*An expired Vessel will not become refillable when its Monster returns in the Shop.
+*Thrumble’s Vessel was teased on the Amber Island [[Login Screen]].
+*All vessels require 2 [[Kayna]] eggs, except for Kayna themselves. Viveine requires double the amount of all the other vessels at 4.
+*Ironically, Vessels of Fire Monsters never require the eggs of their own species to be zapped into them (Ex. A Ziggurab Vessel doesn't require any Ziggurab eggs).
+*At the launch of Wave 4, Barrb mistakenly required 2 [[Gobbleygourd|Gobbleygourds]] instead of 2 Gobs.
+*The container of Vessels seen during the Quintessence promotion appears to have some [[Monstroglyphics]] written on it.
+[[ru:Сосуды]]
+[[Category:Fire Monsters]]

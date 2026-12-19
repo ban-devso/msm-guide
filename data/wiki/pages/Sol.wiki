@@ -1,0 +1,203 @@
+{{Infobox Monster
+|title                = Sol
+|image                = <gallery>
+Sol.png|Normal
+Sol (Hole).png|Hole
+</gallery>
+|element1             = Dipster
+|class                = Dipster
+|subclass             = Tonal
+|door                 = Sol
+|msm portrait         = Sol
+|release date         = 2016-06-30
+|release version      = 1.4.2
+|island(s)            = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Ethereal Island|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Magical Sanctum|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|available            = Level 10
+|beds required        = Zero
+|size                 = 1 x 1
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Smunkin Patch|Travelers' Sign|Dragon Tower|Razzli Tree}}
+|liked by             = {{LikesList|Epic Spunge|Epic Reebro|Epic Tring|Epic Wynq|Epic Sooza|Epic Krillby|Epic Hyehehe|Epic Drummidary}}
+|buying price keys    = {{DipsterPrice}}
+|discount price keys  = 1
+|selling price coin   = 7,500
+|selling price shard  = 225
+|costumes             = {{CostumesList|Smunk-o-Lantern Topper|Two Canes Topper|Chokstrawb Topper|Snowdrop Topper|Coconut Topper}}
+|placement xp         = 1,500
+|limit                = 10
+|monster names        = See [[Dipsters]]
+|elemental version    = {{Imagelink|Terrene Sol}}
+|royal version        = <!-- placeholder -->
+|astral version       = {{Imagelink|Sol-stice}}
+|previous dipster     = {{Imagelink|Fa}}
+|next dipster         = {{Imagelink|La}}
+}}
+{{Quote|Timid in the light, Dipsters make their homes underground.  The muffled monster music from above gives Dipsters the courage to rise and join the harmonious melody! ... although it may only be one note at a time.  Dipsters are resourceful creatures, and collect natural materials to disguise the entrances to their tunnels.  No one knows how far down a Dipster hole goes.|Monster Bio}}
+
+==Description==
+'''Sol''' is the fifth of the seven [[Dipsters]] that can be unlocked. It was released with the other Dipsters on June 30th, 2016, in [[Version 1.4.2]].
+
+Each Dipster makes one sound in a particular pitch, which together form a melody. They are obtained by purchasing from the shop with [[Keys]], which the amount varies from Island to Island. Unlike other Monsters, the Dipsters take up no beds, but you are limited to 10 of each type per island. The [[Goals|Goal]] for placing Sol rewards the player with 2 {{Diamonds}}.
+
+==Song==
+[[File:Sol Memory Sample.mp3]]
+Sol will typically sing "dip" in sol, the dominant, also known as the fifth degree of the scale. It will sing the following note on each of the following islands:
+
+*[[Plant Island]] - G4
+*[[Cold Island]] - G#4
+*[[Air Island]] - D4
+*[[Water Island]] - F#3 and F#4
+*[[Earth Island]] - G3 and G4
+*[[Ethereal Island]] - F#4
+*[[Fire Haven]] - F3 and F4
+*[[Fire Oasis]] - B♭3 and B♭4
+*[[Light Island]] - A3 and A4
+*[[Psychic Island]] - G4
+*[[Faerie Island]] - G3 and G4
+*[[Bone Island]] - D4
+*[[Magical Sanctum]] - B3 and B4
+
+==Obtaining==
+Like all Dipsters, Sol's cannot be bred. Instead, they are bought with [[Keys]] in the [[Market]] for:
+*1 {{Keys}} on Plant Island
+*2 {{Keys}} on Cold Island
+*3 {{Keys}} on Air Island, Fire Haven, and Fire Oasis
+*4 {{Keys}} on Water Island
+*5 {{Keys}} on Earth Island
+*6 {{Keys}} on Light Island, Psychic Island, Faerie Island, and Bone Island
+*7 {{Keys}} on Ethereal Island and Magical Sanctum
+The [[Mirror Islands|Mirror Island]] prices correspond with their main island prices. For example, purchasing Sol on Mirror Plant Island will cost 1 {{Keys}}.
+
+==Likes==
+{{MonsterLikes|Sol|Smunkin Patch|11||Travelers' Sign|7||Dragon Tower|20||Razzli Tree|12|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Sol|Epic Spunge|{{LikesIslands|Cold Island|Water Island}}|Epic Reebro|{{LikesIslands|Air Island|Ethereal Island}}|Epic Tring|{{LikesIslands|Fire Haven}}|Epic Wynq|{{LikesIslands|Fire Oasis}}|Epic Sooza|{{LikesIslands|Light Island}}|Epic Krillby|{{LikesIslands|Faerie Island}}|Epic Hyehehe|{{LikesIslands|Earth Island}}|Epic Drummidary|{{LikesIslands|Light Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+Since Sol cannot be bred, the only way of obtaining its costumes is by buying them. You must buy these costumes for an already placed Sol, as it is impossible to buy a new Sol with the costume on it.
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Sol|Smunk-o-Lantern Topper|Spooktacle}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|October 13th, 2021<br>{{Version|3.3.1}}
+|-
+|{{Imagelink|Sol|Two Canes Topper|Festival of Yay}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|December 8th, 2021<br>{{Version|3.3.3}}
+|-
+|{{Imagelink|Sol|Chokstrawb Topper|Season of Love}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|January 26th, 2022<br>{{Version|3.3.4}}
+|-
+|{{Imagelink|Sol|Snowdrop Topper|Eggs-Travaganza}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|March 30th, 2022<br>{{Version|3.4.1}}
+|-
+|{{Imagelink|Sol|Coconut Topper|SummerSong}}
+|10 {{Diamonds}}
+|18,750 {{Coins}}<br>0 {{Shards}}
+|July 21st, 2021<br>{{Version|3.2.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 5| 6|  7|  8| 10| 1,350
+| 8|10| 12| 14| 16| 2,160
+|12|15| 18| 21| 24| 3,240
+|16|20| 24| 28| 32| 4,320
+|20|25| 30| 35| 40| 5,400
+|24|30| 36| 42| 48| 6,480
+|28|35| 42| 49| 56| 7,560
+|32|40| 48| 56| 64| 8,640
+|36|45| 54| 63| 72| 9,720
+|40|50| 60| 70| 80|10,800
+|44|55| 66| 77| 88|11,880
+|48|60| 72| 84| 96|12,960
+|52|65| 78| 91|104|14,040
+|56|70| 84| 98|112|15,120
+|60|75| 90|105|120|16,200
+|63|78| 94|110|126|17,010
+|65|81| 97|113|130|17,690
+|67|83|100|117|134|18,221
+|68|85|102|119|136|18,585
+|69|86|103|120|138|18,771
+}}
+===Shards===
+{{IncomeTable|Shards
+|1|1|1|1|2|12
+|1|1|1|1|2|14
+|1|1|1|1|2|17
+|1|1|1|1|2|19
+|1|1|1|1|2|22
+|2|2|3|3|4|24
+|2|2|3|3|4|26
+|2|2|3|3|4|29
+|2|2|3|3|4|31
+|2|2|3|3|4|34
+|3|3|4|5|6|36
+|3|3|4|5|6|38
+|3|3|4|5|6|41
+|3|3|4|5|6|43
+|3|3|4|5|6|46
+|4|5|6|7|8|48
+|4|5|6|7|8|50
+|4|5|6|7|8|53
+|4|5|6|7|8|55
+|4|5|6|7|8|58
+}}
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+<gallery>
+SolIdle.gif|[[Idle Animations|Idle animation]]
+Dipster Hole.png|[[Mute]]
+Sol Discovery Screen.png|[[Discovery Screen]]
+</gallery>
+
+==Notes==
+*"Sol" refers to the fifth note of a scale, which Sol typically sings at.
+* Sol is a bit taller than the other Dipsters.
+**Despite this, it is actually the third ''smallest'' Dipster in size.
+*The fact that it is golden-yellow in color and its door has a sun shaped lock is probably because "sol” means "sun" in Latin.
+*Sol is the only Dipster with more than two letters in its name, having three instead.
+*So far, Sol has been the only Dipster to get its own Hole In One promotion, a promotion where the Dipsters are discounted to 1 Key on all islands, without the other Dipsters. The promotion happened the week of [[Epic Spunge]]'s release.
+**This may be due to the fact that Sol's "topper" apparently looks like a sea spineapple, two of which are seen on Epic Spunge.
+*There used to be a bug on [[Water Island]] where Sol simultaneously plays F#3 and G3 at the end of the Dipsters' 4th track. This has been patched.
+
+{{Navbox Monsters|Dipster|Tonal}}
+
+[[Category:1x1 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Bone Island]]
+[[Category:Cold Island]]
+[[Category:Dipsters]]
+[[Category:Earth Island]]
+[[Category:Ethereal Island]]
+[[Category:Faerie Island]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Light Island]]
+[[Category:Magical Sanctum]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Plant Island]]
+[[Category:Psychic Island]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Соль]]
+[[Category:Common Monsters]]

@@ -1,0 +1,123 @@
+{{Infobox Monster
+|title                          = Rare Auglur
+|image                          = <gallery>
+Rare Auglur.png|Idle
+Rare Auglur (Playing).png|Playing
+</gallery>
+|element1                       = Plasma
+|element2                       = Mech
+|element3                       = Poison
+|class                          = Rare
+|subclass                       = Ethereal
+|egg                            = {{Egg|Rare Auglur}}
+|msm portrait                   = Rare Auglur
+|release date                   = 2025-09-03<br>2025-09-24 (first obtainability)<br>2025-10-01 (first availability)
+|release version                = 4.9.0
+|island(s)                      = {{IslandsList|Ethereal Workshop|Plasma Islet|Mech Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available                      = Level 19
+|breeding time                  = {{BreedingTime}}
+|beds required                  = 15
+|size                           = 2 x 2
+|tune up                        = {{SimpleTuneUpCombo|Rare|Plasma|Mech|Poison}}
+|boosted time                   = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                          = {{LikesList|Auglur|Rare Blarret|Rare Ghazt|Rare Nebulob|Rare Reebro|Rare Dragong|Razzli Tree|Smunkin Patch|Castanevine}}
+|liked by                       = {{LikesList|Blarret|Rare Blarret|Rare Ghazt|Rare Nebulob|Rare Jellbilly|Rare Arackulele|Rare Bellowfish|Rare Dragong}} 
+|buying price gem               = '''Workshop:'''<br>3,400
+|buying price gem 2             = '''Islets:'''<br>3,500
+|selling price shard            = '''Workshop:'''<br>400
+|selling price shard 2          = '''Islets:'''<br>550
+|dish-harmonization price shard = 6,000
+|placement xp                   = 300,000
+|monster names                  = {{List|infobox=True|Ag'Narip|Araeru|Cherrido'tee|En'ryus|Pippi'torei|Sefonni|Spurr|Sunnikz|Toheeh|Woette}}
+|first discovered               = !Ransu
+|regular version                = {{Imagelink|Auglur}}
+}}
+{{Quote|If dreams can be visions of the past and future, the soundscapes woven by the Rare Auglur are possessed of an awesome clarity. While the [[Auglur|Common Auglur]]'s calm, cool, collected attitude may cause some to perceive the Monster as distant and aloof, in truth this is nothing more than projection. Rare Auglur, on the other hand, is positively ascendant, with its downy plumage and ruffled furthers... Maybe it really is above it all. Wreathed with an ophanine crown, a piercing stare replaces the more characteristically indifferent gaze we've come to expect. What does it see that we don't? Or what does it want us to see?|Monster Bio}}
+
+==Description==
+'''Rare Auglur''' is a Triple-Element Rarethereal Monster found on [[Ethereal Workshop]] and the [[Ethereal Islets]]. It was added alongside [[Rare Yooreek]], [[Rare Meebkin]], [[Rare Blarret]] and [[Rare Gaddzooks]] on September 3rd, 2025 during [[version 4.9.0]], though it was first made available on October 1st, 2025. However, it can be tuned up on Ethereal Workshop as of September 24th, 2025. As a Rarethereal on Ethereal Workshop, it is obtained by evolving a [[Auglur|Common Auglur]] by tuning up all of its Elements using the Rarefied [[Attunement Structure]]. As a Triple-Element Rarethereal, Rare Auglur has a great Shard production compared to [[Ethereal Workshop#Strategy|other Monsters]] on Ethereal Workshop.
+
+On [[Plasma Islet]] and [[Mech Islet]], Rare Auglur is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. As a Triple-Element Rarethereal, Rare Auglur has a great Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Tuning Up==
+A [[Auglur|Common Auglur]] can be evolved into a Rare Auglur by tuning up all of its Elements using the Rarefied [[Attunement Structure]]. Ethereal Elements can only be tuned up when their corresponding Mirror Islands are farthest away from the Island sync.
+{{TuneUpCombo|Rare|Plasma|Mech|Poison}}
+
+On the [[Ethereal Islets]], Rare Auglur is only available during short time periods announced in the game. When available, it can be obtained randomly through Dish-Harmonization using the Rarefied [[Dish-Harmonizer]].
+
+===Used in Synthesis===
+{{SeeCommonVersion|Used in Synthesis}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|Rare Auglur|Auglur|19||Rare Blarret|19|{{LikesIslands|Plasma Islet}}|Rare Ghazt|9|{{LikesIslands|Plasma Islet}}|Rare Nebulob|9|{{LikesIslands|Plasma Islet|Mech Islet|mystery=true}}|Rare Reebro|9|{{LikesIslands|Mech Islet}}|Rare Dragong|9|{{LikesIslands|Mech Islet|mystery=true}}|Razzli Tree|12|{{LikesIslands|Ethereal Workshop}}|Smunkin Patch|11|{{LikesIslands|Ethereal Workshop}}|Castanevine|18|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+''Note: All of Rare Auglur's likes on the Ethereal Islets (except [[Auglur]]) are only obtainable for a limited time, and it may not be possible to get Rare Auglur to 100% happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare Auglur|Rare Ghazt|{{LikesIslands|Plasma Islet}}|Rare Nebulob|{{LikesIslands|Plasma Islet|Mech Islet}}|Rare Jellbilly|{{LikesIslands|Plasma Islet}}|Rare Arackulele|{{LikesIslands|Mech Islet}}|Rare Bellowfish|{{LikesIslands|Mech Islet}}|Rare Dragong|{{LikesIslands|Mech Islet}}|Rare Blarret|{{LikesIslands|Plasma Islet}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|6|7|9|10|12|51
+|9|11|13|15|18|80
+|15|18|22|26|30|124
+|19|23|28|33|38|164
+|24|30|36|42|48|204
+|29|36|43|50|58|244
+|33|41|49|57|66|284
+|39|48|58|68|78|328
+|43|53|64|75|86|368
+|48|60|72|84|96|408
+|53|66|79|92|106|448
+|57|71|85|99|114|488
+|63|78|94|110|126|532
+|67|83|100|117|134|572
+|72|90|108|126|144|613
+|76|95|114|133|152|643
+|79|98|118|138|158|669
+|81|101|121|141|162|688
+|83|103|124|145|166|702
+|83|103|124|145|166|710
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+<gallery>
+RareAuglurIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareAuglur.gif|[[Mute]]d Rare Auglur
+RareAuglurEvolution.gif|[[Evolution]] animation
+Rare Auglur Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Auglur Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Rare Auglur could be obtained on [[Ethereal Workshop]] earlier than it should have been promoted by Tuning Up a [[Auglur|Common Auglur]]'s [[Mech Element]] during [[Rare Yooreek]] and/or [[Rare Gaddzooks]]' promotional week with its Mech Element, then Tuning Up the Auglur's [[Poison Element]] during [[Rare Blarret]]'s promotional week with its Poison Element.
+**A similar case also happened with [[Rare Gaddzooks]] and [[Rare X'rt]].
+*Rare Auglur was the last Rarethereal to be made available on the Ethereal Islets during [[Anniversary Month]] 2025.
+*Rare Auglur is the final Monster to be released in [[Version History/4.0|version 4]] of My Singing Monsters.
+
+{{Navbox Monsters|Ethereal|Triple|Rare}}
+[[Category:6 or More Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Element]]
+[[Category:Mech Islet]]
+[[Category:Plasma Element]]
+[[Category:Plasma Islet]]
+[[Category:Poison Element]]
+[[Category:Rare Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Допологлер#Редкий]]

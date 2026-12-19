@@ -1,0 +1,131 @@
+{{Infobox Monster
+|title              = Rare Banjaw
+|image              = Rare Banjaw.png 
+|element1           = Water
+|element2           = Fire
+|element3           = Bone
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|Rare Banjaw}}
+|msm portrait       = Rare Banjaw
+|release date       = 2021-06-09
+|release version    = 3.1.1
+|island(s)          = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 1x1
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Banjaw|Striking Bulbs|Dragon Tower|Spatial Sapling}}
+|liked by           = {{LikesList|Fwog}}
+|transpose price gem= 20
+|buying price gem   = 500
+|selling price coin = 375,000
+|selling price shard= '''Nexus:'''<br>6,000
+|placement xp       = 50,000
+|monster names      = {{List|infobox=True|Arlurt|Armen|Eldyun|Erenn|Fritts|Mackeran|Marley|Mecasa|Yeagrr|Yuhmeer}}
+|first discovered   = <nowiki>#</nowiki>fvMORIBUNDO
+|regular version    = {{Imagelink|Banjaw}} 
+}}
+{{Quote|Let's put some meat on those bones, said no one ever as they beheld a [[Banjaw|Common Banjaw]]. But here we are! In their quest to get swole, Rare Banjaws work up ravenous appetites to bulk up and develop musculature on several of their bony bits. Even after getting the gains, the Monster's long principle tendon is just as spindly as ever, drawing comparisons to a skinny nail and earning it the nickname 'a tack on [[Titan]] [[Necrull]].'|Monster Bio}}
+
+==Description==
+'''Rare Banjaw''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Osstax]] on June 9th, 2021 during [[Version 3.1.1]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, which the combination is the same as its Common variant. By default, its breeding time is 1 day, 1 hour, and 30 minutes long. As a Rare Monster, Rare Banjaw has a rather good Coin production.
+
+On [[Magical Nexus]], Rare Banjaw is obtained by Transposing by spending 20 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 19 hours, 30 minutes long. Unlike Bone Island, Rare Banjaw does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Banjaw''' can be bred the same way as a Common [[Banjaw]]. The following combinations are:
+{{BreedingCombo|Hawlo|Toe Jammer|Top}}
+{{BreedingCombo/Entry|Denchuhs|Kayna}}
+{{BreedingCombo/Entry|Phangler|Clackula|End}}
+Any kind of breeding attempt which includes a Common Banjaw may fail, and give a Rare Banjaw as a result instead of the Common Banjaw. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Plinkajou|Banjaw}}
+''(Best choice, very small chance of getting a [[Plinkajou]], can also result in an [[Arcorina]] if available)''
+{{BreedingCombo|Toe Jammer|Banjaw}}
+''(Good choice, if [[Toe Jammer]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]] or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a Rare Banjaw and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Banjaw is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|Rare Banjaw|Banjaw|9||Striking Bulbs|25||Dragon Tower|20||Spatial Sapling|21|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 15| 18| 22| 26| 30|  7,667
+| 24| 30| 36| 42| 48| 12,048
+| 37| 46| 55| 64| 74| 18,620
+| 49| 61| 73| 85| 98| 24,644
+| 61| 76| 91|106|122| 30,668
+| 73| 91|109|127|146| 36,692
+| 85|106|127|148|170| 42,716
+| 98|122|147|171|196| 49,288
+|110|137|165|192|220| 55,312
+|122|152|183|213|244| 61,336
+|134|167|201|234|268| 67,360
+|146|182|219|255|292| 73,384
+|159|198|238|278|318| 79,956
+|171|213|256|299|342| 85,980
+|183|228|274|320|366| 92,085
+|192|240|288|336|384| 96,689
+|200|250|300|350|400|100,518
+|206|257|309|360|412|103,393
+|210|262|315|367|420|105,502
+|212|265|318|371|424|106,663
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1|Adult Furnoss|1|Adult Syncopite|1|Adult Scaratar|1|Adult Plixie|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Banjaw is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareBanjawIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareBanjaw.gif|[[Mute]]d Rare Banjaw
+Rare Banjaw Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Banjaw Release Promo.jpg|Release Promo
+Anniversary Month 2024 Island Spotlight 1.png|Anniversary promotion with Rare Banjaw and many [[Rares]] and [[Epics]] and [[Incisaur]]
+</gallery>
+
+===Other===
+<gallery>
+Rare Banjaw Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*Rare Banjaw is the first Triple-Element Rare Magical Monster, and the first Rare Magical on Bone Island.
+*The teaser referenced ''Titanic'', and the Monster's bio contains two references to ''Attack on Titan''.
+**Its appearance has a resemblance to the titular antagonists themselves.
+**The teaser references the colossal titan from ''Attack on Titan.''
+**Its generated names are all corrupted versions of the names of the protagonists or places in the show.
+
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[Category:Bone Element]]
+[[Category:Bone Island]]
+[[Category:Magical Nexus]]
+[[Category:Water Element]]
+[[Category:Fire Element]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[ru:Редкий Банджуй]]

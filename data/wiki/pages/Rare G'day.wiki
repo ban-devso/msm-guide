@@ -1,0 +1,117 @@
+{{Infobox Monster
+|title              = Rare G'day
+|image              = Rare G'day.png 
+|element1           = Psychic
+|element2           = Bone
+|element3           = Light
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|Rare G'day}}
+|msm portrait       = Rare G'day
+|release date       = 2025-01-22
+|release version    = 4.6.2
+|island(s)          ={{IslandsList|Magical Sanctum}}
+|available          = Level 9
+|beds required      = 3
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|G'day|Shrini|Pipes of Cicado|Bingo Bango Bongos}}
+|liked by           = {{LikesList|Osstax}}
+|buying price gem   = 600
+|selling price shard= 400
+|placement xp       = 100,000
+|monster names      = {{List|infobox=True|Bawwrtun|Didjer'ir|Dyalu|Guhbarrk|Naribi|Okam|Pirra|Rumruuk|Will'ehm|Yewkal}}
+|first discovered   = Orange
+|regular version    = {{Imagelink|G'day}}
+}}
+{{Quote|With the discovery of Rare G'day, a long-standing debate regarding the Monster's origins and [[The G'brood|relationship]] to [[G'joob]] has been reignited... yet the [[Rare Monsters|Rare]] [[Magical Monsters|Magical's]] physical characteristics offer evidence that may change this debate forever! Thorough examination and modern [[Bubblerite]] dating techniques have revealed that the wood-like shells encasing Rare G'days are traced with intricate carvings harkening back to the very first days of Monster antiquity. The significance of these findings has shaken the scientific community to the core and could have a major impact on our current understanding of not only [[Monster World]] history, but also the confounding question of which of the G'brood came first: [[Mythical]] or Magical?|Monster Bio}}
+
+==Description==
+'''Rare G'day''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Epic Dragong]] on January 22nd, 2025 during [[version 4.6.2]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 13 hours, and 30 minutes	long. As a Rare Monster, Rare G'day has a rather good Shard production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare G'day''' can be bred the same way as a Common [[G'day]]. The following combinations are:
+{{BreedingCombo|Roarick|Theremind|Top}}
+{{BreedingCombo/Entry|Cahoot|Clackula}}
+{{BreedingCombo/Entry|Xyster|Fluoress|End}}
+Any kind of breeding attempt which includes a Common G'day may fail, and give a Rare G'day  as a result instead of the Common G'day. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Enchantling|G'day}}
+''(Best choice, 100% chance of a G'day)''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a Rare G'day and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare G'day is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|Rare G'day|G'day|9||Shrini|17||Pipes of Cicado|10||Bingo Bango Bongos|7|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|36
+|8|10|12|14|16|57
+|12|15|18|21|24|87
+|16|20|24|28|32|116
+|20|25|30|35|40|144
+|24|30|36|42|48|172
+|28|35|42|49|56|201
+|32|40|48|56|64|231
+|36|45|54|63|72|260
+|40|50|60|70|80|288
+|44|55|66|77|88|316
+|48|60|72|84|96|345
+|52|65|78|91|104|375
+|56|70|84|98|112|404
+|60|75|90|105|120|432
+|63|78|94|110|126|454
+|66|82|99|115|132|472
+|67|83|100|117|134|485
+|69|86|103|120|138|495
+|70|87|105|122|140|501
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+<gallery>
+RareG'dayIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareG'day.gif|[[Mute]]d Rare G'day
+Rare G'day Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare G'day Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Rare G'day is the first Rare Triple-Element Pure Magical Monster to be added to the game.
+*Rare G'day's toes have holes in them, similarly to [[Rare Fwog]].
+**Coincidentally, Rare Fwog also has the same horn shape as [[G'joob]].
+*Rare G'day's head seems to resemble a [[wikipedia:Didgeridoo|didgeridoo]], the instrument that the Monster's sound originates from.
+**It was decided to be released for Crescendo Moon 2025 since Australia Day took place later on January 26th, referencing the instrument's country of origin.<ref>[https://www.youtube.com/live/ILXwR0LX-Mw?si=aWBh3cEVpe_Ay2I7&t=908 https://www.youtube.com/live/ILXwR0LX-MwaWBh3cEVpe_Ay2I7&t=908]</ref>
+*Rare G'day is the first Rare Magical Monster with more than one element that cannot be zapped into an [[Celestials#Adult Celestials|Adult Celestial's]] inventory.
+*When Rare G'day first released, it was unable to be used to breed other Monsters unlike other breedable Rare Monsters. This has since been fixed.
+
+== References ==
+<references />
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Magical Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Psychic Element]]
+[[Category:Faerie Element]]
+[[Category:Bone Element]]
+[[Category:Magical Sanctum]]
+[[Category:Monsters with Families]]
+[[Category:3 Beds]]
+[[Category:Endemic Monsters]]
+[[ru:Гу-Дэй#Редкий]]

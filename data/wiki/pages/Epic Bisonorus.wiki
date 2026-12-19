@@ -1,0 +1,153 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = <gallery>
+Epic Bisonorus.png|Normal
+Epic Bisonorus (Mouth Open).png|Mouth Open
+</gallery>
+|element1                 = Air
+|element2                 = Plant
+|element3                 = Water
+|element4                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2025-08-06
+|release version          = 4.8.6
+|island(s)                = {{IslandsList|Psychic Island|Amber Island|Mirror Psychic Island}}
+|available                = Level 9
+|beds required            = 4
+|size                     = 3 x 3
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|breeding                 = {{BreedingCombosInfobox}}
+|likes                    = {{LikesList|Phangler|Tring|Repatillo|Woolabee|Miniature Island Complex|Kab's Wax|Mountain Morsel}}
+|buying price gem         = 1,250
+|unlock price key         = 8
+|unlock price relic       = 24
+|selling price coin       = 937,500
+|selling price relic      = '''Amber:'''<br>25
+|placement xp             = 180,000
+|monster names            = {{List|infobox=True|Bixie & Brawg|Bopple & Bonk|Gama & Tatsu|Hawplawb|Krawque|Maki & ChiChi|Nowzstral|Pyon & Noyp|Salaphalanga|Yokozooma}}
+|first discovered         = Karlos
+|regular version          = {{Imagelink|Bisonorus}}
+|rare version             = {{Imagelink|Rare Bisonorus}}
+}}
+{{Quote|'Musicosystem' is a term often heard in discussions about a particular region's Monster population. It refers to the community of musical organisms interacting with each other and their environment to create an island's song. Monsters that contribute similarly are said to occupy the same 'musicological niche.' That's, at least, what we think is going on with the "Epic Bisonorus," a pair of beings that bear such little resemblance to the archetypical [[Fire Monsters|Fire Monster]] that even calling it by that name feels wrong somehow. We're legitimately not sure if they're related at all. They meet the minimum criteria of sounding the same, but leading theories propose two distinct species cooperating instead of two forms of the same - one, a portly, toad-like life-form with clumps of thick hair and an ocular surprise; and the other, a furry, digitate animal clinging on for dear life. The Monster World is always full of surprises, but this discovery is even more staggering than normal.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Psychic Island]] and [[Amber Island]]. It was added alongside [[Rare Cahoot]], [[Rare Periscorp]], and [[Epic Tympa]] on August 6th, 2025, during [[version 4.8.6]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Gloptic]] and [[Kayna]]. By default, its breeding time is 2 days and 3 hours long. {{PAGENAME}} has the best Coin production on Psychic Island, with a rate comparable to [[Rare Bowhead]] (though Rare Bowhead takes up more Beds). Also note that Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Bisonorus]] or a [[Rare Bisonorus]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 2 days and 3 hours long. Epic Bisonorus has a high Relic production compared to other Monsters on Amber Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Gloptic|Kayna}}
+
+===Availability===
+{{Availability|Fire Expansion}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Phangler|9||Tring|9|{{LikesIslands|Amber Island}}|Repatillo|9|{{LikesIslands|Amber Island}}|Woolabee|9|{{LikesIslands|Amber Island|mystery=true}}|Miniature Island Complex|15|{{LikesIslands|Psychic Island}}|Kab's Wax|16|{{LikesIslands|Psychic Island}}|Mountain Morsel|10|{{LikesIslands|Psychic Island|mystery=true}}}}
+
+''Note: On [[Amber Island]], all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Psychic Island====
+{{IncomeTable|Coins
+|26|32|39|45|52|34,513
+|41|51|61|71|82|54,235
+|63|78|94|110|126|83,817
+|84|105|126|147|168|110,935
+|104|130|156|182|208|138,052
+|124|155|186|217|248|165,169
+|145|181|217|253|290|192,287
+|167|208|250|292|334|221,869
+|188|235|282|329|376|248,987
+|208|260|312|364|416|276,104
+|228|285|342|399|456|303,221
+|249|311|373|435|498|330,339
+|271|338|406|474|542|359,921
+|292|365|438|511|584|387,039
+|312|390|468|546|624|414,518
+|328|410|492|574|656|435,244
+|341|426|511|596|682|452,480
+|351|438|526|614|702|465,421
+|358|447|537|626|716|474,915
+|362|452|543|633|724|480,140
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|2.94|3.68|4.41|5.35|5.88|4
+|3.35|3.95|4.73|5.52|6.30|4
+|3.26|4.07|4.89|5.70|6.51|4
+|3.38|4.22|5.07|5.91|6.75|4
+|3.50|4.37|5.25|6.32|6.99|4
+|3.62|4.52|5.43|6.33|7.23|4
+|3.74|4.67|5.61|6.54|7.47|4
+|3.87|4.85|5.81|6.78|7.74|5
+|4.01|5.01|6.02|7.01|8.01|5
+|4.34|5.38|6.21|7.25|8.28|5
+|4.29|5.37|6.44|7.52|8.58|5
+|4.44|5.55|6.66|7.77|8.88|5
+|4.61|5.76|6.91|8.06|9.21|5
+|4.76|5.94|7.34|8.32|9.51|5
+|4.92|6.35|7.38|8.61|9.84|5
+|5.30|6.38|7.65|8.93|10.20|5
+|5.28|6.60|7.92|9.24|10.56|6
+|5.46|6.83|8.39|9.56|10.92|6
+|5.66|7.07|8.49|9.90|11.32|6
+|5.85|7.32|8.78|10.25|11.70|6
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Bona-Petite|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+<gallery>
+EpicBisonorusIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicBisonorus.gif|[[Mute]]d Epic Bisonorus
+EpicBisonorusEvolution.gif|[[Evolution]] animation
+Epic Bisonorus Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Bisonorus Release Promo.png|Release Promo
+MindBoggle 2025 Currency Sale Promo.png|Currency promotion, featuring Epic Bisonorus
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last Fire Quad-Element Monster to have the {{Plant}}[[Plant Element]].
+**It is also the last one to not have the {{Earth}}[[Earth Element]].
+*{{PAGENAME}} currently has the longest breeding time out of any Epic Quad-Element Monster, at 51 hours.
+
+{{Navbox Monsters|Fire|Quad|Epic}}
+[[Category:3x3 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Air Element]]
+[[Category:Amber Island]]
+[[Category:Epic Monsters]]
+[[Category:Fire Element]]
+[[Category:Fire Monsters]]
+[[Category:Plant Element]]
+[[Category:Psychic Island]]
+[[Category:Quad Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Element]]
+[[ru:Бизонор#Эпический]]

@@ -1,0 +1,501 @@
+{{LinkToCategory}}
+{{For|Class|Island|Celestial Island}}
+{{MonsterTabs|DoF}}
+{{Infobox Element
+|title                = Celestials
+|image                = <gallery>
+Celestials.png|Young Celestials
+Adult Celestials.png|Adult Celestials
+Celestials (Dormant).png|Dormant Celestials
+Celestial Element.png|Element
+</gallery>
+|imagecaption         = Type: Celestial
+|available            = Level 15
+|island(s)            = {{IslandsList|Celestial Island}}
+|act(s)               = [[BlitherPhish]]<br>[[Waveform]]
+|msm portrait         = Celestial
+|dawn of fire version = {{Celestial|DoF|link=true}}
+}}
+{{Quote|The appearance of this well-worn sculpture brings to mind near-forgotten legends, telling of a pantheon of primordial Monsters that oversaw the many Elements. Whether these legends are fact or fiction, the truth is that lying in wait inside is a dormant spirit that yearns to be set free! Instead of sending them to the Nursery, Zap the Monster eggs you've bred on your other islands in order to harness their Elemental power and revive the spark of life within.|In-game statue description}}
+
+The '''Celestials''' are a class of [[Monsters]] consisting of twelve species exclusive to [[Celestial Island]]. They first appeared in ''[[Dawn of Fire]]'' on [[Starhenge]]. In the game's lore, Starhenge crashed on an unknown [[Colossal]], creating Celestial Island.
+
+They cannot breed, nor can they be bred. Instead, they need to be [[Zapping|zapped]] eggs from other Islands into the dormant Celestials on [[Celestial Island]], identical to [[Wublins]]. Once all required eggs have been zapped to a Celestial, it can be revived. In their dormant forms, Celestials do not produce [[Currency]], nor do they contribute to the Island's song in any way. Once they are revived, however, they begin singing and producing several different types of Currency (allowing for [[Diamond Farming]]), and they are no longer in statue form.
+
+Each Celestial has a different time limit. If all required eggs are not zapped into the dormant Celestial by the end of the time limit, the eggs will expire, and the player will have to try again. The time begins when the first egg is zapped into a Celestial.
+
+==About==
+The Celestials were first seen in [[My Singing Monsters: Dawn of Fire]] on the Island [[Starhenge]]. You could acquire them by completing the Star Chart each month, tied to that month's Celestial. Each month represents a different Celestial. Now, you can see them residing on [[Celestial Island]] in the main game, where they can be bought from the [[Market]] for Keys as statues. To revive the Celestials, eggs must be [[Zapping|zapped]] into them. The eggs required are based on the Element they represent. [[Hornacle]], [[Glaishur]], [[Blasoom]], [[Torrt]], and [[Attmoz]] require at least 1 of every 1-3 Element Monster of their Element and the Quad from the associated Island. [[Syncopite]], [[Vhamp]], [[Scaratar]], [[Loodvigg]], and [[Plixie]] require at least 1 of every Natural Monster egg from the Natural Island the Ethereal can be bred on. [[Furnoss]] requires at least 1 of every Natural and Fire Monster on [[Fire Haven]]. And finally, [[Galvana]] requires at least 1 of all Natural Monsters, and at least 1 of each Fire Monster on [[Fire Haven]]. Upon awakening, the Celestials will begin producing Currency, and can go through ascension into adult Celestials.
+
+==Associated Months==
+During a Celestial's associated month, it will be available to purchase for 60% off, and its adult form will be available to obtain. The full list is below.
+*{{Portrait|Hornacle|size=25px}}[[Hornacle]] - January
+*{{Portrait|Furnoss|size=25px}}[[Furnoss]] - February
+*{{Portrait|Glaishur|size=25px}}[[Glaishur]] - March
+*{{Portrait|Blasoom|size=25px}}[[Blasoom]] - April
+*{{Portrait|Syncopite|size=25px}}[[Syncopite]] - May
+*{{Portrait|Vhamp|size=25px}}[[Vhamp]] - June
+*{{Portrait|Galvana|size=25px}}[[Galvana]] - July
+*{{Portrait|Scaratar|size=25px}}[[Scaratar]] - August
+*{{Portrait|Loodvigg|size=25px}}[[Loodvigg]] - September
+*{{Portrait|Torrt|size=25px}}[[Torrt]] - October
+*{{Portrait|Plixie|size=25px}}[[Plixie]] - November
+*{{Portrait|Attmoz|size=25px}}[[Attmoz]] - December
+
+==List of Young Celestials==
+{|class="sortable article-table mw-collapsible mw-collapsed" style="text-align:center; white-space: nowrap"
+|-
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!rowspan="3" style="text-align:center"|Monster
+!rowspan="3" style="text-align:center"|Size
+!style="text-align:center"|Cost:
+!rowspan="3" style="text-align:center" class="unsortable"|'''Required inventory'''
+!rowspan="3" style="text-align:center"|Time Limit
+!style="text-align:center"|Sells for:
+!rowspan="3" style="text-align:center"|Fill Price
+!rowspan="3" width="100px" style="text-align:center"|Associated<br>Element
+!rowspan="3" width="100px" style="text-align:center"|Island(s)
+!rowspan="3" width="100px" style="text-align:center"|Act(s)
+|-
+!style="text-align:center"|Full price
+!style="text-align:center"|Dormant
+|-
+!style="text-align:center"|(Discounted)
+!style="text-align:center"|(Awakened)
+|-
+|{{ImagelinkElements|Hornacle}}
+|{{SizeLookup|Hornacle}}
+|12 {{Keys}} (5 {{Keys}})
+|{{ZappingLookup|Hornacle|break_rate=5}}
+|12d
+|72,000 {{Coins}}<br>(1,461,400 {{Coins}})
+|4,720 {{Diamonds}}<br>or<br>118{{Wildcards}}
+|{{Water|size=50px}}
+|{{IslandsList|Celestial Island}}
+|[[Waveform]]
+|-
+|{{ImagelinkElements|Furnoss}}
+|{{SizeLookup|Furnoss}}
+|25 {{Keys}} (10 {{Keys}})
+|{{ZappingLookup|Furnoss|break_rate=5}}
+|25d
+|33,000 {{Coins}}<br>(19,933,150 {{Coins}})
+|3,760 {{Diamonds}}<br>or<br>137{{Wildcards}}
+|{{Fire|size=50px}}
+|{{IslandsList|Celestial Island}}
+| -
+|-
+|{{ImagelinkElements|Glaishur}}
+|{{SizeLookup|Glaishur}}
+|10 {{Keys}} (4 {{Keys}})
+|{{ZappingLookup|Glaishur|break_rate=5}}
+|10d
+|40,000 {{Coins}}<br>(1,393,018 {{Coins}})
+|3,480 {{Diamonds}}<br>or<br>87{{Wildcards}}
+|{{Cold|size=50px}}
+|{{IslandsList|Celestial Island}}
+| -
+|-
+|{{ImagelinkElements|Blasoom}}
+|{{SizeLookup|Blasoom}}
+|14 {{Keys}} (6 {{Keys}})
+|{{ZappingLookup|Blasoom|break_rate=5}}
+|14d
+|84,000 {{Coins}}<br>(1,448,274 {{Coins}})
+|2,880 {{Diamonds}}<br>or<br>72{{Wildcards}}
+|{{Plant|size=50px}}
+|{{IslandsList|Celestial Island}}
+| -
+|-
+|{{ImagelinkElements|Syncopite}}
+|{{SizeLookup|Syncopite}}
+|11 {{Keys}} (4 {{Keys}})
+|{{ZappingLookup|Syncopite|break_rate=5}}
+|11d
+|34,000 {{Coins}}<br>(1,079,619 {{Coins}})
+|6,960 {{Diamonds}}<br>or<br>174{{Wildcards}}
+|{{Crystal|size=50px}}
+|{{IslandsList|Celestial Island}}
+| -
+|-
+|{{ImagelinkElements|Vhamp}}
+|{{SizeLookup|Vhamp}}
+|8 {{Keys}} (3 {{Keys}})
+|{{ZappingLookup|Vhamp|break_rate=5}}
+|8d
+|80,000 {{Coins}}<br>(922,792 {{Coins}})
+|7,800 {{Diamonds}}<br>or<br>195{{Wildcards}}
+|{{Mech|size=50px}}
+|{{IslandsList|Celestial Island}}
+| -
+|-
+|{{ImagelinkElements|Galvana}}
+|{{SizeLookup|Galvana}}
+|28 {{Keys}} (11 {{Keys}})
+|{{ZappingLookup|Galvana|break_rate=5}}
+|28d
+|88,000 {{Coins}}<br>(12,996,291 {{Coins}})
+|6,000 {{Diamonds}}<br>or<br>174{{Wildcards}}
+|{{Electricity|size=50px}}
+|{{IslandsList|Celestial Island}}
+| -
+|-
+|{{ImagelinkElements|Scaratar}}
+|{{SizeLookup|Scaratar}}
+|9 {{Keys}} (4 {{Keys}})
+|{{ZappingLookup|Scaratar|break_rate=5}}
+|9d
+|44,000 {{Coins}}<br>(930,091 {{Coins}})
+|4,920 {{Diamonds}}<br>or<br>123{{Wildcards}}
+|{{Poison|size=50px}}
+|{{IslandsList|Celestial Island}}
+| -
+|-
+|{{ImagelinkElements|Loodvigg}}
+|{{SizeLookup|Loodvigg}}
+|8 {{Keys}} (3 {{Keys}})
+|{{ZappingLookup|Loodvigg|break_rate=5}}
+|8d
+|100,000 {{Coins}}<br>(1,106,445 {{Coins}})
+|4,840 {{Diamonds}}<br>or<br>121{{Wildcards}}
+|{{Shadow|size=50px}}
+|{{IslandsList|Celestial Island}}
+| -
+|-
+|{{ImagelinkElements|Torrt}}
+|{{SizeLookup|Torrt}}
+|7 {{Keys}} (3 {{Keys}})
+|{{ZappingLookup|Torrt|break_rate=5}}
+|7d
+|110,000 {{Coins}}<br>(889,763 {{Coins}})
+|3,480 {{Diamonds}}<br>or<br>87{{Wildcards}}
+|{{Earth|size=50px}}
+|{{IslandsList|Celestial Island}}
+| -
+|-
+|{{ImagelinkElements|Plixie}}
+|{{SizeLookup|Plixie}}
+|13 {{Keys}} (5 {{Keys}})
+|{{ZappingLookup|Plixie|break_rate=5}}
+|13d
+|50,000 {{Coins}}<br>(1,871,851 {{Coins}})
+|9,960 {{Diamonds}}<br>or<br>249{{Wildcards}}
+|{{Plasma|size=50px}}
+|{{IslandsList|Celestial Island}}
+| -
+|-
+|{{ImagelinkElements|Attmoz}}
+|{{SizeLookup|Attmoz}}
+|12 {{Keys}} (5 {{Keys}})
+|{{ZappingLookup|Attmoz|break_rate=5}}
+|12d
+|30,000 {{Coins}}<br>(1,167,138 {{Coins}})
+|2,600 {{Diamonds}}<br>or<br>65{{Wildcards}}
+|{{Air|size=50px}}
+|{{IslandsList|Celestial Island}}
+|[[BlitherPhish]]
+|}
+
+==Adult Celestials==
+{{Quote|After absorbing the power of the condensed stardust from the Big Clangor held inside Keys, this Celestial's Ascension under the stars of the [Constellation name] Constellation is complete! The intermediate stage of a Celestial's life cycle ushers in physical changes, but more importantly, a shift in attitude and perspective. Having outgrown its youthful outlook and appearance, it now turns its attention to the niche interests and habits that make up that most unusual and esoteric of periods - middle age.|In-game description at the beginning of every adult Celestial bio}}
+
+Adult Celestials were added to ''My Singing Monsters'' on August 2nd, 2023. During a Celestial's corresponding month, the adult variant will be made available, but it will have to be completed during that month only. The Celestials must be awakened in order to ascend to their adult forms. The adult version will require a new set of eggs to [[Zapping|zap]], including new [[Flex Eggs]].
+
+Once all eggs have been obtained, it will cost [[Keys]] to complete the ascension. Due to this process, adult Celestials will start making Keys, in addition to Coins, Shards, Treats, and Diamonds.
+
+===List of adult Celestials===
+{|class="sortable article-table mw-collapsible mw-collapsed" style="text-align:center; white-space: nowrap;"
+|-
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!Monster
+!style="text-align:center"|Ascension<br>Cost
+!style="text-align:center" class="unsortable"|'''Inventory Requirement'''
+!style="text-align:center"|Time Limit
+!style="text-align:center"|Sells for:
+!style="text-align:center"|Fill Price
+!scope="col" style="text-align:center"|Associated<br>Element
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Adult Hornacle}}
+|10 {{Keys}}
+|{{ZappingLookup|Adult Hornacle|break_rate=5}}
+|31d<br>(January 1st 3:00pm UTC<br>to February 1st 3:00pm UTC)
+|2,757,141 {{Coins}}
+|3,375 {{Diamonds}}<br>or<br>46{{Wildcards}}
+|{{Water|size=50px}}
+|{{IslandsList|Celestial Island}}
+|-
+|{{ImagelinkElements|Adult Furnoss}}
+|10 {{Keys}}
+|{{ZappingLookup|Adult Furnoss|break_rate=5}}
+|28/29d<br>(February 1st 3:00pm UTC<br>to March 1st 3:00pm UTC)
+|10,394,250 {{Coins}}
+|4,175 {{Diamonds}}<br>or<br>103{{Wildcards}}
+|{{Fire|size=50px}}
+|{{IslandsList|Celestial Island}}
+|-
+|{{ImagelinkElements|Adult Glaishur}}
+|10 {{Keys}}
+|{{ZappingLookup|Adult Glaishur|break_rate=5}}
+|31d<br>(March 1st 3:00pm UTC<br>to April 1st 3:00pm UTC)
+|2,965,012 {{Coins}}
+|3,375 {{Diamonds}}<br>or<br>46{{Wildcards}}
+|{{Cold|size=50px}}
+|{{IslandsList|Celestial Island}}
+|-
+|{{ImagelinkElements|Adult Blasoom}}
+|10 {{Keys}}
+|{{ZappingLookup|Adult Blasoom|break_rate=5}}
+|30d<br>(April 1st 3:00pm UTC<br>to May 1st 3:00pm UTC)
+|2,965,012 {{Coins}}
+|3,375 {{Diamonds}}<br>or<br>46{{Wildcards}}
+|{{Plant|size=50px}}
+|{{IslandsList|Celestial Island}}
+|-
+|{{ImagelinkElements|Adult Syncopite}}
+|10 {{Keys}}
+|{{ZappingLookup|Adult Syncopite|break_rate=5}}
+|31d<br>(May 1st 3:00pm UTC<br>to June 1st 3:00pm UTC)
+|4,445,481 {{Coins}}
+|4,475 {{Diamonds}}<br>or<br>89{{Wildcards}}
+|{{Crystal|size=50px}}
+|{{IslandsList|Celestial Island}}
+|-
+|{{ImagelinkElements|Adult Vhamp}}
+|10 {{Keys}}
+|{{ZappingLookup|Adult Vhamp|break_rate=5}}
+|30d<br>(June 1st 3:00pm UTC<br>to July 1st 3:00pm UTC)
+|3,358,803 {{Coins}}
+|3,900 {{Diamonds}}<br>or<br>60{{Wildcards}}
+|{{Mech|size=50px}}
+|{{IslandsList|Celestial Island}}
+|-
+|{{ImagelinkElements|Adult Galvana}}
+|10 {{Keys}}
+|{{ZappingLookup|Adult Galvana|break_rate=5}}
+|31d<br>(July 1st 3:00pm UTC<br>to August 1st 3:00pm UTC)
+|9,834,264 {{Coins}}
+|4,850 {{Diamonds}}<br>or<br>92{{Wildcards}}
+|{{Electricity|size=50px}}
+|{{IslandsList|Celestial Island}}
+|-
+|{{ImagelinkElements|Adult Scaratar}}
+|10 {{Keys}}
+|{{ZappingLookup|Adult Scaratar|break_rate=5}}
+|31d<br>(August 1st 3:00pm UTC<br>to September 1st 3:00pm UTC)
+|4,139,704 {{Coins}}
+|4,475 {{Diamonds}}<br>or<br>89{{Wildcards}}
+|{{Poison|size=50px}}
+|{{IslandsList|Celestial Island}}
+|-
+|{{ImagelinkElements|Adult Loodvigg}}
+|10 {{Keys}}
+|{{ZappingLookup|Adult Loodvigg|break_rate=5}}
+|30d<br>(September 1st 3:00pm UTC<br>to October 1st 3:00pm UTC)
+|3,790,183 {{Coins}}
+|3,350 {{Diamonds}}<br>or<br>68{{Wildcards}}
+|{{Shadow|size=50px}}
+|{{IslandsList|Celestial Island}}
+|-
+|{{ImagelinkElements|Adult Torrt}}
+|10 {{Keys}}
+|{{ZappingLookup|Adult Torrt|break_rate=5}}
+|31d<br>(October 1st 3:00pm UTC<br>to November 1st 3:00pm UTC)
+|2,841,761 {{Coins}}
+|3,375 {{Diamonds}}<br>or<br>46{{Wildcards}}
+|{{Earth|size=50px}}
+|{{IslandsList|Celestial Island}}
+|-
+|{{ImagelinkElements|Adult Plixie}}
+|10 {{Keys}}
+|{{ZappingLookup|Adult Plixie|break_rate=5}}
+|30d<br>(November 1st 3:00pm UTC<br>to December 1st 3:00pm UTC)
+|6,377,956 {{Coins}}
+|4,475 {{Diamonds}}<br>or<br>89{{Wildcards}}
+|{{Plasma|size=50px}}
+|{{IslandsList|Celestial Island}}
+|-
+|{{ImagelinkElements|Adult Attmoz}}
+|10 {{Keys}}
+|{{ZappingLookup|Adult Attmoz|break_rate=5}}
+|31d<br>(December 1st 3:00pm UTC<br>to January 1st 3:00pm UTC)
+|2,611,875 {{Coins}}
+|3,375 {{Diamonds}}<br>or<br>46{{Wildcards}}
+|{{Air|size=50px}}
+|{{IslandsList|Celestial Island}}
+|}
+
+==Wildcards==
+As of October 11, 2023, the Celestials can now be ascended prior to all the eggs being filled. This is via a process called Early Ascension. Ascending a Celestial early is risky, and not always successful. Attempting an Early Ascension costs the same amount of [[Keys]] as a normal Ascension, and the Keys will be spent regardless of if the attempt fails or succeeds. If the Early Ascension fails, a majority of the eggs in the inventory will be lost, but as compensation, you can gain an amount of [[Wildcards]], which can be added to any Monster's inventory as a substitute for missing eggs or missing Monsters.
+
+==Elder Celestials==
+Elder Celestials are an upcoming form of the Celestials currently only mentioned in the [[Book of Monsters]]. It is unknown exactly what these Monsters will look like, although they are speculated to resemble the Celestials seen on [[Starhenge]]. According to the help menu for young Celestials available to be ascended, Flex Eggs can also be of the Epic variety. Considering that all adult Celestials require Rare Flex Eggs, and adult Celestials are akin to Rares, elder Celestials will very likely require Epic Monsters to be zapped.
+
+In an episode of [[My Singing Monsters Live|MSM Live]], Monster-Handler Matt mentioned that this would start happening the year after each of the Celestials have ascended into their adult forms. However, this has not occurred, and there have been no further updates on when the elder Celestials will be released.
+
+However, it should be noted that the Mute All Button is currently absent on Celestial Island, as the Island lacks a "main" Structure (such as a Castle). The promotional image for the Mute All Button stated that it was "not '''yet''' available" on Celestial Island, so its release is inevitable. Given that this problem was also addressed on [[Wublin Island]] with the [[Polarity Amplifier]] Structure coinciding with Epic Wublins, it is plausible that Celestial Island will get a Structure of its own, likely coinciding with the release of elder Celestials.
+
+==Income==
+The Celestials generate random types of [[Currency]] ([[Coins]], [[Diamonds]], [[Shards]], or [[Treats]]) similarly to the way [[Wublins]] do on [[Wublin Island]]. Specifically, the server decides a time interval until the Currency is ready, evenly distributed between 6-12 hours, and a Currency type. For young Celestials, [[Coins]], [[Treats]], and [[Shards]] are generated at the same hourly rate as Common Wublins, namely 6,500 Coins/hour, 1,200 Treats/hour, or 24 Shards/hour. The time interval is multiplied by this rate to give the amount of Currency. Diamonds are produced at a flat rate of 2 per collection, regardless of the time interval. The estimated percentage chance of each Currency is stated in the section below.
+
+Adult Celestials can generate [[Keys]] in addition to [[Coins]], [[Diamonds]], [[Shards]], and [[Treats]]. The estimated percentage chances of each Currency type are stated in the section below. They produce [[Coins]], [[Treats]], and [[Shards]] at the same hourly rates as Rare Wublins, namely 8,125 Coins/hour, 1,500 Treats/hour, or 30 Shards/hour. They produce 3 [[Diamonds]] per collection, 1 more than their young counterparts, and 1 [[Key]] per collection.
+
+===Currency Type Distribution===
+Though it is not as necessary to track earning rates of different Currencies for Celestials as it is for [[Wublins#Income|Wublins]], it may still help a player invest in their [[Diamond Farming|Diamond farm]], or maybe even a Key farm if they are more advanced (though they must also take into account the time for their farm to break even; info is shown 2 sections below). The help menu of Celestial Island mentions nothing concerning harder-to-obtain Celestials earning ameliorated rewards. It is also a given that all 60 Celestial statues can be placed with no spacial problems.
+
+<i>Please do not edit this table based on guesses.
+
+Please do not take this table as absolute truth either. Data collection is still underway; these numbers could be off by as much as several percentage points, particularly where there is a lower number of data points.</i>
+
+A recommendation when computing the data: the greater the order of magnitude of the number of datapoints, the greater number of places after the decimal of the percentage (e.g. 12,345 datapoints -> 20.0001%; 10^4 is greatest place being used, so 4 decimals after the percentage.) This is to emphasize accuracy as more samples are taken. Data start to become fairly accurate around the 300 - 500-mark.
+{|class="article-table" style="text-align:center"
+!Ascension<br>Status
+!% Coins {{Coins}}<br>(# Samples)
+!% Treats {{Treats}}<br>(# Samples)
+!% Shards {{Shards}}<br>(# Samples)
+!% Diamonds {{Diamonds}}<br>(# Samples)
+!% Keys {{Keys}}<br>(# Samples)
+!Total<br>Datapoints
+|-
+!Young
+|33.96%<br>(308)
+|33.08%<br>(300)
+|28.67%<br>(260)
+|4.30%<br>(39)
+|N/A
+|907
+|-
+!Adult
+|30.9319%<br>(4,680)
+|31.8374%<br>(4,817)
+|29.7158%<br>(4,496)
+|5.2082%<br>(788)
+|2.3067%<br>(349)
+|15,130
+|}
+
+==Gallery==
+===General===
+<gallery widths="185">
+Dormant Celestial message.png|Dormant Celestial expired message
+Completed Celestial Zapping Message.png|Ready to revive Celestial message
+Completed Adult Celestial Zapping Message.png|Ready to ascend Celestial message
+Wakeupablecelestialmenu.png|[[Glaishur]] with revive button enabled
+Wakeupcelestial.png|Reviving a [[Glaishur]]
+Celestial Ascension Trailer
+Rebalanced Celestials Cost Promo.png|Celestials now costing Keys Promo
+Adult Celestial Expired Message.png|The message that shows when an Adult Celestial expires
+Sticker 69 (Stick(l)er for Detail).png|Sticker 69 (Stick(l)er for Detail)
+Sticker 70 (Stick(l)er for Detail).png|Sticker 70 (Stick(l)er for Detail)
+Sticker 82 (Stick(l)er for Detail).png|Sticker 82 (Stick(l)er for Detail)
+Sticker 140 (Stick(l)er for Detail).png|Sticker 140 (Stick(l)er for Detail)
+Unlock Button (Celestials).png|Unlock Celestial Button
+Early Ascension Button.png|Early Ascension Button
+Ascend Button.png|Ascend Button
+</gallery>
+===Luminous Beings Stickers===
+<gallery>
+Sticker 131 (Sticker Symphony).png|Sticker 131
+Sticker 132 (Sticker Symphony).png|Sticker 132
+Sticker 133 (Sticker Symphony).png|Sticker 133
+Sticker 134 (Sticker Symphony).png|Sticker 134
+Sticker 135 (Sticker Symphony).png|Sticker 135
+Sticker 136 (Sticker Symphony).png|Sticker 136
+Sticker 137 (Sticker Symphony).png|Sticker 137
+Sticker 138 (Sticker Symphony).png|Sticker 138
+Sticker 139 (Sticker Symphony).png|Sticker 139
+Sticker 140 (Sticker Symphony).png|Sticker 140
+</gallery>
+
+==Notes==
+*Every Celestial represents a month of the year and an Element, being the 5 Natural Elements, the Fire Element, the 5 Ethereal Elements, and the single Supernatural Element, Electricity.
+**Despite all the Celestials representing an Element, there are several Elements that ''aren't'' represented by a Celestial. Those are the [[Legendary Monsters|Legendary]], [[Seasonal Monsters|Seasonal]], [[Dipsters|Dipster]], [[Mythical Monsters|Mythical]], [[Magical Monsters|Magical]], and [[Paironormal Monsters|Paironormal]] Elements.
+**Due to the Celestials all being created during the Big Clangor, the birth of the Monster World, and their association with the 12 months of the calendar year in the Human World, it is unlikely that Celestials representing any of the four Magical Elements will be discovered.<ref>https://www.youtube.com/live/6BC-XzRoj_s?t=1651</ref> This likely applies to the other unrepresented Elements as well.
+*The Celestials are discounted 60% during the month they represent. All Celestials have also been discounted 50% for a few days during Anniversary Month each year.
+*[[Dipster]], [[Electricity]], and Celestial are the only Elements in ''My Singing Monsters'' that cannot be obtained by breeding.
+*Before [[Version History|version 5.0]], The Celestials and [[Epic Wubbox]] were the only Monsters in the entire series that required the use of Diamonds to be obtained. While other Monsters can be bought with Diamonds, those Monsters can also be obtained through breeding.
+**Now, Celestials and [[Dipsters]] are the only Monsters in the entire series that require the use of Keys to be obtained.
+**Despite formerly costing Diamonds (now keys), the Celestials [[Sell]] for Coins, meaning they can be [[Buyback|bought back]] in the Market for Coins.
+*The Celestials are the first Monsters that originated in Dawn of Fire to be later introduced to My Singing Monsters.
+**The Fire-Elementals from Dawn of Fire, other than [[Kayna]] (which was on [[Tribal Island]] before), came later as well, being the second.
+*The Natural Celestial Monsters that found the Ethereal Celestials Monsters share that Ethereal Element on the Natural Island it represents. i.e. Hornacle found Syncopite, and Syncopite represents Crystal, which is available on Water Island, and its main Element is Water, which Hornacle represents. The same goes with Torrt finding Scaratar, Glaishur finding Loodvigg, Blasoom finding Plixie, and Attmoz finding Vhamp.
+**Not only this, but all young Celestials are powered by either only Monsters that are made from the Element they represent, or, in the case of the young Celestials which represent Ethereal Elements, are powered by the Monsters which inhabit the Island that the Monster of their Element inhabits, i.e. Plixie can only be powered by Monsters that can be found on Plant Island because Ghazt can be found there.
+*Zapping a Monster to a Celestial will give the same [[Experience|XP]] as the Monster that had been placed on the Island.
+*If a Celestial is muted before it ascends, it will become unmuted when it does.
+*During Extra-Life 2021, a reading from an ancient text revealed that the Colossals taught the Celestials how to "perform music in a voice or style unique to them," and created Starhenge to give the Celestials a place to sing in harmony.
+*Celestial is the second Element in the original game to not exist on ''any'' of the [[Natural Islands]].
+**The first is [[Fire Element|Fire]].
+*[[Fire Monsters]] (on [[Fire Haven]]) are only required for [[Furnoss]] and [[Galvana]].
+*To revive one of each Celestial, the following amounts of eggs are needed:
+**Tweedles: 69
+**Potbellies: 90
+**Noggins: 306
+**Toe Jammers: 195
+**Mammotts: 150
+**Kaynas: 21
+**Dandidoos: 35
+**Cybops: 41
+**Quibbles: 33
+**Pangos: 28
+**Shrubbs: 32
+**Oaktopi: 49
+**Furcorns: 43
+**Fwogs: 59
+**Drumplers: 46
+** Maws: 76
+**Glowls: 10
+**Flowahs: 8
+**Stoggs: 8
+**Reedlings: 19
+**Spunges: 18
+**Thumpies: 17
+**Scups: 16
+**PomPoms: 14
+**Congles: 15
+**Pummels: 19
+**Clambles: 16
+**Bowgarts: 21
+**T-Roxes: 21
+**Barrbs: 5
+**Floogulls: 6
+**Repatillos: 5
+**Trings: 3
+**Entbrats: 9
+**Deedges: 7
+**Riffs: 5
+**Shellbeats: 6
+**Quarristers: 4
+*The Celestials seem to be associated with the Magical Islands that took the places of the Outer Islands they were patrons for. This is evident with Scaratar requiring Faerie Monster Eggs to ascend, and Cloud Island's patron Celestial is Scaratar.
+*There used to be a bug where the animation for ascending Loodvigg mistakenly used Scaratar's constellation instead. This was fixed later on.
+*Looking at the inventory of the adult Celestials, the Seasonals that are required for each Celestial are celebrated in their respective months. The only exception is [[adult Loodvigg]], since Jam Boree can't be zapped from Seasonal Shanty.
+*In [[Adult Furnoss]]' bio, it is revealed that Furnoss is the oldest Celestial. However, it’s not confirmed which Celestial is the youngest.
+*Celestials might dematerialize and "become one with the stars again" if they go too far from [[Celestial Island]].<ref>https://www.youtube.com/live/VGJIy_f-qh0?si=VGraFr4SRrVI4Obr&t=1170</ref>
+*Only one of each Celestial exists in the Monster World.<ref>https://www.youtube.com/live/VGJIy_f-qh0?t=3501&si=nphM-FFfk1QndkUN</ref>
+*The Celestials used to cost [[Diamonds]]. As of October 1, 2025, they now cost [[Keys]].
+**This means that even if the game progress hadn't been updated to 5.0.0 at one moment, for example, where one player was still at version 4.9.0, the change from Diamonds to Keys is still affected, despite not being manually updated to 5.0.0.
+*All of the Adult Celestials seem to evoke some type of high school or young adult archetype. Those archetypes are listed below as follows:
+**[[Adult Hornacle]] is the "Imaginative Kid."
+**[[Adult Furnoss]] is the "Band Geek."
+**[[Adult Glaishur]] is the "Cool Dude."
+**[[Adult Blasoom]] is the "History Buff."
+**[[Adult Syncopite]] is a rapper.
+**[[Adult Vhamp]] is the "Nerd."
+**[[Adult Galvana]] is the "Jock."
+**[[Adult Scaratar]] seems to be a perfectionist or overachiever based on its bio.
+**[[Adult Loodvigg]] is the "Theater Kid."
+**[[Adult Torrt]] is the "Surfer Dude."
+**[[Adult Plixie]] is the "Gym Rat."
+**[[Adult Attmoz]] is the "Pretty Boy."
+*To buy every Celestial at full price, it costs 167 Keys ({{Keys}}). Each additional set costs a total of 68 Keys ({{Keys}}) if each is bought during the associated month.
+
+==References==
+<references/>
+
+{{Navbox Classes|Other}}{{Navbox Elements|Other}}
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Classes]]
+[[Category:Elements]]
+[[ru:Небожители]]

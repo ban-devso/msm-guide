@@ -1,0 +1,125 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Water
+|element2           = Bone
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2025-02-26<br>2025-03-05 (first availability)
+|release version    = 4.7.1
+|island(s)          = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Denchuhs|Digger|Odd-o-Mobile|Kab's Wax}}
+|liked by           = {{LikesList|Clackula|Epic Thrumble}}
+|buying price gem   = 250
+|transpose price gem= 10
+|selling price coin = 187,500
+|selling price shard= '''Nexus:'''<br>4,000
+|placement xp       = 5,000
+|monster names      = {{List|infobox=True|Belph & Ari|Carr & Eeis|Den & Tyn|Flur & Ide|Jun & Tiv|Mu & Tan|Peri & Don|Sobri & Ness|Tarr & Tarr|Toof & Wurnn}}
+|first discovered   = Garg Flow
+|regular version    = {{Imagelink|Denchuhs}}
+}}
+{{Quote|It's the Dawn of the [[Denchuhs]]! Rare Denchuhs love [[Treats]] just as much as they despise oral hygiene. After all, brushing away the crumbs means they won't have leftovers to snack on later. No matter how many warnings their beleaguered dentist gives, this gluttonous pair simply will not listen. It is a tragedy that their ears aren't as big as their decaying mega-mouths! It has been repeatedly observed that the sweeter of the Denchuhs tends to suffer from more accelerated tooth decay than its sourpuss companion, suggesting that it eats the [[Kazilleon|Kazilleon's]] share of the Treats. Could the so-called grumpy twin be more generous than it looks, or did its sweet tooth simply rot away too soon?|Monster Bio}} 
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Epic PongPing]] on February 26th, 2025 during [[version 4.7.1]], though it was first made available on March 5th, 2025. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 12 hours and 30 minutes long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 10 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 6 hours, and 30 minutes long. Unlike Bone Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Denchuhs]]. The combination is:
+{{BreedingCombo|Toe Jammer|Clackula}}
+
+Any kind of breeding attempt which includes a Common Denchuhs may fail, and give a {{PAGENAME}} as a result instead of the Common Denchuhs. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Denchuhs|Plinkajou}}
+''(Best choice, slight chance of getting a [[Plinkajou]]. Can also result in [[Epic Clackula]] if available.)''
+{{BreedingCombo|Denchuhs|Toe Jammer}} 
+''(Good choice, if [[Toe Jammer]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Denchuhs|9||Digger|15||Odd-o-Mobile|15||Kab's Wax|16|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|8|10|12|14|16|667
+|13|16|19|22|26|1,048
+|19|23|28|33|38|1,620
+|26|32|39|45|52|2,144
+|32|40|48|56|64|2,668
+|38|47|57|66|76|3,192
+|45|56|67|78|90|3,716
+|51|63|76|89|102|4,288
+|58|72|87|101|116|4,812
+|64|80|96|112|128|5,336
+|70|87|105|122|140|5,860
+|77|96|115|134|154|6,384
+|83|103|124|145|166|6,956
+|90|112|135|157|180|7,480
+|96|120|144|168|192|8,011
+|101|126|151|176|202|8,412
+|105|131|157|183|210|8,745
+|108|135|162|189|216|8,995
+|110|137|165|192|220|9,178
+|111|138|166|194|222|9,279
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|2|Adult Syncopite|2|Adult Loodvigg|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareDenchuhsIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareDenchuhs.gif|[[Mute]]d Rare Denchuhs
+Rare Denchuhs Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Denchuhs Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Rare Denchuhs Concept Art.png|Concept art
+</gallery>
+
+==Notes==
+*{{PAGENAME}}' bio references the 1978 horror movie [[wikipedia:Dawn of the Dead (1978 film)|Dawn of the Dead]].
+*{{PAGENAME}} were the first Rare Double-Element Monster on [[Bone Island]] since the [[Rare Hawlo|previous Rare Double-Element Monster]], which released 3 years before it.
+*Ironically, {{PAGENAME}} released exactly one day before National Dentist Day.
+*The line "''...suggesting that it eats the Kazilleon's share of the Treats''" is a pun on the phrase "The lion's share", meaning having the most of something.
+
+{{Navbox Monsters|Magical|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Bone Island]]
+[[Category:Water Element]]
+[[Category:Bone Element]]
+[[Category:Double Element Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Magical Nexus]]
+[[Category:2 Beds]]
+[[ru:Челюстяги#Редкие]]

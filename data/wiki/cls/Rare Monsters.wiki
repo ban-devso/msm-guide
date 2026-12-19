@@ -1,0 +1,603 @@
+{{LinkToCategory|Rare Monsters}}
+{{Infobox
+|title= Rare Monsters
+|image= Rare Monsters Icon.png
+}}
+{{Quote|Introducing super-valuable, ultra-coveted Rare Monsters! These special versions of your favorite characters are only available to buy or breed every once in a while… log in often to make sure you don't miss out!|"What's new" description of Rare Monsters}}
+:''For a list of all currently available Rares, see: [[Availability#Current Sales]]''
+
+'''Rare Monsters''' are a variant [[Classes|Class]] of [[Monsters]] that are only available during limited-time promotions. They are more difficult to obtain, produce more [[Currency]], and have longer breeding and incubation times. They share many traits with their Common variants, including their sound, animation, and [[Breeding Combinations|breeding combination]]. The only exception to this is [[Rare Wubbox]], due to its difficulty to obtain.
+
+Rare Monsters were first introduced on October 10th, 2014, and have since been added for several Classes in the game. Only a select few Classes do not have any Rare variants, including [[Legendary Monsters]], [[Titansouls]], [[Primordial Monsters]], and [[Paironormal Monsters]]. Some Classes also have equivalents to Rares, such as how [[Celestials]] can evolve into Adult Celestials and how [[Dipsters]] have an Elemental variant, which both work similarly to Rare Monsters.
+
+==Obtaining==
+===Breeding===
+The most common way to get Rare Monsters is through [[Breeding]]. Rare Monsters are only available during limited-time promotions. Most Rare Monsters have the same breeding combinations as their Common variants with a lower success rate. The exception to this are Rare Single Element Monsters. In the case of [[Rare Mammott]] ({{Cold}}), the player would have to breed two Monsters with the [[Cold Element]]. Such as [[T-Rox]] ({{Earth}}{{Water}}{{Cold}}) and [[Clamble]] ({{Plant}}{{Earth}}{{Cold}}). This pattern applies to all Rare Single-element Monsters.
+
+Generally, a Rare’s breeding time is the Common’s breeding time multiplied by 1.25, with an extra 30 minutes added onto it. Although there are some exceptions, with Rare Single Elementals being one example.
+
+===Breeding with Rares===
+Breeding Monsters with Rare Monsters do not help improve breeding chances. For example, breeding [[Ghazt]] with [[Rare Entbrat]] and [[Rare T-Rox]] would have the same chances as using their Common variants. There is another benefit that Rare Monsters are useful for though. When breeding a Rare Monster with its Common, there is a 100% chance of getting the Common if the Rare is not available. For example, breeding [[Rare Riff]] with [[Riff]] will guarantee Riff. This is useful for things like [[Zapping]] and [[Encore Events]].
+
+===StarShop===
+Another method of obtaining Rare Monsters is from the [[StarShop]]. During limited-time promotions, Rare Natural and Fire Monsters are available to purchase with [[Starpower]]. [[Rare Wubbox]] is also available to purchase in the StarShop year-round. The StarShop is also the only way to obtain Rare Quad and Quint Element Monsters on the [[Fire Islands|Fire]] and [[Magical Islands]]. Every two weeks, a Rare Trio sale occurs, where three Rare Monsters will be available to purchase. These sales only apply to the StarShop, so a Rare Monster being available in the StarShop does not mean it can be bred as well. The same applies vice versa.
+
+==== StarShop Rare Prices ====
+{| class="mw-collapsible mw-collapsed fandom-table"
+|+Price for each class
+!Elements
+![[Natural Monsters]]
+![[Natural Monsters]] ({{Shugabush Island}})
+![[Fire Monsters]]
+![[Availability#Fire Expansion Monsters|Fire Expansion Monsters]]
+|-
+|{{UnknownElement}}
+|1,000 {{Starpower}}
+|2,000 {{Starpower}}
+|1,500 {{Starpower}}
+|N/A
+|-
+|{{UnknownElement}}{{UnknownElement}}
+|1,500 {{Starpower}}
+|3,000 {{Starpower}}
+|2,500 {{Starpower}}
+|N/A
+|-
+|{{UnknownElement}}{{UnknownElement}}{{UnknownElement}}
+|2,500 {{Starpower}}
+|5,000 {{Starpower}}
+|5,000 {{Starpower}}
+|N/A
+|-
+|{{UnknownElement}}{{UnknownElement}}{{UnknownElement}}{{UnknownElement}}
+|5,000 {{Starpower}}
+|10,000 {{Starpower}}
+|7,500 {{Starpower}}
+|10,000 {{Starpower}}
+|-
+|{{UnknownElement}}{{UnknownElement}}{{UnknownElement}}{{UnknownElement}}{{UnknownElement}}
+|N/A
+|N/A
+|N/A
+|15,000 {{Starpower}}
+|}
+'''''Note:''' Rare Monsters on [[Bbli$zard Island]] will likely have the same prices as on Shugabush Island, though this is still unknown.''
+
+===Other===
+There are many other methods to obtain Rare Monsters with some Islands having entirely unique mechanics. These are listed below.
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Island
+!style="text-align:center; width:500px"|Requirement
+|-
+|{{Shugabush Island}}[[Shugabush Island]]<br>{{Ethereal Island}}[[Ethereal Island]]<br>{{Mythical Island}}[[Mythical Island]]<br>{{Magical Sanctum}}[[Magical Sanctum]]<br>{{Seasonal Shanty}}[[Seasonal Shanty]]
+|[[Teleporting|Teleport]] at level 15.
+|-
+|{{Gold Island}}[[Gold Island]]
+|Place at level 15.
+|-
+|{{Ethereal Workshop}}[[Ethereal Workshop]]
+|Evolve a Common Monster with the [[Attunement Structure|Rareified Attunement Structure]].
+|-
+|{{Magical Nexus}}[[Magical Nexus]]
+|Transpose at level 18 for a [[Diamonds|Diamond]] ({{Diamonds}}) price.
+|-
+|{{Amber Island}}[[Amber Island]]
+|Evolve a Common Monster in the [[Crucible]].
+|-
+|{{Wublin Island}}[[Wublin Island]]
+|Unlock a Monster's evolutionary potential with [[Keys]] ({{Keys}}) and then fill its required inventory.
+|-
+|[[File:Ethereal Islets.png|25px]][[Ethereal Islets]]
+|Dish-Harmonize a Monster with the [[Dish-Harmonizer|Rareified Dish-Harmonizer]].
+|}
+
+==Monsters==
+===Natural Monsters===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+!colspan="5"|Single Element
+|-
+|width="20%"|{{Imagelink|Rare Tweedle}}
+|width="20%"|{{Imagelink|Rare Potbelly}}
+|width="20%"|{{Imagelink|Rare Noggin}}
+|width="20%"|{{Imagelink|Rare Toe Jammer}}
+|width="20%"|{{Imagelink|Rare Mammott}}
+|-
+!colspan="5"|Double Element
+|-
+|{{Imagelink|Rare Dandidoo}}
+|{{Imagelink|Rare Cybop}}
+|{{Imagelink|Rare Quibble}}
+|{{Imagelink|Rare Pango}}
+|{{Imagelink|Rare Shrubb}}
+|-
+|{{Imagelink|Rare Oaktopus}}
+|{{Imagelink|Rare Furcorn}}
+|{{Imagelink|Rare Fwog}}
+|{{Imagelink|Rare Drumpler}}
+|{{Imagelink|Rare Maw}}
+|-
+!colspan="5"|Triple Element
+|-
+|{{Imagelink|Rare Reedling}}
+|{{Imagelink|Rare Spunge}}
+|{{Imagelink|Rare Thumpies}}
+|{{Imagelink|Rare Scups}}
+|{{Imagelink|Rare PomPom}}
+|-
+|{{Imagelink|Rare Congle}}
+|{{Imagelink|Rare Pummel}}
+|{{Imagelink|Rare Clamble}}
+|{{Imagelink|Rare Bowgart}} 
+|{{Imagelink|Rare T-Rox}}
+|-
+!colspan="5"|Quad Element
+|-
+|{{Imagelink|Rare Shellbeat}}
+|{{Imagelink|Rare Quarrister}}
+|{{Imagelink|Rare Deedge}}
+|{{Imagelink|Rare Riff}}
+|{{Imagelink|Rare Entbrat}}
+|-
+!colspan="5"|Quint Element
+|-
+|
+|
+|{{Imagelink|Rare Mimic}}
+|
+|
+|}
+
+===Fire Monsters===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+!colspan="5"|Single Element
+|-
+|width="20%"|
+|width="20%"|
+|width="20%"|{{Imagelink|Rare Kayna}}
+|width="20%"|
+|width="20%"|
+|-
+!colspan="5"|Double Element
+|-
+|{{Imagelink|Rare Glowl}}
+|{{Imagelink|Rare Flowah}}
+|{{Imagelink|Rare Stogg}}
+|{{Imagelink|Rare Phangler}}
+|{{Imagelink|Rare Boskus}}
+|-
+!colspan="5"|Triple Element
+|-
+|{{Imagelink|Rare Barrb}}
+|{{Imagelink|Rare Floogull}}
+|{{Imagelink|Rare Whaddle}}
+|{{Imagelink|Rare Woolabee}}
+|{{Imagelink|Rare Repatillo}}
+|-
+|{{Imagelink|Rare Rootitoot}}
+|{{Imagelink|Rare Sooza}}
+|{{Imagelink|Rare Thrumble}}
+|{{Imagelink|Rare Ziggurab}} 
+|{{Imagelink|Rare Wynq}}
+|-
+!colspan="5"|Quad Element
+|-
+|{{Imagelink|Rare Tring}}
+|{{Imagelink|Rare Bisonorus}}
+|{{Imagelink|Rare Yelmut}}
+|{{Imagelink|Rare Flum Ox}}
+|{{Imagelink|Rare Krillby}}
+|-
+|{{Imagelink|Rare Sneyser}}
+|{{Imagelink|Rare Edamimi}}
+|{{Imagelink|Rare PongPing}}
+|{{Imagelink|Rare Incisaur}}
+|{{Imagelink|Rare Tiawa}}
+|-
+!colspan="5"|Quint Element
+|-
+|{{Imagelink|Rare Candelavra}}
+|{{Imagelink|Rare Drummidary}}
+|{{Imagelink|Rare Bowhead}}
+|{{Imagelink|Rare Tuskski}}
+|{{Imagelink|Rare Gnarls}}
+|}
+
+===Magical Monsters===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="12"|
+|-
+!colspan="12"|Single Element
+|-
+|width="25%" colspan="3"|{{Imagelink|Rare Theremind}}
+|width="25%" colspan="3"|{{Imagelink|Rare Clackula}}
+|width="25%" colspan="3"|{{Imagelink|Rare Fluoress}}
+|width="25%" colspan="3"|{{Imagelink|Rare Floot Fly}}
+|-
+!colspan="12"|Double Element
+|-
+|colspan="2"|{{Imagelink|Rare Bonkers}}
+|colspan="2"|{{Imagelink|Rare Gob}}
+|colspan="2"|{{Imagelink|Rare Peckidna}}
+|colspan="2"|{{Imagelink|Rare HippityHop}}
+|colspan="2"|{{Imagelink|Rare Poppette}}
+|colspan="2"|{{Imagelink|Rare Denchuhs}}
+|-
+|colspan="2"|{{Imagelink|Rare Bulbo}} 
+|colspan="2"|{{Imagelink|Rare Squot}}
+|colspan="2"|{{Imagelink|Rare Yuggler}}
+|colspan="2"|{{Imagelink|Rare Hawlo}}
+|colspan="2"|{{Imagelink|Rare Pluckbill}}
+|colspan="2"|{{Imagelink|Rare Wimmzies}}
+|-
+|colspan="2"|{{Imagelink|Rare Xyster}}
+|colspan="2"|{{Imagelink|Rare Cahoot}}
+|colspan="2"|{{Imagelink|Rare Déjà-Jin}}
+|colspan="2"|{{Imagelink|Rare Roarick}}
+|colspan="2"|{{Imagelink|Rare Osstax}}
+|colspan="2"|{{Imagelink|Rare Knucklehead}}
+|-
+!colspan="12"|Triple Element
+|-
+|colspan="2"|{{Imagelink|Rare Tapricorn}}
+|colspan="2"|{{Imagelink|Rare Spytrap}}
+|colspan="2"|{{Imagelink|Rare Rooba}}
+|colspan="2"|{{Imagelink|Rare TooToo}}
+|colspan="2"|{{Imagelink|Rare Withur}}
+|colspan="2"|{{Imagelink|Rare Cantorell}}
+|-
+|colspan="2"|{{Imagelink|Rare Uuduk}}
+|colspan="2"|{{Imagelink|Rare Bridg-it}}
+|colspan="2"|{{Imagelink|Rare Periscorp}}
+|colspan="2"|{{Imagelink|Rare Banjaw}}
+|colspan="2"|{{Imagelink|Rare Fiddlement}}
+|colspan="2"|{{Imagelink|Rare Clavi Gnat}}
+|-
+|colspan="3"|{{Imagelink|Rare G'day}}
+|colspan="3"|{{Imagelink|Rare Larvaluss}}
+|colspan="3"|{{Imagelink|Rare Frondley}}
+|colspan="3"|{{Imagelink|Rare Mushaboom}}
+|-
+!colspan="12"|Quad Element
+|-
+|colspan="3"|{{Imagelink|Rare Gloptic}}
+|colspan="3"|{{Imagelink|Rare Blow't}}
+|colspan="3"|{{Imagelink|Rare Plinkajou}}
+|colspan="3"|{{Imagelink|Rare Pladdie}}
+|-
+|colspan="4"|
+|colspan="4"|{{Imagelink|Rare Enchantling}}
+|colspan="4"|
+|}
+
+===Ethereal Monsters===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+!colspan="5"|Single Element
+|-
+|width="20%"|{{Imagelink|Rare Ghazt}}
+|width="20%"|{{Imagelink|Rare Grumpyre}}
+|width="20%"|{{Imagelink|Rare Reebro}}
+|width="20%"|{{Imagelink|Rare Jeeode}}
+|width="20%"|{{Imagelink|Rare Humbug}} 
+|-
+!colspan="5"|Double Element
+|-
+|{{Imagelink|Rare Whisp}}
+|{{Imagelink|Rare Nebulob}} 
+|{{Imagelink|Rare Sox}}
+|{{Imagelink|Rare Jellbilly}}
+|{{Imagelink|Rare Arackulele}}
+|-
+|{{Imagelink|Rare Boodoo}}
+|{{Imagelink|Rare Kazilleon}}
+|{{Imagelink|Rare Bellowfish}}
+|{{Imagelink|Rare Dragong}}
+|{{Imagelink|Rare Fung Pray}}
+|-
+!colspan="5"|Triple Element
+|-
+|{{Imagelink|Rare Yooreek}}
+|{{Imagelink|Rare Meebkin}}
+|{{Imagelink|Rare Blarret}}
+|{{Imagelink|Rare Gaddzooks}}
+|{{Imagelink|Rare Auglur}}
+|-
+|{{Imagelink|Rare Flasque}}
+|{{Imagelink|Rare Nitebear}}
+|{{Imagelink|Rare Piplash}}
+|{{Imagelink|Rare X'rt}}
+|{{Imagelink|Rare Teeter-Tauter}}
+|-
+!colspan="5"|Quad Element
+|-
+|{{Imagelink|Rare Whaill}}
+|{{Imagelink|Rare Vhenshun}}
+|{{Imagelink|Rare Pentumbra}}
+|
+|
+|}
+
+===Seasonal Monsters===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+!colspan="5"|Core Seasonals
+|-
+|width="20%"|{{Imagelink|Rare Punkleton}}
+|width="20%"|{{Imagelink|Rare Yool}}
+|width="20%"|{{Imagelink|Rare Schmoochle}}
+|width="20%"|{{Imagelink|Rare Blabbit}} 
+|width="20%"|{{Imagelink|Rare Hoola}}
+|-
+!colspan="5"|Aux. Seasonals & Jam Boree
+|-
+|{{Imagelink|Rare Gobbleygourd}}
+|{{Imagelink|Rare Clavavera}}
+|{{Imagelink|Rare Viveine}}
+|{{Imagelink|Rare Jam Boree}}
+|{{Imagelink|Rare Carillong}}
+|-
+|{{Imagelink|Rare Whiz-bang}}
+|{{Imagelink|Rare Monculus}}
+|{{Imagelink|Rare Ffidyll}}
+|{{Imagelink|Rare Boo'qwurm}}
+|{{Imagelink|Rare Spurrit}}
+|}
+
+===Mythical Monsters===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="12"|
+|-
+!colspan="12"|Single Element
+|-
+|width="25%" colspan="3"|{{Imagelink|Rare Cataliszt}}
+|width="25%" colspan="3"|{{Imagelink|Rare G'joob}}
+|width="25%" colspan="3"|{{Imagelink|Rare Strombonin}}
+|width="25%" colspan="3"|{{Imagelink|Rare Yawstrich}}
+|-
+|colspan="3"|{{Imagelink|Rare Anglow}}
+|colspan="3"|{{Imagelink|Rare Hyehehe}}
+|colspan="3"|{{Imagelink|Rare Buzzinga}}
+|colspan="3"|{{Imagelink|Rare Cherubble}}
+|-
+!colspan="12"|Double Element
+|-
+|colspan="3"|{{Imagelink|Rare Bleatnik}}
+|colspan="3"|{{Imagelink|Rare Cranchee}}
+|colspan="3"|{{Imagelink|Rare Sporerow}}
+|colspan="3"|{{Imagelink|Rare Pinghound}}
+|-
+|colspan="4"|{{Imagelink|Rare Wheezel}}
+|colspan="4"|{{Imagelink|Rare Knurv}}
+|colspan="4"|{{Imagelink|Rare shLep}}
+|}
+
+===Supernatural Monsters===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="5"|
+|-
+|width="20%"|{{Imagelink|Rare Wubbox}}
+|width="20%"|{{Imagelink|Rare Brump}}
+|width="20%"|{{Imagelink|Rare Zynth}}
+|width="20%"|{{Imagelink|Rare Poewk}}
+|width="20%"|{{Imagelink|Rare Thwok}}
+|-
+|{{Imagelink|Rare Dwumrohl}}
+|{{Imagelink|Rare Zuuker}}
+|{{Imagelink|Rare Screemu}}
+|{{Imagelink|Rare Tympa}}
+|{{Imagelink|Rare Dermit}}
+|-
+|{{Imagelink|Rare Gheegur}}
+|{{Imagelink|Rare Whajje}}
+|{{Imagelink|Rare Creepuscule}}
+|{{Imagelink|Rare Blipsqueak}}
+|{{Imagelink|Rare Scargo}}
+|-
+|{{Imagelink|Rare Astropod}}
+|{{Imagelink|Rare Pixolotl}}
+|{{Imagelink|Rare Bona-Petite}}
+|{{Imagelink|Rare Maulch}}
+|{{Imagelink|Rare Fleechwurm}}
+|}
+
+==Promotions==
+Rare Monsters are only available during special promotions that last a limited time. There are several different promotions they appear in, some discontinued and some still occurring currently.
+
+Currently, Rare Monsters are available either through promotions during [[Seasonal Events]], special [[StarShop]] promotions, or other miscellaneous promotions for minor events or Monster releases. For more details on these see [[Availability/Rare]] and [[StarShop]] for a full history on past promotions and current patterns.
+
+===Rares Research===
+Rares Research was a series of promotions lasting from December 2015 to December 2017. One Rare Monster was selected to be available for a day, with the Monster typically being revealed from an official [[Social Media|social media]] account. Some basic info was also provided along with the Monster's availability, which was either from the bio or something trivial. The release schedule for these promotions were typically done monthly, but could sometimes happen not at all or twice in one month.
+
+From May 2016 to April 2017, Rares Researched started for [[Ethereal Monsters|Rare Ethereals]], now called Rarethereal Research. Instead, these promotions accompanied the release of a new Rarethereal and were used to solve its associated [[Puzzles#Rarethereal Crossword|Rarethereal Crossword]] puzzle.
+
+===Rare Reruns===
+[[File:Rare Rerun.png|thumb|Wordmark]]
+Rare Reruns were promotions lasting from 2015 to 2018. Players voted on Facebook polls between typically two Monsters and the winner would become available to [[Breeding|breed]] or buy.
+
+Some special Rare Reruns had more than two options, here are some examples.
+*In March 2015, all currently released Rares could be voted to determine the order they would released in the following Rare Faves promotion.
+**Two different Rares were available each day, with the most popular four made available on the final day.
+**The Rare Faves promotion was later relabeled as Rare Reprise.
+*In June 2015, all past Rare Rerun losers could be voted with the top three being available for the following weekened.
+*In September 2015, another Rare Faves poll was held, but only the top five Monsters were available.
+*In May 2017, the Rare Rumble promotion allowed players to vote between all thirty Natural Rares, with the top three being available for the following weekend.
+Some special Rare Reruns had more than two options, such as in March 2015 where all currently released Rares could be voted to determine the order they would release in the Rare Faves promotion. Rare Faves was later relabeled as Rare Reprise. Two different Rares were available each day, with the most popular four made available on the final day. In June 2015, all past rare Rerun losers ran against each other with the top three being available for the weekend.
+
+<gallery>
+Vote Rare Furcorn or PomPom.png|Rare Rerun Facebook poll
+Rare Rerun Poll Promo (March 2015).jpg|Rare Rerun poll promo from March 2015
+Rare Rerun Winner Promo (June 2015).jpg|Rare Rerun winner promo from June 2015
+Rares 2nd Chance Rerun Poll Promo (July 2015).jpg|2nd Chance Rerun promo from July 2015
+Anniversary Month 2015 Rare Rerun + Treat Packs Sale.jpg|[[Anniversary Month]] Rare Rerun promo from 2015.
+Rare Rerun Winner Promo (January 2017).png|Rare Rerun winner promo from January 2017
+Rare Rumble Poll Promo.png|Rare Rumble promo from May 2017
+</gallery>
+
+===Rare Reprises===
+Rare Reprises were promotions lasting from 2015 to 2017. Unlike Rare Rerun promotions, Rare Reprises made multiple Monsters available and were not voted on. After 2017, Rares continued to release this way, but the Reprise name was dropped. In March 2015, there was a large Rare Reprise promotion where two Monsters were made available every day for ten days.
+
+<gallery>
+Thanksgiving 2014 Rare Reprise Sale Promo 2.jpg|Rare Reprise promo from Thanksgiving 2014
+Rare Reprise Sale Promo (April 2017).jpg|Rare Reprise promo for the release of [[Bona-Petite]]
+Rarethereal Reprise Sale Promo (May 2017).png|Rarethereal Reprise from May 2017
+Festival of Yay 2017 Rare Reprise Sale Promo.jpeg|Rare Reprise from [[Festival of Yay]] 2017
+</gallery>
+
+==Version History==
+Rare Monsters were announced on October 6th, 2014 and made their debut four days later for the weekend of October 10th, 2014. After the arrival of the first Rare, new Rares released every consecutive weekend through the weekend of January 9th, 2015, except for the weekend of December 26th. After January 9th, 2015, new Rares came every other weekend beginning on January 16th. In between every second weekend, the community could vote on already released Rares to return in Rare Reruns. Later, on July 6th, 2015, the Rare Single Element Monsters were released and lasted for a whole week until another Rare Single Element Monster took over. They had unique breeding combos to other Rare Monsters and had different sets of [[Likes]].
+
+On November 16th, 2015, [[version 1.3.6]] launched, making Natural Rares permanently available in the [[StarShop]], alongside the addition of [[Rare Wubbox]]. This was later changed on September 1st, 2016, where Natural Rares were no longer always available and instead became available on a cycle. The cycles too the form of [[StarShop#Rare Promotions|Rare Duet]] promotions, which were later replaced with Rare Solos and Rare Trios. These made Rare Monsters half off in the first 48 hours.
+
+Rares of various other classes of Monsters have since released. Rarethereals first released on April 22nd, 2016, starting with [[Rare Ghazt]]; Rare Seasonals on July 16th, 2016 with [[Rare Hoola]]; Rare Fire Monsters on May 24th, 2019 with [[Rare Stogg]]; Rare Magicals on February 24th, 2021 with [[Rare Theremind]]; Rare Mythicals on October 12th, 2022 with [[Rare G'joob]]; and Rare Wublins on April 5th, 2023.
+
+On July 20th, 2022, the [[Crucible]] was unlocked, making the Rare Fire Monsters come to Amber Island, starting with [[Rare Kayna]] and the Double Elements.
+
+Below is a list of the release history of Rare Monsters by year. For more precise information, see [[Monster Release Dates]].
+
+{|class="fandom-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="2"|
+|-
+!style="text-align:center; width:330px"|Monster(s)
+!style="text-align:center"|Year
+|-
+|{{PortraitList|Rare Furcorn|Rare Thumpies|Rare Pummel|Rare Pango|Rare Fwog|Rare PomPom|Rare Spunge|Rare Entbrat|Rare Cybop|Rare Shrubb|Rare Congle}}
+|2014
+|-
+|{{PortraitList|Rare Clamble|Rare Quibble|Rare Maw|Rare Dandidoo|Rare Oaktopus|Rare Reedling|Rare Deedge|Rare Bowgart|Rare Scups|Rare Riff|Rare Drumpler|Rare Shellbeat|Rare T-Rox|Rare Quarrister|Rare Mammott|Rare Potbelly|Rare Toe Jammer|Rare Tweedle|Rare Noggin|Rare Wubbox}}
+|2015
+|-
+|{{PortraitList|Rare Ghazt|Rare Humbug|Rare Fung Pray|Rare Dragong|Rare Hoola|Rare Grumpyre|Rare Reebro|Rare Jeeode|Rare Bellowfish|Rare Punkleton|Rare Kazilleon|Rare Yool|Rare Boodoo}}
+|2016
+|-
+|{{PortraitList|Rare Arackulele|Rare Schmoochle|Rare Jellbilly|Rare Sox|Rare Blabbit|Rare Nebulob|Rare Whisp}}
+|2017
+|-
+|{{PortraitList|Rare Stogg|Rare Floogull|Rare Phangler|Rare Flowah|Rare Wynq}}
+|2019
+|-
+|{{PortraitList|Rare Tring|Rare Boskus|Rare Woolabee|Rare Repatillo|Rare Whaddle|Rare Rootitoot|Rare Barrb|Rare Glowl|Rare Thrumble|Rare Sneyser|Rare Ziggurab|Rare Sooza|Rare Kayna}}
+|2020
+|-
+|{{PortraitList|Rare Theremind|Rare Wimmzies|Rare Gobbleygourd|Rare Banjaw|Rare Gob|Rare Yuggler}}
+|2021
+|-
+|{{PortraitList|Rare Bridg-it|Rare Hawlo|Rare TooToo|Rare Floot Fly|Rare Jam Boree|Rare G'joob|Rare Withur|Rare Yelmut|Rare Strombonin}}
+|2022
+|-
+|{{PortraitList|Rare Flum Ox|Rare Xyster|Rare Yawstrich|Rare Krillby|Rare Edamimi|Rare HippityHop|Rare Brump|Rare Zynth|Rare Poewk|Rare Thwok|Rare Dwumrohl|Rare PongPing|Rare Whajje|Rare Clavavera|Rare Blipsqueak|Rare Tiawa|Rare Fluoress|Rare Incisaur|Rare Tympa|Rare Carillong|Rare Bisonorus|Rare Creepuscule|Rare Ffidyll|Rare Astropod|Rare Gheegur|Rare Viveine|Rare Rooba|Rare Candelavra|Rare Bona-Petite|Rare Spurrit|Rare Scargo|Rare Monculus|Rare Whiz-bang}}
+|2023
+|-
+|{{PortraitList|Rare Fleechwurm|Rare Knucklehead|Rare Boo'qwurm|Rare Screemu|Rare Tuskski|Rare Bonkers|Rare Dermit|Rare Pluckbill|Rare Maulch|Rare Zuuker|Rare Cherubble|Rare Hyehehe|Rare Pixolotl|Rare Clackula|Rare Anglow|Rare Buzzinga|Rare Bowhead|Rare Cataliszt|Rare Gloptic|Rare Gnarls|Rare Bleatnik|Rare Osstax|Rare Uuduk|Rare Fiddlement|Rare Clavi Gnat|Rare Knurv|Rare Drummidary|Rare Bulbo|Rare Cranchee}}
+|2024
+|-
+|{{PortraitList|Rare Poppette|Rare G'day|Rare Cantorell|Rare Sporerow|Rare Denchuhs|Rare Pladdie|Rare Pinghound|Rare Spytrap|Rare Roarick|Rare Mushaboom|Rare Plinkajou|Rare Mimic|Rare Tapricorn|Rare shLep|Rare Déjà-Jin|Rare Squot|Rare Larvaluss|Rare Blow't|Rare Frondley|Rare Wheezel|Rare Peckidna|Rare Cahoot|Rare Periscorp|Rare Meebkin|Rare Yooreek|Rare Gaddzooks|Rare Enchantling|Rare Blarret|Rare Auglur|Rare Nitebear}}
+|2025
+|-
+|{{PortraitList|Rare Whaill|Rare Piplash|Rare Flasque|Rare Vhenshun|Rare X'rt|Rare Pentumbra|Rare Teeter-Tauter}}
+|2026
+|}
+
+==Upcoming Rares==
+{{Main|Upcoming Features#More Rare Monsters}}
+
+Of the confirmed Monsters, the following 3 Rarethereals will be released in the future. It has previously been confirmed that Rare forms will ''not'' be coming for the [[Legendary Monsters]], [[Glowbes]], or [[Titansouls]]. The Celestials, however, are capable of ascending into Adult Celestials, while Dipsters have Elemental variants, which work similarly to Rares.
+
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="3"|
+|-
+!colspan="3"|Upcoming Rarethereals
+|-
+|{{PortraitLink|Rhysmuth|Upcoming|Rare}}
+|{{PortraitLink|Oogiddy|Upcoming|Rare}}
+|{{PortraitLink|BeMeebEth|Upcoming|Rare}}
+|-
+!colspan="4"|Upcoming Rare Miscellaneous Monsters
+|-
+|colspan="4"|[[File:Primordial Monsters Icon.png|50px|link=Primordial Monsters]]<br>Rare [[Primordial Monsters]]
+|}
+
+==Gallery==
+===Monster Groups===
+<gallery>
+Rare Natural Monsters.png|Rare Natural Monsters
+Rare Fire Monsters.png|Rare Fire Monsters
+Rare Magical Monsters.png|Rare Magical Monsters
+Rare Ethereal Monsters.png|Rare Ethereal Monsters
+Rare Wubbox.png|Rare Wubbox
+Rare Wublins.png|Rare Wublins
+Rare Seasonal Monsters.png|Rare Seasonal Monsters
+Rare Mythical Monsters.png|Rare Mythical Monsters
+</gallery>
+
+===Icons===
+<gallery>
+Rare Monsters Icon.png|Rare Default
+Rare Monsters Icon (Rare Mimic).png|Rare Default ([[Rare Mimic]])
+Rare Fire Monsters Icon.png|Rare Fire Monsters
+Rare Magicals Icon.png|Rare Magicals
+Rarethereals Icon.png|Rarethereals
+Rare Mythicals Icon.png|Rare Mythicals
+</gallery>
+
+===Wordmarks===
+<gallery>
+Rare Monsters Wordmark.png|Rare Monsters Wordmark
+Rare Fire Monsters Wordmark.png|Rare Fire Monsters Wordmark
+Rare Magical Wordmark.png|Rare Magicals Wordmark
+Rarethereal Wordmark.png|Rarethereal Wordmark
+Rare Seasonals Wordmark.png|Rare Seasonals Wordmark
+Rare Mythical Wordmark.png|Rare Mythicals Wordmark
+Rare Wublins Wordmark.png|Rare Wublins Wordmark
+Rare Wubbox Wordmark.png|[[Rare Wubbox]] Wordmark
+</gallery>
+
+===Masks of Power Stickers===
+<gallery>
+Sticker 31 (Summery Stickers).png|Sticker 31
+Sticker 32 (Summery Stickers).png|Sticker 32
+Sticker 34 (Summery Stickers).png|Sticker 34
+Sticker 36 (Summery Stickers).png|Sticker 36
+Sticker 38 (Summery Stickers).png|Sticker 38
+</gallery>
+
+===Other===
+<gallery>
+Rare Monsters Release Promo.png|Release Promo
+Rare Monsters Login Screen.png|[[Login Screen]] upon [[Rare Mammott]]'s release
+</gallery>
+
+==Notes==  
+*Rare Monsters, along with [[Epic Monsters]], are the two Monster Subspecies.
+*Compared to their Common variants, Rare Monsters have different:    
+**[[Likes]]. Their likes always include their Common variants. (Except for Rare Wubbox)
+**Coin rates and cost. Rare Monsters earn more coins and cost more than their common variants.
+**Breeding/hatching times. Rare Monsters take longer to breed/hatch than Common Monsters.
+**[[Eggs|Egg]] designs.
+*Before [[version 2.3.2]], Rare Monster Eggs were identical to their Common variants. A shine effect was added in [[version 2.2.2]] to make them more distinct. This shimmer still remains even after the Egg designs were updated.
+**This was intentional as the developers stated that it was a reference to the [[wikipedia:The Ugly Duckling|The Ugly Duckling]]. This is in reference to how the ugly duckling's egg looked the same as the other ducks until it hatched.
+*Compared to their Common variants, Rare Monsters have the same:       
+**Bed space and size. Rare Monsters require the same bed space and have the same size as their variants except for [[Rare Wubbox]], which requires only one bed.
+**Sound/noise, except for Rare Wubbox. This stays true even if their songs have been altered in the [[Recording Studio]].
+**Ability to be [[Teleporting|Teleported]] (or not) to other Islands (other than [[The Colossingum]], where Rares are unavailable).
+*Rare Monsters will count the same as their Common variants for the purpose of other Monsters' likes. For example, if a Monster likes Furcorn, it will also like Rare Furcorn.
+*Placing Rare Monsters on Gold Island will be credited toward the breeding [[Goals]] with a reward as if they were their Common variants. For example, if Thumpies has not yet been placed on Gold Island, a Rare Thumpies will still work the same and activate the 2,000,000 [[Coins]] ({{Coins}}) reward.
+*Rares can only be boxed into a Rare Wubbox.
+*Since the addition of Rare Wubbox the Class of Monsters is marked with Rare and the Monster class in parantheses. For example, Rare Furcorn would be "Rare (Natural)".
+*Rares were not available in the Big Fish Games version of My Singing Monsters.
+*As of [[version 3.2.0]], Rare Seasonals are categorized as Seasonals in the [[Book of Monsters]], instead of Rares.
+*Most Rares have a maximum earning capacity that is 1.25 times as many coins as their common variants.
+*As of [[version 3.3.0]], the sell prices for most Rare Monsters are higher than their Common variants.  
+**Rare Viveine is an exception to this, selling for 12 [[Relics]] ({{Relics}}) on Amber Island, the same as its Common variants.
+*2018 was the only year following the release of Rare Monsters that did not have a single Rare Monster release in it.
+*It was revealed in DeBunker 2026 that the reason many Rare Monsters share pieces of their models with other Monsters, is because there was a technical limitation early in the game that required Rare Monsters to share a spritesheet with their Common variant.
+
+{{Navbox Classes|Rare}}
+[[ru:Редкие Монстры]]
+[[Category:Rare Monsters| ]]
+[[Category:Classes]]

@@ -1,0 +1,168 @@
+{{Infobox Monster
+|title               = Denchuhs
+|image               = <gallery>
+Denchuhs.png|Idle
+Denchuhs (Playing).png|Playing
+</gallery>
+|element1            = Water
+|element2            = Bone
+|class               = Magical
+|egg                 = {{Egg|Denchuhs}}
+|msm portrait        = Denchuhs
+|release date        = 2020-04-08
+|release version     = 2.3.9
+|island(s)           = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|available           = Level 9
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Plinkajou|Fuzzle Tree|Jarhead|Saggle Tree}}
+|liked by            = {{LikesList|Clackula|Rare Denchuhs|Epic Thrumble}}
+|orb incubation time = {{TransposeTime}}
+|transpose price coin= 2,000,000
+|buying price gem    = 150
+|selling price coin  = 84,375
+|selling price shard = '''Nexus:'''<br>2,000
+|costumes            = {{CostumesList|Best Cuspuds}}
+|placement xp        = 5,000
+|monster names       = {{List|infobox=True|Eee & Nahmel|Jemy & Nigh|Jinja & Vaitis|Kavi & Tee|Mandi & Bil|Mo & Lars|Ortho & Dont|Phil & Ling|Rooty & Kanall|Wiz & Dum}}
+|first discovered    = ahjdc04
+|rare version        = {{Imagelink|Rare Denchuhs}}
+}}
+{{Quote|The pint-sized Denchuhs are a lot like a pair of your grandaddy's dentures: they're at their best when they're together, but often fall out! Occasional spats are an inevitability when looks are so identical, yet personalities are more contrary than fire and ice: gabby versus glum, sanguine versus stoic, and bubbly versus been-there-done-that. But at the end of a long day, all these little Denchuhs want is a hefty snack in their mega-mouths and the comfort of a held hand.|Monster Bio}} 
+
+==Description==
+'''Denchuhs''' is a Double-Element [[Magical Monsters|Magical Monster]] that is found on [[Bone Island]] and [[Magical Nexus]]. It was added on April 8th, 2020, during [[version 2.3.9]]. It is best obtained by breeding [[Toe Jammer]] and [[Clackula]]. By default, its breeding time is 9 hours long. As a Double-Elemental, Denchuhs does not have a high Coin production. The [[Goals|Goal]] for placing your first Denchuhs rewards the player with 25,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Denchuhs is obtained by Transposing by spending 2,000,000 {{Coins}} once fed to level 18. Its Transposing time is 1 day, 3 hours long. Unlike Bone Island, Denchuhs does not produce currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Denchuhs Memory Sample.mp3]]
+
+Voice actors: [[Sam Clark]] ([[Bone Island|Bone]]), [[Tom Meikle]]<ref>https://youtu.be/NqaDQvzqKoE?si=K8xeHC7JWur0GwaR</ref> ([[Magical Nexus|Nexus]])
+
+On Bone Island, the Denchuhs chant “Dadeh, dadeh, dadehdehRAH, DAH, Duhraddeh, Dadeh dadeh dadehdehRAH DAH Duhraddeh," in a harsh, raspy voice.  A small noise can be heard in the background.
+
+On Magical Nexus, they instead chant "Radehdeh DAH dehdeh dehdeh DAH, Radehdeh DAH dehdeh dehdeh DAH" in a slightly less harsh voice than on Bone.
+
+==Breeding==
+'''Denchuhs''' can be bred with the elements [[Water]] ({{Water}}) and [[Bone]] ({{Bone}}). There is only one breeding combination:
+{{BreedingCombo|Toe Jammer|Clackula}}
+Note that breeding a Double-Element Bone Elemental is not a guaranteed success, as with all other Fire/Magical Double-Elementals.
+
+Denchuhs can also be bred in breeding failures. Some combinations that result in a Denchuhs in a breeding failure include:
+{{BreedingCombo|Denchuhs|Rare Denchuhs}}
+(Best choice, 100% chance of a Denchuhs if [[Rare Denchuhs]] is unavailable)
+{{BreedingCombo|Denchuhs|Plinkajou}}
+(Good choice, very small chance of [[Plinkajou]]. May also result in [[Epic Clackula]] if available.)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Noggin|Withur}}
+{{UsedInBreeding/Entry|Noggin|Rare Withur}}
+{{UsedInBreeding/Entry|Kayna|Banjaw}}
+{{UsedInBreeding/Entry|Kayna|Rare Banjaw}}
+{{UsedInBreeding/Entry|Stogg|Plinkajou}}
+{{UsedInBreeding/Entry|Stogg|Rare Plinkajou}}
+{{UsedInBreeding/Entry|Thrumble|Epic Fwog}}
+{{UsedInBreeding/Entry|Uuduk|Epic Thrumble}}
+{{UsedInBreeding/Entry|Plinkajou|Epic Clackula}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Denchuhs|Plinkajou|9||Fuzzle Tree|13||Jarhead|21||Saggle Tree|8|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Denchuhs|Clackula||Rare Denchuhs||Epic Thrumble}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Cost
+|-
+|{{Imagelink|Denchuhs|Best Cuspuds|Season of Love}}||20 {{Diamonds}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins 
+|6|7|9|10|12|533
+|9|11|13|15|18|838
+|14|17|21|24|28|1,295
+|19|23|28|33|38|1,714
+|24|30|36|42|48|2,133
+|29|36|43|50|58|2,552
+|34|42|51|59|68|2,971
+|39|48|58|68|78|3,428
+|44|55|66|77|88|3,847
+|49|61|73|85|98|4,266
+|54|67|81|94|108|4,685
+|59|73|88|103|118|5,104
+|64|80|96|112|128|5,561
+|69|86|103|120|138|5,980
+|74|92|111|129|148|6,405
+|78|97|117|136|156|6,725
+|81|101|121|141|162|6,991
+|83|103|124|145|166|7,191
+|85|106|127|148|170|7,338
+|86|107|129|150|172|7,419
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Syncopite|3}}
+{{ZappingEggs|Vessels|end=True|Incisaur|1|Bowhead|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+DenchuhsIdle.gif|[[Idle Animations|Idle animation]]
+MutedDenchuhs.gif|[[Mute]]d Denchuhs
+Denchuhs Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Concept Art===
+<gallery>
+Bone Monsters Concept Art 3.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+Stairway To Heaven - Denchuhs Walking.jpg|Denchuhs walking down the stairs in the Magical Nexus trailer
+Stairway To Heaven - Denchuhs falling down the stairs.png|One of the Denchuhs falling down the stairs in the Magical Nexus trailer
+DenchuhsMemeTemplate.png|A Denchuhs meme template by Monster-Handler Bell
+MSM Discord denchunimpressed.webp|The :denchunimpressed: (denchuhs + unimpressed) emoji from the Official My Singing Monsters Discord Server
+Falling Denchuhs.gif|a Denchuh falling down (A sticker in the MSM Discord Server)
+</gallery>
+
+
+==Notes==
+*Denchuhs' name is a corruption of the word "[[wikipedia:Dentures|dentures]].”
+*Denchuhs bear a small resemblance to [[wikipedia:Loricifera|loricifers]].
+*As confirmed by [[Monster-Handlers|Monster-Handler Matt]], Denchuhs are very scared of lightning due to a bad case of astraphobia.{{Cite}}
+*Though teeth look like bones, teeth are actually ''not'' bones, so that makes Denchuhs one of the three Bone monsters to ironically '''not''' be based off of bones. The others are [[Peckidna]] and [[Hawlo]].
+*During the waves of Amber Island, Denchuhs was the last non-pure Magical Monster to be required by any vessel on Amber Island.
+*On [https://youtu.be/xO6VJJrzrfY MSM Live Episode 19], it is stated that the two Denchuhs are not siblings, but rather each other's “other half.”
+*In the [[Trailers#Stairway To Heaven|Stairway To Heaven]] trailer, one of the Denchuhs falls down a flight of stairs, while the other chases after it.
+**This is one of the only times when Denchuhs have ever been (temporarily) separated.
+*Denchuhs was the second Magical Monster to receive a Core Seasonal Event costume. The first being [[Bulbo]].
+
+{{Navbox Monsters|Magical|Double}}
+[[ru:Челюстяги]]
+[[Category:Bone Island]]
+[[Category:Water Element]]
+[[Category:Common Monsters]]
+[[Category:Bone Element]]
+[[Category:Double Element Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Magical Nexus]]
+[[Category:2 Beds]]
+[[Category:Monsters with Costumes]]

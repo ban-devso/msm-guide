@@ -1,0 +1,126 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Earth
+|element2           = Cold
+|element3           = Faerie
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2025-02-05<br>2025-02-12 (first availability)
+|release version    = 4.6.2
+|island(s)          = {{IslandsList|Faerie Island|Magical Nexus|Mirror Faerie Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 1 x 1
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Cantorell|Yum Yum Tree|Mountain Morsel|Miniature Island Complex}}
+|liked by           = {{LikesList|Squot}}
+|buying price gem   = 500
+|transpose price gem= 20
+|selling price coin = 375,000
+|selling price shard= '''Nexus:'''<br>6,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Amanetta|Cherrimus|D'jamour|Miceena|MyTakee|Peckii|Russella|Shemenni|Woh'Derr|Yohster}}
+|first discovered   = dasilverman04
+|regular version    = {{Imagelink|Cantorell}}
+|epic version        = {{Imagelink|Epic Cantorell}}
+}}
+{{Quote|The Rare Cantorell loves love! It takes its species's yearning for closeness to the next level, growing in tight-knit choirs that sap all nutrients from the soil and leave their bodies a fleshy pink hue. The Rare Magical's craving for cuddles has even caused its mycelium tendrils to grow upwards and outwards, reaching out to others in the choir for a comforting hug. Rare Cantorell choirs can even end up so intertwined that, when seen from above, their 'rings' in fact appear heart-shaped.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Epic Krillby]] on February 5th, 2025 during [[version 4.6.2]], though it was first made available on February 12th, 2025. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 1 hour, and 30 minutes long. As a Rare Monster, {{PAGENAME}} has a rather good Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 20 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 19 hours, and 30 minutes long. Unlike Faerie Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Cantorell]]. The following combinations are:
+{{BreedingCombo|Squot|Noggin|Top}}
+{{BreedingCombo/Entry|HippityHop|Mammott}}
+{{BreedingCombo/Entry|Drumpler|Floot Fly|End}}
+Any kind of breeding attempt which includes a Common Cantorell may fail, and give a {{PAGENAME}}  as a result instead of the Common Cantorell. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Cantorell|Pladdie}}
+''(Best choice, very small chance of getting a [[Pladdie]]. Can also result in an [[Owlesque]] if available)''
+{{BreedingCombo|Cantorell|Noggin}}
+''(Good choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the Common variant. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Cantorell|9||Yum Yum Tree|18||Mountain Morsel|10||Miniature Island Complex|15|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|15|18|22|26|30|8,480
+|24|30|36|42|48|13,326
+|36|45|54|63|72|20,594
+|48|60|72|84|96|27,257
+|60|75|90|105|120|33,920
+|72|90|108|126|144|40,583
+|84|105|126|147|168|47,246
+|96|120|144|168|192|54,514
+|108|135|162|189|216|61,177
+|120|150|180|210|240|67,840
+|132|165|198|231|264|74,503
+|144|180|216|252|288|81,166
+|156|195|234|273|312|88,434
+|168|210|252|294|336|95,097
+|180|225|270|315|360|101,849
+|189|236|283|330|378|106,941
+|197|246|295|344|394|111,176
+|202|252|303|353|404|114,356
+|206|257|309|360|412|116,689
+|209|261|313|365|418|117,972
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Glaishur|1|Adult Torrt|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a Flex Egg, {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+<gallery>
+RareCantorellIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareCantorell.gif|[[Mute]]d Rare Cantorell
+Rare Cantorell Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Cantorell Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last Rare Triple-Element Monster to be on [[Faerie Island]].
+*Unlike its [[Cantorell|common counterpart]], the eye on the larger head occasionally looks at the smaller head during its idle and singing animations.
+*{{PAGENAME}}'s bio and design reference [[Season of Love]], the event it released in. This makes it the first Rare Magical to be based on a Seasonal Event.
+*{{PAGENAME}}'s promotional image erroneously showed the [[Psychic Island]] icon instead of the [[Faerie Island]] one when listing the Islands it can be obtained on. This was fixed a few hours later.
+*According to [[The Exploratory Compendium of Monstrology#Season of Love 2025|The Exploratory Compendium of Monstrology for Season of Love 2025]], {{PAGENAME}}'s coloration may come from it sapping soil rich in [[Ticklepink Path|ticklepink deposits]].
+*On August 6th, 2026, there was a period where {{PAGENAME}} could be purchased in the Market for 8,000 Shards {{Shards}} on Magical Nexus. This was able to be done through the [[Dipster Digs]] minigame if you ran out of tokens. This was fixed the day after.
+
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[Category:Faerie Element]]
+[[Category:Faerie Island]]
+[[Category:Cold Element]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Earth Element]]
+[[Category:Magical Nexus]]
+[[Category:3 Beds]]
+[[ru:Ушемор#Редкий]]

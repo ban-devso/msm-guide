@@ -1,0 +1,201 @@
+{{Infobox_Monster
+|title               = Carillong
+|image               = Carillong.png
+|element1            = Crescendo Moon
+|class               = Aux. Seasonal
+|subclass            = Crescendo Moon
+|egg                 = {{Egg|Carillong}}
+|msm portrait        = Carillong
+|release date        = 2022-01-12
+|release version     = 3.3.4
+|island(s)           = {{IslandsList|Magical Sanctum|Seasonal Shanty}}
+|available           = Level 9
+|beds required       = 1
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Xyster|Viveine|Travelers' Sign|Trumplite|Fire Bush}}
+|liked by            = {{LikesList|Whiz-bang|Rare Carillong}}
+|buying price gem    = '''Sanctum:'''<br>225
+|buying price gem 2  = '''Seasonal:'''<br>500
+|discount price gem  = '''50% Off<br>(Seasonal):'''<br>250
+|selling price shard = '''Sanctum:'''<br>150
+|selling price coin 3= '''Seasonal:'''<br>168,750
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Alqamar|Bulan|Dal|Gibbus|Luuna|Mattrang|Tsuki|Wanda|Yareakh|Yueliang}}
+|first discovered    = Enharmonic
+|rare version        = {{Imagelink|Rare Carillong}}
+|epic version        = {{Imagelink|Epic Carillong}}
+}}
+{{Quote|At the turning of the year, Monsters of all kinds set aside time to reflect on the year that's passed and observe the renewal of the [[Crescendo Moon]]. That's when the Seasonal Carillong loves to 'chime in!' This charming Mon-drake (or Monster-dragon) seems to be magically suspended in a state of jubilant youth and never appears to age. No matter what dimension it inhabits, it is never separated from its beloved Chimekeeper, a golden instrument of musical and chronomagical power. Each different color bell of the tintinnabulum is said to have its own special significance, and the Carillong takes its duty of ushering in the new year very sincerely.|Monster Bio}}
+
+==Description==
+'''Carillong''' is a [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Crescendo Moon]] season and is found on [[Magical Sanctum]] and [[Seasonal Shanty]]. It was added alongside [[Rare Bridg-it]] on January 12th, 2022, during [[version 3.4.0]]. As a Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[Roarick]] and [[Mushaboom]]. By default, its breeding time is 1 day, 3 hours, 9 minutes, and 32 seconds long. Carillong has a very high Shard production compared to [[Magical Sanctum#Strategy|other Monsters]] on Magical Sanctum.
+
+Carillong can either be teleported to Seasonal Shanty once fed to level 15, or bred using [[Yool]] and [[Schmoochle]]. Carillong has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty. The [[Goals|Goal]] for placing a Carillong on Seasonal Shanty rewards the player with 5 Diamonds ({{Diamonds}}).
+
+==Song==
+Sample: [[File:Carillong Memory Sample.mp3]]
+
+Instrument: Pemade
+
+Carillong hits the chimes it is holding with its tail to produce the sound of a pemade, similar to [[Plinkajou]].
+
+===Song Table===
+{| class="fandom-table"
+!Islands
+!Notes
+|-
+|{{IslandLink|Magical Sanctum}}
+|Track 1: E, G F♯ G, F♯, D, B, F♯, E, D, B D.
+|-
+|{{IslandLink|Seasonal Shanty}}
+|Track 1: E, D, E, G, E... D...  E, D, E, G, E.
+|}
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest RA<br>
+Path: Far East > Perc > Gamelan<br>
+Preset: Pamade Tuned
+
+==Breeding==
+'''Carillong''' can only be bred for a limited time during the [[Crescendo Moon]] season on [[Magical Sanctum]], or anytime on [[Seasonal Shanty]]. Note that breeding for Seasonal Monsters is not guaranteed and may require multiple tries.
+{{BreedingCombo|header=True|island=Magical Sanctum|Mushaboom|Roarick|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Yool|Schmoochle|End|note=Can also result in an [[Epic Hoola]] if available}}
+Carillong can also be bred in breeding failures on [[Seasonal Shanty]]. Some combinations that result in a Carillong in a breeding failure include:
+{{BreedingCombo|Carillong|Rare Carillong}}
+(Best choice, 100% chance of a Carillong if [[Rare Carillong]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Jam Boree|Epic Spurrit}}
+{{UsedInBreeding/Entry|Ffidyll|Epic Monculus}}
+{{UsedInBreeding/End}}
+
+===Availability===
+{{Availability|Seasonal}}
+
+Unlike other Seasonals, Carillong is available to breed or purchase a bit before its event officially begins, but only if Crescendo Moon isn't celebrated in January.
+
+'''NOTE:''' ''Carillong can only be bred or purchased during the available dates. Any Carillongs on Magical Sanctum that are obtained during that time will stay unless they are sold. However, as stated before, Carillong can be bought or bred on Seasonal Shanty at any time, though it is discounted when it is available on other islands.''
+
+==Likes==
+{{MonsterLikes|Carillong|Xyster|9|{{LikesIslands|Magical Sanctum}}|Viveine|9|{{LikesIslands|Seasonal Shanty}}|Travelers' Sign|7||Trumplite|11||Fire Bush|5|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Carillong|Whiz-bang|{{LikesIslands|Seasonal Shanty}}|Rare Carillong|}}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Magical Sanctum====
+{{IncomeTable|Shards
+|4|5|6|7|8|30
+|6|7|9|10|12|47
+|9|11|13|15|18|73
+|12|15|18|21|24|97
+|15|18|22|26|30|121
+|18|22|27|31|36|145
+|21|26|31|36|42|169
+|24|30|36|42|48|195
+|27|33|40|47|54|219
+|30|37|45|52|60|243
+|33|41|49|57|66|267
+|36|45|54|63|72|291
+|39|48|58|68|78|317
+|42|52|63|73|84|341
+|45|56|67|78|90|365
+|47|58|70|82|94|383
+|49|61|73|85|98|398
+|50|62|75|87|100|409
+|51|63|76|89|102|417
+|52|65|78|91|104|422
+}}
+====Seasonal Shanty====
+{{IncomeTable|Coins
+|6|7|9|10|12|2,022
+|9|11|13|15|18|3,177
+|14|17|21|24|28|4,910
+|19|23|28|33|38|6,499
+|24|30|36|42|48|8,088
+|29|36|43|50|58|9,677
+|34|42|51|59|68|11,266
+|39|48|58|68|78|12,999
+|44|55|66|77|88|14,588
+|49|61|73|85|98|16,177
+|54|67|81|94|108|17,766
+|59|73|88|103|118|19,355
+|64|80|96|112|128|21,088
+|69|86|103|120|138|22,677
+|74|92|111|129|148|24,287
+|78|97|117|136|156|25,501
+|81|101|121|141|162|26,511
+|83|103|124|145|166|27,269
+|85|106|127|148|170|27,825
+|86|107|129|150|172|28,131
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1}}
+Also note that [[Seasonal Monsters]], like Carillong, cannot be zapped from [[Seasonal Shanty]].
+
+==Gallery==
+===In-Game===
+<gallery>
+CarillongIdle.gif|[[Idle Animations|Idle animation]]
+MutedCarillong.gif|[[Mute]]d Carillong
+Carillong Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Carillong Release Promo.jpg|Release Promo
+Crescendo Moon 2024 Promo.png|Release Promo on Magical Sanctum
+Carillong Social Spotlight Teaser.jpg|In-game teaser for Carillong
+Crescendo Moon Out of Season 2024 Sale Promo.png|2024 Out of Season promo
+</gallery>
+===Stickers===
+<gallery>
+Sticker 23 (Summery Stickers).png|Sticker 23 (Summery Stickers)
+Sticker 125 (Stick(l)er for Detail).png|Sticker 125 (Stick(l)er for Detail)
+Sticker 38 (Winter Stickerland).png|Sticker 38 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Carillong Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+Carillong Teaser.gif|Teaser
+Pop Quiz - Carillong (1.27.24).jpg|Carillong presenting the Monsterple Choice pop quiz
+Pop Quiz - Carillong (1.21.23).jpg|Carillong presenting another Monsterple Choice pop quiz
+Carillong Coloring Page.jpg|A coloring page featuring Carillong
+</gallery>
+
+==Notes==
+*Carillong's name comes from carillon and "long", the Pinyin of the Chinese character 「龍 or 龙」which means dragon. The name could also be a corruption of the idiom "carry along," which means to have something with you and have it handy at all times, hence the fact that it wields a pole-shaped tintinnabulum, or perhaps it means to "carry along" traditions.
+**Despite being named after it, Carillong does not play the carillon.
+*Carillong was first teased in "The More the Merrier" promotion in Festival of Yay 2021, along with [[Rare Bridg-it]].
+*Carillong and [[Rare Bridg-it]] were also the first new Monsters to be released in 2022.
+*Carillong's enhanced breeding time is 20 hours, 22 minutes, and 9 seconds, and its max income at level 1 is 2,022 Coins. These are both references to its release date in the year 2022. The 9 seconds could be referring to it being the 9th Seasonal Monster released, or referring to My Singing Monsters being 9 years old. [[wikipedia:Chinese dragon#Number_nine|The number 9 is also associated with Chinese dragons]].
+**Carillong's default breeding time is 1 day, 3 hours, 9 minutes, and 32 seconds, and the digital root of all of those numbers combined is 9, although that might be a coincidence.
+*Carillong was the first Aux. Seasonal to be released that does not require [[Punkleton]] to breed it on Seasonal Shanty.
+*Since [[Yool]] takes 36 hours to breed and [[Schmoochle]] takes 32 hours (non enhanced), the two longest breeding times out of the Core Seasonals, Carillong has the longest breeding failure time out of ''any'' Common Monster on Seasonal Shanty.
+*When it was first added to Magical Sanctum, Carillong could not be teleported to Seasonal Shanty. It was made able to do so as of [[version 3.9.0]].<ref>https://www.bigbluebubble.com/crescendo-moon-2023/</ref>
+*Carillong is one of two Seasonals capable of producing [[Shards]]. The other is [[Monculus]], as it is on [[Ethereal Island]] and [[Wublin Island]].
+*Carillong was available to buy or breed starting on January 24th, 2024 in the "Almost in Season" promotion, a week early from its event. The reason for this is so that players can have more time ascending Hornacle to its adult form.
+**Due to the varied dates in which Crescendo Moon could begin each year, the Almost in Season promotion will likely appear again preceding some later celebrations, for the same reason.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Seasonal|Aux}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Common Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[ru:Карильонг]]

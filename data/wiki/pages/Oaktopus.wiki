@@ -1,0 +1,275 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Oaktopus
+|image               = <gallery>
+Oaktopus.png|Normal
+Oaktopus (Shugabush Island).png|Shugabush Island
+</gallery>
+|egg                 = {{Egg|Oaktopus}}
+|msm portrait        = Oaktopus
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|available           = Level 9
+|island(s)           = {{IslandsList|Plant Island|Cold Island|Water Island|Shugabush Island|The Colossingum|Gold Island|Psychic Island|Tribal Island|Composer Island|Mirror Plant Island|Mirror Cold Island|Mirror Water Island|Mirror Psychic Island}}
+|beds required       = 2
+|element1            = Plant
+|element2            = Water
+|class               = Natural
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Fwog|Thumpies|Clamble|Rootitoot|Shugabass|Reflecting Pool|Trumplite|Spurrit Statue}}
+|liked by            = {{LikesList|Fwog|Thumpies|Clamble|Kayna|Shugabass|Rare Oaktopus|Rare Potbelly}}
+|buying price gem    = 30
+|buying price gem 2  = '''Shugabush:'''<br>300
+|buying price coin 4 = '''Composer:'''<br>4,000
+|buying price gem 3  = '''Colossingum:'''<br>35
+|selling price coin  = 7,500
+|selling price coin 2= '''Composer:'''<br>3,000
+|costumes            = {{CostumesList|Cotton Dandy|Cushy Curlers|Target Practice|Bred Delicious|1derland Bok Choy|TP'd Shoubadour|Gone Commercial|Eggy Wiggs|Touch of Tromino}}
+|placement xp        = 4,000
+|monster names       = {{List|infobox=True|Arlo|Barkley|Eldritch|Grover|Grumples|Harold|Knotty|Orrick|Pomona|Redlin|Rooty|Sapps|Shoob|Sloar|Timbre|Whittler}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Oaktopus}}
+|epic version        = {{Imagelink|Epic Oaktopus}}
+|dawn of fire version= {{Imagelink/DoF|Oaktopus|Young}}
+|composer version    = {{Imagelink|Oaktopus|Composer}}
+}}
+{{Quote|This amphibious hybrid of [[Plant Element|Plant]] and [[Water Element|Water]] is comfortable in any environment. The Monster's 'roots' are actually powerful tentacles that carry the Oaktopus rapidly across landscapes, and propel it efficiently through water.}}
+
+==Description==
+'''Oaktopus''' is a Double-Element Monster that is first unlocked on [[Plant Island]]. It is best obtained by breeding [[Potbelly]] and [[Toe Jammer]]. By default, its breeding time is 8 hours long. As a Double Elemental, Oaktopus does not have a high Coin production. The [[Goals|Goal]] for placing your first Oaktopus rewards the player with 2,500 Coins ({{Coins}}) and 50 Treats ({{Treats}}). Additionally, placing an Oaktopus on [[Gold Island]] for the first time rewards the player with 1,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:Oaktopus Memory Sample.mp3]]
+
+Voice actor: [[Matthew Stewart|Matthew J. Stewart]]
+
+On Plant Island, Oaktopus contributes to the song by harmonizing with "Shewehdewedoo, ehshewehdewedoo, ehshewehdewedoo, ehshewehdewedoo" in a low, raspy voice.
+
+On Cold Island, Oaktopus sings "Shewb sheweh; shewehdehdoo Shewb shewb sheweh, shewedehdoo."
+
+On Water Island, Oaktopus sings "Shewehdewedoo, ehshewehdewedoo, ehshewehdewedoo, ehshewehdewwaday" also in a low, raspy voice but more echoed.
+
+On Psychic Island, Oaktopus sings "Shoooooooo-dooooooo-doooooooo-doo, Shoooooo-dooooooo-doooooo-dooo, Shoooooo-dooooooo-DOOOOOOOOOO-doooooooo-dooooo..."
+
+On Shugabush Island, Oaktopus sings "Dooweh dooweh dooweh day, shewe deweh do," but Oaktopus joins [[Viveine]] in the song.
+
+On Tribal Island, Oaktopus sings "Shooweh-dooweh-day, shooweh-dooh-owww, shooweh-dooweh-day, shooweh-dooh-wowww."
+
+On Gold Island, Oaktopus sings "Shooweh-dehday, eh-shooweh-dehday, shooweh-deh-dayDAYday, shooweh-dehday, eh-shooweh-dehdaydayday..."
+
+On Composer Island, attempting to add a sharp to the B4 note becomes a low "wuh" note, and attempting to add a flat to the C2 note becomes a high "shoo" note.
+
+In the Memory Game, Oaktopus sings "Shewehdewedoo" in a low, raspy voice. It sounds similar to its track on Plant Island.
+
+=== Notation ===
+{| class="fandom-table"
+|+Notation
+!Island
+!Notes
+|-
+|{{IslandLink|Plant Island}}
+|C C C C C, C A# A# A# A# A#, A# F F F F F, F G G G G G (x2)
+|-
+|{{IslandLink|Psychic Island}}
+|Track 1: C, D, D, C. C, D, D, C.
+Track 2: C, D, E, C, B.
+|}
+
+==Breeding==
+'''Oaktopus''' can be produced by breeding Monsters with the Elements of [[Plant Element|Plant]] and [[Water Element|Water]].
+{{BreedingCombo|Potbelly|Toe Jammer}}
+
+On [[Shugabush Island]], Oaktopus must either be purchased with Diamonds or teleported from any of the Natural Islands it exists on once it reaches level 15. After an Oaktopus is owned on Shugabush Island, another Oaktopus may then be bred as a result of breeding failure while trying to breed a [[Shugajo]], which has only one combination:
+{{BreedingCombo|Shugabush|Oaktopus}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Noggin|Pummel}}
+{{UsedInBreeding/Entry|Noggin|Rare Pummel}}
+{{UsedInBreeding/Entry|Mammott|Bowgart}}
+{{UsedInBreeding/Entry|Mammott|Rare Bowgart}}
+{{UsedInBreeding/Entry|Tweedle|Spunge}}
+{{UsedInBreeding/Entry|Tweedle|Rare Spunge}}
+{{UsedInBreeding/Entry|Kayna|Rootitoot}}
+{{UsedInBreeding/Entry|Kayna|Rare Rootitoot}}
+{{UsedInBreeding/Entry|Theremind|Tapricorn}}
+{{UsedInBreeding/Entry|Theremind|Rare Tapricorn}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Drumpler|Entbrat}}
+{{UsedInBreeding/Entry|Drumpler|Rare Entbrat}}
+{{UsedInBreeding/Entry|Pango|Deedge}}
+{{UsedInBreeding/Entry|Pango|Rare Deedge}}
+{{UsedInBreeding/Entry|Cybop|Shellbeat}}
+{{UsedInBreeding/Entry|Cybop|Rare Shellbeat}}
+{{UsedInBreeding/Entry|Yuggler|Gloptic}}
+{{UsedInBreeding/Entry|Yuggler|Rare Gloptic}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Entbrat|Epic Toe Jammer}}
+{{UsedInBreeding/Entry|Deedge|Epic Potbelly}}
+{{UsedInBreeding/Entry|Gloptic|Epic Kayna}}
+{{UsedInBreeding/Entry|Reedling|Epic Fwog}}
+{{UsedInBreeding/Entry|T-Rox|Epic Shrubb}}
+{{UsedInBreeding/Entry|Thumpies|Epic Pango}}
+{{UsedInBreeding/Entry|Scups|Epic Spunge}}
+{{UsedInBreeding/Entry|Congle|Epic Thumpies}}
+{{UsedInBreeding/Entry|Clamble|Epic Bowgart}}
+{{UsedInBreeding/Entry|Shellbeat|Epic Blabbit}}
+{{UsedInBreeding/Entry|Shugabush|Epic Mammott}}
+{{UsedInBreeding/Entry|Rooba|Epic Rootitoot}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Shugabush|Viveine}}
+{{UsedInBreeding/Entry|Shugabush|Rare Viveine}}
+{{UsedInBreeding/Entry|Shugabush|Shugajo}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Oaktopus|Fwog|7|{{LikesIslands|Plant Island|Water Island}}|Clamble|9|{{LikesIslands|Plant Island}}|Thumpies|9|{{LikesIslands|Cold Island}}|Rootitoot|9|{{LikesIslands|Psychic Island}}|Shugabass|9|{{LikesIslands|Shugabush Island}}|Reflecting Pool|6||Trumplite|11||Spurrit Statue|15|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Oaktopus|Fwog|{{LikesIslands|Plant Island|Water Island}}|Clamble|{{LikesIslands|Plant Island}}|Thumpies|{{LikesIslands|Cold Island}}|Kayna|{{LikesIslands|Psychic Island}}|Shugabass|{{LikesIslands|Shugabush Island}}|Rare Oaktopus||Rare Potbelly|{{LikesIslands|Shugabush Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Oaktopus|Bred Delicious}}||'''Full'''<br>30 {{Diamonds}}<br>100 {{medals}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||January 29th, 2021<br>{{version|3.0.3}}
+|-
+|{{Imagelink|Oaktopus|Cushy Curlers}}||'''Full'''<br>30 {{Diamonds}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||October 30th, 2020<br>{{version|3.0.2}}
+|-
+|{{Imagelink|Oaktopus|Cotton Dandy}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||September 3rd, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Oaktopus|Target Practice}}||'''Full'''<br>15 {{Diamonds}}<br>50 {{medals}}<br>'''Discounted'''<br>10 {{Diamonds}}||18,750 {{Coins}}||April 3rd, 2025<br>{{version|4.7.2}}
+|-
+|{{Imagelink|Oaktopus|1derland Bok Choy}}||Complete "Airy Tunes" in [[Sticker Album|Sticker Symphony]]<br>or "Year 6" in [[Sticker Album|Stick(l)er for Detail]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Oaktopus|TP'd Shoubadour|Spooktacle}}||20 {{Diamonds}}||37,500 {{Coins}}||October 13th, 2021<br>{{version|3.3.1}}
+|-
+|{{Imagelink|Oaktopus|Gone Commercial|Festival of Yay}}||20 {{Diamonds}}||37,500 {{Coins}}||December 11th, 2024<br>{{Version|4.6.0}}
+|-
+|{{Imagelink|Oaktopus|Eggy Wiggs|Eggs-Travaganza}}||20 {{Diamonds}}||37,500 {{Coins}}||March 29th, 2023<br>{{version|3.8.4}}
+|-
+|{{Imagelink|Oaktopus|Touch of Tromino|Echoes of Eco}}||20 {{Diamonds}}||37,500 {{Coins}}||April 16th, 2025<br>{{version|4.8.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 5| 6|  7|  8| 10|  300
+| 8|10| 12| 14| 16|  480
+|12|15| 18| 21| 24|  720
+|16|20| 24| 28| 32|  960
+|20|25| 30| 35| 40|1,200
+|24|30| 36| 42| 48|1,440
+|28|35| 42| 49| 56|1,680
+|32|40| 48| 56| 64|1,920
+|36|45| 54| 63| 72|2,160
+|40|50| 60| 70| 80|2,400
+|44|55| 66| 77| 88|2,640
+|48|60| 72| 84| 96|2,880
+|52|65| 78| 91|104|3,120
+|56|70| 84| 98|112|3,360
+|60|75| 90|105|120|3,600
+|63|78| 94|110|126|3,780
+|65|81| 97|113|130|3,931
+|67|83|100|117|134|4,049
+|68|85|102|119|136|4,130
+|69|86|103|120|138|4,171
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Zuuker|6|Poewk|1|Zynth|1}}
+{{ZappingEggs|Celestials|Plixie|15|Hornacle|12|Loodvigg|8|Blasoom|5|Syncopite|5|Galvana|4}}
+{{ZappingEggs|Adult Celestials|Adult Hornacle|3|Adult Blasoom|3|Adult Syncopite|3|Adult Loodvigg|3|Adult Plixie|3}}
+{{ZappingEggs|Vessels|end=True|Kayna|8|Flowah|5|Phangler|2|Rootitoot|7|Edamimi|7|Bisonorus|7|Bowhead|3|Gnarls|3|Viveine|3}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+OaktopusIdle.gif|[[Idle Animations|Idle animation]]
+MutedOaktopus.gif|[[Mute]]d Oaktopus
+Oaktopus Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Stickers===
+<gallery>
+Sticker 68 (Sticker Symphony).png|Sticker 68 (Sticker Symphony)
+Sticker 96 (Sticker Symphony).png|Sticker 96 (Sticker Symphony)
+Sticker 74 (Stick(l)er for Detail).png|Sticker 74 (Stick(l)er for Detail)
+Sticker 2 (Winter Stickerland).png|Sticker 2 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Oaktopus Concept Art.png|Concept art
+Oaktopus Concept Art 2.png|Another concept Oaktopus
+Sticker 45 (Winter Stickerland).png|Sticker 45 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Oaktopus.jpg|[[Meet the Monsters]]
+Meet the Monsters Obscured 9.jpg|Meet the Monsters silhouette
+Oaktopus Board Game Promo Card (Bunny Buddy).png|Promo Card
+Oaktopus Board Game Promo Card (Cotton Dandy).png|Promo Card #2
+Oaktopus Board Game Concept Art Promo Card.png|Promo Card with concept arts
+Oaktopus (Furcorn's Jelly Dreams).png|Oaktopus in Furcorn's Jelly Dreams
+Oaktopus iOS sticker.gif|Oaktopus playing baseball (iOS sticker)
+MSM Discord gameroaktopus.png|The :gameroaktopus: emoji in the Official My Singing Monsters Discord Server. It uses a frame from It's iOS sticker.
+Oaktopus back view.png|Oaktopus back view
+Oaktopus Psychic Max Income Bug.jpg|Maximum Income bug
+Critters & Oaktopus.png
+Screen Shot 2022-12-30 at 8.27.19 PM.png|Sheet music
+Unicorn Day.png|Unicorn Day
+Oaktopus Puppet.jpg|The Oaktopus puppet from the official [[Fan Kit]]
+</gallery>
+
+==Notes==
+*Oaktopus' name is a portmanteau between "[[wikipedia:Oak|oak tree]]" and "[[wikipedia:Octopus|octopus]]".
+*One of Oaktopus' [[Monster Names]], Whittler, was previously spelled with just one 't.'
+*In the My Singing Monsters 2012 trailer, Oaktopus' song was slightly different. The same thing can be said for [[Maw]].<ref>https://www.youtube.com/watch?v=KqreWm5ZpHw</ref>
+*Oaktopus’ face resembles that of [[wikipedia:Treebeard|Treebeard]] from Lord of the Rings.
+*The plural of Oaktopus is Oaktopi, apparently, similar to what many use for the plural of "octopus."
+*A group of Oaktopi is called a "rasp" of Oaktopi.<ref>This was confirmed in Episode #5 of MSM Live on December 7th, 2018.</ref>
+**This makes sense since Oaktopus has a rather raspy voice.
+*Oaktopus can be heard in the loading screen's song in the same tune as Plant Island's, but at a lower tempo and tone.
+*On Shugabush Island, Oaktopus will still have a bird's nest atop its head when wearing a Costume.
+*When Fire Frontier (now Psychic Island) first released, an obscure bug occurred with Oaktopus where its Maximum Income was bizarrely much higher than intended. This was later fixed.
+*On Psychic Island, Oaktopus' idle animation does not loop correctly.
+*On Shugabush Island, Oaktopus' idle animation is out of sync, playing one beat early.
+**It is unknown whether this is intentional or not.
+*Oaktopus' official render is missing a shadow.
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Double}}
+[[Category:Plant Element]]
+[[Category:Water Element]]
+[[Category:Double Element Monsters]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Water Island]]
+[[Category:Gold Island]]
+[[Category:Shugabush Island]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:Psychic Island]]
+[[Category:Natural Monsters]]
+[[Category:Common Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:2 Beds]]
+[[ru:Осьмидуб]]

@@ -1,0 +1,134 @@
+{{Infobox_Monster
+|title              = Larvaluss
+|image              = Larvaluss.png
+|element1           = Psychic
+|element2           = Bone
+|element3           = Faerie
+|class              = Magical
+|egg                = {{Egg|Larvaluss}}
+|msm portrait       = Larvaluss
+|release date       = 2021-04-28
+|release version    = 3.1.0
+|island(s)          = {{IslandsList|Magical Sanctum}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Déjà-Jin|Harpsitree|Jarhead|Barbloo Statue}}
+|liked by           = {{LikesList|Déjà-Jin|Rare Larvaluss}}
+|buying price gem   = 400
+|selling price shard= 200
+|placement xp       = 100,000
+|monster names      = {{List|infobox=True|Billkree|Breksta|Choanie|Goober|Hipnose|Kohtoh|Lummep|Snomna|Snorepheus|Stubz}}
+|first discovered   = Trollcollector
+|rare version       = {{Imagelink|Rare Larvaluss}}
+|epic version       = {{Imagelink|Epic Larvaluss}}
+}}
+{{Quote|The marvelous Larvaluss is far-flung from any large body of water... unless you count the sea of stars twinkling above in the sky of the [[Pocket Dimension|pocket dimension]]! Still, it feels right at home on the [[Magical Sanctum|Sanctum]], where it revels in the company of its fellow [[Magical Monsters]] and uses its music to whisk them off to slumberland. What appear to be strings are actually nostril hairs extending from the nose of Larvaluss, which is hidden somewhere in the mess of 'furthers' on the back of its head. Tuning can be a bit of an issue when the Monster's sinuses act up.|Monster Bio}}
+
+==Description==
+'''Larvaluss''' is a Triple-Element [[Magical Monsters|Magical Monster]] exclusive to [[Magical Sanctum]]. It was added on April 28th, 2021, during [[version 3.1.0]]. It is best obtained by breeding [[Osstax]] and [[Theremind]]. By default, its breeding time is 1 day and 6 hours hours long. As a Triple-Elemental, Larvaluss does not have a high Shard production. The [[Goals|Goal]] for placing your first Larvaluss rewards the player with 5 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample:[[File:Larvaluss Memory Sample.mp3]] 
+
+Instrument: Overdriven Koto 
+
+Larvaluss generates the sounds of the koto, the Japanese zither. There appears to be an overdrive effect added to the sound, making it sound much louder and muddier than its supposed instrument. 
+
+{{VSTHeader}}
+VST: PLAY<br/>
+Sound library: EastWest RA<br/>
+Path: Far East > Plucked > Koto > Elements<br/>
+Preset: Koto Non Vib
+
+==Breeding==
+Larvaluss can be bred using a combination of the [[Psychic Element|Psychic]] ({{Psychic}}), [[Bone Element|Bone]] ({{Bone}}), and [[Faerie Element|Faerie]] ({{Faerie}}) Elements. Possible combination(s):
+{{BreedingCombo|Osstax|Theremind|Top}}
+{{BreedingCombo/Entry|Xyster|Floot Fly}}
+{{BreedingCombo/Entry|Déjà-Jin|Clackula|End}}
+:''Of these, [[Osstax]]+[[Theremind]] is the best combination, as it has the shortest wait time per failed attempt.''
+
+Larvaluss can also be bred in a breeding failure. Some combinations that result in a Larvaluss in a breeding failure include:
+{{BreedingCombo|Larvaluss|Enchantling|Top}}
+{{BreedingCombo/Entry|Larvaluss|Rare Larvaluss|End}}
+(Best choices, 100% chance of a Larvaluss if [[Rare Larvaluss]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Fluoress|Enchantling}}
+{{UsedInBreeding/Entry|Fluoress|Rare Enchantling}}
+{{UsedInBreeding/Entry|G'day|Rare Theremind}}
+{{UsedInBreeding/Entry|G'day|Rare Clackula}}
+{{UsedInBreeding/Entry|Frondley|Rare Theremind}}
+{{UsedInBreeding/Entry|Frondley|Rare Floot Fly}}
+{{UsedInBreeding/Entry|Mushaboom|Rare Floot Fly}}
+{{UsedInBreeding/Entry|Mushaboom|Rare Clackula}}
+{{UsedInBreeding/Entry|Cahoot|Epic Knucklehead}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Larvaluss|Déjà-Jin|9||Harpsitree|14||Jarhead|21||Barbloo Statue|13|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Larvaluss|Déjà-Jin||Rare Larvaluss|}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|33
+|4|5|6|7|8|52
+|6|7|9|10|12|80
+|8|10|12|14|16|106
+|10|12|15|17|20|132
+|13|16|19|22|26|158
+|15|18|22|26|30|184
+|17|21|25|29|34|212
+|19|23|28|33|38|238
+|21|26|31|36|42|264
+|23|28|34|40|46|290
+|25|31|37|43|50|316
+|27|33|40|47|54|344
+|29|36|43|50|58|370
+|31|38|46|54|62|396
+|33|41|49|57|66|416
+|34|42|51|59|68|432
+|35|43|52|61|70|444
+|36|45|54|63|72|453
+|36|45|54|63|72|458
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+<gallery>
+LarvalussIdle.gif|[[Idle Animations|Idle animation]]
+MutedLarvaluss.gif|[[Mute]]d Larvaluss
+Larvaluss Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+
+==Notes==
+*Larvaluss's name appears to derive from a combination of "larva" and "Vellus", a type of hair, possibly referencing the hair it uses for its instrument. 
+**Its name may or may not intentionally rhyme with the word "Marvelous".
+*Larvaluss and [[Withur]] are the only monsters to play the koto.
+*Larvaluss's design may be based on the ''[[Wikipedia:Cladonota|Cladonota]]'' genus of treehoppers.
+*Larvaluss was the first Triple-Element to have two combinations unlocked when it was first released on [[Magical Sanctum]].
+*During Episode Six of [[My Singing Monsters: Fandemonium]], Mammott stated that "a future undiscovered Monster on a certain recently discovered island may hold the clue", referring to future [[Mythical Monsters]]. Larvaluss was the next [[Magical Monsters|Magical Monster]] to be released after this claim, though it was unknown as to whether or not the statement applied to Larvaluss in particular.
+**It was later revealed that this was referring to [[G'day]], who was not known about at the time.
+
+{{Navbox Monsters|Magical|Triple}}
+[[Category:Magical Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Triple Element Monsters]]
+[[Category:Bone Element]]
+[[Category:Faerie Element]]
+[[Category:Psychic Element]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:3 Beds]]
+[[ru:Личинкус]]

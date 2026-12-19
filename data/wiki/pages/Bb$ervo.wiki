@@ -1,0 +1,144 @@
+{{LowercaseTitle}}
+{{Infobox Monster
+|title                = bb$ervo
+|image                = bb$ervo.png
+|element1             = Legendary
+|class                = Legendary
+|subclass             = bb$quad
+|egg                  = {{Egg|bb$ervo}}
+|msm portrait         = bb$ervo
+|release date         = 2026-10-28
+|release version      = 5.7.4
+|island(s)            = {{IslandsList|bbli$zard Island}}
+|available            = Level 9
+|beds required        = 3
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|boosted time         = <!-- intentionally blank -->
+|enhanced+boosted time= <!-- intentionally blank -->
+|likes                = {{LikesList|bbli$zard|Tub Fountain|Striking Bulbs|Englobulated F.U.M.}}
+|liked by             = {{LikesList|bbli$zard|Pango}}
+|buying price gem     = 700
+|selling price coin   = 525,000
+|placement xp         = 50,000
+|monster names        = {{List|infobox=True|3X0$K|4R7Y|4UT0M|$0RZ|$3NZ|$iFi|bbionik|bruhbot|DR01D|R0B0M0N}}
+|first discovered     = DuolingoToybox
+}}
+{{Quote|Hold up - is the bb$ervo a robotic simulacrum or a very elaborate cosplay? At this point, we wouldn't put anything past the bb$quad. Sharing lead vocal duties with [[bbli$zard]] itself, everyone knew that it would take two to raise the island's song to its full potential. The Monster's been known to chew up pieces of the asphalt surfaces of its native island to grind down into crude oil - whether it's using it to grease its joints or lubricate its voicebox is anyone's guess.|Monster Bio}}
+
+==Description==
+'''bb$ervo''' is a member of the [[Legendary Monsters|Legendary]] [[bb$quad]] class of Monsters, and is exclusive to [[bbli$zard Island]]. It was added alongside [[STRingmaster]], [[bb$ynth]], [[Epic Withur]], [[Terrene Sol]], and [[Bishop Mi]] on October 28th, 2026, during [[version 5.7.4]]. It is best obtained by breeding [[bbli$zard]] and [[Riff]]. By default, its incubation time is 1 day and 11 hours long. Despite being an elusive Legendary Monster, bb$ervo does not have a high Coin production. The [[Goals|Goal]] for placing your first bb$ervo rewards the player with 100,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:bb$ervo Memory Sample.mp3]]
+
+Voice actor: [https://en.wikipedia.org/wiki/Bbno$ Alex "bbno$" Gumuchian]
+
+bb$ervo's contribution to its island's song is singing the vocals from the second verse of "two" (the original song the Island's music is based off), but in a robotic manner.
+
+"Owza- owza- owza- owza-
+
+Owza- owza- owza- owza-
+
+Owza zowa zowa sine and squarin' to the fee foo funny like beep-boop-bop
+
+Zzt-zzt-I'm loadin', hezza-zеrra-zet-zerra, go to meep- b- b- e- beep dot com
+
+Owza zowa zowa sinе and squarin' to the fee foo funny like beep-boop-bop
+
+Zzt-zzt-I'm loadin', hezza-zerra-zet-zerra, go to meep- b- b- e- beep dot com
+
+B-b-b-b-blamz on blamz on blamz on blamz
+
+Yeah, get zerty, get zip, zap, zam'd
+
+Blamz on blamz on blamz on blamz
+
+I'm the bes- oh, yezzir
+
+B-b-b-b-blamz on blamz on blamz on blamz
+
+Yeah, get zerty, get zip, zap, zam'd
+
+Blamz on blamz on blamz on blamz
+
+I'm the bes- oh, yezzir"
+
+==Breeding==
+bb$ervo is only available for purchase or breeding on [[bbli$zard Island]]. The breeding combination is:
+{{BreedingCombo|bbli$zard|Riff}}
+
+==Likes==
+{{MonsterLikes|bb$ervo|bbli$zard|9||Tub Fountain|26||Striking Bulbs|25||Englobulated F.U.M.|24|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|bb$ervo|Pango||bbli$zard|}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|13|16|19|22|26|4,062
+|20|25|30|35|40|6,383
+|32|40|48|56|64|9,865
+|42|52|63|73|84|13,056
+|52|65|78|91|104|16,248
+|62|77|93|108|124|19,440
+|72|90|108|126|144|22,631
+|84|105|126|147|168|26,113
+|94|117|141|164|188|29,304
+|104|130|156|182|208|32,496
+|114|142|171|199|228|35,688
+|124|155|186|217|248|38,879
+|136|170|204|238|272|42,361
+|146|182|219|255|292|45,552
+|156|195|234|273|312|48,787
+|164|205|246|287|328|51,226
+|170|212|255|297|340|53,255
+|175|218|262|306|350|54,778
+|179|223|268|313|358|55,895
+|181|226|271|316|362|56,510
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+bb$ervoIdle.gif|[[Idle Animations|Idle animation]]
+Mutedbb$ervo.gif|[[Mute]]d bb$ervo
+bb$ervo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Bbli$zard Island Wave 4 Release Promo.png|bbli$zard Island Wave 4 Promo including bb$ervo among Pango and bb$ynth.
+Sticker 99 (Winter Stickerland).png|Sticker 99 (Winter Stickerland)
+Sticker 100 (Winter Stickerland).png|Sticker 100 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+bb$ervo (bbli$zard Island Music Video).png|bb$ervo, as it appears in the [[bbli$zard Island]] music video
+Bb$ervo Blueprint.png|bb$ynth's blueprint for building bb$ervo
+</gallery>
+
+==Notes==
+*bb$ervo's name is a portmanteau of bbno$ and '<u>servo</u>mechanism'.
+*bb$ervo's bio stating "that it would take ''two'' to raise the island's song to its full potential" references the song that bbli$zard Island is based on.
+*bb$ervo t-poses in its sleeping animation.
+*In its second track, bb$ervo references part of the "two" music video.
+*bb$ervo was built by [[bb$ynth]] to teach it how to play the keytar.<ref>https://www.youtube.com/watch?v=jjqqRHDdO04&t=62s</ref>
+
+==References==
+<references/>
+
+{{Navbox Monsters|Legendary|bb$quad}}
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:bbli$zard Island]]
+[[Category:Collaborations]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Single Element Monsters]]
+[[ru:bb-$ерво]]
+[[Category:Vocalist Monsters]]

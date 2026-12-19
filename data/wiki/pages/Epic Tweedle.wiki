@@ -1,0 +1,138 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Air
+|class                 = Epic
+|subclass              = Natural
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2018-09-12
+|release version       = 2.2.2
+|island(s)             = {{IslandsList|Cold Island|Air Island|Water Island|Earth Island|Gold Island|Fire Haven|Fire Oasis|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island}}{{IslandsList|upcoming=True|bbli$zard Island}}
+|available             = Level 4
+|beds required         = 1
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Mi|Swurlee Tree|Spatial Sapling|Ockulo Tree}}
+|liked by              = {{LikesList|Epic Glowl}}
+|buying price gem      = 250
+|selling price coin    = 187,500
+|placement xp          = 150
+|monster names         = {{List|infobox=True|Chickaflea|Denchurr|Digit|Gumflew|Hummingnurrd|Nightingwail|Nayzull|Patagia|Screegull|Skarroah}}
+|first discovered      = danielisamaster
+|regular version       = {{Imagelink|Tweedle}}
+|rare version          = {{Imagelink|Rare Tweedle}}
+}}
+{{Quote|Some say that the Epic Tweedle got a little mixed up in the [[Breeding|breeding]] process. Feet for horns (or horns for feet?), a missing beak, too many eyes, plumeless wings - it all comes together to create an unsettling [[Epic Monsters|Epic]] that lacks the feathery charm of its [[Tweedle|Common cousin]]. However, once this avian anomaly hits you with its gummy smile, your heart is sure to be won over in an instant.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Epic Monsters|Epic Monster]]. It was added alongside [[Epic Entbrat]] on September 12th, 2018, during the {{Version|2.2.2}} 6th Anniversary update. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 11 hours long. Although an Epic Monster, {{PAGENAME}} still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Cold Island|Deedge|Dandidoo|Top}}
+{{BreedingCombo/Entry|island=Air Island|Riff|Cybop}}
+{{BreedingCombo/Entry|island=Water Island|Shellbeat|Quibble}}
+{{BreedingCombo/Entry|island=Earth Island|Quarrister|Pango}}
+{{BreedingCombo/Entry|island=Fire Haven|Tring|Shrubb}}
+{{BreedingCombo/Entry|island=Fire Oasis|Sneyser|Maw|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Mi|10||Swurlee Tree|17||Spatial Sapling|21||Ockulo Tree|13|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|{{PAGENAME}}|Epic Glowl|{{LikesIslands|Fire Haven|Fire Oasis}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Quadruple Clawing|Eggs-Travaganza}}||30 {{Diamonds}}||56,250 {{Coins}}||March 25th, 2026<br>{{version|5.3.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|3|3|4|5|6|800
+|5|6|7|8|10|1,280
+|8|10|12|14|16|1,920
+|9|11|13|15|18|2,560
+|12|15|18|21|24|3,200
+|15|18|22|26|30|3,840
+|17|21|25|29|34|4,480
+|20|25|30|35|40|5,120
+|21|26|31|36|42|5,760
+|24|30|36|42|48|6,400
+|27|33|40|47|54|7,040
+|29|36|43|50|58|7,680
+|32|40|48|56|64|8,320
+|33|41|49|57|66|8,960
+|36|45|54|63|72|9,600
+|38|47|57|66|76|10,080
+|39|48|58|68|78|10,480
+|39|48|58|68|78|10,780
+|41|51|61|71|82|11,000
+|41|51|61|71|82|11,120
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Dwumrohl|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicTweedleIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicTweedle.gif|[[Mute]]d Epic Tweedle
+Epic Tweedle Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Tweedle and Epic Entbrat Release Promo.png|Release Promo
+Epic Tweedle 61140.png|Epic Tweedle requiring 61,140 Treats instead of 61,440 Treats
+</gallery>
+===Other===
+<gallery>
+Epic Tweedle Reveal
+Pop Quiz - Epic Tweedle (8.27.22).jpg|Epic Tweedle presenting the [[Monsterple Choice]] pop quiz
+</gallery>
+
+==Notes==
+*Epic Tweedle was originally revealed by Diane Delsig, as Big Blue Bubble asked her to reveal it on [https://www.youtube.com/watch?v=R7ssIF3cRt4&t YouTube] - it was posted on My Singing Monsters' social media pages including Facebook and Twitter, at 12:00 Eastern Time (ET) on Friday (September 7th).
+*Epic Tweedle was released along with [[Epic Entbrat]]. They were the second pair of Epics to be released.
+
+{{Navbox Monsters|Natural|Single|Epic}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Air Element]]
+[[Category:Air Island]]
+[[Category:Cold Island]]
+[[Category:Earth Island]]
+[[Category:Epic Monsters]]
+[[Category:Fire Haven]]
+[[Category:Fire Oasis]]
+[[Category:Gold Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Natural Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Легптица#Эпическая]]

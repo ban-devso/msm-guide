@@ -1,0 +1,200 @@
+{{Infobox Monster
+|title               = Peckidna
+|image               = {{PAGENAME}}.png
+|element1            = Earth
+|element2            = Bone
+|class               = Magical
+|egg                 = {{Egg|Peckidna}}
+|msm portrait        = Peckidna
+|release date        = 2020-04-08
+|release version     = 2.3.9
+|island(s)           = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|available           = Level 9
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Hawlo|Toob|Mountain Morsel|Barbloo Statue}}
+|liked by            = {{LikesList|Kayna|Rare Peckidna|Epic Stogg|Epic Incisaur}}
+|orb incubation time = {{TransposeTime}}
+|transpose price coin= 2,000,000
+|buying price gem    = 150
+|selling price coin  = 84,375
+|selling price shard = '''Nexus:'''<br>2,000
+|costumes            = {{CostumesList|Calaverita Cutie}}
+|placement xp        = 5,000
+|monster names       = {{List|infobox=True|Attenboro|Darweena|Foolabee|Galapagogo|Libgwilia|Nuccles|Pluckypus|Shelltur|Tugtooga|Zaglossa}}
+|first discovered    = Eagleray
+|rare version        = {{Imagelink|Rare Peckidna}}
+|epic version        = {{Imagelink|Epic Peckidna}}
+}}
+{{Quote|A flock of colorful birds plucking the instrument of a willing little Monster? It may sound familiar, yet the Peckidna evolved independently of the [[Woolabee|woolen Monster]] you know and love thanks to its unique habitat and Elemental make-up. The caring Peckidna crawls beneath the bellies of itchy-tummied giants and uses its spines to scritch and scratch away. Its shell not only provides a cozy place to get some 'me time,' but also a layer of protection from any flaky skin that may fall from the Monster above!|Monster Bio}} 
+
+==Description==
+'''Peckidna''' (/pɛˈkɪd.nə/ pih-KID-nuh) is a Double-Element [[Magical Monsters|Magical Monster]] that is found on [[Bone Island]] and [[Magical Nexus]]. It was added on April 8th, 2020, during [[version 2.3.9]]. It is best obtained by breeding [[Noggin]] and [[Clackula]]. By default, its breeding time is 9 hours long. As a Double-Elemental, Peckidna does not have a high Coin production. The [[Goals|Goal]] for placing your first Peckidna rewards the player with 25,000 Coins ({{Coins}}) and 1 Diamond ({{Diamonds}}).
+
+On [[Magical Nexus]], Peckidna is obtained by Transposing by spending 2,000,000 {{Coins}} once fed to level 18. Its Transposing time is 1 day, 3 hours long. Unlike Bone Island, Peckidna does not produce currency on Magical Nexus.
+
+==Song==
+Audio Samples:
+
+Vocal (Memory Game): [[File:Peckidna Memory Sample.mp3]]
+
+Marimba: [[File:Peckidna Marimba.mp3]]
+
+Voice actor: [[Sam Clark]]<ref>https://youtu.be/NqaDQvzqKoE?si=K8xeHC7JWur0GwaR</ref><br>
+Instrument: Marimba and log drums
+
+Peckidna makes a sound similar to a marimba or a xylophone. On Bone Island, Peckidna also sings “Yaah...Yatta-Yatta” in a nasally voice duetting with [[Toe Jammer]].
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Bone Island|size=80px}}<br>[[Bone Island]]
+|
+*'''Track 2:'''
+*A# G A# G A# G A# G F, G A# G A# G A# C F, G A# G A# G A# F, G A# G A# G A# C
+|}
+Commas indicate when a Monster stops singing in the middle of their track.
+
+{{VSTHeader}}
+;Instrument 1
+VST: PLAY/Opus<br>
+Sound library: EastWest RA<br>
+Path: Africa > Pit Perc<br>
+Preset: Log Drums Melodic
+
+;Instrument 2
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion Diamond<br>
+Path: Wood<br>
+Preset: Marimba
+
+'''Effects (Bone Island) (Voice)'''
+
+VST: Waves Audio SoundShifter, Waves Audio Meta Flanger
+
+==Breeding==
+'''Peckidna''' can be bred with the elements [[Earth]] ({{Earth}}) and [[Bone]] ({{Bone}}). There is only one breeding combination:
+{{BreedingCombo|Noggin|Clackula}}
+Note that breeding a Double-Element Bone Elemental is not a guaranteed success, as with all other Fire/Magical Double-Elementals.
+
+Peckidna can also be bred in breeding failures. Some combinations that result in a Peckidna in a breeding failure include:
+{{BreedingCombo|Peckidna|Rare Peckidna}}
+(Best choice, 100% chance of a Peckidna if [[Rare Peckidna]] is unavailable)
+{{BreedingCombo|Peckidna|Plinkajou}}
+(Good choice, very small chance of [[Plinkajou]]. May result in an [[Epic Gnarl]] if available.)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Toe Jammer|Withur}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Withur}}
+{{UsedInBreeding/Entry|Kayna|Uuduk}}
+{{UsedInBreeding/Entry|Kayna|Rare Uuduk}}
+{{UsedInBreeding/Entry|Phangler|Plinkajou}}
+{{UsedInBreeding/Entry|Phangler|Rare Plinkajou}}
+{{UsedInBreeding/Entry|Banjaw|Epic Phangler}}
+{{UsedInBreeding/Entry|Plinkajou|Epic Gnarl}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Peckidna|Hawlo|9||Toob|10||Mountain Morsel|10||Barbloo Statue|13|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Peckidna|Kayna||Rare Peckidna||Epic Stogg||Epic Incisaur|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Peckidna|Calaverita Cutie|Beat Hereafter}}||20 {{Diamonds}}||37,500 {{Coins}}<br>4 {{Shards}}||October 30th, 2024<br>{{Version|4.5.0}}
+|}
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins 
+|7|8|10|12|14|481
+|11|13|16|19|22|756
+|17|21|25|29|34|1,168
+|22|27|33|38|44|1,546
+|27|33|40|47|54|1,924
+|32|40|48|56|64|2,302
+|37|46|55|64|74|2,680
+|43|53|64|75|86|3,092
+|48|60|72|84|96|3,470
+|53|66|79|92|106|3,848
+|58|72|87|101|116|4,226
+|63|78|94|110|126|4,604
+|69|86|103|120|138|5,016
+|74|92|111|129|148|5,394
+|79|98|118|138|158|5,777
+|83|103|124|145|166|6,066
+|86|107|129|150|172|6,306
+|88|110|132|154|176|6,486
+|90|112|135|157|180|6,618
+|91|113|136|159|182|6,691
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Syncopite|3}}
+{{ZappingEggs|Vessels|end=True|Whaddle|2|Krillby|2|Tiawa|2|Drummidary|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+PeckidnaIdle.gif|[[Idle Animations|Idle animation]]
+MutedPeckidna.gif|[[Mute]]d Peckidna
+Peckidna Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 17 (Sticker Symphony).png|Sticker 17 (Sticker Symphony)
+Sticker 113 (Stick(l)er for Detail).png|Sticker 113 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Bone Monsters Concept Art 2.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Pokémon Scarlet Video Game Parody.jpeg|A ''[[wikipedia:Pokémon Scarlet and Violet|Pokémon Scarlet]]'' parody: Singinmon Bone
+</gallery>
+
+==Notes==
+*Peckidna's name is a portmanteau of the words "Peck", which the birds on its back do, and "Echidna", which is the animal the Monster is based on.
+*Peckidna resembles [[Woolabee]]. This is even stated in its bio.
+**Even one of its possible Monster names is "Foolabee", which is a mixture of "fool" and "Woolabee".
+**Both share [[Cherubble]] as a common ancestor.
+**Strangely, and rather ironically, Peckidna eggs are ''not'' required for Woolabee's [[vessel]].
+*Although Peckidna is officially a [[Playbackyderms|playbackyderm]], its bio says that it evolved independently (i.e, [[wikipedia:Convergent evolution|convergent evolution]]) from Woolabee.
+**By saying that something evolved similarly yet independently from another thing means that the characteristics they have in common are not derived from a common ancestor (example: the wolf and the [[wikipedia:Thylacine|Tasmanian tiger]]).
+**Epic Cherubble's bio claims that Woolabee and Peckidna are both 'derivative drafts' of it, which contradicts Peckidna being a result of convergent evolution.
+*Peckidna is one of the few monsters to both sing and play an instrument, though it is the ''only'' one to never sing and play an instrument at the same time.
+*Even though Peckidna is mostly based on the echidna, it also takes some elements of the turtle, notably its shell. A turtle’s shell is its bodily equivalent of a rib cage, and due to the [[Bone Element]], this might also apply for Peckidna.
+
+{{Navbox Monsters|Magical|Double}}
+
+[[Category:Bone Island]]
+[[Category:Earth Element]]
+[[Category:Bone Element]]
+[[Category:Double Element Monsters]]
+[[Category:Common Monsters]]
+[[Category:Magical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Magical Nexus]]
+[[Category:2 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Тукидна]]

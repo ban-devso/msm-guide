@@ -1,0 +1,133 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Perplexplore
+|class              = Epic
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-05-15
+|release version    = 4.3.0
+|island(s)          = {{IslandsList|Fire Oasis|Seasonal Shanty}}
+|available          = Level 9
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Armillary Sphere|Helmet Rack|Campfire|Expedition Tent}}
+|buying price gem   = '''Oasis:'''<br>1,000
+|buying price gem 2 = '''Seasonal:'''<br>1,225
+|selling price coin = 750,000
+|placement xp       = 220,000
+|monster names      = {{List|infobox=True|Ackielys|Almaito|Haggerty|Hektaur|Hurrmez|Irkules|Newgate|Opullo|Santropae|Zousz}}
+|first discovered   = Mamoot
+|regular version    = {{Imagelink|Spurrit}}
+|rare version       = {{Imagelink|Rare Spurrit}}
+}}
+{{Quote|Everyone pictures something different when they're asked to visualize the 'idealized form'... but for a [[Spurrit]], it's this. Rounding out the trio of psyche-sudivided [[Seasonal Monsters|Seasonals]], the Epic Spurrit is practically perfect in every way: calm and collected in a crisis, always knowing the right thing to say ("Huzzah"), the paragon of Monstrous virtue and scientific insight... the list goes on. If we HAD to identify one shortcoming, it's that the Monster seems a tad braggadocious when showing off its chiseled physique, BUT we were corrected on this - apparently, its flexing and showboating is meant to serve as an aspirational model for others' fitness journeys. How generous, our mistake.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Perplexplore]] season and is found on [[Fire Oasis]] and [[Seasonal Shanty]]. It was added alongside [[Mimic]], [[Epic Phangler]], and [[Wubbox]] on Fire Oasis on May 15th, 2024, during [[version 4.3.0]]. As an Epic Seasonal Monster, it is only available at certain times across all Islands. It is best obtained by breeding [[Sneyser]] and [[Glowl]]. By default, its breeding time is 1 day, 3 hours, and 20 minutes long. {{PAGENAME}} does not have a high Coin production.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Jam Boree]] and [[Carillong]]. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Fire Oasis|Sneyser|Glowl|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Jam Boree|Carillong|End}}
+
+===Availability===
+{{Availability|Epic Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Armillary Sphere|9||Helmet Rack|9||Campfire|9||Expedition Tent|9|{{LikesIslands|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|11|13|16|19|22|4,215
+|17|21|25|29|34|6,624
+|27|33|40|47|54|10,236
+|35|43|52|61|70|13,548
+|44|55|66|77|88|16,860
+|53|66|79|92|106|20,172
+|61|76|91|106|122|23,484
+|71|88|106|124|142|27,096
+|79|98|118|138|158|30,408
+|88|110|132|154|176|33,720
+|97|121|145|169|194|37,032
+|105|131|157|183|210|40,344
+|115|143|172|201|230|43,956
+|123|153|184|215|246|47,268
+|132|165|198|231|264|50,624
+|139|173|208|243|278|53,155
+|144|180|216|252|288|55,260
+|148|185|222|259|296|56,841
+|151|188|226|264|302|58,000
+|153|191|229|267|306|58,638
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicSpurritIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicSpurrit.gif|[[Mute]]d Epic Spurrit
+Epic Spurrit Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Spurrit Release Promo.png|Release Promo
+Sticker 10 (Summery Stickers).png|Sticker 10 (Summery Stickers)
+Epic Spurrit's Small Hat.png|A smaller pith helmet that can be seen when Epic Spurrit takes off its flying pith helmet
+BoM Epic Spurrit bug.jpeg|Epic Spurrit misalignment bug in the Book of Monsters
+</gallery>
+===Concept Art===
+<gallery>
+Epic Spurrit Concept Art.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Paper Mario The Thousand-Year Door Video Game Parody.jpg|A ''[[wikipedia:Paper Mario: The Thousand-Year Door|Paper Mario: The Thousand-Year Door]]'' parody: Epic Spurrit: The Torus-Shaped World
+</gallery>
+===Other===
+<gallery>
+Spurrits sailing.png|Epic Spurrit sailing on a boat, along with its [[Spurrit|Common]] and [[Rare Spurrit|Rare]] variants
+Screenshot 2024-05-21 213352.png|Epic Spurrit with tears in its eyes
+Spurrits in a forest.png|Epic Spurrit, along with its Common and Rare variants, adventuring on [[Plant Island]]
+Spurrits on Cold Island.png|Epic Spurrit, along with its Common and Rare variants, adventuring on [[Cold Island]]
+Spurrits in living ocean.png|Epic Spurrit, along with its Common and Rare variants, adventuring near [[Water Island]]
+Spurrits in Fire Haven.png|Epic Spurrit, along with its Common and Rare variants, adventuring beneath [[Fire Haven]]
+Pop Quiz - Epic Spurrit (5.18.24).jpg|Epic Spurrit presenting the Monsterple Choice pop quiz
+Screenshot 2024-05-21 213336.png|Epic Spurrit posing
+Muscles.png|Epic Spurrit Flexing
+</gallery>
+
+==Notes==
+*According to the Big Blue Bubble Extra Life 2023 Livestream, [[Spurrit]] and its variants are based on the id, ego, and superego. Epic Spurrit likely represents the superego, since it is described as being the ''"idealized form"'' of Spurrit, as well as being ''"practically perfect in every way."''
+*Epic Spurrit's ''"chiseled"'' appearance seems to resemble early Greek/Roman marble statues.
+*In the Perplexplore 2024 trailer, Epic Spurrit was seen sailing its own ship called the Spurseus, which is noticeably bigger than the Spurrit of Adventure II. The ship appears to be based on a Viking ship, with a [[Barbloo Statue]] on the bow of the ship.
+**The ship's name seems to reference the Greek hero "Odysseus."
+*Epic Spurrit never actually touches its hat in any of its animations.
+*Epic Spurrit’s silhouette and outline used to be positioned lower than its image in the Book of Monsters. This was only noticeable when it was available and if players didn't have it added to their collection. This was later fixed.
+
+{{Navbox Monsters|Seasonal|Aux|Epic}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Духов#Эпический]]

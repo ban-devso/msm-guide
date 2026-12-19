@@ -1,0 +1,132 @@
+{{Infobox Monster
+|title                = Epic Reebro
+|image                = Epic Reebro.png
+|element1             = Mech
+|class                = Epic
+|subclass             = Ethereal
+|egg                  = {{Egg|Epic Reebro}}
+|msm portrait         = Epic Reebro
+|release date         = 2021-09-22
+|release version      = 3.3.0 (256)
+|island(s)            = {{IslandsList|Air Island|Ethereal Island|Mirror Air Island}}{{IslandsList|upcoming=true|Mech Islet}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = '''Air:'''<br>{{BreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Reebro|ethereal}}
+|enhanced time        = '''Air:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Reebro|ethereal+enhanced}}
+|boosted time         = '''Air:'''<br>{{BreedingTime|Epic Reebro|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Reebro|ethereal+boosted}}
+|enhanced+boosted time= '''Air:'''<br>{{BreedingTime|Epic Reebro|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Reebro|ethereal+enhanced+boosted}}
+|likes                = {{LikesList|Sol|Star Rocks (Air Island)|Fire Bush|Cold Globe}}
+|buying price gem     = '''Air:'''<br>2,250
+|buying price gem 2   = '''Ethereal:'''<br>2,550
+|selling price coin   = '''Air:'''<br>1,687,500
+|selling price shard  = '''Ethereal:'''<br>400
+|placement xp         = '''Air:'''<br>375,000
+|placement xp 2       = '''Ethereal:'''<br>10,125
+|monster names        = {{List|infobox=True|Azimof|Beryl|Buckminster|Coywhy|Gringus|Hadfield|Kronawer|Loftuss|Mittring|Savvant}}
+|first discovered     = Ryan Wilson
+|regular version      = {{Imagelink|Reebro}}
+|rare version         = {{Imagelink|Rare Reebro}}
+}}
+{{Quote|What is the ultimate aim of artificial intelligence, if not for a [[Mech Element|'Mech']] contraption to blend in seamlessly with the world of 'orga' lifeforms? That's the lofty aspirational goal that Epic Reebros, a hyper-intelligent, 'Monsa' Select think tank of the cranial [[Ethereals]], have set for their mech suits. Leveraging [[Prism Gate|teachings]] from [[Dawn of Fire|the dawn of]] the [[Monster World]] that only recently re-entered the cultural consciousness, their plan was to reverse-engineer the technique and invert it to lend a more organic air to their mechanical bodies. Was the experiment a success? Yes and no, which only made the scientific curiosity of these Epic Ethereals pique to new heights!|Monster Bio}}
+
+==Description==
+'''Epic Reebro''' is a Single-Element [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal Monster]]. It was added alongside [[Plant Island]] [[Epic Wubbox]] on September 22nd, 2021, during [[Version 3.3.0 (256)|version 3.3.0]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[T-Rox]] and [[Pango]]. By default, its breeding time is 1 day and 10 hours long. Epic Reebro has a great Coin production on Air Island that is bested by [[Air Island#Strategy|very few Monsters]]. It has a Coin rate between comparable to [[Epic Riff]].
+
+Epic Reebro can either be teleported to [[Ethereal Island]] when fed to level 15, or bred with [[Sox]] and [[Kazilleon]]. Its breeding time is 9 hours, 26 minutes, and 40 seconds. Like all Epic Single-Element Ethereals, Epic Reebro has the one of the best Shard productions on [[Ethereal Island]], though [[Epic Monculus]] is recommended. Also note, that unlike their Common and Rare variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Reebro''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Reebro is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Reebro.
+{{BreedingCombo|header=True|island=Air Island|T-Rox|Pango|Top}}
+{{BreedingCombo/Entry|island=Ethereal Island|Sox|Kazilleon|End}}
+
+===Availability===
+{{Availability|Epic Ethereal}}
+
+==Likes==
+{{MonsterLikes|Epic Reebro|Sol|10||Star Rocks|12||Fire Bush|5||Cold Globe|16|{{LikesIslands|mystery=true}}|starrocks=Air Island}}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Air Island====
+{{IncomeTable|Coins
+|23|28|34|35|40|37,500
+|35|44|53|54|62|58,929
+|55|69|82|84|96|91,072
+|73|92|110|112|128|120,536
+|92|115|138|140|160|150,000
+|110|138|165|168|192|179,464
+|128|161|193|196|224|208,928
+|148|185|222|225|258|241,071
+|166|208|250|253|290|270,535
+|185|231|277|281|322|299,999
+|203|254|305|309|354|329,463
+|221|277|332|337|386|358,927
+|241|301|362|367|420|391,070
+|259|324|389|395|452|420,534
+|278|347|417|423|484|450,392
+|292|365|438|444|508|472,912
+|303|379|455|462|528|491,639
+|312|391|469|476|544|505,700
+|319|399|479|486|556|516,016
+|323|403|484|491|562|521,692
+}}
+
+====Ethereal Island====
+{{IncomeTable|Shards
+|4|5|6|7|8|38
+|5|6|7|8|10|60
+|7|8|10|12|14|93
+|9|11|13|15|18|123
+|12|15|18|21|24|153
+|15|18|22|26|30|183
+|17|21|25|29|34|213
+|20|25|30|35|40|246
+|22|27|33|38|44|276
+|24|30|36|42|48|306
+|26|32|39|45|52|336
+|28|35|42|49|56|366
+|31|38|46|54|62|399
+|33|41|49|57|66|429
+|35|43|52|61|70|459
+|37|46|55|64|74|482
+|38|47|57|66|76|501
+|39|48|58|68|78|515
+|40|50|60|70|80|526
+|40|50|60|70|80|532
+}}
+
+===Feeding Monsters===
+{{Feeding|20|shards}}
+
+==Gallery==
+<gallery>
+EpicReebroIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicReebro.gif|[[Mute]]d Epic Reebro
+Epic Reebro Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Reebro Release Promo.jpg|Release Promo
+Anniversary Month 2021 Login Screen.png|[[Login Screen]] Teaser (in a bubble to the right of Rare Wubbox)
+</gallery>
+
+==Notes==
+*Epic Reebro was first teased in the 2021 Anniversary Month [[Login Screen|loading screen]].
+*Epic Reebro's release coincided with the release of [[Epic Wubbox]] on [[Plant Island]], making them the first Epics to release as a duo since [[Epic Quarrister]] and [[Epic Oaktopus]].
+*Epic Reebro has the longest breeding time of any Epic Single-Element Ethereal Monster, at 34 hours (Air) and 9 hours, 26 minutes and 40 seconds (Ethereal).
+
+{{Navbox Monsters|Ethereal|Single|Epic}}[[Category:Mech Element]]
+[[Category:Air Island]]
+[[Category:Ethereal Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:5 Beds]]
+[[ru:Церебро#Эпический]]

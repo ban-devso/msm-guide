@@ -1,0 +1,141 @@
+{{Infobox Monster
+|title                = {{PAGENAME}} 
+|image                = <gallery>
+Epic Fluoress.png|Normal
+Epic Fluoress (Playing).png|Playing
+</gallery>
+|element1             = Light 
+|class                = Epic
+|subclass             = Magical
+|egg                  = {{Egg|{{PAGENAME}}}}
+|msm portrait         = {{PAGENAME}}
+|release date         = 2026-06-24
+|release version      = 5.4.2
+|island(s)            = {{IslandsList|Light Island|Magical Sanctum|Magical Nexus|Mirror Light Island}}
+|available            = Level 9 
+|beds required        = 1 
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|orb incubation time  = {{TransposeTime}}
+|likes                = {{LikesList|Do|Jarhead|Spatial Sapling|Cave Crystal Teleporter}}
+|buying price gem     = '''Light:'''<br>300
+|buying price gem 2   = '''Sanctum:'''<br>425
+|transpose price gem  = 10
+|selling price coin   = '''Light:'''<br>225,000
+|selling price shard  = '''Sanctum:'''<br>40
+|selling price shard 2= '''Nexus:'''<br>6,000
+|placement xp         = 1,000
+|monster names        = {{List|infobox=True|Blumanzee|Caeruleann|Fluorennia|Hyluoress|Moondrop|Murubulbuh|O'nothorr|Peimeia|Zalloozia}}
+|first discovered     = SeaweedOat
+|regular version      = {{Imagelink|Fluoress}}
+|rare version         = {{Imagelink|Rare Fluoress}}
+}}
+{{Quote|The ever-radiant glow of the Aurora Monstralis reflects majestically upon the waters of the living ocean. In the wake of the migratory [[Titans|Titan]] [[Light Island|Phosphora]], forever following the Aurora in the night sky, dancing light ripples among the waves. The particular intensity ringing the waters surrounding [[Light Island]] is however not attributable to that celestial celebration of color, but a host of Fluoroluminescent Monsters! Over time, Phosphora's traversal across the living ocean churned up sedimentary material, and mixed within it were trace amounts of mineral [[Confettite Crystal|Confettite]]. Through generations of Monsters basking in the Aurora, it was the Epic Fluoress who developed a symbiotic affinity for these ancient remnants. Now awash in light from the Titan and Aurora in kind, this Epic Magical radiates with a [[Light Element|Light]] at once from the depths of [[My Singing Monsters: Dawn of Fire|an era long past]], and from the sky above.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Epic Monsters|Epic]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Rare Vhenshun]] on June 24th, 2026, during [[version 5.4.2]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Blow't]] and [[Gob]]. By default, its breeding time is 19 hours and 16 minutes long. Although an Epic Monster, {{PAGENAME}} still does not have high Coin production. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On [[Magical Sanctum]], {{PAGENAME}} is best obtained by teleporting when reaching level 15 or by breeding [[Enchantling]] and [[Cahoot]]. {{PAGENAME}} has a high Shard production compared to [[Magical Sanctum#Strategy|other Monsters]] on Magical Sanctum.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 10 Diamonds ({{Diamonds}}) once fed to level 18. Its Transposing time is 1 day, 13 hours, and 16 minutes long. Unlike Light Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Light Island|Blow't|Gob|Top}}
+{{BreedingCombo/Entry|island=Magical Sanctum|Enchantling|Cahoot|End}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+===Availability===
+{{Availability|Epic Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Do|10||Jarhead|21||Spatial Sapling|21||Cave Crystal Teleporter|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+====Light Island====
+{{IncomeTable|Coins 
+|5|6|7|8|10|90
+|8|10|12|14|16|141
+|12|15|18|21|24|219
+|16|20|24|28|32|289
+|20|25|30|35|40|360
+|24|30|36|42|48|431
+|28|35|42|49|56|501
+|32|40|48|56|64|579
+|36|45|54|63|72|649
+|40|50|60|70|80|720
+|44|55|66|77|88|791
+|48|60|72|84|96|861
+|52|65|78|91|104|939
+|56|70|84|98|112|1,009
+|60|75|90|105|120|1,081
+|63|78|94|110|126|1,135
+|66|82|99|115|132|1,180
+|67|83|100|117|134|1,214
+|69|86|103|120|138|1,238
+|70|87|105|122|140|1,252
+}}
+
+====Magical Sanctum====
+{{IncomeTable|Shards
+|4|5|6|7|8|30
+|6|7|9|10|12|47
+|10|12|15|17|20|73
+|13|16|19|22|26|96
+|16|20|24|28|32|120
+|19|23|28|33|38|144
+|22|27|33|38|44|167
+|26|32|39|45|52|193
+|29|36|43|50|58|216
+|32|40|48|56|64|240
+|35|43|52|61|70|264
+|38|47|57|66|76|287
+|42|52|63|73|84|313
+|45|56|67|78|90|336
+|48|60|72|84|96|360
+|50|62|75|87|100|378
+|52|65|78|91|104|393
+|54|67|81|94|108|405
+|55|68|82|96|110|413
+|56|70|84|98|112|417
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+<gallery>
+EpicFluoressIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicFluoress.gif|[[Mute]]d Epic Fluoress
+Epic Fluoress Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Fluoress Release Promo.png|Release Promo
+Epic Fluoress Moodboard Teaser.png|Moodboard Teaser
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s design was first teased in [https://bsky.app/profile/mysingingmonsters.com/post/3monmaxa2ef2u a social media post] through a moodboard which features neon lights, anemone, and achromatic plants.
+*{{PAGENAME}}'s mute animation is a bit different from its Common and Rare counterparts, with the positioning of its arm.
+
+{{Navbox Monsters|Magical|Single|Epic}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Light Element]]
+[[Category:Light Island]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Magical Sanctum]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Флуорес#Эпическая]]

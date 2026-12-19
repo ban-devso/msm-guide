@@ -1,0 +1,121 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Earth
+|element2           = Fire
+|element3           = Faerie
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2022-01-12
+|release version    = 3.3.4
+|island(s)          = {{IslandsList|Faerie Island|Magical Nexus|Mirror Faerie Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2x2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Bridg-it|Freed Thing|Barbloo Statue|Sweetstreamz Tree}}
+|liked by           = {{LikesList|Boskus}}
+|transpose price gem= 20
+|buying price gem   = 500
+|selling price coin = 375,000
+|selling price shard= '''Nexus:'''<br>6,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Baala|Crinia|Cheira|Dasy|Gavii|Kiwa|Marci|Oggko|Syric|Ylura}}
+|first discovered   = A Man MSM
+|regular version    = {{Imagelink|Bridg-it}} 
+}}
+{{Quote|You may be familiar with divergent evolution, but have you ever heard of aspirational evolution? That's what the Rare Bridg-it has undergone, a series of pre-emptive adaptions to an environment... that may never actually come to be! The [[Magical Monsters|Magical]] sub-species swapped its earth tones for greens and blues in the hope that [[Faerie Island]] would one day transform into a swampy terrain. It even transfigured its glowing, crystalline 'chinstrument' into horn-like growths to be less conspicuous in the 'swamp' - but for the time being, it stands out more than ever!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Carillong]] on January 12th, 2022 during [[Version 3.3.4]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, which the combination is the same as its Common variant. By default, its breeding time is 1 day, 1 hour, and 30 minutes long. As a Rare Monster, {{PAGENAME}} has a rather good Coin production.
+
+On [[Magical Nexus]], {{PAGENAME}} is obtained by Transposing by spending 20 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 19 hours, 30 minutes long. Unlike Faerie Island, {{PAGENAME}} does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Bridg-it]]. The following combinations are:
+{{BreedingCombo|Wimmzies|Noggin|Top}}
+{{BreedingCombo/Entry|HippityHop|Kayna}}
+{{BreedingCombo/Entry|Stogg|Floot Fly|End}}
+Any kind of breeding attempt which includes a Common Bridg-it may fail, and give a {{PAGENAME}} as a result instead of the Common Bridg-it. This includes all of the breeding combinations that can't ever work in the usual way. In particular:
+{{BreedingCombo|Pladdie|Bridg-it}}
+''(Best choice, very small chance of getting a [[Pladdie]]. Can also result in an [[Owlesque]] if available)''
+{{BreedingCombo|Noggin|Bridg-it}}
+''(Good choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or [[Celestials|Celestial]])''
+
+The [[Rare Monsters|Rare]] variants of any Monster can be used for breeding instead of the common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Bridg-it|9||Freed Thing|14||Barbloo Statue|13||Sweetstreamz Tree|23|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|16|20|24|28|32|8,650
+|25|31|37|43|50|13,593
+|39|48|58|68|78|21,007
+|52|65|78|91|104|27,803
+|65|81|97|113|130|34,599
+|78|97|117|136|156|41,395
+|91|113|136|159|182|48,191
+|105|131|157|183|210|55,605
+|118|147|177|206|236|62,401
+|131|163|196|229|262|69,197
+|144|180|216|252|288|75,993
+|157|196|235|274|314|82,789
+|172|215|258|301|342|90,203
+|184|230|276|322|368|96,999
+|197|246|295|344|394|103,886
+|207|258|310|362|414|109,080
+|215|268|322|376|430|113,400
+|221|276|331|386|442|116,643
+|226|282|339|395|452|119,023
+|228|285|342|399|456|120,332
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|1|Adult Syncopite|1|Adult Scaratar|1|Adult Torrt|1|Adult Plixie|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+<gallery>
+RareBridg-itIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareBridg-it.gif|[[Mute]]d Rare Bridg-it
+Rare Bridg-it Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Bridg-it Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} and [[Carillong]] were the first Monsters to be released in 2022, and {{PAGENAME}} was the first [[Rare Monsters|Rare Monster]] to be released in 2022.
+*{{PAGENAME}} came to be due to aspirational evolution, hoping one day Faerie Island would grow swampy and green. Coincidentally, [[Cloverspell (Island Skin)|Faerie Island's Cloverspell skin]] has green terrain and Obstacles.
+
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[ru:Троллита#Редкая]]
+[[Category:Faerie Element]]
+[[Category:Faerie Island]]
+[[Category:Magical Nexus]]
+[[Category:Fire Element]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Earth Element]]
+[[Category:3 Beds]]

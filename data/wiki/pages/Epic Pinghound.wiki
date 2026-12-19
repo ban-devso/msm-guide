@@ -1,0 +1,106 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = <gallery>
+Epic Pinghound.png|Idle
+Epic Pinghound (Playing).png|Playing
+</gallery>
+|element1              = Dream
+|element2              = Mythical
+|class                 = Epic
+|subclass              = Mythical
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2026-03-25
+|release version       = 5.3.2
+|island(s)             = {{IslandsList|Mythical Island}}
+|available             = Level 12
+|beds required         = 4
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Sporerow|Toob|Striking Bulbs|Star Rocks (Mythical Island)}}
+|buying price gem      = 1,600
+|selling price coin    = 1,200,000
+|placement xp          = 110,000
+|first discovered      = gamma
+|monster names         = {{List|infobox=True|Dohlitcho|Finterrier|Javn'Lenny|Mahkrofinn|Murburlli|Myxo|Ozahwakh|Rhyzzost|Thopprok|Xor'Zoi}}
+|regular version       = {{Imagelink|Pinghound}}
+|rare version          = {{Imagelink|Rare Pinghound}}
+}}
+{{Quote|A humorous phenomenon that is common to all worlds of the multiverse is that pets tend to resemble their owners. Natives of a planet in the outer reaches of the Beyond, [[Anglow|Anglows]] and [[Pinghound|Pinghounds]] share that same special companionship. Each species has similar features adapted to the aquatic life of their homeworld; one such similiarity, of course, is the ability to create dazzling light shows with their long-limbed appendages! In the case of the Epic Pinghound, plucked from the deepest-dreaming projections of the Water Mythical, that resemblance is taken to a whole other level. Now sporting a familiar barreleye visage, it also possesses dark and drab coloration to match the low-light habitat of its imaginer's benthic home. There might also be another reason for the Epic Pinghound's color scheme - additional dream inspiration from a [[Strombonin|different Mythical]] (who finally gets a chance to inspire a Dreamythical of its own!). For this design contributor, the black-and-white stylized films of Angkira Kuroglowa represent the pinnacle of cinematic achievement.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Mythical Monsters|Dreamythical Monster]] that is found on [[Mythical Island]]. It was added alongside [[Galymph]] on March 25th, 2026, during [[version 5.3.2]]. As an Epic Dreamythical Monster, it is only available during select times. When available, it is best obtained by breeding [[Cataliszt]] and [[Strombonin]]. By default, its breeding time is 2 days, 19 hours, and 30 minutes long. As an Epic Dreamythical Monster, {{PAGENAME}} has a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Cataliszt|Strombonin|note=May result in a [[Cranchee]]. Can also result in a [[Rare Cranchee]] or [[Epic Yawstrich]] if any are available.}}
+
+===Availability===
+{{Availability|Epic Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Sporerow|12||Toob|10||Striking Bulbs|25||Star Rocks|12|{{LikesIslands|mystery=true}}|starrocks=Mythical Island}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|12|15|18|21|24|15,608
+|19|23|28|33|38|24,527
+|29|36|43|50|58|37,905
+|39|48|58|68|78|50,169
+|48|60|72|84|96|62,432
+|57|71|85|99|114|74,695
+|67|83|100|117|134|86,959
+|77|96|115|134|154|100,337
+|87|108|130|152|174|112,601
+|96|120|144|168|192|124,864
+|105|131|157|183|210|137,127
+|115|143|172|201|230|149,391
+|125|156|187|218|250|162,769
+|135|168|202|236|270|175,033
+|144|180|216|252|288|187,460
+|151|188|226|264|302|196,833
+|157|196|235|274|314|204,627
+|162|202|243|283|324|210,480
+|165|206|247|288|330|214,774
+|167|208|250|292|334|217,136
+}}
+===Feeding Monsters===
+{{Feeding|30}}
+
+==Gallery==
+<gallery>
+EpicPinghoundIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicPinghound.gif|[[Mute]]d Epic Pinghound
+Epic Pinghound Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Pinghound Release Promo.png|Release Promo
+March 2026 Lookahead - Clues from Blabbit.png|Teaser in March 2026 Lookahead
+</gallery>
+
+==Notes==
+*"Angkira Kuroglowa" is a reference to [https://en.wikipedia.org/wiki/Akira_Kurosawa Akira Kurosawa], a Japanese filmmaker famous for his samurai films, hence the Strombonin reference.
+*{{PAGENAME}} was first teased in the March 2026 Lookahead video where parts of its body were shown in a picture on [[Blabbit]]'s corkboard.
+*Epic Pinghound currently has the longest breeding time out of any Monster, surpassing [[STRingmaster]] by only 30 minutes.
+*The line in its bio of "a different Mythical... finally getting a chance to inspire a Dreamythical of its own" not only alludes to its breeding combination, but to the fact that [[Cranchee]] was dreamt up by the Strombone and not Strombonin itself.
+
+{{Navbox Monsters|Mythical|Double|Epic}}
+[[Category:2x2 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Double Element Monsters]]
+[[Category:Dream Element]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Mythical Element]]
+[[Category:Mythical Island]]
+[[Category:Mythical Monsters]]
+[[ru:Звуковая Гончая#Эпическая]]

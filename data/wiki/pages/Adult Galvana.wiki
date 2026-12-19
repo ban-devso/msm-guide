@@ -1,0 +1,89 @@
+:''For the elder Celestial found in Dawn of Fire, see: [[Galvana/DoF]]''
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|msm portrait          = {{PAGENAME}}
+|release date          = 2024-06-26<br>2024-07-01 (first availability)
+|release version       = 4.3.2
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=31}}
+|unlock price key      = 10
+|fill price gem        = 5,000
+|fill price wildcard   = 91
+|selling price coin    = 9,834,264
+|limit                 = 5<br>(Shared with Young)
+|monster names         = See [[Galvana]]
+|first discovered      = Ketchup
+|young version         = {{Imagelink|Galvana}}
+|dawn of fire version  = {{Imagelink/DoF|Galvana}}
+}}
+{{Quote|Energized by the Electrical currents that crackle at its finger (and toe) tips, adult Galvana has found a healthy outlet through physical activity. The Celestial of Electricity has grown into a star athlete capable of impressive orb control and unparalleled stamina. Galvana is a natural leader with a strong sense of sportsMonship, proudly taking on a team captain role and guiding its fellow Monsters with words of encouragement and motivation. It's the MVP of any Monster orchestra!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Celestials#Adult Celestials|adult Celestial Monster]] representing the [[Electricity Element]] and the month of July. It was added alongside [[Rare Buzzinga]], [[Epic Repatillo]], and [[Epic Whiz-bang]] on June 26th, 2024, during [[version 4.3.2]], though it was not obtainable until July 1st, 2024. It is obtained by ascending an awakened [[Galvana|young Galvana]] during the month of July by zapping all of the required eggs and then using 10 [[Keys]] ({{Keys}}). Unlike young Celestials, adults can earn Keys as well.
+
+==Song==
+:''See [[Galvana#Song|Galvana]]''
+
+==Ascending==
+'''{{PAGENAME}}''' is obtained by zapping all of the required eggs into a [[Galvana]] and then using 10 [[Keys]] ({{Keys}}) for it to ascend. It is only available for the month of July (31 days). If the inventory is not completed by that time, Galvana will remain as a young Monster and all eggs inside are lost. Unlike [[Rare Monsters|Rare]] [[Wublins]], who are obtained in a similar method, the Galvana remains awake and playing as its inventory is filled. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Reedling|2|Spunge|2|Thumpies|2|Scups|2|PomPom|2|Congle|2|Pummel|2|Clamble|2|Bowgart|2|T-Rox|2|Barrb|2|Floogull|2|Whaddle|2|Woolabee|2|Repatillo|2|Wynq|2|Entbrat|1|Deedge|1|Riff|1|Shellbeat|1|Quarrister|1|Tring|1|Sneyser|1|Hoola|1|Rare Air Quad Flex|1|Rare Plant Quad Flex|1|Rare Earth Quad Flex|1|Rare Water Quad Flex|1|Rare Cold Quad Flex|1}}
+{{DiamondFilling|Adult Celestial|5,000|91}}
+
+==Income==
+{{PAGENAME}}, like all other adult Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), Shards ({{Shards}}), and Keys ({{Keys}}), but at no specified rate, although always less than a day. Multiple adult Galvanas may produce any of these Currencies independently from each other.
+
+==Strategy==
+Pre-breed as many of the Monsters before July. Start by the Quads, as they have the longest breeding times. Then, simply breed the rest of the Monsters. It's recommended to breed [[Reedling]] on [[Water Island]], [[Spunge]] on [[Cold Island]], [[Thumpies]] on [[Earth Island]], [[Scups]] on [[Air Island]], [[PomPom]] on [[Earth Island]], [[Congle]] on [[Air Island]], [[Pummel]] on [[Water Island]], [[T-Rox]] on [[Plant Island]], [[Bowgart]] on [[Cold Island]], and [[Clamble]] on [[Plant Island]], as to leave [[Fire Haven]] and [[Fire Oasis]] open for the Triple-Element [[Fire Monsters]], or any other Monster you might need because most of the Monsters adult Galvana needs comes from there. This covers all of the Monsters that adult Galvana needs.
+
+Hoola is arguably the most challenging Monster to obtain in the inventory, since it's only available to obtain on Air and Earth Islands, and you can't zap eggs from Seasonal Shanty. {{PAGENAME}} does require eggs from Air and Earth Islands other than Hoola, such as PomPom, which you can get in a breeding failure while attempting to breed Hoola.
+
+The Rares are a tough case as there's no concrete telling as to when a Rare Monster could be available. And unlike Rare Wublins, the Rares are lost after the timer ends. The promotion "5 Phases" will likely occur every July, so for candidates for the Flex Eggs, consider [[Rare Entbrat]], [[Rare Shellbeat]], [[Rare Quarrister]], and [[Rare Sneyser]] (which you may obtain by accident while filling in the other inventory slots). Additionally, the "Loud and Proud" promotion occurs at the end of June during [[SkyPainting]], which features [[Rare Deedge]], Rare Quarrister, and [[Rare Tring]], thus it is also viable to pre-breed these Monsters before July.
+
+It is unlikely that you will need to use any [[Magical Islands]] to ascend adult Galvana, as it doesn't need Fire Triples from the Magical Islands.
+
+==Gallery==
+===In-Game===
+<gallery>
+AdultGalvanaIdle.gif|[[Idle Animations|Idle animation]]
+AdultGalvanaAscension.gif|Ascending into adult form
+MutedAdultGalvana.gif|[[Mute]]d adult Galvana
+Adult Galvana Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 140 (Sticker Symphony).png|Sticker 140 (Sticker Symphony)
+Sticker 118 (Summery Stickers).png|Sticker 118 (Summery Stickers)
+Adult Galvana Release Promo.png|Release Promo
+Adult Galvana Higher Power Sale Promo (July 2025).png|Higher Power promotion (2025)
+</gallery>
+
+===Other===
+<gallery>
+Girl with a Pearl Earring Art Parody (SkyPainting 2024 Short).png|Artwork of adult Galvana in the SkyPainting 2024 Monster-Handler Short. A spoof on [[wikipedia:Girl with a Pearl Earring|Girl with a Pearl Earring]].
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last adult Celestial to be added to the game.
+*Like its [[Galvana|young form]], {{PAGENAME}} requires the most eggs to be zapped of any adult Celestial.
+*{{PAGENAME}} requires two eggs of every Triple-Element [[Natural Monsters|Natural]] and [[Fire Monsters|Fire Monster]] except for [[Rootitoot]], [[Ziggurab]], [[Thrumble]], and [[Sooza]].
+**This is because these Monsters can all be found on their respective [[Magical Islands]].
+*{{PAGENAME}} is the only adult Celestial to not require any Double-Element Monster eggs.
+*Though adult Galvana does not require any Magical Monster eggs, the player could theoretically zap [[Magical Monsters|Magical Monster]] eggs for adult Galvana by zapping Rare Quad-Element eggs from the Magical Islands for four of the five Rare Quad-Element Flexes (because there are no [[Air Element]] Magical Monsters). As of the release of [[Rare Gloptic]], [[Rare Pladdie]], [[Rare Plinkajou]], [[Rare Blow't]], these four Flexes can now filled using the Rare Magical Quads.
+
+{{Navbox Monsters|Celestial|Adult}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Electricity Element]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Гальвана#Взрослая]]
+[[Category:Rare Monsters]]

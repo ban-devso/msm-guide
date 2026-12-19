@@ -1,0 +1,195 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Water
+|element2                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|clubbox portrait         = {{PAGENAME}}
+|release date             = 2024-05-15
+|release version          = 4.3.0
+|island(s)                = {{IslandsList|Fire Oasis|Psychic Island|Bone Island|Amber Island|Mirror Psychic Island|Mirror Bone Island}}
+|act(s)                   = *[[BlitherPhish]]
+|available                = Level 9
+|beds required            = 2
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Quibble|Poppette|Stogg|Repatillo|Candelavra|Bowhead|Spatial Sapling|Harmonorb Holder|Givutawai Tree}}
+|buying price gem         = 500
+|unlock price key         = 6
+|unlock price relic       = 24
+|selling price coin       = 375,000
+|selling price relic      = '''Amber:'''<br>15
+|costumes                 = {{CostumesList|Punk Rebel|Mecha Scout}}
+|placement xp             = 5,000
+|monster names            = {{List|infobox=True|Arlargh|Ashemi|Finoptes|Kalpse|Kuhtuna|Lomeus|Ommetah|Pauley|Tra'fis|Undyne}}
+|first discovered         = AlexTM
+|regular version          = {{Imagelink|Phangler}}
+|rare version             = {{Imagelink|Rare Phangler}}
+}}
+{{Quote|The Epic Phangler is one big exercise in contradictions. It has a predilection for elocution (no, not electrocution, ELOCUTION, they're different), and has converted one of its escae into a pop filter-like organ. That would be helpful... if [[Phangler|Phanglers]] ever uttered plosives as part of their performance, but they only ever use nasal syllables! The [[Double Element Monsters|Double-Element]] [[Fire Monsters|Fire Monster]] has all the makings of a benthic beast, lurking deep near the bottom of the living ocean - but like its sun-worshipping [[Rare Phangler|Rare cousin]], it prefers to stay near the water's surface in the epipelagic zone. Finally, you'd think the Monster's eye placement and number would correlate with advanced eyesight - but they are actually a limiting factor in its ability to see, confirming the Epic Phangler to only be able to perceive violet light (so they can identify each other). Such an odd Monster!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is first unlocked on either [[Fire Oasis]], [[Psychic Island]], or [[Bone Island]]. It was added alongside [[Mimic]], [[Epic Spurrit]], and [[Wubbox]] on Fire Oasis on May 15th, 2024, during [[version 4.3.0]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 23 hours long. Although an Epic Monster, {{PAGENAME}} still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Phangler]] or a [[Rare Phangler]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 23 hours long.
+
+{{PAGENAME}} can also be found in the [[Clubbox]], being one of the performers of the [[BlitherPhish]] Act. It will already be present on the stage when first starting the Act.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+===Clubbox===
+BlitherPhish (Punk Rebel): [[File:Epic Phangler BlitherPhish Sample (Punk Rebel).mp3]]
+
+BlitherPhish (Mecha Scout): [[File:Epic Phangler BlitherPhish Sample (Mecha Scout).mp3]]
+
+Voice actor: [[Matt Stewart|Matthew Stewart]]<ref>https://bsky.app/profile/celestynwav.bsky.social/post/3mjsjuu7gbc25</ref><ref>https://www.youtube.com/live/ohjJu0ZAP5w?t=1392</ref>
+
+As heard in its starring act, [[BlitherPhish]], Epic Phangler has a different voice compared to its [[Phangler|other]] [[Rare Phangler|counterparts]], having a high, more growly voice unlike the common Phangler, identical to a metal vocalist. In its first track, it sings "Nananana! Na, na na! Nananana, nanananaaa nanana, nanana nananaaa na na naaa na!" In its second track, it sings in a near identical fashion to its first track, going "Nananana! Na, na na! Nananana, nanaaa, naaa nanana nananaaa nanaaa nanaNANAAA!" In its third track, it sings "Naaa, na-naaa naaa, nananananana, na naaa, na naaa na, na na na, NAAA NA NAAA NAAAAA!"
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Fire Oasis|Congle|Glowl|Top}}
+{{BreedingCombo/Entry|island=Psychic Island|Tapricorn|Yuggler}}
+{{BreedingCombo/Entry|island=Bone Island|Banjaw|Peckidna|End}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Quibble|9|{{LikesIslands|Fire Oasis}}|Poppette|9|{{LikesIslands|Psychic Island}}|Stogg|9|{{LikesIslands|Bone Island|Amber Island}}|Repatillo|9|{{LikesIslands|Amber Island}}|Candelavra|9|{{LikesIslands|Amber Island}}|Bowhead|9|{{LikesIslands|Amber Island|mystery=true}}|Spatial Sapling|21|{{LikesIslands|Fire Oasis|Psychic Island|Bone Island}}|Harmonorb Holder|18|{{LikesIslands|Fire Oasis|Psychic Island|Bone Island}}|Givutawai Tree|9|{{LikesIslands|Fire Oasis|Psychic Island|Bone Island|mystery=true}}}}
+
+''Note: {{PAGENAME}} only likes [[Bowhead]] on [[Amber Island]], and not on [[Psychic Island]]. Also, on Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Punk Rebel}}
+|Reach Hype level 2 in [[BlitherPhish]]
+|183,500 {{Coins}}<br>1 {{Relics}}
+|March 29th, 2026<br>{{Version|5.3.2}}
+|-
+|{{Imagelink|{{PAGENAME}}|Mecha Scout}}
+|Reach Hype level 14 in [[BlitherPhish]]
+|183,500 {{Coins}}<br>1 {{Relics}}
+|March 29th, 2026<br>{{Version|5.3.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Coins====
+{{IncomeTable|Coins
+|9|11|13|15|18|750
+|14|17|21|24|28|1,179
+|22|27|33|38|44|1,821
+|29|36|43|50|58|2,411
+|36|45|54|63|72|3,000
+|43|53|64|75|86|3,589
+|50|62|75|87|100|4,179
+|58|72|87|101|116|4,821
+|65|81|97|113|130|5,411
+|72|90|108|126|144|6,000
+|79|98|118|138|158|6,589
+|86|107|129|150|172|7,179
+|94|117|141|164|188|7,821
+|101|126|151|176|202|8,411
+|108|135|162|189|216|9,008
+|113|141|169|197|226|9,458
+|118|147|177|206|236|9,833
+|121|151|181|211|242|10,114
+|124|155|186|217|248|10,320
+|125|156|187|218|250|10,434 
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|1.98|2.47|2.97|3.46|3.96|2
+|2.16|2.7|3.24|3.78|4.32|2
+|2.19|2.74|3.29|3.83|4.38|2
+|2.27|2.84|3.4|3.97|4.54|3
+|2.36|2.95|3.54|4.13|4.72|3
+|2.43|3.04|3.64|4.25|4.86|3
+|2.52|3.15|3.78|4.41|5.04|3
+|2.61|3.26|3.91|4.57|5.22|3
+|2.7|3.38|4.05|4.72|5.4|3
+|2.79|3.49|4.18|4.88|5.58|3
+|2.9|3.62|4.35|5.07|5.8|4
+|2.99|3.74|4.49|5.23|5.98|4
+|3.09|3.86|4.64|5.41|6.18|4
+|3.21|4.01|4.82|5.62|6.42|4
+|3.32|4.15|4.98|5.81|6.64|4
+|3.44|4.3|5.16|6.02|6.88|4
+|3.56|4.45|5.34|6.23|7.12|4
+|3.68|4.6|5.52|6.44|7.36|4
+|3.81|4.76|5.72|6.67|7.62|5
+|3.95|4.94|5.93|6.91|7.9|5
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Zynth|1|Epic Fleechwurm|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+<gallery>
+EpicPhanglerIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicPhangler.gif|[[Mute]]d Epic Phangler
+EpicPhanglerEvolution.gif|[[Evolution]] animation
+Epic Phangler Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 114 (Sticker Symphony).png|Sticker 114 (Sticker Symphony)
+Sticker 117 (Sticker Symphony).png|Sticker 117 (Sticker Symphony)
+Epic Phangler Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} is the last Epic Fire Monster to:
+**Be a Double-Elemental Monster.
+**Be on [[Fire Oasis]].
+**Have the [[Water Element]] (not counting the Fire Expansion Monsters).
+*A group of {{PAGENAME}}s is called an academy.<ref>https://youtu.be/8gBq_oDo-jc&t=43</ref>
+**This probably derives from the fact that groups of fish are called schools, as schools and academies are both educational institutions.
+**It's safe to assume that Common Phanglers are also called this, as collective nouns are shared across Commons, [[Rares]], and Epics.<ref>https://www.youtube.com/watch?v=Yf90_lPDhCY</ref>
+*There is a slight mistake in the bio. "Plosives" and "Nasals" are the names of groups of phonemes - the individual sounds that make up a syllable - and not syllables.
+*Epic Phangler's "Mecha Scout" costume is a reference to the Kamen Rider franchise. All the BlitherPhish Mecha costumes are inspired by tokusatsu, but Epic Phangler's is the most clear reference.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Fire|Double|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Water Element]]
+[[Category:Fire Element]]
+[[Category:Fire Oasis]]
+[[Category:Psychic Island]]
+[[Category:Bone Island]]
+[[Category:Monsters with Costumes]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Fire Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Amber Island]]
+[[Category:2 Beds]]
+[[Category:Clubbox]]
+[[ru:Фанглер#Эпический]]

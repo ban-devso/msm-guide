@@ -1,0 +1,203 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title               = Dragong
+|image               = Dragong.png
+|element1            = Mech
+|element2            = Poison
+|class               = Ethereal
+|egg                 = {{Egg|Dragong}}
+|msm portrait        = Dragong
+|release date        = 2014-05-22
+|release version     = 1.2.6
+|island(s)           = {{IslandsList|Ethereal Island|The Colossingum|Mech Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available           = Level 9
+|beds required       = 10
+|size                = 3 x 3
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = '''Ethereal:'''<br>{{BreedingTime}}<br>'''Islets:'''<br>{{BreedingTime|Dragong (Islets)}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Jeeode|Vhenshun|Piplash|Auglur|Yooreek|Dragon Tower|Beeyoot Tree|Dragoon Statue}}
+|liked by            = {{LikesList|Piplash|Auglur|Teeter-Tauter|Vhenshun|Monculus|Rare Dragong|Epic Sox}}
+|buying price gem    = '''Ethereal:'''<br>1,250
+|buying price gem 2  = '''Islets:'''<br>2,000
+|buying price gem 3  = '''Colossingum:'''<br>1,350
+|discount price gem  = '''50% Off<br>(Ethereal):'''<br>625
+|discount price gem 2= '''50% Off<br>(Colossingum):'''<br>675
+|dish-harmonization price shard = 4,000
+|selling price shard = '''Ethereal:'''<br>600
+|selling price shard 2 = '''Islets:'''<br>250
+|selling price coin 4= '''Colossingum:'''<br>937,500
+|costumes            = {{CostumesList|Frill Thrill|Time to Pretend||Archaeo Rodeo|1derland Twin|Terracotta Regalia}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Clinkk|Kara|Keenie|Krash|Kumbalon|Lither|Mangeera|Paisty|Ryder|Sabeen|Serpie|Slink|Tssshh|Zildj|Zplash}}
+|first discovered    = cookster77
+|rare version        = {{Imagelink|Rare Dragong}}
+|epic version        = {{Imagelink|Epic Dragong}}
+|composer version    = {{Imagelink|Dragong|Composer}}
+}}
+{{Quote|The Dragong's lithe body belies incredible strength and resilience, which it uses to absorb the vibration of its tail- and feet-plates. In addition to the cymbal-like clashing they create, these plates allow the Dragong to skim the water's surface, and unsurprisingly, to prepare delicious dishes for its Ethereal cohorts.|Monster Bio}}
+
+==Description==
+'''Dragong''' is a Double-Element [[Ethereal Monsters|Ethereal Monster]] on [[Ethereal Island]] and [[Mech Islet]]. It was added on May 22nd, 2014, during [[version 1.2.6]]. It is best obtained by breeding [[Reebro]] and [[Humbug]]. By default, its breeding time is 1 day and 18 hours long. As a Double-Element Ethereal, Dragong does not have a high Shard production. The [[Goals|Goal]] for placing your first Dragong rewards the player with 100,000 Coins ({{Coins}}).
+
+On [[Mech Islet]], Dragong can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 20 hours long. As a Double-Element Ethereal Monster, Dragong does not have a high Shard production compared to other Monsters on Mech Islet.
+
+==Song==
+Audio sample: [[File:Dragong Memory Sample.mp3]]
+
+Instrument: Cymbals/bass drum
+
+Dragong's contribution to its island’s song is a cymbal sound, with a faint, additional sound of a bass drum. Its song is similar to that of [[Clamble]].
+
+{{VSTHeader}}
+;Cymbals (Ethereal Island)
+CD-Rom/Sample library: Peter Siedlaczek's Advanced Orchestra<br>
+Path: Partition A > 04 C24 HITS<br>
+Programs: C24 P, C24 FF<br>
+'''Complete Orchestral Collection Version:'''<br>
+Path: Complete Classical Collection > Advanced Orchestra > AO Percussion<br>
+Preset: Cymbals Complete Set
+
+;Bass Drum (Ethereal Island)
+VST: HALion<br>
+Sound Library: HALion Symphonic Orchestra<br>
+Preset: Gran Cassa Combi Key
+
+;Cymbals (Mech Islet)
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Cymbals<br>
+Presets: 20in Zildjian wCutouts Sus Cymbal Cres and 12in - 22in Crash Combo
+
+;Bass Drum (Mech Islet)
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Drums<br>
+Preset: 32in Gretsch Bass Drum
+
+==Breeding==
+'''Dragong''' can be bred using a combination of two Single-Element [[Ethereal Monsters]]. The combination is:{{BreedingCombo|Reebro|Humbug}}
+
+Dragong can also be bred in breeding failures. Some combinations that result in a Dragong in a breeding failure include:
+{{BreedingCombo|Dragong|Rare Dragong}}
+(Best choice, 100% chance of a Dragong if [[Rare Dragong]] is unavailable)
+
+Dragong can also be bred with a Single-Element Ethereal Monster if you already own it.
+{{BreedingCombo|Dragong|Ghazt|Top}}
+{{BreedingCombo/Entry|Dragong|Grumpyre}}
+{{BreedingCombo/Entry|Dragong|Reebro}}
+{{BreedingCombo/Entry|Dragong|Jeeode}}
+{{BreedingCombo/Entry|Dragong|Humbug|End}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Boodoo|Epic Ghazt|island=Ethereal Island}}
+{{UsedInBreeding/Entry|Whisp|Epic Bellowfish}}
+{{UsedInBreeding/Entry|Sox|Epic Arackulele}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Dragong|Jeeode|9|{{LikesIslands|Ethereal Island}}|Vhenshun|19|{{LikesIslands|Mech Islet}}|Piplash|19|{{LikesIslands|Mech Islet}}|Auglur|19|{{LikesIslands|Mech Islet}}|Yooreek|19|{{LikesIslands|Mech Islet|mystery=true}}|Dragon Tower|20|{{LikesIslands|Ethereal Island}}|Beeyoot Tree|8|{{LikesIslands|Ethereal Island}}|Dragoon Statue|16|{{LikesIslands|Ethereal Island|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Dragong|Monculus|{{LikesIslands|Ethereal Island}}|Piplash|{{LikesIslands|Mech Islet}}|Auglur|{{LikesIslands|Mech Islet}}|Teeter-Tauter|{{LikesIslands|Mech Islet}}|Vhenshun|{{LikesIslands|Mech Islet}}|Rare Dragong||Epic Sox|{{LikesIslands|Ethereal Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Dragong|Frill Thrill}}||'''Full'''<br>75 {{Shards}}<br>200 {{medals}}<br>'''Discounted'''<br>50 {{Shards}}||75,000 {{coins}}<br>8 {{Shards}}||October 11th, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|Dragong|Time to Pretend}}||'''Full'''<br>60 {{diamonds}}<br>200 {{medals}}<br>'''Discounted'''<br>40 {{diamonds}}||75,000 {{Coins}}<br>8 {{shards}}||October 12th, 2023<br>{{version|4.1.0}}
+|-
+|{{Imagelink|Dragong|Archaeo Rodeo}}||'''Full'''<br>60 {{diamonds}}<br>'''Discounted'''<br>40 {{diamonds}}||75,000 {{Coins}}<br>8 {{shards}}||November 30th, 2023<br>{{version|4.1.1}}
+|-
+|{{Imagelink|Dragong|1derland Twin}}||N/A<br>100 {{Diamonds}} afterwards||183,500 {{coins}}<br>16 {{shards}}||TBD
+|-
+|{{Imagelink|Dragong|Terracotta Regalia|Crescendo Moon}}||40 {{Diamonds}}||75,000 {{coins}}<br>8 {{Shards}}||January 31st, 2024<br>{{version|4.1.3}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|31
+|5|6|7|8|10|50
+|7|8|10|12|14|74
+|10|12|15|17|20|99
+|12|15|18|21|24|124
+|14|17|21|24|28|149
+|17|21|25|29|34|174
+|19|23|28|33|38|198
+|22|27|33|38|44|223
+|24|30|36|42|48|248
+|26|32|39|45|52|273
+|29|36|43|50|58|298
+|31|38|46|54|62|322
+|34|42|51|59|68|347
+|36|45|54|63|72|372
+|37|46|55|64|74|390
+|39|48|58|68|78|406
+|40|50|60|70|80|418
+|41|51|61|71|82|426
+|41|51|61|71|82|431
+}}
+
+===Feeding Monsters===
+{{Feeding|40|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+DragongIdle.gif|[[Idle Animations|Idle animation]]
+MutedDragong.gif|[[Mute]]d Dragong
+Dragong Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Stickers===
+<gallery>
+Sticker 29 (Summery Stickers).png|Sticker 29 (Summery Stickers)
+Sticker 16 (Stick(l)er for Detail).png|Sticker 16 (Stick(l)er for Detail)
+Sticker 35 (Winter Stickerland).png|Sticker 35 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Dragong Concept Art.png|Concept art
+Dragong Concept Art 2.png|More Concept Art
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Dragong.jpg|[[Meet the Monsters]]
+Dragong Teaser.png|Teaser
+Dragong Big Fish Games Banner Promo.jpg|Promotional image from the now-discontinued Big Fish Games version's website
+Ethereal Group Photo.png|All pre-Workshop Ethereals together
+Dragong Release Promo.png|Release Promo
+Dragong Valentine's Day Promo Teaser.jpg|Teaser in a Valentine's Day promo
+Dragong Clap.gif|Dragong clapping in a sticker from the My Singing Monsters Official Discord Server.
+</gallery>
+
+==Notes==
+*Dragong's name is a portmanteau of "dragon" and "gong".
+*There was a sneak preview of Dragong on the My Singing Monsters [https://www.facebook.com/MySingingMonsters Facebook page] in February 2014, as part of the [[Season of Love]] update.
+*Dragong was the first Ethereal Monster to take up a 3x3 grid space.
+*Despite its name, Dragong actually plays the cymbals instead of gongs.
+*Three other Dragong concepts were shown in [https://www.facebook.com/MySingingMonsters/photos/a.282855425149137.49453.277649252336421/809237979177543/?type=3&theater this Facebook link].
+*Dragong has the longest track out of any Monster on [[Ethereal Island]].
+*On Ethereal Island, Dragong's track has 68 beats when counting in 4/4 time, making it one of the few tracks with an amount of beats that is not a power of 2.
+*Dragong's ability to run on water with its flat feet is likely inspired by the real-life [[wikipedia:Common_basilisk|basilisk lizard]].
+
+{{Navbox Monsters|Ethereal|Double}}
+[[ru:Драконг]]
+[[Category:Ethereal Monsters]]
+[[Category:Mech Element]]
+[[Category:Poison Element]]
+[[Category:Ethereal Island]]
+[[Category:Double Element Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Mech Islet]]

@@ -1,0 +1,242 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Maw
+|image               = Maw.png
+|element1            = Water
+|element2            = Cold
+|class               = Natural
+|egg                 = {{Egg|Maw}}
+|msm portrait        = Maw
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Plant Island|Cold Island|Air Island|The Colossingum|Gold Island|Fire Oasis|Tribal Island|Composer Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island}}
+|available           = Level 7
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Pummel|Pango|Wild Bagpipe|Pipes of Cicado|Dragoon Statue}}
+|liked by            = {{LikesList|Pummel|Pango|Grumpyre|Rare Maw|Epic Bowgart}}
+|buying price gem    = 30
+|buying price gem 2  = '''Colossingum:'''<br>35
+|buying price coin 4 = '''Composer:'''<br>4,000
+|selling price coin  = 4,250
+|selling price coin 2= '''Composer:'''<br>3,000
+|costumes            = {{CostumesList|Sensory Furphones|Antique Antennae|No Eyes with a Vase|Honeycombover|Groucho Slouch|Wreck the Halls|Heart Bopper|Portable Maptop}}
+|placement xp        = 2,125
+|monster names       = {{List|infobox=True|Arsenio|Deedee|Deetz|Dottie|Doug|Furball|Gobah|Gord|Lump|Mallang|Molar|Monroe|Mouthy|Mung|Pinky}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Maw}}
+|epic version        = {{Imagelink|Epic Maw}}
+|dawn of fire version= {{Imagelink/DoF|Maw|Young}}
+|composer version    = {{Imagelink|Maw|Composer}}
+}}
+{{Quote|The eyeless Maw is a refined combination of [[Cold Element|Cold]] and [[Water Element|Water]] elements. Its dense fur acts as a general sensory organ, and provides efficient insulation to maintain a liquid body interior. Maws are a little mouthy. Tonguey too.|Monster Bio}}
+
+==Description==
+'''Maw''' is a Double-Element Monster that is first unlocked on [[Plant Island]]. It is best obtained by breeding [[Mammott]] and [[Toe Jammer]]. By default, its breeding time is 30 minutes long. As a Double-Elemental, Maw does not have a high Coin production. The [[Goals|Goal]] for placing your first Maw rewards the player with 2,500 Coins ({{Coins}}) and 50 Treats ({{Treats}}). Additionally, placing a Maw on [[Gold Island]] for the first time rewards the player with 1,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:Maw Memory Sample.mp3]]
+
+Voice actor: Erick Desjardins ({{Plant Island}},{{Cold Island}},{{Air Island}},{{Tribal Island}},{{Gold Island}}), [[Dave Kerr]] ({{Fire Oasis}})
+
+Maw sings "deedeet" or "dee" with its mouth, in an Alto key, often going to D♯/E♭4. Its sound can be easily distinguished among other Monsters, and its contribution varies with each Island.
+
+Maw also sings using [[wikipedia:Syncopation|syncopation]], where it sings in a rhythm that is unusual to basic rhythms.
+
+==Breeding==
+'''Maw''' can be produced by breeding Monsters with the Elements of [[Cold Element|Cold]] and [[Water Element|Water]].
+{{BreedingCombo|Toe Jammer|Mammott}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!--Triples -->
+{{UsedInBreeding/Entry|Tweedle|Congle}}
+{{UsedInBreeding/Entry|Tweedle|Rare Congle}}
+{{UsedInBreeding/Entry|Potbelly|Bowgart}}
+{{UsedInBreeding/Entry|Potbelly|Rare Bowgart}}
+{{UsedInBreeding/Entry|Noggin|T-Rox}}
+{{UsedInBreeding/Entry|Noggin|Rare T-Rox}}
+{{UsedInBreeding/Entry|Kayna|Wynq}}
+{{UsedInBreeding/Entry|Kayna|Rare Wynq}}
+<!--Quads -->
+{{UsedInBreeding/Entry|Shrubb|Entbrat}}
+{{UsedInBreeding/Entry|Shrubb|Rare Entbrat}}
+{{UsedInBreeding/Entry|Dandidoo|Deedge}}
+{{UsedInBreeding/Entry|Dandidoo|Rare Deedge}}
+{{UsedInBreeding/Entry|Cybop|Riff}}
+{{UsedInBreeding/Entry|Cybop|Rare Riff}}
+{{UsedInBreeding/Entry|Glowl|Sneyser}}
+{{UsedInBreeding/Entry|Glowl|Rare Sneyser}}
+<!--Epics-->
+{{UsedInBreeding/Entry|Deedge|Epic Mammott}}
+{{UsedInBreeding/Entry|Riff|Epic Toe Jammer}}
+{{UsedInBreeding/Entry|Sneyser|Epic Tweedle}}
+{{UsedInBreeding/Entry|Spunge|Epic Furcorn}}
+{{UsedInBreeding/Entry|Scups|Epic Quibble}}
+{{UsedInBreeding/Entry|Whaddle|Epic Pango}}
+{{UsedInBreeding/Entry|Thumpies|Epic Congle}}
+{{UsedInBreeding/Entry|PomPom|Epic Scups}}
+{{UsedInBreeding/Entry|Pummel|Epic Clamble}}
+{{UsedInBreeding/Entry|Clamble|Epic Drumpler}}
+{{UsedInBreeding/Entry|Woolabee|Epic Boskus}}
+{{UsedInBreeding/Entry|Entbrat|Epic G'joob}}
+{{UsedInBreeding/Entry|Wynq|Spurrit}}
+{{UsedInBreeding/Entry|Wynq|Rare Spurrit}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Maw|Pummel|9|{{LikesIslands|Plant Island}}|Pango|7|{{LikesIslands|Cold Island|Air Island|Fire Oasis}}|Wild Bagpipe|7||Pipes of Cicado|10||Dragoon Statue|16|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Maw|Pummel|{{LikesIslands|Plant Island}}|Pango|{{LikesIslands|Cold Island|Air Island|Fire Oasis}}|Grumpyre|{{LikesIslands|Cold Island}}|Rare Maw||Epic Bowgart|{{LikesIslands|Plant Island|Cold Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Maw|Sensory Furphones}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||September 3rd, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Maw|Antique Antennae}}||'''Full'''<br>30 {{Diamonds}}<br>100 {{medals}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||October 16th, 2020<br>{{version|3.0.1}}
+|-
+|{{Imagelink|Maw|Honeycombover}}||'''Full'''<br>60 {{Diamonds}}<br>400 {{medals}}<br>'''Discounted'''<br>40 {{Diamonds}}||75,000 {{Coins}}||February 12th, 2021<br>{{version|3.0.4 (222)}}
+|-
+|{{Imagelink|Maw|No Eyes with a Vase}}||'''Full'''<br>15 {{Diamonds}}<br>'''Discounted'''<br>10 {{Diamonds}}||18,750 {{Coins}}||February 6th, 2025<br>{{version|4.6.2}}
+|-
+|{{Imagelink|Maw|Groucho Slouch|Spooktacle}}||20 {{Diamonds}}||37,500 {{Coins}}||October 13th, 2021<br>{{version|3.3.1}}
+|-
+|{{Imagelink|Maw|Wreck the Halls|Festival of Yay}}||20 {{Diamonds}}||37,500 {{Coins}}||December 11th, 2024<br>{{version|4.6.0}}
+|-
+|{{Imagelink|Maw|Heart Bopper|Season of Love}}||20 {{Diamonds}}||37,500 {{Coins}}||January 26th, 2022<br>{{version|3.3.4}}
+|-
+|{{Imagelink|Maw|Portable Maptop|Perplexplore}}||20 {{Diamonds}}||37,500 {{Coins}}||May 15th, 2024<br>{{version|4.3.0}}
+|-
+|{{Imagelink|Maw|1derland Corn}}||Complete "Critter Crew" in [[Sticker Album|Sticker Symphony]]<br>or "Beat Hereafter" in [[Sticker Album|Stick(l)er for Detail]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 4| 5| 6| 7|  8|  300
+| 6| 7| 9|10| 12|  480
+|10|12|15|17| 20|  720
+|13|16|19|22| 26|  960
+|16|20|24|28| 32|1,200
+|19|23|28|33| 38|1,440
+|22|27|33|38| 44|1,680
+|26|32|39|45| 52|1,920
+|29|36|43|50| 58|2,160
+|32|40|48|56| 64|2,400
+|35|43|52|61| 70|2,640
+|38|47|57|66| 76|2,880
+|42|52|63|73| 84|3,120
+|45|56|67|78| 90|3,360
+|48|60|72|84| 96|3,600
+|50|62|75|87|100|3,780
+|52|65|78|91|104|3,931
+|53|66|79|92|106|4,049
+|55|68|82|96|110|4,130
+|55|68|82|96|110|4,171
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Bona-Petite|10|Zynth|1}}
+{{ZappingEggs|Celestials|Plixie|35|Loodvigg|15|Hornacle|9|Vhamp|7|Galvana|5|Glaishur|5}}
+{{ZappingEggs|Adult Celestials|Adult Hornacle|3|Adult Glaishur|3|Adult Vhamp|3|Adult Loodvigg|3|Adult Plixie|3}}
+{{ZappingEggs|Vessels|end=True|Repatillo|7|Whaddle|6|Wynq|6|Tiawa|7|Incisaur|6|Bowhead|3|Tuskski|3}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+MawIdle.gif|[[Idle Animations|Idle animation]]
+MutedMaw.gif|[[Mute]]d Maw
+Maw Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Maw with no body.jpeg|Missing body bug
+</gallery>
+===Stickers===
+<gallery>
+Sticker 6 (Summery Stickers).png|Sticker 6 (Summery Stickers)
+Sticker 78 (Stick(l)er for Detail).png|Sticker 78 (Stick(l)er for Detail)
+Sticker 4 (Winter Stickerland).png|Sticker 4 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Maw Concept Art.png|Concept art with different colors
+Maw Concept Art 2.png|Concept art with sharp teeth
+Maw Concept Art 3.png|Quadrepedal concept art
+</gallery>
+===Merchandise===
+<gallery>
+Commonwealth Maw Plush.jpg|Commonwealth plush
+PlayMonster Maw and Wild Bagpipe Figures.jpg|PlayMonster Maw and Wild Bagpipe figures
+Youtooz Maw Plush.webp|Youtooz plush
+Youtooz Toe Jammer and Maw Plush Teaser.png|Youtooz plush teaser
+</gallery>
+===Parodies===
+<gallery>
+Mario Kart 8 Deluxe Video Game Parody.jpg|A ''[[wikipedia:Mario Kart 8#Mario Kart 8 Deluxe|Mario Kart 8 Deluxe]]'' parody: Maw-rio Kart 10
+Jaws Film Parody (March 2018).jpg|A ''[[wikipedia:Jaws (film)|Jaws]]'' parody: Maw
+</gallery>
+===Other===
+<gallery>
+Maw (Idle).png|Idle
+Maw3.png|With its mouth closed
+Meet the Monsters Maw.jpg|[[Meet the Monsters]]
+Maw Board Game Promo Card (Munching).png|Promo Card
+Maw Board Game Promo Card (Sensory Furphones).png|Promo Card 2
+Maw Board Game Concept Art Promo Card.png|Promo Card with concept art
+Maw’s Monster Card.jpg|Maw's Monster Card
+Sheetmusic Maw Plant1.png|Sheet music
+Maw iOS sticker.gif|Laughing Maw (iOS Sticker)
+Maw Emoji iOS Sticker.png|Maw Emoji
+Meltingmaw.png|The :meltingmaw: emoji from the My Singing Monsters Official Discord Server
+International Wig Day.png|International Wig Day
+Pi Day.png|Pi Day
+</gallery>
+
+==Notes==
+*Maw's name comes from a synonym of "mouth."
+*It is the only Monster (in the main game), to not have any eyes and limbs/appendages.
+*In the My Singing Monsters 2012 trailer and the album version of Plant Island (both [[My Singing Monsters Soundtrack|Volumes]]), Maw's song was slightly different, singing a bit off tone near the end.<ref>https://www.youtube.com/watch?v=KqreWm5ZpHw&t=25</ref>
+*There was a bug where Maw's yellow spots disappeared while it was in its Costume for [[Spooktacle]]. Even the parts of its body that ''weren't'' covered didn't show the spots.
+*Multiple aspects of Maw's early designs, such as horns, eyes, sharp teeth, and a blue coloring, were reused for its [[Rare Maw|Rare]] and [[Epic Maw|Epic]] variants.
+*Maw's mouth appears to go farther into its body than its body's actual size.
+*There was a bug where Maw's body would disappear when singing on Air Island around late-March 2020. It was later fixed.
+*A group of Maws is called a "trouble."
+*Maw and [[Boo'qwurm]] are the first examples of [[wikipedia:Convergent evolution|convergent evolution]] in the [[Monster World]]. Boo'qwurm evolved with a Maw-like second head so that it can eat and read books at the same time, without getting crumbs on its precious books.<ref>https://youtu.be/c_XcJTQRHTE?si=AgpDBOoWejLXGNXt&t=29</ref>
+*Maw is one of five Double-Elemental [[Natural Monsters]] to be on three consecutive Islands, those being [[Plant Island]], [[Cold Island]], and [[Air Island]].
+*Maw was the first Natural Monster to get a Costume for a [[Fire Islands|Fire Island]] Seasonal Event.
+*Maw's Groucho Slouch costume is not HD unlike most other graphics in the game since version 3.7.
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Double}}
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Double Element Monsters]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Gold Island]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:Fire Oasis]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Common Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:2 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Устолос]]

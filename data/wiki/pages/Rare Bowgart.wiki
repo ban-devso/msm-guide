@@ -1,0 +1,157 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Plant
+|element2              = Water
+|element3              = Cold
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2015-04-10
+|release version       = 1.3.3
+|island(s)             = {{IslandsList|Plant Island|Cold Island|Gold Island|Mirror Plant Island|Mirror Cold Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Bowgart|Tree Hut|Castanevine|Squeed Statue}}
+|liked by              = {{LikesList|Shrubb|Tweedle|G'joob|Epic Quibble}}
+|buying price gem      = 65
+|buying price starpower= 2,500
+|discount price starpower= '''50% Off:'''<br>1,250
+|selling price coin    = 48,750
+|costumes              = {{CostumesList|Bolt-gart}}
+|placement xp          = 10,000
+|monster names         = {{List|infobox=True|Astair|Austeo|Bojangles|Cellby|Dhermon|Edvard|Goliath|Hinez|Keating|Lith|Oren|Rusch|Smumf|Stweeng|Theeshie|Tori}}
+|first discovered      = benguyatt
+|regular version       = {{Imagelink|Bowgart}}
+|epic version          = {{Imagelink|Epic Bowgart}}
+|composer version      = {{Imagelink|Rare Bowgart|Composer}}
+}}
+{{Quote|Although a [[Bowgart]]'s elemental affinity is usually split evenly between [[Plant Element|Plant]], [[Water Element|Water]] and [[Cold Element|Cold]], that of the Rare Bowgart heavily favors its chilliest ingredient. Overcoming the nervous nail and lip-biting habits of its Common cousin, this Monster allows its sickled toenails and arm horns to grow to full length. Others keep encouraging it to use its claws and take up tap-dancing to complement its fine bowing skills, but for now the Rare Bowgart is sticking to what it knows best.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare Monster]]. It was added on April 10th, 2015, during [[version 1.3.3]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding or by purchasing from the [[StarShop]]. Its breeding combination is the same as its Common variant. By default, its breeding time is 15 hours and 30 minutes long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred in the same ways as a Common [[Bowgart]]. The possible combinations are:
+{{BreedingCombo|Maw|Potbelly|Top}}
+{{BreedingCombo/Entry|Oaktopus|Mammott}}
+{{BreedingCombo/Entry|Furcorn|Toe Jammer|End}}
+Because [[Potbelly]] and [[Maw]] take much less time to hatch than both [[Oaktopus]] and [[Furcorn]], the first combination will provide more breeding opportunities in the same time period (on average).
+
+Any kind of breeding attempt which includes a Common Bowgart may fail and give a Rare Bowgart as a result instead of the Common Bowgart. This includes all the breeding combinations that can't ever work in the usual way.
+In particular:
+{{BreedingCombo|Bowgart|Entbrat|Top}}
+{{BreedingCombo/Entry|Bowgart|Deedge|End}}
+''(Could result in a [[Ghazt]]/[[Grumpyre]])''
+{{BreedingCombo|Toe Jammer|Bowgart}}
+''(Best choice, if [[Toe Jammer]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or [[Celestials|Celestial]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Bowgart|9||Tree Hut|17||Castanevine|18||Squeed Statue|16|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Bolt-gart|Spooktacle}}||30 {{Diamonds}}||56,250 {{Coins}}||October 13th, 2021<br>{{Version|3.3.1}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|8|10|12|14|16|2,362
+|13|16|19|22|26|3,780
+|21|26|31|36|42|5,670
+|27|33|40|47|54|7,560
+|35|43|52|61|70|9,450
+|42|52|63|73|84|11,340
+|48|60|72|84|96|13,230
+|56|70|84|98|112|15,120
+|62|77|93|108|124|17,010
+|70|87|105|122|140|18,900
+|77|96|115|134|154|20,790
+|83|103|124|145|166|22,680
+|91|113|136|159|182|24,570
+|97|121|145|169|194|26,460
+|105|131|157|183|210|28,350
+|110|137|165|192|220|29,767
+|114|142|171|199|228|30,958
+|118|147|177|206|236|31,886
+|120|150|180|210|240|32,524
+|121|151|181|211|242|32,849
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Bona-Petite|3|Rare Thwok|2|Rare Dwumrohl|2|Rare Zuuker|2}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1|Adult Glaishur|1|Adult Blasoom|1}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareBowgartIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareBowgart.gif|[[Mute]]d Rare Bowgart
+Rare Bowgart Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Bowgart Release Promo.png|Release Promo
+Rare Trio Rare Cybop, Bowgart, Boskus 2023.png|Rare Trio featuring Rare Cybop, Rare Bowgart, and Rare Boskus
+Rare Bowgart (Legacy Spooktacle).png|Rare Bowgart's legacy Spooktacle Costume
+Rare Bowgart (Legacy Festival of Yay).png|Rare Bowgart's legacy Festival of Yay Costume
+</gallery>
+===Concept Art===
+<gallery>
+Bowgart and T-Rox Concept Art.gif|GIF showing how some aspects of beta Bowgart's design were reused for Rare Bowgart
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Bowgart.jpg|[[Meet the Monsters]]
+Rare Rerun Winner Promo (March 2015).jpg|Weekend Sale image that teases Rare Bowgart
+Rare Bowgart Teaser.png|Teaser
+Rare Bowgart Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*When Rare Bowgart first released, it mistakenly used the eye sprites of the Common Bowgart. This was fixed in version 1.3.5.
+*It seems that Rare Bowgart's extra horns and added spots have derived from the early concepts of the original Bowgart.
+*Rare Bowgart's Bolt-gart Costume uses sprites that are half the resolution of its normal sprites.
+
+{{Navbox Monsters|Natural|Triple|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Gold Island]]
+[[Category:Plant Element]]
+[[Category:Cold Element]]
+[[Category:Water Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:StarShop]]
+[[Category:Monsters with Families]]
+[[ru:Смычорог#Редкий]]

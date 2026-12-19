@@ -1,0 +1,103 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Electricity
+|class                 = Rare
+|subclass              = Supernatural Monsters{{!}}Supernatural
+|msm portrait          = {{PAGENAME}}
+|release date          = 2023-09-20
+|release version       = 4.0.0
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 2 x 2
+|selling price coin    = 2,818,125
+|negative polarity from= Rare Brump
+|positive polarity from= Rare Bona-Petite
+|negative polarity to  = Rare Zynth
+|positive polarity to  = Rare Dwumrohl
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox}}
+|unlock price key      = 10
+|fill price gem        = 1,700
+|fill price wildcard   = 47
+|limit                 = 3
+|monster names         = See [[Astropod]]
+|first discovered      = Prajeck EX
+|regular version       = {{Imagelink|Astropod}}
+|epic version          = {{Imagelink|Epic Astropod}}
+}}
+{{Quote|Over time, routine exposure to the heavenly sights and sounds of [[Gold Island|Gold Island's]] higher plane have seeped into the [[Wubbox|Wubbox's]] design sensibilities... made abundantly apparent in the Rare Astropod! Its jade green tones of its skin and shell evoke the shimmering surfaces of the [[Castle#Other Castles|Crystal Castle]], and auric highlights call to mind the lustre of Gold Island's metallic ornamentation.|Monster Bio}}
+
+==Description==
+{{PAGENAME}} is a [[Rare Monsters|Rare]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added on September 20th, 2023, during [[version 4.0.0]]. As a Rare Wublin, it is obtained by evolving an awakened Common [[Astropod]] by spending 10 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Rare Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+{{PAGENAME}} is obtained by evolving its Common variant using 10 Keys ({{Keys}}). Then, you will be able to fill up the Wublin again, using eggs of the Rare variants of the Common Monster. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Rare Shellbeat|2|Rare Deedge|2|Rare Reedling|3|Rare Spunge|3|Rare Scups|3|Rare Toe Jammer|4}}
+{{DiamondFilling|Rare Wublin|1,700|47}}
+
+==Income==
+{{IncomeHeader/Wublin|rare|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for {{PAGENAME}} is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |{{PAGENAME}}'s Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|TBA%
+|TBA%
+|TBA%
+|TBA%
+|TBA
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Rare Brump|Rare Bona-Petite|Rare Zynth|Rare Dwumrohl}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareAstropodIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareAstropod.gif|[[Mute]]d Rare Astropod
+RareAstropodEvolution.gif|[[Activating#Evolution|Evolution]] animation 
+Rare Astropod Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Astropod Release Promo.png|Release Promo
+</gallery>
+
+===Concept Art===
+<gallery>
+Rare Astropod Concept Art.png|Various concepts of Rare Astropod
+Rare Astropod Concept Art 2.png|A lower quality but unobstructed image of 6 concept arts for Rare Astropod
+</gallery>
+
+==Notes ==
+*Various concept designs of {{PAGENAME}} can be seen in [https://www.youtube.com/watch?v=UDAbaudRoIQ Making a Monster with My Singing Monsters - What it Takes to Design a Video Game] prior to its release.
+*{{PAGENAME}} was released on the same day as [[Mimic/DoF|Mimic]] was in Dawn of Fire.
+*Each Rare Wublin's design ties into a current event in the Monster World. {{PAGENAME}}'s design and bio references [[Gold Island]], likely due to [[Epic Wubbox|Epic Wubbox's]] arrival on that Island during [[Anniversary Month]] 2023, the month {{PAGENAME}} released.
+*With the release of [[Rare Bona-Petite]], {{PAGENAME}} was the second Rare Wublin to have both of its polarities and both Rare Wublins whose polarities are affected by it to be added to the game. The first was [[Rare Tympa]] with [[Rare Gheegur]]'s release.
+*{{PAGENAME}}'s avatar was missing from the [[Fan Kit]] until October 30th 2024, over a year after its release.
+*It is the first Rare and first monster variant to have its concept designs released.
+
+{{Navbox Monsters|Supernatural|Rare}}
+[[Category:Supernatural Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[ru:Астропода#Редкая]]

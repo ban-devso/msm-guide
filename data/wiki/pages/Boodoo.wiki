@@ -1,0 +1,169 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title               = Boodoo
+|image               = Boodoo.png
+|element1            = Shadow
+|element2            = Crystal
+|class               = Ethereal
+|egg                 = {{Egg|Boodoo}}
+|msm portrait        = Boodoo
+|release date        = 2013-09-19
+|release version     = 1.2.0
+|island(s)           = {{IslandsList|Ethereal Island|The Colossingum|Shadow Islet|Crystal Islet}}
+|available           = Level 9
+|beds required       = 10
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = '''Ethereal:'''<br>{{BreedingTime}}<br>'''Islets:'''<br>{{BreedingTime|Boodoo (Islets)}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Jeeode|Meebkin|Blarret|X'rt|Pentumbra|Rhysmuth|Stritch Skin|Castanevine|Fossil-osaurus}}
+|liked by            = {{LikesList|Jeeode|Meebkin|Blarret|Nitebear|Piplash|X'rt|Pentumbra|Droah|Rare Boodoo}}
+|buying price gem    = 1,250
+|buying price gem 2  = '''Colossingum:'''<br>1,350
+|discount price gem  = '''50% Off<br>(Ethereal):'''<br>625
+|discount price gem 2= '''50% Off<br>(Colossingum):'''<br>675
+|selling price shard = 600
+|selling price coin 3= '''Colossingum:'''<br>937,500
+|costumes            = {{CostumesList|Chande-leer|Private Eyes||We All Scream}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Armisen|Ayizius|Bondyeah|Bonez|Crista|Damir|Dwight|Kothoga|Legba|Lwaa|Pavo|Shakka|Vidaloc}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Boodoo}}
+|epic version        = {{Imagelink|Epic Boodoo}}
+|composer version    = {{Imagelink|Boodoo|Composer}}
+}}
+{{Quote|Offspring of [[Shadow Element|Shadow]] and [[Crystal Element|Crystal]], Boodoos are contradictory creatures. Its uncanny appearance belies a gentle soul who enjoys home-cooking, collecting vintage dolls and artisanal craft-making. A Boodoo's shakers and ornamental headdress represent only a small portion of its creative pursuits; Monsters far and wide will travel to witness the unveiling of a Boodoo original.|Monster Bio}}
+
+==Description==
+'''Boodoo''' is a Double-Element [[Ethereal Monsters|Ethereal Monster]] exclusive to [[Ethereal Island]], [[Shadow Islet]] and [[Crystal Islet]]. It was added alongside [[Jeeode]] on September 19th, 2013, during [[version 1.2.0]]. It is best obtained by breeding [[Grumpyre]] and [[Jeeode]]. By default, its breeding time is 1 day and 18 hours long. As a Double-Element Ethereal, Boodoo does not have a high Shard production. The [[Goals|Goal]] for placing your first Boodoo rewards the player with 5 Diamonds ({{Diamonds}}).
+
+On [[Shadow Islet]] and [[Crystal Islet]], Boodoo can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 20 hours long. As a Double-Element Ethereal Monster, Boodoo does not have a high Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Audio sample: [[File:Boodoo Memory Sample.mp3]]
+
+Instrument: Tambourine
+
+Performer: Dave Kerr? (Ethereal Island)
+
+Boodoo shakes to make sounds similar to a tambourine.
+
+{{VSTHeader}}
+;Crystal Islet
+VST: Opus<br>
+Sound library: EastWest Hollywood Percussion<br>
+Path: Drums<br>
+Preset: Ludwig Headless Tamborine
+
+The VST used for Boodoo on Shadow Islet has not yet been found.
+
+==Breeding==
+'''Boodoo''' can be bred using a combination of two Single-Element [[Ethereal Monsters]]. The combination is:
+{{BreedingCombo|Grumpyre|Jeeode}}
+
+Boodoo can also be bred in breeding failures. Some combinations that result in a Boodoo in a breeding failure include:
+{{BreedingCombo|Boodoo|Rare Boodoo}}
+(Best choice, 100% chance of a Boodoo if [[Rare Boodoo]] is unavailable)
+
+Boodoo can also be bred with a Single-Element Ethereal Monster if you already own it.
+{{BreedingCombo|Boodoo|Ghazt|Top}}
+{{BreedingCombo/Entry|Boodoo|Grumpyre}}
+{{BreedingCombo/Entry|Boodoo|Reebro}}
+{{BreedingCombo/Entry|Boodoo|Jeeode}}
+{{BreedingCombo/Entry|Boodoo|Humbug|End}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Dragong|Epic Ghazt|island=Ethereal Island}}
+{{UsedInBreeding/Entry|Jellbilly|Epic Nebulob}}
+{{UsedInBreeding/Entry|Nebulob|Epic Fung Pray}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Boodoo|Jeeode|9|{{LikesIslands|Ethereal Island|Crystal Islet}}|Meebkin|19|{{LikesIslands|Shadow Islet|Crystal Islet}}|Blarret|19|{{LikesIslands|Shadow Islet}}|X'rt|19|{{LikesIslands|Shadow Islet|Crystal Islet}}|Pentumbra|19|{{LikesIslands|Shadow Islet|mystery=true}}|Rhysmuth|19|{{LikesIslands|Crystal Islet|mystery=true}}|Stritch Skin|6|{{LikesIslands|Ethereal Island}}|Castanevine|18|{{LikesIslands|Ethereal Island}}|Fossil-osaurus|17|{{LikesIslands|mystery=true|Ethereal Island}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Boodoo|Jeeode|{{LikesIslands|Ethereal Island|Crystal Islet}}|Meebkin|{{LikesIslands|Shadow Islet|Crystal Islet}}|Blarret|{{LikesIslands|Shadow Islet}}|Nitebear|{{LikesIslands|Shadow Islet|Crystal Islet}}|Piplash|{{LikesIslands|Shadow Islet}}|X'rt|{{LikesIslands|Shadow Islet|Crystal Islet}}|Pentumbra|{{LikesIslands|Shadow Islet}}|Droah|{{LikesIslands|Crystal Islet}}|Rare Boodoo|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Boodoo|Chande-leer}}||'''Full'''<br>75 {{Shards}}<br>200 {{medals}}<br>'''Discounted'''<br>50 {{Shards}}||75,000 {{coins}}<br>8 {{Shards}}||October 11th, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|Boodoo|Private Eyes}}||'''Full'''<br>67 {{diamonds}}<br>'''Discounted'''<br>45 {{diamonds}}||84,375 {{coins}}<br>9 {{Shards}}||October 11th, 2023<br>{{Version|4.1.0}}
+|-
+|{{Imagelink|Boodoo|We All Scream}}||'''Full'''<br>45 {{diamonds}}<br>'''Discounted'''<br>30 {{diamonds}}||56,250 {{coins}}<br>6 {{Shards}}||December 20th, 2023<br>{{Version|4.1.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|32
+|5|6|7|8|10|51
+|7|8|10|12|14|77
+|10|12|15|17|20|102
+|12|15|18|21|24|128
+|14|17|21|24|28|154
+|17|21|25|29|34|179
+|19|23|28|33|38|205
+|22|27|33|38|44|230
+|24|30|36|42|48|256
+|26|32|39|45|52|282
+|29|36|43|50|58|307
+|31|38|46|54|62|333
+|34|42|51|59|68|358
+|36|45|54|63|72|384
+|37|46|55|64|74|403
+|39|48|58|68|78|419
+|40|50|60|70|80|431
+|41|51|61|71|82|440
+|41|51|61|71|82|444
+}}
+
+===Feeding Monsters===
+{{Feeding|40|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+BoodooIdle.gif|[[Idle Animations|Idle animation]]
+MutedBoodoo.gif|[[Mute]]d Boodoo
+Boodoo Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 30 (Summery Stickers).png|Sticker 30 (Summery Stickers)
+Sticker 76 (Winter Stickerland).png|Sticker 76 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Boodoo.jpg|[[Meet the Monsters]]
+Ethereal Group Photo.png|All pre-Workshop Ethereals together
+Boodoo (Jammer Splash).png|Jammer Splash
+Jeeode and Boodoo Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Boodoo's name is a combination of the word "voodoo" and the onomatopoeia for scaring, "boo." Voodoo, or Vodou, is [[wikipedia:Haitian Vodou|a religion found in Haiti]] or in certain parts of [[wikipedia:Louisiana Voodoo|North and South America]].
+*In [[Rare Boodoo]]'s bio, it is hinted that Boodoo may have a third eye hidden by its mask.
+*Boodoo appeared in [[Jammer Splash]], and could only be won via the completion of the Ethereal Dungeon.
+**When Boodoo is unlocked, its name is spelled in PascalCase, as 'BooDoo.' This is the only place where it is written this way.
+*The Monster Handlers' interpretation of the anatomy of Boodoo is that the "mask" is actually just its face.
+*Boodoo is currently the only Common Double-Element Ethereal to not have a Seasonal Costume.
+**However, its [[Rare Boodoo|Rare]] ''does'' have a Seasonal Costume.
+
+{{Navbox Monsters|Ethereal|Double}}
+[[Category:2x2 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Crystal Element]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Island]]
+[[Category:Shadow Islet]]
+[[Category:Ethereal Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Common Monsters]]
+[[Category:Shadow Element]]
+[[ru:Буду]]
+[[Category:Crystal Islet]]

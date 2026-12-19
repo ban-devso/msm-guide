@@ -1,0 +1,116 @@
+{{Infobox Monster
+|title              = Epic Gob
+|image              = <gallery>
+Epic Gob.png|Idle
+Epic Gob (Playing).png|Playing
+</gallery>
+|element1           = Plant
+|element2           = Light
+|class              = Epic
+|subclass           = Magical
+|egg                = {{Egg|Epic Gob}}
+|msm portrait       = Epic Gob
+|release date       = 2026-11-18<br>2026-11-25 (first availability)
+|release version    = 5.7.6
+|island(s)          = {{IslandsList|Light Island|Magical Nexus|Mirror Light Island}}
+|available          = Level 9
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Epic Potbelly|Smunkin Patch|Dragoon Statue|Ambered Thing}}
+|buying price gem   = 500
+|transpose price gem= 20
+|selling price coin = 375,000
+|selling price shard= '''Nexus:'''<br>7,000
+|placement xp       = 5,000
+|monster names      = {{List|infobox=True|Fotso|Gogorb|Gord|Harf|Howb|Jorroh|Kakai|Maiz|Shtu|Snoo}}
+|first discovered   = fesh just a week away
+|regular version    = {{Imagelink|Gob}}
+|rare version       = {{Imagelink|Rare Gob}}
+}}
+{{Quote|Ohhh - so THAT'S why there was [[Barrb#Revitalizing|that mix-up some years back]]... Ahem! Aside from syllabic similarity between the two Monsters' species names, it's plain to see how a budding Monstrologist might confuse the [[Epic Monsters|Epic]] subspecies of this [[Magical Monsters|Magical]] with the [[Feast-Ember]] [[Seasonal Monsters|Seasonal]], [[Gobbleygourd]]. The Epic Gob's [[Plant Element|Plant-Element]] lineage is particularly on display, and if we didn't know better, we'd suspect it was a [[Mimic]] playing a trick on us! Brightly-colored, feather-like foliage announces its presence anywhere it takes root, and even the lolling tongue calls the Seasonal's snood to mind. Whereas the [[Gob|Common Gob]]'s goal may have been to blend in, there's no doubt that the Epic Gob wants to stand out!|Monster Bio}} 
+
+==Description==
+'''Epic Gob''' is a Double-Element [[Epic Monsters|Epic]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Thrashendo]], [[Epic Maulch]], [[Aquatic Fa]], [[Knight Fa]], and [[Sol-stice]] on November 18th, 2026 during [[version 5.7.6]], though it was first made available on November 25th, 2026. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Fiddlement]] and [[Furcorn]]. By default, its breeding time is 1 day, 7 hours, and 42 minutes long. Although an Epic Monster, Epic Gob still does not have high Coin production. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On [[Magical Nexus]], Epic Gob is obtained by transposing by spending 20 Diamonds ({{Diamonds}}) once fed to level 18. Its transposing time is 2 days, 1 hour, and 42 minutes long. Unlike Light Island, Epic Gob does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Gob''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an Epic Gob.
+{{BreedingCombo|Fiddlement|Furcorn}}
+
+===Availability===
+{{Availability|Epic Magical}}
+
+==Likes==
+{{MonsterLikes|Epic Gob|Epic Potbelly|9||Smunkin Patch|11||Dragoon Statue|16||Ambered Thing|22|{{LikesIslands|mystery=true}}}}
+
+''Note: [[Epic Potbelly]] is only obtainable for a limited time, and it may not be possible to get Epic Gob to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|630
+|14|17|21|24|28|990
+|22|27|33|38|44|1,530
+|29|36|43|50|58|2,025
+|36|45|54|63|72|2,520
+|43|53|64|75|86|3,015
+|50|62|75|87|100|3,510
+|58|72|87|101|116|4,050
+|65|81|97|113|130|4,545
+|72|90|108|126|144|5,040
+|79|98|118|138|158|5,535
+|86|107|129|150|172|6,030
+|94|117|141|164|188|6,570
+|101|126|151|176|202|7,065
+|108|135|162|189|216|7,567
+|113|141|169|197|226|7,945
+|118|147|177|206|236|8,260
+|121|151|181|211|242|8,496
+|124|155|186|217|248|8,669
+|125|156|187|218|250|8,764
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+<gallery>
+EpicGobIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicGob.gif|[[Mute]]d Epic Gob
+Epic Gob Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Gob Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Epic Gob was first teased in the November 2026 Lookahead, where its design was hinted to be heavily drawn from its [[Natural Monsters|Natural]] Element lineage.
+*Epic Gob's design and bio are references to the initial release of [[Barrb]]'s [[Vessels|Vessel]], where it erroneously had [[Gobbleygourd]] [[eggs]] instead of [[Gob]] eggs as part of its inventory due to both Monsters sharing the first three letters in their names.
+*Epic Gob and Gobbleygourd are examples of convergent evolution, which is the independent development of similar traits with unrelated species. However, is it possible that their elemental adaptations stem from the same genetic material, since Gobbleygourd has some distant [[Plant Element]] connections from [[Mimic]]'s ancestry.<ref>https://www.youtube.com/watch?v=I59uVzrW1p4&t=11s</ref>
+*Epic Gob is the second [[Light Element]] [[Epic Monsters|Epic Monster]] to like another Epic, in that case; [[Epic Potbelly]]. The first was [[Epic TooToo]] with [[Epic Tiawa]].
+**It is also the second Monster to like an Epic [[Natural Monsters|Natural]] Single. The first was [[Epic Glowl]], who likes [[Epic Tweedle]].
+*Epic Gob has the same [[Decorations|Decoration]] [[likes]] as Gobbleygourd.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Magical|Double|Epic}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Light Element]]
+[[Category:Light Island]]
+[[Category:Magical Monsters]]
+[[Category:Magical Nexus]]
+[[Category:Plant Element]]
+[[ru:Комок#Эпический]]

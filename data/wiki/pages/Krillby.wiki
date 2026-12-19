@@ -1,0 +1,185 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Krillby
+|image                = <gallery>
+Krillby.png|Normal
+Krillby (Vessel).png|Vessel
+</gallery>
+|element1             = Air
+|element2             = Earth
+|element3             = Cold
+|element4             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Krillby}}
+|msm portrait         = Krillby
+|release date         = 2022-04-13
+|release version      = 3.4.1
+|island(s)            = {{IslandsList|Faerie Island|Amber Island|Mirror Faerie Island}}
+|available            = Level 9
+|beds required        = 4 
+|size                 = 2 x 2
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Phangler|Ziggurab|Thrumble|Bisonorus|Striking Bulbs|Hammock|Boss Monument}}
+|liked by             = {{LikesList|Phangler|Sooza|Rootitoot|Wynq|Bisonorus|Tuskski|Rare Krillby|Rare PongPing|Rare Bowhead|Epic Flowah|Epic Whaddle|Epic Repatillo|Epic Tring}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 300
+|buying price relics 2='''Amber:'''<br>30
+|discount price relics= '''50% Off<br>(Faerie):'''<br>150
+|fill price gem       = 1,840
+|fill price wildcard  = 71
+|selling price coin   = 675,000<br>'''50% Off:'''<br>337,500 
+|selling price relic  = '''Amber:'''<br>15
+|placement xp         = 180,000
+|costumes             = {{CostumesList|Kangafruit Cocktail}}
+|monster names        = {{List|infobox=True|Alaman|Bagong|Conch|Herbert|Jethro|Jumbo|Larry|Macrot|Runt|Thyluss|Yoofus}}
+|first discovered     = MSMGamesYT
+|rare version         = {{Imagelink|Rare Krillby}}
+|epic version         = {{imagelink|Epic Krillby}}
+|dawn of fire version = {{Imagelink/DoF|Krillby|Young}}
+}}
+
+{{Quote|It is unclear whether Krillby's vestigial wings are powerful enough for sustained flight, but this [[Fire Monsters|Fire Monster]] is more at home on the ground than in the air. Its talons make it easy to maneuver across many different terrains, while its wings guide the air in and around the ocarina-like bodies to help produce the lovely whistles for which they are known. This also regulates the Krillby's body temperature when running very fast, something you have to do often when you look as tasty as Krillby does.|Monster Bio}}
+
+==Description==
+'''Krillby''' is a Quad-Element [[Fire Monsters|Fire Monster]] that is found on [[Faerie Island]] and [[Amber Island]]. It was added alongside [[Epic Jeeode]] on April 13th, 2022, during [[version 3.4.1]]. As a Quad-Element Fire Monster on a Magical Island, Krillby is only available at select times. When available, it is obtained by purchasing in the Market for 300 Relics ({{Relics}}). By default, its incubation time is 1 day and 16 hours long. Krillby has a high Coin production on Faerie Island, comparable to [[Pladdie]] and [[PongPing]]. The [[Goals|Goal]] for placing your first Krillby rewards the player with 100,000 Coins ({{Coins}}) and 4 {{Relics}}.
+
+On [[Amber Island]], Krillby is only available at select times. When available, it is obtained by purchasing in the Market for 30 {{Relics}} as a Vessel, which then can be revitalized by zapping eggs into it. As a Fire Quad-Elemental, Krillby has an excellent Relic production.
+
+Unlike in [[My Singing Monsters: Dawn of Fire]], Krillby ''cannot'' be obtained through breeding.
+
+==Song==
+Audio Sample: [[File:Krillby Memory Sample.mp3]]
+
+Instrument: Recorder
+
+Similar to its [[Krillby/DoF|Dawn of Fire counterpart]], Krillby whistles to make a sound similar to a recorder.
+
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest Goliath<br>
+Path: GM Bank > 073-80 PIPE<br>
+Preset: 75-Recorder MOD
+
+==Likes==
+{{MonsterLikes|Krillby|Ziggurab|9||Phangler|9|{{LikesIslands|Amber Island}}|Thrumble|9|{{LikesIslands|Amber Island}}|Bisonorus|9|{{LikesIslands|Amber Island|mystery=true}}|Striking Bulbs|25|{{LikesIslands|Faerie Island}}|Hammock|10|{{LikesIslands|Faerie Island}}|Boss Monument|18|{{LikesIslands|Faerie Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Krillby's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Krillby's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Krillby|Tuskski||Phangler|{{LikesIslands|Amber Island}}|Sooza|{{LikesIslands|Amber Island}}|Rootitoot|{{LikesIslands|Amber Island}}|Wynq|{{LikesIslands|Amber Island}}|Bisonorus|{{LikesIslands|Amber Island}}|Rare Krillby||Rare PongPing|{{LikesIslands|Amber Island}}|Rare Bowhead|{{LikesIslands|Amber Island}}|Epic Flowah|{{LikesIslands|Amber Island}}|Epic Whaddle|{{LikesIslands|Amber Island}}|Epic Repatillo|{{LikesIslands|Amber Island}}|Epic Tring|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Kangafruit Cocktail|Echoes of Eco}}||30 {{Diamonds}}||56,250 {{Coins}}<br>1 {{Relics}}||April 15th, 2026<br>{{Version|5.3.2}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Blow't|1|Reedling|6|T-Rox|5|Floogull|2|Whaddle|2|Clavi Gnat|2|Dandidoo|8|Cybop|8|Flowah|6|Bonkers|2|Peckidna|2|Kayna|2}}
+{{DiamondFilling|Amber|1,840|71}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Faerie Island====
+{{IncomeTable|Coins
+|16|20|24|28|32|22,328
+|25|31|37|43|50|35,087
+|39|48|58|68|78|54,225
+|52|65|78|91|104|71,768
+|65|81|97|113|130|89,311
+|78|97|117|136|156|106,854
+|91|113|136|159|182|124,397
+|105|131|157|183|210|143,535
+|118|147|177|206|236|161,078
+|131|163|196|229|262|178,621
+|144|180|216|252|288|196,164
+|157|196|235|274|314|213,707
+|171|213|256|299|342|232,845
+|184|230|276|322|368|250,388
+|197|246|295|344|394|268,166
+|207|258|310|362|414|281,574
+|215|268|322|376|430|292,724
+|221|276|331|386|442|301,096
+|226|282|339|395|452|307,238
+|228|285|342|399|456|310,618
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.96|2.45|2.94|3.43|3.92|2
+|2.10|2.63|3.15|3.68|4.20|2
+|2.17|2.71|3.26|3.80|4.34|3
+|2.25|2.81|3.38|3.94|4.50|3
+|2.33|2.91|3.50|4.08|4.66|3
+|2.41|3.01|3.62|4.22|4.82|3
+|2.49|3.11|3.74|4.36|4.98|3
+|2.58|3.23|3.87|4.52|5.16|3
+|2.67|3.34|4.01|4.67|5.34|3
+|2.76|3.45|4.14|4.83|5.52|3
+|2.86|3.58|4.29|5.01|5.72|3
+|2.96|3.70|4.44|5.18|5.92|3
+|3.07|3.84|4.61|5.37|6.14|4
+|3.17|3.96|4.76|5.55|6.34|4
+|3.28|4.10|4.92|5.74|6.56|4
+|3.40|4.25|5.10|5.95|6.80|4
+|3.52|4.40|5.28|6.16|7.04|4
+|3.64|4.55|5.46|6.37|7.28|4
+|3.77|4.71|5.66|6.60|7.54|4
+|3.90|4.88|5.85|6.83|7.80|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+KrillbyIdle.gif|[[Idle Animations|Idle animation]]
+MutedKrillby.gif|[[Mute]]d Krillby
+Krillby Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 81 (Sticker Symphony).png|Sticker 81 (Sticker Symphony)
+Sticker 84 (Winter Stickerland).png|Sticker 84 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Krillby Eilish.png|Krillby Eilish, replacing Billie Eilish in the [[Fyre Oasys Festyval]].
+</gallery>
+
+==Notes==
+*Krillby's name is a combination of "[[wikipedia:Krill|krill]]", a small crustacean that the Monster resembles, and a "[[wikipedia:Macrotis|bilby]]," which is a type of Australian marsupial that this Monster is loosely based on.
+*Krillby and [[Thrumble]] became the first Monsters on Amber Island to have more than 25% happiness, with Krillby being released with 3 likes and Thrumble being released with 2 likes.
+*When [[Faerie Island]] was first planned, Krillby was meant to be the Quad-Element Monster on the Island instead of [[Pladdie]], making Faerie Island a Fire Island instead of Magical.
+**Krillby has indeed since been added to [[Faerie Island]] during the Fire Expansion, alongside [[PongPing]] and [[Tuskski]].
+*Krillby is one of only two Monsters on [[Amber Island]] to require Monsters with all 4 [[Magical Monsters|Magical Elements]], with the other being [[Candelavra]].
+*Despite its ocarina-shaped back, Krillby plays a recorder instead.
+*Krillby is one of the only two Monsters to have the [[Air Element]] on [[Faerie Island]]. The other is [[Tuskski]].
+*Krillby on [[Faerie Island]] is the first Monster to have a special dance animation synchronized with another Monster's sound (in this case being [[HippityHop]]).
+*Not counting [[Kayna]], whose Vessel requires a lot of eggs on top of not having either a time limit or limited availability, Krillby's vessel costs the most Diamonds to automatically fill all its egg requirements. In fact, Krillby's Vessel costs 40 more Diamonds to fill completely than [[Candelavra]]'s 1,800 Diamonds required to completely fill its Vessel.
+*Krillby was the last Common Fire Monster to receive a [[Costumes|costume]], only getting one (Kangafruit Cocktail) on April 8th, which first became available on April 15th during [[Echoes of Eco]] 2026.
+
+{{Navbox Monsters|Fire|Quad}}
+[[Category:Fire Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Amber Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Unbreedable]]
+[[Category:Faerie Island]]
+[[Category:4 Beds]]
+[[Category:Monsters with Costumes]]
+[[Category:Common Monsters]]
+[[ru:Кребет]]

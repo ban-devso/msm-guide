@@ -1,0 +1,152 @@
+{{Infobox_Monster
+|title                    = Epic Boskus
+|image                    = Epic Boskus.png
+|element1                 = Cold
+|element2                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Epic Boskus}}
+|msm portrait             = Epic Boskus
+|release date             = 2022-02-09
+|release version          = 3.4.0
+|island(s)                = {{IslandsList|Fire Oasis|Light Island|Faerie Island|Amber Island|Mirror Light Island|Mirror Faerie Island}}
+|available                = Level 9
+|beds required            = 2
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|Epic Boskus|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Phangler|Spytrap|Floot Fly|Barrb|PongPing|Rootitoot|Bisonorus|PU System|Eerie Remains|Innertuba}}
+|buying price gem         = 500
+|unlock price key         = 6
+|unlock price relic       = 24
+|selling price coin       = 375,000
+|selling price relic      = '''Amber:'''<br>15
+|placement xp             = 5,000
+|monster names            = {{List|infobox=True|Angust|Conepp|Crutter|Cyrille|Geoff|Humbold|Meff|Pepe|Spilog|Stinkor}}
+|first discovered         = FirePlayer <nowiki>|</nowiki> Ilha planta
+|regular version          = {{Imagelink|Boskus}}
+|rare version             = {{Imagelink|Rare Boskus}}
+}}
+{{Quote|There's a price to be paid for having one of the most notable schnozzes in the Monster World - everyone expects you to have the finest olfaction! The truth, of course, is that the [[Boskus]] is not well-suited to smelling; so one particular group of the [[Fire Monsters]] long ago decided to take matters into their own hands… that is, if they had hands. Over time, they deliberately atrophied their nasal digits through non-use, so others would stop mistaking them for noses. As luck would have it, an unforeseen side-effect was the development of a pungent odor that emanated from their fur that only other Monsters could smell. Now, the altered Epic Boskuses don prosthetic gas mask 'noses' to warn others of their stench… and of course, so that they can continue to perform their famous lip-flubbering!|Monster Bio}}
+
+==Description==
+'''Epic Boskus''' is a Double-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is first unlocked on either [[Fire Oasis]], [[Light Island]], or [[Faerie Island]]. It was added alongside [[Amber Island]] Wave 1 on February 9th, 2022, during [[version 3.4.0]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 19 hours long. Although an Epic Monster, Epic Boskus still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, Epic Boskus can only be obtained by successfully evolving a [[Boskus]] or a [[Rare Boskus]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 19 hours long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Boskus''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Boskus is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Boskus.
+{{BreedingCombo|header=True|island=Fire Oasis|Woolabee|Maw|Top}}
+{{BreedingCombo/Entry|island=Light Island|TooToo|Bulbo}}
+{{BreedingCombo/Entry|island=Faerie Island|Cantorell|Wimmzies|End}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|Epic Boskus|Phangler|9|{{LikesIslands|Fire Oasis}}|Spytrap|9|{{LikesIslands|Light Island}}|Floot Fly|9|{{LikesIslands|Faerie Island}}|Barrb|9|{{LikesIslands|Amber Island}}|Rootitoot|9|{{LikesIslands|Amber Island}}|Bisonorus|9|{{LikesIslands|Amber Island}}|PongPing|9|{{LikesIslands|Amber Island|mystery=true}}|PU System|26|{{LikesIslands|Fire Oasis|Light Island|Faerie Island}}|Eerie Remains|14|{{LikesIslands|Fire Oasis|Light Island|Faerie Island}}|Innertuba|20|{{LikesIslands|Fire Oasis|Light Island|Faerie Island|mystery=true}}}}
+
+''Note: Epic Boskus only likes [[Phangler]] on Fire Oasis, and not on Amber Island. It also only likes [[PongPing]] on Amber Island, and not on Faerie Island. Also, on Amber Island, all of Epic Boskus's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Epic Boskus's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Coins====
+{{IncomeTable|Coins
+|10|12|15|17|20|675
+|16|20|24|28|32|1,061
+|25|31|37|43|50|1,640
+|33|41|49|57|66|2,171
+|41|51|61|71|82|2,702
+|49|61|73|85|98|3,233
+|57|71|85|99|114|3,764
+|66|82|99|115|132|4,343
+|74|92|111|129|148|4,874
+|82|102|123|143|164|5,405
+|90|112|135|157|180|5,936
+|98|122|147|171|196|6,467
+|107|133|160|187|214|7,046
+|115|143|172|201|230|7,577
+|123|153|184|215|246|8,115
+|129|161|193|225|258|8,521
+|134|167|201|234|268|8,858
+|138|172|207|241|276|9,111
+|141|176|211|246|282|9,297
+|143|178|214|250|286|9,399
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|1.98|2.47|2.97|3.46|3.96|2
+|2.16|2.7|3.24|3.78|4.32|2
+|2.19|2.74|3.29|3.83|4.38|2
+|2.27|2.84|3.4|3.97|4.54|3
+|2.36|2.95|3.54|4.13|4.72|3
+|2.43|3.04|3.64|4.25|4.86|3
+|2.52|3.15|3.78|4.41|5.04|3
+|2.61|3.26|3.91|4.57|5.22|3
+|2.7|3.38|4.05|4.72|5.4|3
+|2.79|3.49|4.18|4.88|5.58|3
+|2.9|3.62|4.35|5.07|5.8|4
+|2.99|3.74|4.49|5.23|5.98|4
+|3.09|3.86|4.64|5.41|6.18|4
+|3.21|4.01|4.82|5.62|6.42|4
+|3.32|4.15|4.98|5.81|6.64|4
+|3.44|4.3|5.16|6.02|6.88|4
+|3.56|4.45|5.34|6.23|7.12|4
+|3.68|4.6|5.52|6.44|7.36|4
+|3.81|4.76|5.72|6.67|7.62|5
+|3.95|4.94|5.93|6.91|7.9|5
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Thwok|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicBoskusIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicBoskus.gif|[[Mute]]d Epic Boskus
+EpicBoskusEvolution.gif|[[Evolution]] animation
+Epic Boskus Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Boskus Release Promo.jpg|Release Promo
+</gallery>
+
+==Notes==
+*Epic Boskus' design is loosely based on the [[wikipedia:Skunk|skunk]].
+**Notably, Epic Boskus' bio describes it as having a bad scent, which skunks are infamous for.
+*Epic Boskus' horns took inspiration from the [[Concept Art|concept art]] for Common [[Boskus]].
+*Epic Boskus, [[Rare Boskus]], and [[Boskus/DoF|Prismatic Boskus]] were all released during the [[Season of Love]] (albeit in different years).
+
+{{Navbox Monsters|Fire|Double|Epic}}
+[[Category:Fire Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Cold Element]]
+[[Category:Double Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Fire Element]]
+[[Category:Light Island]]
+[[Category:Faerie Island]]
+[[Category:Vocalist Monsters]]
+[[Category:Amber Island]]
+[[Category:2 Beds]]
+[[ru:Шнобель#Эпический]]

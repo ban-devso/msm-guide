@@ -1,0 +1,677 @@
+{{LinkToCategory}}
+{{For|Class|Element|Mythical Element|Island|Mythical Island}}
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Mythical Monsters
+|image                = <gallery>
+Mythical Monsters.png|Common Mythicals
+Rare Mythical Monsters.png|Rare Mythicals
+Epic Mythical Monsters.png|Epic Mythicals
+</gallery>
+|element1             = Dream
+|element2             = Mythical
+|class                = Mythical
+|beds required        = 2 to 4
+|available            = Level 9 or 12
+|island(s)            = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Fire Haven|Fire Oasis|Mythical Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island}}
+|act(s)               = [[Waveform]]<br>[[LVX LVMENZ]]
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|dawn of fire version = {{Mythical|DoF|size=40px}}<br>[[Mythical Monsters/DoF|Mythical Monsters]]
+}}
+'''Mythical Monsters''' are a special class of [[Monsters]] that appear across multiple Islands. There are seven Monsters that manifest the [[Mythical Element|Mythical]] ({{Mythical}}) Element, which are found on the five [[Natural Islands]] and both [[Fire Islands]].
+
+All Mythicals from the Natural and [[Fire Islands]] can be teleported to [[Mythical Island]] once they reach level 15, a special Island featuring every Mythical, including new Mythicals exclusive to the Island. [[Cataliszt]], the [[Dream Element|Dream]] ({{Dream}}) Single-Elemental, can breed with the Mythicals found on the Natural Islands to create brand-new Dreamythicals, hybrids of the Dream ({{Dream}}) and Mythical ({{Mythical}}) Elements.
+
+==History==
+The Mythical class was originally exclusive to the [[wikipedia:PlayStation Vita|PlayStation®Vita]] version of My Singing Monsters. At the time, the class was known as "PlayStation Vita Exclusive" and its only members were [[G'joob]] and [[Yawstrich]]. The content exclusive to this version of the game remained so due to an exclusivity contract [[Big Blue Bubble Inc.]] had with [[wikipedia:Sony Interactive Entertainment|Sony Interactive Entertainment]].
+
+After support for the PlayStation®Vita ended in March 2019, the exclusivity deal expired, and the PlayStation®Vita Exclusive Monsters and Decorations became available in the main version of the game on September 5th, 2019.
+
+Throughout June 2022, an event called [[Month of the Mythical]] took place. In this event, the community could vote on various polls to help the [[Monster-Handlers]] develop the [[Cold Island]] Mythical. The result was [[Strombonin]], which was revealed and released in [[Anniversary Month]] 2022.
+
+People who pledged for the [[Ultimate Creator Experience]] on the ''[[My Singing Monsters: The Board Game]]'' [https://www.kickstarter.com/projects/mysingingmonstersbg/my-singing-monsters-the-board-game Kickstarter] had an all-expenses-paid trip to Big Blue Bubble headquarters to design their very own Mythical Monster. These Mythicals, in order of release, are as follows:
+
+On November 23rd, 2022, [[Cherubble]] was released on [[Fire Oasis]] and [[Mythical Island]]. Its concept was created by EriktheCleric.
+
+On February 15th, 2023, [[Hyehehe]] was released on [[Earth Island]] and [[Mythical Island]]. Its concept was created by QuinnQwerty.
+
+On April 5th, 2023, [[Anglow]] was released on [[Water Island]] and [[Mythical Island]]. Its concept was created by Chris Wimberly (ChrisShark).
+
+The Monster-Handlers have stated that Anglow was the last of the Ultimate Creator Experience Mythicals, and the [[Buzzinga|last Mythical]] on [[Fire Haven]] would not be designed by an Ultimate Creator (possibly due to the person who pledged the creation of the Fire Haven Mythical opting out). The Fire Haven Mythical, known as Buzzinga, was instead designed with the community by voting on various polls to determine its characteristics during the Month of the Mythical in June 2023, just like Strombonin. This time around, though, the community was not able to vote on the type of musical sound it plays, having already been chosen beforehand by the Monster-Handlers.
+
+On September 6th, 2023, [[Buzzinga]] was released on [[Fire Haven]] and [[Mythical Island]]. It was created by the community through a series of polls held by the Monster-Handlers on their social media pages.
+
+==List of Mythical Monsters==
+Mythical Singles can be split into two groups: Core Mythicals, which all have the [[Mythical Element]], and [[Cataliszt]], which has the [[Dream Element]]. Each Core Mythical can be obtained by breeding two specific Monsters together at any time of the year. Throughout the year, there can be  Mythical Breeding Bonanzas that increase the odds of successfully breeding a Core Mythical Monster.
+===Single Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Cataliszt}}
+|12
+|2
+|{{SizeLookup|Cataliszt}}
+|100,000 {{Coins}}
+|75,000 {{Coins}}
+|N/A
+|{{TimeLookup|Cataliszt}}
+|{{IslandsList|Mythical Island}}
+| -
+|-
+|{{ImagelinkElements|G'joob}}
+|9
+|3
+|{{SizeLookup|G'joob}}
+|{{Plant Island}} 225 {{Diamonds}}<br>{{Mythical Island}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|G'joob}}
+|{{TimeLookup|G'joob}}
+|{{IslandsList|Plant Island|Mythical Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Strombonin}}
+|9
+|3
+|{{SizeLookup|Strombonin}}
+|{{Cold Island}} 225 {{Diamonds}}<br>{{Mythical Island}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Strombonin}}
+|{{TimeLookup|Strombonin}}
+|{{IslandsList|Cold Island|Mythical Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Yawstrich}}
+|9
+|3
+|{{SizeLookup|Yawstrich}}
+|{{Air Island}} 225 {{Diamonds}}<br>{{Mythical Island}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Yawstrich}}
+|{{TimeLookup|Yawstrich}}
+|{{IslandsList|Air Island|Mythical Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Anglow}}
+|9
+|3
+|{{SizeLookup|Anglow}}
+|{{Water Island}} 225 {{Diamonds}}<br>{{Mythical Island}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Anglow}}
+|{{TimeLookup|Anglow}}
+|{{IslandsList|Water Island|Mythical Island|Mirror Islands}}
+|[[Waveform]]
+|-
+|{{ImagelinkElements|Hyehehe}}
+|9
+|3
+|{{SizeLookup|Hyehehe}}
+|{{Earth Island}} 225 {{Diamonds}}<br>{{Mythical Island}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Hyehehe}}
+|{{TimeLookup|Hyehehe}}
+|{{IslandsList|Earth Island|Mythical Island|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Buzzinga}}
+|9
+|3
+|{{SizeLookup|Buzzinga}}
+|{{Fire Haven}} 225 {{Diamonds}}<br>{{Mythical Island}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Buzzinga}}
+|{{TimeLookup|Buzzinga}}
+|{{IslandsList|Fire Haven|Mythical Island}}
+| -
+|-
+|{{ImagelinkElements|Cherubble}}
+|9
+|3
+|{{SizeLookup|Cherubble}}
+|{{Fire Oasis}} 225 {{Diamonds}}<br>{{Mythical Island}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Cherubble}}
+|{{TimeLookup|Cherubble}}
+|{{IslandsList|Fire Oasis|Mythical Island}}
+| -
+|}
+
+===Double Element===
+Double-Element Mythicals, known as "Dreamythicals", were added in [[Version 3.7.1]] with the release of [[Mythical Island]], at the end of [[Anniversary Month#Anniversary Month 2022|Anniversary Month 2022]].
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Bleatnik}}
+|12
+|4
+|{{SizeLookup|Bleatnik}}
+|750 {{Diamonds}}
+|562,500 {{Coins}}
+|{{ComboLookup|Bleatnik}}
+|{{TimeLookup|Bleatnik}}
+|{{IslandsList|Mythical Island}}
+|-
+|{{ImagelinkElements|Cranchee}}
+|12
+|4
+|{{SizeLookup|Cranchee}}
+|750 {{Diamonds}}
+|562,500 {{Coins}}
+|{{ComboLookup|Cranchee}}
+|{{TimeLookup|Cranchee}}
+|{{IslandsList|Mythical Island}}
+|-
+|{{ImagelinkElements|Sporerow}}
+|12
+|4
+|{{SizeLookup|Sporerow}}
+|750 {{Diamonds}}
+|562,500 {{Coins}}
+|{{ComboLookup|Sporerow}}
+|{{TimeLookup|Sporerow}}
+|{{IslandsList|Mythical Island}}
+|-
+|{{ImagelinkElements|Pinghound}}
+|12
+|4
+|{{SizeLookup|Pinghound}}
+|750 {{Diamonds}}
+|562,500 {{Coins}}
+|{{ComboLookup|Pinghound}}
+|{{TimeLookup|Pinghound}}
+|{{IslandsList|Mythical Island}}
+|-
+|{{ImagelinkElements|Wheezel}}
+|12
+|4
+|{{SizeLookup|Wheezel}}
+|750 {{Diamonds}}
+|562,500 {{Coins}}
+|{{ComboLookup|Wheezel}}
+|{{TimeLookup|Wheezel}}
+|{{IslandsList|Mythical Island}}
+|-
+|{{ImagelinkElements|Knurv}}
+|12
+|4
+|{{SizeLookup|Knurv}}
+|750 {{Diamonds}}
+|562,500 {{Coins}}
+|{{ComboLookup|Knurv}}
+|{{TimeLookup|Knurv}}
+|{{IslandsList|Mythical Island}}
+|-
+|{{ImagelinkElements|shLep}}
+|12
+|4
+|{{SizeLookup|shLep}}
+|750 {{Diamonds}}
+|562,500 {{Coins}}
+|{{ComboLookup|shLep}}
+|{{TimeLookup|shLep}}
+|{{IslandsList|Mythical Island}}
+|}
+
+==Rare Mythicals==
+Single-Element Rare Mythicals can be bred on the [[Natural Islands|Natural]] or [[Fire Islands]] with the same combinations as their Common variants. Once a Rare Mythical is owned, it can be teleported to [[Mythical Island]] just like a Common Mythical. This can be done regardless of breeding availability, unless if getting a duplicate is preferred, in which case this will depend on breeding availability. Alternatively, if a Common Mythical Monster has already been teleported to Mythical Island, it can be bred with Cataliszt for a chance of getting its Rare variant.
+
+Rare Dreamythicals, on the other hand, are exclusive to Mythical Island. The same breeding combination as their Common variants can be used for a chance of getting a Double Element Rare Mythical.
+===Rare Single Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Cataliszt}}
+|12
+|2
+|500 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Rare Cataliszt}}
+|{{TimeLookup|Rare Cataliszt}}
+|{{IslandsList|Mythical Island}}
+|-
+|{{ImagelinkElements|Rare G'joob}}
+|9
+|3
+|{{Plant Island}} 500 {{Diamonds}}<br>{{Mythical Island}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{SimpleBreedingCombo|island=Mythical Island|Cataliszt|G'joob}}
+|{{TimeLookup|Rare G'joob}}
+|{{IslandsList|Plant Island|Mythical Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Strombonin}}
+|9
+|3
+|{{Cold Island}} 500 {{Diamonds}}<br>{{Mythical Island}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{SimpleBreedingCombo|island=Mythical Island|Cataliszt|Strombonin}}
+|{{TimeLookup|Rare Strombonin}}
+|{{IslandsList|Cold Island|Mythical Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Yawstrich}}
+|9
+|3
+|{{Air Island}} 500 {{Diamonds}}<br>{{Mythical Island}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{SimpleBreedingCombo|island=Mythical Island|Cataliszt|Yawstrich}}
+|{{TimeLookup|Rare Yawstrich}}
+|{{IslandsList|Air Island|Mythical Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Anglow}}
+|9
+|3
+|{{Water Island}} 500 {{Diamonds}}<br>{{Mythical Island}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{SimpleBreedingCombo|island=Mythical Island|Cataliszt|Anglow}}
+|{{TimeLookup|Rare Anglow}}
+|{{IslandsList|Water Island|Mythical Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Hyehehe}}
+|9
+|3
+|{{Earth Island}} 500 {{Diamonds}}<br>{{Mythical Island}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{SimpleBreedingCombo|island=Mythical Island|Cataliszt|Hyehehe}}
+|{{TimeLookup|Rare Hyehehe}}
+|{{IslandsList|Earth Island|Mythical Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Buzzinga}}
+|9
+|3
+|{{Fire Haven}} 500 {{Diamonds}}<br>{{Mythical Island}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{SimpleBreedingCombo|island=Mythical Island|Cataliszt|Buzzinga}}
+|{{TimeLookup|Rare Buzzinga}}
+|{{IslandsList|Fire Haven|Mythical Island}}
+|-
+|{{ImagelinkElements|Rare Cherubble}}
+|9
+|3
+|{{Fire Oasis}} 500 {{Diamonds}}<br>{{Mythical Island}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{SimpleBreedingCombo|island=Mythical Island|Cataliszt|Cherubble}}
+|{{TimeLookup|Rare Cherubble}}
+|{{IslandsList|Fire Oasis|Mythical Island}}
+|}
+
+===Rare Double Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Rare Bleatnik}}
+|12
+|4
+|1,100 {{Diamonds}}
+|825,000 {{Coins}}
+|{{TimeLookup|Rare Bleatnik}}
+|{{IslandsList|Mythical Island}}
+| -
+|-
+|{{ImagelinkElements|Rare Cranchee}}
+|12
+|4
+|1,100 {{Diamonds}}
+|825,000 {{Coins}}
+|{{TimeLookup|Rare Cranchee}}
+|{{IslandsList|Mythical Island}}
+|[[LVX LVMENZ]]
+|-
+|{{ImagelinkElements|Rare Sporerow}}
+|12
+|4
+|1,100 {{Diamonds}}
+|825,000 {{Coins}}
+|{{TimeLookup|Rare Sporerow}}
+|{{IslandsList|Mythical Island}}
+| -
+|-
+|{{ImagelinkElements|Rare Pinghound}}
+|12
+|4
+|1,100 {{Diamonds}}
+|825,000 {{Coins}}
+|{{TimeLookup|Rare Pinghound}}
+|{{IslandsList|Mythical Island}}
+| -
+|-
+|{{ImagelinkElements|Rare Wheezel}}
+|12
+|4
+|1,100 {{Diamonds}}
+|825,000 {{Coins}}
+|{{TimeLookup|Rare Wheezel}}
+|{{IslandsList|Mythical Island}}
+| -
+|-
+|{{ImagelinkElements|Rare Knurv}}
+|12
+|4
+|1,100 {{Diamonds}}
+|825,000 {{Coins}}
+|{{TimeLookup|Rare Knurv}}
+|{{IslandsList|Mythical Island}}
+| -
+|-
+|{{ImagelinkElements|Rare shLep}}
+|12
+|4
+|1,100 {{Diamonds}}
+|825,000 {{Coins}}
+|{{TimeLookup|Rare shLep}}
+|{{IslandsList|Mythical Island}}
+| -
+|}
+
+==Epic Mythicals==
+Epic Mythicals are [[Epic Monsters|Epic]] variations of Mythical Monsters. They have unique breeding combinations and are only available to breed or buy from the Market for a limited time. Similar to Epic Seasonals, Epic Mythicals have their own unique animations.
+
+Single-Element Epic Mythicals can be bred on the [[Natural Islands|Natural]] or [[Fire Islands]]. Once an Epic Mythical is owned, it can be teleported to [[Mythical Island]] just like a Common Mythical. This can be done regardless of breeding availability, unless if getting a duplicate is preferred, in which case this will depend on breeding availability. Like Rare Mythicals, they can also be bred on Mythical Island instead of being teleported, though unlike Rare Mythicals, they require using a different breeding combinations compared to the Common.
+
+Epic Dreamythicals, on the other hand, are exclusive to Mythical Island. They can also be bred using a combination that is different from the Common version.
+
+===Epic Single Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds 
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Cataliszt}}
+|9
+|3
+|1,000 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Cataliszt}}
+|{{TimeLookup|Epic Cataliszt}}
+|{{IslandsList|Mythical Island}}
+|-
+|{{ImagelinkElements|Epic G'joob}}
+|9
+|3
+|{{Plant Island}} 1,000 {{Diamonds}}<br>{{Mythical Island}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic G'joob}}
+|{{TimeLookup|Epic G'joob}}
+|{{IslandsList|Plant Island|Mythical Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Strombonin}}
+|9
+|3
+|{{Cold Island}} 1,000 {{Diamonds}}<br>{{Mythical Island}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Strombonin}}
+|{{TimeLookup|Epic Strombonin}}
+|{{IslandsList|Cold Island|Mythical Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Yawstrich}}
+|9
+|3
+|{{Air Island}} 1,000 {{Diamonds}}<br>{{Mythical Island}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Yawstrich}}
+|{{TimeLookup|Epic Yawstrich}}
+|{{IslandsList|Air Island|Mythical Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Anglow}}
+|9
+|3
+|{{Water Island}} 1,000 {{Diamonds}}<br>{{Mythical Island}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Anglow}}
+|{{TimeLookup|Epic Anglow}}
+|{{IslandsList|Water Island|Mythical Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Hyehehe}}
+|9
+|3
+|{{Earth Island}} 1,000 {{Diamonds}}<br>{{Mythical Island}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Hyehehe}}
+|{{TimeLookup|Epic Hyehehe}}
+|{{IslandsList|Earth Island|Mythical Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Buzzinga}}
+|9
+|3
+|{{Fire Haven}} 1,000 {{Diamonds}}<br>{{Mythical Island}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Buzzinga}}
+|{{TimeLookup|Epic Buzzinga}}
+|{{IslandsList|Fire Haven|Mythical Island}}
+|-
+|{{ImagelinkElements|Epic Cherubble}}
+|9
+|3
+|{{Fire Oasis}} 1,000 {{Diamonds}}<br>{{Mythical Island}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Cherubble}}
+|{{TimeLookup|Epic Cherubble}}
+|{{IslandsList|Fire Oasis|Mythical Island}}
+|}
+
+===Epic Double Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds 
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Bleatnik}}
+|12
+|4
+|1,600 {{Diamonds}}
+|1,200,000 {{Coins}}
+|{{ComboLookup|Epic Bleatnik}}
+|{{TimeLookup|Epic Bleatnik}}
+|{{IslandsList|Mythical Island}}
+|-
+|{{ImagelinkElements|Epic Cranchee}}
+|12
+|4
+|1,600 {{Diamonds}}
+|1,200,000 {{Coins}}
+|{{ComboLookup|Epic Cranchee}}
+|{{TimeLookup|Epic Cranchee}}
+|{{IslandsList|Mythical Island}}
+|-
+|{{ImagelinkElements|Epic Sporerow}}
+|12
+|4
+|1,600 {{Diamonds}}
+|1,200,000 {{Coins}}
+|{{ComboLookup|Epic Sporerow}}
+|{{TimeLookup|Epic Sporerow}}
+|{{IslandsList|Mythical Island}}
+|-
+|{{ImagelinkElements|Epic Pinghound}}
+|12
+|4
+|1,600 {{Diamonds}}
+|1,200,000 {{Coins}}
+|{{ComboLookup|Epic Pinghound}}
+|{{TimeLookup|Epic Pinghound}}
+|{{IslandsList|Mythical Island}}
+|-
+|{{ImagelinkElements|Epic Wheezel}}
+|12
+|4
+|1,600 {{Diamonds}}
+|1,200,000 {{Coins}}
+|{{ComboLookup|Epic Wheezel}}
+|{{TimeLookup|Epic Wheezel}}
+|{{IslandsList|Mythical Island}}
+|-
+|{{ImagelinkElements|Epic Knurv}}
+|12
+|4
+|1,600 {{Diamonds}}
+|1,200,000 {{Coins}}
+|{{ComboLookup|Epic Knurv}}
+|{{TimeLookup|Epic Knurv}}
+|{{IslandsList|Mythical Island}}
+|-
+|{{ImagelinkElements|Epic shLep}}
+|12
+|4
+|1,600 {{Diamonds}}
+|1,200,000 {{Coins}}
+|{{ComboLookup|Epic shLep}}
+|{{TimeLookup|Epic shLep}}
+|{{IslandsList|Mythical Island}}
+|}
+
+==Mythterious==
+'''Mythterious''' is a weekend sale that features a Mythical's variants. It takes place approximately six months, or half a year after a young Mythical becomes available in [[My Singing Monsters: Dawn of Fire]], and coincides with the "Mything Link" promotions that happen within said game. Below is a all Mythterious Sales and what they contain.
+
+<div class="mw-collapsible mw-collapsed" data-expandtext="Display Mythterious Sales" data-collapsetext="Hide Mythterious Sales">
+===Current Mythterious Events===
+====Yawstrich====
+[[File:Mythterious 2025 Sale Promo (Yawstrich).png|thumb]]
+Yawstrich's Mythterious Sale takes place around late March. It features Rare Yawstrich and Epic Yawstrich. It occurs either at the start of or right before [[Eggs-Travaganza]] depending on the date Easter is celebrated in the year.
+
+====Buzzinga====
+[[File:Mythterious 2025 Sale Promo (Buzzinga).png|thumb]]
+Buzzinga's Mythterious Sale takes place around late May. It features Rare Buzzinga and Epic Buzzinga. It occurs in the short time between [[Perplexplore]] and [[Life-Formula]].
+
+====Strombonin====
+[[File:Mythterious 2025 Sale Promo (Strombonin).png|thumb]]
+Strombonin's Mythterious Sale takes place around late July. It features Rare Strombonin and Epic Strombonin. It occurs right after [[SummerSong]].
+
+====Cherubble====
+[[File:Mythterious 2025 Sale Promo (Cherubble).png|thumb]]
+Cherubble's Mythterious Sale takes place around late November. It would feature Rare Cherubble and Epic Cherubble. It occurs during [[Feast-Ember]].
+
+====Anglow====
+[[File:Mythterious 2026 Sale Promo (Anglow).png|thumb]]
+Anglow's Mythterious Sale takes place around late February. It would feature Rare Anglow and Epic Anglow. It occurs during [[Season of Love]].
+</div>
+
+==Notes==
+*The 7 Mythicals on the Natural and Fire Islands are known as the Core Mythicals.<ref>https://www.youtube.com/watch?v=sfnegdk4OqI</ref>
+*On the [[My Singing Monsters: The Board Game|Board Game]], G'joob and Yawstrich appear as playable cards. However, instead of having the [[Mythical Element]], they have all the five Natural Elements ({{Air}}[[Air]], {{Plant}}[[Plant]],  {{Earth}}[[Earth]], {{Water}}[[Water]], and {{Cold}}[[Cold]] - the same Elements as [[Mimic]]).
+*In terms of lore, unlike the [[Ethereal Monsters#Single Element|Single-Element Ethereals]], Core Mythical Monsters are native to the Natural and Fire Islands, ''then'' travel to their own Island.
+*Rare Core Mythicals are one of the only Rare Monsters that can breed, but can ''not'' breed with their Common form.
+**This is due to how breeding works on Mythical Island, the only Island that they can breed on, being that all breeding must be a combination of Cataliszt and a monster with only the Mythical Element.
+*Most of the Mythicals seem to play near or ''at'' the end of their home Islands' song, except for Buzzinga.
+*The breeding time for each Common Mythical goes up by 5 hours for each Natural Island until Water Island, and then it goes back down by 5 for Earth Island and the Fire Islands, creating a pyramid. Each Common Dreamythical has a breeding time 9 hours higher than the breeding time of the Mythical that is used to breed it, since Common Cataliszt has a 9 hour incubation time.
+**G'joob has a breeding time of 18 hours, and Bleatnik has a breeding time of 1 day and 3 hours.
+**Strombonin has a breeding time of 23 hours, and Cranchee has a breeding time of 1 day and 8 hours.
+**Yawstrich has a breeding time of 1 day and 4 hours, and Sporerow has a breeding time of 1 day and 13 hours.
+**Anglow has a breeding time of 1 day and 9 hours, and Pinghound has a breeding time of 1 day and 18 hours.
+**Hyehehe has a breeding time of 1 day and 4 hours, and Wheezel has a breeding time of 1 day and 13 hours.
+** Buzzinga has a breeding time of 23 hours, and Knurv has a breeding time of 1 day and 8 hours.
+**Cherubble has a breeding time of 18 hours, and shLep has a breeding time of 1 day and 3 hours.
+*Similarly, the breeding time for each Rare Core Mythical goes up by 6.25 hours for each Natural Island until Water Island, and then it goes back down by 6.25 for Earth Island and the Fire Islands, creating another pyramid. Each Rare Dreamythical has a breeding time 11.25 hours higher than the breeding time of the Mythical that is used to breed it, since Rare Cataliszt has a 11.25 hour incubation time.
+**Rare G'joob has a breeding time of 22 hours and 30 minutes, and Rare Bleatnik has a breeding time of 1 day, 9 hours and 45 minutes.
+**Rare Strombonin has a breeding time of 1 day, 4 hours, and 45 minutes, and Rare Cranchee has a breeding time of 1 day and 16 hours.
+**Rare Yawstrich has a breeding time of 1 day and 11 hours, and Rare Sporerow has a breeding time of 1 day, 22 hours and 15 minutes.
+**Rare Anglow has a breeding time of 1 day, 17 hours and 15 minutes, and Rare Pinghound has a breeding time of 2 days and 4 hours and 30 minutes.
+**Rare Hyehehe has a breeding time of 1 day and 11 hours, and Rare Wheezel has a breeding time of 1 day, 22 hours and 15 minutes.
+**Rare Buzzinga has a breeding time of 1 day, 4 hours, and 45 minutes, and Rare Knurv has a breeding time of 1 day and 16 hours.
+**Rare Cherubble has a breeding time of 22 hours and 30 minutes, and Rare shLep has a breeding time of 1 day, 9 hours and 45 minutes.
+*Lore-wise, all Dreamythicals are created by dreamcraft from the dreams and imaginations of the Core Mythicals. This helps explain their individual designs:
+**[[Bleatnik]]: which is a representation of, according to Monster-Handler Matt, the "psychedelic sounds and visions one might have in a very very deep sleep", as [[G'joob]] loves to sleep a lot.<ref name="MSM Live Anniversary Month 2025"/><!--found at around 18 minutes from the start of the Live--> However, Bleatnik's design was originally concept art for the [[Magical Sanctum]] Quad [[Enchantling]], so this might be a retroactive explanation for its appearance.
+**[[Cranchee]]: which was imagined by Strombone instead of [[Strombonin]], explaining why it has marine and icy characteristics, while Strombonin is a land Monster;
+**[[Sporerow]]: which incorporates elements of a bird, like [[Yawstrich]], and the [[Plant Element]] (which fungi are often found in, despite not being plants taxonomically speaking), as it's the only Natural Element not found on Yawstrich's home Island, [[Air Island]]. As Monster-Handler Matt explained, this makes Yawstrich "yearn" in its dreams for the Plant Element, in a way.<ref name="MSM Live Anniversary Month 2025">[https://youtu.be/wH-C9W3h8kQ My Singing Monsters Live (Anniversary Month 2025)]</ref><!--found at around 18 minutes from the start of the Live-->
+**[[Pinghound]]: which were pet Monsters of the [[Anglow|Anglows]] on their home planet, before taking refuge in Monster World;
+**[[Wheezel]]: who was imagined by [[Hyehehe]] based on the things seen by it in the Human World and its mentally crazy nature;
+**[[Knurv]]: which is the materialization of a local folklore legend of a village visited by [[Buzzinga]] in its interdimensional travels, explaining its tribal, indigenous, and ritualistic appearance and its bizarre way of playing its sound;
+**[[shLep]]: has several theories about the reason of its appearance in its bio, with the primary ones being that it is either a distorted representation of a Blubberfly brought about by an occasional desire by the [[Cherubble]] for some personal time, or inspired by an encounter with another Monster from the [[Living Ocean]]'s coral reefs.
+*The income of Dreamythicals at level 1 is a reference to the Monster's release date.
+*Mythical Monsters are the only class of Monsters with exactly two Elements.
+*Most Mythicals seem to be based on real-world animals, with the exceptions of Wheezel and Knurv. 
+**G'joob is based on a [[wikipedia:Walrus|walrus]].
+**Strombonin is based on a [[wikipedia:Pangolin|pangolin]].
+***The Strombone is based on a [[wikipedia:Strombidae|conch snail]].
+**Yawstrich is based on an [[wikipedia:Ostrich|ostrich]].
+**Anglow is based on various  sea creatures, such as a [[wikipedia:Barreleye|barreleye]], an [[wikipedia:Anglerfish|anglerfish]] and an [https://en.m.wikipedia.org/wiki/Octopus octopus].
+**Hyehehe is based on a [[wikipedia:Hyena|hyena]].
+**Buzzinga is based on various arthropods, such as a [[wikipedia:Firefly|firefly]], a [[wikipedia:Fiddler_crab|fiddler crab]], and a [[wikipedia:Honey_bee|honey bee]].
+**Cherubble is based on a [[wikipedia:Nudibranch|nudibranch]].
+***The Blubberflies are based on both [[wikipedia:Seahorse|seahorses]] and [[wikipedia:Butterfly|butterflies]].
+**Cataliszt is based on a [[wikipedia:Cat|cat]].
+**Bleatnik is based on an [[wikipedia:Ibex|ibex]].
+**Cranchee is based on a [[wikipedia:Squid|squid]].
+**Sporerow is based on a [https://en.m.wikipedia.org/wiki/Sparrow sparrow] (though it more heavily resembles a [[wikipedia:Frogmouth|frogmouth]]).
+**Pinghound is based on a [[wikipedia:Grouper|grouper]], a [https://en.m.wikipedia.org/wiki/Sea_toad sea toad], and a [[wikipedia:Bulldog|bulldog.]]
+**shLep is based on a [[wikipedia:Tsetse_fly|tsetse fly]].
+**Wheezel is based on a [[Wikipedia:Jack-in-the-box|jack-in-the-box]] (though some might argue that it does somewhat resemble a [[wikipedia:Barnacle|barnacle]]), and its name is a nod to the [[wikipedia:Weasel|weasel]], more specifically, a reference to the song, "Pop Goes the Weasel," which is commonly associated with jack-in-the-boxes. 
+**Knurv somewhat resembles a [[Wikipedia:Wendigo|wendigo]], a mythological creature commonly depicted with antlers.
+*G'joob and Yawstrich like the previously PS Vita exclusive Decorations, while the other Mythical Monsters like the Creator Experience Decorations.
+**The PS Vita Decorations were [https://twitter.com/SingingMonsters/status/1534973691230048256 referred to] as the Mythical Decorations on the official My Singing Monsters Twitter account.
+**Interestingly, [[Hyehehe]]'s [[Mystery Like]] was said to start with the letter 'T', and none of the Creator Experience Decorations fit that requirement, which made it the first Mythical Monster since the releases of G'joob and Yawstrich to not have a Creator Experience Decoration as a Mystery Like. It was then revealed to be the [[Thumpies Totem]].
+**G'joob and Yawstrich's non-Mystery Likes are all related to the Thumpieverse in some way, with the [[Wubbox Stockpile]] bearing sigils from the Thumpieverse and the [[Mountain Morsel]] and [[Thumpies Totem]] originating from said universe.
+*G'joob and Cherubble both share the same breeding time as well as their Dreamythicals, and the same goes to Yawstrich, Hyehehe, and their Dreamythicals respectively and Strombonin, Buzzinga, and their Dreamythicals respectively.
+**Coincidentally, Strombonin and Buzzinga were both results of the Make-A-Mythical community event.
+*None of the Single-Element Mythical Monsters are percussionists.
+*For the first couple years, the Dreamythicals were confined to the [[Dreamspace]].<ref>https://www.youtube.com/live/vhssGiUiJJo?si=oduzmjXNcylM508A&t=22999</ref>
+**This confinement was broken with the addition of [[Rare Cranchee]] to the [[LVX LVMENZ]] [[Clubbox]] Act.
+*G'joob and Yawstrich were not drawn with the possibility of there being more Mythicals.<ref>https://www.youtube.com/live/a7bVZYKoxyc?feature=shared&t=1811</ref>
+*Excluding Yawstrich, most of the Mythical Monsters are all part of a [[Monster Families|Monster family]]:
+**G’joob is part of the G’Brood.
+**Strombonin is part of the Armor-Clade.
+**Anglow’s Epic variant appears to be related to [[Unklaw]]; their family name is still yet unknown.
+**Buzzinga is part of the Drone-Sect.
+**Cherubble is part of the Playbackyderms.
+***Hyehehe currently has no official familial relation to another Monster, however, according to Ultimate Creator Quinn, it may share a common ancestor with [[Plinkajou]]; this relation may become canon in the future, though this depends on what the Monster Handlers might say.
+*When they first released, it was speculated that the Epic Mythicals seemingly reference the Seasonal events of their respective islands in their designs. This was brought up by Monster Handler Matt in “DeBunker 2025”, who stated that this was unintentional; although there may be a few similarities with the initial Epic Mythicals’ designs and their island’s Seasonal events, this is definitely not the case for the Ultimate Creator Mythicals, who were designed in consultation with their respective creators.
+
+==References==
+<references />
+
+{{Navbox Classes|Common}}
+[[ru:Мифические Монстры]]
+[[Category:Mythical Monsters|Mythical Monsters]]
+[[Category:Classes]]
+__FORCETOC__

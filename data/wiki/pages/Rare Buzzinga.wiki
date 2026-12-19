@@ -1,0 +1,119 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Mythical
+|class              = Rare
+|subclass           = Mythical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-06-26
+|release version    = 4.3.2
+|island(s)          = {{IslandsList|Fire Haven|Mythical Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Buzzinga|Elmenco Stump|Thumpies Totem|Cold Globe}}
+|liked by           = {{LikesList|Knurv|Epic Bleatnik|Epic Wubbox (Fire Haven)}}
+|buying price gem   = '''Haven:'''<br>500
+|buying price gem 2 = '''Mythical:'''<br>625
+|selling price coin = 375,000
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Brawdwyd|Brobeetor|Cyanholan|Fantaezus|Kallenektar|Lignoraea|Murobaul|Nhoruun|Norfeus|Ohnerooy|Owzmeha|Revvirye}}
+|first discovered   = Fizz
+|regular version    = {{Imagelink|Buzzinga}}
+|epic version       = {{Imagelink|Epic Buzzinga}}
+}}
+{{Quote|Ever wondered why the Colossal [[Dulcettéa]]'s eye can be seen rapidly rolling about beneath its lid? You have Rare Buzzinga to thank! This [[Multiverse|multiversal]] [[Mythical Monsters|Mythical's]] strings resonate at the ideal frequency to act as white noise for Dulcettéa, inducing [[Rare]] Rapid Eye Movement (R.R.E.M.) sleep. During their slumber, the Fiery "Queen [[Colossal]]" experiences vivid and whimsical dreams filled with shiny, happy Monsters. This heightened neural activity while at rest is what gives Dulcettéa its unique ability to expand its conscious into far-flung planes of existence.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] Mythical Monster that is found on [[Fire Haven]] and [[Mythical Island]]. It was added alongside [[Epic Whiz-bang]], [[Epic Repatillo]], and [[Adult Galvana]] on June 26th, 2024, during [[version 4.3.2]]. As a Rare Mythical Monster, it is only available at certain times. It is best obtained by breeding [[Reedling]] and [[Barrb]]. By default, its breeding time is 1 day, 4 hours, and 45 minutes long. {{PAGENAME}} has a decent Coin production compared to [[Fire Haven#Strategy|other Monsters]] on Fire Haven.
+
+On Mythical Island, {{PAGENAME}} is best obtained by [[teleporting]] when reaching to level 15, or by breeding with [[Cataliszt]] and [[Buzzinga]]. {{PAGENAME}} has a decent Coin production compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}}, like all [[Rare Monsters]] is only available for breeding during short time periods announced in the game.
+
+There is only one combination on [[Fire Haven]]:
+{{BreedingCombo|Reedling|Barrb|note=Can also result in a [[Rare Tweedle]] or [[Rare Potbelly]] if available}}
+
+On [[Mythical Island]], there is a small chance to get {{PAGENAME}} in an unsuccessful breeding for [[Knurv]], which has only one combination:
+{{BreedingCombo|Cataliszt|Buzzinga|note=May result in a [[Knurv]]. Can also result in a [[Rare Knurv]], [[Epic Hyehehe]], or [[Epic shLep]] if any are available.}}
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Buzzinga|9||Elmenco Stump|13||Thumpies Totem|14||Cold Globe|16|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|Coins}}
+{{IncomeTable|Coins
+|9|11|13|15|18|3,570
+|14|17|21|24|28|5,610
+|22|27|33|38|44|8,670
+|29|36|43|50|58|11,475
+|36|45|54|63|72|14,280
+|43|53|64|75|86|17,085
+|50|62|75|87|100|19,890
+|58|72|87|101|116|22,950
+|65|81|97|113|130|25,755
+|72|90|108|126|144|28,560
+|79|98|118|138|158|31,365
+|86|107|129|150|172|34,170
+|94|117|141|164|188|37,230
+|101|126|151|176|202|40,035
+|108|135|162|189|216|42,877
+|113|141|169|197|226|45,021
+|118|147|177|206|236|46,804
+|121|151|181|211|242|48,143
+|124|155|186|217|246|49,125
+|125|156|187|218|250|49,665
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareBuzzingaIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareBuzzinga.gif|[[Mute]]d Rare Buzzinga
+Rare Buzzinga Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Buzzinga Release Promo.png|Release Promo
+Sticker 115 (Summery Stickers).png|Sticker 115 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Rarebuzzingateasermsm.png|Teaser in Month of the Mythical 3 Kickoff
+A Friend in Need Art Parody (SkyPainting 2024 Short).jpg|"A Fiend in Need" from the SkyPainting 2024 Monster-Handler short. A parody of ''[[wikipedia:Dogs Playing Poker|A Friend in Need]]''.
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the last Rare Core Mythical Monster to be released in game.
+*{{PAGENAME}}'s claw was teased in the [[Month of the Mythical#Month of the Mythical_III|Month of the Mythical 3]] Kickoff video a month before its release.
+*Parts of {{PAGENAME}}, particularly its chin & feet, resemble some of common [[Buzzinga|Buzzinga's]] concept art.
+*"Rare Rapid Eye Movement (R.R.E.M.)" in {{PAGENAME}}'s bio is a reference to the rock band [[wikipedia:R.E.M.|R.E.M.]].
+**Additionally, its bio mentions "shiny, happy Monsters," which is a reference to the R.E.M. song, [[wikipedia:Shiny Happy People|Shiny Happy People]].
+**As well, R.R.E.M is also a reference to the Rapid Eye Movement (R.E.M) stage of sleep.
+
+{{Navbox Monsters|Mythical|Single|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Mythical Monsters]]
+[[Category:Mythical Island]]
+[[Category:Single Element Monsters]]
+[[Category:Fire Haven]]
+[[Category:Instrumental Monsters]]
+[[Category:Mythical Element]]
+[[Category:3x3 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Families]]
+[[ru:Бузчела#Редкая]]

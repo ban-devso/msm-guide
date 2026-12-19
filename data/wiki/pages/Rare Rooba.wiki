@@ -1,0 +1,145 @@
+{{Infobox Monster
+|title              = Rare Rooba
+|image              = Rare Rooba.png
+|element1           = Plant
+|element2           = Fire
+|element3           = Psychic
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|Rare Rooba}}
+|msm portrait       = Rare Rooba
+|release date       = 2023-11-01
+|release version    = 4.1.0
+|island(s)          = {{IslandsList|Psychic Island|Magical Nexus|Mirror Psychic Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Rooba|Sweetstreamz Tree|Beeyoot Tree|Elmenco Stump}}
+|liked by           = {{LikesList|Theremind}}
+|transpose price gem= 20
+|buying price gem   = 500
+|selling price coin = 375,000
+|costumes           = {{CostumesList|'Picsie Perfect}}
+|selling price shard= '''Nexus:'''<br>6,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Bernadette|Esraja|Lentillia|Livvie|Nemo|Olagran|Raga|Tausey|Trenta|Yogherta}}
+|first discovered   = Jobn
+|regular version    = {{Imagelink|Rooba}}
+|epic version       = {{Imagelink|Epic Rooba}}
+}}
+{{Quote|Living near [[Psychic Island|a wide-open starscape]] has its advantages, specifically when it comes to tuning in to signals that broadcast across the Monster World. The eyeball [[critters]] that surround [[Psychic Island]] are remarkably effective relayers of [[DJ Epic|DJ Epic's]] 'satellite channel,' which suits fellow [[The Pomily|Pomily]] member Rare Rooba just fine! This [[Magical Monsters|Magical Monster]] is a major 'Picsie (the DJ's fan club) and wishes it could attend every concert held in [[Clubbox]]. Alas, [[Cruv'laapht|Cruv'laapht's]] position in the upper atmosphere makes that a challenge, so the Rare Rooba has to settle for spacing out with homemade tie-dye, and playing along to the greatest hits with its trusty bow.|Monster Bio}}
+
+==Description==
+'''Rare Rooba''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Epic Clavavera]] and [[Adult Plixie]] on November 1st, 2023 during [[Version History#Version 4.1.0|Version 4.1.0]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 1 hour, and 30 minutes long. As a Rare Monster, Rare Rooba has a rather good Coin production.
+
+On [[Magical Nexus]], Rare Rooba is obtained by Transposing by spending 20 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 19 hours, 30 minutes long. Unlike Psychic Island, Rare Rooba does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Rooba''' can be bred the same way as a Common [[Rooba]]. The following combinations are:
+{{BreedingCombo|Flowah|Theremind|Top}}
+{{BreedingCombo/Entry|Bonkers|Kayna}}
+{{BreedingCombo/Entry|Yuggler|Potbelly|End}}
+Any kind of breeding attempt which includes a Common Rooba may fail, and give a Rare Rooba  as a result instead of the Common Rooba. This includes all of the breeding combinations that cannot ever work in the usual way. In particular:
+{{BreedingCombo|Gloptic|Rooba}}
+''(Best choice, very small chance of getting a [[Gloptic]], can also result in a [[Hairionette]] if available)''
+{{BreedingCombo|Rooba|Potbelly}}
+''(Good choice, if [[Potbelly]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]], and you can check the game frequently to retry the combination)''
+{{BreedingCombo|Rooba|Toe Jammer}}
+''(If [[Toe Jammer]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]], chance of getting [[Gloptic]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Rooba and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Rooba is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|Rare Rooba|Rooba|9||Sweetstreamz Tree|23||Beeyoot Tree|8||Elmenco Stump|13|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rare Rooba|'Picsie Perfect|SummerSong}}||30 {{Diamonds}}||56,250 {{Coins}}<br>6 {{Shards}}||July 9th, 2025<br>{{Version|4.8.4}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|14|17|21|24|28|8,691
+|22|27|33|38|44|13,657
+|34|42|51|59|68|21,106
+|45|56|67|78|90|27,934
+|56|70|84|98|112|34,762
+|67|83|100|117|134|41,590
+|78|97|145|136|156|48,418
+|90|112|135|157|180|55,867
+|101|126|151|176|202|62,695
+|112|140|168|196|224|69,523
+|123|153|184|215|246|76,351
+|134|167|201|234|268|83,179
+|146|182|219|255|292|90,628
+|157|196|235|274|314|97,456
+|168|210|252|294|336|104,375
+|176|220|264|308|352|109,594
+|183|228|274|320|366|113,934
+|188|235|282|329|376|117,193
+|192|240|288|336|384|119,584
+|194|242|291|339|388|120,899
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|1|Adult Blasoom|1|Adult Syncopite|1|Adult Scaratar|1|Adult Plixie|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Rooba is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareRoobaIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareRooba.gif|[[Mute]]d Rare Rooba
+Rare Rooba Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Rooba Release Promo.png|Release Promo
+</gallery>
+===Parodies===
+<gallery>
+The Life of a Showgirl Music Parody.jpg|A ''[[wikipedia:The Life of a Showgirl|The Life of a Showgirl]]'' parody: The Life of a Monster
+</gallery>
+
+==Notes==
+*Rare Rooba was the first Rare Psychic Triple Elemental.
+*Rare Rooba came out the same time as [[Adult Plixie]]; furthermore, Adult Plixie requires one rare [[Fire Element]] Triple to ascend, and Rare Rooba fits those requirements. Additionally, Adult Plixie requires two Common [[Rooba|Roobas]], along with the other Common [[Psychic Element|Psychic Elementals]] on [[Psychic Island]].
+**A similar situation occurred with the release of [[Rare Knucklehead]] and [[Adult Furnoss]].
+* Rare Rooba was the first Rare Magical to receive a Costume, as well as the first Rare Monster overall to receive a Costume before its Common counterpart.
+*The text on the shirt of Rare Rooba's 'Picsie Perfect costume says "There's a lot going on at the moment" in [[Monstrous]], which is a reference to Taylor Swift's "Not a lot going on at the moment" shirt.
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[Category:Psychic Island]]
+[[Category:Magical Nexus]]
+[[Category:Psychic Element]]
+[[Category:Fire Element]]
+[[Category:Plant Element]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Monsters with Families]]
+[[Category:3 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Руба#Редкая]]

@@ -1,0 +1,153 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Plant
+|element2              = Earth
+|element3              = Cold
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2015-01-02
+|release version       = 1.3.1
+|island(s)             = {{IslandsList|Plant Island|Earth Island|Gold Island|Mirror Plant Island|Mirror Earth Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 1 x 1
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Clamble|Crumpler Tree|Harpsitree|Piney Tree}}
+|liked by              = {{LikesList|Oaktopus|Pango}}
+|buying price gem      = 65
+|buying price starpower= 2,500
+|discount price starpower= '''50% Off:'''<br>1,250
+|selling price coin    = 48,750
+|costumes              = {{CostumesList|On a LARP}}
+|placement xp          = 10,000
+|monster names         = {{List|infobox=True|Bink|Eyeso|Gammi|Getti|Guuz|Hektor|Hubb|Hyasynth|Mimm|Mooshu|Ókunn|Philtor|Sebaschun|Thunily|Wuffle|Xandar}}
+|first discovered      = Jenni.althaus
+|regular version       = {{Imagelink|Clamble}}
+|epic version          = {{Imagelink|Epic Clamble}}
+|composer version      = {{Imagelink|Rare Clamble|Composer}}
+}}
+{{Quote|The feathered Rare Clambles perceive themselves as the destined protectors of the Monster realm (although what the Monster realm needs protection from, no one is sure). They forge and fortify their cast-off plates into pieces of armor they don to appear more formidable. In truth, their bark is worse than their bite, and it could be that these Monsters just enjoy dressing up.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Rare Monsters|Rare Monster]]. It was added on January 2nd, 2015, during [[version 1.3.1]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding or by purchasing from the [[StarShop]]. Its breeding combination is the same as its Common variant. By default, its breeding time is 15 hours and 30 minutes long. Although a Rare Monster, {{PAGENAME}} still does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Clamble]]. The possible combinations are:
+{{BreedingCombo|Drumpler|Potbelly|Top}}
+{{BreedingCombo/Entry|Furcorn|Noggin}}
+{{BreedingCombo/Entry|Shrubb|Mammott|End}}
+Any kind of breeding attempt which includes a Common [[Clamble]] may fail, and give a Rare Clamble as a result instead of the Common Clamble. This includes all of the breeding combinations that can't ever work in the usual way. 
+In particular:
+{{BreedingCombo|Clamble|Entbrat|Top}}
+{{BreedingCombo/Entry|Clamble|Quarrister|End}}
+''(Could result in a [[Ghazt]]/[[Humbug]])''
+{{BreedingCombo|Noggin|Clamble}}
+''(Best choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or an [[Celestials|Celestial]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Clamble|9||Crumpler Tree|19||Harpsitree|14||Piney Tree|13|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|On a LARP|SummerSong}}||30 {{Diamonds}}||56,250 {{Coins}}||July 12th, 2023<br>{{Version|3.9.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|11|13|16|19|22|2,340
+|17|21|25|29|34|3,743
+|27|33|40|47|54|5,616
+|36|45|54|63|72|7,487
+|45|56|67|78|90|9,360
+|53|66|79|92|106|11,232
+|62|77|93|108|124|13,103
+|72|90|108|126|144|14,976
+|81|101|121|141|162|16,847
+|90|112|135|157|180|18,720
+|98|122|147|171|196|20,592
+|107|133|160|187|214|22,463
+|117|146|175|204|234|24,336
+|126|157|189|220|252|26,207
+|135|168|202|236|270|28,080
+|141|176|211|246|282|29,484
+|147|183|220|257|294|30,663
+|151|188|226|264|302|31,583
+|154|192|231|269|308|32,214
+|156|195|234|273|312|32,537
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Tympa|4|Rare Maulch|2|Rare Poewk|1|Rare Scargo|1|Rare Monculus|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Glaishur|1|Adult Blasoom|1|Adult Torrt|1}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareClambleIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareClamble.gif|[[Mute]]d Rare Clamble
+Rare Clamble Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Clamble Release Promo.png|Release Promo
+Christmas 2014 Rare Reprise Sale Promo.jpg|Teaser (bottom right)
+Rare Trio Rare Quibble, Clamble, Barrb.png|Rare Trio featuring Rare Quibble, Clamble, and Barrb
+Rare Trio Promo (Epic Barrb Teaser).png|Rare Trio featuring Rare Quibble, Clamble, and Barrb (Epic Barrb teaser)
+Sticker 123 (Summery Stickers).png|Sticker 123 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Clamble.jpg|[[Meet the Monsters]]
+Rare Clamble Forging Its Armor.png|Rare Clamble forging its armor
+Rare Clamble Dueling Rare Bowgart.jpg|Rare Clamble dueling with [[Rare Bowgart]]
+Rare Clamble Dueling Epic Clamble.jpg|Rare Clamble dueling with Epic Clamble
+Rare Clamble Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*Rare Clamble was the first Monster to be released in 2015.
+**It used to be the Monster that released earliest in a year out of any Monster in the original game, releasing on the 2nd of January, though it was then beaten by a day by [[Adult Hornacle]], who released on January 1st, 2024.
+*Rare Clamble, along with [[Rare Quibble]], was teased in a special holiday Rare Reprise image in 2014.
+*The feathers on Rare Clamble's back is most likely from the feathers of the original concept for [[Mimic]], the Quint-Element Natural Monster.
+
+{{Navbox Monsters|Natural|Triple|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Earth Island]]
+[[Category:Plant Island]]
+[[Category:Gold Island]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Plant Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:StarShop]]
+[[ru:Раковица#Редкая]]
+[[Category:Monsters with Costumes]]

@@ -1,0 +1,162 @@
+{{Infobox Monster
+|title                    = Epic Barrb
+|image                    = Epic Barrb.png
+|element1                 = Air
+|element2                 = Plant
+|element3                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|Epic Barrb}}
+|msm portrait             = Epic Barrb
+|release date             = 2024-04-10
+|release version          = 4.2.0
+|island(s)                = {{IslandsList|Fire Haven|Amber Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|Epic Barrb|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Re|Phangler|Rootitoot|Sneyser|Whaddle|Freed Thing|Kab's Wax|Striking Bulbs}}
+|buying price gem         = 750
+|unlock price key         = 7
+|unlock price relic       = 24
+|selling price coin       = 562,500
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Aruhm|Barrboldii|Kewty|Mallodurooz|Meijerie|Nauxia|Pewwtrice|Precious|Rafelesia|Soomatri}}
+|first discovered         = SuperCart9
+|regular version          = {{Imagelink|Barrb}}
+|rare version             = {{Imagelink|Rare Barrb}}
+}}
+{{Quote|Look no further than the [[Epic Monsters|Epic forms]] of [[Barrb]] and [[Epic Flowah|Flowah]] for irrefutable evidence of the two Monsters' genetic connection. Building upon the efflorescence of its [[Rare Barrb|Rare cousin]], the Epic Barrb is practically one big flower. Externally, the Monster is overall less pointy, but the 'sharpness' of this species is still intact - it just attacks the sense of smell, instead of touch. A pungent odor that calls to mind the worst cooking you've ever had is released from its forehead and elbows, and even if you plug your nose, you'll still be affected. Sensing an opportunity, the Epic Barrb holds occasional raffles where the prize is a specialized noseguard that blocks out the odor (that only this [[Fire Monsters|Fire Monster]] knows how to craft). That way, Monsters still have the opportunity to socialize with it... Justice for Barrb!|Monster Bio}}
+
+==Description==
+'''Epic Barrb''' is a Triple-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Fire Haven]] and [[Amber Island]]. It was added alongside [[Epic Flowah]] and [[Epic Jellbilly]] on April 10th, 2024, during [[version 4.2.0]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Floogull]] and [[Shrubb]]. By default, its breeding time is 1 day and 15 hours long. As a Fire Triple-Elemental, Epic Barrb has a fairly high Coin production, though [[Tring]] is recommended. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, Epic Barrb can only be obtained by successfully evolving a [[Barrb]] or a [[Rare Barrb]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 15 hours long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Barrb''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an Epic Barrb.
+{{BreedingCombo|Floogull|Shrubb}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|Epic Barrb|Re|10|{{LikesIslands|Fire Haven}}|Phangler|9|{{LikesIslands|Amber Island}}|Rootitoot|9|{{LikesIslands|Amber Island}}|Sneyser|9|{{LikesIslands|Amber Island}}|Whaddle|9|{{LikesIslands|Amber Island|mystery=true}}|Freed Thing|14|{{LikesIslands|Fire Haven}}|Kab's Wax|16|{{LikesIslands|Fire Haven}}|Striking Bulbs|25|{{LikesIslands|Fire Haven|mystery=true}}}}
+
+''Note: On [[Amber Island]], all of Epic Barrb's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Epic Barrb's happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Fire Haven====
+{{IncomeTable|Coins
+|20|25|30|35|40|10,824
+|31|38|46|54|62|17,009
+|49|61|73|85|98|26,287
+|64|80|96|112|128|34,791
+|80|100|120|140|160|43,296
+|96|120|144|168|192|51,801
+|111|138|166|194|222|60,305
+|129|161|193|225|258|69,583
+|144|180|216|252|288|78,087
+|160|200|240|280|320|86,592
+|176|220|264|308|352|95,097
+|191|238|286|334|382|103,601
+|209|261|313|365|418|112,879 
+|224|280|336|392|448|121,383
+|240|300|360|420|480|130,002
+|252|315|378|441|504|136,502
+|262|327|393|458|524|141,907
+|270|337|405|472|540|145,966
+|275|343|412|481|550|148,943
+|278|347|417|486|556|150,582
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.46|3.08|3.69|4.31|4.92|3
+|2.64|3.30|3.96|4.62|5.28|3
+|2.73|3.42|4.10|4.79|5.46|3
+|2.82|3.53|4.23|4.94|5.64|3
+|2.93|3.66|4.40|5.12|5.85|3
+|3.03|3.80|4.55|5.31|6.06|4
+|3.14|3.92|4.71|5.49|6.27|4
+|3.24|4.05|4.86|5.67|6.48|4
+|3.36|4.20|5.04|5.88|6.72|4
+|3.47|4.34|5.21|6.06|6.93|4
+|3.59|4.49|5.39|6.28|7.18|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|5
+|3.98|4.97|5.97|6.97|7.96|5
+|4.13|5.16|6.2|7.23|8.26|5
+|4.26|5.32|6.39|7.45|8.52|5
+|4.41|5.51|6.61|7.72|8.82|5
+|4.58|5.72|6.87|8.02|9.16|5
+|4.73|5.91|7.09|8.28|9.46|5
+|4.89|6.11|7.34|8.56|9.78|5
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Pixolotl|1|Epic Maulch|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicBarrbIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicBarrb.gif|[[Mute]]d Epic Barrb
+EpicBarrbEvolution.gif|[[Evolution]] animation
+Epic Barrb Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Flowah and Epic Barrb Release Promo.png|Release Promo
+Rare Trio Promo (Epic Barrb Teaser).png|Teaser in a Rare Trio promotion
+</gallery>
+===Other===
+<gallery>
+Epic Barrb Teaser.gif|Teaser
+</gallery>
+
+==Notes==
+*Epic Barrb was teased in a Rare Trio promotion that featured [[Rare Barrb|its Rare variant]], [[Rare Quibble]], and [[Rare Clamble]] two days before its release.
+*Epic Barrb was the first Triple-Element Epic [[Fire Monsters|Fire Monster]] to release on [[Fire Haven]].
+**Oddly enough, it was released after the last Triple-Element Epic Fire Monster on [[Fire Oasis]], [[Epic Woolabee]].
+*Epic Barrb and [[Epic Flowah]] are the first and only Epic Fire Monsters to release in pairs in a Quintessence.
+**It being released in pairs was first teased in the [[Eggs-Travaganza]] 2024 Monster-Handler Short, where one of the drawings on [[Blabbit|Blabbit's]] bulletin board says two for one, written in [[Monstrous]].
+*Epic Barrb's design is based on the [[wikipedia:Rafflesia|Rafflesia]], a genus of parasitic flowering plants that are known for their awful odor, just like the [[Monsters|Monster]] according to its bio. 
+**The Monster's hosting of raffles is a pun on the flower's name.
+*Epic Barrb and Epic Flowah were the first two Epic Monsters from the same class to release together since [[Epic Quarrister]] and [[Epic Oaktopus]].
+**However, Epic Barrb and Epic Flowah were the first two Epic Monsters to release on the same Breeding Island ([[Fire Haven]]) since [[Epic Mammott]] and [[Epic Potbelly]].
+*Epic Barrb, [[Epic Flowah]], and [[Epic Jellbilly]] were the first three Epic Monsters to all release at once.
+*Epic Barrb has certain traits that resemble [[Flowah]], namely the large flower around its head.
+*The line "Justice for Barrb" in Epic Barrb's bio references the event "Justice for Barb" in ''[[wikipedia:Stranger_Things|Stranger Things]]''.
+**Coincidentally, the [[w:c:strangerthings:The Demogorgon|Demogorgon]] monster that killed [[w:c:strangerthings:Barbara Holland|Barb]] in ''[[wikipedia:Stranger_Things|Stranger Things]]'' has a face resembling a [[wikipedia:Rafflesia|Rafflesia]], just like Barrb's design.
+
+{{Navbox Monsters|Fire|Triple|Epic}}
+[[Category:Fire Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Air Element]]
+[[Category:Plant Element]]
+[[Category:Fire Element]]
+[[Category:Fire Haven]]
+[[Category:Amber Island]]
+[[Category:Epic Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Vocalist Monsters]]
+[[ru:Колючка#Эпическая]]

@@ -1,0 +1,99 @@
+{{Infobox Monster
+|title                 = Rare Tympa
+|image                 = Rare Tympa.png
+|element1              = Electricity
+|class                 = Rare
+|subclass              = Supernatural Monsters{{!}}Supernatural
+|msm portrait          = Rare Tympa
+|release date          = 2023-07-12
+|release version       = 3.9.3
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 2 x 2
+|selling price coin    = 2,648,523
+|negative polarity from= Rare Thwok
+|positive polarity from= Rare Poewk
+|negative polarity to  = Rare Blipsqueak
+|positive polarity to  = Rare Gheegur
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox}}
+|unlock price key      = 14
+|fill price gem        = 2,300
+|fill price wildcard   = 64
+|limit                 = 3
+|monster names         = See [[Tympa]]
+|first discovered      = LemonadeKat
+|regular version       = {{Imagelink|Tympa}}
+|epic version          = {{Imagelink|Epic Tympa}}
+}}
+{{Quote|First unveiled while the stars of Immortal Jolt shone overhead, Rare Tympa's aesthetic is a perfect match for the blue, gloomy tones of Wublin Island and its surrounding Electrical storm. But there's no arguing that that hairdo is perfect for all seasons.|Monster Bio}}
+
+==Description==
+Rare Tympa is a [[Rare Monsters|Rare]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Rare Incisaur]] on July 12th, 2023, during [[version 3.9.3]]. As a Rare Wublin, it is obtained by evolving an awakened Common [[Tympa]] by spending 14 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Rare Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+Rare Tympa is obtained by evolving its Common variant using 14 Keys ({{Keys}}). Then, you will be able to fill up the Wublin again, using eggs of the Rare variants of the Common Monster. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Rare Shellbeat|3|Rare Pummel|4|Rare Clamble|4|Rare T-Rox|4|Rare Drumpler|8}}
+{{DiamondFilling|Rare Wublin|2,300|64}}
+
+==Income==
+{{IncomeHeader/Wublin|rare|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Rare Tympa is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Rare Tympa's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|31.50%
+|31.23%
+|29.66%
+|7.61%
+|762
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Rare Thwok|Rare Poewk|Rare Blipsqueak|Rare Gheegur}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareTympaIdle.gif|[[Idle Animations|Idle animation]]
+RareTympaEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedRareTympa.gif|[[Mute]]d Rare Tympa
+Rare Tympa Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Tympa Release Promo.png|Release Promo
+State of Shock 2023 Sale Promo (Rare Tympa).png|”State of Shock” promotion
+</gallery>
+
+===Other===
+<gallery>
+Rare Tympa Reveal.png|Rare Tympa revealed in the SummerSong 2023 Monster-Handler short
+</gallery>
+
+==Notes==
+*Each Rare Wublin's design ties into a current event in the [[Monster World]]. Rare Tympa's design and bio reference [[Galvana|Immortal Jolt]], and possibly also the design of the [[SummerSong|Clubbox]], as it released in July 2023.
+*With the release of [[Rare Gheegur]], Rare Tympa was the first Rare Wublin to have both of its polarities and both Rare Wublins whose polarities are affected by it to be added to the game. The second was [[Rare Astropod]] with [[Rare Bona-Petite]]'s release.
+
+{{Navbox Monsters|Supernatural|Rare}}
+[[Category:Supernatural Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[ru:Литавр#Редкий]]

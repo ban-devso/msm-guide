@@ -1,0 +1,130 @@
+{{Infobox Monster
+|title                 = Bleatnik
+|image                 = Bleatnik.png
+|egg                   = {{Egg|Bleatnik}}
+|msm portrait          = Bleatnik
+|release date          = 2022-10-05
+|release version       = 3.7.1
+|available             = Level 12
+|island(s)             = {{IslandsList|Mythical Island}}
+|beds required         = 4
+|element1              = Dream
+|element2              = Mythical
+|class                 = Mythical
+|size                  = 2x2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|G'joob|Macho Monument|Harmonorb Holder|Wubbox Stockpile}}
+|liked by              = {{LikesList|Rare Bleatnik|Epic Strombonin|Epic Cranchee}}
+|buying price gem      = 750
+|discount price gem    = '''50% Off:'''<br>375
+|selling price coin    = 562,500
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Amnose|Barakka|Bergsgin|Brovidae|Burrows|Casey|Cassidy|Hunckie|Kerrouac|Shamwaa|Skox|Takin}}
+|first discovered      = Rias
+|rare version          = {{Imagelink|Rare Bleatnik}}
+|epic version          = {{Imagelink|Epic Bleatnik}}
+}}
+{{Quote|Picture yourself in a boat on a river, with [[Hummatite]] trees and star-spangled skies… that's reportedly the setting that appeared in the [[Plant Island|Plant]] [[Mythical Monsters|Mythical's]] imagination when it first envisioned the Bleatnik. This [[Mythical Monsters|Dreamythical]] has inherited [[G'joob|its counterpart's]] love of napping and snoozing, and spends the majority of its time lost in delightful reveries of its own. In these reveries, the Monster describes cavorting and frolicking in fields of strawberries - although on closer inspection, they might be Halleberries. When it is awake, the Bleatnik loves to gurgle forth a transcendental vocal line that harkens back to its psychedelic origins - just be careful around its unusually serrated beak as it shudders open and closed.|Monster Bio}}
+
+==Description==
+'''Bleatnik''' is a [[Mythical Monsters|Dreamythical]] Monster exclusive to [[Mythical Island]]. It was added on October 5th, 2022, during [[version 3.7.1]]. It is best obtained by breeding [[Cataliszt]] and [[G'joob]]. By default, its breeding time is 1 day and 3 hours long. Bleatnik has a decent Coin production compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island. The [[Goals|Goal]] for placing your first Bleatnik rewards the player with 10 Diamonds ({{Diamonds}}).
+
+==Song==
+[[File:Bleatnik Memory Sample.mp3]]
+
+Voice actor: [[Tom Meikle]]<ref>https://youtu.be/NqaDQvzqKoE?si=K8xeHC7JWur0GwaR</ref>
+
+Bleatnik sings in an eerie soft-like bleating voice, as its second track is harmonizing with Yawstrich.
+
+Bleatnik goes "ooh-la-lay."
+
+{{VSTHeader}}
+'''Effects'''
+
+VST: Soundtoys Tremolator
+
+==Breeding==
+To breed Bleatnik, you will need to breed [[Cataliszt]] and [[G'joob]]. Note that it is not a 100% success rate, but the chances ''can'' be increased with [[Wishing Torch]]es.
+{{BreedingCombo|Cataliszt|G'joob|note=Can also result in an [[Epic Strombonin]] or [[Epic Knurv]] if any are available}}
+
+==Likes==
+{{MonsterLikes|Bleatnik|G'joob|9||Macho Monument|23||Harmonorb Holder|18||Wubbox Stockpile|20|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Bleatnik|Rare Bleatnik||Epic Strombonin||Epic Cranchee}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|10,005
+|16|20|24|28|32|15,722
+|25|31|37|43|50|24,298
+|33|41|49|57|66|32,159
+|41|51|61|71|82|40,020
+|49|61|73|85|98|47,881
+|57|71|85|99|114|55,742
+|66|82|99|115|132|64,318
+|74|92|111|129|148|72,179
+|82|102|123|143|164|80,040
+|90|112|135|157|180|87,901
+|98|122|147|171|196|95,762
+|107|133|160|187|214|104,338
+|115|143|172|201|230|112,199
+|123|153|184|215|246|120,165
+|129|161|193|225|258|126,173
+|134|167|201|234|268|131,169
+|138|172|207|241|276|134,920
+|141|176|211|246|282|137,672
+|143|178|214|250|286|139,186
+}}
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+BleatnikIdle.gif|[[Idle Animations|Idle animation]]
+MutedBleatnik.gif|[[Mute]]d Bleatnik
+Bleatnik Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Bleatnik Release Promo.jpg|Release Promo
+Sticker 86 (Winter Stickerland).png|Sticker 86 (Winter Stickerland)
+</gallery>
+
+===Concept Art===
+<gallery>
+Enchantling Concept Art.png|Concept Art, which originated as an early version of [[Enchantling]].
+</gallery>
+
+===Other===
+<gallery>
+Pop Quiz - Bleatnik (10.8.22).jpg|Bleatnik presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Bleatnik's name seems to be derived from the words "bleat" and "beatnik."
+*The first sentence of its bio is a parody of the opening lyric of the Beatles' song "Lucy in the Sky With Diamonds," and "Strawberry Fields Forever," also by the Beatles, is referenced later in its bio.
+**Interestingly, Bleatnik's creator, [[G'joob]], gets its name from, and is partially inspired by, '''another''' Beatles song, "I Am the Walrus."
+*Bleatnik's bio seems to reference actress Halle Berry.
+**It also references the retired Big Blue Bubble game [[Greatfruit Grove]], with the Halleberry Tree and Fruit.
+*Like other Dreamythicals, Bleatnik's income at level 1 is 10,005 Coins ({{Coins}}), which is a reference to its release date.
+*Unlike other Dreamythicals, Bleatnik's bio does not explain why it looks the way it does. [[Sporerow]] also shares this trait.
+*For unknown reasons, Bleatnik was unobtainable on Steam upon release, and only became available 2 days later on October 7th, 2022.
+*Unlike most Monsters, if not all, Bleatnik's idle animation has no rhythm. This may be a reference to the nonconformist nature of beatniks.
+*Bleatnik was originally designed as concept art for the [[Magical Sanctum]] quad [[Enchantling]], before later being reused on Mythical Island.
+
+{{Navbox Monsters|Mythical|Double}}
+[[Category:2x2 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Double Element Monsters]]
+[[Category:Dream Element]]
+[[Category:Endemic Monsters]]
+[[Category:Mythical Element]]
+[[Category:Mythical Island]]
+[[Category:Common Monsters]]
+[[Category:Mythical Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Блеяник]]

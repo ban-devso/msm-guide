@@ -1,0 +1,227 @@
+{{Infobox Monster 
+|title              = Epic Hoola
+|image              = Epic Hoola.png 
+|element1           = SummerSong
+|class              = Epic
+|subclass           = Seasonal
+|egg                = {{Egg|Epic Hoola}}
+|msm portrait       = Epic Hoola
+|release date       = 2019-07-17
+|release version    = 2.3.0
+|available          = Level 9
+|island(s)          = {{IslandsList|Air Island|Earth Island|Gold Island|Seasonal Shanty|Mirror Air Island|Mirror Earth Island}}
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Beach Chair|Granular Castle|Hut of a Thousand Perfumes|Hot Tub}}
+|buying price gem   = '''Air/Earth:'''<br>1,000
+|buying price gem 2 ='''Seasonal:'''<br>1,225
+|selling price coin = 750,000
+|costumes           = {{CostumesList|Derby Queen}}
+|placement xp       = 220,000
+|monster names      = {{List|infobox=True|BassFlop|BlubbStepp|CoachOola|DeeYay|EeDeeEmmEssEmm|Hool4|Hoolex|PieDye|Yello|YipLo}}
+|first discovered   = Chris (#4)
+|regular version    = {{Imagelink|Hoola}}
+|rare version       = {{Imagelink|Rare Hoola}}
+}}
+{{Quote|Everyone's raving about this tie-dye raver! Epic Hoola is a world-renowned DJ that hosts the raddest parties this side of [[The Seam|the Seam]] - especially at its usual stomping ground, [[Clubbox]]. Only the hippest Monsters with an ear to [[Earth Island|the ground]]  ([[Air Island|or sky!]]) turn up at Epic Hoola's legendary secret shows. Whether it's your first time at Clubbox or your fiftieth, one thing's for sure: any shindig with this Epic Seasonal is bound to be the best. Night. EVER!|Monster Bio}}
+
+==Description==
+'''Epic Hoola''' is an [[Epic Monsters|Epic]] Seasonal Monster that celebrates the [[SummerSong]] season and is found on [[Air Island]], [[Earth Island]], [[Seasonal Shanty]], and [[Gold Island]]. It was added on July 17th, 2019, during [[version 2.3.0]]. As an Epic Seasonal Monster, it is only available at certain times. It is best obtained by breeding, which the combination varies from island to island. By default, its breeding time is 21 hours and 20 minutes long. Although Epic Hoola does not have a good Coin production when collecting once per day, when collecting multiple times it can rival [[Earth Island#Strategy|other Monsters]] such as Ethereals or Quad-elements.
+
+Epic Hoola can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with a Schmoochle and Yool. Epic Hoola has the best coin production compared to the [[Seasonal Shanty#Strategy|other Monsters]].
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Hoola''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Hoola is different for each island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Hoola.
+{{BreedingCombo|header=True|island=Air Island|Riff|Fwog|Top|note=May result in an [[Epic Yawstrich]] if available}}
+{{BreedingCombo/Entry|island=Earth Island|Quarrister|Dandidoo}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Schmoochle|Yool|End|note=May result in a [[Carillong]]. Can also result in a [[Rare Carillong]] if available}}
+Note that unlike most Quad + Double combinations on the Natural Islands, Epic Seasonal combinations also have a chance of resulting in a Quad.
+
+===Availability===
+{{Availability|Epic Seasonal}}
+
+====Secret Shows availability during SummerSong====
+Unlike how other [[Epic Monsters|Epic]] [[Seasonal Monsters|Seasonals]] were made available during their Seasonal Event, Epic Hoola was randomly made available several unannounced times for a short period of time (between 2 to 12 hours) during the "Secret Show" promotion since Epic Hoola's release in 2019. The community has gathered around to write data points on every time Epic Hoola was made available during the promotion.
+<gallery type="slideshow" widths="200" position="center">
+SummerSong 2021 Epic Hoola Sale Promo.jpg|2021 "Secret Shows" promotion
+SummerSong 2024 Secret Shows Sale Promo.jpg|2024 "Secret Shows" promotion
+SummerSong 2025 Secret Shows Sale Promo.jpg|2025 "Secret Shows" promotion
+SummerSong 2026 Secret Shows Sale Promo.jpg|2026 "Secret Shows" promotion
+</gallery>
+
+;'''SummerSong 2026'''
+*'''Note''': During SummerSong, Epic Hoola appeared randomly without prior notice for short lengths of time. This is an incomplete list of reported appearances:
+**From 11:00 to 17:00 July 15th
+**From 08:00 to 20:00 July 16th
+**From 05:00 to 11:00 July 21st
+**From 08:00 July 24th to 05:00 July 25th
+**From 17:00 July 26th to 05:00 July 27th
+**From 11:00 July 30th to 11:00 August 3rd (Farewell Tour sale)
+
+;'''SummerSong 2025'''
+*'''Note''': During SummerSong, Epic Hoola appeared randomly without prior notice for short lengths of time. This is an incomplete list of reported appearances:
+**From 05:00 to 17:00 July 12th
+**From 11:00 to 17:00 July 14th
+**From 17:00 July 16th to 02:00 July 17th
+**From 08:00 to 14:00 July 18th
+**From 11:00 July 24th to 11:00 July 28th (Farewell Tour sale)
+
+;'''SummerSong 2024'''
+*'''Note''': During SummerSong, Epic Hoola appeared randomly without prior notice for short lengths of time. This is an incomplete list of reported appearances:
+**From 14:00 to 20:00 July 17th
+**From 17:00 July 20th to 02:00 July 21st
+**From 08:00 to 11:00 July 23rd
+**From 14:00 to 23:00 July 25th
+**From 05:00 to 11:00 July 27th
+**From 14:00 to 17:00 July 27th
+**From 20:00 July 29th to 05:00 July 30th
+
+;'''SummerSong 2023'''
+*'''Note''': During SummerSong, Epic Hoola appeared randomly without prior notice for short lengths of time. This is an incomplete list of reported appearances:
+**From 11:00 to 17:00 July 14th
+**From 14:00 July 17th to 08:00 July 18th
+**From 08:00 to 20:00 July 22nd
+**From 15:00 July 26th to 06:00 July 27th
+**From 11:00 to 21:00 July 30th
+
+;'''SummerSong 2022'''
+*'''Note''': During SummerSong, Epic Hoola appeared randomly without prior notice for short lengths of time. This is an incomplete list of reported appearances: 
+**From 18:00 July 22nd to 15:00 July 23rd
+**From 12:00 July 26th to 21:00 July 26th
+**From 21:00 July 28th to 06:00 July 29th
+** From 15:00 July 31st to 12:00 August 1st
+**From 15:00 August 4th to 15:00 August 8th (Hoop the Hoop sale)
+
+;'''SummerSong 2021'''
+*'''Note''': During SummerSong, Epic Hoola appeared randomly without prior notice for short lengths of time. This is an incomplete list of reported appearances: 
+**From 21:00 July 23th to 16:00 July 24th
+**From 16:00 July 27th to 04:00 July 28th
+**From July 31st to August 1st
+**From August 5th to 01:00 August 7th
+**From August 9th to 16:00 August 10th
+
+;'''SummerSong 2020
+*'''Note''': During SummerSong, Epic Hoola appeared randomly without prior notice for short lengths of time. This is an incomplete list of reported appearances: 
+**From 16:00 July 18th to 16:00 July 19th
+**From 13:00 to 19:00 July 22nd
+**From 03:00 to 10:00 July 27th
+** From 19:00 July 31st to 10:00 August 1st
+**From 19:00 August 7th to 12th
+
+;'''SummerSong 2019'''
+*'''Note''': During SummerSong, Epic Hoola appeared randomly without prior notice for short lengths of time. This is an incomplete list of reported appearances:
+** From 19:00 July 17th to 19:00 July 19th
+** From 12:00 to 18:00 on July 23rd
+** From 04:00 July 27th to 04:00 July 29th
+**From 20:00 to 22:00 on July 31st
+**From 16:00 August 4th to 16:00 August 5th
+**From 17:00 August 8th to 04:00 August 9th
+**From 13:00 August 12th to 19:00 August 13th
+**From 19:00 August 17th to 19:00 August 19th
+
+All times are in UTC.
+
+==Likes==
+{{MonsterLikes|Epic Hoola|Beach Chair|9||Granular Castle|9||Hut of a Thousand Perfumes|9||Hot Tub|9|{{LikesIslands|mystery=true}}}}
+
+''Note: All of Epic Hoola's likes are only obtainable for a limited time.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic Hoola|Derby Queen|SummerSong}}
+|Purchase the Gold Pack or All Packs<br>50 {{Diamonds}} afterwards
+|91,750 {{Coins}}
+|July 15th, 2026<br>{{Version|5.5.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|5,400
+|14|17|21|24|28|8,486
+|22|27|33|38|44|13,115
+|29|36|43|50|58|17,358
+|36|45|54|63|72|21,601
+|43|53|64|75|86|25,844
+|50|62|75|87|100|30,087
+|58|72|87|101|116|34,716
+|65|81|97|113|130|38,959
+|72|90|108|126|144|43,202
+|79|98|118|138|158|47,445
+|86|107|129|150|172|51,688
+|94|117|141|164|188|56,317
+|101|126|151|176|202|60,560
+|108|135|162|189|216|64,860
+|113|141|169|197|226|68,103
+|117|146|175|204|234|70,800
+|120|150|180|210|240|72,825
+|122|152|183|213|244|74,311
+|123|153|184|215|246|75,128
+}}
+
+===Feeding Monsters===
+The feeding for an Epic Hoola is the same as its common and rare counterparts.
+{{Feeding|10|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicHoolaIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicHoola.gif|[[Mute]]d Epic Hoola
+Epic Hoola Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Hoola Release Promo.png|Release Promo
+Epic Hoola (Dropped Hoop).png|Epic Hoola dropping its hula hoop on [[Gold Island]]
+Epic Hoola Twitch Stream Promo.png|Epic Hoola Twitch message
+Epic Hoola Last Chance Sale Promo (July 2019).png|Epic Hoola final call message
+Sticker 130 (Summery Stickers).png|Sticker 130 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+SummerSong 2019 - Epic Hoola Reveal.png|Epic Hoola's reveal in the SummerSong 2019 [[Trailers|trailer]].
+SummerSong 2020 - Hoolas in Pools.png|Hoolas dancing in pools in the SummerSong 2020 trailer.
+</gallery>
+
+==Notes==
+*It was revealed in the [https://www.youtube.com/watch?v=mQKQQ-gZumg trailer] for [[SummerSong]] 2019.
+*Epic Hoola was released exactly when [[Epic Shellbeat]]'s debut breeding promotion ended.
+*It seems to play around with its hoop when it sings, more than its common and rare counterparts. 
+**On [[Air Island]], it holds the hoop, then throws it above its head.
+**On [[Earth Island]], it holds the hoop parallel to it, jumps through the hoop, then back out.
+**On [[Gold Island]], it accidentally drops its hoop and then uses its foot to kick it back up.
+**On [[Seasonal Shanty]], it holds its hoop up to its face & poses.
+*Its Breeding/Incubation times are shorter than that of its Common and Rare Counterparts.
+*Epic Hoola was the last Epic Seasonal with a non-unique egg design, as all other Rares & previous Epics got one in version 2.3.2.
+*Epic Hoola was the last Epic Core Seasonal to be introduced to [[Seasonal Shanty]]. Epic Hoola arrived on Seasonal Shanty during SummerSong 2022 alongside its Rare counterpart.
+*Epic Hoola has the shortest breeding time of any Epic Core Seasonal, at 21 hours and 20 minutes.
+*Both of the Natural Doubles in Epic Hoola's breeding combinations are Monsters [[PomPom]] likes.
+
+{{Navbox Monsters|Seasonal|Core|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Air Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:1 Bed]]
+[[ru:Хула#Эпическая]]

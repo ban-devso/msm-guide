@@ -1,0 +1,157 @@
+{{Infobox Monster
+|title              = Xyster
+|image              = <gallery>
+Xyster.png|Idle
+Xyster (Playing).png|Playing
+</gallery>
+|element1           = Psychic
+|element2           = Bone
+|class              = Magical
+|egg                = {{Egg|Xyster}}
+|msm portrait       = Xyster
+|release date       = 2021-04-07
+|release version    = 3.1.0
+|available          = Level 9 
+|island(s)          = {{IslandsList|Magical Sanctum}}
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Clackula|Eerie Remains|Jarhead|Guitree}}
+|liked by           = {{LikesList|Clackula|Carillong|Rare Xyster}}
+|buying price gem   = 200
+|selling price shard= 100
+|costumes           = {{CostumesList|Koi With Me}}
+|placement xp       = 50,000
+|monster names      = {{List|infobox=True|Bethoon|Bhanting|Boodini|Creskin|Derren|Laskell|Maccha|Salum|Uri|Yevgeniya}}
+|first discovered   = Sky
+|rare version       = {{Imagelink|Rare Xyster}}
+}}
+{{Quote|''Are you thinking what we're thinking? Chances are the Xyster is thinking it too - its elaborate antlers attract and retain nearby thoughts for the [[Magical Monsters|Magical Monster]] to examine at its leisure. It bears a striking resemblance to [[Ghazt|another occupant]] of the [[Pocket Dimension]], and might be the descendant of ancient transplants from [[Ethereal Island|a neighboring isle]]. Recent discoveries in the Monster World may have identified the '[[Epic Ghazt|missing link]]' in its evolution... speaking of links, the Xyster absolutely loves to swat at and coddle its caudal vertebrae to produce mind-bending melodies for all to enjoy.''|Monster Bio}} 
+
+==Description==
+'''Xyster''' (/ˈzɪs.tɚ, ˈzis-/ ''zis-ter, zees-'') is a Double-Element [[Magical Monsters|Magical Monster]] exclusive to [[Magical Sanctum]]. It was added alongside [[Knucklehead]] and [[Frondley]] on April 7th, 2021, during [[version 3.1.0]]. It is best obtained by breeding [[Clackula]] and [[Theremind]]. By default, its breeding time is 20 hours long. As a Double-Elemental, Xyster does not have a high Shard production. The [[Goals|Goal]] for placing your first Xyster rewards the player with 3 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample: [[File:Xyster Memory Sample.mp3]]
+
+Instrument: Guzheng
+
+Xyster plays a sound similar to the guzheng, the Chinese zither.
+
+{{VSTHeader}}
+VST: PLAY<br>
+Sound library: EastWest Silk<br>
+Preset: Guzheng KS Elements<br>
+Articulation: Sus Vib
+
+==Breeding==
+'''Xyster''' can be bred using a combination of the [[Psychic]] and [[Bone]] elements. Possible combination(s):
+{{BreedingCombo|Theremind|Clackula}}
+
+Attempting to breed a Double-Element Magical Monster cannot guarantee the desired Monster. Occasionally, its parents may be the result instead.
+
+Xyster can also be bred in a breeding failure. Some combinations that result in a Xyster in a breeding failure include:
+{{BreedingCombo|Xyster|Enchantling|Top}}
+{{BreedingCombo/Entry|Xyster|Rare Xyster|End}}
+(Best choices, 100% chance of a Xyster if Rare Xyster is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Fluoress|G'day}}
+{{UsedInBreeding/Entry|Fluoress|Rare G'day}}
+{{UsedInBreeding/Entry|Floot Fly|Larvaluss}}
+{{UsedInBreeding/Entry|Floot Fly|Rare Larvaluss}}
+{{UsedInBreeding/Entry|Knucklehead|Enchantling}}
+{{UsedInBreeding/Entry|Knucklehead|Rare Enchantling}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Xyster|Clackula|9||Eerie Remains|14||Jarhead|21||Guitree|16|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Xyster|Clackula||Carillong||Rare Xyster|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Xyster|Koi With Me|Crescendo Moon}}||20 {{Diamonds}}||4 {{Shards}}||January 31st, 2024<br>{{Version|4.1.3}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|2|2|3|3|4|25
+|2|3|4|5|6|39
+|4|5|6|7|8|60
+|5|6|7|8|10|79
+|7|8|10|12|14|98
+|9|11|13|15|18|117
+|10|12|15|17|20|136
+|12|15|18|21|24|157
+|13|16|19|22|26|176
+|14|17|21|24|28|195
+|15|18|22|26|30|214
+|16|20|24|28|32|233
+|17|21|25|29|34|254
+|18|22|27|31|36|273
+|19|23|28|33|38|292
+|20|25|30|35|40|307
+|21|26|31|36|42|319
+|22|27|33|38|44|328
+|22|27|33|38|44|335
+|22|27|33|38|44|339
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+XysterIdle.gif|[[Idle Animations|Idle animation]]
+MutedXyster.gif|[[Mute]]d Xyster
+Xyster Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Stickers===
+<gallery>
+Sticker 39 (Sticker Symphony).png|Sticker 39 (Sticker Symphony)
+Sticker 109 (Stick(l)er for Detail).png|Sticker 109 (Stick(l)er for Detail)
+Sticker 32 (Winter Stickerland).png|Sticker 32 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Garfield Comic Parody (Page 1).jpg|A [[wikipedia:Garfield|Garfield]] parody before Xyster's family was given a name. (1/3)
+Garfield Comic Parody (Page 2).jpg|(2/3)
+Garfield Comic Parody (Page 3).jpg|(3/3)
+</gallery>
+
+==Notes==
+*Xyster's name may come from the real world object of the same name, an instrument used for scraping bones. The name also sounds like the word "zither", referencing the instrument being a Chinese zither, a Guzheng.
+*Xyster was first teased on the [[Eggs-Travaganza]] 2021 loading screen.
+**However, on the Steam version of My Singing Monsters, the Xyster teaser was changed to be [[Rare Jeeode]], as that version would remain at [[version 3.0.1]] at the time of Magical Sanctum's release.
+*Xyster would wink after the game finished loading on the [[version 3.1.0]] loading screen.
+*According to [https://www.youtube.com/live/SuBZpxDwk8o?t=1052&si=Iiaf2l0fB_zsdiSh Episode 5 of Fandemonium], Xyster has two acceptable pronunciations (one rhyming with "Easter" and one rhyming with "sister".
+*Xyster is related to the Single-Element [[Ethereal Monsters|Ethereal]], [[Ghazt]]. They're both part of a family group known as the '[[Ghazkin]].'
+*During one point of the song, Xyster's jaw turns brown for a fraction of a second. Its bottom lip is also affected by this when it opens its mouth.
+
+{{Navbox Monsters|Magical|Double}}
+[[Category:Magical Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Double Element Monsters]]
+[[Category:Psychic Element]]
+[[Category:Bone Element]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Endemic Monsters]]
+[[Category:2 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Змеитца]]
+[[Category:Common Monsters]]

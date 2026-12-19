@@ -1,0 +1,230 @@
+{{Infobox Monster
+|title                 = Thwok
+|image                 = <gallery>
+Thwok.png|Active
+Thwok (Inactive).png|Inactive
+</gallery>
+|release date          = 2016-03-24
+|release version       = 1.4.0
+|msm portrait          = Thwok
+|available             = Level 13
+|island(s)             = {{IslandsList|Wublin Island}}
+|beds required         = N/A
+|element1              = Electricity
+|class                 = Supernatural
+|subclass              = Wublin
+|size                  = 2 x 2
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=7}}
+|negative polarity from= Zuuker
+|positive polarity from= Dermit
+|negative polarity to  = Tympa
+|positive polarity to  = Maulch
+|buying price coin     = 17,000
+|fill price gem        = 750
+|fill price wildcard   = 25
+|selling sleeping      = 12,750
+|selling awake         = 851,752
+|placement xp          = 1
+|monster names         = {{List|infobox=True|Grymth|Pathwick|Tham|Thampthon|Thoosie|Thrum|Thwangle|Thynthia|Tungle|Twangle|Vikath}}
+|first discovered      = Frosty@Arihina
+|rare version          = {{Imagelink|Rare Thwok}}
+|epic version          = {{Imagelink|Epic Thwok}}
+}}
+{{Quote|Thwoks may be easily tongue-tied when trying to vocalize, but the length of their tongue is fundamental to performing their soulful tune. With designated bands for gustation of any kind, it composes savoury bass lines that fuse sound and taste in a multi-sensory experience.|Monster Bio}}
+
+==Description==
+'''Thwok''' is a [[Supernatural Monsters|Supernatural Monster]] exclusive to [[Wublin Island]]. It was added alongside [[Zynth]], [[Poewk]], [[Brump]], and [[Dwumrohl]] on March 24th, 2016, during [[version 1.4.0]]. Thwok is obtained by being purchased in the [[Market]] for 17,000 Coins ({{Coins}}) as an inactive statue, which can be woken up by zapping all required Monster Eggs into it. It has a decent currency production compared to other Wublins. The [[Goals|Goal]] for placing your first Thwok rewards the player with 17,000 Experience ({{XP}}).
+
+==Song==
+[[File:Thwok Memory Sample.mp3]]
+
+Instrument: Double bass
+
+Performer: [[Sam Clark|Sam Clark's]] father (Steve Clark)
+
+Thwok's song sounds like a double bass being played in pizzicato (plucking).
+
+{{VSTHeader}}
+;Beta sound
+VST: HALion<br>
+Sound library: HS SE Pro<br>
+Preset: Acoustic Bass VX
+
+==Powering Up==
+The allotted time to fill a Thwok in order to activate is 7 days. If the inventory is not completed in the time the Thwok resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Shellbeat|1|Deedge|1|Quarrister|1|Riff|1|Entbrat|1|Spunge|4|PomPom|4|Bowgart|4|Quibble|4|Furcorn|4}}
+{{DiamondFilling|Wublin|750|25}}
+
+==Income==
+{{IncomeHeader/Wublin|wublin|2x2}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Thwok is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Thwok's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|33.30%
+|32.69% 
+|29.58%
+|4.43%
+|4,081
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency_Type_Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Zuuker|Dermit|Tympa|Maulch}}
+
+==Strategy==
+:''The following section details strategy for powering up Poewk, for general strategy that can apply to any Monster, see [[Zapping#Strategy]]''
+Thwok can be powered up with up to Earth Island unlocked. It can be powered up faster with more Islands unlocked, with [[Bonus Breeding Structure]]s, or [[Enhanced Breeding Structure]]s. 
+
+The following strategy require zapping Eggs twice per day, once in the morning and once at night.
+
+The following strategy is the best for players that don't have Bonus Breeding Structures or [[Mirror Islands]]. It requires all Islands up to Earth Island.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="4"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Pre-breeding
+!style="text-align:center"|Day 1
+!style="text-align:center"|Night 1
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|size=50px}}
+|{{EggLink|Bowgart|2|size=50px}}
+|{{EggLink|Bowgart|size=50px}}<br>{{EggLink|Furcorn|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Deedge|size=50px}}
+|{{EggLink|Spunge|2|size=50px}}
+|{{EggLink|Bowgart|size=50px}}<br>{{EggLink|Furcorn|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Riff|size=50px}}
+|{{EggLink|PomPom|2|size=50px}}
+|{{EggLink|Quibble|2|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|size=50px}}
+|{{EggLink|Spunge|2|size=50px}}
+|{{EggLink|Quibble|2|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Quarrister|size=50px}}
+|{{EggLink|PomPom|2|size=50px}}
+|{{EggLink|Furcorn|2|size=50px}}
+|}
+
+===Advanced Strategy===
+If you have unlocked the mirror islands, as well as having the bonus breeding structure on every island, you can easily pre-breed all the monsters required, meaning you no longer have to worry about the timer at all. Note that this strategy requires you to prebreed a [[Deedge]] on [[Shugabush Island]]. Since Shugabush Island breeding is unreliable, the strategy assumes that you can only breed on it once.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center"
+!colspan="2"|
+|-
+!style="text-align:center"|Island
+!style="text-align:center"|Prebreeding
+|-
+|{{IslandLink|Plant Island}}
+|{{EggLink|Entbrat|size=50px}}<br>{{EggLink|Bowgart|size=50px}}
+|-
+|{{IslandLink|Cold Island}}
+|{{EggLink|Spunge|size=50px}}<br>{{EggLink|Bowgart|size=50px}}
+|-
+|{{IslandLink|Air Island}}
+|{{EggLink|Riff|size=50px}}<br>{{EggLink|PomPom|size=50px}}
+|-
+|{{IslandLink|Water Island}}
+|{{EggLink|Shellbeat|size=50px}}<br>{{EggLink|Spunge|size=50px}}
+|-
+|{{IslandLink|Earth Island}}
+|{{EggLink|Quarrister|size=50px}}<br>{{EggLink|PomPom|size=50px}}
+|-
+|{{IslandLink|Fire Oasis}}
+|{{EggLink|Quibble|2|size=50px}}
+|-
+|{{IslandLink|Light Island}}
+|{{EggLink|Furcorn|2|size=50px}}
+|-
+|{{IslandLink|Shugabush Island}}
+|{{EggLink|Deedge|size=50px}}
+|-
+|{{IslandLink|Mirror Plant Island}}
+|{{EggLink|Bowgart|2|size=50px}}
+|-
+|{{IslandLink|Mirror Cold Island}}
+|{{EggLink|Spunge|2|size=50px}}
+|-
+|{{IslandLink|Mirror Air Island}}
+|{{EggLink|PomPom|2|size=50px}}
+|-
+|{{IslandLink|Mirror Water Island}}
+|{{EggLink|Quibble|2|size=50px}}
+|-
+|{{IslandLink|Mirror Earth Island}}
+|{{EggLink|Furcorn|2|size=50px}}
+|}
+
+==Gallery==
+===In-Game===
+<gallery>
+ThwokIdle.gif|[[Idle Animations|Idle animation]]
+ThwokWakingUp.gif|[[Waking Up]]
+MutedThwok.gif|[[Mute]]d Thwok
+Thwok Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+RedDotInThwok'sTongue.jpg|Red dot on Thwok's tongue
+Wublin Island Release Promo.jpg|Wublin Island Release Promo featuring Thwok among other Monsters
+</gallery>
+
+===Concept Art===
+<gallery>
+Thwok Concept Art.png|Concept art
+</gallery>
+
+===Merchandise===
+<gallery>
+Wake Up The Wublins Thwok T-Shirt.jpg|T-shirt
+Commonwealth Thwok Plush Prototype.webp|Unreleased Commonwealth plush
+</gallery>
+===Other===
+<gallery>
+Thelfie.png|Thwok advertising the game's Instagram
+Parents Day.jpeg|Parents Day
+Thwok (Jammer Splash).png|Jammer Splash
+</gallery>
+
+==Notes==
+*Thwok's name is derived from the onomatopoeia of the same name for plucking a string (pizzicato).
+*When it releases its tongue, a red dot can often be seen for a brief moment where it was being held. This is likely a rigging dot used to assist in the animation process. This was later fixed in an unknown update.
+*Thwok is the first and only Wublin to be used as an avatar in [[Jammer Splash]].
+*After [[Creepuscule]], Thwok is the second most playing Wublin, as it is only idle before the second half of the final measure.
+*Thwok’s appearance, as well as the requirement for [[PomPom]] eggs to wake it up, has made some believe it may be a part of [[The Pomily]]. 
+**However, due to Big Blue Bubble's listing of the official Pomily members in various places (noticeably excluding Thwok), as well as the confirmation that [[Wubbox]] had created every one of the Wublins itself, this has since been disproven.
+*Thwok is the only Monster on Wublin Island to play a stringed instrument.
+*The lowest note in Thwok's track (a low E flat/D sharp) requires tuning the E string on a double bass down a half step.
+*On March 29th, 2016, BBB posted an animated GIF with some [https://m.facebook.com/story.php?story_fbid=760763397358335&id=277649252336421 "more research on the Wublins"], consisting of some trivia about the first set of five Wublins. The facts for Thwok are:
+**Easily tongue-tied.
+**Can perceive five tastes: sweet, sour, salty, groovy, and jazzy.
+**Tungsten tuning pegs are corrosion-resistant.
+*The description for Thwok shirts on Amazon<ref>https://www.amazon.com/My-Singing-Monsters-Wake-Wublins-Thwok-T-shirt/dp/B07PLJ12DB?th=1&customId=B0752XS9NL&customizationToken=MC_Assembly_1%23B0752XS9NL&psc=1</ref> contains what is likely an earlier draft of its bio, with the only difference being the pluralization of the word "tongue". (but the length of their ''tongues'' [...])
+
+==References==
+<references />
+
+{{Navbox Monsters|Supernatural}}
+[[Category:Supernatural Monsters]]
+[[Category:Electricity Element]]
+[[Category:Common Monsters]]
+[[Category:Wublin Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[ru:Твок]]

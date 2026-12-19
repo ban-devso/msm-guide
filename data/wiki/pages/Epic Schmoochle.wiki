@@ -1,0 +1,142 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Season of Love
+|class              = Epic
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2019-02-13
+|release version    = 2.2.6
+|available          = Level 9
+|island(s)          = {{IslandsList|Air Island|Gold Island|Seasonal Shanty|Mirror Air Island}}
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Chokkolit Fountain|Luff-Balloons|Gargle-oyle|Curious Cultivar}}
+|buying price gem   ='''Air:'''<br>1,000
+|buying price gem 2 = '''Seasonal:'''<br>1,225
+|selling price coin = 750,000
+|costumes           = {{CostumesList|Best Friend Bedecked}}
+|placement xp       = 220,000
+|monster names      = {{List|infobox=True|BonBonNClyde|CocoLaite|Doscocos|ExOh|Faundew|Gump|Kewpidd|Luvdwun|RachelNRoss|Rhom'anze}}
+|first discovered   = IntheM00D
+|regular version    = {{Imagelink|Schmoochle}}
+|rare version       = {{Imagelink|Rare Schmoochle}}
+}}
+{{Quote|Epic Schmoochle is dripping with sickly-sweet feelings of love and adoration - it's a wonder it doesn't get toothaches! This pair unabashedly indulges in PDA, whispering sweet nothings to one another and stealing quick smooches wherever it goes. Other Monsters may find it a bit nauseating, but nothing can come between these saccharine sweethearts!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] Seasonal Monster that celebrates the [[Season of Love]] holiday and is found on [[Air Island]], [[Seasonal Shanty]], and [[Gold Island]]. It was added on February 13th, 2019, during [[version 2.2.6|version 2.2.6]]. As an Epic Seasonal Monster, it is only available at certain times across all islands. It is best obtained by breeding [[Riff]] and [[Quibble]]. By default, its breeding time is 22 hours and 14 minutes long. Although {{PAGENAME}} does not have good coin production when collecting once per day, when collecting multiple times it can rival [[Air Island#Strategy|other Monsters]] such as Ethereals or Quad-Elements.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Punkleton]] and [[Hoola]]. {{PAGENAME}} has a decent coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Air Island|Riff|Quibble|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Punkleton|Hoola|End|note=May result in a [[Jam Boree]]. Can also result in a [[Rare Jam Boree]] if available}}
+Note that unlike most Quad + Double combinations on the Natural Islands, Epic Seasonal combinations also have a chance of resulting in a Quad.
+===Availability===
+{{Availability|Epic Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Chokkolit Fountain|9||Luff-Balloons|9||Gargle-oyle|9||Curious Cultivar|9|{{LikesIslands|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes are only obtainable for a limited time.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic Schmoochle|Best Friend Bedecked|Season of Love}}||Purchase the Gold Pack or All Packs<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||February 11th, 2026<br>{{Version|5.2.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 11| 13| 16| 19| 22| 5,712
+| 17| 21| 25| 29| 34| 8,976
+| 26| 32| 39| 45| 52|13,872
+| 34| 42| 51| 59| 68|18,360
+| 42| 52| 63| 73| 84|22,848
+| 50| 62| 75| 87|100|27,336
+| 58| 72| 87|101|116|31,824
+| 67| 83|100|117|134|36,720
+| 75| 93|112|131|150|41,208
+| 83|103|124|145|166|45,696
+| 91|113|136|159|182|50,184
+| 99|123|148|173|198|54,672
+|108|135|162|189|216|59,568
+|116|145|174|203|232|64,056
+|124|155|186|217|248|68,604
+|130|162|195|227|260|72,034
+|135|168|202|236|270|74,887
+|139|173|208|243|278|77,029
+|142|177|213|248|284|78,600
+|144|180|216|252|288|79,465
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicSchmoochleIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicSchmoochle.gif|[[Mute]]d Epic Schmoochle
+Epic Schmoochle Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Schmoochle Release Promo.png|Release Promo
+Sticker 70 (Winter Stickerland).png|Sticker 70 (Winter Stickerland)
+</gallery>
+===Parodies===
+<gallery>
+Wonka Film Parody.jpg| A ''[[wikipedia:Wonka (film)|Wonka]]'' parody: Epic Schmoochle
+</gallery>
+===Other===
+<gallery>
+Epic Schmoochle Reveal.png|Epic Schmoochle's reveal
+Epic Schmoochle with Villager Parody.jpg|Epic Schmoochle with a villager from ''[[wikipedia:Animal Crossing|Animal Crossing]]''.
+</gallery>
+
+==Notes==
+*Most [[Epic Monsters|Epic]] [[Seasonal Monsters|Seasonals]] have a max income at Level 20 that is 1.5 times as much as their common variant. However, {{PAGENAME}} has a max income twice as large as the [[Schmoochle|common Schmoochle]]. This may be so it has a similar [[Coins|Coin]] maximum per bed as the other [[Seasonal Monsters|Seasonals]].
+*{{PAGENAME}} was first revealed in 2019's Season of Love trailer.
+*Its chest with the heart imprinted onto it resembles the Season of Love Rock decorations.
+*When it first released, there was a glitch that made Schmoochles on Gold Island play their Air Island track instead.
+*All names for the {{PAGENAME}} only come from the community's names from the {{PAGENAME}} Naming Contest. It ended on February 8th, 2019 with winners announced during the [[My Singing Monsters Live]] stream. The [https://x.com/SingingMonsters/status/1094279910586310660 formal list of winners was made available on social media] and listed below:
+**RachelNRoss by Caterina Cox
+**Faundew by Karen Robinson
+**ExOh by Jack Turner
+**Luvdwun by Jake
+**Doscocos by Marisa Lyn
+**Rhom'Anze by Kimberly Tattersfield
+**CocoLaite by TheGhaztFan
+**Kewpidd by Brendan Chuuster
+**Gump by Kayla Kujkowski
+**BonBonNClyde by Larry Mantic
+
+{{Navbox Monsters|Seasonal|Core|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Air Island]]
+[[Category:Gold Island]]
+[[Category:Single Element Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:2 Beds]]
+[[ru:Поцелщик#Эпический]]
+[[Category:Monsters with Costumes]]

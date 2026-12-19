@@ -1,0 +1,122 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = <gallery>
+Rare Knucklehead.png|Idle
+Rare Knucklehead (Playing).png|Playing
+</gallery>  
+|element1           = Light
+|element2           = Faerie
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-01-30<br>2024-01-31 (first availability)
+|release version    = 4.1.3
+|island(s)          = {{IslandsList|Magical Sanctum}}
+|available          = Level 9
+|beds required      = 2
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Knucklehead|Star Rocks (Magical Sanctum)|Directions to Nowhere|Macho Monument}}
+|liked by           = {{LikesList|Floot Fly}}
+|buying price gem   = 300
+|selling price shard= 200
+|placement xp       = 50,000
+|monster names      = {{List|infobox=True|Addazahr|Bawlder|Burbur|Faerun|Horax|Maggris|Pernicon|Quanlos|Thaey|Yahcha}}
+|first discovered   = Mewtwo150
+|regular version    = {{Imagelink|Knucklehead}}
+|epic version={{Imagelink|Epic Knucklehead}}}}
+{{Quote|While its trademark fists remain unchanged, the Rare Knucklehead's exposed tissue sheds some light on the true nature of this pure Magical's morphology. What has the semblance of a wooden mask is actually the Monster's outer skeleton, or cuticle, and behind it lies its true soft-bodied appearance, antennae… and a surprising third eye, capable of limited divination. Wait a minute - this [[Light Element|Light]]-[[Faerie Element|Faerie]] hybrid has a [[Bone Element|Bony]] exterior and [[Psychic Element|Psychic]] ability? Roll a perception check to try and figure out what's going on.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added alongside [[Rare Fleechwurm]] and [[Adult Furnoss]] on January 30th, 2024 during [[Version History#Version 4.1.3|Version 4.1.3]], though it was not obtainable until January 31st, 2024. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 2 hours, and 30 minutes long. Although a Rare Monster, {{PAGENAME}} still does not have high Shard production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' can be bred the same way as a Common [[Knucklehead]]. The combination is:
+{{BreedingCombo|Fluoress|Floot Fly}}
+
+Any kind of breeding attempt which includes a Common Knucklehead may fail, and give a {{PAGENAME}} as a result instead of the Common Knucklehead. This includes all of the breeding combinations that cannot ever work in the usual way.
+In particular:
+{{BreedingCombo|Knucklehead|Enchantling}}
+''(Best choice, 100% chance of a Knucklehead if [[Epic Floot Fly]] is unavailable.)''
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a {{PAGENAME}} is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Knucklehead|9||Star Rocks|12||Directions to Nowhere|9||Macho Monument|23|{{LikesIslands|mystery=true}}|starrocks=Magical Sanctum}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|30
+|5|6|7|8|10|47
+|8|10|12|14|16|73
+|11|13|16|19|22|97
+|14|17|21|24|28|121
+|17|21|25|29|34|145
+|20|25|30|35|40|169
+|23|28|34|40|46|195
+|26|32|39|45|52|219
+|29|36|43|50|58|243
+|32|40|48|56|64|267
+|35|43|52|61|70|291
+|38|47|57|66|76|317
+|41|51|61|71|82|341
+|44|55|66|77|88|365
+|46|57|69|80|92|383
+|48|60|72|84|96|398
+|49|61|73|85|98|409
+|50|62|75|87|100|417
+|51|63|76|89|102|422
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Furnoss|2|Adult Scaratar|2|Adult Loodvigg|2}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], {{PAGENAME}} is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareKnuckleheadIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareKnucklehead.gif|[[Mute]]d Rare Knucklehead
+Rare Knucklehead Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Knucklehead Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Rare Knucklehead (2.3.24).jpg|Rare Knucklehead presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was added to the [[Book of Monsters]] on Tuesday, January 30th, 2024, making it the only Rare Magical that was not added to the game on a Wednesday.
+*{{PAGENAME}}'s bio references the idea of making a "Perception Check," alluding to the popular tabletop-RPG game [https://en.wikipedia.org/wiki/Dungeons_%26_Dragons Dungeons and Dragons]. This also references the [[Knucklehead|common counterpart]]'s love of tabletop-RPGs.
+*{{PAGENAME}}'s bio mentions the idea of it “swapping elements”, being a [[Light Element|Light]]-[[Faerie Element|Faerie]] Hybrid with the physical elements of [[Psychic Element|Psychic]] and [[Bone Element|Bone]]. This is seemingly the first Monster to be stated as such, not counting the intended ones such as the [[Celestials]] or [[Epic Wubbox]].
+*{{PAGENAME}} came out the same time as [[Adult Furnoss]]; furthermore, Adult Furnoss requires 2 rare [[Light Element]] Doubles to ascend, and {{PAGENAME}} is one of the only 2 that was out upon the first available ascension of Adult Furnoss (with the other being [[Rare Gob]]). It can be theorized {{PAGENAME}} specifically was added to allow players more possibilities when ascending.
+
+{{Navbox Monsters|Magical|Double|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Magical Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Light Element]]
+[[Category:Faerie Element]]
+[[Category:Magical Sanctum]]
+[[Category:Endemic Monsters]]
+[[Category:2 Beds]]
+[[ru:Тыдыщ#Редкий]]

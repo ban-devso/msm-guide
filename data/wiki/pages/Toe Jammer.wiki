@@ -1,0 +1,302 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Toe Jammer
+|image               = Toe Jammer.png
+|element1            = Water
+|class               = Natural
+|egg                 = {{Egg|Toe Jammer}}
+|msm portrait        = Toe Jammer
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|The Colossingum|Gold Island|Fire Oasis|Psychic Island|Bone Island|Tribal Island|Composer Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Psychic Island|Mirror Bone Island}}
+|available           = Level 4
+|beds required       = 1
+|size                = 2 x 2
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Furcorn|Pummel|Riff||Whaddle|Flowah|Uuduk|Directions to Nowhere|Wild Bagpipe|Hollow Log}}
+|liked by            = {{LikesList|Furcorn|Pummel|Riff|Flowah|Woolabee|Uuduk|Rare Toe Jammer|Rare Noggin|Rare Mammott|Rare Potbelly|Rare Tweedle|Rare Kayna}}
+|buying price coin   = 250
+|buying price coin 2 = '''Composer:'''<br>2,000
+|buying price gem 3  = '''Colossingum:'''<br>25
+|selling price coin  = 187
+|selling price coin 2= '''Composer:'''<br>1,500
+|costumes            = {{CostumesList|Socks of Splendor|Folly Roger|Pad Hair Day|1derland Cream|Slippery when Iced|Frosty the Toe Mon|Bow Glamor|Floral Fascinator}}
+|placement xp        = 125
+|monster names       = {{List|infobox=True|Bluuurp|Bubbles|Chortle|Cranford|Dooiah|Glob|Jebbles|Jiggles|Mumbloo|Nixie|Skwoosh|Splooosh|Tahoe|Toesy|Tootsie|Zarya}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Toe Jammer}}
+|epic version        = {{Imagelink|Epic Toe Jammer}}
+|dawn of fire version= {{Imagelink/DoF|Toe Jammer|Young}}
+|composer version    = {{Imagelink|Toe Jammer|Composer}}
+|karaoke version     = {{Imagelink|Toe Jammer|Karaoke}}
+}}
+{{Quote|While Toe Jammers may appear fragile, these rubbery [[Water Element|Water elementals]] are very tough. Toe Jammers sing of liquid wonders: [[Glubbers|deep sea leviathans]], crashing surf, flooded basements, and bubble tea!|Monster Bio}}
+
+==Description==
+'''Toe Jammer''' is a Single-Element Monster of the [[Water Element]], and is first unlocked in the game's tutorial. It is obtained by purchasing from the Market for 250 Coins ({{Coins}}). By default, its incubation time is 1 minute long. As a Single-Elemental, Toe Jammer does not have a high Coin production. The [[Goals|Goal]] for placing your first Toe Jammer rewards the player with 200 Coins ({{Coins}}) and 175 Experience ({{XP}}). Additionally, placing a Toe Jammer on [[Gold Island]] for the first time rewards the player with 1,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:Toe Jammer Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]]
+
+Toe Jammer's contribution to its Island's song is always some variation of the sound "doo."  On [[Air Island]], its song consists of some extra syllables, making it closer to a sound of "ba-doo-wap" or "doo-doo." Toe Jammer's vocal range spans from F#2 to G#3, making its voice a bass voice.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Plant Island|size=80px}}<br>[[Plant Island]]
+|
+* '''Track 1:''' G, G G, Ab, G G
+|}
+Commas indicate when a Monster stops singing in the middle of their track.
+
+==Breeding==
+{{Main|Breeding}}
+Being a Single-Elemental Natural, Toe Jammer has no specific breeding combination. Instead, it must be purchased in the [[Market]] at level 4 for 250 Coins ({{Coins}}). After a Toe Jammer is owned, another Toe Jammer may be bred as a result of breeding failure while trying to breed a Toe Jammer with another Monster that isn't a Natural Single Elemental. Although any other Monster may be used, combinations using a Quad-Elemental will result in a Toe Jammer 100% of the time. Examples of this include:
+{{BreedingCombo|Entbrat|Toe Jammer|Top}}
+{{BreedingCombo/Entry|Deedge|Toe Jammer}}
+{{BreedingCombo/Entry|Riff|Toe Jammer}}
+{{BreedingCombo/Entry|Shellbeat|Toe Jammer}}
+{{BreedingCombo/Entry|Sneyser|Toe Jammer}}
+{{BreedingCombo/Entry|Gloptic|Toe Jammer}}
+{{BreedingCombo/Entry|Plinkajou|Toe Jammer|End}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant; and much like most Rares, a Toe Jammer can breed with its Rare variant, which will always result in another Toe Jammer. However, it works the same as if using a Quad-Elemental, therefore never resulting in another Rare Toe Jammer.
+{{BreedingCombo|Toe Jammer|Rare Toe Jammer}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Doubles -->
+{{UsedInBreeding/Entry|Noggin|Fwog}}
+{{UsedInBreeding/Entry|Noggin|Rare Fwog}}
+{{UsedInBreeding/Entry|Mammott|Maw}}
+{{UsedInBreeding/Entry|Mammott|Rare Maw}}
+{{UsedInBreeding/Entry|Potbelly|Oaktopus}}
+{{UsedInBreeding/Entry|Potbelly|Rare Oaktopus}}
+{{UsedInBreeding/Entry|Tweedle|Quibble}}
+{{UsedInBreeding/Entry|Tweedle|Rare Quibble}}
+{{UsedInBreeding/Entry|Kayna|Phangler}}
+{{UsedInBreeding/Entry|Kayna|Rare Phangler}}
+{{UsedInBreeding/Entry|Theremind|Poppette}}
+{{UsedInBreeding/Entry|Theremind|Rare Poppette}}
+{{UsedInBreeding/Entry|Clackula|Denchuhs}}
+{{UsedInBreeding/Entry|Clackula|Rare Denchuhs}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Drumpler|T-Rox}}
+{{UsedInBreeding/Entry|Drumpler|Rare T-Rox}}
+{{UsedInBreeding/Entry|Shrubb|Pummel}}
+{{UsedInBreeding/Entry|Shrubb|Rare Pummel}}
+{{UsedInBreeding/Entry|Furcorn|Bowgart}}
+{{UsedInBreeding/Entry|Furcorn|Rare Bowgart}}
+{{UsedInBreeding/Entry|Pango|Congle}}
+{{UsedInBreeding/Entry|Pango|Rare Congle}}
+{{UsedInBreeding/Entry|Dandidoo|Spunge}}
+{{UsedInBreeding/Entry|Dandidoo|Rare Spunge}}
+{{UsedInBreeding/Entry|Cybop|Scups}}
+{{UsedInBreeding/Entry|Cybop|Rare Scups}}
+{{UsedInBreeding/Entry|Boskus|Wynq}}
+{{UsedInBreeding/Entry|Boskus|Rare Wynq}}
+{{UsedInBreeding/Entry|Glowl|Whaddle}}
+{{UsedInBreeding/Entry|Glowl|Rare Whaddle}}
+{{UsedInBreeding/Entry|Flowah|Rootitoot}}
+{{UsedInBreeding/Entry|Flowah|Rare Rootitoot}}
+{{UsedInBreeding/Entry|Bonkers|Tapricorn}}
+{{UsedInBreeding/Entry|Bonkers|Rare Tapricorn}}
+{{UsedInBreeding/Entry|Yuggler|Periscorp}}
+{{UsedInBreeding/Entry|Yuggler|Rare Periscorp}}
+{{UsedInBreeding/Entry|Stogg|Thrumble}}
+{{UsedInBreeding/Entry|Stogg|Rare Thrumble}}
+{{UsedInBreeding/Entry|Peckidna|Withur}}
+{{UsedInBreeding/Entry|Peckidna|Rare Withur}}
+{{UsedInBreeding/Entry|Hawlo|Banjaw}}
+{{UsedInBreeding/Entry|Hawlo|Rare Banjaw}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Clamble|Entbrat}}
+{{UsedInBreeding/Entry|Clamble|Rare Entbrat}}
+{{UsedInBreeding/Entry|Thumpies|Deedge}}
+{{UsedInBreeding/Entry|Thumpies|Rare Deedge}}
+{{UsedInBreeding/Entry|PomPom|Riff}}
+{{UsedInBreeding/Entry|PomPom|Rare Riff}}
+{{UsedInBreeding/Entry|Reedling|Shellbeat}}
+{{UsedInBreeding/Entry|Reedling|Rare Shellbeat}}
+{{UsedInBreeding/Entry|Woolabee|Sneyser}}
+{{UsedInBreeding/Entry|Woolabee|Rare Sneyser}}
+{{UsedInBreeding/Entry|Rooba|Gloptic}}
+{{UsedInBreeding/Entry|Rooba|Rare Gloptic}}
+{{UsedInBreeding/Entry|Uuduk|Plinkajou}}
+{{UsedInBreeding/Entry|Uuduk|Rare Plinkajou}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Toe Jammer|Furcorn|9|{{LikesIslands|Plant Island|Cold Island}}|Pummel|9|{{LikesIslands|Water Island}}|Riff|7|{{LikesIslands|Air Island}}|Whaddle|9|{{LikesIslands|Fire Oasis}}|Flowah|9|{{LikesIslands|Psychic Island}}|Uuduk|9|{{LikesIslands|Bone Island}}|Directions to Nowhere|9||Wild Bagpipe|7||Hollow Log|12|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Toe Jammer|Furcorn|{{LikesIslands|Plant Island|Cold Island}}|Pummel|{{LikesIslands|Plant Island|Water Island}}|Riff|{{LikesIslands|Air Island}}|Woolabee|{{LikesIslands|Fire Oasis}}|Flowah|{{LikesIslands|Psychic Island}}|Uuduk|{{LikesIslands|Bone Island}}|Rare Toe Jammer||Rare Noggin|{{LikesIslands|Plant Island|Air Island|Water Island|Bone Island}}|Rare Mammott|{{LikesIslands|Plant Island|Cold Island|Air Island|Fire Oasis}}|Rare Potbelly|{{LikesIslands|Plant Island|Cold Island|Water Island|Psychic Island}}|Rare Tweedle|{{LikesIslands|Cold Island|Air Island|Water Island|Fire Oasis}}|Rare Kayna|{{LikesIslands|Fire Oasis|Psychic Island|Bone Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Toe Jammer|Socks of Splendor}}||'''Full'''<br>30 {{Diamonds}}<br>100 {{Medals}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||October 9th, 2020<br>{{Version|3.0.1}}
+|-
+|{{Imagelink|Toe Jammer|Folly Roger}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||September 4th, 2020<br>{{Version|3.0.0}}
+|-
+|{{Imagelink|Toe Jammer|Flair Supply}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||January 8th, 2020<br>{{Version|3.0.3}}
+|-
+|{{Imagelink|Toe Jammer|Pad Hair Day}}||'''Full'''<br>52 {{Diamonds}}<br>'''Discounted'''<br>35 {{Diamonds}}||65,625 {{Coins}}||August 20th, 2021<br>{{Version|3.2.2}}
+|-
+|{{Imagelink|Toe Jammer|Slippery when Iced}}||'''Full'''<br>15 {{Diamonds}}<br>'''Discounted'''<br>10 {{Diamonds}}||18,750 {{Coins}}||April 3rd, 2025<br>{{Version|4.7.2}}
+|-
+|{{Imagelink|Toe Jammer|1derland Cream}}||Complete "In View" in [[Sticker Album|Summery Stickers]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||May 28th, 2026<br>{{Version|5.4.2}}
+|-
+|{{Imagelink|Toe Jammer|Frosty the Toe Mon|Festival of Yay}}||20 {{Diamonds}}||37,500 {{Coins}}||December 11th, 2024<br>{{Version|4.6.0}}
+|-
+|{{Imagelink|Toe Jammer|Bow Glamor|Season of Love}}||20 {{Diamonds}}||37,500 {{Coins}}||January 26th, 2022<br>{{Version|3.3.4}}
+|-
+|{{Imagelink|Toe Jammer|Floral Fascinator|Eggs-Travaganza}}||20 {{Diamonds}}||37,500 {{Coins}}||March 30th, 2022<br>{{Version|3.4.1}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 2| 2| 3| 3| 4| 30
+| 3| 3| 4| 5| 6| 48
+| 5| 6| 7| 8|10| 72
+| 6| 7| 9|10|12| 96
+| 8|10|12|14|16|120
+|10|12|15|17|20|144
+|11|13|16|19|22|168
+|13|16|19|22|26|192
+|14|17|21|24|28|216
+|16|20|24|28|32|240
+|18|22|27|31|36|264
+|19|23|28|33|38|288
+|21|26|31|36|42|312
+|22|27|33|38|44|336
+|24|30|36|42|48|360
+|25|31|37|43|50|378
+|26|32|39|45|52|393
+|26|32|39|45|52|404
+|27|33|40|47|54|413
+|27|33|40|47|54|417
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Astropod|10|Dwumrohl|8|Blipsqueak|4}}
+{{ZappingEggs|Celestials|Hornacle|50|Vhamp|50|Loodvigg|30|Syncopite|30|Plixie|25|Galvana|10}}
+{{ZappingEggs|Vessels|end=True|Kayna|10}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+ToeJammerIdle.gif|[[Idle Animations|Idle animation]]
+MutedToeJammer.gif|[[Mute]]d Toe Jammer
+Toe Jammer Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+1derland Sweetheart & Cream Avatar.png|The avatar of Toe Jammer and [[Deedge]] in their 1derland Costumes.
+</gallery>
+===Stickers===
+<gallery>
+Sticker 63 (Sticker Symphony).png|Sticker 63 (Sticker Symphony)
+Sticker 42 (Winter Stickerland).png|Sticker 42 (Winter Stickerland)
+Sticker 74 (Winter Stickerland).png|Sticker 74 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Toe Jammer Concept Art.png|Early version of Toe Jammer
+Toe Jammer Board Game Concept Art Promo Card.png|Ditto
+Sticker 42 (Winter Stickerland).png|Sticker 42 (Winter Stickerland)
+</gallery>
+===Merchandise===
+<gallery>
+Toe Jammer T-Shirt.jpg|T-shirt
+Toe Jammer Ate Christmas T-Shirt.jpg|Toe Jammer Ate Christmas T-shirt
+Commonwealth Toe Jammer Plush.jpg|Commonwealth plush
+PlayMonster Toe Jammer and Directions To Nowhere Figures.jpg|PlayMonster Toe Jammer and Directions to Nowhere figures
+Clear Waters Toe Jammer Phone Case.jpg|Phone case
+Youtooz Toe Jammer Plush.webp|Youtooz plush
+Youtooz Toe Jammer and Maw Plush Teaser.png|Youtooz plush teaser
+</gallery>
+===Parodies===
+<gallery>
+Slime Rancher Video Game Parody.png|A ''[[wikipedia:Slime Rancher|Slime Rancher]]'' parody: Slime Jammer
+Cuphead Video Game Parody (August 2021).png|A ''[[wikipedia:Cuphead|Cuphead]]'' parody: Scuphead
+Kool-Aid Jammers Drink Parody.png|A ''[[wikipedia:Kool-Aid|Kool-Aid Jammers]]'' parody: Kool-Aid Toe Jammers
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Toe Jammer.jpg|[[Meet the Monsters]]
+Toe Jammer Board Game Promo Card (Flair Supply).png|Promo Card
+Toe Jammer Board Game Promo Card (Colossingum).png|Promo Card 2
+Toe Jammer (Jammer Splash).png|Jammer Splash
+World Water Day.png|World Water Day
+Toe Jammer Board Game Concept Art Promo Card 2.png|Promo Card with concept art
+Toe Jammer (Furcorn's Jelly Dreams).png|Furcorn's Jelly Dreams artwork
+Toe Jammer iOS sticker.gif|Confused Toe Jammer (iOS sticker)
+Toe Jammer Emoji iOS Sticker.png|iOS Emoji
+Jammerstare.png|The :jammerstare: emoji from the My Singing Monsters Official Discord Server
+JammerCaked.png|Toe Jammer getting caked as a result of one of Hoola's pranks
+Screen Shot 2022-12-19 at 6.15.19 PM.png|Sheet music
+Toe Jammer (bbli$zard Island Music Video).png|Toe Jammer, as it appeared in the [[bbli$zard Island]] music video
+LinkedIn Art Manager Monsters.jpg|Promotional image from Big Blue Bubble's LinkedIn, featuring Toe Jammer among other Monsters
+</gallery>
+
+==Notes==
+*Toe Jammer's name comes from its characteristic toes combined with the word "jammer," meaning playing an instrument vigorously. Jammer may also refer to its body resembling jam.
+**"Toe jam" is a term for the unpleasant substance that accumulates between human toes if the feet aren't washed properly.
+*A close examination of the Monster shows that the image data for some of its toes are clipped: there are sharp edges where some of the toes go outside their virtual boxes.
+*According to a [https://mobile.twitter.com/SingingMonsters/status/1043575936896122881?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet BBB Twitter post], a group of Toe Jammers is called a "stubbing." This is a reference to ''stubbing'' one's ''toe''.
+*It was confirmed on the February 2023 livestream that Toe Jammer and [[Frondley]] are unrelated to each other, despite their similar appearances.
+*In the game [[Jammer Splash]], Toe Jammer is the main character and is referred to with he/him in its Avatar description, although all Monsters are normally referred to with it/its.
+*Sometime in 2021, Toe Jammer's first like on [[Bone Island]] was changed from [[Banjaw]] to [[Uuduk]] for unknown reasons.
+**This is likely because [[Fwog]] also likes Banjaw, while no Monsters liked [[Uuduk]].
+*If one listens closely to Toe Jammer's Bone Island track, after the first "do," they can hear what might be a snippet of the original Bone Island song.
+*To produce its sound, Toe Jammer uses its gelatinous and rubbery body to vibrate and focus the vibrations to make different shapes with its mouth. It is said to be able to travel vast distances through the water and especially through unique waters of the Living Ocean.<ref>Confirmed on [https://www.youtube.com/watch?v=HTeF5HbAHsc "Quick Questions" Season One Finale with Monster-Handler Tyson (S01E07)]</ref>
+*Toe Jammer and its variants' shadows are uniquely splat-shaped, unlike most other Monsters that tend to have elipse-shaped shadows.
+*Toe Jammer is the only Monster that is not on [[Magical Sanctum]] to have the [[Hollow Log]] as its Mystery Like.
+*Toe Jammer has a section of the song when it is the only vocal Monster playing on two Islands: Psychic Island and Space Island.
+*According to Dave Kerr, Toe Jammer's sound is made of many recordings of him singing and then put together to form a harmony.
+**Dave also says that he basically uses his natural voice for Toe Jammer.
+*Toe Jammer's pupil reflections are missing on its portrait along with early My Singing Monsters promotional material.
+*Toe Jammer is the only base Monster on Plant Island to not have a Spooktacle Series Costume.
+*Out of all the [[Feeding#Natural_Single_and_Doubles|other Monsters that take the same amount of Treats to feed]], Toe Jammer and [[Tweedle]] have the lowest Coin earning rate at level 20 and 100% happiness, although Toe Jammer has a lower Max Income.
+*Toe Jammer is the oldest monster to only ever have one voice actor, being Dave Kerr.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Natural|Single}}
+[[Category:Water Element]]
+[[Category:Single Element Monsters]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Common Monsters]]
+[[Category:Water Island]]
+[[Category:Gold Island]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:Fire Oasis]]
+[[Category:Psychic Island]]
+[[Category:Natural Monsters]]
+[[Category:Bone Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:1 Bed]]
+[[ru:Палезатор]]

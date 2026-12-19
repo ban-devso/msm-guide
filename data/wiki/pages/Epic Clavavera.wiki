@@ -1,0 +1,118 @@
+{{Infobox Monster 
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Beat Hereafter
+|class              = Epic
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2023-11-01
+|release version    = 4.1.0
+|available          = Level 9
+|island(s)          = {{IslandsList|Bone Island|Seasonal Shanty|Mirror Bone Island}}
+|beds required      = 1
+|size               = 1 x 1
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Makeshift Altar|Heartstrings Stirring|Lady Calaca|Little Drummer}}
+|buying price gem   = '''Bone:'''<br>1,000
+|buying price gem 2 = '''Seasonal:'''<br>1,225
+|selling price coin = 750,000
+|placement xp       = 220,000
+|monster names      = {{List|infobox=True|Acan|Alma|Calli|Corasson|Coyo|Jeronima|Mixquick|Pultepec|Tzompa|Zocalo}}
+|first discovered   = Epzonirus
+|regular version    = {{Imagelink|Clavavera}}
+|rare version       = {{Imagelink|Rare Clavavera}}
+}}
+{{Quote|Amidst the joy and liveliness of the [[Beat Hereafter]], it can be easy to overlook the fact that sadness and loss have their own parts to play in processing the parting of a loved one. The purple hues of the Epic Clavavera are said to convey feelings of grief and mourning; a counterpoise to the celebratory significance of the pink cempasuchil atop its head. As far as the Epic Clavavera is concerned, there's no 'proper' way to tap into the heartbeat of forever, so long as it is done sincerely. A local legend attests that the brightly-colored feathered serpent draped around the Seasonal's neck is an alebrije form of the spectral [[Critters|critter]] that glides around [[Bone Island]].|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] Seasonal Monster that celebrates the [[Beat Hereafter]] season and is found on [[Bone Island]] and [[Seasonal Shanty]]. It was added alongside [[Rare Rooba]] and [[Adult Plixie]] on November 1st, 2023, during [[version 4.1.0]]. As an Epic Seasonal Monster, it is only available at certain times across all islands. It is best obtained by breeding [[Plinkajou]] and [[Hawlo]]. By default, its breeding time is 23 hours and 11 minutes long. {{PAGENAME}} has a high Coin production compared to [[Bone Island#Strategy|other Monsters]] on Bone Island.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with [[Viveine]] and [[Whiz-bang]]. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Bone Island|Plinkajou|Hawlo|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Viveine|Whiz-bang|End}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+===Availability===
+{{Availability|Epic Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Makeshift Altar|9||Heartstrings Stirring|9||Lady Calaca|9||Little Drummer|9|{{LikesIslands|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|11|13|16|19|22|2,838
+|17|21|25|29|34|4,460
+|26|32|39|45|52|6,893
+|34|42|51|59|68|9,123
+|42|52|63|73|84|11,353
+|50|62|75|87|100|13,583
+|58|72|87|101|116|15,813
+|67|83|100|117|134|18,246
+|75|93|112|131|150|20,476
+|83|103|124|145|166|22,706
+|91|113|136|159|182|24,936
+|99|123|148|173|198|27,166
+|108|135|162|189|216|29,599
+|116|145|174|203|232|31,829
+|124|155|186|217|248|34,089
+|130|162|195|227|260|35,793
+|135|168|202|236|270|37,210
+|139|173|208|243|278|38,274
+|142|177|213|248|284|39,055
+|144|180|216|252|288|39,485
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicClavaveraIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicClavavera.gif|[[Mute]]d Epic Clavavera
+Epic Clavavera Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Clavavera Release Promo.png|Release Promo
+Beat Hereafter Out of Season 2024 Sale Promo.png|Out of Season Promotion
+Sticker 117 (Stick(l)er for Detail).png|Sticker 117 (Stick(l)er for Detail)
+</gallery>
+===Parodies===
+<gallery>
+Coco Film Parody.webp|A ''[[wikipedia:Coco (2017 film)|Coco]]'' parody: Épico
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Epic Clavavera (11.2.23).jpg|Epic Clavavera presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*{{PAGENAME}}’s design appears to be based off of the central figure in Diego Rivera's mural ''[[wikipedia:Sueño de una Tarde Dominical en la Alameda Central|Sueño de una tarde dominical en la Alameda Central]]'' (Dream of a Sunday Afternoon at Alameda Central Park), with both wearing the same hat and feathered serpent.
+*At release, {{PAGENAME}} did not have the pink cempasúchil mentioned in its bio in-game. This would be fixed the day after.
+*{{PAGENAME}} currently has the shortest breeding time out of any Epic Aux. Seasonal, at 23 hours and 11 minutes.
+
+{{Navbox Monsters|Seasonal|Aux|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Bone Island]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:1 Bed]]
+[[Category:Monsters with Families]]
+[[ru:Клававера#Эпическая]]

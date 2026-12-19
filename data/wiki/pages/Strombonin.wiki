@@ -1,0 +1,217 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Strombonin
+|image                 = Strombonin.png
+|egg                   = {{Egg|Strombonin}}
+|msm portrait          = Strombonin
+|release date          = 2022-09-01
+|release version       = 3.7.0
+|available             = Level 9
+|island(s)             = {{IslandsList|Cold Island|Mythical Island|Mirror Cold Island}}
+|beds required         = 3
+|element1              = Mythical
+|class                 = Mythical
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Spunge|Cataliszt|Kab's Wax|Shrini|Cave Crystal Teleporter}}
+|buying price gem      = '''Cold:'''<br>225
+|buying price gem 2    = '''Mythical:'''<br>500
+|discount price gem    = '''50% Off<br>(Cold):'''<br>112
+|discount price gem 2  = '''50% Off<br>(Mythical):'''<br>250
+|selling price coin    = 168,750
+|costumes              = {{CostumesList|Peppermint Swirl}}
+|placement xp          = 110,000
+|liked by              = {{LikesList|Cataliszt|Cranchee|Rare Strombonin|Epic Wubbox (Cold Island)}}
+|monster names         = {{List|infobox=True|Ahdache|Bifrons|Herklot|Ishyy|Junghuhn|Mekrani|Ryooz|Saakye|Shmoora|Urceus|Vomer|Younuh}}
+|first discovered      = BuckwheatAAG0718
+|rare version          = {{Imagelink|Rare Strombonin}}
+|epic version          = {{Imagelink|Epic Strombonin}}
+|dawn of fire version  = {{Imagelink/DoF|Strombonin|Young}}
+}}
+{{Quote|This [[Mythical Monsters|Mythical]] shares many traits with a [[Repatillo|certain Fire Monster]], but its preferred habitat couldn't be more different. The masterless Strombonin is a drifter… well and truly, as it drifts upon the ice floes that surround [[Cold Island]]. The only company it typically keeps is that of a specialized cold-weather snail called the Strombone whose pallial lungs possess unique musical qualities. Albeit being stoic and reserved itself, the hexapod's presence is unmistakable when it bellows forth rebellious decibels with the help of its mollusk companion.|Monster Bio}}
+
+==Description==
+'''Strombonin''' is a [[Mythical Monsters|Mythical Monster]] that is first found on [[Cold Island]] and can be [[Teleporting|teleported]] to [[Mythical Island]] once fed to level 15. Its design features were decided in partnership of the community, through a series of polls during [[Month of the Mythical]]. It was added on September 1st, 2022, during [[version 3.7.0]]. Strombonin is best obtained by breeding [[Spunge]] and [[Bowgart]]. By default, its breeding time is 23 hours long. Despite being an elusive Mythical Monster, Strombonin does not have a high Coin production. The [[Goals|Goal]] for placing your first Strombonin rewards the player with 5 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample: [[File:Strombonin Memory Sample.mp3]]
+
+Instrument: Trombone
+
+Strombonin’s Strombone makes the sound of a trombone, fitting with its name. Its Cold Island track is simple in form, consisting of 4 renditions of an anacrusis, a loud note drawn out for 2 measures alternating between D# and E, and a soft, staccato, threefold repetition of G#. On the final rendition, Strombonin plays the latter phrase louder, with faster notes, and with a fall from the last note. Its Mythical Island tracks are particularly melodic.
+
+
+Strombonin's Mythical Island tracks are frequently embellished with tonguing, glissandos, and falls. Tonguing is a technique for wind instruments wherein the performer taps or trills their tongue on their palate, reed, or mouthpiece to cut the airflow and play faster notes, while exhalation remains steady.
+
+On Cold Island, Strombonin plays in the last verse of the song. On Mirror Cold Island, it plays closer to the beginning, right before [[Deedge]] comes in. On Mythical Island, it plays throughout the beginning section and leads the transition into the first [[Sporerow]] verse, then it continues to play in the next verse into the section with [[Cherubble]].
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Islands
+!Notes
+|-
+|{{IslandLink|Cold Island}}
+|
+*Track 1: G♯3 C♯4 E4.
+*Track 2: D4... G♯3 G♯3 G♯3, | G♯3 G♯3 G♯3, | G♯3 G♯3 G♯3, | C♯4 D♯4 F♯4 E3... G♯3 G♯3 G♯3, | G♯3 G♯3 G♯3, | G♯3 G♯3 G♯3, | G♯3 C♯4 E4.
+*Track 3: D4... G♯3 G♯3 G♯3, | G♯3 G♯3 G♯3, | G♯3 G♯3 G♯3, | C♯4 D♯4 F♯4 E3... G♯3 G♯3 G♯3 G♯3, | G♯3 G♯3 G♯3 G♯3, | G♯3 G♯3 G♯3 G♯3 G♯3, G♯3.
+|}
+
+{{VSTHeader}}
+VST: Opus<br>
+Sound library: EastWest Hollywood Orchestra Brass Diamond<br>
+Path(s): Solo Trombone > 02 Short and 06 Jazz<br>
+;Staccato Articulations
+Presets: 1TB Staccatissimo DblTng RRx9 (both regular and MOD)
+;Miscellaneous Articulations
+Presets: 1TB Growl, 1TB 5th Slide Cres, 1TB Fall, 1TB HT Slide Cres, 1TB Slide Up RR and 1TB Leg Slide
+
+==Breeding==
+On [[Cold Island]], Strombonin can be obtained by breeding Spunge and Bowgart. Note that it's not a 100% success rate, but the chances can be increased with [[Wishing Torch|Wishing Torches]].
+{{BreedingCombo|Spunge|Bowgart}}
+''(Note that this combo can result in [[Rare Spunge]], [[Rare Bowgart]], [[Rare Potbelly]], or [[Rare Toe Jammer]] if they’re available.)''
+
+On [[Mythical Island]], a duplicate Strombonin can be obtained via unsuccessful breeding for a [[Cranchee]], which has only one combination:
+{{BreedingCombo|Cataliszt|Strombonin}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Cataliszt|Cranchee}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Cranchee}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Yawstrich}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Pinghound}}
+<!--New combos should be placed above this line-->
+{{UsedInBreeding/Entry|Cataliszt|Strombonin}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Strombonin}}
+{{UsedInBreeding/Entry|Cataliszt|Cataliszt}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Cataliszt}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Cataliszt}}
+|-
+|}
+
+==Likes==
+{{MonsterLikes|Strombonin|Spunge|9|{{LikesIslands|Cold Island}}|Cataliszt|12|{{LikesIslands|Mythical Island}}|Kab's Wax|16||Shrini|17||Cave Crystal Teleporter|10|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Strombonin|Cataliszt|{{LikesIslands|Mythical Island}}|Cranchee|{{LikesIslands|Mythical Island}}|Rare Strombonin||Epic Wubbox (Cold Island)|{{LikesIslands|Cold Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Strombonin|Peppermint Swirl|Festival of Yay}}||40 {{Diamonds}}||75,000 {{Coins}}||December 14th, 2022<br>{{Version|3.8.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|7|8|10|12|14|2,856
+|11|13|16|19|22|4,570
+|17|21|25|29|34|6,854
+|22|27|33|38|44|9,139
+|28|35|42|49|56|11,424
+|34|42|51|59|68|13,709
+|39|48|58|68|78|15,994
+|45|56|67|78|90|18,278
+|50|62|75|87|100|20,563
+|56|70|84|98|112|22,848
+|62|77|93|108|124|25,133
+|67|83|100|117|134|27,418
+|73|91|109|127|146|29,702
+|78|97|117|136|156|31,987
+|84|105|126|147|168|34,272
+|88|110|132|154|176|35,986
+|91|113|136|159|182|37,411
+|94|117|141|164|188|38,481
+|96|120|144|168|192|39,266
+|97|121|145|169|194|39,698
+}}
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Vhamp|3}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Strombonin is not required for the Celestial to ascend. Also note that [[Mythical Monsters]], like Strombonin, cannot be zapped from [[Mythical Island]].
+
+==Gallery==
+===In-Game===
+<gallery>
+StromboninIdle.gif|[[Idle Animations|Idle animation]]
+MutedStrombonin.gif|[[Mute]]d Strombonin
+Strombonin Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Strombonin Release Promo.png|Release Promo
+Strombonin Teaser.png|Strombonin teased in a “Rare Trio” promotion
+</gallery>
+===Stickers===
+<gallery>
+Sticker 55 (Sticker Symphony).png|Sticker 55 (Sticker Symphony)
+Sticker 60 (Summery Stickers).png|Sticker 60 (Summery Stickers)
+Sticker 34 (Stick(l)er for Detail).png|Sticker 34 (Stick(l)er for Detail)
+Sticker 7 (Winter Stickerland).png|Sticker 7 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Strombonin Concept Art.png|Concept of Strombonin.
+Strombonin Concept Art 2.png|Another concept of Strombonin.
+Strombonin Concept Art 3.png|A digital concept of Strombonin.
+Strombonin Concept Art 4.png|Another digital concept of Strombonin.
+Strombonin Concept Art 5.png|Concept sketches of Strombonin.
+Strombonin Concept Art 6.png|More concept sketches of Strombonin.
+Strombonin Concept Art 7.png|Even more concept sketches of Strombonin.
+</gallery>
+===Parodies===
+<gallery>
+Expend4bles Film Parody.png|A ''[[wikipedia:Expend4bles|Expend4bles]]'' parody: Mythic4ls
+God of War Video Game Parody.jpg|A ''[[wikipedia:God of War (franchise)|God of War]]'' parody: God of Monsters
+</gallery>
+===Other===
+<gallery>
+Making of the Cold Island Mythical
+The Exploratory Compendium of Monstrology S1E2|[[The Exploratory Compendium of Monstrology]]
+Strombonin Smiling.png|Smiling
+</gallery>
+
+==Notes==
+*Strombonin's name could possibly be a mixture of "trombone", "strom", German for "current" or "power", "strombus", a genus which comprises of large sea snails with conch shells, and "pangolin", the animal that Strombonin is based off of, as well as "rōnin", a wandering Japanese samurai without a master who could be known as a drifter, Zamboni, a machine used to smooth the ice in skating rinks, and -ing a suffix used to describe doing an action (playing the strombone could be stromboning).
+**[[Rare Strombonin|Its Rare variant]] is also based on a samurai, referencing the "rōnin" aspect of its name.
+*Strombonin's design is based on a [[wikipedia:Pangolin|pangolin]].<ref>"My Singing Monsters - Making of the Cold Island Mythical (BIRTHDAY SPECIAL)", ''My Singing Monsters'', 10 September 2022, https://youtu.be/lzkq9b3aC38</ref>
+*Strombonin's facial features are similar to Marcus Pfister's ''The Rainbow Fish'', notably the titular character.
+*All of Strombonin's [[Decorations|decoration]] likes are Creator Experience decorations. 
+**One of Strombonin's likes, the [[Kab's Wax]], is themed around [[Fire Haven]], which could be a reference to its relative, [[Repatillo]], debuting there in the main game.
+*Strombonin was the first Mythical Monster to release since 2014.
+*The Monster inside the conch is a Strombone, while the Monster that blows the conch is Strombonin.
+*Strombonin is the first Mythical to release by itself.
+*In Episode 1 of Quick Questions with Monster-Handler Tyson, it was confirmed that Strombonin is a distant cousin of Repatillo, similar to the relationship between [[G'joob]] and [[G'day]].
+*If a Strombonin were to be separated from its Strombone, it will scour everywhere until it has found it again, keeping the discipline to never give up.<ref>Confirmed on [https://www.youtube.com/watch?v=HTeF5HbAHsc "Quick Questions" Season One Finale with Monster-Handler Tyson (S01E07)]</ref>[[File:Compendium S01 E02.png|thumb|A sketch of a Strombone humming a congenial croon to its larger half, possibly as part of a bedtime routine.]]
+*Strombonin is the first Monster to be created in partnership with the community. The second is [[Buzzinga]].
+*Possibly as part of a bedtime routine, the Strombone has been seen humming a quiet melody, or "congenial croon," to Strombonin, calming its larger half.
+*The Strombone is most likely based on the [[wikipedia:Aliger gigas|Queen Conch]] (from the '''Stromb'''idae family) due to its size, pink coloration, and the historic use of conch shells as brass-like instruments, such as the [[wikipedia:Horagai|horagai]], which has a direct connection to Japanese samurai.
+*Strombonin is the first and only brass instrumental Monster on [[Cold Island]] and [[Mythical Island]].
+*A faint glow can be seen on the Strombonin's scales.
+
+==References==
+<references />
+{{Navbox Monsters|Mythical|Single}}
+[[Category:Cold Island]]
+[[Category:Mythical Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Common Monsters]]
+[[ru:Стромбонин]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Monsters with Families]]
+[[Category:Monsters with Costumes]]
+[[Category:3 Beds]]

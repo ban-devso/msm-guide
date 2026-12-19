@@ -1,0 +1,149 @@
+{{Infobox Monster
+|title                = Epic Ghazt
+|image                = Epic Ghazt.png
+|element1             = Plasma
+|class                = Epic
+|subclass             = Ethereal
+|egg                  = {{Egg|Epic Ghazt}}
+|msm portrait         = Epic Ghazt
+|release date         = 2021-02-10
+|release version      = 3.0.4 (220)
+|island(s)            = {{IslandsList|Plant Island|Ethereal Island|Mirror Plant Island}}{{IslandsList|upcoming=true|Plasma Islet}}
+|available            = Level 9
+|beds required        = 5
+|size                 = 2 x 2
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = '''Plant:'''<br>{{BreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Ghazt|ethereal}}
+|enhanced time        = '''Plant:'''<br>{{EnhancedBreedingTime}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Ghazt|ethereal+enhanced}}
+|boosted time         = '''Plant:'''<br>{{BreedingTime|Epic Ghazt|boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Ghazt|ethereal+boosted}}
+|enhanced+boosted time= '''Plant:'''<br>{{BreedingTime|Epic Ghazt|enhanced+boosted}}<br>'''Ethereal:'''<br>{{BreedingTime|Epic Ghazt|ethereal+enhanced+boosted}}
+|likes                = {{LikesList|Mi|Spatial Sapling|Cozee Cabin|Thumpies Totem, Too}}
+|buying price gem     = '''Plant:'''<br>2,250
+|buying price gem 2   = '''Ethereal:'''<br>2,550
+|selling price coin   = '''Plant:'''<br>1,687,500
+|selling price shard  = '''Ethereal:'''<br>400
+|placement xp         = '''Plant:'''<br>37,500 
+|placement xp 2       = '''Ethereal:'''<br>1,012
+|monster names        = {{List|infobox=True|Ghozer|Rowan|Skoleri|Torb|Vinz|Veego|Yanosz|Zhandor|Zlimah|Zuul}}
+|first discovered     = ~sundae~
+|regular version      = {{Imagelink|Ghazt}}
+|rare version         = {{Imagelink|Rare Ghazt}}
+}}
+{{Quote|If [[Ghazt]]s are known for their ability to slide inconspicuously between dimensions, then the fearsome-looking Epic Ghazts are known for their difficulty in living up to that reputation. The [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal]] possesses several traits that make interdimensional travel a bother: a bad-to-the-bone skeleton that seldom attains full intangibility, dual-ended horns that catch on the edge of dimensional portals, and optical [[Plasma|Plasmic]] orbs that get easily distracted. When it finally settles in to a habitat it finds comfortable, you'd be hard-pressed to flush out this hardheaded Monster!|Monster Bio}}
+
+==Description==
+'''Epic Ghazt''' is a Single-Element [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal Monster]], and was the first Epic Ethereal to be introduced. It was added on February 10th, 2021, during [[Version 3.0.4 (220)|version 3.0.4]]. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[T-Rox]] and [[Furcorn]]. By default, its breeding time is 1 day and 6 hours long. Epic Ghazt has a great coin production on Plant Island that is bested by [[Plant Island#Strategy|very few Monsters]]. It has a Coin rate between comparable to [[Epic Entbrat]].
+
+Epic Ghazt can either be [[Teleporting|teleported]] to [[Ethereal Island]] when fed to level 15, or bred with [[Boodoo]] and [[Dragong]]. By default, its breeding time is 8 hours and 20 minutes long. Like all Epic Single-Element Ethereals, Epic Ghazt has the one of the best Shard productions on [[Ethereal Island]], though [[Epic Monculus]] is recommended. Also note, that unlike their Common and Rare variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Ghazt''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Ghazt is different for each island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Ghazt.
+{{BreedingCombo|header=True|island=Plant Island|T-Rox|Furcorn|Top}}
+{{BreedingCombo/Entry|island=Ethereal Island|Boodoo|Dragong|End}}
+
+===Availability===
+{{Availability|Epic Ethereal}}
+
+==Likes==
+{{MonsterLikes|Epic Ghazt|Mi|10||Spatial Sapling|21||Cozee Cabin|19||Thumpies Totem, Too|10|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Plant Island====
+{{IncomeTable|Coins
+|21|26|31|36|42|36,000
+|33|41|49|57|66|56,571
+|51|63|76|89|102|87,428
+|67|83|100|117|134|115,714
+|83|103|124|145|166|144,000
+|99|123|148|173|198|172,286
+|115|143|172|201|230|200,572
+|133|166|199|232|266|231,429
+|149|186|223|260|298|259,715
+|165|206|247|288|330|288,001
+|181|226|271|316|362|316,287
+|197|246|295|344|394|344,573
+|215|268|322|376|430|375,430
+|231|288|346|404|462|403,716
+|247|308|370|432|494|432,380
+|259|323|388|453|518|453,999
+|269|336|403|470|538|471,977
+|277|346|415|484|554|485,476
+|283|353|424|495|566|495,380
+|286|357|429|500|572|500,829
+}}
+
+====Ethereal Island====
+{{IncomeTable|Shards
+|4|5|6|7|8|36
+|5|6|7|8|10|57
+|7|8|10|12|14|88
+|9|11|13|15|18|116
+|12|15|18|21|24|144
+|15|18|22|26|30|172
+|17|21|25|29|34|200
+|20|25|30|35|40|231
+|22|27|33|38|44|259
+|24|30|36|42|48|287
+|26|32|39|45|52|315
+|28|35|42|49|56|343
+|31|38|46|54|62|374
+|33|41|49|57|66|402
+|35|43|52|61|70|431
+|37|46|55|64|74|453
+|38|47|57|66|76|471
+|39|48|58|68|78|484
+|40|50|60|70|80|494
+|40|50|60|70|80|499
+}}
+
+===Feeding Monsters===
+{{Feeding|20|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicGhaztIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicGhazt.gif|[[Mute]]d Epic Ghazt
+Epic Ghazt Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Ghazt Release Promo.png|Release Promo
+Season of Love 2021 Login Screen.png|Loading screen where Epic Ghazt was teased (the feet/horns under the "er" in the logo)
+Festival of Yay 2020 The More the Merrier Sale Promo.png|"The More The Merrier" promotion which teases Epic Ghazt (under [[Rare Tring]], as well as being under the text)
+Sticker 105 (Stick(l)er for Detail).png|Sticker 105 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Epic Ghazt Reveal.png|Epic Ghazt's reveal
+</gallery>
+
+==Notes==
+*Epic Ghazt's design was teased twice before release:
+**The "The More the Merrier" seasonal sales event, at the bottom of the image under 'to buy'.
+**The Season of Love 2021 loading screen, underneath the letters 'er' in 'Monsters'.
+*Epic Ghazt was the first Epic Monster that was able to be [[Teleporting|teleported]] to another Island.
+*It took until February 13th, 2021, at approximately 4:00 UTC to find Epic Ghazt's Ethereal Island breeding combination. This took a total of approximately 2 days and 8 hours through community effort<ref>See spreadsheet for a breakdown of the community's efforts: https://docs.google.com/spreadsheets/d/16Vs0bFErnp1dTxaRRnkM96_pA2wKrNmThC9cbPvrBCw/edit?usp=sharing</ref>, unlike most Epic Monsters, which usually take up to around 3 hours at most to figure out all of their respective breeding combinations.
+*[[Xyster]], another member of the [[Ghazkin]] suggests in its bio that Epic Ghazt is the missing link in the evolution from Ghazt to Xyster. This is best shown by the fact that both have horns on their heads and their bones can be seen directly from their bodies.
+*Epic Ghazt is the first monster to be added to Ethereal Island since the [[Dipsters]], which was almost 3 years.
+
+==References==
+<references/>
+{{Navbox Monsters|Ethereal|Single|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Plasma Element]]
+[[Category:Ethereal Island]]
+[[Category:Plant Island]]
+[[Category:Single Element Monsters]]
+[[Category:Epic Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Families]]
+[[Category:5 Beds]]
+[[ru:Вужас#Эпический]]

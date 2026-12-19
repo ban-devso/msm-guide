@@ -1,0 +1,182 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = <gallery>
+Rare Toe Jammer.png|Both Colors
+Rare Toe Jammer (Green Form).png|Green Color
+Rare Toe Jammer (Orange Form).png|Orange Color
+</gallery>
+|element1              = Water
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2015-07-20
+|release version       = 1.3.4
+|island(s)             = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Gold Island|Fire Oasis|Psychic Island|Bone Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Psychic Island|Mirror Bone Island}}
+|available             = Level 4
+|beds required         = 1
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Tweedle|Potbelly|Noggin|Toe Jammer|Mammott|Kayna|Theremind|Clackula}}
+|liked by              = {{LikesList|Furcorn|Pummel|Riff|Flowah|Woolabee|Uuduk|Rare Noggin|Rare Mammott|Rare Potbelly|Rare Tweedle|Rare Kayna}}
+|buying price gem      = 75
+|buying price starpower= 1,000
+|discount price starpower = '''50% Off:'''<br>500
+|selling price coin    = 56,250
+|costumes              = {{CostumesList|Bunny Ears}}
+|placement xp          = 125
+|monster names         = {{List|infobox=True|Althaya|Closh|Daktil|Doeeye|Doowah|Faaze|Fiibe|Geemowv|Grubb|Gwibl|Jhigg|Pokey|Sklush|Smmore|Squimb|Ululula}}
+|first discovered      = YelmutLifeForm2007
+|regular version       = {{Imagelink|Toe Jammer}}
+|epic version          = {{Imagelink|Epic Toe Jammer}}
+|karaoke version       = {{Imagelink|Rare Toe Jammer|Karaoke}}
+}}
+{{Quote|To call the Rare Toe Jammer a [[marshmallow]] enthusiast would be a profound understatement. It gobbles them up at every opportunity, but thanks to a curious chemical reaction that takes place inside the Monster, they drift to its outer membrane and protrude at all angles. The Rare Toe Jammer's shifting coloration may be a product of this same internal process, but while some believe that this theory holds [[Water Element|Water]], others claim it's just a phase.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Single-Element [[Rare Monsters|Rare Monster]]. It was added on July 20th, 2015, during the {{Version|1.3.4}} Rare Single-Elemental update. As a Rare Monster, it is only available at select times. When available, it is best obtained by breeding two Triple-Element Monsters that have the [[Water Element]], or by purchasing from the [[StarShop]]. By default, its breeding time is 6 hours long. Although a Rare Monster, {{PAGENAME}} does not have a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' may result from a combination of any two Triple-Element Monsters who both share the [[Water Element]]. Monsters that may be used include:
+{{BreedingCombo/RareSingle|header=True|island=Plant Island|Pummel|Bowgart|T-Rox|Top}}
+{{BreedingCombo/RareSingle/Entry|island=Cold Island|Spunge|Congle|Bowgart}}
+{{BreedingCombo/RareSingle/Entry|island=Air Island|Scups|Congle|T-Rox}}
+{{BreedingCombo/RareSingle/Entry|island=Water Island|Spunge|Scups|Pummel}}
+{{BreedingCombo/RareSingle/Entry|island=Fire Oasis|Congle|Whaddle|Wynq}}
+{{BreedingCombo/RareSingle/Entry|island=Psychic Island|Rootitoot|Tapricorn|Periscorp}}
+{{BreedingCombo/RareSingle/Entry|island=Bone Island|Thrumble|Withur|Banjaw|End}}
+Like all other Rare Single-Element Monsters, it cannot be bred through breeding failure.
+
+The following combinations may be less efficient for breeding Rare Toe Jammer, as they can result in other special Monsters:
+{{BreedingCombo|header=True|collapsible=True|island=Plant Island|Bowgart|T-Rox|result=Punkleton|no_time=True|Top}}
+{{BreedingCombo/Entry|island=Plant Island|Pummel|T-Rox|result=G'joob|no_time=True}}
+{{BreedingCombo/Entry|island=Cold Island|Spunge|Bowgart|result=Strombonin|no_time=True}}
+{{BreedingCombo/Entry|island=Air Island|Scups|T-Rox|result=Yawstrich|no_time=True}}
+{{BreedingCombo/Entry|island=Water Island|Spunge|Scups|result=Blabbit|no_time=True}}
+{{BreedingCombo/Entry|island=Water Island|Scups|Pummel|result=Anglow|no_time=True|End}}
+
+It is advised to use these breeding combos to breed Rare Toe Jammer:
+{{BreedingCombo|header=True|island=Plant Island|Bowgart|T-Rox|Top}}
+{{BreedingCombo/Entry|island=Plant Island|Bowgart|Pummel|note=Recommended when [[Punkleton]] is available}}
+{{BreedingCombo/Entry|island=Cold Island|Bowgart|Congle}}
+{{BreedingCombo/Entry|island=Air Island|T-Rox|Congle}}
+{{BreedingCombo/Entry|island=Water Island|Spunge|Pummel}}
+{{BreedingCombo/Entry|island=Fire Oasis|Congle|Whaddle}}
+{{BreedingCombo/Entry|island=Psychic Island|Tapricorn|Periscorp}}
+{{BreedingCombo/Entry|island=Bone Island|Withur|Banjaw|End}}
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a {{PAGENAME}} and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}}.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Tweedle|4|{{LikesIslands|Cold Island|Air Island|Water Island|Fire Oasis}}|Potbelly|9|{{LikesIslands|Plant Island|Cold Island|Water Island|Psychic Island}}|Noggin|1|{{LikesIslands|Plant Island|Air Island|Water Island|Bone Island}}|Toe Jammer|4||Mammott|2|{{LikesIslands|Plant Island|Cold Island|Air Island|Fire Oasis|mystery=true}}|Kayna|9|{{LikesIslands|Fire Oasis|Psychic Island|Bone Island}}|Theremind|9|{{LikesIslands|Psychic Island|mystery=true}}|Clackula|9|{{LikesIslands|Bone Island|mystery=true}}}}
+Mystery Like ({{Mystery Like}}) of '''{{PAGENAME}}''' varies by Island:
+*[[Mammott]] on {{Plant Island}}, {{Cold Island}}, {{Air Island}}, {{Fire Oasis}}
+*[[Toe Jammer]] on {{Water Island}}
+*[[Theremind]] on {{Psychic Island}}
+*[[Clackula]] on {{Bone Island}}
+
+Unlike most Monsters, {{PAGENAME}} does not like any Decorations, only Monsters.
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Bunny Ears|Eggs-Travaganza}}||25 {{Diamonds}}||45,875 {{Coins}}||March 29th, 2023<br>{{version|3.8.4}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|2|2|3|3|4|240
+|3|3|4|5|6|384
+|6|7|9|10|12|576
+|7|8|10|12|14|768
+|10|12|15|17|20|960
+|12|15|18|21|24|1,152
+|13|16|19|22|26|1,344
+|16|20|24|28|32|1,536
+|17|21|25|29|34|1,728
+|20|25|30|35|40|1,920
+|22|27|33|38|44|2,112
+|23|28|34|40|46|2,304
+|26|32|39|45|52|2,496
+|27|33|40|47|54|2,688
+|30|37|45|52|60|2,880
+|31|38|46|54|62|3,024
+|32|40|48|56|64|3,144
+|33|41|49|57|66|3,239
+|34|42|51|59|68|3,304
+|34|42|51|59|68|3,337
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|end=True|Rare Astropod|4|Rare Dwumrohl|3|Rare Blipsqueak|2}}
+[[Rare Monsters|Rare]] [[Wublins]] have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareToeJammerIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareToeJammer.gif|[[Mute]]d Rare Toe Jammer
+Rare Toe Jammer Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Toe Jammer Release Promo.jpg|Release Promo
+</gallery>
+===Parodies===
+<gallery>
+Slime Rancher Video Game Parody.png|A ''[[wikipedia:Slime Rancher|Slime Rancher]]'' parody: Slime Jammer
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Toe Jammer.jpg|[[Meet the Monsters]]
+Rare Toe Jammer Teaser.png|Teaser
+Rare Toe Jammer Portrait (Alternate).png|Alternate portrait
+Rare Toe Jammer (Bunny Ears) (Yellow Form).png|Bunny Ears Rare Toe Jammer shifted to yellow
+Rare Toe Jammer (Bunny Ears) (Purple Form).png|Bunny Ears Rare Toe Jammer shifted to purple
+</gallery>
+
+==Notes==
+*A close examination of the Monster shows that the image data for some of its toes is clipped: there are sharp edges where some of the toes go outside their virtual boxes.
+*While its Fan Kit image shows it as half orange and half green, its animation actually moves between these colors. The image shown is an in-between state.
+**When wearing “Bunny Ears”, the color instead switches between yellow and purple. The ears headband also switches between the same colors and are always the opposite of the current color.
+*When it was released to [[Bone Island]], {{PAGENAME}}, along with its [[Epic Toe Jammer|Epic variant]], mistakenly had a different animation that may be an unfinished version of the Common [[Toe Jammer]]'s animation ([https://youtu.be/B8duYwe_4bM Link]). This was fixed on January 20th, 2021.
+*{{PAGENAME}} is one of few Monsters to have heterochromia.
+
+{{Navbox Monsters|Natural|Single|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Water Element]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Gold Island]]
+[[Category:Natural Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Psychic Island]]
+[[Category:Bone Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:1 Bed]]
+[[Category:StarShop]]
+[[ru:Палезатор#Редкий]]

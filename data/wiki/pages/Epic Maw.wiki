@@ -1,0 +1,143 @@
+{{Infobox_Monster 
+|title              = Epic Maw 
+|image              = <gallery>
+Epic Maw (Idle).png|Idle
+Epic Maw.png|Singing
+</gallery>
+|element1           = Water 
+|element2           = Cold 
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|Epic Maw}}
+|msm portrait       = Epic Maw
+|release date       = 2018-11-07
+|release version    = 2.2.3
+|island(s)          = {{IslandsList|Plant Island|Cold Island|Air Island|Gold Island|Fire Oasis|Mirror Plant Island|Mirror Cold Island|Mirror Air Island}}
+|available          = Level 7
+|beds required      = 2 
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Do|Striking Bulbs|Tub Fountain|The Thunker}}
+|buying price gem   = 150 
+|selling price coin = 112,500
+|costumes           = {{CostumesList|Guided Mistletoe}}
+|placement xp       = 2,125
+|monster names      = {{List|infobox=True|Cynus|Gleenex|Hachoo|Hankee|Mawstril|Olfa|Snorrt|Snowt|Snuffle|Snyph}}
+|first discovered   = gemoliz
+|regular version    = {{Imagelink|Maw}}
+|rare version       = {{Imagelink|Rare Maw}}
+}}
+{{Quote|Maws are sensory creatures that always have an ear to the ground (so to speak), from the pronounced tastebuds and sensitive fur of [[Maw|Common Maw]], to the keen eyesight of its [[Rare Maw|Rare cousin]]. Similarly, Epic Maw is gifted with another valuable sense: smell! With every Epic nose comes the constant threat of sinus infections, but also the savory scent of freshly baked Treats.|Monster Bio}}
+
+==Description==
+'''Epic Maw''' is a Double-Element [[Epic Monsters|Epic Monster]]. It was added on November 7th, 2018, during [[version 2.2.3]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 13 hours long. Although an Epic Monster, Epic Maw still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Maw''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Maw is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Maw.
+{{BreedingCombo|header=True|island=Plant Island|Bowgart|Drumpler|Top}}
+{{BreedingCombo/Entry|island=Cold Island|Spunge|Furcorn}}
+{{BreedingCombo/Entry|island=Air Island|T-Rox|Quibble}}
+{{BreedingCombo/Entry|island=Fire Oasis|Whaddle|Pango|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|Epic Maw|Do|10||Striking Bulbs|25||Tub Fountain|26||The Thunker|30|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic Maw|Guided Mistletoe|Festival of Yay}}||30 {{Diamonds}}||56,250 {{Coins}}||December 8th, 2021<br>{{version|3.3.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 6|  7|  9| 10| 12| 1,200
+| 9| 11| 13| 15| 18| 1,920
+|15| 18| 22| 26| 30| 2,880
+|20| 25| 30| 35| 40| 3,840
+|24| 30| 36| 42| 48| 4,800
+|29| 36| 43| 50| 58| 5,760
+|33| 41| 49| 57| 66| 6,720
+|39| 48| 58| 68| 78| 7,680
+|44| 55| 66| 77| 88| 8,640
+|48| 60| 72| 84| 96| 9,600
+|53| 66| 79| 92|106|10,560
+|57| 71| 85| 99|114|11,520
+|63| 78| 94|110|126|12,480
+|68| 85|102|119|136|13,440
+|72| 90|108|126|144|14,400
+|75| 93|112|131|150|15,120
+|78| 97|117|136|156|15,724
+|80|100|120|140|160|16,196
+|82|102|123|143|164|16,520
+|82|102|123|143|164|16,684
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Zynth|1|Epic Bona-Petite|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicMawIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicMaw.gif|[[Mute]]d Epic Maw
+Epic Maw Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Maw Release Promo.png|Release Promo
+FRONT FACING EPIC MAW.png|Front-facing Epic Maw from the version 4.0.0 [[Login Screen]]
+Epic Maw (Legacy Spooktacle).png|Epic Maw's legacy Spooktacle Costume
+</gallery>
+===Parodies===
+<gallery>
+Moby-Dick Book Parody.jpg|A ''[[wikipedia:Moby-Dick|Moby-Dick]]'' parody: Mawby Dick
+</gallery>
+===Other===
+<gallery>
+Epic Maw Reveal
+</gallery>
+
+==Notes==
+*Epic Maw was first revealed in Big Blue Bubble's Extra Life 2018 live-stream, with the reveal video later being uploaded to YouTube. This also makes Epic Maw the last Epic Monster to be revealed in the 'found-footage' style. 
+**My Singing Monsters player, '''JMlol 20''' was the first person in the whole world to be awarded with Epic Maw in the aforementioned live-stream on November 4th, 3 days before the Monster released.
+*Epic Maw's sharp teeth and color were inspired by previous concept versions for Maw.
+*Epic Maw was one of the first Epic Monsters to dress up for both the [[Spooktacle]] and for the [[Festival of Yay]].
+*The purple holes on Epic Maw are auxiliary nasal tubings like a spiracle that help the Epic Maw breathe and helps it not catch too many colds.
+*Out of all the [[Feeding#Natural_Single_and_Doubles|other Monsters that take the same amount of Treats to feed]], Epic Maw is the only Monster with a unique Coin earning rate at level 20 and 100% happiness.
+
+{{Navbox Monsters|Natural|Double|Epic}}
+[[Category:Cold Element]]
+[[Category:Water Element]]
+[[Category:Plant Island]]
+[[Category:Cold Island]]
+[[Category:Air Island]]
+[[Category:Gold Island]]
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:Fire Oasis]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:2 Beds]]
+[[ru:Устолос#Эпический]]

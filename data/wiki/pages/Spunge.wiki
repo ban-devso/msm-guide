@@ -1,0 +1,292 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Spunge
+|image               = Spunge.png
+|element1            = Air
+|element2            = Plant
+|element3            = Water
+|class               = Natural
+|egg                 = {{Egg|Spunge}}
+|msm portrait        = Spunge
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Cold Island|Water Island|bbli$zard Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Cold Island|Mirror Water Island}}
+|available           = Level 9
+|beds required       = 3
+|size                = 3 x 3
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Dandidoo|bb$kinbash|Stritch Skin|Barbloo Statue|Bloofi Tree}}
+|liked by            = {{LikesList|Dandidoo|Strombonin|bb$kinbash|Rare Spunge}}
+|buying price gem    = 50
+|buying price gem 2  = '''bbli$zard:'''<br>500
+|buying price gem 3  = '''Colossingum:'''<br>60
+|buying price coin 4 = '''Composer:'''<br>8,000
+|selling price coin  = 18,750
+|selling price coin 2= '''Composer:'''<br>6,000
+|costumes            = {{CostumesList|Umbrella Hat|Wetsuit Whimsy|Starry Eyes|Perfect Hennin|1derland Mermaid|Vampiric Veneer|Holiday Party|Peep Show}}
+|placement xp        = 11,000
+|monster names       = {{List|infobox=True|Bronte|Bubba|Doovey|Flabb|Grubb|Kake|Kornel|Midori|Soakle|Squirt|Tubbs|Vardon|Whistlee|Wobble|Wubbs}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Spunge}}
+|epic version        = {{Imagelink|Epic Spunge}}
+|dawn of fire version= {{Imagelink/DoF|Spunge|Young}}
+|composer version    = {{Imagelink|Spunge|Composer}}
+}}
+{{Quote|The Spunge's [[Plant Element|Plant]] body is filled with inflatable chambers that can be filled with [[Air Element|Air]] or [[Water Element|Water]]. While singing, it uses [[Air Element|Air]] to produce a pure whistling sound, but this Monster loves to aim and shoot a powerful jet of water at unsuspecting passersby.|Monster Bio}}
+
+==Description==
+'''Spunge''' is a Triple-Element Monster that is first unlocked on [[Cold Island]]. It is best obtained by breeding [[Dandidoo]] and [[Toe Jammer]]. By default, its breeding time is 12 hours long. As a Triple-Elemental, Spunge does not have a high Coin production. The [[Goals|Goal]] for placing your first Spunge rewards the player with 25,000 Coins ({{Coins}}). Additionally, placing a Spunge on [[Gold Island]] for the first time rewards the player with 2,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:Spunge Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]] (Natural and Gold Islands), [[Randy van der Vlag]] (Tribal Island, and possibly bbli$zard Island)
+
+Spunge's song is a smooth whistling sound.
+
+Its third track on bbli$zard Island sounds more like an actual whistle rather than a human whistling sound.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Cold Island}}
+|
+*'''Track 1:''' G♯ B C♯ B D♯, G♯ B C♯ B D♯ F♯ D♯, C# B
+|-
+|{{IslandLink|Water Island}}
+|
+*'''Track 1:''' D♯ C♯ B B, F♯ D♯ E♯ B B, F♯ D♯ C♯ B B, B C♯ D♯ F♯'
+|-
+|{{IslandLink|Tribal Island}}
+|
+*'''Track 1:''' C B C D E♭ D E♭ F G E♭ F E♭ F D
+|-
+|{{IslandLink|Gold Island}}
+|
+*'''Track 1:'''  F♯ F♯ B C♯ D F♯', F♯ F♯ F♯ D D C♯, D D D D D C♯, B A
+|-
+|{{IslandLink|bbli$zard Island}}
+|
+* '''Track 1:''' G♯, A♯, B, F♯
+* '''Track 3:''' D♯, D♯ D♯, D♯, D♯ D♯, D♯ A♯, E A♯
+|}
+Commas indicate when a Monster stops singing in the middle of their track.
+
+==Breeding==
+'''Spunge''' can be bred using Monsters that combine to provide the Elements of [[Air Element|Air]], [[Plant Element|Plant]], and [[Water Element|Water]]. Possible combination(s):
+{{BreedingCombo|Dandidoo|Toe Jammer|Top}}
+{{BreedingCombo/Entry|Quibble|Potbelly}}
+{{BreedingCombo/Entry|Oaktopus|Tweedle|End}}
+:''Of these, [[Dandidoo]] + [[Toe Jammer]] is the best combination, as failing and breeding a Toe Jammer lets you retry the combo almost instantly.''
+
+Spunge can also be bred in breeding failures. Some combinations that result in a Spunge in a breeding failure include:
+{{BreedingCombo|Spunge|Rare Spunge}}
+(Best choice, 100% chance of a Spunge if Rare Spunge is unavailable)
+{{BreedingCombo|Spunge|Deedge|Top}}
+{{BreedingCombo/Entry|Spunge|Shellbeat|End}}
+(Good choice, 1% chance of a [[Grumpyre]]/[[Jeeode]])
+{{BreedingCombo|Spunge|Toe Jammer}}
+(Good choice, slight chance of Spunge, good if Toe Jammer eggs can be deposited)
+
+On [[bbli$zard Island]], Spunge must either be purchased with Diamonds or teleported from a Natural Island once it reaches level 15.
+
+There is one breeding combination on bbli$zard Island if you already have a Spunge:
+{{BreedingCombo|bbli$zard|Spunge}}
+(May result in a [[bb$inistr]].)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Mammott|Deedge}}
+{{UsedInBreeding/Entry|Mammott|Rare Deedge}}
+{{UsedInBreeding/Entry|Noggin|Shellbeat}}
+{{UsedInBreeding/Entry|Noggin|Rare Shellbeat}}
+<!-- Ethereals -->
+{{UsedInBreeding/Entry|Deedge|Grumpyre}}
+{{UsedInBreeding/Entry|Deedge|Rare Grumpyre}}
+{{UsedInBreeding/Entry|Shellbeat|Jeeode}}
+{{UsedInBreeding/Entry|Shellbeat|Rare Jeeode}}
+<!-- Rare Singles -->
+{{UsedInBreeding/Entry|Bowgart|Rare Potbelly}}
+{{UsedInBreeding/Entry|Bowgart|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Thumpies|Rare Potbelly}}
+{{UsedInBreeding/Entry|Thumpies|Rare Tweedle}}
+{{UsedInBreeding/Entry|Congle|Rare Tweedle}}
+{{UsedInBreeding/Entry|Congle|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Pummel|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Pummel|Rare Potbelly}}
+{{UsedInBreeding/Entry|Scups|Rare Toe Jammer}}
+{{UsedInBreeding/Entry|Scups|Rare Tweedle}}
+{{UsedInBreeding/Entry|Reedling|Rare Tweedle}}
+{{UsedInBreeding/Entry|Reedling|Rare Potbelly}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Furcorn|Epic Maw}}
+{{UsedInBreeding/Entry|Maw|Epic Furcorn}}
+{{UsedInBreeding/Entry|Pango|Epic Oaktopus}}
+{{UsedInBreeding/Entry|Fwog|Epic Reedling}}
+{{UsedInBreeding/Entry|Shrubb|Epic Quibble}}
+{{UsedInBreeding/Entry|Cybop|Epic Shellbeat}}
+<!-- Others -->
+{{UsedInBreeding/Entry|Bowgart|Strombonin}}
+{{UsedInBreeding/Entry|Bowgart|Rare Strombonin}}
+{{UsedInBreeding/Entry|Scups|Blabbit}}
+{{UsedInBreeding/Entry|Scups|Rare Blabbit}}
+{{UsedInBreeding/Entry|bbli$zard|bb$inistr}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Spunge|Dandidoo|9|{{LikesIslands|Cold Island|Water Island}}|bb$kinbash|9|{{LikesIslands|bbli$zard Island}}|Stritch Skin|6||Barbloo Statue|13||Bloofi Tree|12|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Spunge|Dandidoo|{{LikesIslands|Cold Island|Water Island}}|Strombonin|{{LikesIslands|Cold Island}}|bb$kinbash|{{LikesIslands|bbli$zard Island}}|Rare Spunge|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Spunge|Umbrella Hat}}||'''Full'''<br>56,250 {{Coins}}<br>75 {{Medals}}<br>'''Discounted'''<br>37,500 {{Coins}}||28,125 {{Coins}}||September 21st, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Spunge|Perfect Hennin}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||April 13th, 2022<br>{{version|3.4.1}}
+|-
+|{{Imagelink|Spunge|Wetsuit Whimsy}}||'''Full'''<br>45 {{Diamonds}}<br>'''Discounted'''<br>30 {{Diamonds}}||56,250 {{Coins}}||January 22nd, 2021<br>{{version|3.0.3}}
+|-
+|{{Imagelink|Spunge|Starry Eyes}}||'''Full'''<br>45 {{Diamonds}}<br>'''Discounted'''<br>30 {{Diamonds}}||56,250 {{Coins}}||July 23rd, 2021<br>{{version|3.2.2}}
+|-
+|{{Imagelink|Spunge|1derland Mermaid}}||Complete "MoMA" in [[Sticker Album|Summery Stickers]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||May 28th, 2026<br>{{version|5.4.2}}
+|-
+|{{Imagelink|Spunge|Vampiric Veneer|Spooktacle}}||25 {{Diamonds}}||45,875 {{Coins}}||October 13th, 2021<br>{{version|3.3.1}}
+|-
+|{{Imagelink|Spunge|Holiday Party|Festival of Yay}}||25 {{Diamonds}}||45,875 {{Coins}}||December 8th, 2021<br>{{version|3.3.3}}
+|-
+|{{Imagelink|Spunge|Peep Show|Eggs-Travaganza}}||25 {{Diamonds}}||45,875 {{Coins}}||April 2nd, 2025<br>{{version|4.7.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 6|  7|  9| 10| 12| 2,880
+|10| 12| 15| 17| 20| 4,608
+|14| 17| 21| 24| 28| 6,912
+|19| 23| 28| 33| 38| 9,216
+|24| 30| 36| 42| 48|11,520
+|29| 36| 43| 50| 58|13,824
+|34| 42| 51| 59| 68|16,128
+|38| 47| 57| 66| 76|18,432
+|43| 53| 64| 75| 86|20,736
+|48| 60| 72| 84| 96|23,040
+|53| 66| 79| 92|106|25,344
+|58| 72| 87|101|116|27,648
+|62| 77| 93|108|124|29,952
+|67| 83|100|117|134|32,256
+|72| 90|108|126|144|34,560
+|75| 93|112|131|150|36,288
+|78| 97|117|136|156|37,739
+|80|100|120|140|160|38,871
+|82|102|123|143|164|39,649
+|83|103|124|145|166|40,045
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Astropod|6|Maulch|6|Screemu|6|Thwok|4|Fleechwurm|3|Scargo|2}}
+{{ZappingEggs|Celestials|Syncopite|6|Blasoom|3|Galvana|3|Hornacle|3|Attmoz|2|Loodvigg|1}}
+{{ZappingEggs|Adult Celestials|Adult Hornacle|2|Adult Blasoom|2|Adult Syncopite|2|Adult Galvana|2|Adult Loodvigg|2|Adult Attmoz|2}}
+{{ZappingEggs|Vessels|end=True|Flowah|2|Glowl|1|Phangler|1|Rootitoot|4|Bisonorus|3|Bowhead|1|Gnarls|1|Viveine|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+SpungeIdle.gif|[[Idle Animations|Idle animation]]
+MutedSpunge.gif|[[Mute]]d Spunge
+Spunge Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+bbli$zard Island Release Promo.png|bbli$zard Island Release Promo including Spunge among other monsters.
+</gallery>
+===Stickers===
+<gallery>
+Sticker 65 (Sticker Symphony).png|Sticker 65 (Sticker Symphony)
+Sticker 73 (Stick(l)er for Detail).png|Sticker 73 (Stick(l)er for Detail)
+Sticker 1 (Winter Stickerland).png|Sticker 1 (Winter Stickerland)
+Sticker 72 (Winter Stickerland).png|Sticker 72 (Winter Stickerland)
+Sticker 94 (Winter Stickerland).png|Sticker 94 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Spunge Concept Art.png|Concept art
+Spunge Concept Art 2.png|Concept art #2
+</gallery>
+===Parodies===
+<gallery>
+SpongeBob SquarePants TV Show Parody (November 2021).png|A ''[[wikipedia:SpongeBob SquarePants|SpongeBob SquarePants]]'' parody.
+SpongeBob SquarePants Bold and Brash Painting Parody.jpeg|A parody of Squidward's "Bold and Brash" painting from ''SpongeBob SquarePants''.
+Imagination Meme Parody.jpg|A parody of the "[https://knowyourmeme.com/memes/imagination-spongebob Imagination]" meme.
+GigaChad Meme Parody.png|A parody of the [https://amp.knowyourmeme.com/memes/gigachad GigaChad] meme.
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Spunge.jpg|[[Meet the Monsters]]
+Meet the Monsters Obscured 11.jpg|Meet the Monsters silhouette
+Spunge Board Game Promo Card (Cheering).png|Promo card
+Spunge Board Game Concept Art Promo Card.png|Promo card with concept art
+Halloween Dress Up Winner Announcement.jpg|Spunge being featured in Halloween art contest
+Spunge (Furcorn's Jelly Dreams).png|Spunge in Furcorn's Jelly Dreams
+Spunge iOS sticker.gif|Spunge eating cupcakes (iOS Sticker)
+Spunge Emoji iOS Sticker.png|Spunge emoji (iOS Sticker)
+Spunge and Dandidoo Comic.jpg|Spunge in a comic with [[Dandidoo]]
+Add Me! Friend Code Promo.png|Monsters advertising friend codes
+Monster Mythos S1E6 - Parlsona Decides to Help.jpg|Spunge with [[Parlsona]] in [[Monster Mythos]]
+Sheetmusic Spunge Cold1.png|Sheet music
+International Day of Happiness.png|International Day of Happiness. Spunge can be seen with [[Dandidoo]], spitting water into it's head puff. 
+Twitter Wallpaper 16.jpg|Spunge wallpaper, showing its impeccable artistic talent.
+Spunge (bbli$zard Island Music Video).png|Spunge, as it appeared in the [[bbli$zard Island]] music video
+</gallery>
+
+==Notes==
+*Spunge's name likely comes from the [[wikipedia:Sponge|sponge]], probably because the two creatures are able to absorb air and water, and spray it when necessary.
+*For unknown reasons, Spunge's playing animation was changed during [[Spooktacle]] 2018.
+*Spunge is the first Triple-Element Monster to take up a 3x3 tile space.
+**This makes Spunge one of only two [[Natural Monsters]] to take up a 3x3 space and not be a Quad-Elemental. The other is [[Quibble]], who has two Elements.
+*Spunges love hugs.<ref>https://twitter.com/SingingMonsters/status/1055172551146647553</ref>
+*Spunge's whistle can be really strong, as seen in the [https://www.youtube.com/watch?v=s5vLXhWR6QU Light Island trailer]; it caused a snowstorm on [[Cold Island]], blew all of the leaves away on [[Plant Island]], and blew out all of the candles on [[Fire Haven]], causing a blackout in the Monster World even while being on a different plane of existence.
+**It was on [[Gold Island]] at the time, meaning that Spunge's whistle is so strong that it can blow air onto a different dimensional plane.
+**The sequence from the Light Island trailer was reused in the [https://www.youtube.com/watch?v=HpAK0pk3l9Y Echoes of Eco 2023 trailer]: the same thing happens, but this time, [[Viveine]] got blown off of [[Amber Island]]; Spunge caused a strong wind on [[Air Island]]; it made a whirlpool on [[Water Island]]; Quarrister can be seen holding a Wickman on [[Earth Island]]; and Viveine landed on [[Shugabush Island]].
+*A group of Spunges is called a "splash" of Spunges, as a reference to a water splash.{{Cite}}
+*It is one of two Triple-Elemental [[Natural Monsters]] to not be an instrumental one, the other being [[PomPom]].
+*Vampiric Veneer was the first Costume to be created by a fan, initially named "Dracula Spunge".<ref>https://www.facebook.com/MySingingMonsters/photos/a.559887057445971/559888034112540/?id=277649252336421</ref> This was for the Halloween Dress-Up Art Contest that took place on October 22nd-29th, 2014, nearly 8 years before any [[Creator Experience|Creator Costumes]].
+*Spunge's cheeks didn't puff up when whistling until [[bbli$zard Island]].
+*Spunge is the only Natural Monster on [[Bbli$zard Island]] to have the [[Plant Element]], and it’s also the only Natural Monster that can teleport to said island that is not found on [[Air Island]].
+
+==References==
+<references/>
+
+{{Navbox Monsters|Natural|Triple}}
+[[Category:Air Element]]
+[[Category:Plant Element]]
+[[Category:Water Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Cold Island]]
+[[Category:Water Island]]
+[[Category:Gold Island]]
+[[Category:Common Monsters]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:Natural Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:3 Beds]]
+[[ru:Гупка]]
+[[Category:Bbli$zard Island]]

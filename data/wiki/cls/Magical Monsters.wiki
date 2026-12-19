@@ -1,0 +1,1214 @@
+{{LinkToCategory}}
+{{Infobox Monster
+|title        = Magical Monsters
+|image        = <gallery>
+Magical Monsters.png|Common Magicals
+Rare Magical Monsters.png|Rare Magicals
+Epic Magical Monsters.png|Epic Magicals
+Magical Symbol.png|Class Symbol
+</gallery>
+|element1     = Psychic
+|element2     = Bone
+|element3     = Light
+|element4     = Faerie
+|class        = Magical
+|beds required= 1, 2, 3 or 4
+|available    = Level 9
+|island(s)    = {{IslandsList|Light Island|Psychic Island|Faerie Island|Bone Island|Magical Sanctum|Magical Nexus|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|act(s)       = [[Pomily Family Band]]
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+}}
+'''Magical Monsters''' are a breedable [[class]] of [[Monsters]] in ''[[My Singing Monsters]]'', capable of interbreeding with [[Natural Monsters|Natural]] and [[Fire Monsters]]. They are found on the four [[Magical Islands]], as well as [[Magical Sanctum]] and [[Magical Nexus]]. Magical Monsters are unlocked at [[Level]] 9.
+
+There are four Magical [[Elements]]:
+
+{|class="article-table" style="text-align:center"
+|{{Psychic|link=true}}
+|{{Bone|link=true}}
+|{{Light|link=true}}
+|{{Faerie|link=true}}
+|}
+
+==Obtaining==
+On the Magical Islands, the [[Single Element Monsters|Single-Element]] Magical Monsters ([[Theremind]], [[Clackula]], [[Fluoress]], and [[Floot Fly]]) must be bought in the [[Market]] or won in the [[Scratch Ticket]]. On Magical Sanctum, they are obtained by [[Teleporting]] them from one of the Magical Islands. Other Magical Monsters can be obtained by breeding one Magical Monster with a Natural, Fire, or other Magical Monster.
+
+Like [[Fire Monsters]], Magical Monsters are harder to breed and take longer to hatch than the common [[Natural Monsters]], possibly due to them only recently having established contact. They do however take shorter times to breed, compared to their Fire counterparts, even those Magical Monsters which have the [[Fire Element]].
+
+On Magical Nexus, all eligible Magical Monsters are obtained by [[Transposing]] them from one of the four Magical Islands after feeding them to Level 18.
+
+==List of Magical Monsters==
+===Psychic Monsters===
+A group of Magical Monsters that have the [[Psychic]] ({{Psychic}}) Element and are found on [[Psychic Island]]. They were introduced at the end of [[Anniversary Month#Anniversary Month 2019|Anniversary Month 2019]].
+{|class="article-table article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Transposition<br>Price
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Theremind}}
+|1
+|{{SizeLookup|Theremind}}
+|{{Psychic Island}} 25,000 {{Coins}}<br>{{Magical Sanctum}} 325 {{Diamonds}}<br>{{Magical Nexus}} 1,800 {{Diamonds}}
+|{{Psychic Island}} 18,750 {{Coins}}<br>{{Magical Sanctum}} 10 {{Shards}}<br>{{Magical Nexus}} 1,000 {{Shards}}
+| -
+|1,000,000 {{Coins}}
+|{{TimeLookup|Theremind}}<br>{{Transposing}} 21h
+|{{IslandsList|Psychic Island|Magical Sanctum|Magical Nexus|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Bonkers}}
+|2
+|{{SizeLookup|Bonkers}}
+|150 {{Diamonds}}
+|{{Psychic Island}} 84,375 {{Coins}}<br>{{Magical Nexus}} 2,000 {{Shards}}
+|{{ComboLookup|Bonkers}}
+|2,000,000 {{Coins}}
+|{{TimeLookup|Bonkers}}<br>{{Transposing}} 1d 3h
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Poppette}}
+|2
+|{{SizeLookup|Poppette}}
+|150 {{Diamonds}}
+|{{Psychic Island}} 84,375 {{Coins}}<br>{{Magical Nexus}} 2,000 {{Shards}}
+|{{ComboLookup|Poppette}}
+|2,000,000 {{Coins}}
+|{{TimeLookup|Poppette}}<br>{{Transposing}} 1d 3h
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Yuggler}}
+|2
+|{{SizeLookup|Yuggler}}
+|150 {{Diamonds}}
+|{{Psychic Island}} 84,375 {{Coins}}<br>{{Magical Nexus}} 2,000 {{Shards}}
+|{{ComboLookup|Yuggler}}
+|2,000,000 {{Coins}}
+|{{TimeLookup|Yuggler}}<br>{{Transposing}} 1d 3h
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Tapricorn}}
+|3
+|{{SizeLookup|Tapricorn}}
+|300 {{Diamonds}}
+|{{Psychic Island}} 168,750 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Tapricorn}}
+|4,000,000 {{Coins}}
+|{{TimeLookup|Tapricorn}}<br>{{Transposing}} 1d 10h
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Rooba}}
+|3
+|{{SizeLookup|Rooba}}
+|300 {{Diamonds}}
+|{{Psychic Island}} 168,750 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Rooba}}
+|4,000,000 {{Coins}}
+|{{TimeLookup|Rooba}}<br>{{Transposing}} 1d 10h
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+|[[Pomily Family Band]]
+|-
+|{{ImagelinkElements|Periscorp}}
+|3
+|{{SizeLookup|Periscorp}}
+|300 {{Diamonds}}
+|{{Psychic Island}} 168,750 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Periscorp}}
+|4,000,000 {{Coins}}
+|{{TimeLookup|Periscorp}}<br>{{Transposing}} 1d 10h
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Gloptic}}
+|4
+|{{SizeLookup|Gloptic}}
+|600 {{Diamonds}}
+|{{Psychic Island}} 337,500 {{Coins}}<br>{{Magical Nexus}} 8,000 {{Shards}}
+|{{ComboLookup|Gloptic}}
+|8,000,000 {{Coins}}
+|{{TimeLookup|Gloptic}}<br>{{Transposing}} 2d 2h
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+| -
+|}
+
+===Bone Monsters===
+A group of Magical Monsters that have the [[Bone]] ({{Bone}}) Element and are found on [[Bone Island]]. They were introduced during [[Eggs-Travaganza#Eggs-Travaganza 2020|Eggs-Travaganza 2020]].
+{|class="article-table article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Transposition<br>Price
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Clackula}}
+|1
+|{{SizeLookup|Clackula}}
+|{{Bone Island}} 25,000 {{Coins}}<br>{{Magical Sanctum}} 325 {{Diamonds}}<br>{{Magical Nexus}} 1,800 {{Diamonds}}
+|{{Bone Island}} 18,750 {{Coins}}<br>{{Magical Sanctum}} 10 {{Shards}}<br>{{Magical Nexus}} 1,000 {{Shards}}
+| -
+|1,000,000 {{Coins}}
+|{{TimeLookup|Clackula}}<br>{{Transposing}} 23h
+|{{IslandsList|Bone Island|Magical Sanctum|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Peckidna}}
+|2
+|{{SizeLookup|Peckidna}}
+|150 {{Diamonds}}
+|{{Bone Island}} 84,375 {{Coins}}<br>{{Magical Nexus}} 2,000 {{Shards}}
+|{{ComboLookup|Peckidna}}
+|2,000,000 {{Coins}}
+|{{TimeLookup|Peckidna}}<br>{{Transposing}} 1d 3h
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Denchuhs}}
+|2
+|{{SizeLookup|Denchuhs}}
+|150 {{Diamonds}}
+|{{Bone Island}} 84,375 {{Coins}}<br>{{Magical Nexus}} 2,000 {{Shards}}
+|{{ComboLookup|Denchuhs}}
+|2,000,000 {{Coins}}
+|{{TimeLookup|Denchuhs}}<br>{{Transposing}} 1d 3h
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Hawlo}}
+|2
+|{{SizeLookup|Hawlo}}
+|150 {{Diamonds}}
+|{{Bone Island}} 84,375 {{Coins}}<br>{{Magical Nexus}} 2,000 {{Shards}}
+|{{ComboLookup|Hawlo}}
+|2,000,000 {{Coins}}
+|{{TimeLookup|Hawlo}}<br>{{Transposing}} 1d 3h
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Withur}}
+|3
+|{{SizeLookup|Withur}}
+|300 {{Diamonds}}
+|{{Bone Island}} 168,750 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Withur}}
+|4,000,000 {{Coins}}
+|{{TimeLookup|Withur}}<br>{{Transposing}} 1d 10h
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Uuduk}}
+|3
+|{{SizeLookup|Uuduk}}
+|300 {{Diamonds}}
+|{{Bone Island}} 168,750 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Uuduk}}
+|4,000,000 {{Coins}}
+|{{TimeLookup|Uuduk}}<br>{{Transposing}} 1d 10h
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Banjaw}}
+|3
+|{{SizeLookup|Banjaw}}
+|300 {{Diamonds}}
+|{{Bone Island}} 168,750 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Banjaw}}
+|4,000,000 {{Coins}}
+|{{TimeLookup|Banjaw}}<br>{{Transposing}} 1d 10h
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Plinkajou}}
+|4
+|{{SizeLookup|Plinkajou}}
+|600 {{Diamonds}}
+|{{Bone Island}} 337,500 {{Coins}}<br>{{Magical Nexus}} 8,000 {{Shards}}
+|{{ComboLookup|Plinkajou}}
+|8,000,000 {{Coins}}
+|{{TimeLookup|Plinkajou}}<br>{{Transposing}} 2d 2h
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|}
+
+===Light Monsters===
+A group of Magical Monsters that have the [[Light]] ({{Light}}) Element and are found on [[Light Island]]. They were introduced at the end of [[Anniversary Month#Anniversary Month 2020|Anniversary Month 2020]].
+{|class="article-table article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds 
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Transposition<br>Price
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Fluoress}}
+|1
+|{{SizeLookup|Fluoress}}
+|{{Light Island}} 30,000 {{Coins}}<br>{{Magical Sanctum}} 325 {{Diamonds}}<br>{{Magical Nexus}} 1,800 {{Diamonds}}
+|{{Light Island}} 22,500 {{Coins}}<br>{{Magical Sanctum}} 10 {{Shards}}<br>{{Magical Nexus}} 1,000 {{Shards}}
+| -
+|1,000,000 {{Coins}}
+|{{TimeLookup|Fluoress}}<br>{{Transposing}} 20h
+|{{IslandsList|Light Island|Magical Sanctum|Magical Nexus|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Gob}}
+|2
+|{{SizeLookup|Gob}}
+|150 {{Diamonds}}
+|{{Light Island}} 84,375 {{Coins}}<br>{{Magical Nexus}} 2,000 {{Shards}}
+|{{ComboLookup|Gob}}
+|2,000,000 {{Coins}}
+|{{TimeLookup|Gob}}<br>{{Transposing}} 1d 3h
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Bulbo}}
+|2
+|{{SizeLookup|Bulbo}}
+|150 {{Diamonds}}
+|{{Light Island}} 84,375 {{Coins}}<br>{{Magical Nexus}} 2,000 {{Shards}}
+|{{ComboLookup|Bulbo}}
+|2,000,000 {{Coins}}
+|{{TimeLookup|Bulbo}}<br>{{Transposing}} 1d 3h
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Pluckbill}}
+|2
+|{{SizeLookup|Pluckbill}}
+|150 {{Diamonds}}
+|{{Light Island}} 84,375 {{Coins}}<br>{{Magical Nexus}} 2,000 {{Shards}}
+|{{ComboLookup|Pluckbill}}
+|2,000,000 {{Coins}}
+|{{TimeLookup|Pluckbill}}<br>{{Transposing}} 1d 3h
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Spytrap}}
+|3
+|{{SizeLookup|Spytrap}}
+|300 {{Diamonds}}
+|{{Light Island}} 168,750 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Spytrap}}
+|4,000,000 {{Coins}}
+|{{TimeLookup|Spytrap}}<br>{{Transposing}} 1d 10h
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|TooToo}}
+|3
+|{{SizeLookup|TooToo}}
+|300 {{Diamonds}}
+|{{Light Island}} 168,750 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|TooToo}}
+|4,000,000 {{Coins}}
+|{{TimeLookup|TooToo}}<br>{{Transposing}} 1d 10h
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+|[[Pomily Family Band]]
+|-
+|{{ImagelinkElements|Fiddlement}}
+|3
+|{{SizeLookup|Fiddlement}}
+|300 {{Diamonds}}
+|{{Light Island}} 168,750 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Fiddlement}}
+|4,000,000 {{Coins}}
+|{{TimeLookup|Fiddlement}}<br>{{Transposing}} 1d 10h
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Blow't}}
+|4
+|{{SizeLookup|Blow't}}
+|600 {{Diamonds}}
+|{{Light Island}} 337,500 {{Coins}}<br>{{Magical Nexus}} 8,000 {{Shards}}
+|{{ComboLookup|Blow't}}
+|8,000,000 {{Coins}}
+|{{TimeLookup|Blow't}}<br>{{Transposing}} 2d 2h
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+| -
+|}
+
+===Faerie Monsters===
+A group of Magical Monsters that have the [[Faerie]] ({{Faerie}}) Element and are found on [[Faerie Island]]. They were introduced during [[Festival of Yay#Festival of Yay 2019|Festival of Yay 2019]].
+{|class="article-table article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Transposition<br>Price
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Floot Fly}}
+|1
+|{{SizeLookup|Floot Fly}}
+|{{Faerie Island}} 25,000 {{Coins}}<br>{{Magical Sanctum}} 325 {{Diamonds}}<br>{{Magical Nexus}} 1,800 {{Diamonds}}
+|{{Faerie Island}} 18,750 {{Coins}}<br>{{Magical Sanctum}} 10 {{Shards}}<br>{{Magical Nexus}} 1,000 {{Shards}}
+| -
+|1,000,000 {{Coins}}
+|{{TimeLookup|Floot Fly}}<br>{{Transposing}} 22h
+|{{IslandsList|Faerie Island|Magical Sanctum|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|HippityHop}}
+|2
+|{{SizeLookup|HippityHop}}
+|150 {{Diamonds}}
+|{{Faerie Island}} 84,375 {{Coins}}<br>{{Magical Nexus}} 2,000 {{Shards}}
+|{{ComboLookup|HippityHop}}
+|2,000,000 {{Coins}}
+|{{TimeLookup|HippityHop}}<br>{{Transposing}} 1d 3h
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Squot}}
+|2
+|{{SizeLookup|Squot}}
+|150 {{Diamonds}}
+|{{Faerie Island}} 84,375 {{Coins}}<br>{{Magical Nexus}} 2,000 {{Shards}}
+|{{ComboLookup|Squot}}
+|2,000,000 {{Coins}}
+|{{TimeLookup|Squot}}<br>{{Transposing}} 1d 3h
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Wimmzies}}
+|2
+|{{SizeLookup|Wimmzies}}
+|150 {{Diamonds}}
+|{{Faerie Island}} 84,375 {{Coins}}<br>{{Magical Nexus}} 2,000 {{Shards}}
+|{{ComboLookup|Wimmzies}}
+|2,000,000 {{Coins}}
+|{{TimeLookup|Wimmzies}}<br>{{Transposing}} 1d 3h
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Cantorell}}
+|3
+|{{SizeLookup|Cantorell}}
+|300 {{Diamonds}}
+|{{Faerie Island}} 168,750 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Cantorell}}
+|4,000,000 {{Coins}}
+|{{TimeLookup|Cantorell}}<br>{{Transposing}} 1d 10h
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Bridg-it}}
+|3
+|{{SizeLookup|Bridg-it}}
+|300 {{Diamonds}}
+|{{Faerie Island}} 168,750 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Bridg-it}}
+|4,000,000 {{Coins}}
+|{{TimeLookup|Bridg-it}}<br>{{Transposing}} 1d 10h
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Clavi Gnat}}
+|3
+|{{SizeLookup|Clavi Gnat}}
+|300 {{Diamonds}}
+|{{Faerie Island}} 168,750 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Clavi Gnat}}
+|4,000,000 {{Coins}}
+|{{TimeLookup|Clavi Gnat}}<br>{{Transposing}} 1d 10h
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Pladdie}}
+|4
+|{{SizeLookup|Pladdie}}
+|600 {{Diamonds}}
+|{{Faerie Island}} 337,500 {{Coins}}<br>{{Magical Nexus}} 8,000 {{Shards}}
+|{{ComboLookup|Pladdie}}
+|8,000,000 {{Coins}}
+|{{TimeLookup|Pladdie}}<br>{{Transposing}} 2d 2h
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|}
+
+===Pure Magical Hybrids===
+Any Single-Element Magical Monster that is fed to Level 15 or higher can be teleported to [[Magical Sanctum]]. They can interbreed to create a group of Magical Monsters that have two or more Magical Elements, only found on Magical Sanctum. They were introduced during [[Eggs-Travaganza#Eggs-Travaganza 2021|Eggs-Travaganza 2021]], with more Magical Hybrids being added every 2 weeks until July 21, 2021. These particular Magicals are even more difficult to breed, and take even longer to hatch than their fellow Magicals, or their Natural and Fire counterparts. These Magical Hybrids cannot be obtained on [[Magical Nexus]].
+{|class="article-table article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Xyster}}
+|2
+|{{SizeLookup|Xyster}}
+|200 {{Diamonds}}
+|100 {{Shards}}
+|{{ComboLookup|Xyster}}
+|{{TimeLookup|Xyster}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Cahoot}}
+|2
+|{{SizeLookup|Cahoot}}
+|200 {{Diamonds}}
+|100 {{Shards}}
+|{{ComboLookup|Cahoot}}
+|{{TimeLookup|Cahoot}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Déjà-Jin}}
+|2
+|{{SizeLookup|Déjà-Jin}}
+|200 {{Diamonds}}
+|100 {{Shards}}
+|{{ComboLookup|Déjà-Jin}}
+|{{TimeLookup|Déjà-Jin}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Roarick}}
+|2
+|{{SizeLookup|Roarick}}
+|200 {{Diamonds}}
+|100 {{Shards}}
+|{{ComboLookup|Roarick}}
+|{{TimeLookup|Roarick}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Osstax}}
+|2
+|{{SizeLookup|Osstax}}
+|200 {{Diamonds}}
+|100 {{Shards}}
+|{{ComboLookup|Osstax}}
+|{{TimeLookup|Osstax}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Knucklehead}}
+|2
+|{{SizeLookup|Knucklehead}}
+|200 {{Diamonds}}
+|100 {{Shards}}
+|{{ComboLookup|Knucklehead}}
+|{{TimeLookup|Knucklehead}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|G'day}}
+|3
+|{{SizeLookup|G'day}}
+|400 {{Diamonds}}
+|200 {{Shards}}
+|{{ComboLookup|G'day}}
+|{{TimeLookup|G'day}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Larvaluss}} 
+|3
+|{{SizeLookup|Larvaluss}}
+|400 {{Diamonds}}
+|200 {{Shards}}
+|{{ComboLookup|Larvaluss}}
+|{{TimeLookup|Larvaluss}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Frondley}} 
+|3
+|{{SizeLookup|Frondley}}
+|400 {{Diamonds}}
+|200 {{Shards}}
+|{{ComboLookup|Frondley}}
+|{{TimeLookup|Frondley}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Mushaboom}} 
+|3
+|{{SizeLookup|Mushaboom}}
+|400 {{Diamonds}}
+|200 {{Shards}}
+|{{ComboLookup|Mushaboom}}
+|{{TimeLookup|Mushaboom}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Enchantling}} 
+|4
+|{{SizeLookup|Enchantling}}
+|750 {{Diamonds}}
+|400 {{Shards}}
+|{{ComboLookup|Enchantling}}
+|{{TimeLookup|Enchantling}}
+|{{IslandsList|Magical Sanctum}}
+|}
+
+==Rare Magicals==
+'''Rare Magicals''' are [[Rare Monsters|Rare]] variants of common Magical Monsters. Like other {{BASEPAGENAME}}, they can interbreed with other Natural and Fire monsters. However, they are only available to breed or purchase for a limited time.
+
+===Rare Psychic Magicals===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Transposition<br>Price
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Theremind}}
+|1
+|{{Psychic Island}} 150 {{Diamonds}}<br>{{Magical Sanctum}} 375 {{Diamonds}}
+|{{Psychic Island}} 112,500 {{Coins}}<br>{{Magical Sanctum}} 20 {{Shards}}<br>{{Magical Nexus}} 3,000 {{Shards}}
+|{{ComboLookup|Rare Theremind}}
+|5 {{Diamonds}}
+|{{TimeLookup|Rare Theremind}}<br>{{Transposing}} 1d 2h
+|{{IslandsList|Psychic Island|Magical Sanctum|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Bonkers}} 
+|2
+|250 {{Diamonds}}
+|{{Psychic Island}} 187,500 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Rare Bonkers}}
+|10 {{Diamonds}}
+|{{TimeLookup|Rare Bonkers}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Poppette}}
+|2
+|250 {{Diamonds}}
+|{{Psychic Island}} 187,500 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Rare Poppette}}
+|10 {{Diamonds}}
+|{{TimeLookup|Rare Poppette}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Yuggler}}
+|2
+|250 {{Diamonds}}
+|{{Psychic Island}} 187,500 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Rare Yuggler}}
+|10 {{Diamonds}}
+|{{TimeLookup|Rare Yuggler}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Tapricorn}}
+|3
+|500 {{Diamonds}}
+|{{Psychic Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Rare Tapricorn}}
+|20 {{Diamonds}}
+|{{TimeLookup|Rare Tapricorn}}<br>{{Transposing}} 1d 19h 30m
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Rooba}}
+|3
+|500 {{Diamonds}}
+|{{Psychic Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Rare Rooba}}
+|20 {{Diamonds}}
+|{{TimeLookup|Rare Rooba}}<br>{{Transposing}} 1d 19h 30m
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Periscorp}}
+|3
+|500 {{Diamonds}}
+|{{Psychic Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Rare Periscorp}}
+|20 {{Diamonds}}
+|{{TimeLookup|Rare Periscorp}}<br>{{Transposing}} 1d 19h 30m
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Gloptic}}
+|4
+|750 {{Diamonds}}
+|{{Psychic Island}} 562,500 {{Coins}}<br>{{Magical Nexus}} 10,000 {{Shards}}
+|{{ComboLookup|Rare Gloptic}}
+|40 {{Diamonds}}
+|{{TimeLookup|Rare Gloptic}}<br>{{Transposing}} 2d 12h 30m
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+|}
+
+===Rare Bone Magicals===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Transposition<br>Price
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Clackula}}
+|1
+|{{Bone Island}} 150 {{Diamonds}}<br>{{Magical Sanctum}} 375 {{Diamonds}}
+|{{Bone Island}} 112,500 {{Coins}}<br>{{Magical Sanctum}} 20 {{Shards}}<br>{{Magical Nexus}} 3,000 {{Shards}}
+|{{ComboLookup|Rare Clackula}}
+|5 {{Diamonds}}
+|{{TimeLookup|Rare Clackula}}<br>{{Transposing}} 1d 2h
+|{{IslandsList|Bone Island|Magical Sanctum|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Peckidna}}
+|2
+|250 {{Diamonds}}
+|{{Bone Island}} 187,500 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Rare Peckidna}}
+|10 {{Diamonds}}
+|{{TimeLookup|Rare Peckidna}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Denchuhs}}
+|2
+|250 {{Diamonds}}
+|{{Bone Island}} 187,500 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Rare Denchuhs}}
+|10 {{Diamonds}}
+|{{TimeLookup|Rare Denchuhs}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Hawlo}}
+|2
+|250 {{Diamonds}}
+|{{Bone Island}} 187,500 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Rare Hawlo}}
+|10 {{Diamonds}}
+|{{TimeLookup|Rare Hawlo}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Withur}}
+|2
+|500 {{Diamonds}}
+|{{Bone Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Rare Withur}}
+|20 {{Diamonds}}
+|{{TimeLookup|Rare Withur}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Uuduk}}
+|2
+|500 {{Diamonds}}
+|{{Bone Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Rare Uuduk}}
+|20 {{Diamonds}}
+|{{TimeLookup|Rare Uuduk}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Banjaw}}
+|3
+|500 {{Diamonds}}
+|{{Bone Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Rare Banjaw}}
+|20 {{Diamonds}}
+|{{TimeLookup|Rare Banjaw}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Plinkajou}}
+|4
+|750 {{Diamonds}}
+|{{Bone Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Rare Plinkajou}}
+|40 {{Diamonds}}
+|{{TimeLookup|Rare Plinkajou}}<br>{{Transposing}} 2d 12h 30m
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|}
+
+===Rare Light Magicals===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Transposition<br>Price
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Fluoress}}
+|1
+|{{Light Island}} 150 {{Diamonds}}<br>{{Magical Sanctum}} 375 {{Diamonds}}
+|{{Light Island}} 112,500 {{Coins}}<br>{{Magical Sanctum}} 20 {{Shards}}<br>{{Magical Nexus}} 3,000 {{Shards}}
+|{{ComboLookup|Rare Fluoress}}
+|5 {{Diamonds}}
+|{{TimeLookup|Rare Fluoress}}<br>{{Transposing}} 1d 2h
+|{{IslandsList|Light Island|Magical Sanctum|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Gob}}
+|2
+|250 {{Diamonds}}
+|{{Light Island}} 187,500 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Rare Gob}}
+|10 {{Diamonds}}
+|{{TimeLookup|Rare Gob}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Bulbo}}
+|2
+|250 {{Diamonds}}
+|{{Light Island}} 187,500 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Rare Bulbo}}
+|10 {{Diamonds}}
+|{{TimeLookup|Rare Bulbo}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Pluckbill}}
+|2
+|250 {{Diamonds}}
+|{{Light Island}} 187,500 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Rare Pluckbill}}
+|10 {{Diamonds}}
+|{{TimeLookup|Rare Pluckbill}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Spytrap}}
+|3
+|500 {{Diamonds}}
+|{{Light Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Rare Spytrap}}
+|20 {{Diamonds}}
+|{{TimeLookup|Rare Spytrap}}<br>{{Transposing}} 1d 19h 30m
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare TooToo}}
+|3
+|500 {{Diamonds}}
+|{{Light Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Rare TooToo}}
+|20 {{Diamonds}}
+|{{TimeLookup|Rare TooToo}}<br>{{Transposing}} 1d 19h 30m
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Fiddlement}}
+|3
+|500 {{Diamonds}}
+|{{Light Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Rare Fiddlement}}
+|20 {{Diamonds}}
+|{{TimeLookup|Rare Fiddlement}}<br>{{Transposing}} 1d 19h 30m
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Blow't}}
+|4
+|750 {{Diamonds}}
+|{{Light Island}} 562,500 {{Coins}}<br>{{Magical Nexus}} 10,000 {{Shards}}
+|{{ComboLookup|Rare Blow't}}
+|40 {{Diamonds}}
+|{{TimeLookup|Rare Blow't}}<br>{{Transposing}} 2d 12h 30m
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+|}
+
+===Rare Faerie Magicals===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Transposition<br>Price
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Floot Fly}}
+|1
+|{{Faerie Island}} 150 {{Diamonds}}<br>{{Magical Sanctum}} 375 {{Diamonds}}
+|{{Faerie Island}} 112,500 {{Coins}}<br>{{Magical Sanctum}} 20 {{Shards}}<br>{{Magical Nexus}} 3,000 {{Shards}}
+|{{ComboLookup|Rare Floot Fly}}
+|5 {{Diamonds}}
+|{{TimeLookup|Rare Floot Fly}}<br>{{Transposing}}1d 2h
+|{{IslandsList|Faerie Island|Magical Sanctum|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare HippityHop}}
+|2
+|250 {{Diamonds}}
+|{{Faerie Island}} 187,500 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Rare HippityHop}}
+|10 {{Diamonds}}
+|{{TimeLookup|Rare HippityHop}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Squot}}
+|2
+|250 {{Diamonds}}
+|{{Faerie Island}} 187,500 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Rare Squot}}
+|10 {{Diamonds}}
+|{{TimeLookup|Rare Squot}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Wimmzies}}
+|2
+|250 {{Diamonds}}
+|{{Faerie Island}} 187,500 {{Coins}}<br>{{Magical Nexus}} 4,000 {{Shards}}
+|{{ComboLookup|Rare Wimmzies}}
+|10 {{Diamonds}}
+|{{TimeLookup|Rare Wimmzies}}<br>{{Transposing}} 1d 6h 30m
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Cantorell}}
+|3
+|500 {{Diamonds}}
+|{{Faerie Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Rare Cantorell}}
+|20 {{Diamonds}}
+|{{TimeLookup|Rare Cantorell}}<br>{{Transposing}} 1d 19h 30m
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Bridg-it}}
+|3
+|500 {{Diamonds}}
+|{{Faerie Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Rare Bridg-it}}
+|20 {{Diamonds}}
+|{{TimeLookup|Rare Bridg-it}}<br>{{Transposing}} 1d 19h 30m
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Clavi Gnat}}
+|3
+|500 {{Diamonds}}
+|{{Faerie Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Rare Clavi Gnat}}
+|20 {{Diamonds}}
+|{{TimeLookup|Rare Clavi Gnat}}<br>{{Transposing}} 1d 19h 30m
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Pladdie}}
+|4
+|750 {{Diamonds}}
+|{{Faerie Island}} 562,500 {{Coins}}<br>{{Magical Nexus}} 10,000 {{Shards}}
+|{{ComboLookup|Rare Pladdie}}
+|40 {{Diamonds}}
+|{{TimeLookup|Rare Pladdie}}<br>{{Transposing}} 2d 12h 30m
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|}
+
+===Rare Magical Hybrids===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="7"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Xyster}}
+|2
+|300 {{Diamonds}}
+|200 {{Shards}}
+|{{ComboLookup|Rare Xyster}}
+|{{TimeLookup|Rare Xyster}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Rare Cahoot}}
+|2
+|300 {{Diamonds}}
+|200 {{Shards}}
+|{{ComboLookup|Rare Cahoot}}
+|{{TimeLookup|Rare Cahoot}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Rare Déjà-Jin}}
+|2
+|300 {{Diamonds}}
+|200 {{Shards}}
+|{{ComboLookup|Rare Déjà-Jin}}
+|{{TimeLookup|Rare Déjà-Jin}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Rare Roarick}}
+|2
+|300 {{Diamonds}}
+|200 {{Shards}}
+|{{ComboLookup|Rare Roarick}}
+|{{TimeLookup|Rare Roarick}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Rare Osstax}}
+|2
+|300 {{Diamonds}}
+|200 {{Shards}}
+|{{ComboLookup|Rare Osstax}}
+|{{TimeLookup|Rare Osstax}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Rare Knucklehead}}
+|2
+|300 {{Diamonds}}
+|200 {{Shards}}
+|{{ComboLookup|Rare Knucklehead}}
+|{{TimeLookup|Rare Knucklehead}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Rare G'day}}
+|3
+|600 {{Diamonds}}
+|400 {{Shards}}
+|{{ComboLookup|Rare G'day}}
+|{{TimeLookup|Rare G'day}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Rare Larvaluss}}
+|3
+|600 {{Diamonds}}
+|400 {{Shards}}
+|{{ComboLookup|Rare Larvaluss}}
+|{{TimeLookup|Rare Larvaluss}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Rare Frondley}}
+|3
+|600 {{Diamonds}}
+|400 {{Shards}}
+|{{ComboLookup|Rare Frondley}}
+|{{TimeLookup|Rare Frondley}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Rare Mushaboom}}
+|3
+|600 {{Diamonds}}
+|400 {{Shards}}
+|{{ComboLookup|Rare Mushaboom}}
+|{{TimeLookup|Rare Mushaboom}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Rare Enchantling}}
+|4
+|1,750 {{Diamonds}}
+|800 {{Shards}}
+|{{ComboLookup|Rare Enchantling}}
+|{{TimeLookup|Rare Enchantling}}
+|{{IslandsList|Magical Sanctum}}
+|}
+
+==Epic Magicals==
+'''Epic Magicals''' are [[Epic Monsters|Epic]] variants of common Magical Monsters. Unlike Rares and commons, they cannot be used in the [[Breeding Structure]]. They are only available to breed or purchase for a limited time, and they have unique Breeding Combinations that change from Island to Island.
+
+====Epic Psychic Magicals====
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Transposition<br>Price
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Theremind}}
+|1
+|{{Psychic Island}} 300 {{Diamonds}} <br> {{Magical Sanctum}} 425 {{Diamonds}}
+|{{Psychic Island}} 225,000 {{Coins}}<br>{{Magical Sanctum}} 40 {{Shards}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Epic Theremind}}
+|10 {{Diamonds}}
+|{{TimeLookup|Epic Theremind}}<br>{{Transposing}} 1d 18h 12m
+|{{IslandsList|Psychic Island|Magical Sanctum|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Rooba}}
+|3
+|1,000 {{Diamonds}}
+|{{Psychic Island}} 750,000 {{Coins}}<br>{{Magical Nexus}} 9,000 {{Shards}}
+|{{ComboLookup|Epic Rooba}}
+|40 {{Diamonds}}
+|{{TimeLookup|Epic Rooba}}<br>{{Transposing}} 3d 6h 5m
+|{{IslandsList|Psychic Island|Magical Nexus|Mirror Islands}}
+|}
+
+====Epic Bone Magicals====
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Transposition<br>Price
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Clackula}}
+|1
+|{{Bone Island}} 300 {{Diamonds}}<br>{{Magical Sanctum}} 425 {{Diamonds}}
+|{{Bone Island}} 225,000 {{Coins}}<br>{{Magical Sanctum}} 40 {{Shards}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Epic Clackula}}
+|10 {{Diamonds}}
+|{{TimeLookup|Epic Clackula}}<br>{{Transposing}} 1d 14h 6m
+|{{IslandsList|Bone Island|Magical Sanctum|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Peckidna}}
+|2
+|500 {{Diamonds}}
+|{{Bone Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 7,000 {{Shards}}
+|{{ComboLookup|Epic Peckidna}}
+|20 {{Diamonds}}
+|{{TimeLookup|Epic Peckidna}}<br>{{Transposing}} 2d 16h 15m
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Withur}}
+|3
+|1,000 {{Diamonds}}
+|{{Bone Island}} 750,000 {{Coins}}<br>{{Magical Nexus}} 9,000 {{Shards}}
+|{{ComboLookup|Epic Withur}}
+|40 {{Diamonds}}
+|{{TimeLookup|Epic Withur}}<br>{{Transposing}} 2d 20h 11m
+|{{IslandsList|Bone Island|Magical Nexus|Mirror Islands}}
+|}
+
+====Epic Light Magicals====
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Transposition<br>Price
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Fluoress}}
+|1
+|{{Light Island}} 300 {{Diamonds}}<br>{{Magical Sanctum}} 425 {{Diamonds}}
+|{{Light Island}} 225,000 {{Coins}}<br>{{Magical Sanctum}} 40 {{Shards}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Epic Fluoress}}
+|10 {{Diamonds}}
+|{{TimeLookup|Epic Fluoress}}<br>{{Transposing}} 1d 13h 16m
+|{{IslandsList|Light Island|Magical Sanctum|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Gob}}
+|2
+|500 {{Diamonds}}
+|{{Light Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 7,000 {{Shards}}
+|{{ComboLookup|Epic Gob}}
+|20 {{Diamonds}}
+|{{TimeLookup|Epic Gob}}<br>{{Transposing}} 2d 1h 42m
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic TooToo}}
+|3
+|1,000 {{Diamonds}}
+|{{Light Island}} 750,000 {{Coins}}<br>{{Magical Nexus}} 9,000 {{Shards}}
+|{{ComboLookup|Epic TooToo}}
+|40 {{Diamonds}}
+|{{TimeLookup|Epic TooToo}}<br>{{Transposing}} 2d 23h 5m
+|{{IslandsList|Light Island|Magical Nexus|Mirror Islands}}
+|}
+
+====Epic Faerie Magicals====
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Transposition<br>Price
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Floot Fly}}
+|1
+|{{Faerie Island}} 300 {{Diamonds}}<br>{{Magical Sanctum}} 425 {{Diamonds}}
+|{{Faerie Island}} 225,000 {{Coins}}<br>{{Magical Sanctum}} 40 {{Shards}}<br>{{Magical Nexus}} 6,000 {{Shards}}
+|{{ComboLookup|Epic Floot Fly}}
+|10 {{Diamonds}}
+|{{TimeLookup|Epic Floot Fly}}<br>{{Transposing}} 1d 13h 56m
+|{{IslandsList|Faerie Island|Magical Sanctum|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Wimmzies}}
+|2
+|500 {{Diamonds}}
+|{{Faerie Island}} 375,000 {{Coins}}<br>{{Magical Nexus}} 7,000 {{Shards}}
+|{{ComboLookup|Epic Wimmzies}}
+|20 {{Diamonds}}
+|{{TimeLookup|Epic Cantorell}}<br>{{Transposing}} 2d 11h 10m
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Cantorell}}
+|3
+|1,000 {{Diamonds}}
+|{{Faerie Island}} 750,000 {{Coins}}<br>{{Magical Nexus}} 9,000 {{Shards}}
+|{{ComboLookup|Epic Cantorell}}
+|40 {{Diamonds}}
+|{{TimeLookup|Epic Cantorell}}<br>{{Transposing}} 3d 6h 32m
+|{{IslandsList|Faerie Island|Magical Nexus|Mirror Islands}}
+|}
+
+====Epic Magical Hybrids====
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="7"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Knucklehead}}
+|2
+|600 {{Diamonds}}
+|400 {{Shards}}
+|{{ComboLookup|Epic Knucklehead}}
+|{{TimeLookup|Epic Knucklehead}}
+|{{IslandsList|Magical Sanctum}}
+|-
+|{{ImagelinkElements|Epic Larvaluss}}
+|3
+|1,200 {{Diamonds}}
+|800 {{Shards}}
+|{{ComboLookup|Epic Larvaluss}}
+|{{TimeLookup|Epic Larvaluss}}
+|{{IslandsList|Magical Sanctum}}
+|}
+
+==Notes==   
+*[https://twitter.com/SingingMonsters/status/1176974672052850688 A reply from @SingingMonsters on Twitter] confirms that concept designs for certain Magical Monsters were created before My Singing Monsters was even released.
+*Psychic Island was originally named "[[Psychic Island|Fire Frontier]]" and had no Magical Monsters at the time of its release.
+*No Magicals have the {{Air}}[[Air Element]].
+* [[Periscorp]] and [[Knucklehead]] are the only Magical Monsters that play for the entirety of their corresponding Islands' songs.
+*Aside from [[Enchantling]], all Magical Quads have an 'L' as their second letter in their names. These include [[Blow't|B'''l'''ow't]], [[Gloptic|G'''l'''optic]], [[Pladdie|P'''l'''addie]], and [[Plinkajou|P'''l'''inkajou]].
+*Some Magical Elements were renamed or scrapped in development. These include Aura, Fossil, and Spirit; Aura became the Light Element,  and Fossil became the Bone Element, but Spirit was scrapped entirely.
+*With the exception of [[Cantorell]] and [[Frondley]], all Triple-Element Magical Hybrids play an instrument.
+*[[Enchantling]] is the only vocal Magical Quad, and the first vocal Quad in the main game since [[Quarrister]] (November 2012).
+*The Magicals added the most monsters of one single class in one period of time to date, with a total of 43 Monsters in just 18 months (specifically, '''Common''' Magical Monsters).
+*In the 3.3 update, the sell prices of most of the Magical Monsters have been reduced to discourage selling monsters as the best way to get coins:     
+**The sell prices for the single element Magical Monsters, as well as the Magical Monsters in [[Magical Sanctum]] were not changed.
+**Double Element Magical Monsters' sell prices have been reduced from 250,000 {{Coins}} to 84,375 {{Coins}}.
+**Triple Element Magical Monsters' sell prices have been reduced from 1,000,000 {{Coins}} to 168,750 {{Coins}}.
+**Quad Element Magical Monsters' sell prices have been reduced from 2,000,000 {{Coins}} to 337,500 {{Coins}}.
+*With the exception of [[Floot Fly]], the Common Magical Monsters each like one of the Mythical Decorations that were previously exclusive to the PlayStation®Vita version of My Singing Monsters.  
+**The Rare Pure Magical Hybrids like the Creator Experience Decorations, while the other Rare Magicals like the StarShop Decorations.
+*In total, there are 532 potential Magical and Natural/Fire combinations that are not used by any monster. Of those 12 are double-elements, 84 are triple-elements, 190 are quad-elements, and 246 are quint-elements.
+
+{{Navbox Classes|Common}}
+[[ru:Магические Монстры]]
+[[Category:Classes]]
+[[Category:Magical Monsters|Magical Monsters]]

@@ -1,0 +1,151 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Eggs-Travaganza
+|class              = Rare
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2017-03-31
+|release version    = 2.0.4
+|available          = Level 9
+|island(s)          = {{IslandsList|Water Island|Gold Island|Seasonal Shanty|Mirror Water Island}}
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Blabbit|Guitree|Directions to Nowhere|Babayag Tower}}
+|buying price gem   = '''Water:'''<br>500
+|buying price gem 2 ='''Seasonal:'''<br>625
+|selling price coin = 375,000
+|costumes           = {{CostumesList|Convincing Fake}}
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Arock|Arylide|Bajja|Ecru|Gardula|Gorga|Jonquil|Nal|Rotta|Sitryne|Splugora|Ttuh|Zeroo}}
+|first discovered   = Dakota Carter
+|regular version    = {{Imagelink|Blabbit}}
+|epic version       = {{Imagelink|Epic Blabbit}}
+}}
+{{Quote|What do you do when you have the urge to steal - ahem, borrow - Monster eggs and paint them, but your fellow Monsters are wise to your hijinks? Do as the Rare Blabbit does: get organized. It's not unusual for this mustard-colored creature to be the mastermind behind fearless and inventive egg raids. It's also an expert at covering its tracks; its serpentine form leaves none to speak of! The Rare Blabbit's antics take some getting used to, but it assures us we'll soon learn to appreciate it.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] Seasonal Monster that celebrates the [[Eggs-Travaganza]] season and is found on [[Water Island]], [[Seasonal Shanty]], and [[Gold Island]]. It was added on March 31st, 2017, during [[version 2.0.4]]. As a Rare Seasonal Monster, it is only available at certain times. It is best obtained by breeding [[Spunge]] and [[Scups]]. By default, its breeding time is 1 day, 7 hours, and 45 minutes long. Although {{PAGENAME}} does not have good Coin production when collecting once per day, when collecting multiple times it can rival [[Water Island#Strategy|other Monsters]] such as Ethereals or Quad-Elements.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with the same combination as its Common counterpart. {{PAGENAME}} has a high Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}}, like all [[Rare Monsters|Rare]] [[Seasonals]], is only available for breeding during short time periods announced in the game. 
+
+There is only one combination on [[Water Island]]:
+{{BreedingCombo|Spunge|Scups}}
+
+On [[Seasonal Shanty]], breeding a [[Blabbit]] with any other Monster can result in a Rare Blabbit instead of a Common [[Blabbit]]. However, breeding a Blabbit with an Aux. Seasonal is preferable, as it has a higher chance of getting another Blabbit than that of getting an Aux. Seasonal:
+{{BreedingCombo|Blabbit|Gobbleygourd|Top}}
+{{BreedingCombo/Entry|Blabbit|Clavavera}}
+{{BreedingCombo/Entry|Blabbit|Viveine}}
+{{BreedingCombo/Entry|Blabbit|Jam Boree}}
+{{BreedingCombo/Entry|Blabbit|Carillong}}
+{{BreedingCombo/Entry|Blabbit|Whiz-bang}}
+{{BreedingCombo/Entry|Blabbit|Monculus}}
+{{BreedingCombo/Entry|Blabbit|Ffidyll}}
+{{BreedingCombo/Entry|Blabbit|Boo'qwurm}}
+{{BreedingCombo/Entry|Blabbit|Spurrit|End}}
+
+Out of these, Blabbit + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in a Rare Blabbit. Blabbit + [[Spurrit]] and Blabbit + [[Gobbleygourd]] are also good combinations, but they have slightly longer waiting times compared to Blabbit + Monculus. Once a Rare Blabbit is obtained, breeding it with a Common Blabbit can make it easier to breed another Rare Blabbit.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Blabbit|9||Guitree|16||Directions to Nowhere|9||Babayag Tower|15|{{LikesIslands|mystery=true}}}}
+
+''Note: On Water Island, [[Blabbit]] is only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rare Blabbit|Convincing Fake|Eggs-Travaganza}}||Purchase the Silver Pack or All Packs<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||April 2nd, 2026<br>{{Version|5.3.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|8|10|12|14|16|3,600
+|13|16|19|22|26|5,760
+|18|22|27|31|36|8,640
+|24|30|36|42|48|11,520
+|30|37|45|52|60|14,400
+|36|45|54|63|72|17,280
+|43|53|64|75|86|20,160
+|48|60|72|84|96|23,040
+|54|67|81|94|108|25,920
+|60|75|90|105|120|28,800
+|66|82|99|115|132|31,680
+|73|91|109|127|146|34,560
+|78|97|117|136|156|37,440
+|84|105|126|147|168|40,320
+|90|112|135|157|180|43,200
+|94|117|141|164|188|45,360
+|98|122|147|171|196|47,174
+|101|126|151|176|202|48,589
+|103|128|154|180|206|49,561
+|104|130|156|182|208|50,057
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareBlabbitIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareBlabbit.gif|[[Mute]]d Rare Blabbit
+Rare Blabbit Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 61 (Sticker Symphony).png|Sticker 61 (Sticker Symphony)
+Sticker 135 (Summery Stickers).png|Sticker 135 (Summery Stickers)
+Rare Blabbit Release Promo.jpg|Release Promo
+Eggs-Travaganza 2017 Login Screen.jpg|[[Login Screen]] Teaser (Bottom center behind an Obstacle)
+</gallery>
+===Other===
+<gallery>
+Rare Blabbit Sale Promo (April 2017).png|Rare Blabbit promotion 2017
+Rare Blabbit Sale Promo 2 (April 2017).png|Second Rare Blabbit 2017 promotion
+Rare Blabbit Teaser.jpeg|A teaser showing Rare Blabbit from 2017
+</gallery>
+
+==Notes==
+*Rare Blabbit's design is based on Jabba the Hutt, a character from the [[wikipedia:Star Wars|''Star Wars'']] franchise.
+**The last line in its bio references a line spoken by Jabba in ''[[wikipedia:Return of the Jedi|Return of the Jedi]]'': "Soon you will learn to appreciate me."
+**Most of the Monster's default names reference members of the Hutt species.
+*Unlike its Common counterpart, Rare Blabbit does not have [[wikipedia:Heterochromia_iridum|heterochromia]].
+*In a Twitter post, Rare Blabbit is described as "Dat wascally-". This is a reference to Elmer Fudd and Bugs Bunny.
+*Rare Blabbit appeared during an interview in [[Following the Trail]] part 2, but as an anonymous interviewee.
+*On October 4, 2023, Rare Blabbit's breeding and incubation time (along with [[Rare Yool]] and [[Rare Schmoochle]]) was changed from 1 day and 15 minutes to 1 day, 7 hours, and 45 minutes.
+*Rare Blabbit's animation in its bio and Book of Monsters is actually glitched, being the tail not moving along with the body when its supposed to.
+**This was not the case when Rare Blabbit originally released, meaning it was broken in a later update.
+
+{{Navbox Monsters|Seasonal|Core|Rare}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Gold Island]]
+[[Category:Monsters with Families]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Island]]
+[[ru:Пузаяц#Редкий]]
+[[Category:Monsters with Costumes]]

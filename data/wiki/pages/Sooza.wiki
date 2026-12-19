@@ -1,0 +1,264 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Sooza
+|image                = <gallery>
+Sooza.png|Normal
+Sooza (Vessel).png|Vessel
+</gallery>
+|element1             = Plant
+|element2             = Cold
+|element3             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Sooza}}
+|msm portrait         = Sooza
+|clubbox portrait     = Sooza
+|release date         = 2020-09-30
+|release version      = 3.0.1
+|available            = Level 9
+|island(s)            = {{IslandsList|Light Island|Amber Island|Mirror Light Island}}
+|act(s)               = *[[Pomily Family Band]]
+|beds required        = 3
+|size                 = 2 x 2 
+|breeding             = {{BreedingCombosInfobox}}
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Fiddlement|Flum Ox|Krillby|Rootitoot|Tuskski|Toob|Trumplite|Reflecting Pool}}
+|liked by             = {{LikesList|Fiddlement|Phangler|Thrumble|Whaddle|Sneyser|Bisonorus|Rare Sooza|Rare Glowl|Rare Woolabee|Rare Gnarls|Epic Kayna|Epic Floogull|Epic Tring}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 100
+|buying price relics 2= '''Amber:'''<br>20
+|fill price gem       = 1,520
+|fill price wildcard  = 56
+|selling price coin   = 225,000
+|selling price relic  = '''Amber:'''<br>10
+|costumes             = {{CostumesList|Parade Prepped|M-Pop All-Rounder|Flower Free Spirit|Bubblegum Sprinkles}}
+|placement xp         = 18,000
+|monster names        = {{List|infobox=True|Anemone|Bobo|Govad|Meltem|Oystein|Ritika|Tooba|Tuulikki|Wayra|Zephyr}}
+|first discovered     = Brian
+|rare version         = {{Imagelink|Rare Sooza}}
+|epic version         = {{Imagelink|Epic Sooza}}
+|dawn of fire version = {{Imagelink/DoF|Sooza|Young}}
+}}
+{{Quote|It takes a lot of strength training to hold up Sooza's humongous horn - how else do you think it got those calves? But like any well-balanced Monster, Sooza's physical strength doesn't hold a candle to the robust heart that its friends know so well. Sooza is always prepared to drop everything (except its horn) so it can listen to a Monster in need and lift their spirits.|Monster Bio}}
+
+==Description==
+'''Sooza''' is a Triple-Element [[Fire Monsters|Fire Monster]] that is found on [[Light Island]] and [[Amber Island]]. It was added on September 30th, 2020, during the {{Version|3.0.1}} Light Island update. It is best obtained by breeding [[Flowah]] and [[Mammott]]. By default, its breeding time is 20 hours long. As a Fire Triple-Elemental, Sooza has decent Coin production, though [[Blow't]] is recommended. The [[Goals|Goal]] for placing your first Sooza rewards the player with 50,000 Coins ({{Coins}}) and 3 Relics ({{Relics}}).
+
+On [[Amber Island]], Sooza is only available at select times. When available, it is obtained by purchasing in the Market for 20 {{Relics}} as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Fire Triple-Elemental, Sooza has decent Relic production.
+
+Sooza can also be found in the [[Clubbox]], being one of the performers of the [[Pomily Family Band]] Act. It is the third performer unlocked, obtained after completing the Hype bar on Level 3.
+
+==Song==
+Audio Samples:
+
+Brass Ensemble (Memory Game; Light Island): [[File:Sooza Memory Sample.mp3]]
+
+Tuba (Amber Island): [[File:Sooza Amber.mp3]]
+
+Pomily Family Band Sample (M-Pop): [[File:Sooza Pomily Family Band Sample (M-Pop All-Rounder).mp3]]
+
+Pomily Family Band Sample (Flower): [[File:Sooza Pomily Family Band Sample (Flower Free Spirit).mp3]]
+
+Pomily Family Band Sample (Bubblegum): [[File:Sooza Pomily Family Band Sample (Bubblegum Sprinkles).mp3]]
+
+Instrument: Brass Ensemble (Light), Tuba (Amber, PFB)
+
+Despite it being named after the sousaphone and even ''playing'' the sousaphone (in the design and animation), Sooza actually plays a brass ensemble, but it instead plays in staccato articulations instead of long lasting notes, like in the prequel game. On Amber Island, it sounds more like a tuba, and in addition to its staccato notes, it also plays the second half of each of its songs with a rubato articulation. However, blowing it hard usually makes it tired.
+
+{{VSTHeader}}
+;Light Island<br>
+VST: Kontakt 6<br>
+Sound library: Kontakt Factory Library 1<br>
+Path: Orchestral > 3 - VSL Brass<br>
+Preset: Brass Ensemble<br>
+
+;Amber Island<br>
+VST: Kontakt 6<br>
+Sound library: Kontakt Factory Library 1<br>
+Path: Orchestral > 3 - VSL Brass<br>
+Preset: Tuba
+
+;Clubbox Act - Pomily Family Band Only
+VST: Opus<br>
+Sound library: EastWest Hollywood Brass<br>
+Path: Solo Tuba > 02 Short<br>
+Preset: 1TU StacSs DblTng RRx9
+
+'''Effects'''
+
+VST: Soundtoys Crystallizer (Bubblegum Sprinkles)
+
+The other presets used for Sooza in the Pomily Family Band Clubbox Act have not yet been found.
+
+==Breeding==
+'''Sooza''' requires the elements of [[Plant Element|Plant]], [[Cold Element|Cold]] and [[Fire Element|Fire]]. Breeding combinations are as follows:
+{{BreedingCombo|Boskus|Potbelly|Top}}
+{{BreedingCombo/Entry|Flowah|Mammott}}
+{{BreedingCombo/Entry|Furcorn|Kayna|End}}
+:''Of these, [[Flowah]]+[[Mammott]] is the best combination, as failing and breeding a Mammott lets you retry the combo almost instantly.''
+
+Sooza can also be bred in a breeding failures. Some combinations that result in a Sooza in a breeding failure include:
+{{BreedingCombo|Sooza|Blow't|Top}}
+{{BreedingCombo/Entry|Sooza|Rare Sooza|End}}
+(Best choices, 100% chance of a Sooza if [[Rare Sooza]] and [[Shhimmer]] are unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Fluoress|Blow't}}
+{{UsedInBreeding/Entry|Fluoress|Rare Blow't}}
+{{UsedInBreeding/Entry|TooToo|Rare Potbelly}}
+{{UsedInBreeding/Entry|TooToo|Rare Kayna}}
+{{UsedInBreeding/Entry|Fiddlement|Rare Mammott}}
+{{UsedInBreeding/Entry|Fiddlement|Rare Kayna}}
+{{UsedInBreeding/Entry|Spytrap|Rare Mammott}}
+{{UsedInBreeding/Entry|Spytrap|Rare Potbelly}}
+{{UsedInBreeding/Entry|Pluckbill|Epic Furcorn}}
+{{UsedInBreeding/Entry|Blow't|Shhimmer}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Sooza|Fiddlement|9|{{LikesIslands|Light Island}}|Flum Ox|9|{{LikesIslands|Amber Island}}|Krillby|9|{{LikesIslands|Amber Island}}|Rootitoot|9|{{LikesIslands|Amber Island}}|Tuskski|9|{{LikesIslands|Amber Island|mystery=true}}|Toob|10|{{LikesIslands|Light Island}}|Trumplite|11|{{LikesIslands|Light Island}}|Reflecting Pool|6|{{LikesIslands|Light Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Sooza's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Sooza's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Sooza|Fiddlement|{{LikesIslands|Light Island}}|Phangler|{{LikesIslands|Amber Island}}|Thrumble|{{LikesIslands|Amber Island}}|Whaddle|{{LikesIslands|Amber Island}}|Sneyser|{{LikesIslands|Amber Island}}|Bisonorus|{{LikesIslands|Amber Island}}|Rare Sooza||Rare Glowl|{{LikesIslands|Amber Island}}|Rare Woolabee|{{LikesIslands|Amber Island}}|Rare Gnarls|{{LikesIslands|Amber Island}}|Epic Kayna||Epic Floogull|{{LikesIslands|Amber Island}}|Epic Tring|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Sooza|Parade Prepped|SkyPainting}}||25 {{Diamonds}}||45,875 {{Coins}}<br>1 {{Relics}}||June 25th, 2025<br>{{Version|4.8.4}}
+|-
+|{{Imagelink|Sooza|M-Pop All-Rounder}}||Reach Hype level 3 in [[Pomily Family Band]]||183,500 {{Coins}}<br>1 {{Relics}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Sooza|Flower Free Spirit}}||Reach Hype level 14 in [[Pomily Family Band]]||183,500 {{Coins}}<br>1 {{Relics}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Sooza|Bubblegum Sprinkles}}||Reach Hype level 25 in [[Pomily Family Band]]||183,500 {{Coins}}<br>1 {{Relics}}||February 25th, 2026<br>{{Version|5.3.0}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Deedge|1|Scups|4|PomPom|5|Floogull|2|Whaddle|1|Rooba|1|Quibble|6|Drumpler|6|Flowah|4|Boskus|3|Squot|3|Kayna|2}}
+{{DiamondFilling|Amber|1,520|56}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Light Island====
+{{IncomeTable|Coins
+|11|13|16|19|22|7,156
+|17|21|25|29|34|11,245
+|26|32|39|45|52|17,379
+|34|42|51|59|68|23,002
+|42|52|63|73|84|28,625
+|50|62|75|87|100|34,248
+|58|72|87|101|116|39,871
+|67|83|100|117|134|46,005
+|75|93|112|131|150|51,628
+|83|103|124|145|166|57,251
+|91|113|136|159|182|62,874
+|99|123|148|173|198|68,497
+|108|135|162|189|216|74,631
+|116|145|174|203|232|80,254
+|124|155|186|217|248|85,952
+|130|162|195|227|260|90,250
+|135|168|202|236|270|93,824
+|139|173|208|243|278|96,507
+|142|177|213|248|284|98,476
+|144|180|216|252|288|99,559
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.64|2.05|2.46|2.87|3.28|2
+|1.76|2.20|2.64|3.08|3.52|2
+|1.82|2.28|2.73|3.19|3.64|2
+|1.88|2.35|2.82|3.29|3.76|2
+|1.95|2.44|2.93|3.41|3.90|2
+|2.02|2.53|3.03|3.54|4.04|2
+|2.09|2.61|3.14|3.66|4.18|2
+|2.16|2.70|3.24|3.78|4.32|3
+|2.24|2.80|3.36|3.92|4.48|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.75|3.44|4.13|4.81|5.50|3
+|2.84|3.55|4.26|4.97|5.68|3
+|2.94|3.68|4.41|5.15|5.88|3
+|3.05|3.81|4.58|5.34|6.10|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Vessels|end=True|Whaddle|1|Yelmut|1|Candelavra|1|Tuskski|1|Gnarls|1}}
+
+==Gallery==
+===In-Game===
+<gallery>
+SoozaIdle.gif|[[Idle Animations|Idle animation]]
+MutedSooza.gif|[[Mute]]d Sooza
+Sooza Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sooza Discovery Screen (Clubbox).png|Discovery Screen ([[Clubbox]])
+PoseSooza.png|A Pose Sooza hits on the [[Clubbox|Clubbox]]
+</gallery>
+===Stickers===
+<gallery>
+Sticker 5 (Sticker Symphony).png|Sticker 5 (Sticker Symphony)
+Sticker 104 (Summery Stickers).png|Sticker 104 (Summery Stickers)
+Sticker 101 (Stick(l)er for Detail).png|Sticker 101 (Stick(l)er for Detail)
+Sticker 77 (Winter Stickerland).png|Sticker 77 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+World Music Day.png|World Music Day
+SoozalessSousaphone.jpg|Sooza cleaning a horn that contains no Sooza yet.
+</gallery>
+
+==Notes==
+*Sooza's name is derived from [https://en.wikipedia.org/wiki/John_Philip_Sousa John Philip Sousa], an American composer and conductor, who aided in the creation of the sousaphone, Sooza's instrument.
+*Sooza is the last Triple-Element Fire Monster from Dawn of Fire to be added into the game.
+*All of Sooza's decoration likes have some similarity to Sooza itself. The [[Toob]] is similar to tuba in spelling, the [[Trumplite]] being a trumpet, another brass instrument, and the [[Reflecting Pool]], the vine curls around it similar to Sooza's sousaphone.
+*Sooza had three Likes before [[Fiddlement]] was added.
+*A group of Soozas is called an 'ensemble.'<ref>https://youtu.be/jHCFGNVlz_s?t=881</ref>
+*When Sooza first released on [[Amber Island]], all of its default [[Monster Names]] were actually [[Rare Flowah|Rare Flowah's]] Monster Names. This is likely due to one of Rare Flowah's names being "Soozan", which starts with "Sooza".
+*Two of Sooza's required eggs on Amber Island are members of the [[Pomily]], those being [[PomPom]] and [[Rooba]].
+*Sooza is the last Triple-Element Fire Monster (and the last non-Fire Expansion Fire Monster) on a Magical Island to have its [[Epic Sooza|Epic variant]].
+*Sooza plays different instruments on every Island it's on:
+**On the [[Continent]], it plays the French Horn section and sousaphone.
+**On [[Space Island]], it plays the French Horn section only.
+**On [[Light Island]], its sound is a brass ensemble.
+**On [[Amber Island]] and [[Clubbox]], it plays the tuba.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Fire|Triple}}
+[[Category:Fire Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Plant Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Light Island]]
+[[Category:Amber Island]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Families]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[ru:Суза]]
+[[Category:Monsters with Costumes]]
+[[Category:Clubbox]]

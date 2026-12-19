@@ -1,0 +1,325 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Plixie
+|image                 = <gallery>
+Plixie.png|Reborn
+Plixie (Dormant).png|Dormant
+</gallery>
+|msm portrait          = Plixie
+|release date          = 2018-11-01
+|release version       = 2.2.3
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 2 x 2
+|Constellation         = Plasmic Ooze
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=13}}
+|buying price keys     = 13
+|discount price keys   = '''60% Off:'''<br>5
+|fill price gem        = 9,960
+|fill price wildcard   = 249
+|selling sleeping      = 50,000
+|selling awake         = 1,331,836
+|placement xp          = 1
+|limit                 = 5<br>(Shared with Adults)
+|monster names         = {{List|infobox=True|Cerebros|Cosmite|Egonn|Ektoo|Ooyagonnakol|Protoo|Stantz|Vfenkmun|Yolela}}
+|first discovered      = @ahmedmsm0
+|adult version         = {{Imagelink|Adult Plixie}}
+|dawn of fire version  = {{Imagelink/DoF|Plixie}}
+}}
+{{Quote|Like the [[Plasma Element]] it represents, the pudgy Plixie's cranium contains a viscous ooze that floats and sways hypnotically within its container. While the joy of revival has made this buzzy [[Celestials|Celestial]] a bit of a party Monster, its head's passing resemblance to a lava lamp should be disregarded. But please - if its Plixie Glass cap falls off while headbopping to its favorite tune, help scoop the goop!|Monster Bio}}
+
+==Description==
+'''Plixie''' is a [[Celestial Monsters|Celestial Monster]] representing the [[Plasma Element]] and the month of November. It was added on November 1st, 2018, during [[version 2.2.3]]. Plixie is obtained by being purchased in the [[Market]] for 13 Keys ({{Keys}}) as an inactive statue, which can be revived by zapping all required Monster eggs into it. It has the same Currency production rate as the other young Celestial Monsters. The [[Goals|Goal]] for placing your first Plixie rewards the player with 13 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample:
+[[File:Plixie Memory Sample.mp3]]
+
+Voice actor: [[Dave Kerr]]
+
+The reborn Plixie sings "looah looah looah looah lee, looah looah looah looah lai" in a higher and more lively voice than its DoF counterpart. It shares its melody with the [[Loodvigg]].
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Celestial Island}}
+|Track 1: A3 A♯3 A3, A♯3 A3 A♯3 A3 A♯3 C4, A3 A♯3 A3, A♯3 A3 A♯3 A3 A♯3 F3.
+|}
+
+==Reviving==
+The allotted time to fill a Plixie in order to activate is 13 days. If the inventory is not completed in the time the Plixie resets to an empty statue and all eggs inside are lost. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Entbrat|5|Pummel|2|Clamble|2|Bowgart|3|T-Rox|4|Shrubb|8|Oaktopus|15|Furcorn|7|Fwog|20|Drumpler|12|Maw|35|Potbelly|16|Noggin|70|Toe Jammer|25|Mammott|25}}
+{{DiamondFilling|Celestial|9,960|249}}
+
+==Income==
+Plixie, like all other Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), and Shards ({{Shards}}), but at no specified rate, although always less than a day. Multiple Plixies may produce any of these Currencies independently from each other.
+
+==Strategy==
+''Strategy by [[User:MistofMists|MistofMists]]'':
+*This strategy fills one Plixie, one [[Vhamp]], and one [[Loodvigg]] at the same time. This is done because Plixie has an overreliance on Plant Island.
+*This requires all 5 Natural Islands and Mirror Islands, and 2 Breeding Structures on each.
+*All or no Breeding Structures are assumed to be Enhanced in order to synchronize new breeding starts.
+*Each column is 4 hours (or 3 with Enhanced Breeding Structures).
+*Each row is one designated Breeding Structure.
+*For Monsters with a breeding time shorter than one column, multiples are listed.
+*It takes slightly more than 70 hours (52 hours with Enhanced Breeding Structures), much less than the time limit of any of the Celestials.
+*After having done everything in the Breeding Table, just zip through the remaining [[Noggin]], [[Toe Jammer]], and [[Mammott]] eggs (can be done in a bit over an hour).
+
+<div style="overflow:auto">
+{|class="fandom-table mw-collapsible mw-collapsed center" border="2"
+!colspan="18"|Breeding Table
+|-
+! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !!
+|-
+!colspan="18"|Plant Island
+|-
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="6"|{{Image|Entbrat|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="2"|{{Image|Furcorn|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+!colspan="18"|Cold Island
+|-
+|colspan="6"|{{Image|Deedge|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="6"|{{Image|Deedge|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="3"|{{Image|Bowgart|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Tweedle|size=40px}}
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Potbelly|size=40px}}<sub>x2</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+!colspan="18"|Air Island
+|-
+|colspan="6"|{{Image|Riff|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Maw|size=40px}}
+|-
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="3"|{{Image|PomPom|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|T-Rox|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|-
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|-
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="3"|{{Image|Congle|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="1"|{{Image|Maw|size=40px}}<sub>x6</sub>
+|-
+!colspan="18"|Water Island
+|-
+|colspan="3"|{{Image|Scups|size=40px}}
+|colspan="3"|{{Image|Scups|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Fwog|size=40px}}<sub>x6</sub>
+|colspan="1"|{{Image|Fwog|size=40px}}
+|-
+|colspan="3"|{{Image|Scups|size=40px}}
+|colspan="3"|{{Image|Spunge|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Quibble|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Fwog|size=40px}}<sub>x6</sub>
+|-
+|colspan="3"|{{Image|Pummel|size=40px}}
+|colspan="3"|{{Image|Pummel|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Fwog|size=40px}}<sub>x6</sub>
+|-
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="2"|{{Image|Oaktopus|size=40px}}
+|colspan="1"|{{Image|Fwog|size=40px}}<sub>x6</sub>
+|-
+!colspan="18"|Earth Island
+|-
+|colspan="3"|{{Image|Thumpies|size=40px}}
+|colspan="3"|{{Image|Clamble|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="1"|{{Image|Drumpler|size=40px}}<sub>x6</sub>
+|-
+|colspan="3"|{{Image|Thumpies|size=40px}}
+|colspan="3"|{{Image|Clamble|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="2"|{{Image|Shrubb|size=40px}}
+|colspan="1"|{{Image|Drumpler|size=40px}}<sub>x6</sub>
+|-
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="2"|{{Image|Pango|size=40px}}
+|colspan="1"|{{Image|Drumpler|size=40px}}<sub>x6</sub>
+|-
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Cybop|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="2"|{{Image|Dandidoo|size=40px}}
+|colspan="1"|{{Image|Drumpler|size=40px}}<sub>x6</sub>
+|}
+</div>
+
+==Gallery==
+===In-Game===
+<gallery>
+PlixieIdle.gif|Idle animation
+PlixieRevival.gif|Revive animation
+MutedPlixie.gif|[[Mute]]d Plixie
+Plixie Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 139 (Sticker Symphony).png|Sticker 139 (Sticker Symphony)
+Sticker 82 (Stick(l)er for Detail).png|Sticker 82 (Stick(l)er for Detail)
+</gallery>
+====Promotions====
+<gallery>
+Plixie Lucky Star Sale Promo (November 2021).jpg|Lucky Star 2021 Promotion
+Plixie Lucky Star Sale Promo (November 2025).jpg|Lucky Star 2025 Promotion (Celestial Diamond costs changed to keys)
+Plixie Last Chance Sale Promo (November 2021).jpg|Last Chance 2021 Promotion
+Spooktacle 2018 Offer Wall Promo.jpg|Spooktacle 2018 [[Reward Offer Wall|Offer Wall]] Promotion
+</gallery>
+
+==Notes==
+*Plixie's name originates from the word "pixie," a small fairy-like creature often seen in fantasy stories, "plexiglass," a solid, transparent plastic often used in place of glass, and possibly "plasma," the Element it represents.
+*Plixie, like all Celestials that represent an [[Ethereal Monsters|Ethereal]] Element, requires all of the Natural Monsters from its respective Ethereal's Natural Island - in this case being [[Plant Island]].
+*Plixie requires the most eggs of any Celestial, requiring a total of 249 eggs.
+*Prior to [[Version History#Version 5.0.0|version 5.0.0]], all Celestials cost Diamonds in the Market. Plixie's price was 110 Diamonds ({{Diamonds}}).
+**The goal reward for placing your first of each Celestial was also a different amount of Diamonds, Plixie's being 30 Diamonds ({{Diamonds}}).
+*Plixie is one of the Celestial contenders for longest Memory Game sound. The other is [[Loodvigg]].
+
+{{Navbox Monsters|Celestial|Young}}
+[[Category:2x2 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Plasma Element]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Пликси]]
+[[Category:Common Monsters]]

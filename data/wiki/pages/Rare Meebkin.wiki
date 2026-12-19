@@ -1,0 +1,126 @@
+{{Infobox Monster
+|title                          = {{PAGENAME}}
+|image                          = {{PAGENAME}}.png
+|element1                       = Plasma
+|element2                       = Shadow
+|element3                       = Crystal
+|class                          = Rare
+|subclass                       = Ethereal
+|egg                            = {{Egg|{{PAGENAME}}}}
+|msm portrait                   = {{PAGENAME}}
+|release date                   = 2025-09-03
+|release version                = 4.9.0
+|island(s)                      = {{IslandsList|Ethereal Workshop|Plasma Islet|Shadow Islet|Crystal Islet}}
+|available                      = Level 19
+|breeding time                  = {{BreedingTime}}
+|beds required                  = 15
+|size                           = 2 x 2
+|tune up                        = {{SimpleTuneUpCombo|Rare|Plasma|Shadow|Crystal}}
+|boosted time                   = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                          = {{LikesList|Meebkin|Rare Yooreek|Rare Ghazt|Rare Whisp|Rare Boodoo|Rare Sox|Rare Fung Pray|Fossil-osaurus|Hollow Log|Stritch Skin}}
+|liked by                       = {{LikesList|Gaddzooks|Rare Whisp|Rare Sox|Rare Gaddzooks|Rare Boodoo}}
+|buying price gem               = '''Workshop:'''<br>3,100
+|buying price gem 2             = '''Islets:'''<br>3,500
+|selling price shard            = '''Workshop:'''<br>325
+|selling price shard 2          = '''Islets:'''<br>550
+|dish-harmonization price shard = 6,000
+|placement xp                   = 225,000
+|monster names                  = {{List|infobox=True|Apekko|Baena|Eskeer|Lokytez|Motayd|Pwotizt|Rad'ell|Stelyom|Zomatik}}
+|first discovered               = RooketMSM
+|regular version                = {{Imagelink|Meebkin}}
+}}
+{{Quote|While delving the manifold mysteries of the multiverse, the [[Colossals|Colossal]] [[Ethereal Island|Zarroë]] has been known to pluck inspiration for their experimentation from novel biomes and environs. Spelunking the Aquaslime Abyss yielded one of these strokes of insight, as the slime seemingly stared back with a set of beady, albeit adorable eyes. The spined crest and wings of the Rare Meebkin are functionally vestigial as modes of transportation in the less dense environments of the Monster World. They do however add quite a bit of dramatic flair to Rare Meebkin's baton routine.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element Rarethereal Monster found on [[Ethereal Workshop]] and the [[Ethereal Islets]]. It was added alongside [[Rare Yooreek]], [[Rare Blarret]], [[Rare Gaddzooks]] and [[Rare Auglur]] on September 3rd, 2025 during [[version 4.9.0]]. As a Rarethereal on Ethereal Workshop, it is obtained by evolving a [[Meebkin|Common Meebkin]] by tuning up all of its elements using the Rarefied [[Attunement Structure]]. As a Triple-Element Rarethereal, {{PAGENAME}} has a great Shard production compared to [[Ethereal Workshop#Strategy|other Monsters]] on Ethereal Workshop.
+
+On [[Plasma Islet]], [[Shadow Islet]], and [[Crystal Islet]], Rare Meebkin is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. As a Triple-Element Rarethereal, {{PAGENAME}} has a great shard production compared to other Monsters on Plasma Islet.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Tuning Up==
+A [[Meebkin|Common Meebkin]] can be evolved into a {{PAGENAME}} by tuning up all of its Elements using the Rarefied [[Attunement Structure]]. Ethereal Elements can only be tuned up when their corresponding Mirror Islands are farthest away from the Island sync.
+{{TuneUpCombo|Rare|Plasma|Shadow|Crystal}}
+
+On the [[Ethereal Islets]], {{PAGENAME}} is only available during short time periods announced in the game. When available, it can be obtained randomly through Dish-Harmonization using the Rarefied [[Dish-Harmonizer]].
+
+===Used in Synthesis===
+{{SeeCommonVersion|Used in Synthesis}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Meebkin|19||Rare Yooreek|19|{{LikesIslands|Plasma Islet|Shadow Islet}}|Rare Ghazt|9|{{LikesIslands|Plasma Islet}}|Rare Whisp|9|{{LikesIslands|Plasma Islet|Shadow Islet}}|Rare Boodoo|9|{{LikesIslands|Shadow Islet|Crystal Islet}}|Rare Sox|9|{{LikesIslands|Crystal Islet}}|Rare Fung Pray|9|{{LikesIslands|Crystal Islet}}|Fossil-osaurus|17|{{LikesIslands|Ethereal Workshop}}|Hollow Log|12|{{LikesIslands|Ethereal Workshop}}|Stritch Skin|6|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+Mystery Like ({{Mystery Like}}) of '''Rare Meebkin''' varies by Island:
+
+*[[Stritch Skin]] on {{Ethereal Workshop}}
+*[[Rare Whisp]] on {{Plasma Islet}}
+*[[Rare Boodoo]] on {{Shadow Islet}}
+*[[Rare Fung Pray]] on {{Crystal Islet}}
+
+''Note: All of {{PAGENAME}}'s likes on the Ethereal Islets (except [[Meebkin]]) are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare Meebkin|Gaddzooks|{{LikesIslands|Ethereal Workshop}}|Rare Whisp|{{LikesIslands|Plasma Islet|Shadow Islet}}|Rare Sox|{{LikesIslands|Plasma Islet|Crystal Islet}}|Rare Gaddzooks|{{LikesIslands|Plasma Islet|Crystal Islet}}|Rare Boodoo|{{LikesIslands|Shadow Islet|Crystal Islet}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|6|7|9|10|12|42
+|9|11|13|15|18|
+|15|18|22|26|30|
+|19|23|28|33|38|135
+|24|30|36|42|48|168
+|29|36|43|50|58|201
+|33|41|49|57|66|234
+|39|48|58|68|78|270
+|43|53|64|75|86|303
+|48|60|72|84|96|336
+|53|66|79|92|106|369
+|57|71|85|99|114|402
+|63|78|94|110|126|438
+|67|83|100|117|134|471
+|72|90|108|126|144|504
+|76|95|114|133|152|530
+|79|98|118|138|158|551
+|81|101|121|141|162|566
+|83|103|124|145|166|578
+|83|103|124|145|166|584
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+<gallery>
+RareMeebkinIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareMeebkin.gif|[[Mute]]d Rare Meebkin
+RareMeebkinEvolution.gif|[[Evolution]] animation
+Rare Meebkin Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Meebkin Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Rare Meebkin was the first Rare Monster to be released on [[Ethereal Workshop]] and [[Plasma Islet]].
+*The [[Meebs]] on Rare Meebkin's baton are attuned to the two [[Ethereal]] [[Elements]] that aren't part of its Elemental combination, [[Mech Element|Mech]] and [[Poison Element|Poison]].
+
+{{Navbox Monsters|Ethereal|Triple|Rare}}
+[[Category:6 or More Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Crystal Element]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Plasma Element]]
+[[Category:Plasma Islet]]
+[[Category:Rare Monsters]]
+[[Category:Shadow Element]]
+[[Category:Shadow Islet]]
+[[Category:Triple Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Мибекен#Редкий]]
+[[Category:Crystal Islet]]

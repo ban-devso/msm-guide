@@ -1,0 +1,134 @@
+{{Infobox Monster
+|title              = Rare Withur
+|image              = Rare Withur.png
+|element1           = Earth
+|element2           = Water
+|element3           = Bone
+|class              = Rare
+|subclass           = Magical
+|egg                = {{Egg|Rare Withur}}
+|msm portrait       = Rare Withur
+|release date       = 2022-10-26
+|release version    = 3.7.2
+|island(s)          = {{IslandsList|Bone Island|Magical Nexus|Mirror Bone Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 3 x 3
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|orb incubation time= {{TransposeTime}}
+|likes              = {{LikesList|Withur|Smunkit|Puffle Tree|Star Rocks (Bone Island)}}
+|liked by           = {{LikesList|Stogg}}
+|transpose price gem= 20
+|buying price gem   = 500
+|selling price coin = 375,000
+|selling price shard= '''Nexus:'''<br>6,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Anna|Curree|Grgpol|Kaldakot|LeBeaux|Pahkwinn|Purzonz|Raalte|Soo|Stan}}
+|first discovered   = CrabApple
+|regular version    = {{Imagelink|Withur}}
+|rare version=|epic version={{Imagelink|Epic Withur}}}}
+{{Quote|It's common knowledge that the [[Withur|Common Withur]] plucks the fins of the Lyrodocus Rex to produce its [[Magical Monsters|Magical]] music, and rare knowledge that the Rare Withur prefers to utilize the bones of the creature's close kin, the Lyrodocus Regina. But if both of these specimens amount to mere fiberglass models, are we sure that the real things ever truly existed? Rare Withur assures us that they did, based on special 'soul residue' that the Monster can detect with its ultra-sensitive fingernails.|Monster Bio}}
+
+==Description==
+'''Rare Withur''' is a Triple-Element [[Rare Monsters|Rare]] [[Magical Monsters|Magical Monster]]. It was added on October 26th, 2022 during [[Version 3.7.2]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding, in which the combination is the same as its Common variant. By default, its breeding time is 1 day, 1 hour, and 30 minutes long. As a Rare Monster, Rare Withur has a rather good Coin production.
+
+On [[Magical Nexus]], Rare Withur is obtained by Transposing by spending 20 {{Diamonds}} once fed to level 18. Its Transposing time is 1 day, 19 hours, 30 minutes long. Unlike Bone Island, Rare Withur does not produce currency on Magical Nexus.
+
+==Song==
+{{SeeCommonVersion}}
+
+==Breeding==
+'''Rare Withur''' can be bred the same way as a Common [[Withur]]. The following combinations are:
+{{BreedingCombo|Denchuhs|Noggin|Top}} 
+{{BreedingCombo/Entry|Peckidna|Toe Jammer}}
+{{BreedingCombo/Entry|Fwog|Clackula|End}}
+Any kind of breeding attempt which includes a Common Withur may fail, and give a Rare Withur as a result instead of the Common Withur. This includes all of the breeding combinations that can't ever work in the usual way. In particular:
+{{BreedingCombo|Withur|Plinkajou}}
+''(Best choice, very small chance of getting a [[Plinkajou]], can also result in an [[Arcorina]] if available)''
+{{BreedingCombo|Withur|Noggin}}
+''(Good choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Withur and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare Withur is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Magical}}
+
+==Likes==
+{{MonsterLikes|Rare Withur|Withur|9||Smunkit|11||Puffle Tree|14||Star Rocks|12|{{LikesIslands|mystery=true}}|starrocks=Bone Island}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|14|17|21|24|28|9,150
+|22|27|33|38|44|14,379
+|34|42|51|59|68|22,222
+|45|56|67|78|90|29,411
+|56|70|84|98|112|36,600
+|67|83|100|117|134|43,789
+|78|97|117|136|156|50,978
+|90|112|135|157|180|58,821
+|101|126|151|176|202|66,010
+|112|140|168|196|224|73,199
+|123|153|184|215|246|80,388
+|134|167|201|234|268|87,577
+|146|182|219|255|292|95,420
+|157|196|235|274|314|102,609
+|168|210|252|294|336|109,894
+|176|220|264|308|352|115,389
+|183|228|274|320|366|119,958
+|188|235|282|329|376|123,389
+|192|240|288|336|384|125,906
+|194|242|291|339|388|127,291
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1|Adult Torrt|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Withur is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareWithurIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareWithur.gif|[[Mute]]d Rare Withur
+Rare Withur Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Withur Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Rare Withur (11.5.22).jpg|Rare Withur presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*Rare Withur references X-Men character [[wikipedia:Rogue_(Marvel_Comics)|Rogue]].
+**Some of its default names reference the character.
+**Both have the ability to absorb the attributes of something through physical touch.
+**Both have yellow and green color schemes.
+*Rare Withur's skeletal instrument being named Lyrodocus Regina as a counterpart to the [[Withur|Common]]'s Lyrodocus Rex comes from the Latin "Regina" meaning "queen" where the Latin "Rex" means "king". 
+*Rare Withur was the first Triple-Element Rare Magical Monster without the [[Fire Element]].
+**It is also the only one of such to release before 2025.
+*Rare Withur bears a resemblance to a [[Concept Art#Magical Monsters|concept art Monster]] that was originally intended to be what would later become [[Rooba]]. Both have an orange-to-chartreuse green coloration and a similar hunching posture. Additionally, Rare Withur's orange hair buns and white arms might parallel the head bumps and bone ligaments of the concept Monster.
+**The concept in question was also retooled into [[Banjaw]], another Bone Island Monster.
+
+{{Navbox Monsters|Magical|Triple|Rare}}
+[[ru:Завяда#Редкая]]
+[[Category:Bone Element]]
+[[Category:Bone Island]]
+[[Category:Magical Nexus]]
+[[Category:Water Element]]
+[[Category:Magical Monsters]]
+[[Category:Rare Monsters]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Earth Element]]
+[[Category:3 Beds]]
+[[Category:Monsters with Families]]

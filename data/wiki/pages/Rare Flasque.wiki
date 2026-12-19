@@ -1,0 +1,126 @@
+{{Infobox Monster
+|title                          = {{PAGENAME}}
+|image                          = {{PAGENAME}}.png
+|element1                       = Plasma
+|element2                       = Crystal
+|element3                       = Poison
+|class                          = Rare
+|subclass                       = Ethereal
+|egg                            = {{Egg|{{PAGENAME}}}}
+|msm portrait                   = {{PAGENAME}}
+|release date                   = 2026-05-27
+|release version                = 5.4.2
+|island(s)                      = {{IslandsList|Ethereal Workshop|Plasma Islet|Crystal Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available                      = Level 19
+|breeding time                  = {{BreedingTime}}
+|beds required                  = 15
+|size                           = 3 x 3
+|tune up                        = {{SimpleTuneUpCombo|Rare|Plasma|Crystal|Poison}}
+|boosted time                   = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                          = {{LikesList|Flasque|Rare Ghazt|Rare Sox|Rare Jellbilly|Rare Nitebear|Rare Fung Pray|Piney Tree|Bottomless Pit|Kab's Wax}}
+|liked by                       = {{LikesList|Nitebear|Rare Nitebear|Rare Jellbilly|Rare Fung Pray}} 
+|buying price gem               = 3,500
+|selling price shard            = '''Workshop:'''<br>425
+|selling price shard 2          = '''Islets:'''<br>550
+|dish-harmonization price shard = 6,000
+|placement xp                   = 325,000
+|monster names                  = {{List|infobox=True|Byukannan|Doppelza|Kadmee|Munzull|O'chrosi|Okre|Penteirre|Syrylyn|Thoppo|Virdigri}}
+|first discovered               = ItzArt
+|regular version                = {{Imagelink|Flasque}}
+}}
+{{Quote|With time comes experience, and the Rare Flasque is not so green anymore - or shatter-resistant, for that matter. While it may appear from the outside that some fundamental change in its green lifeblood has compromised the integrity of its glassy exterior, there's actually a bit more at play. In looking for ways to draw out the more prominent features of the [[Crystal Element]], [[Ethereal Island|Zarroë]] was inspired by the refractory properties and light transmissibility of different materials. As such, the sloshy interior of the Rare Flasque is not quite as changed as one would expect. The spectrum of color we obeserve {{Sic}} is actually a result of fine adjustments to the properties of its bulbous beakers. Structural changes to each of the flasks block and reflect specific wavelengths of light, causing the liquid inside to appear to change color! However, what was once a delicate balance is now all out of whack, as chalices crack, burst, and emit gaseous byproducts of all hues. And while the [[Colossals|Colossal]] may approach this issue with a slapdash, "fix-it-as-we-go" attitude, one has to worry that the Rare Flasque is one bonk away from a splash!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element Rarethereal Monster found on [[Ethereal Workshop]] and the [[Ethereal Islets]]. It was added alongside [[Droah]] on May 27th, 2026 during [[version 5.4.2]]. As a Rarethereal on Ethereal Workshop, it is obtained by evolving a [[Flasque|Common Flasque]] by tuning up all of its elements using the Rarefied [[Attunement Structure]]. As a Triple-Element Rarethereal, {{PAGENAME}} has a great Shard production compared to [[Ethereal Workshop#Strategy|other Monsters]] on Ethereal Workshop.
+
+On the [[Ethereal Islets]], {{PAGENAME}} is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. As a Triple-Element Rarethereal, {{PAGENAME}} has a great shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Tuning Up==
+A [[Flasque|Common Flasque]] can be evolved into a {{PAGENAME}} by tuning up all of its Elements using the Rarefied [[Attunement Structure]]. Ethereal Elements can only be tuned up when their corresponding Mirror Islands are farthest away from the Island sync.
+{{TuneUpCombo|Rare|Plasma|Crystal|Poison}}
+
+On the [[Ethereal Islets]], {{PAGENAME}} is only available during short time periods announced in the game. When available, it can be obtained randomly through Dish-Harmonization using the Rarefied [[Dish-Harmonizer]].
+
+===Used in Synthesis===
+{{SeeCommonVersion|Used in Synthesis}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Flasque|19||Rare Ghazt|9|{{LikesIslands|Plasma Islet}}|Rare Sox|9|{{LikesIslands|Plasma Islet|Crystal Islet}}|Rare Jellbilly|9|{{LikesIslands|Plasma Islet|mystery=true}}|Rare Nitebear|19|{{LikesIslands|Crystal Islet}}|Rare Fung Pray|9|{{LikesIslands|Crystal Islet|mystery=true}}|Piney Tree|13|{{LikesIslands|Ethereal Workshop}}|Bottomless Pit|18|{{LikesIslands|Ethereal Workshop}}|Kab's Wax|16|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+''Note: All of {{PAGENAME}}'s likes on the Ethereal Islets (except [[Flasque]]) are only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare Flasque|Rare Jellbilly|{{LikesIslands|Plasma Islet}}|Rare Fung Pray|{{LikesIslands|Crystal Islet}}|Rare Nitebear|{{LikesIslands|Crystal Islet}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|6|7|9|10|12|58
+|9|11|13|15|18|91
+|15|18|22|26|30|141
+|19|23|28|33|38|186
+|24|30|36|42|48|232
+|29|36|43|50|58|278
+|33|41|49|57|66|323
+|39|48|58|68|78|373
+|43|53|64|75|86|418
+|48|60|72|84|96|464
+|53|66|79|92|106|510
+|57|71|85|99|114|555
+|63|78|94|110|126|605
+|67|83|100|117|134|650
+|72|90|108|126|144|697
+|76|95|114|133|152|731
+|79|98|118|138|158|760
+|81|101|121|141|162|782
+|83|103|124|145|166|798
+|83|103|124|145|166|807
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+<gallery>
+RareFlasqueIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareFlasque.gif|[[Mute]]d Rare Flasque
+RareFlasqueEvolution.gif|[[Evolution]] animation
+Rare Flasque Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Flasque Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was first teased in May 2026 Lookahead video through 5 random chemical elements and 2 atomic particles that spell out its name when abbreviated.
+**Ra - Radium
+**Re - Rhenium
+**Fl - Flerovium
+**As - Arsenic
+**Q - Quarks
+**U - Uranium
+**E - Electrons
+*Rare Flasque is the last Ethereal [[Rare Monsters|Rare]] added to Plasma Islet.
+*Rare Flasque is the last Rare Monster from Wave 2 in [[Ethereal Workshop]].
+*Rare Flasque is the first Rare Monster to release alongside [[Crystal Islet|an island]] it's immediately available on.
+
+{{Navbox Monsters|Ethereal|Triple|Rare}}
+[[Category:6 or More Beds]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Crystal Islet]]
+[[Category:Crystal Element]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Plasma Element]]
+[[Category:Plasma Islet]]
+[[Category:Poison Element]]
+[[Category:Rare Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Колбо#Редкий]]

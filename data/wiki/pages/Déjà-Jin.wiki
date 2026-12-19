@@ -1,0 +1,141 @@
+{{Infobox Monster
+|title              = Déjà-Jin
+|image              = Déjà-Jin.png
+|element1           = Psychic
+|element2           = Faerie
+|class              = Magical
+|egg                = {{Egg|Déjà-Jin}}
+|msm portrait       = Déjà-Jin
+|release date       = 2021-04-14
+|release version    = 3.1.0
+|island(s)          = {{IslandsList|Magical Sanctum}}
+|available          = Level 9 
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Larvaluss|Mountain Morsel|Bottomless Pit|Reflecting Pool}}
+|liked by           = {{LikesList|Larvaluss|Rare Déjà-Jin}}
+|buying price gem   = 200
+|selling price shard= 100
+|costumes           = {{CostumesList|Lucky Mask}}
+|placement xp       = 50,000
+|monster names      = {{List|infobox=True|Aine|Daremyth|Dayzhardihn|Fafner|Halon|Iona|Morgrunt|Neela|Solmyr|Thane}}
+|first discovered   = Dawn
+|rare version       = {{Imagelink|Rare Déjà-Jin}} 
+}}
+{{Quote|If you have the sudden, nagging suspicion that you're experiencing something you've seen or heard of before, it could be that you're in the vicinity of Déjà-Jin! Some traits of the levitating [[Psychic Element|Psychic]]-[[Faerie Element|Faerie]] hybrid, like its guttural voice and colorful crystal array, may remind some of more established species elsewhere in the Monster World. However, what makes the Déjà-Jin totally unique is the piezoelectric charge coursing through its horns, and which is responsible for the disorienting psychic effect it has on others.|Monster Bio}} 
+
+==Description==
+'''Déjà-Jin''' (/ˌdeɪ.ʒaːˈd͡ʒɪn/ ''dey-zhah-JIN'') is a Double-Element [[Magical Monsters|Magical Monster]] exclusive to [[Magical Sanctum]]. It was added alongside [[Rare Wimmzies]] on April 14th, 2021, during [[version 3.1.0]]. It is best obtained by breeding [[Theremind]] and [[Floot Fly]]. By default, its breeding time is 20 hours long. As a Double-Elemental, Déjà-Jin does not have a high Shard production. The [[Goals|Goal]] for placing your first Déjà-Jin rewards the player with 3 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Sample: [[File:Déjà-Jin Memory Sample.mp3]]
+
+Voice actor: Anthony Girimonte
+
+Déjà-Jin sings "da-rum... raa-dadadum... da-rum... raaa-dum." in a rumbly voice, similar to [[Mammott]] and [[Grumpyre]]'s voices. The voice from Déjà-Jin is more raspy than deep, however.
+
+==Breeding==
+'''Déjà-Jin''' can be bred using a combination of the [[Psychic]] and [[Faerie]] elements. Possible combination(s):
+{{BreedingCombo|Theremind|Floot Fly}}
+Attempting to breed a Double-Element Magical Monster cannot guarantee the desired Monster. Occasionally, its parents may be the result instead.
+
+Déjà-Jin can also be bred in a breeding failures. Some combinations that result in a Déjà-Jin in a breeding failure include:
+{{BreedingCombo|Déjà-Jin|Enchantling|Top}}
+{{BreedingCombo/Entry|Déjà-Jin|Rare Déjà-Jin|End}}
+(Best choices, 100% chance of a Déjà-Jin if [[Rare Déjà-Jin]] and [[Epic Theremind]] are unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Fluoress|Frondley}}
+{{UsedInBreeding/Entry|Fluoress|Rare Frondley}}
+{{UsedInBreeding/Entry|Clackula|Larvaluss}}
+{{UsedInBreeding/Entry|Clackula|Rare Larvaluss}}
+{{UsedInBreeding/Entry|Roarick|Enchantling}}
+{{UsedInBreeding/Entry|Roarick|Rare Enchantling}}
+{{UsedInBreeding/Entry|Enchantling|Epic Theremind}}
+{{UsedInBreeding/Entry|Mushaboom|Epic Larvaluss}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Déjà-Jin|Larvaluss|9||Mountain Morsel|10||Bottomless Pit|18||Reflecting Pool|6|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Déjà-Jin|Larvaluss||Rare Déjà-Jin}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Déjà-Jin|Lucky Mask|Crescendo Moon}}||20 {{Diamonds}}||4 {{Shards}}||January 31st, 2024<br>{{Version|4.1.3}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|2|2|3|3|4|26
+|3|4|4|5|6|41
+|4|5|6|7|8|63
+|5|6|7|8|10|83
+|7|8|10|12|14|103
+|9|11|13|15|18|123
+|10|12|15|17|20|143
+|12|15|18|21|24|165
+|13|16|19|22|26|185
+|14|17|21|24|28|205
+|15|18|22|26|30|225
+|16|20|24|28|32|245
+|17|21|25|29|34|267
+|18|22|27|31|36|287
+|19|23|28|33|38|307
+|20|25|30|35|40|322
+|21|26|31|36|42|335
+|22|27|33|38|44|345
+|22|27|33|38|44|354
+|22|27|33|38|44|356
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+Déjà-JinIdle.gif|[[Idle Animations|Idle animation]]
+MutedDéjà-Jin.gif|[[Mute]]d Déjà-Jin
+Déjà-Jin Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Déjà-Jin Release Promo.png|Release Promo
+Magical Sanctum Login Screen.png|[[Login Screen]] Teaser (Top center)
+Sticker 34 (Winter Stickerland).png|Sticker 34 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Déjà-Jin Concept Art.png|Concept art
+</gallery>
+
+==Notes==
+*Déjà-Jin gets its name from two words: "déjà vu", a feeling that one has lived through the present situation before; and "[[wikipedia:Jinn|djinn]]", a supernatural creature from [[wikipedia:Arabic|Arabic]] mythology.
+*Déjà-Jin is pronounced like ''DAY-zhah-jin''.
+*Déjà-Jin was the first monster added to [[Magical Sanctum]] after its initial release.
+*Déjà-Jin was teased in the [[version 3.1.0]] loading screen, as its silhouette can be seen in the background.
+*Déjà-Jin's bio references both [[Jeeode]] and [[Grumpyre]], contributing to the "déjà-vu" aspect of them.
+
+{{Navbox Monsters|Magical|Double}}
+[[ru:Дежа Джинн]]
+[[Category:Magical Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Double Element Monsters]]
+[[Category:Psychic Element]]
+[[Category:Faerie Element]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Common Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:2 Beds]]

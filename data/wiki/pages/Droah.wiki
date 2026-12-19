@@ -1,0 +1,131 @@
+{{Infobox Monster
+|title                = Droah
+|image                = <gallery>
+Droah.png|Normal
+Droah (Singing).png|Singing
+</gallery>
+|element1primordial   = Water
+|class                = Primordial
+|egg                  = {{Egg|Droah}}
+|msm portrait         = Droah
+|release date         = 2026-05-27
+|release version      = 5.4.2
+|island(s)            = {{IslandsList|Crystal Islet}}
+|available            = Level 19
+|beds required        = N/A
+|size                 = 3x3
+|breeding time        = {{BreedingTime}}
+|boosted time         = <!-- intentionally blank as Crystal Islet doesn't have skin boosts -->
+|enhanced+boosted time= <!-- intentionally blank as Crystal Islet doesn't have skin boosts -->
+|likes                = {{LikesList|Flasque|Nitebear|X'rt|Boodoo}}
+|liked by             = {{LikesList|Sox|Bellowfish|Nitebear|X'rt|Rhysmuth}}
+|buying price gem     = 5,000
+|selling price shard  = 1,000
+|placement xp         = 1,000,000
+|limit                = 1
+|monster names        = {{List|infobox=True|Dryooshka|Dwob|Ededdede|HarDyh|Kukooh|Mouffoll|Ohnophy|PohTahMoh|Witteborge|Yawnaan}}
+|first discovered     = smoog
+}}
+{{Quote|The following is an excerpt retrieved from the Monster development journals of an unidentified [[Colossals|Colossal]], chronicling some of their earliest recorded efforts in the pocket dimension:
+
+"Advancement of the Droah prototype at a standstill. Unlike other Core Elemental initiatives, however, not a result of the design being non-viable. Instead, we're divided on which of the Elements the Droah most embodies. [[Water Island|My]] personal inclination, of course, is [[Water Element|Water]]; its columnar body and tentacle-covered head call to mind the deep-sea [[Critters|Anemonon]]. [[Plant Island|G]], on the other hand, lays claim for the [[Plant Element]], citing the fact that it grows from a rooted base, although their proposal would see that part covered by some kind of crockery. Tried to convince the assembly that its rows of teeth would be best-suited to a fearsome sea creature, but they seem to leaning towards Plant. Debate got so heated at one point that R had to intervene to mediate. Haven't given up just yet, though. Something about the notion of a rubbery spheroid with multiple stubby bits jutting out that I can't get out of my head - it's really jammed in there."
+
+Seemingly added much later, another Colossal's notes have been scribbled in the margin:
+
+"Revisiting the old design required less revision than some of the others, so took on additional challenges to put a personal spin on Droah. Sourced some of [[Water Island|H's]] adventuring journals and became inspired by mentions of a [[Leafy Sea Dragon]] observed in a journey to a distant world; converted some of the stubby tentacles into branched lobes to differentiate further from the final [[Toe Jammer|Core Water Elemental]]. Lost the teeth entirely (that trait ended up becoming a hallmark of the [[Potbelly|Core Plant Elemental]] anyways) and instead… actually, going to let the change 'speak' for itself."|Monster Bio}}
+
+==Description==
+'''Droah''' is a [[Primordial Monsters|Primordial Monster]] of the [[Water Element]] ({{Water|Primordial}}) and is exclusive to [[Crystal Islet]]. It was added alongside [[Rare Flasque]] on May 27th, 2026, during [[version 5.4.2]]. As a Primordial Monster, it is obtained by [[Dish-Harmonizing]] after obtaining all other Monsters on Crystal Islet. Its incubation time is 2 days and 2 hours long. Being an elusive Primordial Monster, Droah has an excellent Shard production on Crystal Islet. However, only one Droah can be placed. The [[Goals|Goal]] for placing your first Droah rewards the player with 10 Diamonds ({{Diamonds}}).
+
+Being a Primordial Monster, Droah functions like a [[Unity Tree]], with its presence allowing for Common Monsters to be placed anywhere on the Island without affecting the Happiness of other Common Monsters.
+
+==Song==
+Audio Sample: [[File:Droah Memory Sample.mp3]]
+
+Voice Actor: TBA
+
+Droah's contribution to the song is a deep atonal "Skabada-wap baaa! Skabadap pah-wabadap baaa!" and "Hey! Hey! Ho! Ho!" vocal.
+
+{{VSTHeader}}
+
+'''Effects'''
+
+VST: kHs Trance Gate
+
+==Obtaining==
+Droah becomes available once all of the [[Ethereal Monsters]] on Crystal Islet have been collected, and by having at least 3 of each Elemental [[Meebs|Meeb]]. When a Monster is Dish-Harmonized and results in a [[Rhysmuth]], there is a chance for this Rhysmuth to be "upgraded" into a Droah.
+
+==Likes==
+{{MonsterLikes|Droah|Flasque|19||Nitebear|19||X'rt|19||Boodoo|9|{{LikesIslands|mystery=true}}}}
+
+''Note: Since Droah acts as a [[Unity Tree]], Monsters never need to be placed near it to increase its happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Droah|Sox||Bellowfish||Nitebear||X'rt||Rhysmuth}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Shards
+|5|6|7|8|10|35
+|10|12|15|17|20|70
+|15|18|22|26|30|105
+|20|25|30|35|40|140
+|25|31|37|43|50|175
+|30|37|45|52|60|210
+|35|43|52|61|70|245
+|40|50|60|70|80|280
+|45|56|67|78|90|315
+|50|62|75|87|100|350
+|55|68|82|96|110|385
+|60|75|90|105|120|420
+|65|81|97|113|130|455
+|70|87|105|122|140|490
+|75|93|112|131|150|525
+|80|100|120|140|160|560
+|85|106|127|148|170|595
+|90|112|135|157|180|630
+|95|118|142|166|190|665
+|100|125|150|175|200|700
+}}
+
+===Feeding Monsters===
+{{Feeding|100}}
+
+==Gallery==
+<gallery>
+DroahIdle.gif|[[Idle Animations|Idle animation]]
+MutedDroah.gif|[[Mute]]d Droah
+Droah Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Droah Release Promo.png|Release Promo
+Hoard of Diamonds.png|Droah's DoF currency pack
+Droah Statue.png|Droah's statue from the [[Life-Formula (Island Skin)|Life-Formula Island skin]]
+Cauldron of Coins + Hoard of Diamonds DoF Sale Promo (May 2026).png|Cauldron of Coins and Hoard of Diamonds sale featuring Droah in [[Dawn of Fire]]
+Rare Trio Sale Promo (Droah Teaser).png|Rare Trio Promo, teasing Droah
+Crystal Islet App Store Promo.png|Droah, featured in the App Store Promo
+Sticker 91 (Summery Stickers).png|Sticker 91 (Summery Stickers)
+Sticker 98 (Summery Stickers).png|Sticker 98 (Summery Stickers)
+Sticker 99 (Summery Stickers).png|Sticker 99 (Summery Stickers)
+</gallery>
+
+==Notes==
+*Droah's name is an anagram of ''hoard'' in ode to its depiction as a statue in-game: the '''Hoard''' of Diamonds Currency pack. It may also pull from [https://en.wikipedia.org/wiki/Droseraceae Droseraceae], a family of carnivorous plants, given Droah's flytrap like design.
+*In ''[[Dawn of Fire]]'', Droah can be seen in the "Hoard of Diamonds" [[Market/DoF|Market]] item, as a [[Bubblerite|Bubblerite statue]] holding diamonds with its mouth, while in ''My Singing Monsters'', the [[Life-Formula (Island Skin)|Life-Formula Island Skin]] features its statue as part of the background.
+*Droah was first teased in a Rare Trio Promo two days before its release.
+*Droah's bio contains a reference to a Colossal bearing the initial 'R'. Currently, no Colossal exists with this initial.
+*Droah is the first Primordial to be a vocalist, much like its Core Natural counterpart.
+*In the MSM Live episode discussing the release of Crystal Islet, [https://www.youtube.com/watch?v=5p-amiGsJvs&t=482s Matt introduces Droah with “Aloha, I’m Droah”]; this is a reference to a pair of [https://youtu.be/AqofCCN4dFE videos by Doex Games] released before the official release of Crystal Islet which both feature a fake “Droah”, the more popular of the two having it introduce itself with “Aloha, I’m Droah, and I’m back again.”
+*Droah's design is based off multiple sea animals, such as the sea anemone, the [[wikipedia:Predatory_tunicate|predatory tunicate]], and according to its bio, the [[wikipedia:Leafy_seadragon|leafy seadragon]], more specifically the same [[Leafy Sea Dragon|decoration]] named after it.
+**Droah's lack of teeth compared to its statue form is a further reference to the decoration, as it is said Monsters toss their teeth into the fountain to make wishes.
+*Droah's [[Fan Kit]] image is slightly more desaturated than its appearance in-game.
+*As seen on Sticker 98 of the Summery Stickers album, one of Droah's concept notes from the Colossals translates to '''"Polyps would be more efficient for aquatic breathing"'''. The other note is yet to be translated.
+{{Navbox Monsters|Primordial}}
+[[Category:3x3 Sized Monsters]]
+[[Category:Crystal Islet]]
+[[Category:Endemic Monsters]]
+[[Category:Primordial Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[Category:Water Element]]
+[[ru:Сапаз]]
+[[Category:Common Monsters]]

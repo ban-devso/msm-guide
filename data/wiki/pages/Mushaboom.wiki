@@ -1,0 +1,169 @@
+{{Infobox_Monster
+|title               = Mushaboom
+|image               = Mushaboom.png
+|element1            = Bone
+|element2            = Light
+|element3            = Faerie
+|class               = Magical
+|egg                 = {{Egg|Mushaboom}}
+|msm portrait        = Mushaboom
+|release date        = 2021-05-26
+|release version     = 3.1.1
+|island(s)           = {{IslandsList|Magical Sanctum}}
+|available           = Level 9
+|beds required       = 3
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|likes               = {{LikesList|Cahoot|Inverdigus Fern|Smunkin Patch|Crumpler Tree}}
+|liked by            = {{LikesList|Cahoot|Rare Mushaboom}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|buying price gem    = 400
+|selling price shard = 200
+|costumes            = {{CostumesList|Gift Box Goodies}}
+|placement xp        = 100,000
+|monster names       = {{List|infobox=True|Benyawn|Bruhdore|Bulluhdree|Churo|Framboyz|Fye-st|Leslie|Mahboo|Manuhdoo|Picktoe}}
+|first discovered    = Nickyy #EPT
+|rare version        = {{Imagelink|Rare Mushaboom}}
+}}
+{{Quote|There isn't much in terms of natural vegetation on [[Magical Sanctum]], just some miniature antlers and skin tags... so that's where the Mushaboom comes in! Its [[Faerie Element|Faerie]] lineage is the most prominently displayed of its constituent [[Elements]] - a mycological menagerie of pert, fungal drums that are just as impressive to listen to as they are to gaze upon. With some perhaps misplaced confidence, Mushabooms believe they'll be able to get all sorts of plants to grow on the [[Magical Sanctum|Sanctum]], namely lilacs and buttercups.|Monster Bio}}
+
+==Description==
+'''Mushaboom''' is a Triple-Element [[Magical Monsters|Magical Monster]] exclusive to [[Magical Sanctum]]. It was added alongside [[Rare Gobbleygourd]] on May 26th, 2021, during [[version 3.1.1]]. It is best obtained by breeding [[Osstax]] and [[Fluoress]]. By default, its breeding time is 1 day and 6 hours hours long. As a Triple-Elemental, Mushaboom does not have a high Shard production. The [[Goals|Goal]] for placing your first Mushaboom rewards the player with 5 Diamonds ({{Diamonds}}).
+
+==Song==
+Audio Samples:
+
+Taiko (Memory Game): [[File:Mushaboom Memory Sample.mp3]]
+
+Tam-tam: [[File:Mushaboom Gong.mp3]]
+
+Instrument(s): Taiko drums/Tam-tam
+
+Mushaboom produces a sound similar to a taiko drum, which is also what [[Drummidary]] and [[Rare Pummel/Composer|Rare Pummel]] ([[My Singing Monsters: Composer|Composer]] only) play. It also plays a sound similar to a tam-tam.
+
+{{VSTHeader}}
+VST: PLAY/Opus<br>
+'''Taiko drums'''<br>
+Sound library: EastWest Stormdrum 2<br>
+Path: Ethnic Drums<br>
+Preset: O Daiko Set<br>
+'''Tam-Tam'''<br>
+Sound library: EastWest Hollywood Orchestral Percussion Diamond<br>
+Path: Cymbals > Cymbal Pairs<br>
+Preset: 32in Med Tam Tam
+
+==Breeding==
+Mushaboom can be bred using a combination of the [[Bone Element|Bone]] ({{Bone}}), [[Light Element|Light]] ({{Light}}), and [[Faerie Element|Faerie]] ({{Faerie}}) Elements. Possible combination(s):
+{{BreedingCombo|Roarick|Floot Fly|Top}}
+{{BreedingCombo/Entry|Knucklehead|Clackula}}
+{{BreedingCombo/Entry|Osstax|Fluoress|End}}
+:''Of these, [[Osstax]]+[[Fluoress]] is the best combination, as it has the shortest wait time per failed attempt.''
+
+Mushaboom can also be bred in a breeding failures. Some combinations that result in a Mushaboom in a breeding failure include:
+{{BreedingCombo|Mushaboom|Enchantling|Top}}
+{{BreedingCombo/Entry|Mushaboom|Rare Mushaboom|End}}
+(Best choices, 100% chance of a Mushaboom if [[Rare Mushaboom]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Theremind|Enchantling}}
+{{UsedInBreeding/Entry|Theremind|Rare Enchantling}}
+{{UsedInBreeding/Entry|Roarick|Carillong}}
+{{UsedInBreeding/Entry|Roarick|Rare Carillong}}
+{{UsedInBreeding/Entry|G'day|Rare Fluoress}}
+{{UsedInBreeding/Entry|G'day|Rare Clackula}}
+{{UsedInBreeding/Entry|Frondley|Rare Fluoress}}
+{{UsedInBreeding/Entry|Frondley|Rare Floot Fly}}
+{{UsedInBreeding/Entry|Larvaluss|Rare Floot Fly}}
+{{UsedInBreeding/Entry|Larvaluss|Rare Clackula}}
+{{UsedInBreeding/Entry|Déjà-Jin|Epic Larvaluss}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Mushaboom|Cahoot|9||Inverdigus Fern|25||Smunkin Patch|11||Crumpler Tree|19|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Mushaboom|Cahoot||Rare Mushaboom|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Mushaboom|Gift Box Goodies|Crescendo Moon}}||25 {{Diamonds}}||5 {{Shards}}||January 31st, 2024<br>{{Version|4.1.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Shards
+|3|3|4|5|6|31
+|4|5|6|7|8|49
+|6|7|9|10|12|76
+|8|10|12|14|16|101
+|10|12|15|17|20|126
+|13|16|19|22|26|151
+|15|18|22|26|30|176
+|17|21|25|29|34|203
+|19|23|28|33|38|228
+|21|26|31|36|42|253
+|23|28|34|40|46|278
+|25|31|37|43|50|303
+|27|33|40|47|54|330
+|29|36|43|50|58|355
+|31|38|46|54|62|380
+|33|41|49|57|66|399
+|34|42|51|59|68|415
+|35|43|52|61|70|427
+|36|45|54|63|72|436
+|36|45|54|63|72|441
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+==Gallery==
+===In-Game===
+<gallery>
+MushaboomIdle.gif|[[Idle Animations|Idle animation]]
+MutedMushaboom.gif|[[Mute]]d Mushaboom
+Mushaboom Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Mushaboom Release Promo.jpg|Release Promo
+Sticker 16 (Sticker Symphony).png|Sticker 16 (Sticker Symphony)
+Sticker 34 (Winter Stickerland).png|Sticker 34 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Mushaboom Concept Art.png|Concept art
+</gallery>
+===Other===
+<gallery>
+National Mushroom Day.png|National Mushroom Day
+</gallery>
+
+==Notes==
+*Mushaboom's name is derived from "mushroom" and "shaboom," which is a sound effect. It also shares its name with [[wikipedia:Mushaboom (song)|a song]] by [[wikipedia:Feist (singer)|Feist]], which is referenced in its bio.
+*Mushaboom was the first Magical Sanctum Triple-Element Monster released, in which the previously released Monsters could not be used to breed it.
+**The only combination that '''could''' be used was [[Knucklehead]] + [[Clackula]] until the release of [[Osstax]] and [[Roarick]].
+*Prior to version 3.2.0 with the release of [[G'day]], there was a bug with Mushaboom where it played its second track sound in place of its first track. This is noticeable from the first track animation as it makes its tam-tam sound when it hits one of its taiko mushrooms. This is still the case in one verse of the Soundtrack.
+*According to the [[Crescendo Moon]] Tree's description, Mushaboom grows the tree with its "green thumbs." The decoration looks like bamboo, but is actually called Mon-Drake-Aena.
+*[https://youtu.be/6bcg-esbKL4 In episode 5 of Quick Questions with Monster-Handler Tyson], it was confirmed that Mushaboom has a "rostronasus" (a combination of the Latin words "rostrum" and "nasus," meaning "beak" and "nose" respectively), which can smell like a nose and eat like a beak.
+**Additionally, he reveals the internal sprite name of Mushaboom's rostronasus to be "VWY_nose."
+
+{{Navbox Monsters|Magical|Triple}}
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Bone Element]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Faerie Element]]
+[[Category:Instrumental Monsters]]
+[[Category:Light Element]]
+[[Category:Magical Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Monsters with Costumes]]
+[[Category:Triple Element Monsters]]
+[[ru:Мушабум]]

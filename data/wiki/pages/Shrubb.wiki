@@ -1,0 +1,209 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Shrubb
+|image               = Shrubb.png
+|element1            = Plant
+|element2            = Earth
+|class               = Natural
+|egg                 = {{Egg|Shrubb}}
+|msm portrait        = Shrubb
+|release date        = 2012-09-04
+|release version     = 1.0.0 
+|available           = Level 9
+|island(s)           = {{IslandsList|Plant Island|Water Island|Earth Island|The Colossingum|Gold Island|Fire Haven|Tribal Island|Composer Island|Mirror Plant Island|Mirror Water Island|Mirror Earth Island}}
+|beds required       = 2
+|size                = 2x2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Bowgart|Reedling|Fire Bush|Saggle Tree|Razzli Tree}}
+|liked by            = {{LikesList|Bowgart|Reedling|Punkleton|Rare Shrubb}}
+|buying price gem    = 30
+|buying price gem 2  = '''Colossingum:'''<br>35
+|buying price coin 4 = '''Composer:'''<br>4,000
+|selling price coin  = 7,500
+|selling price coin 2= '''Composer:'''<br>3,000
+|costumes            = {{CostumesList|Conehead|Drool Noodles|Ire Hydrant|1derland Scuba|Shrubbles the Clown|Thumpiebait Cap}}
+|placement xp        = 4,000
+|monster names       = {{List|infobox=True|Bëetz|Bushy|Chorine|Creak|Emerson|Gaillard|Gazella|Iggy|Ludmilla|Pepper|Raff|Rahz|Tanga|Vito|Willow}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Shrubb}}
+|epic version        = {{Imagelink|Epic Shrubb}}
+|dawn of fire version= {{Imagelink/DoF|Shrubb|Young}}
+|composer version    = {{Imagelink|Shrubb|Composer}}
+}}
+{{Quote|The willowy Shrubb performs continually in a graceful ballet. This statuesque Monster has astounding stamina, ensuring a steady source of modulation and sprayed saliva for the entire island chorus.|Monster Bio}}
+
+==Description==
+'''Shrubb''' is a Double-Element Monster that is first unlocked on [[Plant Island]]. It is best obtained by breeding [[Potbelly]] and [[Noggin]]. By default, its breeding time is 8 hours long. As a Double-Elemental, Shrubb does not have a high Coin production. The [[Goals|Goal]] for placing your first Shrubb rewards the player with 2,500 Coins ({{Coins}}) and 50 Treats ({{Treats}}). Additionally, placing a Shrubb on [[Gold Island]] for the first time rewards the player with 1,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample: [[File:Shrubb Memory Sample.mp3]]
+
+Voice actor: Erick Desjardins
+
+Shrubb's contribution to an Island's song is a percussive rhythm, produced by beatboxing and lip buzzing.
+
+==Breeding==
+'''Shrubb''' can be produced by breeding Monsters with the Elements of [[Plant Element|Plant]] and [[Earth Element|Earth]].
+{{BreedingCombo|Potbelly|Noggin}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Mammott|Clamble}}
+{{UsedInBreeding/Entry|Mammott|Rare Clamble}}
+{{UsedInBreeding/Entry|Toe Jammer|Pummel}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Pummel}}
+{{UsedInBreeding/Entry|Tweedle|Reedling}}
+{{UsedInBreeding/Entry|Tweedle|Rare Reedling}}
+{{UsedInBreeding/Entry|Kayna|Repatillo}}
+{{UsedInBreeding/Entry|Kayna|Rare Repatillo}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Maw|Entbrat}}
+{{UsedInBreeding/Entry|Maw|Rare Entbrat}}
+{{UsedInBreeding/Entry|Quibble|Shellbeat}}
+{{UsedInBreeding/Entry|Quibble|Rare Shellbeat}}
+{{UsedInBreeding/Entry|Pango|Quarrister}}
+{{UsedInBreeding/Entry|Pango|Rare Quarrister}}
+{{UsedInBreeding/Entry|Glowl|Tring}}
+{{UsedInBreeding/Entry|Glowl|Rare Tring}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Shellbeat|Epic Noggin}}
+{{UsedInBreeding/Entry|Entbrat|Epic Potbelly}}
+{{UsedInBreeding/Entry|Tring|Epic Tweedle}}
+{{UsedInBreeding/Entry|Bowgart|Epic Oaktopus}}
+{{UsedInBreeding/Entry|Spunge|Epic Quibble}}
+{{UsedInBreeding/Entry|PomPom|Epic Cybop}}
+{{UsedInBreeding/Entry|Scups|Epic Pummel}}
+{{UsedInBreeding/Entry|Thumpies|Epic Reedling}}
+{{UsedInBreeding/Entry|T-Rox|Epic Entbrat}}
+{{UsedInBreeding/Entry|Barrb|Epic Flowah}}
+{{UsedInBreeding/Entry|Floogull|Epic Barrb}}
+{{UsedInBreeding/Entry|Quarrister|Epic Hyehehe}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Shrubb|Bowgart|9|{{LikesIslands|Plant Island}}|Reedling|9|{{LikesIslands|Water Island|Earth Island|Fire Haven}}|Fire Bush|5||Saggle Tree|8||Razzli Tree|12|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Shrubb|Bowgart|{{LikesIslands|Plant Island}}|Reedling|{{LikesIslands|Water Island|Earth Island|Fire Haven}}|Punkleton|{{LikesIslands|Plant Island}}|Rare Shrubb|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Shrubb|Conehead}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||September 3rd, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Shrubb|Drool Noodles}}||'''Full'''<br>30 {{Diamonds}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||September 18th, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Shrubb|Ire Hydrant}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||June 23rd, 2021<br>{{version|3.2.0}}
+|-
+|{{Imagelink|Shrubb|1derland Scuba}}||Complete "...Creativity" in [[Sticker Album|Summery Stickers]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||May 28th, 2026<br>{{version|5.4.2}}
+|-
+|{{Imagelink|Shrubb|Shrubbles the Clown|Spooktacle}}||20 {{Diamonds}}||37,500 {{Coins}}||October 16th, 2024<br>{{version|4.5.0}}
+|-
+|{{Imagelink|Shrubb|Spring in Your Step|Eggs-Travaganza}}||20 {{Diamonds}}||37,500 {{Coins}}||March 25th, 2026<br>{{version|5.3.2}}
+|-
+|{{Imagelink|Shrubb|Thumpiebait Cap|SummerSong}}||20 {{Diamonds}}||37,500 {{Coins}}||July 21st, 2021<br>{{Version|3.2.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 6|  7|  9| 10| 12|  120
+|10| 12| 15| 17| 20|  192
+|14| 17| 21| 24| 28|  288
+|19| 23| 28| 33| 38|  384
+|24| 30| 36| 42| 48|  480
+|29| 36| 43| 50| 58|  576
+|34| 42| 51| 59| 68|  672
+|38| 47| 57| 66| 76|  768
+|43| 53| 64| 75| 86|  864
+|48| 60| 72| 84| 96|  960
+|53| 66| 79| 92|106|1,056
+|58| 72| 87|101|116|1,152
+|62| 77| 93|108|124|1,248
+|67| 83|100|117|134|1,344
+|72| 90|108|126|144|1,440
+|75| 93|112|131|150|1,512
+|78| 97|117|136|156|1,572
+|80|100|120|140|160|1,619
+|82|102|123|143|164|1,652
+|83|103|124|145|166|1,668
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Screemu|6|Scargo|3|Poewk|1}}
+{{ZappingEggs|Celestials|Plixie|8|Scaratar|6|Blasoom|5|Galvana|4|Torrt|4|Furnoss|3|Syncopite|2}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|3|Adult Blasoom|3|Adult Syncopite|3|Adult Scaratar|3|Adult Torrt|3|Adult Plixie|3}}
+{{ZappingEggs|Vessels|end=True|Kayna|8|Stogg|4|Flowah|4|Ziggurab|3|Flum Ox|7|Edamimi|6|PongPing|6|Tring|4|Drummidary|3|Gnarls|3|Viveine|3}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+ShrubbIdle.gif|[[Idle Animations|Idle animation]]
+MutedShrubb.gif|[[Mute]]d Shrubb
+Shrubb (Legacy Festival of Yay).png|Shrubb's Legacy Festival of Yay [[Costumes|Costume]]
+Shrubb Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 122 (Summery Stickers).png|Sticker 122 (Summery Stickers)
+Sticker 79 (Stick(l)er for Detail).png|Sticker 79 (Stick(l)er for Detail)
+</gallery>
+===Concept Art===
+<gallery>
+Shrubb Concept Art 2.png|Early version of Shrubb
+</gallery>
+===Parodies===
+<gallery>
+Krampus Film Parody.jpg|A ''[[wikipedia:Krampus (film)|Krampus]]'' parody: Shrubb
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Shrubb.jpg|[[Meet the Monsters]]
+Shrubb Board Game Promo Card (Ballet).png|Promo Card
+Shrubb Board Game Promo Card (Drool Noodles).png|Promo Card 2
+Shrubb Board Game Concept Art Promo Card.png|Promo Card with [[Concept Art]]
+Shrubb iOS sticker.gif|iOS sticker
+Shrubb (Long Legs).png|Extended legs 
+Shrubb's Monster Card.jpg|Shrubb's Monster Card
+Plant Power Day.png|Plant Power Day
+Bubble Bath Day.png|Bubble Bath Day
+LinkedIn Art Manager Monsters.jpg|Promotional image from Big Blue Bubble's LinkedIn, featuring Shrubb among other Monsters
+</gallery>
+
+==Notes==
+*Shrubb's name is from the word "Shrub," with two B's as in '''b'''eat'''b'''oxer. 
+**"Shrubb" was also the name of a "Thing" from [[Fling a Thing!]], who has a design based on plants, and was likely used as inspiration for the Monster.
+*Shrubb has the lowest maximum income out of any [[:Category:Double Element Monsters|Double-Element Natural Monster]].
+*Shrubb is the only Double-Element Natural Monster with the [[Plant Element]] to not sing. However, it is classified as an acapella Monster, because beatboxing is a form of vocal percussion.
+*A group of Shrubbs is called an "attitude." (MSM Live 2019/01/11)
+*Despite the costume's name, "1derland Scuba" shows Shrubb wearing snorkelling gear rather than scuba gear.
+*Before Rare Shrubb released, Shrubb's back leg and arm used to be darker.
+
+{{Navbox Monsters|Natural|Double}}
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Double Element Monsters]]
+[[Category:Plant Island]]
+[[Category:Water Island]]
+[[Category:Earth Island]]
+[[Category:Gold Island]]
+[[Category:Common Monsters]]
+[[Category:Composer Island]]
+[[Category:Tribal Island]]
+[[Category:Fire Haven]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:2 Beds]]
+[[ru:Кустива]]

@@ -1,0 +1,124 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Beat Hereafter
+|class              = Rare
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2023-05-03
+|release version    = 3.9.1
+|island(s)          = {{IslandsList|Bone Island|Seasonal Shanty|Mirror Bone Island}}
+|available          = Level 9
+|beds required      = 1
+|size               = 1 x 1
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Clavavera|Castanevine|Ambered Thing|Fossil-osaurus}}
+|buying price gem   = '''Bone:'''<br>500
+|buying price gem 2 = '''Seasonal:'''<br>625
+|selling price coin = 375,000
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Alamayda|Aroyoh|Coatliqu|Guada|Josefina|Kaahlow|Linahreys|Loopay|Posahduh|Rivehra}}
+|first discovered   = Licoad6.6.6
+|regular version    = {{Imagelink|Clavavera}}
+|epic version       = {{Imagelink|Epic Clavavera}} 
+}}
+{{Quote|Passing on to the afterlife doesn't have to be a solemn affair, especially if you celebrate the [[Beat Hereafter]]! The eminently stylish Rare Clavavera shares its [[Clavavera|Common cousin]]'s musical ability to tap into the heartbeat of forever and allow Monsters to commune with their ancestors. Unique to the Rare, however, is a special interest in writing short, witty verses that poke light-hearted fun at those same ancestors. It's believed that not taking oneself too seriously is the secret to happiness in any lifetime, and composing these 'Clavaveras literarias' (as they're known) is an important tradition to uphold!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Beat Hereafter]] season and is found on [[Bone Island]] and [[Seasonal Shanty]]. It was added alongside [[Rare Whajje]] on May 3rd, 2023, during [[Version 3.9.1]]. As a Rare Seasonal Monster, it is only available at certain times across all Islands. On Bone Island, it is best obtained by breeding [[Withur]] and [[Clackula]]. By default, its breeding time is 1 day, 7 hours, and 45 minutes long. {{PAGENAME}} does not have a high Coin production.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with the same combination as its Common counterpart. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}}, like all [[Seasonals]], is only available for breeding during short time periods announced in the game. It can be bred in the same way as a Common [[Clavavera]]. The combinations are:
+{{BreedingCombo|header=True|island=Bone Island|Withur|Clackula|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Punkleton|Schmoochle|End}}
+
+Additionally, on [[Seasonal Shanty]], breeding [[Clavavera]] with any other monster can result in a {{PAGENAME}}. In particular:
+{{BreedingCombo|Clavavera|Monculus}}
+*''Best choice, higher chance to produce Clavavera''
+{{BreedingCombo|Clavavera|Punkleton}}
+*''Lowest breeding time, lower chance to produce Clavavera''
+
+Clavavera + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in a {{PAGENAME}}. Clavavera + [[Spurrit]] and Clavavera + [[Gobbleygourd]] are also good combinations, but they have slightly longer waiting times compared to Clavavera + Monculus.
+
+Once a {{PAGENAME}} is obtained, breeding it with a regular Clavavera can make it easier to breed another {{PAGENAME}}.
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Clavavera|9||Castanevine|18||Ambered Thing|22||Fossil-osaurus|17|{{LikesIslands|mystery=true}}}}
+
+''Note: On Bone Island, [[Clavavera]] is only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|2,365
+|14|17|21|24|28|3,716
+|22|27|33|38|44|5,743
+|29|36|43|50|58|7,601
+|36|45|54|63|72|9,459
+|43|53|64|75|86|11,317
+|50|62|75|87|100|13,175
+|58|72|87|101|116|15,202
+|65|81|97|113|130|17,060
+|72|90|108|126|144|18,918
+|79|98|118|138|158|20,776
+|86|107|129|150|172|22,634 
+|94|117|141|164|188|24,661
+|101|126|151|176|202|26,519
+|108|135|162|189|216|28,402
+|113|141|169|197|226|29,822
+|117|146|175|204|234|31,003
+|120|150|180|210|240|31,890
+|122|152|183|213|244|32,541
+|123|153|184|215|246|32,899
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareClavaveraIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareClavavera.gif|[[Mute]]d Rare Clavavera
+Rare Clavavera Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Clavavera Release Promo.png|Release Promo
+Beat Hereafter Out of Season 2024 Sale Promo.png|2024 Out of Season Promotion
+Beat Hereafter Out of Season 2023 Sale Promo.png|2023 Out of Season Promotion
+Beat Hereafter 2023 A Rare Remembrance Sale Promo.png|"A Rare Remembrance" promotional image
+Sticker 120 (Stick(l)er for Detail).png|Sticker 120 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Pop Quiz - Rare Clavavera (5.6.23).jpg|Rare Clavavera presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s design references [[Wikipedia:La Calavera Catrina|La Calavera Catrina]], a character created by José Guadalupe Posada that is associated with Day of the Dead.
+**The pale blue color and stitched mouth additionally resemble Sally Ragdoll from ''[[Wikipedia:The Nightmare Before Christmas|The Nightmare Before Christmas]]''.
+*The mention of "Clavaveras literarias" in the {{PAGENAME}}'s bio references ''[[Wikipedia:Literary Calavera|calaveras literarias]]'', traditional Mexican poems often composed for Day of the Dead.
+*{{PAGENAME}} was the first Rare Seasonal to release on a [[Magical Islands|Magical Island]].
+*{{PAGENAME}} was first released just two days before [[wikipedia:Cinco_de_Mayo|Cinco De Mayo]], which is another traditional Mexican holiday.
+
+{{Navbox Monsters|Seasonal|Aux|Rare}}
+
+[[Category:1 Bed]]
+[[Category:1x1 Sized Monsters]]
+[[Category:Bone Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[ru:Клававера#Редкая]]

@@ -1,0 +1,242 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Woolabee
+|image                 = <gallery>
+Woolabee.png|Normal
+Woolabee (Vessel).png|Vessel
+</gallery>
+|egg                   = {{Egg|Woolabee}}
+|msm portrait          = Woolabee
+|release date          = 2019-06-19
+|release version       = 2.3.0
+|element1              = Air
+|element2              = Cold
+|element3              = Fire
+|class                 = Fire Monsters{{!}}Fire
+|island(s)             = {{IslandsList|Fire Oasis|Amber Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 2 x 2
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|breeding              = {{BreedingCombosInfobox}}
+|likes                 = {{LikesList|Toe Jammer|Stogg|Rootitoot|Bisonorus|Gnarls|Eerie Remains|Spurrit Statue|Fuzzle Tree}}
+|liked by              = {{LikesList|Kayna|PongPing|Tiawa|Bowhead|Cherubble|Rare Woolabee|Rare Thrumble|Rare Yelmut|Rare Edamimi|Epic Quibble|Epic Flowah|Epic Ziggurab|Epic Incisaur|Epic Bisonorus}}
+|wublin inventory      = {{EggInventoryInfobox}}
+|costumes              = {{CostumesList|Best of All Possible Birds|Cartographer Cud}}
+|buying price relics   = 100
+|buying price relics 2 = '''Amber:'''<br>20
+|fill price gem        = 1,240
+|fill price wildcard   = 44
+|selling price coin    = 225,000
+|selling price relic   = '''Amber:'''<br>10
+|placement xp          = 18,000
+|monster names         = {{List|infobox=True|Agnes|Fwapiti|Harpsiroo|Janja|Kotone|Outlyre|Ovid|Salzedo|Turlough|Una}}
+|first discovered      = PrimalKev
+|rare version          = {{Imagelink|Rare Woolabee}}
+|epic version          = {{Imagelink|Epic Woolabee}}
+|dawn of fire version  = {{Imagelink/DoF|Woolabee|Young}}
+}}
+{{Quote|Woolabees are never alone - and that's just how they like it! This pile of fluff forms a close-knit posse with its plumed pals from [[Woolabee/DoF|its early days as a lambkin]]. Though they provide constant companionship, these tropical birds are also prone to leaving birdseed in the woolen tufts of their unsuspecting host.|Monster Bio}}
+
+==Description==
+'''Woolabee''' is a Triple-Element [[Fire Monsters|Fire Monster]] found on [[Fire Oasis]] and [[Amber Island]]. It was added on June 19th, 2019, during the {{Version|2.3.0}} Fire Oasis update. It is best obtained by breeding [[Glowl]] and [[Mammott]]. By default, its breeding time is 20 hours long. As a Fire Triple-Elemental, Woolabee has decent Coin production, though [[Sneyser]] is recommended. The [[Goals|Goal]] for placing your first Woolabee rewards the player with 50,000 Coins ({{Coins}}) and 3 Relics ({{Relics}}).
+
+On [[Amber Island]], Woolabee is only available at select times. When available, it is obtained by purchasing in the Market for 20 {{Relics}} as a Vessel, which then can be revitalized by zapping eggs into it.  As a Fire Triple-Elemental, Woolabee has decent Relic production.
+
+==Song==
+Audio Samples:
+
+Domra (Memory Game; Fire Oasis): [[File:Woolabee Memory Sample.mp3]]
+
+Dulcimer-like guitar (Amber Island): [[File:Woolabee Dulcimer.mp3]]
+
+Instrument: Domra, Guitar (modified to sound like a dulcimer)
+
+Woolabee's song on [[Fire Oasis]] is mainly a remix of its [[Cloud Island]] song. Its song varies in pitch, playing both treble and bass at the same time. It also plays muted notes, These muted sounds can be confused for a bass drum since it does stomp.
+
+Woolabee plays for the whole song except for the [[Spurrit]] verse and the [[Tweedle]] verse. It plays its first and second tracks with [[Mammott]], its third and fourth tracks with [[Whaddle]], and its fifth track with [[Kayna]].
+
+On Amber Island, Woolabee plays a dulcimer with added delay instead of a domra. It plays alongside [[PongPing]], [[Tiawa]], and [[Incisaur]]. Its second track bleeds into the [[Flum Ox]] verses.
+
+{{VSTHeader}}
+VST: HAlion
+
+;Fire Oasis
+Sound library: World Instruments<br>
+Preset: Plucking and Picking
+
+;Amber Island
+Sound library: HS SE Artist<br>
+Preset: Dulcimer Guitar
+
+==Breeding==
+'''Woolabee''' requires the elements of [[Air]] ({{Air}}), [[Cold]] ({{Cold}}) and [[Fire]] ({{Fire}}). Breeding combinations are as follows:
+{{BreedingCombo|Pango|Kayna|Top}}
+{{BreedingCombo/Entry|Boskus|Tweedle}}
+{{BreedingCombo/Entry|Glowl|Mammott|End}} 
+:''Of these, [[Glowl]] + [[Mammott]] is the best combination, as it has the shortest wait time per failed attempt.''
+
+Woolabee can also be bred in a breeding failures. Some combinations that result in a Woolabee in a breeding failure include:
+{{BreedingCombo|Woolabee|Sneyser|Top}}
+{{BreedingCombo/Entry|Woolabee|Rare Woolabee|End}}
+(Best choices, 100% chance of a Woolabee if [[Rare Woolabee]] is unavailable)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Toe Jammer|Sneyser}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Sneyser}}
+{{UsedInBreeding/Entry|Wynq|Rare Mammott}}
+{{UsedInBreeding/Entry|Wynq|Rare Kayna}}
+{{UsedInBreeding/Entry|Congle|Rare Tweedle}}
+{{UsedInBreeding/Entry|Congle|Rare Mammott}}
+{{UsedInBreeding/Entry|Whaddle|Rare Kayna}}
+{{UsedInBreeding/Entry|Whaddle|Rare Tweedle}}
+{{UsedInBreeding/Entry|Quibble|Epic Congle}}
+{{UsedInBreeding/Entry|Maw|Epic Boskus}}
+{{UsedInBreeding/Entry|Phangler|Epic Sneyser}}
+{{UsedInBreeding/Entry|Congle|Cherubble}}
+{{UsedInBreeding/Entry|Congle|Rare Cherubble}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Woolabee|Toe Jammer|4|{{LikesIslands|Fire Oasis}}|Stogg|9|{{LikesIslands|Amber Island}}|Rootitoot|9|{{LikesIslands|Amber Island}}|Bisonorus|9|{{LikesIslands|Amber Island}}|Gnarls|9|{{LikesIslands|Amber Island|mystery=true}}|Eerie Remains|14|{{LikesIslands|Fire Oasis}}|Spurrit Statue|15|{{LikesIslands|Fire Oasis}}|Fuzzle Tree|13|{{LikesIslands|Fire Oasis|mystery=true}}}}
+
+''Note: On Amber Island, all of Woolabee's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Woolabee's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Woolabee|Kayna||PongPing|{{LikesIslands|Amber Island}}|Tiawa|{{LikesIslands|Amber Island}}|Bowhead|{{LikesIslands|Amber Island}}|Cherubble|{{LikesIslands|Fire Oasis}}|Rare Woolabee||Rare Thrumble|{{LikesIslands|Amber Island}}|Rare Yelmut|{{LikesIslands|Amber Island}}|Rare Edamimi|{{LikesIslands|Amber Island}}|Epic Quibble|{{LikesIslands|Fire Oasis}}|Epic Flowah|{{LikesIslands|Amber Island}}|Epic Ziggurab|{{LikesIslands|Amber Island}}|Epic Incisaur|{{LikesIslands|Amber Island}}|Epic Bisonorus|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Woolabee|Best of All Possible Birds|Season of Love}}||25 {{Diamonds}}||45,875 {{Coins}}<br>1 {{Relics}}||February 11th, 2026<br>{{Version|5.2.0}}
+|-
+|{{Imagelink|Woolabee|Cartographer Cud|Perplexplore}}||25 {{Diamonds}}||45,875 {{Coins}}<br>1 {{Relics}}||May 15th, 2024<br>{{Version|4.3.0}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Deedge|1|Thumpies|4|Congle|4|Barrb|1|Wynq|1|Uuduk|1|Dandidoo|5|Pango|5|Glowl|3|Stogg|3|Squot|1|Kayna|2}}
+{{DiamondFilling|Amber|1,240|44}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire Oasis====
+{{IncomeTable|Coins
+|15|18|22|26|30|6,976
+|24|30|36|42|48|10,962
+|37|46|55|64|74|16,941
+|49|61|73|85|98|22,422
+|61|76|91|106|122|27,903
+|73|91|109|127|146|33,384
+|85|106|127|148|170|38,865
+|98|122|147|171|196|44,844
+|110|137|165|192|220|50,325
+|122|152|183|213|244|55,806
+|134|167|201|234|268|61,287
+|146|182|219|255|292|66,768
+|159|198|238|278|318|72,747
+|171|213|256|299|342|78,228
+|183|228|274|320|366|83,782
+|192|240|288|336|384|87,971
+|200|250|300|350|400|91,455
+|206|257|309|360|412|94,071
+|210|262|315|367|420|95,990
+|212|265|318|371|424|97,046
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|1.64|2.05|2.46|2.87|3.28|2
+|1.76|2.20|2.64|3.08|3.52|2
+|1.82|2.28|2.73|3.19|3.64|2
+|1.88|2.35|2.82|3.29|3.76|2
+|1.95|2.44|2.93|3.41|3.90|2
+|2.02|2.53|3.03|3.54|4.04|2
+|2.09|2.61|3.14|3.66|4.18|2
+|2.16|2.70|3.24|3.78|4.32|3
+|2.24|2.80|3.36|3.92|4.48|3
+|2.31|2.89|3.47|4.04|4.62|3
+|2.39|2.99|3.59|4.18|4.78|3
+|2.48|3.10|3.72|4.34|4.96|3
+|2.56|3.20|3.84|4.48|5.12|3
+|2.65|3.31|3.98|4.64|5.30|3
+|2.75|3.44|4.13|4.81|5.50|3
+|2.84|3.55|4.26|4.97|5.68|3
+|2.94|3.68|4.41|5.15|5.88|3
+|3.05|3.81|4.58|5.34|6.10|4
+|3.15|3.94|4.73|5.51|6.30|4
+|3.26|4.08|4.89|5.71|6.52|4
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Galvana|2}}
+{{ZappingEggs|Vessels|end=True|Floogull|1|Whaddle|1|Wynq|1|Flum Ox|2|PongPing|2|Tring|1|Candelavra|1|Tuskski|1}}
+
+==Gallery==
+===In-Game===
+<gallery>
+WoolabeeIdle.gif|[[Idle Animations|Idle animation]]
+MutedWoolabee.gif|[[Mute]]d Woolabee
+Woolabee Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Amber Island Wave 6 Release Promo.jpg|Amber Island promotional image
+Sticker 6 (Summery Stickers).png|Sticker 6 (Summery Stickers)
+</gallery>
+===Concept Art===
+<gallery>
+Fire Monsters Concept Art.png|Concept art of Woolabee, [[Thrumble]], [[Sooza]], [[Rootitoot]], [[Wynq]], [[Ziggurab]], [[Phangler]], and early [[Boskus]]
+</gallery>
+
+===Merchandise===
+<gallery>
+Commonwealth Woolabee Plush Prototype.jpg|Unreleased Commonwealth plush
+</gallery>
+===Other===
+<gallery>
+Plucks of the Cradle - Cataliszt Counting Woolabees.png|Woolabees jumping over a fence in a dream in [[Community Collaboration|Plucks of the Cradle]]
+</gallery>
+
+==Notes==
+*Woolabee's name appears to derive from "wool" and ''Gulabi,'' a breed of goat with abnormally long ears that take the exact shape and placement of the Woolabee's arms.
+*One of the birds on Woolabee's head was seen before its reintroduction into the game, on the screen of the daily roulette.
+*Woolabee is one of the only Monsters in the game with five different tracks on a single Island.
+*[[Peckidna]] resembles Woolabee. This is even stated in Peckidna's bio.
+**Peckidna and Woolabee's birds are both related to [[Cherubble]], as stated in its bio.
+**Strangely, Woolabee's vessel does ''not'' require Peckidna eggs to revitalize it.
+**Woolabee, while mainly being based on sheep and goats, also shares traits with the woolly monkey, being shown in its tail and hands/feet.
+*Woolabee's horns may have been inspired by the Sumerian Silver Lyre, which has a very similar design to it.
+*Woolabee and [[Whaddle]] both inhabit the same islands, even in [[Dawn of Fire]].
+*In [[Epic Woolabee]]'s bio, a group of Woolabees is called a "flick".
+*According to a piece of [[Concept Art#Fire Monsters|concept art]], Woolabee was originally going to be called "Lyresheep."
+*In Woolabee's bio, its young form is called a "lambkin".
+*In [https://www.youtube.com/watch?v=UxbFAL3CQbc Surviving the Monster World: Day 39], it is mentioned that the Woolabee doesn't like camera flashes.
+* Woolabee and Barrb are the only Triple-Element Fire Monsters that are used to breed Mythical Monsters
+* Woolabee visually represents a [https://en.wikipedia.org/wiki/Kissar Kissar] (despite not playing it)
+
+{{Navbox Monsters|Fire|Triple}}
+[[Category:Fire Monsters]]
+[[Category:Fire Element]]
+[[Category:Cold Element]]
+[[Category:Common Monsters]]
+[[Category:Air Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Fire Oasis]]
+[[Category:Amber Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Monsters with Costumes]]
+[[Category:3 Beds]]
+[[ru:Шерстибель]]

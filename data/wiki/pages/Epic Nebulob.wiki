@@ -1,0 +1,114 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Plasma
+|element2           = Mech
+|class              = Epic
+|subclass           = Ethereal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2024-06-05<br>2024-06-12 (first availability)
+|release version    = 4.3.0
+|island(s)          = {{IslandsList|Ethereal Island}}{{IslandsList|upcoming=true|Plasma Islet|Mech Islet}}
+|available          = Level 9
+|beds required      = 10
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Bellowfish|Freed Thing|Harmonorb Holder|Englobulated F.U.M.}}
+|buying price gem   = 3,500
+|selling price shard= 2,400
+|costumes           = {{CostumesList|Vase-cular System}}
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Baloor|Bethorma|Elvland|Glitturmo|Johaand|Krauss|N'ada|Neneark|N'ula|Perlbot|Torold}}
+|first discovered = DimlitBeverage
+|regular version    = {{Imagelink|Nebulob}}
+|rare version       = {{Imagelink|Rare Nebulob}}
+}}
+{{Quote|Epic Nebulob is the answer to a dangerous question: "Just how much is too much?" Containing an essence volume equivalent to seventy times seventy [[Nebulob|Commons]], this [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal's]] exo-suit is a miracle of 'Mech-nical' engineering. Even one tiny imperfection could lead to an explosive result rivalling the legendary Big Clangor! Thankfully, its impressive craftsMonship and sedentary lifestyle keep this possibility to a minimum... but never say never.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Double-Element [[Epic Monsters|Epic]] [[Ethereal Monsters|Ethereal Monster]] that is found on [[Ethereal Island]]. It was added alongside [[Epic Monculus]], [[Rare Cherubble]], and [[Epic Sooza]] on June 5th, 2024 during [[version 4.3.0]], though it was first made available alongside [[Rare Hyehehe]] and [[Epic Sooza]] on June 12th, 2024. As an Epic Monster, it is only available at select times. It is best obtained by breeding [[Jellbilly]] and [[Boodoo]]. By default, its breeding time is 1 day and 20 hours long. Like all Epic Ethereals, {{PAGENAME}} has a high Shard production. Also note, that unlike their Common and Rare counterparts, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Jellbilly|Boodoo}}
+
+===Availability===
+{{Availability|Epic Ethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Bellowfish|9||Freed Thing|14||Harmonorb Holder|18||Englobulated F.U.M.|24|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Vase-cular System|Life-Formula}}||50 {{Diamonds}}||??? {{Shards}}||June 10th, 2026<br>{{Version|5.4.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|48
+|8|10|12|14|16|75
+|12|15|18|21|24|117
+|16|20|24|38|32|154
+|20|25|30|35|40|192
+|24|30|36|42|48|230
+|28|35|42|49|56|267
+|32|40|48|56|64|309
+|36|45|54|63|72|346
+|40|50|60|70|80|384
+|44|55|66|77|88|422
+|48|60|72|84|96|459
+|52|65|78|91|104|501
+|56|70|84|98|112|538
+|60|75|90|105|120|577
+|63|78|94|110|126|605
+|66|82|99|115|132|629
+|67|83|100|117|134|647
+|69|86|103|120|138|661
+|70|87|105|122|140|668
+}}
+
+===Feeding Monsters===
+{{Feeding|40}}
+
+==Gallery==
+<gallery>
+EpicNebulobIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicNebulob.gif|[[Mute]]d Epic Nebulob
+Epic Nebulob Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Nebulob Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*Epic Nebulob, along with [[Rare Hyehehe]] and [[Epic Sooza]], were added in the [[Book of Monsters]] and [[Memory Game]] when [[Life-Formula]] 2024 first started on June 5th, 2024, although they were not obtainable until June 12th, 2024.
+*According to its bio, Epic Nebulob weighs as much as 4,900 Nebulobs.
+**Going off of the [[Department of Monstrous Anomalies#Department of Monstrous Anomalies: "Beached Thing" (Presentation 01.1)|Department of Monstrous Anomalies - "Beached Thing"]] video on the My Singing Monsters Youtube channel, a Common [[Nebulob]] is estimated to weigh roughly 285 pounds (129 kilograms). This means that one Epic Nebulob could weigh around 1,396,500 pounds (633,442 kilograms).
+*Epic Nebulob weighing "seventy times seventy Commons" is a reference to the Golden Army from the Hellboy franchise, which is said to contain seventy times seventy soldiers. This is backed up by its appearance, which owes inspiration to the Golden Army, and its default names, which are also references to the Hellboy franchise.
+
+{{Navbox Monsters|Ethereal|Double|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Monsters]]
+[[Category:Plasma Element]]
+[[Category:Mech Element]]
+[[Category:Ethereal Island]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Небулоб#Эпический]]

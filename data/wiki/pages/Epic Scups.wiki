@@ -1,0 +1,133 @@
+{{Infobox_Monster
+|title              = Epic Scups
+|image              = Epic Scups.png
+|element1           = Air
+|element2           = Earth
+|element3           = Water
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|Epic Scups}}
+|msm portrait       = Epic Scups
+|release date       = 2019-04-10
+|release version    = 2.2.8
+|island(s)          = {{IslandsList|Air Island|Water Island|Gold Island|Mirror Air Island|Mirror Water Island}}
+|available          = Level 9
+|beds required      = 3
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Ti|Freed Thing|Stritch Skin|Thumpies Totem, Too}}
+|buying price gem   = 500
+|selling price coin = 375,000
+|costumes           = {{CostumesList|Dongle the Thing}}
+|placement xp       = 12,500
+|monster names      = {{List|infobox=True|Amber|Dongle|Flappy|Flinga|Flutter|Scurps|Sproing|Theeng|Thethoor|Thingee}}
+|first discovered   = Banana
+|regular version    = {{Imagelink|Scups}}
+|rare version       = {{Imagelink|Rare Scups}}
+}}
+{{Quote|After emerging from its amber encasement, Flutter the [[Freed Thing]] laid eyes on a [[Scups|Common Scups]] and immediately felt a suction-cupped kinship. Flutter led a handful of chosen Scups on a journey into its native realm of [[World Tree#Thingia|Thingia]], home of all Things. Immersed in a whimsical world of stickiness, these Scups soon morphed into Flutter-like Epics - a testament to their second home!|Monster Bio}}
+
+==Description==
+'''Epic Scups''' is a Triple-Element [[Epic Monsters|Epic Monster]]. It was added on April 10th, 2019, during [[version 2.2.8]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 1 day and 13 hours long. Although an Epic Monster, Epic Scups still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Scups''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Scups is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Scups.
+{{BreedingCombo|header=True|island=Air Island|PomPom|Maw|Top}}
+{{BreedingCombo/Entry|island=Water Island|Pummel|Dandidoo|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|Epic Scups|Ti|10||Freed Thing|14||Stritch Skin|6||Thumpies Totem, Too|10|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic Scups|Dongle the Thing|Season of Love}}||35 {{Diamonds}}||65,625 {{Coins}}||February 7th, 2024<bR>{{Version|4.1.3}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 11| 13| 16| 19| 22| 5,712
+| 17| 21| 25| 29| 34| 9,140
+| 26| 32| 39| 45| 52|13,708
+| 33| 41| 49| 57| 66|18,278
+| 42| 52| 63| 73| 84|22,848
+| 51| 63| 76| 89|102|27,418
+| 59| 73| 88|103|118|31,988
+| 68| 85|102|119|136|36,556
+| 75| 93|112|131|150|41,126
+| 84|105|126|147|168|45,696
+| 93|116|139|162|186|50,266
+|101|126|151|176|202|54,836
+|110|137|165|192|220|59,404
+|117|146|175|204|234|63,974
+|126|157|189|220|252|68,544
+|132|165|198|231|264|71,970
+|137|171|205|239|274|74,850
+|141|176|211|246|282|77,094
+|144|180|216|252|288|78,636
+|146|182|219|255|292|79,422
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Poewk|1|Epic Dwumrohl|1|Epic Dermit|1|Epic Gheegur|1|Epic Astropod|1|Epic Pixolotl|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicScupsIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicScups.gif|[[Mute]]d Epic Scups
+Epic Scups Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Scups Release Promo.png|Release Promo
+Eggs-Travaganza 2019 Login Screen.png|[[Login Screen]] Teaser (Behind Rare Blabbit)
+</gallery>
+
+===Other===
+<gallery>
+Epic Scups FTT Teaser.png|Teaser from the [https://www.youtube.com/watch?v=QyXzMuYfpVU Following The Trail: Part 1 video]
+Epic Scups Teaser.gif|Teaser
+Epic Scups and Flutter Flying Around.jpg|Epic Scups & Flutter on Air Island
+</gallery>
+
+==Notes==
+*Epic Scups was teased in a video released on My Singing Monsters' social media accounts on April 9th, 2019.
+**This also appears to be the Epic teased in the [[Login Screen|loading screen]] for [[Eggs-Travaganza]] 2019.
+*According to the February 2024 MSM Live, the arms on Epic Scups' "Dongle the Thing" Costume do not function as real arms.
+
+{{Navbox Monsters|Natural|Triple|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Air Island]]
+[[Category:Water Island]]
+[[Category:Gold Island]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Лапага#Эпическая]]

@@ -1,0 +1,269 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Riff
+|image               = Riff.png
+|element1            = Air
+|element2            = Earth
+|element3            = Water
+|element4            = Cold
+|class               = Natural
+|egg                 = {{Egg|Riff}}
+|msm portrait        = Riff
+|release date        = 2012-09-12
+|release version     = 1.0.2
+|island(s)           = {{IslandsList|Air Island|bbli$zard Island|The Colossingum|Gold Island|Tribal Island|Composer Island|Mirror Air Island}}
+|act(s)              = *[[Rapture in Ruins]]
+|available           = Level 7
+|beds required       = 4
+|size                = 3 x 3
+|clubbox portrait    = Riff
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Toe Jammer|bb$ynth|Bass String Bridge|Leafy Sea Dragon|Crumpler Tree}}
+|liked by            = {{LikesList|Toe Jammer|Rare Riff}}
+|buying price gem    = 150
+|buying price gem 2  = '''bbli$zard:'''<br>700
+|buying price gem 3  = '''Colossingum:'''<br>165
+|buying price coin 4 = '''Composer:'''<br>16,000
+|selling price coin  = 112,500
+|selling price coin 2= '''Composer:'''<br>12,000
+|costumes            = {{CostumesList|Heavymetal Helmet|Spiny Six-String|Seaweed Wraps|Rockin' Around the Yay Tree|Power of Luff|Fantasy Gatekeeper|Gothic Aristobat}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Cadby|Cormic|Frett|Geet|Grind|Hagly|Luftgitar|Malak|Pickles|Pooch|Schnozz|Scorch|Sibyla|Tate|Thrash|Xever}}
+|first discovered = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Riff}}
+|epic version        = {{Imagelink|Epic Riff}}
+|dawn of fire version= {{Imagelink/DoF|Riff|Young}}
+|composer version    = {{Imagelink|Riff|Composer}}
+}}
+{{Quote|Riffs are masterful musicians. Very little is known about these complex Monsters, but they do have some distinct and unusual habits. For example, Riffs use their flexible toes to select random objects from the ground which they inspect, then eat.|Monster Bio}}
+
+==Description==
+'''Riff''' is a Quad-Element Monster that is found on [[Air Island]]. It was added alongside [[Cybop]], [[Scups]], and [[PomPom]] on September 12th, 2012, during [[version 1.0.2]]. It is best obtained by breeding [[T-Rox]] and [[Tweedle]]. By default, its breeding time is 24 hours long. Riff has a decent Coin production, and can be useful for beginners before getting Monsters with [[Air Island#Strategy|higher Coin production]]. The [[Goals|Goal]] for placing your first Riff rewards the player with 100,000 Coins ({{Coins}}). Additionally, placing a Riff on [[Gold Island]] for the first time rewards the player with 3,000,000 Coins ({{Coins}}).
+
+Riff can also be found in the [[Clubbox]], being one of the performers of the [[Rapture in Ruins]] Act. It is the fifth performer unlocked, obtained after completing the Hype bar on Level 8.
+
+==Song==
+Memory sample: [[File:Riff Memory Sample.mp3]]
+
+Rapture in Ruins Sample (Fantasy): [[File:Riff Rapture in Ruins Sample (Fantasy Gatekeeper).mp3]]
+
+Rapture in Ruins Sample (Gothic): [[File:Riff Rapture in Ruins Sample (Gothic Aristobat).mp3]]
+
+Instrument: Epiphone Les Paul Standard 60s Guitar (Most Islands), Lute and Dulcimer (Rapture in Ruins) 
+
+Performers: Dave Kerr and Dylan Lauzon (Air, Gold, and Tribal Islands), TBA (bbli$zard Island, part of Rapture in Ruins)
+
+Riff's contribution to an Island's song is playing a living instrument resembling an electric guitar. The "guitar Monster" produces sounds matching its real-life counterpart.
+
+During the Clubbox Act “Rapture in Ruins”, along with their usual sounds, the guitar monster also emits an additional stringed instrument sound layered beneath the electric guitar depending on the costume Riff is currently wearing during the Act, such as a Lute (for Fantasy Gatekeeper) and a Dulcimer (for Gothic Aristobat).
+
+{{VSTHeader}}
+
+;Effects (Air, Gold, and Tribal Islands)
+DAW: Cubase<br>
+Stock plugin: Distortion > AmpSimulator
+
+;Rapture in Ruins (Partial)
+VST: Opus<br>
+Sound library: EastWest Hollywood Fantasy Strings<br>
+'''Fantasy Gatekeeper'''<br>
+Path: 3 Lutes > 01 Long<br>
+Preset: 3 Lutes Sus RRx4<br>
+'''Gothic Artistobat'''<br>
+Path: 3 Dulcimers > 01 Long<br>
+Preset: 3 Dulc Sus RRx4
+
+==Breeding==
+'''Riff''' can be bred using Monsters that combine to provide all the Elements [[Cold Element|Cold]], [[Air Element|Air]], [[Water Element|Water]] and [[Earth Element|Earth]] without repeating any.
+
+The following pairs of Double-Element Monsters can be used to breed a Riff:
+{{BreedingCombo|Cybop|Maw|Top}}
+{{BreedingCombo/Entry|Quibble|Drumpler}}
+{{BreedingCombo/Entry|Pango|Fwog|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success for getting a Riff instead of one of the parents as the outcome:
+{{BreedingCombo|Scups|Mammott|Top}}
+{{BreedingCombo/Entry|T-Rox|Tweedle}}
+{{BreedingCombo/Entry|Congle|Noggin}}
+{{BreedingCombo/Entry|PomPom|Toe Jammer|End}}
+:''Of these, [[Congle]] + [[Noggin]] is the best combination, as failing and breeding a Noggin lets you retry the combo almost instantly. [[T-Rox]] + [[Tweedle]] is a close second, because it has low average times in case of failure.''
+
+There is also a small chance of producing a Riff from a failed breeding attempt, using Riff and [[Quibble]] or Riff and [[Fwog]].
+
+The [[Rare Monsters|Rare]] version of any Monster can be used for breeding instead of the Common version.
+{{BreedingCombo|Riff|Rare Riff}}
+(Best choice, 100% chance of a Riff if [[Rare Riff]] is unavailable)
+
+On [[bbli$zard Island]], Riff must either be purchased with Diamonds or teleported from a Natural Island once it reaches level 15. You cannot breed Riff with Pango and Fwog on bbli$zard, as the breeding combinations must include bbli$zard.
+
+There is one breeding combination on bbli$zard Island if you already have a Riff:
+{{BreedingCombo|bbli$zard|Riff|note=May result in a [[bb$ervo]].}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|T-Rox|Reebro}}
+{{UsedInBreeding/Entry|PomPom|Reebro}}
+{{UsedInBreeding/Entry|Congle|Reebro}}
+{{UsedInBreeding/Entry|Scups|Reebro}}
+{{UsedInBreeding/Entry|T-Rox|Rare Reebro}}
+{{UsedInBreeding/Entry|PomPom|Rare Reebro}}
+{{UsedInBreeding/Entry|Congle|Rare Reebro}}
+{{UsedInBreeding/Entry|Scups|Rare Reebro}}
+{{UsedInBreeding/Entry|Tweedle|Schmoochle}}
+{{UsedInBreeding/Entry|Tweedle|Rare Schmoochle}}
+{{UsedInBreeding/Entry|Drumpler|Epic Noggin}}
+{{UsedInBreeding/Entry|Fwog|Epic Hoola}}
+{{UsedInBreeding/Entry|Fwog|Epic Yawstrich}}
+{{UsedInBreeding/Entry|Maw|Epic Toe Jammer}}
+{{UsedInBreeding/Entry|Cybop|Epic Tweedle}}
+{{UsedInBreeding/Entry|Pango|Epic Mammott}}
+{{UsedInBreeding/Entry|Quibble|Epic Schmoochle}}
+{{UsedInBreeding/Entry|bbli$zard|bb$ervo}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Riff|Toe Jammer|4|{{LikesIslands|Air Island}}|bb$ynth|9|{{LikesIslands|bbli$zard Island}}|Bass String Bridge|19||Leafy Sea Dragon|20||Crumpler Tree|19|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Riff|Toe Jammer|{{LikesIslands|Air Island}}|Rare Riff|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Riff|Heavymetal Helmet}}||'''Full'''<br>75,000 {{Coins}}<br>100 {{medals}}<br>'''Discounted'''<br>50,000 {{Coins}}||37,500 {{Coins}}||November 9th, 2020<br>{{Version|3.0.2}}
+|-
+|{{Imagelink|Riff|Spiny Six-String}}||'''Full'''<br>45 {{diamonds}}<br>150 {{medals}}<br>'''Discounted'''<br>30 {{diamonds}}||56,250 {{Coins}}||November 23rd, 2020<br>{{Version|3.0.2}}
+|-
+|{{Imagelink|Riff|Seaweed Wraps}}||'''Full'''<br>37 {{diamonds}}<br>'''Discounted'''<br>25 {{diamonds}}||45,875 {{Coins}}||January 2nd, 2021<br>{{Version|3.0.3}}
+|-
+|{{Imagelink|Riff|Rockin' Around the Yay Tree|Festival of Yay}}||30 {{Diamonds}}||56,250 {{Coins}}||December 11th, 2024<br>{{Version|4.6.0}}
+|-
+|{{Imagelink|Riff|Power of Luff|Season of Love}}||30 {{Diamonds}}||56,250 {{Coins}}||January 26th, 2022<br>{{Version|3.3.4}}
+|-
+|{{Imagelink|Riff|Fantasy Gatekeeper}}
+|Reach Hype level 8 in [[Rapture in Ruins]]
+|183,500 {{Coins}}
+|October 7th, 2026<br>{{Version|5.7.2}}
+|-
+|{{Imagelink|Riff|Gothic Aristobat}}
+|Reach Hype level 15 in [[Rapture in Ruins]]
+|183,500 {{Coins}}
+|October 7th, 2026<br>{{Version|5.7.2}}
+|-
+|{{Imagelink|Riff|1derland Post Officer}}||Complete "BlitherPhish Beat" in [[Sticker Album|Sticker Symphony]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+| 11| 13| 16| 19| 22| 17,281
+| 18| 22| 27| 31| 36| 27,650
+| 27| 32| 39| 45| 52| 41,474
+| 35| 43| 52| 61| 70| 55,299
+| 44| 55| 66| 77| 88| 69,124
+| 53| 66| 79| 92|106| 82,949
+| 62| 77| 93|108|124| 96,774
+| 70| 87|105|122|140|110,598
+| 79| 98|118|138|158|124,423
+| 88|110|132|154|176|138,248
+| 97|121|145|169|194|152,073
+|106|132|159|185|212|165,898
+|114|142|171|199|228|179,722
+|123|153|184|215|246|193,547
+|132|165|198|231|264|207,372
+|138|172|207|241|276|217,740
+|144|180|216|252|288|226,450
+|148|185|222|259|296|233,243
+|151|188|226|264|302|237,908
+|152|190|228|266|304|240,287
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Gheegur|6|Pixolotl|6|Bona-Petite|5|Dwumrohl|3|Thwok|1|Monculus|1}}
+{{ZappingEggs|Celestials|Attmoz|3|Vhamp|1|Galvana|1}}
+{{ZappingEggs|Adult Celestials|Adult Hornacle|2|Adult Glaishur|2|Adult Vhamp|1|Adult Galvana|1|Adult Torrt|2|Adult Attmoz|2}}
+{{ZappingEggs|Vessels|end=True|Kayna|2|Glowl|1|Boskus|1|Whaddle|1|Bowhead|1|Drummidary|1|Tuskski|1}}
+[[Kayna]]'s Vessel has no time limit, and its egg inventory cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+RiffIdle.gif|[[Idle Animations|Idle animation]]
+MutedRiff.gif|[[Mute]]d Riff
+Riff Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Bbli$zard Island Wave 4 Release Promo.png|bbli$zard Island Wave 4 Promo including Riff among other monsters.
+</gallery>
+===Stickers===
+<gallery>
+Sticker 36 (Sticker Symphony).png|Sticker 36 (Sticker Symphony)
+Sticker 18 (Stick(l)er for Detail).png|Sticker 18 (Stick(l)er for Detail)
+Sticker 104 (Stick(l)er for Detail).png|Sticker 104 (Stick(l)er for Detail)
+Sticker 67 (Winter Stickerland).png|Sticker 67 (Winter Stickerland)
+Sticker 98 (Winter Stickerland).png|Sticker 98 (Winter Stickerland)
+Sticker 136 (Winter Stickerland).png|Sticker 136 (Winter Stickerland)
+Sticker 139 (Winter Stickerland).png|Sticker 139 (Winter Stickerland)
+</gallery>
+===Concept Art===
+<gallery>
+Entbrat and Riff Concept Art.png|Concept art shown on MSM Live
+</gallery>
+===Parodies===
+<gallery>
+No Straight Roads Video Game Parody.png|A ''[[wikipedia:No Straight Roads|No Straight Roads]]'' parody
+Loki TV Show Parody (June 2021).jpg|A ''[[wikipedia:Loki (TV series)|Loki]]'' parody: Riff
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Riff.jpg|[[Meet the Monsters]]
+Riff iOS sticker.gif|iOS Sticker
+World Music Day.png|World Music Day
+Static Electricity Day.png|Static Electricity Day
+Riff (bbli$zard Island Music Video).png|Riff, as it appeared in the [[bbli$zard Island]] music video
+</gallery>
+
+==Notes==
+*Riff's name comes from the term [[wikipedia:Riff|guitar riff]].
+*As revealed in [[Rare Riff]]'s bio, Riff's guitar is not actually electric, nor is it a real instrument; it is another Monster that shares a symbiotic relationship with Riff.
+*Riff has the highest income of all Natural Quad-Element Monsters.
+*Riff's original name was Geetar, a corruption of the word "guitar".<ref>https://twitter.com/SingingMonsters/status/687724551472414720?lang=en</ref>
+*Riff is the only [[Quad Element Monsters|Quad-Element Monster]] available at Level 7, because it does not contain the Elements of [[Plant Element|Plant]] or [[Fire Element|Fire]].
+*Riff's part on [[Tribal Island]] is somewhat similar to the intro of the song, [https://www.youtube.com/watch?v=hTWKbfoikeg Smells Like Teen Spirit] by Nirvana.
+**This also happens for the second Riff's track in [[Rapture in Ruins]], which is similar to the main riff of [https://youtu.be/v2AC41dglnM?si=gf27q2USlBIIC7Hu Thunderstruck] by AC/DC.
+*When a Riff is first hatched, it is given an artificial guitar to watch over before it enters a symbiotic relationship with a living guitar later in its life.{{cite}}
+**Where the living guitar comes from is still a mystery.
+*Riff was the first Quad to be introduced to the game that was not included in the base version of the game.
+*Riff's name is the same in the English, French, Italian, German, Spanish and Portuguese versions of the game.
+
+==References==
+<references />
+
+{{Navbox Monsters|Natural|Quad}}
+[[Category:Natural Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Air Element]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Cold Element]]
+[[Category:Air Island]]
+[[Category:Tribal Island]]
+[[Category:Composer Island]]
+[[Category:Gold Island]]
+[[Category:bbli$zard Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Common Monsters]]
+[[Category:4 Beds]]
+[[ru:Рифф]]
+[[Category:Clubbox]]

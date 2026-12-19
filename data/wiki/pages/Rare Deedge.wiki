@@ -1,0 +1,151 @@
+{{Infobox Monster
+|title                   = Rare Deedge
+|image                   = Rare Deedge.png
+|element1                = Air
+|element2                = Plant
+|element3                = Water
+|element4                = Cold
+|class                   = Rare
+|subclass                = Natural
+|egg                     = {{Egg|Rare Deedge}}
+|msm portrait            = Rare Deedge
+|release date            = 2015-03-27
+|release version         = 1.3.2
+|available               = Level 9
+|island(s)               = {{IslandsList|Cold Island|Shugabush Island|Gold Island|Mirror Cold Island}}
+|beds required           = 4
+|size                    = 3 x 3
+|breeding                = {{BreedingCombosInfobox}}
+|breeding time           = {{BreedingTime}}
+|enhanced time           = {{EnhancedBreedingTime}}
+|likes                   = {{LikesList|Deedge|Dragon Tower|Flappy Flag|Stritch Skin}}
+|liked by                = {{LikesList|Yool|Rare Mammott|Epic Oaktopus}}
+|buying price gem        = 200
+|buying price gem 2      = '''Shugabush:'''<br>875
+|buying price starpower 3= 5,000
+|buying price starpower 4= '''Shugabush:'''<br>10,000
+|discount price starpower= '''50% Off:'''<br>2,500
+|discount price starpower 2= '''50% Off<br>(Shugabush):'''<br>5,000
+|selling price coin      = 150,000
+|placement xp            = 110,000
+|monster names           = {{List|infobox=True|Eddison|Geet|Glazz|Grooph|Lebbal|Meedeez|Murree|Nuton|Pawdge|Phex|Rooth|Tezzla|Thawff|Trawnic|Vinchee|Zapp}}
+|first discovered        = NloveR914
+|regular version         = {{Imagelink|Deedge}}
+|epic version            = {{Imagelink|Epic Deedge}}
+|composer version        = {{Imagelink|Rare Deedge|Composer}}
+}}
+{{Quote|Rare Deedges are so handy! They've got a knack for invention, and relish every opportunity to take something apart and put it back together again in a completely different way. Miraculously, the objects they recraft still work, even after reassembly! Such is the case with their state-of-the-art gilded amp sets, which blast out beats just as well as Common [[Deedge]]s' regular ice(boom)boxes. Just goes to show that there's more than one way to [[Stritch Skin|skin a Stritch]].|Monster Bio}}
+
+==Description==
+'''Rare Deedge''' is a Quad-Element [[Rare Monsters|Rare Monster]] found on [[Cold Island]]. It was added on March 27th, 2015, during [[version 1.3.2]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding or by purchasing from the [[StarShop]]. Its breeding combination is the same as its Common variant. By default, its breeding time is 1 day, 6 hours, and 30 minutes long. Rare Deedge has a great Coin production, which can be useful before getting its [[Epic Deedge|Epic variant]] or other Monsters with [[Cold Island#Strategy|higher Coin production]].
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare Deedge''' has the same breeding combinations as the Common [[Deedge]], using Monsters that combine to provide all four Elements, [[Air Element|Air]], [[Plant Element|Plant]], [[Water Element|Water]] and [[Cold Element|Cold]] without repeating any Element.
+
+The following pairs of Double-Element Monsters can be used to breed a Rare Deedge:
+{{BreedingCombo|Dandidoo|Maw|Top}}
+{{BreedingCombo/Entry|Quibble|Furcorn}}
+{{BreedingCombo/Entry|Pango|Oaktopus|End}}
+
+However, the combination of a Triple-Element with Single-Element Monster has a higher rate of success for getting a Rare Deedge instead of one of the parents as the outcome:
+{{BreedingCombo|Spunge|Mammott|Top}}
+{{BreedingCombo/Entry|Thumpies|Toe Jammer}}
+{{BreedingCombo/Entry|Congle|Potbelly}}
+{{BreedingCombo/Entry|Bowgart|Tweedle|End}}
+:''Of these, [[Thumpies]] + [[Toe Jammer]] is the best combinations, as it has the lowest average breeding times in case of breeding failure.''
+
+On [[Shugabush Island]], Rare Deedge can either be bred, purchased with Diamonds or Starpower, or teleported from Cold Island (not Gold Island) once it reaches level 15. Unlike Cold Island, it cannot be bred using [[Quibble]] and [[Furcorn]].
+{{BreedingCombo|Shugabush|Deedge|note=May result in a [[Shugavox]]. Can also result in an [[Epic Furcorn]] if available}}
+
+There is also a small chance of producing a Deedge or Rare Deedge from a failed breeding attempt, using a Deedge and a non-Single-Element Monsters (including [[Shugabush]] on [[Shugabush Island]]).
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare Deedge and a Common Deedge together. The outcome will always be a Deedge and if a Rare Deedge is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|Rare Deedge|Deedge|9||Dragon Tower|20||Flappy Flag|9||Stritch Skin|6|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|12|15|18|21|24|21,600
+|20|25|30|35|40|34,560
+|30|37|45|52|60|51,840
+|40|50|60|70|80|69,120
+|50|62|75|87|100|86,400
+|60|75|90|105|120|103,680
+|70|87|105|122|140|120,960
+|80|100|120|140|160|138,240
+|90|112|135|157|180|155,520
+|100|125|150|175|200|172,800
+|110|137|165|192|220|190,080
+|120|150|180|210|240|207,360
+|130|162|195|227|260|224,640
+|140|175|210|245|280|241,920
+|150|187|225|262|300|259,200
+|157|196|235|274|314|272,160
+|163|203|244|285|326|283,046
+|168|210|252|294|336|291,537
+|172|215|258|301|344|297,368
+|173|216|259|302|346|300,342
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Whajje|3|Rare Astropod|2|Rare Blipsqueak|2|Rare Creepuscule|2|Rare Thwok|1|Rare Dwumrohl|1|Rare Zuuker|1|Rare Monculus|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Galvana|4|Adult Hornacle|1|Adult Glaishur|1|Adult Blasoom|1|Adult Attmoz|1}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare Deedge is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareDeedgeIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareDeedge.gif|[[Mute]]d Rare Deedge
+Rare Deedge Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Deedge Release Promo.png|Promotional image
+Rares Research Rare Deedge.png|Rare Deedge dyeing<!--"dying" is the "-ing" for "die", "dyeing" is still grammatically correct--> its soundboard
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare Deedge.jpg|[[Meet the Monsters]]
+Rare Deedge Teaser.png|Teaser
+Rare Deedge (Alternate).png|Alternate pose
+St. Patrick's Day 2019 Promo 1.jpeg|Rare Deedge shown with no legs
+Rare Deedge Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*Rare Deedge was the second Rare Quad-Element Monster to be released.
+*When Rare Deedge first released, there was a bug where its hands were purple instead of blue.
+*A part of Rare Deedge's description reads "It just goes to show, there's more than one way to skin a stritch!", and one of Rare Deedge's likes is the [[Stritch Skin]].
+*Rare Deedge uses fruit juices and other plant extracts to dye its soundboard.
+**Rare Deedge also likes to use Iced Tea to dye its ice blocks.
+*Rare Deedge on [[Shugabush Island]] has the highest [[Starpower]] cost out of any Monster.
+
+{{Navbox Monsters|Natural|Quad|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Plant Element]]
+[[Category:Cold Element]]
+[[Category:Water Element]]
+[[Category:Air Element]]
+[[Category:Cold Island]]
+[[Category:Gold Island]]
+[[Category:Shugabush Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Natural Monsters]]
+[[Category:Instrumental Monsters]]
+[[ru:Дидж#Редкий]]
+[[Category:4 Beds]]
+[[Category:StarShop]]

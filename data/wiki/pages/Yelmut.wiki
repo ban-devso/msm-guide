@@ -1,0 +1,206 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                = Yelmut
+|image                = <gallery>
+Yelmut.png|Idle
+Yelmut (Yelling).png|Playing
+Yelmut (Vessel).png|Vessel
+</gallery>
+|element1             = Air
+|element2             = Plant
+|element3             = Cold
+|element4             = Fire
+|class                = Fire Monsters{{!}}Fire
+|egg                  = {{Egg|Yelmut}}
+|msm portrait         = Yelmut
+|release date         = 2022-02-09
+|release version      = 3.4.0
+|island(s)            = {{IslandsList|Light Island|Amber Island|Mirror Light Island}}
+|available            = Level 9
+|beds required        = 4 
+|size                 = 2 x 2
+|breeding time        = {{BreedingTime}}
+|enhanced time        = {{EnhancedBreedingTime}}
+|likes                = {{LikesList|Phangler|Stogg|Flowah|Tring|Mount Knottshurr|Bingo Bango Bongos|The Thunker}} 
+|liked by             = {{LikesList|Stogg|Flowah|Floogull|Rare Yelmut|Rare Kayna|Rare Woolabee|Rare Ziggurab|Rare Krillby|Rare Tuskski|Epic Stogg|Epic Thrumble|Epic Incisaur|Epic Bowhead}}
+|wublin inventory     = {{EggInventoryInfobox}}
+|buying price relics  = 300
+|buying price relics 2='''Amber:'''<br>30
+|discount price relics= '''50% Off<br>(Light):'''<br>150
+|fill price gem       = 1,120
+|fill price wildcard  = 50
+|selling price coin   = 675,000<br>'''50% Off:'''<br>337,500 
+|selling price relic  = '''Amber:'''<br>15
+|costumes             = {{CostumesList|Apt Apriarist}}
+|placement xp         = 180,000
+|monster names        = {{List|infobox=True|Biiki|Dalagmite|Escargot|Kanaloa|Lono|Nahoa|Natiku|Slimeba|Tsukasha|Xibalba|Yamookah}}
+|first discovered     = Dichi
+|rare version         = {{Imagelink|Rare Yelmut}}
+|epic version         = {{Imagelink|Epic Yelmut}}
+|dawn of fire version = {{Imagelink/DoF|Yelmut|Young}}
+}}
+{{Quote|Don't let the diminutive size of the Yelmut fool you - it's a [[:Category:Quad Element Monsters|Quad-Element Monster]] and has the pipes to prove it. That said, the Monster often takes full advantage of its pint-sized stature and gelatinous body to squeeze through cracks and crevices you would never expect it to fit through. The only thing that Yelmut has to be mindful of is not attempting to squeeze through any space in which its decorative headgear may get stuck - don't you dare call it a hat, now! Still a touchy subject.|Monster Bio}}
+
+==Description==
+'''Yelmut''' is a Quad-Element [[Fire Monsters|Fire Monster]] that is found on [[Light Island]] and [[Amber Island]]. It was added alongside [[Epic Boskus]] on February 9th, 2022, during [[version 3.4.0]]. As a Quad-Element Fire Monster on a Magical Island, Yelmut is only available at select times. When available, it is obtained by purchasing in the Market for 300 Relics ({{Relics}}). By default, its incubation time is 1 day and 16 hours long. Yelmut has a high Coin production on Light Island, comparable to [[Blow't]] and [[Tiawa]]. The [[Goals|Goal]] for placing your first Yelmut rewards the player with 100,000 Coins ({{Coins}}) and 4 {{Relics}}.
+
+On [[Amber Island]], Yelmut is only available at select times. When available, it is obtained by purchasing in the Market for 30 {{Relics}} as a [[Vessels|Vessel]], which then can be revitalized by zapping eggs into it. As a Fire Quad-Elemental, Yelmut has an excellent Relic production.
+
+Unlike in [[My Singing Monsters: Dawn of Fire]], Yelmut ''cannot'' be obtained through breeding.
+
+==Song==
+Audio sample: [[File:Yelmut Memory Sample.mp3]]
+
+Voice actor: ([[Amber Island]] - [[Yelmut/DoF|from archival footage]]): Erick Desjardins, ([[Light Island]]): [[Tom Meikle]]<ref>https://youtu.be/NqaDQvzqKoE?si=K8xeHC7JWur0GwaR</ref>
+
+Yelmut's song is a powerful vocal ensemble consisting of prolonged notes in a "loose" harmony.
+
+On [[Amber Island]], Yelmut's sound is identical to its sound on the [[Continent]]. However, it has been pitch shifted up to a B natural, unlike the B flat in its original sound. It sings alongside [[Floogull]], [[Glowl]], [[Stogg]], and others in the sections before [[PongPing|PongPing's]] parts.
+
+On [[Light Island]], Yelmut sings alongside the rest of the Monsters (except [[Furcorn]], [[Fluoress]], and the [[Dipsters]]) near the end of the song.
+
+On [[Mirror Light Island]], Yelmut plays at the beginning of the song with [[Pluckbill]], [[Flowah]], [[Drummidary]], and [[Sooza]].
+
+==Likes==
+{{MonsterLikes|Yelmut|Flowah|9||Phangler|9|{{LikesIslands|Amber Island}}|Stogg|9|{{LikesIslands|Amber Island}}|Tring|9|{{LikesIslands|Amber Island|mystery=true}}|Mount Knottshurr|16|{{LikesIslands|Light Island}}|Bingo Bango Bongos|7|{{LikesIslands|Light Island}}|The Thunker|30|{{LikesIslands|Light Island|mystery=true}}}}
+
+''Note: On Amber Island, all of Yelmut's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Yelmut's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Yelmut|Stogg|{{LikesIslands|Amber Island}}|Flowah|{{LikesIslands|Amber Island}}|Floogull|{{LikesIslands|Amber Island}}|Rare Yelmut||Rare Kayna|{{LikesIslands|Amber Island}}|Rare Woolabee|{{LikesIslands|Amber Island}}|Rare Ziggurab|{{LikesIslands|Amber Island}}|Rare Krillby|{{LikesIslands|Amber Island}}|Rare Tuskski|{{LikesIslands|Amber Island}}|Epic Stogg|{{LikesIslands|Amber Island}}|Epic Thrumble|{{LikesIslands|Amber Island}}|Epic Incisaur|{{LikesIslands|Amber Island}}|Epic Bowhead|{{LikesIslands|Amber Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Yelmut|Apt Apriarist|Echoes of Eco}}||30 {{Diamonds}}||56,250 {{Coins}}<br>1 {{Relics}}||April 16th, 2025<br>{{Version|4.8.0}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Gloptic|1|Thumpies|2|Clamble|2|Sooza|1|Ziggurab|2|Tapricorn|2|Dandidoo|3|Furcorn|4|Glowl|3|Flowah|3|Wimmzies|3|Kayna|2}}
+{{DiamondFilling|Amber|1,120|50}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Light Island====
+{{IncomeTable|Coins
+|16|20|24|28|32|22,286
+|25|31|37|43|50|35,021
+|39|48|58|68|78|54,123
+|52|65|78|91|104|71,633
+|65|81|97|113|130|89,143
+|78|97|117|136|156|106,653
+|91|113|136|159|182|124,163
+|105|131|157|183|210|143,265
+|118|147|177|206|236|160,775
+|131|163|196|229|262|178,285
+|144|180|216|252|288|195,795
+|157|196|235|274|314|213,305
+|171|213|256|299|342|232,407
+|184|230|276|322|368|249,917
+|197|246|295|344|394|267,661
+|207|258|310|362|414|281,044
+|215|268|322|376|430|292,173
+|221|276|331|386|442|300,529
+|226|282|339|395|452|306,660
+|228|285|342|399|456|310,033
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|1.96|2.45|2.94|3.43|3.92|2
+|2.10|2.63|3.15|3.68|4.20|2
+|2.17|2.71|3.26|3.80|4.34|3
+|2.25|2.81|3.38|3.94|4.50|3
+|2.33|2.91|3.50|4.08|4.66|3
+|2.41|3.01|3.62|4.22|4.82|3
+|2.49|3.11|3.74|4.36|4.98|3
+|2.58|3.23|3.87|4.52|5.16|3
+|2.67|3.34|4.01|4.67|5.34|3
+|2.76|3.45|4.14|4.83|5.52|3
+|2.86|3.58|4.29|5.01|5.72|3
+|2.96|3.70|4.44|5.18|5.92|3
+|3.07|3.84|4.61|5.37|6.14|4
+|3.17|3.96|4.76|5.55|6.34|4
+|3.28|4.10|4.92|5.74|6.56|4
+|3.40|4.25|5.10|5.95|6.80|4
+|3.52|4.40|5.28|6.16|7.04|4
+|3.64|4.55|5.46|6.37|7.28|4
+|3.77|4.71|5.66|6.60|7.54|4
+|3.90|4.88|5.85|6.83|7.80|5
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+YelmutIdle.gif|[[Idle Animations|Idle animation]]
+MutedYelmut.gif|[[Mute]]d Yelmut
+Yelmut Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 94 (Sticker Symphony).png|Sticker 94 (Sticker Symphony)
+Sticker 126 (Stick(l)er for Detail).png|Sticker 126 (Stick(l)er for Detail)
+Amber Island Release Promo.jpg
+Amber Island Login Screen.png
+</gallery>
+===Parodies===
+<gallery>
+Die Hard Film Parody.jpg|A ''[[wikipedia:Die Hard|Die Hard]]'' parody: Yel Hard
+</gallery>
+===Other===
+<gallery>
+Monsters Getting Awards (Yelmut Teaser).jpg|Yelmut winning the "loudest Monster" award. Also a teaser for its main game design.
+Aspiring Fires - Yelmut eating a pie.jpeg|Yelmut eating a pie in the Aspiring Fires [[Trailers|trailer]].
+National Burger Day.jpg|National Burger Day
+Fankit Yelmut Egg.png|Yelmut's egg as seen in the Fan Kit
+</gallery>
+
+==Notes==
+*Yelmut's name is a portmanteau of "'''yel'''l", and the German name "H'''elmut'''"; a word that derives from the Germanic elements ''helm'' (meaning "helmet", "protection").
+*Yelmut was the third Fire Quad-Element Monster to come back to the [[My Singing Monsters (Game)|original game]], along with [[Tring]] and [[Sneyser]].
+*Yelmut was the first [[Quad Element Monsters|Quad-Element Monster]] to go to Amber Island.
+*Yelmut's ability to squeeze itself through small crevices as long as its headgear fits through is probably based on the similar abilities of the octopus, which can fit through any space larger than its own beak, the only hard part of its body.
+*Yelmut appears to be bigger than [[Yelmut/DoF|in Dawn of Fire]].
+*Yelmut sleeps with its eyes open, making it the fifth Monster to do so, with the first being [[Tympa]], the second being RhooTz the [[Epic Thumpies|Epic Thumpie]], the third being [[Squot]], the fourth being [[Cantorell]], with the sixth one being [[Cherubble]]. It has been confirmed by the Monster-Handlers that this is because its decorative headgear provides enough shade to shield its eyes from light.
+**Interestingly, this no longer appears to be the case of Version 4.8.1, as Yelmut’s Apt Apiarist costume features a semi-opaque visor, that, when muted, shows Yelmut sleeping with its eyes fully closed.
+*On Amber Island, Yelmut reuses its sound from [[The Continent]] (albeit slightly edited), due to its original voice actor leaving Big Blue Bubble. 
+**Originally, Dan Rickard, who voiced [[Enchantling]], would've also voiced Yelmut, but he left before any sounds for Yelmut could be recorded, with no one else able to accurately recreate Erick Desjardins' voice, the original voice actor of Yelmut in Dawn of Fire.
+*Yelmut is the second Quad in the original game to take up a 2x2 space, with the first being [[Pladdie]].
+* Yelmut was originally supposed to be on [[Light Island]]. In one of the [[Boskus]] tracks, you can hear [[Woolabee]] in the background, meaning that [[Tweedle]] would’ve replaced [[Fluoress]] as the [[:Category:Single Element Monsters|Single Element]], and Yelmut would’ve replaced [[Blow't]] as the [[:Category:Quad Element Monsters|Quad]].
+**With the release of the [[Fire Expansion]] update however, Yelmut was indeed added to Light Island, alongside Tiawa and Drummidary.
+*Yelmut is one of only two Monsters to have the [[Air Element]] on [[Light Island]], the other being [[Drummidary]].
+*Yelmut has the longest track on Light Island.
+**It also has the longest track in the whole game.
+*According to [[Tyson McGavin|Monster-Handler Tyson]], Yelmut gets its headgear from the egg it hatches from, similar to how [[Congle]] recycles its egg to use as its instrument; The headgear grows with the Yelmut so that it fits perfectly onto the head of the Yelmut. 
+*Yelmut's design in the original game's art style was teased in [https://twitter.com/SingingMonsters/status/1478456242242834432/photo/1 this Twitter post] a month before Amber Island came out.
+*The orange feather on Yelmut's decorative headgear bears the [[Colossals]]' signature, which can also be seen on Amber Island.
+*Yelmut's Light Island track has 48 beats when counting in 4/4 time, making it one of the few tracks with an amount of beats that is not a power of 2.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Fire|Quad}}
+[[Category:Fire Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Air Element]]
+[[Category:Plant Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Amber Island]]
+[[Category:Vocalist Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Unbreedable]]
+[[Category:Common Monsters]]
+[[Category:Light Island]]
+[[Category:4 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Кричашлем]]

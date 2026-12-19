@@ -1,0 +1,146 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Season of Love
+|class              = Rare
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2017-02-03
+|release version    = 2.0.3
+|available          = Level 9
+|island(s)          = {{IslandsList|Air Island|Gold Island|Seasonal Shanty|Mirror Air Island}}
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Schmoochle|Flappy Flag|Spurrit Statue|Leafy Sea Dragon}}
+|buying price gem   = '''Air:'''<br>500
+|buying price gem 2 = '''Seasonal:'''<br>625
+|selling price coin = 375,000
+|costumes           = {{CostumesList|Lover AND Fighter}}
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Boniclyde|Brangelo|Charla|Cleonarc|Hamelia|Jennjamin|Juleo|Juleon|Kurtney|Mattine|Orphydice|Snilly|Sydnnancy}}
+|first discovered   = Martin Hammond
+|regular version    = {{Imagelink|Schmoochle}}
+|epic version       = {{Imagelink|Epic Schmoochle}}
+|liked by           = {{LikesList|Blabbit}}
+}}
+{{Quote|Love, just like music, is universal. Rare Schmoochles, with their extra set of eyes, claim to be able to see love in all its forms. This enlightenment doesn't mean that the Monster is exempt from conflict - spats and misunderstandings have historically led to literal heartbreak, requiring stitching. In the end, the love you take is equal to the love you make, and the two heads know that they're ultimately destined for one another.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] Seasonal Monster that celebrates the [[Season of Love]] holiday and is found on [[Air Island]], [[Seasonal Shanty]], and [[Gold Island]]. It was added on February 3rd, 2017, during [[version 2.0.3]]. By default, its breeding time is 1 day, 7 hours, and 45 minutes long. As a Rare Seasonal Monster, it is only available at certain times across all islands. It is best obtained by breeding [[Tweedle]] and [[Riff]]. {{PAGENAME}} does not have a high Coin production.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with the same combination as its Common counterpart. {{PAGENAME}} has a low Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}}, like all [[Seasonals]] is only available for breeding during short time periods announced in the game.
+
+There is currently only one combination in [[Air Island]]:
+{{BreedingCombo|Riff|Tweedle}}
+
+On [[Seasonal Shanty]], breeding a [[Schmoochle]] with any other Monster can result in a {{PAGENAME}} instead of a Common [[Schmoochle]]. However, breeding a Schmoochle with an Aux. Seasonal is preferential, as it has a higher chance of getting another Schmoochle than that of getting an Aux. Seasonal:
+{{BreedingCombo|Schmoochle|Gobbleygourd|Top}}
+{{BreedingCombo/Entry|Schmoochle|Clavavera}}
+{{BreedingCombo/Entry|Schmoochle|Viveine}}
+{{BreedingCombo/Entry|Schmoochle|Jam Boree}}
+{{BreedingCombo/Entry|Schmoochle|Carillong}}
+{{BreedingCombo/Entry|Schmoochle|Whiz-bang}}
+{{BreedingCombo/Entry|Schmoochle|Monculus}}
+{{BreedingCombo/Entry|Schmoochle|Ffidyll}}
+{{BreedingCombo/Entry|Schmoochle|Boo'qwurm}}
+{{BreedingCombo/Entry|Schmoochle|Spurrit|End}}
+
+Out of these, Schmoochle + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in a {{PAGENAME}}. Schmoochle + [[Spurrit]] and Schmoochle + [[Gobbleygourd]] are also good combinations, but they have slightly longer waiting times compared to Schmoochle + Monculus. Once a {{PAGENAME}} is obtained, breeding it with a Common Schmoochle can make it easier to breed another {{PAGENAME}}.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Schmoochle|9||Flappy Flag|9||Spurrit Statue|15||Leafy Sea Dragon|20|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rare Schmoochle|Lover AND Fighter|Season of Love}}||Purchase the Silver Pack or All Packs<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||February 11th, 2026<br>{{Version|5.2.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|9|11|13|15|18|3,570
+|14|17|21|24|28|5,713
+|21|26|31|36|42|8,568
+|28|35|42|49|56|11,424
+|35|43|52|61|70|14,280
+|43|53|64|75|86|17,136
+|49|61|73|85|98|19,993
+|56|70|84|98|112|22,848
+|63|78|94|110|126|25,704
+|70|87|105|122|140|28,560
+|78|97|117|136|156|31,416
+|84|105|126|147|168|34,273
+|91|113|136|159|182|37,128
+|98|122|147|171|196|39,984
+|105|131|157|183|210|42,840
+|110|137|165|192|220|44,982
+|114|142|171|199|228|46,781
+|118|147|177|206|236|48,184
+|120|150|180|210|240|49,148
+|121|151|181|211|242|49,639
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareSchmoochleIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareSchmoochle.gif|[[Mute]]d Rare Schmoochle
+Rare Schmoochle Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Schmoochle Release Promo.png|Release Promo
+Season of Love 2017 Login Screen.png|[[Login Screen]] Teaser (Top of Logo)
+Sticker 68 (Winter Stickerland).png|Sticker 68 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Rare Schmoochle Facebook Teaser.png|Another teaser image of the Rare Schmoochle from the My Singing Monsters official Facebook page.
+Coloring Book Rare Schmoochle Teaser.png|Teaser from the Coloring Book Update 1.10
+Pop Quiz - Rare Schmoochle (8.13.22).jpg|Rare Schmoochle presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*{{PAGENAME}} had various teasers confirming its appearance in the game.
+**The first teaser is found in one of the coloring pages in [[My Singing Monsters: Coloring Book]].
+**The second teaser is found in the Season of Love 2017 [[Login Screen]].
+**The third teaser was found in the official My Singing Monsters Facebook Page background.
+*There was a glitch with {{PAGENAME}} on Seasonal Shanty, where during its first track, the center heart was shifted slightly to the right, leaving it lopsided, however, it was shifted back when idle, and during its second track.
+*On October 4, 2023, {{PAGENAME}}'s breeding and incubation time (along with [[Rare Blabbit]] and [[Rare Yool]]) was changed from 1 day, 15 hours, and 15 minutes to 1 day, 7 hours, and 45 minutes.
+*There was a texture glitch on the collection book for Rare Schmoochle's costume "Lover AND Fighter" where if it isn't collected, most of the costume isn't blacked out except for the eyes, wings, limbs, and some of the arrows. This has since been fixed.
+*In update 5.3.0, Rare Schmoochle's animations on Seasonal Shanty were mistakenly removed, causing it to just play its idle animation during its parts. This was fixed in [[Cloverspell]] 2026.
+
+{{Navbox Monsters|Seasonal|Core|Rare}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Gold Island]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Поцелщик#Редкий]]
+[[Category:Monsters with Costumes]]

@@ -1,0 +1,119 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Mythical
+|class                 = Epic
+|subclass              = Mythical
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2025-05-14
+|release version       = 4.8.2
+|island(s)             = {{IslandsList|Fire Oasis|Mythical Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 2x2
+|breeding              ={{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Ti|Wheezel|Fossil-osaurus|Englobulated F.U.M.|Mount Knottshurr}}
+|buying price gem      = '''Oasis:'''<br>1,000
+|buying price gem 2    = '''Mythical:'''<br>1,225
+|selling price coin    = 750,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Bergabel|Boogley|Boyuld|Chobaboos|Eeper|Exonic|Fredmare|Huhwha|Jiller|Kranken|Oich|Peekaboo|Red|Rocky|SeaBastion|Shrike|Slumbermon|This Monster|Whymper|Wuzzat}}
+|first discovered      = IntheM00D
+|regular version       = {{Imagelink|Cherubble}}
+|rare version          = {{Imagelink|Rare Cherubble}}
+}}
+{{Quote|Looking like it was plucked right out of a pool of lava, the Epic Cherubble takes the notion of 'knowing my nightmares' to the literal level. Rather than spiny cerata, it sports a cavernous [[Snayle-Well|Snayle]]-like shell upon its back which resembles an eerie, yawning face and hosts the creepy nightmare creatures made manifest. No, these are neither [[Cherubble|Blubberflies]] nor [[Rare Cherubble|Algaernons]] - they are the product of this paranoid [[Epic Monsters|Epic]] [[Mythical Monsters|Mythical's]] overactive imagination, brought to life accidentally via a surfeit of dreamcraft. Our best guess is that the Epic Cherubble sought to imagine itself a shell to protect itself from these frightful friends, but it proved to be a suitable home for them instead! Nevertheless, a constant state of being on edge is what has helped this unlikely combination of misfits to survive near the volatile hydrothermal vents where the living ocean and core meet. This fascinating specimen has also helped to untangle some of the knots in the multi-Class [[Playbackyderms|Playbackyderm]] family by highlighting a phenomenon exclusive to the Monster World - inspirational evolution. [[Woolabee]] and [[Peckidna]] are 'derivative drafts' of this ancient Monster, whose respective creators sought to match the charm and imaginativeness of the original with their own concepts.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Mythical Monsters|Mythical Monster]] found on [[Fire Oasis]] and [[Mythical Island]].  It was added alongside [[Cruv'laaphtian Crocus]], [[Rare Mimic]], [[Rare Tapricorn]], and [[Rare shLep]] on May 14th, 2025, during [[version 4.8.2]]. As an Epic Mythical Monster, it is only available at certain times across all Islands. It is best obtained by breeding [[Sneyser]] and [[Boskus]]. By default, its breeding time is 1 day, 17 hours, and 13 minutes long. {{PAGENAME}} has a high Coin production compared to [[Fire Oasis#Strategy|other Monsters]] on Fire Oasis.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Mythical Island]] once fed to level 15, or bred with [[Cataliszt]] and [[Hyehehe]]. {{PAGENAME}} has a high Coin production compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Fire Oasis|Sneyser|Boskus|Top|note=Can also result in an [[Epic Gobbleygourd]] if available.}}
+{{BreedingCombo/Entry|island=Mythical Island|Cataliszt|Hyehehe|End|note=May result in a [[Wheezel]]. Can also result in a [[Rare Wheezel]] or [[Epic Sporerow]] if any are available.}}
+
+===Availability===
+{{Availability|Epic Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Ti|10|{{LikesIslands|Fire Oasis}}|Wheezel|12|{{LikesIslands|Mythical Island}}|Fossil-osaurus|17||Englobulated F.U.M.|24||Mount Knottshurr|16|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|6|7|9|10|12|10,041
+|9|11|13|15|18|16,722
+|15|18|22|26|30|25,842
+|19|23|28|33|38|34,203
+|24|30|36|42|48|42,564
+|29|36|43|50|58|50,925
+|33|41|49|57|66|59,286
+|39|48|58|68|78|68,406
+|43|53|64|75|86|76,767
+|48|60|72|84|96|85,128
+|53|66|79|92|106|93,489
+|57|71|85|99|114|101,850
+|63|78|94|110|126|110,970
+|67|83|100|117|134|119,331
+|72|90|108|126|144|127,804
+|76|95|114|133|152|134,194
+|79|98|118|138|158|139,508
+|81|101|121|141|162|143,498
+|83|103|124|145|166|146,425
+|83|103|124|145|166|148,036
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicCherubbleIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicCherubble.gif|[[Mute]]d Epic Cherubble
+Epic Cherubble Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Cherubble Release Promo.png|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Epic Cherubble App Store Promo.png|Promotion in the App Store/Google Play Store
+</gallery>
+
+==Notes==
+*The phrase "knowing my nightmares" in {{PAGENAME}}'s bio references [https://www.podchaser.com/podcasts/knowing-my-nightmares-735388 ''Knowing My Nightmares''], a podcast by Monster-Handler Charlie.
+*Unlike its [[Cherubble|Common]] and [[Rare Cherubble|Rare variants]], {{PAGENAME}}'s eyes are open during its [[Idle Animations|idle]] and playing animations and closed during its [[mute]] animation.
+**This is possibly due to the Monster's paranoia or its fear of its critters keeping it awake. It also appears to be clutching its eyes.
+*{{PAGENAME}}'s design is based on the [[wikipedia:Scaly-foot gastropod|scaly-foot gastropod]], a gastropod that lives in hot, deep-sea environments, primarily near hydrothermal vents as referenced in {{PAGENAME}}'s bio.<ref>https://www.youtube.com/watch?v=v4YplnciCtU&t=108s</ref> This snail incorporates iron sulfide into its own exoskeleton, creating scaly and armorlike growths, which may have inspired the rocky shell on {{PAGENAME}}'s design. Like the snail, the soft parts of {{PAGENAME}}'s body are also bright reddish-orange. The gills on the sides of its head resemble those on the rears of certain [[wikipedia:Nudibranch|nudibranchs]].
+*{{PAGENAME}} and [[Epic Yawstrich]] are the only two Epic Mythicals to have their respective Island breeding combos shared with another Epic Monster, with Epic Yawstrich having it’s combo shared with [[Epic Hoola]]’s breeding combo, and {{PAGENAME}}’s combo being shared with [[Epic Gobbleygourd]]’s combo.
+**Coincidentally, both Epic Hoola and Epic Gobbleygourd are the only two Epic Seasonals to have their breeding combos shared with another monster.
+*Assuming every Monster is at Level 20 with 100% Happiness, {{PAGENAME}} has the lowest Coin earning rate compared to the amount of Treats it was fed.
+**Therefore, {{PAGENAME}} also has the lowest Coin earning rate [[Feeding#Ethereal_Singles,_Shugafam,_Wubbox_and_Rare_Wubbox,_Fire_and_Magical_Quads,_Epic_Seasonals,_Epic_Mythicals,_and_Dreamythicals|out of all the other Monsters that take the same amount of Treats to feed]].
+
+==References==
+<references/>
+
+{{Navbox Monsters|Mythical|Single|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Mythical Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Fire Oasis]]
+[[Category:2x2 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Families]]
+[[ru:Херузырь#Эпический]]

@@ -1,0 +1,127 @@
+{{Infobox Monster
+|title                          = Rare X'rt
+|image                          = <gallery>
+Rare X'rt.png|Idle
+Rare X'rt (Playing).png|Playing
+</gallery>
+|element1                       = Shadow
+|element2                       = Crystal
+|element3                       = Poison
+|class                          = Rare
+|subclass                       = Ethereal
+|egg                            = {{Egg|Rare X'rt}}
+|msm portrait                   = Rare X'rt
+|release date                   = 2026-08-05<br>2026-08-07 (first obtainability)<br>2026-08-12 (first availability)
+|release version                = 5.5.0
+|island(s)                      = {{IslandsList|Ethereal Workshop|Shadow Islet|Crystal Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available                      = Level 19
+|breeding time                  = {{BreedingTime}}
+|beds required                  = 15
+|size                           = 2 x 2
+|tune up                        = {{SimpleTuneUpCombo|Rare|Shadow|Crystal|Poison}}
+|boosted time                   = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                          = {{LikesList|X'rt|Rare Boodoo|Rare Kazilleon|Rare Whisp|Rare Fung Pray|Rare Jeeode|Yum Yum Tree|Cave Crystal Teleporter|Travelers' Sign}}
+|liked by                       = {{LikesList|Rare Boodoo|Rare Kazilleon|Rare Sox|Rare Pentumbra}} 
+|buying price gem               = '''Workshop:'''<br>3,800
+|buying price gem 2             = '''Islets:'''<br>3,500
+|selling price shard            = '''Workshop:'''<br>500
+|selling price shard 2          = '''Islets:'''<br>550
+|dish-harmonization price shard = 6,000
+|placement xp                   = 400,000
+|monster names                  = {{List|infobox=True|Ahkoota|Borborbyr|Collywobb|Eck'seri|Ghremlin|Nor'oob|Pewte|Pewtrice|Pewtro|Pewtyr}}
+|regular version                = {{Imagelink|X'rt}}
+|first discovered               = teamtheo37
+}}
+{{Quote|The Rare X'rt is the result of yet another experiment pushed to the extremes. The robust neural gas expelled by this Workshopper, which allows its top and bottom halves to stay connected over great distances, has been pushed to its absolute limit. A [[X'rt|Common X'rt]] can split by up to 8 meters while still maintaining control over the bottom, before needing to autonomically close the distance. Rare X'rts venture out further and further, pushing the boundaries of their gaseous reaches. This extreme exertion does come at a cost, however. As they push and strain, sometimes things... pop, and a new nodule pokes itself out of the Rare X'rt. It's surmised that as the Monster's body is put under duress to produce more and stronger amounts of this neural gas, its experimental physiology inSTINKtually generates a new nerve center to help extend its control cloud. While extended to the extremes, this system works remarkably harmoniously, though once a Rare X'rt comes back together, the additional nubbins tend to pull it in a few too many directions.|Monster Bio}}
+
+==Description==
+'''Rare X'rt''' is a Triple-Element Rarethereal Monster found on [[Ethereal Workshop]] and the [[Ethereal Islets]].  It was added alongside [[Vitreous Ti]], [[King Do]], [[Superno-Fa]], [[Alcordion]], [[Epic Theremind]] and [[Epic Astropod]] on August 5th, 2026, during [[version 5.6.0]], though it was first made available on August 12th, 2026. However, it could be tuned up on Ethereal Workshop as of August 7th, 2026. As a Rarethereal on Ethereal Workshop, it is obtained by evolving a [[X'rt|Common X'rt]] by tuning up all of its elements using the Rarefied [[Attunement Structure]]. As a Triple-Element Rarethereal, Rare X'rt has a decent Shard production compared to [[Ethereal Workshop#Strategy|other Monsters]] on Ethereal Workshop.
+
+On the [[Ethereal Islets]], {{PAGENAME}} is obtained by Dish-Harmonizing using the Rarefied [[Dish-Harmonizer]] during special promotions. As a Triple-Element Rarethereal, Rare X'rt has a great shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Tuning Up==
+A [[X'rt|Common X'rt]] can be evolved into a Rare X'rt by tuning up all of its Elements using the Rarefied [[Attunement Structure]]. Ethereal Elements can only be tuned up when their corresponding Mirror Islands are farthest away from the Island sync.
+{{TuneUpCombo|Rare|Shadow|Crystal|Poison}}
+
+On the [[Ethereal Islets]], Rare X'rt is only available during short time periods announced in the game. When available, it can be obtained randomly through Dish-Harmonization using the Rarefied [[Dish-Harmonizer]].
+
+===Used in Synthesis===
+{{SeeCommonVersion|Used in Synthesis}}
+
+===Availability===
+{{Availability|Rarethereal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|X'rt|19||Rare Boodoo|9|{{LikesIslands|Shadow Islet|Crystal Islet}}|Rare Kazilleon|9|{{LikesIslands|Shadow Islet}}|Rare Whisp|9|{{LikesIslands|Shadow Islet|mystery=true}}|Rare Fung Pray|9|{{LikesIslands|Crystal Islet}}|Rare Jeeode|9|{{LikesIslands|Crystal Islet|mystery=true}}|Yum Yum Tree|18|{{LikesIslands|Ethereal Workshop}}|Cave Crystal Teleporter|10|{{LikesIslands|Ethereal Workshop}}|Travelers' Sign|7|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+''Note: All of Rare X'rt's likes on the Ethereal Islets (except [[X'rt]]) are only obtainable for a limited time, and it may not be possible to get Rare X'rt to 100% happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Rare X'rt|Rare Boodoo|{{LikesIslands|Shadow Islet}}|Rare Kazilleon|{{LikesIslands|Shadow Islet}}|Rare Sox|{{LikesIslands|Crystal Islet}}|Rare Pentumbra|{{LikesIslands|Shadow Islet}}}}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{Infobar Expand}}
+{{IncomeTable|Shards
+|6|7|9|10|12|
+|9|11|13|15|18|
+|15|18|22|26|30|
+|19|23|28|33|38|
+|24|30|36|42|48|
+|29|36|43|50|58|
+|33|41|49|57|66|
+|39|48|58|68|78|
+|43|53|64|75|86|
+|48|60|72|84|96|
+|53|66|79|92|106|
+|57|71|85|99|114|
+|63|78|94|110|126|
+|67|83|100|117|134|
+|72|90|108|126|144|
+|76|95|114|133|152|1,034
+|79|98|118|138|158|
+|81|101|121|141|162|
+|83|103|124|145|166|
+|83|103|124|145|166|1,141
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+<gallery>
+RareX'rtIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareX'rt.gif|[[Mute]]d Rare X'rt
+RareX'rtEvolution.gif|[[Evolution]] animation
+Rare X'rt Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare X'rt Release Promo.png|Release Promo
+August 2026 Lookahead - Rare X'rt Hints.png|Rare X'rt design clues from August 2026 Lookahead
+</gallery>
+
+==Notes==
+*Rare X'rt could be obtained on [[Ethereal Workshop]] earlier than it should have been promoted by Tuning Up a Common X'rt's [[Shadow Element]] on its addition date of August 5th, then Tuning Up its [[Crystal Element]] as early as August 6th, then its [[Poison Element]] on August 7th.
+**Similar cases also happened with [[Rare Gaddzooks]] and [[Rare Auglur]].
+*Rare X'rt's design was first hinted in the August 2026 Lookahead video, described as having 9 eyes, 3 wings, and a cool color palette.
+*Rare X’rt is currently the best Monster producer of [[shards]], producing a maximum capacity of 1,141 shards at max level.
+*Rare X'rt was the penultimate Triple-Element Rarethereal Monster to be released.
+*Rare X'rt's first discoverer created the decoration [[Axolotl King]], and was one of the voices for [[bbjunior$]].
+*The December 2026 My Singing Monsters Live confirms that Rare X'rt's gas is odorless just like common X'rt.
+
+{{Navbox Monsters|Ethereal|Triple|Rare}}
+[[Category:2x2 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Crystal Element]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Poison Element]]
+[[Category:Rare Monsters]]
+[[Category:Shadow Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Шт'амм#Редкий]]

@@ -1,0 +1,199 @@
+{{Infobox Monster
+|title                 = Auglur
+|image                 = <gallery>
+Auglur.png|Idle
+Auglur (Playing).png|Playing
+</gallery>
+|element1              = Plasma
+|element2              = Mech
+|element3              = Poison
+|class                 = Ethereal
+|egg                   = {{Egg|Auglur}}
+|msm portrait          = Auglur
+|release date          = 2023-10-11
+|release version       = 4.1.0
+|island(s)             = {{IslandsList|Ethereal Workshop|Plasma Islet|Mech Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|available             = Level 19
+|beds required         = 15
+|size                  = 2 x 2
+|synthesis             = {{SimpleSynthesisCombo|Plasma|Mech|Poison}}
+|synthesis time        = {{SynthesisTime}}
+|synthesis fail time   = {{SynthesisFailTime}}
+|breeding time         = {{BreedingTime}}
+|boosted time          = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|enhanced+boosted time = <!-- intentionally blank as Ethereal Workshop doesn't have skin boosts. -->
+|likes                 = {{LikesList|Blarret|Ghazt|Nebulob|Jellbilly|Dragong|Reebro|Bogle|Flappy Flag|Squeed Statue|Optiglowbe}}
+|liked by              = {{LikesList|Blarret|Ghazt|Jellbilly|Lowb|Nebulob|Arackulele|Bellowfish|Dragong|Rare Auglur}} 
+|buying price gem      = '''Workshop:'''<br>1,900
+|buying price gem 2    = '''Islets:'''<br>3,000
+|selling price shard   = '''Workshop:'''<br>300
+|selling price shard 2 = '''Islets:'''<br>500
+|synthesis price shard = 2,500
+|dish-harmonization price shard = 6,000
+|placement xp          = 300,000
+|monster names         = {{List|infobox=True|Dreemz|Hudd|J|Phidoosh|Serif|Somatos|Stahlja|Starkk|Tannat|Terralb}}
+|first discovered      = G'joob that dude
+|rare version          = {{Imagelink|Rare Auglur}}
+}}
+{{Quote|The Auglur leans heavily into its [[Mech Element|Mech-Element]] parentage, and blurs the line between the real and virtual worlds by manifesting a trio of hands with digital digits. You don't need augmented reality goggles to see them; the Auglur's power makes them visible to all. From there, it's a simple matter of gesturing and swiping in mid-air at 'sonic panels' that create soundscapes drawn from nostalgic dreams. Alright, maybe it's not actually so simple for you or I {{Sic}} - but to the Auglur, it comes naturally… er, Ethereally.|Monster Bio}}
+
+==Description==
+'''Auglur''' is a Triple-Element Ethereal Monster that is found on [[Ethereal Workshop]], [[Plasma Islet]], and [[Mech Islet]]. It was added alongside [[Blarret]], [[Yooreek]], [[Meebkin]] and [[Gaddzooks]] on October 11th, 2023, during [[version 4.1.0]]. As a Triple-Element Ethereal on Ethereal Workshop, it is obtained by successfully extracting the energies of a [[Plasma Element|Plasma]] [[Meebs|Meeb]], a [[Mech Element|Mech]] Meeb, and a [[Poison Element|Poison]] Meeb, using the [[Synthesizer]] by spending 2,500 Shards ({{Shards}}). Its successful synthesis time is 1 day and 6 hours long. As a Triple-Element Ethereal, Auglur does not have a high Shard production. The [[Goals|Goal]] for placing your first Auglur rewards the player with 100 Shards ({{Shards}}).
+
+On [[Plasma Islet]] and [[Mech Islet]], Auglur can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 1 day and 6 hours long. As a Triple-Element Ethereal Monster, Auglur has a decent Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Audio sample: [[File:Auglur Memory Sample.mp3]]
+
+Instrument: Synthesized E-Piano
+
+Auglur makes a sound similar to an FM electric piano, though with added pitch automation. It's possible that Auglur might've been played live with a Roland JV-1080 rather than with the use of a VST.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Ethereal Workshop|size=80px}}<br>[[Ethereal Workshop]]
+|
+* '''Track 1:''' F#5 D5 A4 E4 D4, E5 D5 C#5 A4, E4 F#4
+* '''Track 2:''' A5 G5 F#5 C#5, B4 F#5 D5 C#5, A4
+|-
+|{{Plasma_Islet|size=80px}}<br>[[Plasma Islet]]
+|
+* '''Track 1:''' A#5 G#5 F#5 F5, F#5 D#5 F5, C#5 D#5 F5, F#5 F5 F#5 G#5, F#5 G#5 E5 A#5; G#5 F#5 F5, F#5 D#5 F5, C#5 D#5 F5, F#5 F5 F#5 G#5, F#5 G#5 A#5
+* '''Track 2:''' D#5, A#4, F#5, E5; F#5, A#4, G#5, F#5
+* '''Track 3:''' A#5 G5 D#5 A#4 G4, G5 F5 C#5 A#4 G4, C6 G5 E5 C6 A#5, G#5 F5 C#5 C5 C#5
+|-
+|{{Mech_Islet|size=80px}}<br>[[Mech Islet]]
+|
+* '''Track 1:''' D#5 D5 F#5 F5 B4, F#5 G#5 B5 A#5 G#5 A#5 F#5 F5 D#5 D5,
+* '''Track 2:''' F#5 F5, A#5 B5 A#5 D6 D#6 F#6 F6, F#6 G#6 A#6 B6 F6
+|}
+Commas indicate when a Monster stops singing in the middle of their track.
+
+{{VSTHeader}}
+;Ethereal Workshop & Plasma Islet
+Instrument: Roland JV-1080 PCM synthesizer (now ZENOLOGY or SRX Keyboards)<br>
+Expansion board: Roland SR-JV80-04 Vintage Synth (now SRX-07 Ultimate Keys)<br>
+Patch: 80's FM
+
+;Mech Islet
+VST: PLAY<br>
+Sound library: EastWest Goliath<br>
+Path: GM Bank > 001-8 PIANO<br>
+Preset: 6-Electric Piano 2
+
+;Pitch automation effect (All Islands)
+VST: kHs Tape Stop
+
+'''Effect (Ethereal Workshop)'''
+
+VST: kHs Ring Mod
+
+'''Effect (Plasma Islet, Mech Islet)'''
+
+VST: kHs Trance Gate
+
+The main preset can also be found in the VST "SRX Keyboards," also made by Roland.
+
+==Synthesizing==
+Auglur is only available for purchase or synthesizing on [[Ethereal Workshop]]. This requires using three [[Meebs]] in the [[Synthesizer]] attuned to the elements of [[Plasma]], [[Mech Element|Mech]] and [[Poison Element|Poison]], with each Meeb carrying one Element.
+{{SynthesisCombo|Plasma|Mech|Poison}}
+
+===Used in Synthesis===
+{{UsedInSynthesis}}
+{{UsedInSynthesis/Entry|Shadow|Vhenshun}}
+{{UsedInSynthesis/Entry|Crystal|Rhysmuth|End}}
+
+==Likes==
+{{MonsterLikes|Auglur|Blarret|19|{{LikesIslands|Ethereal Workshop|Plasma Islet}}|Ghazt|19|{{LikesIslands|Plasma Islet}}|Nebulob|19|{{LikesIslands|Plasma Islet|Mech Islet}}|Jellbilly|19|{{LikesIslands|Plasma Islet|mystery=true}}|Dragong|19|{{LikesIslands|Mech Islet}}|Reebro|19|{{LikesIslands|Mech Islet}}|Bogle|19|{{LikesIslands|Mech Islet|mystery=true}}|Flappy Flag|9|{{LikesIslands|Ethereal Workshop}}|Squeed Statue|16|{{LikesIslands|Ethereal Workshop}}|Optiglowbe|10|{{LikesIslands|Ethereal Workshop|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Auglur|Blarret|{{LikesIslands|Ethereal Workshop|Plasma Islet}}|Ghazt|{{LikesIslands|Plasma Islet}}|Jellbilly|{{LikesIslands|Plasma Islet}}|Lowb|{{LikesIslands|Plasma Islet}}|Nebulob|{{LikesIslands|Mech Islet}}|Arackulele|{{LikesIslands|Mech Islet}}|Bellowfish|{{LikesIslands|Mech Islet}}|Dragong|{{LikesIslands|Mech Islet}}|Rare Auglur|}}
+
+It is unknown as to why [[Nebulob]] only likes [[Auglur]] on [[Mech Islet]] but not on [[Plasma Islet]] as well.
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|5|6|7|8|10|41
+|8|10|12|14|16|67
+|11|13|16|19|22|93
+|14|17|21|24|28|119
+|17|21|25|29|34|145
+|20|25|30|35|40|171
+|23|28|34|40|46|197
+|26|32|39|45|52|223
+|29|36|43|50|58|249
+|32|40|48|56|64|275
+|35|43|52|61|70|301
+|38|47|57|66|76|327
+|41|51|61|71|82|353
+|44|55|66|77|88|379
+|47|58|70|82|94|405
+|50|62|75|87|100|431
+|53|66|79|92|106|457
+|56|70|84|98|112|483
+|59|73|88|103|118|509
+|62|77|93|108|124|535
+}}
+
+===Feeding Monsters===
+{{Feeding|60|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+AuglurIdle.gif|[[Idle Animations|Idle animation]]
+MutedAuglur.gif|[[Mute]]d Auglur
+Auglur Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+</gallery>
+===Other===
+<gallery>
+Auglur Landen Purifoy Teaser.png|Teaser in a Landen Purifoy video
+Neckscrach.jpg|Auglur giving Blarret a neck scratch
+Gotta Hand It to You - Petting Lowb.jpg|Auglur petting [[Lowb]].
+Blarret and Auglur Sketch.png|Sketch of it and Blarret by cerealsnail<ref>https://x.com/cerealsnail/status/1712608067991335238</ref>
+Auglur Sketches.jpg|Sketches by Kettitrium/Jay, the designer & animator of the Monster<ref name=":0">https://x.com/kettitrium/status/1712227593292853425</ref>
+Blarret and Auglur Sketch 2.jpg|Sketch of it and Blarret by Kettitrium<ref name=":0" />
+Auglursus.png|The :auglursus: emoji from the My Singing Monsters Official Discord Server.
+Auglurwhatever.png|The :auglurwhatever: emoji from the My Singing Monsters Official Discord Server.
+happyauglur.png|The :happyauglur: emoji from the My Singing Monsters Official Discord Server.
+</gallery>
+
+==Notes==
+*Auglur's sound and silhouette were teased by Landen Purifoy in a video where he guessed Monsters through their sounds.<ref>"[https://m.youtube.com/watch?t=26&v=LNOpWLqJoLE Guess The Monster!! (My Singing Monsters)]" by Landen Purifoy; September 27, 2023.</ref>
+**The sound shown in Landen's video appears to be an earlier version of Auglur's first track, as it lacks the lower notes that accompany the melody.
+**Landen would later become the voice actor of the final Common Ethereal Monster, [[BeMeebEth]].
+*Auglur's name is a portmanteau of ''augmented'' (referring to augmented reality), ''blur'', and possibly Augur, a priest and official in ancient Rome that observed the behavior of birds. It may also have elements of the words ''ocular'' or ''oggle'', meaning to stare or look at something. It may also be inspired by the German word ''Auge'', which means ''eye''.
+*Auglur was designed and animated by [https://twitter.com/kettitrium Kettitrium/Jay].
+**It also has the Monster Names J and Tannat, which might refer to him.
+**Jay was also the co-director of the Bumpin' Basement [[SummerSong]] 2025 trailer, which is why Auglur makes an appearance.
+*Jay and Katy (the intern who designed [[Blarret]]) requested Big Blue Bubble to make Blarret and Auglur friends. This explains why Auglur likes giving Blarret neck/chin scratches.
+**In addition, both Blarret and Auglur have each other as one of their likes.
+**Auglur also has a Monster name Terralb, which is Blarret in reverse. This also applies to Blarret itself, where one of its ''own'' Monster names is Auglur's name but reversed, that being Rulgua.
+**Both coincidentally also had their names revealed in the App Store before the Ethereal Workshop was released.
+*Auglur is the first non-Mythical Monster to like the [[Optiglowbe]].
+*The second half of Auglur's first track on Plasma Islet seems to be off-beat as each note either plays a few milliseconds late or early. It is unknown if it is intentional or not.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Ethereal|Triple}}
+[[Category:2x2 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Ethereal Monsters]]
+[[Category:Ethereal Workshop]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Element]]
+[[Category:Mech Islet]]
+[[Category:Common Monsters]]
+[[Category:Plasma Element]]
+[[Category:Plasma Islet]]
+[[Category:Poison Element]]
+[[Category:Triple Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Допологлер]]

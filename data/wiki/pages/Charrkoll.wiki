@@ -1,0 +1,137 @@
+{{Infobox Monster
+|title                 = Charrkoll
+|image                 = Charrkoll.png
+|element1              = Legendary
+|class                 = Legendary
+|subclass              = Werdo
+|egg                   = {{Egg|Charrkoll}}
+|msm portrait          = Charrkoll
+|release date          = 2026-01-14
+|release version       = 5.2.0
+|island(s)             = {{IslandsList|Fire Haven}}
+|available             = Level 8
+|beds required         = 1
+|size                  = 2 x 2
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Thrashendo|Floofy Nest|Tree Hut|Mountain Morsel}}
+|liked by              = {{LikesList|Thrashendo}}
+|buying price relics   = 100
+|selling price coin    = 1,000,000<br>'''50% Off:'''<br>500,000
+|costumes              = {{CostumesList|Signature Bow Tie|Tec-Charrkoll}}
+|placement xp          = 500,000
+|monster names         = {{List|infobox=True|CeeGee|Charadise|Chardeen|CharGeeV|Charloquent|Charmony|ChornGriV|Chorsley|CiGiV|CingGe|Cinqence|Cygie'V|Ogrean|Sigifyre|VerdiVöx}}
+}}
+{{Quote|It was perhaps inevitable that somewhere populated with [[Fire Monsters]] (and their connection to [[Relics]]) would eventually draw the attention of a [[Werdos|Werdo]]. What was less expected was that it would be a Werdo species not previously recorded in [[Monster World]] history! The Charrkoll* is renowned for its expansive vocabulary and generosity of spirit, and its inspirational counterpart in the human world has long been a friend of the [[Monsters|Singing Monsters]]. You may even recognize vocal stylings reminiscent of Charrkoll {{sic}} in various Tunes in [[the Colossingum]]'s [[Jukebox]]!|Monster Bio}}
+
+==Description==
+'''Charrkoll''' is a Werdo available on [[Fire Haven]]. It was initially called the "Mysterious Werdo" when it first released and a naming contest was held on its YouTube trailer. It was added alongside [[Epic Dermit]] and [[Epic Bowhead]] on January 14th, 2026, during [[version 5.2.0]]. Charrkoll was created in collaboration with musical artist and YouTuber [[wikipedia:CG5 (musician)|CG5]].
+
+Charrkoll is obtained by purchasing in the Market for 100 Relics ({{Relics}}). By default, its incubation time is 8 hours long. The [[Goals|Goal]] for placing your first Charrkoll rewards the player with 100,000 Coins ({{Coins}}) and 3 Relics ({{Relics}}) each. The Werdos are one of the best Coin producers on all Islands they inhabit, only being surpassed by [[Rare Wubbox]] (though the Werdos have the advantage of taking up significantly less space).
+
+==Song==
+Audio Sample: [[File:Charrkoll Memory Sample.mp3]]
+
+Voice actor: [[Wikipedia:CG5 (musician)|Charles "CG5" Green V]]
+
+Charrkoll's lyrics go as such:
+:"Our world's on fire, but that's how we like it.
+:The heat is on and it keeps on rising up.
+:We make it, make it hotter, ah, ah.
+:We make it, make it hotter, oh, oh, oh."
+
+==Likes==
+{{MonsterLikes|Charrkoll|Thrashendo|9||Floofy Nest|24||Tree Hut|17||Mountain Morsel|10|{{LikesIslands|mystery=True}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Charrkoll|Thrashendo|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Charrkoll|Signature Bow Tie}}||Redeem from Codes<br>Purchase the Werdo Bundle Pack||9,175 {{Coins}}||January 14th, 2026<br>{{Version|5.2.0}}
+|-
+|{{Imagelink|Charrkoll|Tec-Charrkoll|Creator}}||25,000 {{Coins}}||18,750 {{Coins}}||June 10th, 2026<br>{{Version|5.4.2}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|16|20|24|28|32|29,400
+|26|32|39|45|52|47,040
+|39|48|58|68|78|70,560
+|52|65|78|91|104|94,080
+|65|81|97|113|130|117,600
+|78|97|117|136|156|141,120
+|91|113|136|159|182|164,640
+|104|130|156|182|208|188,160
+|117|146|175|204|234|211,680
+|130|162|195|227|260|235,200
+|143|178|214|250|286|258,720
+|156|195|234|273|312|282,240
+|169|211|253|295|338|305,760
+|182|227|273|318|364|329,280
+|196|245|294|343|392|352,800
+|205|256|307|358|410|370,440
+|214|267|321|374|428|385,257
+|220|275|330|385|440|396,815
+|224|280|336|392|448|404,751
+|227|283|340|397|454|408,799
+}}
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+CharrkollIdle.gif|[[Idle Animations|Idle animations]]
+MutedCharrkoll.gif|[[Mute]]d Charrkoll
+Charrkoll Discovery Screen.png|Discovery Screen
+Charrkoll ("Mysterious Werdo") Discovery Screen.png|Discovery Screen ("Mysterious Werdo")
+Charrkoll Release Promo.png|Release Promo
+Jumpstart January 2026 Reliquary of Relics Sale Promo.png|Sale promo teasing Charrkoll
+Sticker 174 (Stick(l)er for Detail).png|Sticker 174 (Stick(l)er for Detail)
+</gallery>
+===Other===
+<gallery>
+Charrkoll Trailer
+Reveal at CG5 concert.png|Reveal at CG5 concert (notice the slightly different design)
+Charrkollsmile.png|The :charrkollsmile: emoji from the My Singing Monsters Official Discord Server.
+</gallery>
+
+==Notes==
+*Charrkoll's name is a portmanteau of "Charles" (its voice actor) and "charcoal" (due to it inhabiting a Fire Island).
+*Charrkoll has a spelling error in its bio, where it is spelled with one R.
+*Upon release, Charrkoll was named "Mysterious Werdo" with quotations, same thing applies to [[AnomaLee]].
+*Due to how the game works, placing a Charrkoll facing left results in the number 5 on its arm becoming a number 2 the majority of the time. During a brief period in its song, this ''does'' become a number 5, but conversely is where it becomes a number 2 when the Monster is facing right.
+*Charrkoll is the first:
+**Werdo to be released since [[Stoowarb]] in 2019 and in the 2020s overall, and be voiced by a guest, that being CG5.
+**Common-variant Monster of 2026.
+**Monster to be released before being named, debuting alongside a Costume simultaneously.
+***It is also the first Werdo to receive a Costume that is not tied to any [[Seasonal Events|Seasonal event]].
+**Legendary Monster to be officially named by the community.
+***While not directly named from a community contest, [[Enchantling]] is named after [[Magical Sanctum|Enchantler]], the [[Titans|Titan]] that houses [[Magical Sanctum]], in which their name was also from a contest.
+*Charrkoll is the only Werdo:
+**to be on a [[Fire Haven|Fire Island]], which currently has no Mirror variant, thus making it endemic.
+**whose name is not based on any form of singing, but rather, the Island it inhabits.
+**with only 1 track.
+
+{{Navbox Monsters|Legendary|Werdo}}
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Collaborations]]
+[[Category:Common Monsters]]
+[[Category:Endemic Monsters]]
+[[Category:Fire Haven]]
+[[Category:Legendary Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Monsters with Families]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Vocalist Monsters]]
+[[ru:Чаррколл]]

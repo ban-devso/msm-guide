@@ -1,0 +1,224 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = G'joob
+|image                 = G'joob.png
+|egg                   = {{Egg|G'joob}}
+|msm portrait          = G'joob
+|release date          = 2014-08-12 (PS Vita)
+2019-09-04 (Mobile)
+|release version       = 2.3.2
+|available             = Level 9
+|island(s)             = {{IslandsList|Plant Island|Mythical Island|Mirror Plant Island}}
+|beds required         = 3
+|element1              = Mythical
+|class                 = Mythical
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime|linebreak=|G'joob}}
+|enhanced time         = {{EnhancedBreedingTime|linebreak=|G'joob}}
+|likes                 = {{LikesList|Bowgart|Yawstrich|Mountain Morsel|Thumpies Totem|Inverdigus Fern}}
+|liked by              = {{LikesList|Yawstrich|Bleatnik|Rare G'joob|Epic Wubbox (Plant Island)|Epic Cataliszt}}
+|buying price gem      = '''Plant:'''<br>225
+|buying price gem 2    = '''Mythical:'''<br>500
+|discount price gem    = '''50% Off<br>(Plant):'''<br>112
+|discount price gem 2  = '''50% Off<br>(Mythical):'''<br>250
+|selling price coin    = 168,750
+|costumes              = {{CostumesList|Sgt. Flipper}}
+|placement xp          = 110,000
+|monster names       = {{List|infobox=True|Beetus|Brimley|Harlow|Mersey|Odoben|Pall|Phabphor|Pinneas|Rahmm|Ringu|Thhusk|Toothz|Wally|Wilford}}
+|first discovered      = Xander William
+|rare version          = {{Imagelink|Rare G'joob}}
+|epic version          = {{Imagelink|Epic G'joob}}
+|dawn of fire version  = {{Imagelink/DoF|G'joob|Young}}
+}}
+{{Quote|Lethargic as they come, G'joobs are healthy eaters and even better sleepers. They spend most of their time drowsing under trees, using their six flippers to drag themselves around and waiting for the sun to come so they can try and get a tan. It's believed that the circular breathing prowess honed in their musical offerings is the secret to how they rest so easy.|Monster Bio}}
+
+==Description==
+'''G'joob''' is a [[Mythical Monsters|Mythical Monster]] that is first found on [[Plant Island]] and can be [[Teleporting|teleported]] to [[Mythical Island]] once fed to level 15. It and [[Yawstrich]] were added to the PS Vita version of the game on August 12th, 2014, and to the mobile version of the game on September 4th, 2019, during [[version 2.3.2]]. G'joob is obtained by breeding [[T-Rox]] and [[Pummel]]. By default, its incubation time is 18 hours long. G'joob has a moderate Coin production. The [[Goals|Goal]] for placing your first G'joob rewards the player with 5 Diamonds ({{Diamonds}}).
+
+==Song==
+Sample: [[File:G'joob Memory Sample.mp3]]
+
+Instrument: Bassoon
+
+G'joob plays a bassoon, producing short staccato tones.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{Plant Island|size=80px}}<br>[[Plant Island]]
+|
+*'''Track 1:''' C D C D E♭ D C D E♭ F E♭ F G F E♭ F G A♭ G A♭ Gm3 Fm3 E♭M3 Fm3 G A♭ G A♭ G
+|-
+|{{Mythical Island|size=80px}}<br>[[Mythical Island]]
+|
+*'''Track 1:''' A D G A G G♭ A D G A G G♭ A D G A G G♭ A D G A G G♭ G D A B♭ A G G D A B♭ A G G D A B♭ A G D G D A B♭ A D♭ E G A G A D♭ E G A G A D♭ E G A G A D♭ E G A G A G D A B♭ A G G D A B♭ A G D A D♭ D D♭ A D♭ D A D♭ D E
+*'''Track 2:''' D A D G♭ D A D G♭ D A D G♭ D A D G♭ D A D G♭ D A D G♭ A♭ E B A♭ E B A♭ E B A E B A♭ E B A♭ E B A♭ E B A E B D B D G♭ D B D G♭ D B D G♭ D B D G♭ D B D G♭ D B D G♭ A♭ E B A♭ E B A♭ E B A E B A♭ E B A♭ E B A♭ E B A E B
+|}
+Commas indicate when a monster stops singing in the middle of their track.
+
+{{VSTHeader}}
+;Plant Island
+CD-Rom/Sample library: Peter Siedlaczek's Advanced Orchestra<br>
+Path: Partition G > 03 BNS STAC2<br>
+Program: BNS STCATO 2<br>
+'''Complete Orchestral Collection Version:'''<br>
+Path: Complete Orchestral Collection > Advanced Orchestra > AO Woodwinds<br>
+Preset: 08 Bassoon
+
+;Mythical Island
+VST: Opus<br>
+Sound library: EastWest Hollywood Orchestral Woodwinds Diamond<br>
+Path: Bassoon > 02 Short<br>
+Preset: BS Shorts MOD SPEED
+
+==Breeding==
+On [[Plant Island]], G'joob can be obtained by breeding Pummel and T-Rox. Successfully breeding a G'joob is not guaranteed, but the chances can be increased with [[Wishing Torch|Wishing Torches]].
+{{BreedingCombo|Pummel|T-Rox}}
+''(Note that this combo can result in [[Rare Noggin]], [[Rare T-Rox]], [[Rare Pummel]], or [[Rare Toe Jammer]] if they’re available.)''
+
+On [[Mythical Island]], a duplicate G'joob can be obtained via unsuccessful breeding for a [[Bleatnik]], which has only one combination:
+{{BreedingCombo|Cataliszt|G'joob}}
+
+The [[Rare Monsters|Rare]] variant of any breeding Monster can be used instead of the Common variant.
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Cataliszt|Bleatnik}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Bleatnik}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Strombonin}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Knurv}}
+<!--New combos should be placed above this line-->
+{{UsedInBreeding/Entry|Cataliszt|G'joob}}
+{{UsedInBreeding/Entry|Cataliszt|Rare G'joob}}
+{{UsedInBreeding/Entry|Cataliszt|Cataliszt}}
+{{UsedInBreeding/Entry|Cataliszt|Rare Cataliszt}}
+{{UsedInBreeding/Entry|Cataliszt|Epic Cataliszt}}
+|-
+|}
+
+==Likes==
+{{MonsterLikes|G'joob|Bowgart|9|{{LikesIslands|Plant Island}}|Yawstrich|9|{{LikesIslands|Mythical Island}}|Mountain Morsel|10||Thumpies Totem|14||Inverdigus Fern|25|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|G'joob|Yawstrich|{{LikesIslands|Mythical Island}}|Bleatnik|{{LikesIslands|Mythical Island}}|Rare G'joob||Epic Wubbox (Plant Island)|{{LikesIslands|Plant Island}}|Epic Cataliszt|{{LikesIslands|Mythical Island}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|G'joob|Sgt. Flipper|Spooktacle}}||40 {{Diamonds}}||75,000 {{Coins}}||October 13th, 2021<br>{{Version|3.3.1}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|7|8|10|12|14|2,856
+|11|13|16|19|22|4,570
+|17|21|25|29|34|6,854
+|22|27|33|38|44|9,139
+|28|35|42|49|56|11,424
+|34|42|51|59|68|13,709
+|39|48|58|68|78|15,994
+|45|56|67|78|90|18,278
+|50|62|75|87|100|20,563
+|56|70|84|98|112|22,848
+|62|77|93|108|124|25,133
+|67|83|100|117|134|27,418
+|73|91|109|127|146|29,702
+|78|97|117|136|156|31,987
+|84|105|126|147|168|34,272
+|88|110|132|154|176|35,986
+|91|113|136|159|182|37,411
+|94|117|141|164|188|38,481
+|96|120|144|168|192|39,266
+|97|121|145|169|194|39,698
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Vhamp|3}}
+Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], G'joob is not required for the Celestial to ascend. Also note that [[Mythical Monsters]], like G'joob, cannot be zapped from [[Mythical Island]].
+
+==Gallery==
+===In-Game===
+<gallery>
+G'joobIdle.gif|[[Idle Animations|Idle animation]]
+MutedG'joob.gif|[[Mute]]d G'joob
+G'joob Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+PS Vita Content Release Promo.jpg|Release Promo
+PS Vita Content Release Mailbox Message.png|Release Mailbox message
+Sticker 89 (Sticker Symphony).png|Sticker 89 (Sticker Symphony)
+Sticker 60 (Summery Stickers).png|Sticker 60 (Summery Stickers)
+Sticker 91 (Stick(l)er for Detail).png|Sticker 91 (Stick(l)er for Detail)
+G'joob glitch.png|G'joob breeding bug
+HeadlessGjoob.png|A bugged G'joob
+</gallery>
+===Concept Art===
+<gallery>
+G'joob Board Game Concept Art Promo Card.png|Concept Art
+</gallery>
+===Other===
+<gallery>
+G'joob Frame.png|The G'joob Profile Frame
+G'Joob Card.png|A G'Joob on Plant Island
+G'joob Board Game Promo Card (Drowsing).png|A G'joob resting under a tree.
+G'joob Board Game Promo Card (Sgt. Flipper).png|G'Joob with its costume
+Compendium S01 E01.png|A sketch of a G'Joob sleeping in a field of Halleberries
+Sheetmusic G'joob Plant1.png|Sheet music
+Twitter Wallpaper 7.jpg|[[Month of the Mythical]] wallpaper
+</gallery>
+
+==Notes==
+*G'joob's name is presumably taken from the chorus of the 1967 [[wikipedia:The Beatles|Beatles]] song, [[wikipedia:I Am the Walrus|I Am the Walrus]]. The lyrics, in part, go: ''I am the egg-man, They are the egg-men, I am the walrus, Goo goo '''g'joob'''.''
+**This gives a link between the Monster's walrus-like appearance, and the name G'joob. Another link is the fact that G'joob has a Sergeant Flipper Costume, which is a reference to the 1967 album [[wikipedia:Sgt. Pepper's Lonely Hearts Club Band|Sergeant Pepper's Lonely Hearts Club Band]] by The Beatles.
+**Further more, the description "...waiting for the sun to come so they can try and get a tan..." is another reference to the "I am the Walrus" song by The Beatles.
+*G'joob's design was inspired by [[wikipedia:Wilford Brimley|Wilford Brimley]], and two of the [[Monster Names|default names]] it can be given are "Wilford" and "Brimley."
+**Another one of G'joob's nicknames is "Beetus," a reference to both the Diabeetus meme and The Beatles.
+*Big Blue Bubble signed a contract with Sony permitting G'joob and [[Yawstrich]] to be only on the PlayStation®Vita version of the game.<ref>PS Vita exclusives to remain exclusive, [https://www.twitch.tv/videos/335885448?t=03h53m00s Big Blue Bubble - Extra Life 2018 - Part 1 video @ 3h53m]</ref> However, as of [[version 2.3.2]], it became available across all devices.
+*In the PlayStation®Vita version, the [[Mountain Morsel]] is G'joob's mystery like rather than the [[Inverdigus Fern]].
+*G'joob has the same horns as [[Rare Fwog]], though they are different in color.
+*There was a glitch where despite its "Mythical" status, G'joob could still be used in breeding structures on Plant Island. Breeding with it would not produce eggs, and the combination would not show up when hitting the retry button. This bug was later fixed and usually does not appear.
+*G'joob bears a striking resemblance to [[G'day]], sharing a similar color scheme, instrument family, and similar name. This is because they are close relatives, in the same family of the [[The G'brood|G'brood]].
+**The two also share every liked [[Decorations|decoration]], the only difference being in their home Island's Monster.
+**G'joob is with G'day in the [[version 3.2.0]] loading screen, a reference to their relation.
+* G'joob, alongside [[Yawstrich]], was made significantly louder in version 3.2.0.
+*According to [[Rare G'joob]]'s bio, a group of G'joobs is called a mersey.
+**This may be a reference to Mersey Beat, a former music publication that published news about the Beatles in the early 1960s, as well as a tribute band called The Mersey Beatles.
+*G'joob and [[Blasoom]] both make the sound of a bassoon, but where Blasoom plays longer, sustained notes, G'joob plays shorter notes.
+**However, G'joob plays both short ''and'' long notes in Dawn of Fire.
+*G'joob is the only Mythical Monster that does not go to an Island with the [[Air Element]].
+*G'joobs are drawn to Halleberry fields because of the shade the gigantic bushes offer.<ref>https://youtube.com/watch?v=XxYDyg5CNq0</ref>
+**The Halleberry is a type of tree and berry from the [[Greatfruit Grove]] game.
+**This is a reference and pun to the Beatles song [[wikipedia:Strawberry Fields Forever|Strawberry Fields Forever]]
+*When a G'joob was asked why it likes sleeping so much, it replied "Living is easy with eyes closed."<ref>
+**This is another reference to the Beatles song Strawberry Fields Forever, which features the same quote in its lyrics.
+*A [[G'joob/DoF|baby G'joob]] is called a calf.
+
+==References==
+<references />
+{{Navbox Monsters|Mythical|Single}}
+[[Category:Plant Island]]
+[[Category:Mythical Monsters]]
+[[Category:Common Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Families]]
+[[Category:Mythical Island]]
+[[Category:Single Element Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:PS Vita]]
+[[Category:Mythical Element]]
+[[Category:3 Beds]]
+[[ru:Гу-Джуб]]

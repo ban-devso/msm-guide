@@ -1,0 +1,159 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Air
+|element2                 = Plant
+|element3                 = Water
+|element4                 = Cold
+|element5                 = Fire
+|class                    = Rare
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2024-08-07
+|release version          = 4.3.3
+|island(s)                = {{IslandsList|Psychic Island|Amber Island|Mirror Psychic Island}}
+|available                = Level 9
+|beds required            = 5
+|size                     = 3 x 3
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|boosted time             = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|enhanced+boosted time    = <!-- intentionally blank, this Monster cannot be bred. Template:Infobox Monster assumes it does. -->
+|evolution time           = {{BreedingTime}}
+|evolution fail time      = {{EvolutionFailTime}}
+|boosted evolution success= {{AutoBreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail   = {{EvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Bowhead|Thrumble|Krillby|Gnarls|Reflecting Pool|Givutawai Tree|Macho Monument}}
+|liked by                 = {{LikesList|Flowah|Whaddle|Candelavra|Rare Boskus|Rare Glowl|Epic Phangler|Epic Tring|Epic Thrumble}}
+|buying price starpower   = 15,000
+|discount price starpower = '''50% Off:'''<br>7,500
+|unlock price key         = 5
+|unlock price relic       = 2-12
+|selling price coin       = 1,406,250
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 180,000
+|monster names            = {{List|infobox=True|Amoyo|Bostrovish|Casbaal|Fabio|Feuerleen|Finorsky|Hurlise|Izerleis|Lanzawni|Tunee}}
+|first discovered         = Epic Clamble Is Epic
+|regular version          = {{Imagelink|Bowhead}}
+|epic version             = {{Imagelink|Epic Bowhead}}
+}}
+{{Quote|Ask anyone in the living ocean for their impression of Rare Bowhead, and they will all tell you the same thing: the [[Rare Monsters|Rare]] [[Water Element|Water]] Top Boss is pure eye candy! Rare Bowhead is not shy about its vanity; to the Monster, a well-groomed appearance is an essential part of the unforgettable shows it performs for its adoring audiences. The Rare Quint's beauty ritual begins with a 7-step haircare routine to ensure its mane is marshmallowy soft; then it pampers itself with a fetching manicure, baleen whitening treatments and a final powdering of its bulbous melon. Showtime!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quint-Element [[Rare Monsters|Rare]] [[Fire Monsters|Fire Monster]] that is found on [[Psychic Island]] and [[Amber Island]]. It was added alongside [[Rare Cataliszt]], [[Rare Gloptic]], and [[Epic Boo'qwurm]] on August 7th, 2024 during [[version 4.3.3]]. As a Rare Quint-Element Fire Monster, it is only available at select times. On Psychic Island, it is obtained by purchasing from the [[StarShop]] using 15,000 {{Starpower}}. By default, its incubation time is 3 days, 23 hours, and 30 minutes long. As a Rare Quint-Element Monster, {{PAGENAME}} is one of the best Coin producers on Psychic Island.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a Common [[Bowhead]] that is at least level 4, via the [[Crucible]]. Its successful evolution time is 3 days, 23 hours, and 30 minutes long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Bowhead|9||Thrumble|9|{{LikesIslands|Amber Island}}|Krillby|9|{{LikesIslands|Amber Island}}|Gnarls|9|{{LikesIslands|Amber Island|mystery=true}}|Reflecting Pool|6|{{LikesIslands|Psychic Island}}|Givutawai Tree|9|{{LikesIslands|Psychic Island}}|Macho Monument|23|{{LikesIslands|Psychic Island|mystery=true}}}}
+
+''Note: On Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Psychic Island====
+{{IncomeTable|Coins
+|29|36|43|50|58|30,145
+|46|57|69|80|92|47,371
+|70|87|105|122|140|73,209
+|93|116|139|162|186|96,895
+|116|145|174|203|232|120,580
+|139|173|208|243|278|144,265
+|162|202|243|283|324|167,951
+|186|232|279|325|372|193,789
+|209|261|313|365|418|217,475
+|232|290|348|406|464|241,160
+|255|318|382|446|510|264,845
+|278|347|417|486|556|288,531
+|302|377|453|528|604|314,369
+|325|406|487|568|650|338,055
+|348|435|522|609|696|362,057
+|366|457|549|640|732|380,159
+|380|475|570|665|760|395,214
+|391|488|586|684|782|406,517
+|399|498|598|698|798|414,810
+|403|503|604|705|806|419,373
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.70|3.38|4.05|4.73|5.40|3
+|2.89|3.61|4.34|5.05|5.78|3
+|2.99|3.74|4.49|5.23|5.97|3
+|3.10|3.88|4.65|5.43|6.20|4
+|3.20|4.00|4.80|5.60|6.40|4
+|3.31|4.14|4.98|5.80|6.63|4
+|3.43|4.29|5.14|6.00|6.85|4
+|3.55|4.44|5.33|6.21|7.10|4
+|3.68|4.60|5.51|6.44|7.35|4
+|3.80|4.75|5.70|6.65|7.60|4
+|3.94|4.93|5.91|6.89|7.88|5
+|4.08|5.10|6.11|7.14|8.15|5
+|4.23|5.29|6.34|7.40|8.45|5
+|4.36|5.45|6.55|7.64|8.73|5
+|4.51|5.64|6.78|7.90|9.03|5
+|4.68|5.85|7.01|8.19|9.35|5
+|4.84|6.05|7.26|8.47|9.68|5
+|5.00|6.25|7.50|8.75|10.00|6
+|5.19|6.49|7.79|8.98|10.38|6
+|5.36|6.70|8.05|9.39|10.72|6
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareBowheadIdle.gif|[[Idle Animations|Idle animation]]
+RareBowheadEvolution.gif|[[Evolution]] animation
+MutedRareBowhead.gif|[[Mute]]d Rare Bowhead
+Rare Bowhead Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Bowhead Release Promo.jpg|Release Promo
+Rare Bowhead Breeding Bug.webp|Rare Bowhead breedable in the Breeding Structure
+RareBowheadIslandsList.png|Rare Bowhead's island list without [[Amber Island]]
+</gallery>
+===Concept Art===
+<gallery>
+Rare Bowhead Concept Art.png|Concept art
+</gallery>
+
+===Other===
+<gallery>
+Rare Bowhead Fyre Oasys Festyval Teaser.png|Rare Bowhead teaser during [[Fyre Oasys Festyval]]
+</gallery>
+
+==Notes==
+*{{PAGENAME}}, like all Rare Fire Quints, has the longest incubating and evolution time out of any Monster in the game, at 3 days, 23 hours and 30 minutes.
+*Rare Bowhead's design is inspired by a [[wikipedia:Sperm_whale|cachalot]], more commonly known as the sperm whale.
+**This is also notable because all cetacean species possess a tissue called a [[wikipedia:Melon_(cetacean)|melon]] that enhances communication, just like the Rare Bowhead (possibly also the Common Bowhead).
+*While not exactly same in color, Rare Bowhead's bio references [[Rare Toe Jammer]], with its mane being 'marshmallowy soft'.
+*Upon its initial release on [[version 4.3.3]], Rare Bowhead could be used in the Breeding Structure. However, when proceeding with a combination that contained it, no breeding timer nor any signs of breeding success would pop up. This bug was later fixed a day after release.
+*{{PAGENAME}} was first teased in the [[Fyre Oasys Festyval]] video, where its silhouette can be seen in the background of Monsters cheering on DJ Epic.<ref>https://youtu.be/QbjHHBnnb68?t=1021s</ref>
+*Rare Bowhead's hair clips through the top of its box in the Market.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Fire|Quint|Rare}}
+[[Category:Amber Island]]
+[[Category:Fire Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Air Element]]
+[[Category:Water Element]]
+[[Category:Fire Element]]
+[[Category:Cold Element]]
+[[Category:Plant Element]]
+[[Category:Quint Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Psychic Island]]
+[[Category:5 Beds]]
+[[Category:StarShop]]
+[[Category:Monsters with Families]]
+[[ru:Смычокит#Редкий]]

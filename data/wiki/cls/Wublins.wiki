@@ -1,0 +1,1314 @@
+{{For|Class|Island|Wublin Island}}
+{{Infobox Monster
+|title        = Wublins
+|image        = <gallery>
+Wublins.png|Common Wublins
+Rare Wublins.png|Rare Wublins
+Epic Wublins.png|Epic Wublins
+Wublins (Inactive).png|Wublin Statues
+</gallery>
+|element1     = Electricity
+|class        = Supernatural
+|beds required= No
+|available    = Level 13
+|island(s)    = {{IslandsList|Wublin Island}}
+|act(s)       = [[BlitherPhish]]<br>[[Waveform]]<br>[[Rapture in Ruins]]<br>[[Albuquirky!]]
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+}}
+{{Quote|This Wublin statue has been carefully crafted by [[Wubbox|its mysterious maker]], down to the finest detail. Now all that's missing is the spark of life! Instead of sending them to the nursery, zap the monster eggs you've bred on your other islands, and they'll transform into the electrical energy required to wake up this Wublin.|In-game statue description}}
+'''Wublins''' are a sub-class of [[Supernatural Monsters]] that are exclusive to [[Wublin Island]]. There are a total of 52 Wublins, with 19 Common Wublins, 19 Rare Wublins, and 14 Epic Wublins. Like the Supernatural [[Wubbox]], the Wublins are purchased from the Market and start in an inactive form. To start contributing to Wublin Island's song and generating currency, they must be woken up by [[zapping]] Eggs from Breeding Structures on other islands. Each Common Wublin has a time limit, so you need to zap the required Eggs before they 'expire'. Once they are awakened, they will generate [[Coins]], [[Food]], [[Shards]], or rarely [[Diamonds]] at random.
+==Obtaining==
+All Wublins are initially bought as statues for Coins. In a way akin to, but not exactly like, Wubbox, the Wublins require Natural Monster eggs (straight from the [[Breeding Structure]]) to be "zapped" into them. However, unlike Wubbox, the Wublins must have their inventories completed in a set amount of time. If an inventory is not completed, the eggs will "go bad". Once a Wublin statue has a full inventory, it is ready to be awakened. Multiple Wublins can be inactive at once, and you can have as many of each species as you want.
+
+Once an egg is zapped into a Wublin statue, a countdown timer begins. This time ranges from two to fourteen days. All of the required eggs must be zapped into the Wublin before the time limit expires. If the time expires, all progress on that Wublin is lost, and the process will have to be restarted.
+
+After they expire there are two options: collect the coin value of the expired eggs or pay a certain amount of diamonds to buy the missing eggs that weren't collected within the time limit. Tapping on the icon above the expired Wublin will give a message saying "Your Wublin has expired! You were'' <percentage>''% done, with ''<number>'' eggs to zap. Would you like to collect the coin value of the eggs and try again, or buy the missing eggs for ''<number>'' {{Diamonds}}?". An icon of a dustbin full of smelly eggs appears above the expired Wublin.
+
+===Awakening Strategy===
+For general tips on Zapping Monsters, see [[Zapping#Strategy]]. Specialized breeding guides are available on the strategy sections of each Wublin.  Most of the difficulty that comes from awakening Wublins is getting Quad-element Monsters reliably. The best way to do this is by breeding a quad with it's Rare.
+
+One recommended order for which Wublins to awaken first is given below.  This order is based on overall difficulty and island management.  "Min" refers to the minimum island that is required for zapping without Premium Structures or diamonds. "Rec" refers to the recommended island for the reasonable person to awaken the Wublin. Some suggestions are also given for helpful Islands, but they are not required.
+#[[Brump]] (min. {{Plant Island}}Plant, rec. {{Cold Island}}Cold) - ''Plant alone with one Breeding Structure requires very carefully timed logons.''
+#[[Zynth]] (min. {{Cold Island}}Cold)
+#[[Zuuker]] (min. {{Cold Island}}Cold, rec. {{Air Island}}Air or {{Water Island}}Water)
+#[[Blipsqueak]] (min. {{Air Island}}Air) - ''Difficulty is from 4 Deedge in 5 days.''
+#[[Bona-Petite]] (min. {{Air Island}}Air, rec. {{Earth Island}}Earth) - ''Requires several Quads''
+#[[Poewk]] (min. {{Water Island}}Water)
+#[[Screemu]] (min. {{Water Island}}Water)
+#[[Tympa]] (min. {{Water Island}}Water, rec. {{Earth Island}}Earth) - ''Takes almost double the time to fill without Earth Island; Added difficulty from 8 Shellbeats in 14 days''
+#[[Creepuscule]] (min. {{Water Island}}Water, helpful {{Fire Oasis}}Oasis) - ''Difficulty from 5 Deedges and Shellbeats in 7 days; Fire Oasis gives a bit of room for error when breeding Quads.''
+#[[Whajje]] (min. {{Water Island}}Water, helpful {{Earth Island}}Earth or {{Fire Haven}}Haven) - ''Difficulty from 7 Deedges in 10 days; Earth Island gives a bit of room for error when breeding Quads.''
+#[[Astropod]] (min. {{Water Island}}Water, rec. {{Earth Island}}Earth or {{Fire Haven}}Haven) - ''Requires several quads; Earth Island is recommended for Reedlings''
+#[[Pixolotl]] (min. {{Water Island}}Water, rec. {{Earth Island}}Earth or {{Fire Haven}}Haven) - ''Technically possible with Air, but requires Premium Structures or diamonds; also requires several Quads''
+#[[Monculus]] (min. {{Earth Island}}Earth)
+#[[Thwok]] (min. {{Earth Island}}Earth) - ''Quads should be bred before Zapping''
+#[[Dwumrohl]] (min. {{Earth Island}}Earth, helpful {{Fire Haven}}Haven and {{Fire Oasis}}Oasis.) ''- Requires several quads''
+#[[Scargo]] (min. {{Water Island}}Water, rec. {{Earth Island}}Earth) - ''With just Water, needs carefully timed zapping multiple times a day; added difficulty from 3 Shellbeat in 3 days''
+#[[Fleechwurm]] (min. {{Earth Island}}Earth, helpful {{Fire Haven}}Haven) - ''Some difficulty from 3 Shellbeat and Quarristers in 5 Days; Fire Haven gives more room for error with the Quads''
+#[[Maulch]] (min. {{Earth Island}}Earth)
+#[[Dermit]] (min. {{Earth Island}}Earth) - ''Difficulty is from 3 Entbrats and Quarristers in 3 Days''
+#[[Gheegur]] (min. {{Earth Island}}Earth, helpful {{Fire Haven}}Haven) - ''Technically possible with just Water, but requires Premium Structures or diamonds; added difficulty from 6 Riffs in 7 days''
+
+==List of Wublins==
+{|class="sortable article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+|-
+! colspan="8" |<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Wublin
+!class="unsortable" style="text-align:center"|Inactive Form
+!style="text-align:center"|Size
+!class="unsortable" style="text-align:center"|Inventory<br>(Egg Total)
+!style="text-align:center"|Cost
+!style="text-align:center"|Time
+!style="text-align:center" data-sort-type="number"|Fill Price<br>(with no eggs)
+!style="text-align:center"|Act(s)
+|-
+|{{Imagelink|Brump}}
+|{{Image|Brump|Inactive}}
+|{{SizeLookup|Brump}}
+|{{ZappingLookup|Brump|break_rate=5}}<br>(8 Total)
+|2,000 {{Coins}}
+|2d
+|240 {{Diamonds}}<br>or<br>8{{Wildcards}}
+| -
+|-
+|{{Imagelink|Zynth}}
+|{{Image|Zynth|Inactive}}
+|{{SizeLookup|Zynth}}
+|{{ZappingLookup|Zynth|break_rate=5}}<br>(6 Total)
+|3,000 {{Coins}}
+|3d
+|180 {{Diamonds}}<br>or<br>6{{Wildcards}}
+| -
+|-
+|{{Imagelink|Poewk}}
+|{{Image|Poewk|Inactive}}
+|{{SizeLookup|Poewk}}
+|{{ZappingLookup|Poewk|break_rate=5}}<br>(11 Total)
+|5,000 {{Coins}}
+|5d
+|330 {{Diamonds}}<br>or<br>11{{Wildcards}}
+|[[Rapture in Ruins]]
+|-
+|{{Imagelink|Thwok}}
+|{{Image|Thwok|Inactive}}
+|{{SizeLookup|Thwok}}
+|{{ZappingLookup|Thwok|break_rate=5}}<br>(25 Total)
+|17,000 {{Coins}}
+|7d
+|750 {{Diamonds}}<br>or<br>25{{Wildcards}}
+| -
+|-
+|{{Imagelink|Dwumrohl}}
+|{{Image|Dwumrohl|Inactive}}
+|{{SizeLookup|Dwumrohl}}
+|{{ZappingLookup|Dwumrohl|break_rate=5}}<br>(71 Total)
+|34,000 {{Coins}}
+|14d
+|2,130 {{Diamonds}}<br>or<br>71{{Wildcards}}
+|[[Rapture in Ruins]]
+|-
+|{{Imagelink|Zuuker}}
+|{{Image|Zuuker|Inactive}}
+|{{SizeLookup|Zuuker}}
+|{{ZappingLookup|Zuuker|break_rate=5}}<br>(30 Total)
+|20,000 {{Coins}}
+|10d
+|900 {{Diamonds}}<br>or<br>30{{Wildcards}}
+| -
+|-
+|{{Imagelink|Screemu}}
+|{{Image|Screemu|Inactive}}
+|{{SizeLookup|Screemu}}
+|{{ZappingLookup|Screemu|break_rate=5}}<br>(20 Total)
+|5,000 {{Coins}}
+|5d
+|600 {{Diamonds}}<br>or<br>20{{Wildcards}}
+| -
+|-
+|{{Imagelink|Tympa}}
+|{{Image|Tympa|Inactive}}
+|{{SizeLookup|Tympa}}
+|{{ZappingLookup|Tympa|break_rate=5}}<br>(68 Total)
+|34,000 {{Coins}}
+|14d
+|2,040 {{Diamonds}}<br>or<br>48{{Wildcards}}
+|[[Albuquirky!]]
+|-
+|{{Imagelink|Dermit}}
+|{{Image|Dermit|Inactive}}
+|{{SizeLookup|Dermit}}
+|{{ZappingLookup|Dermit|break_rate=5}}<br>(26 Total)
+|17,000 {{Coins}}
+|3d
+|780 {{Diamonds}}<br>or<br>26{{Wildcards}}
+|[[Waveform]]
+|-
+|{{Imagelink|Gheegur}}
+|{{Image|Gheegur|Inactive}}
+|{{SizeLookup|Gheegur}}
+|{{ZappingLookup|Gheegur|break_rate=5}}<br>(26 Total)
+|3,000 {{Coins}}
+|7d
+|780 {{Diamonds}}<br>or<br>26{{Wildcards}}
+| -
+|-
+|{{Imagelink|Whajje}}
+|{{Image|Whajje|Inactive}}
+|{{SizeLookup|Whajje}}
+|{{ZappingLookup|Whajje|break_rate=5}}<br>(43 Total)
+|20,000 {{Coins}}
+|10d
+|1,290 {{Diamonds}}<br>or<br>43{{Wildcards}}
+| -
+|-
+|{{Imagelink|Creepuscule}}
+|{{Image|Creepuscule|Inactive}}
+|{{SizeLookup|Creepuscule}}
+|{{ZappingLookup|Creepuscule|break_rate=5}}<br>(52 Total)
+|17,000 {{Coins}}
+|7d
+|1,560 {{Diamonds}}<br>or<br>52{{Wildcards}}
+| -
+|-
+|{{Imagelink|Blipsqueak}}
+|{{Image|Blipsqueak|Inactive}}
+|{{SizeLookup|Blipsqueak}}
+|{{ZappingLookup|Blipsqueak|break_rate=5}}<br>(24 Total)
+|5,000 {{Coins}}
+|5d
+|720 {{Diamonds}}<br>or<br>24{{Wildcards}}
+| -
+|-
+|{{Imagelink|Scargo}}
+|{{Image|Scargo|Inactive}}
+|{{SizeLookup|Scargo}}
+|{{ZappingLookup|Scargo|break_rate=5}}<br>(16 Total)
+|3,000 {{Coins}}
+|3d
+|480 {{Diamonds}}<br>or<br>16{{Wildcards}}
+| -
+|-
+|{{Imagelink|Astropod}}
+|{{Image|Astropod|Inactive}}
+|{{SizeLookup|Astropod}}
+|{{ZappingLookup|Astropod|break_rate=5}}<br>(42 Total)
+|20,000 {{Coins}}
+|10d
+|1,260 {{Diamonds}}<br>or<br>42{{Wildcards}}
+| -
+|-
+|{{Imagelink|Pixolotl}}
+|{{Image|Pixolotl|Inactive}}
+|{{SizeLookup|Pixolotl}}
+|{{ZappingLookup|Pixolotl|break_rate=5}}<br>(62 Total)
+|34,000 {{Coins}}
+|14d
+|1,860 {{Diamonds}}<br>or<br>62{{Wildcards}}
+| -
+|-
+|{{Imagelink|Bona-Petite}}
+|{{Image|Bona-Petite|Inactive}}
+|{{SizeLookup|Bona-Petite}}
+|{{ZappingLookup|Bona-Petite|break_rate=5}}<br>(68 Total)
+|20,000 {{Coins}}
+|10d
+|2,040 {{Diamonds}}<br>or<br>68{{Wildcards}}
+| -
+|-
+|{{Imagelink|Maulch}}
+|{{Image|Maulch|Inactive}}
+|{{SizeLookup|Maulch}}
+|{{ZappingLookup|Maulch|break_rate=5}}<br>(38 Total)
+|17,000 {{Coins}}
+|7d
+|1,140 {{Diamonds}}<br>or<br>38{{Wildcards}}
+| -
+|-
+|{{Imagelink|Fleechwurm}}
+|{{Image|Fleechwurm|Inactive}}
+|{{SizeLookup|Fleechwurm}}
+|{{ZappingLookup|Fleechwurm|break_rate=5}}<br>(24 Total)
+|5,000 {{Coins}}
+|5d
+|720 {{Diamonds}}<br>or<br>24{{Wildcards}}
+|[[BlitherPhish]]
+|}
+
+==Rare Wublins==
+{{Quote|Thanks to constant exposure to the special Supernatural Element of Electricity (which represents the culmination of the five Natural Elements plus Fire), evolutionary potential on Wublin Island is almost second nature. Eliminating the need for Relics and requiring only Keys scoured from other repositories across the Monster World, the Wubbox has re-engineered the spark of life to draw power from Zapped Rare eggs and to not expire over time! After being placed into a state of hibernation and filled with the appropriate inventory of Zapped eggs, this Monster was reborn as a Rare Wublin.|In-game description at the beginning of every Rare Wublin bio}}
+'''Rare Wublins''' were added on April 5th, 2023 with the [[Version History#Version 3.9.0|3.9.0 update]]. Rares are obtained by evolving an awakened common Wublin. The Wublin will have a new inventory, which must first be unlocked with 2 to 14 [[Keys]]. The cost of evolution in keys will be equivalent to the number of days given to fill the common Wublin; spare the exception of [[Monculus]], who costs 12 keys. Rare Wublins require approximately one-third the number of eggs compared to their common counterparts, and require [[Rare Monsters]] instead of commons. Once you zap the first egg, the Wublin will go into a state of hibernation, where it won't collect Currency or sing until completed. Luckily, there is no time limit for evolving a common Wublin to a Rare, so you can complete it at your own pace. Rare Wublins are available any time, but the required Rare Monsters will still need to be available to fill it. Alternatively, Eggs can be filled for 100 {{Diamonds}} each.
+
+Once a Monster evolves into a Rare Wublin, it will earn 25% more Treats, Coins, and Shards, and 1 extra Diamond. Only 3 of each species of Rare Wublin may be owned at a time.
+
+===List of Rare Wublins===
+{|class="sortable article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+|-
+! colspan="5" |<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Wublin
+!class="unsortable" style="text-align:center"|Inventory<br>(Egg Total)
+!style="text-align:center"|Cost
+!style="text-align:center" data-sort-type="number"|Fill Price<br>(with no eggs)
+!style="text-align:center"|Release Date
+|-
+|{{Imagelink|Rare Brump}}
+|{{ZappingLookup|Rare Brump|break_rate=5}}<br>(4 Total)
+|2 {{Keys}}
+|400 {{Diamonds}}<br>or<br>8{{Wildcards}}
+|data-sort-value="2023-04-05"|April 5th, 2023
+|-
+|{{Imagelink|Rare Zynth}}
+|{{ZappingLookup|Rare Zynth|break_rate=5}}<br>(6 Total)
+|3 {{Keys}}
+|600 {{Diamonds}}<br>or<br>14{{Wildcards}}
+|data-sort-value="2023-04-05"|April 5th, 2023
+|-
+|{{Imagelink|Rare Poewk}}
+|{{ZappingLookup|Rare Poewk|break_rate=5}}<br>(9 Total)
+|5 {{Keys}}
+|900 {{Diamonds}}<br>or<br>24{{Wildcards}}
+|data-sort-value="2023-04-05"|April 5th, 2023
+|-
+|{{Imagelink|Rare Thwok}}
+|{{ZappingLookup|Rare Thwok|break_rate=5}}<br>(15 Total)
+|7 {{Keys}}
+|1,500 {{Diamonds}}<br>or<br>46{{Wildcards}}
+|data-sort-value="2023-04-05"|April 5th, 2023
+|-
+|{{Imagelink|Rare Dwumrohl}}
+|{{ZappingLookup|Rare Dwumrohl|break_rate=5}}<br>(30 Total)
+|14 {{Keys}}
+|3,000 {{Diamonds}}<br>or<br>69{{Wildcards}}
+|data-sort-value="2023-04-05"|April 5th, 2023
+|-
+|{{Imagelink|Rare Zuuker}}
+|{{ZappingLookup|Rare Zuuker|break_rate=5}}<br>(15 Total)
+|10 {{Keys}}
+|1,500 {{Diamonds}}<br>or<br>39{{Wildcards}}
+|data-sort-value="2024-05-29"|May 29th, 2024
+|-
+|{{Imagelink|Rare Screemu}}
+|{{ZappingLookup|Rare Screemu|break_rate=5}}<br>(10 Total)
+|5 {{Keys}}
+|1,000 {{Diamonds}}<br>or<br>25{{Wildcards}}
+|data-sort-value="2024-02-28"|February 28th, 2024
+|-
+|{{Imagelink|Rare Tympa}}
+|{{ZappingLookup|Rare Tympa|break_rate=5}}<br>(23 Total)
+|14 {{Keys}}
+|2,300 {{Diamonds}}<br>or<br>64{{Wildcards}}
+|data-sort-value="2023-07-12"|July 12th, 2023
+|-
+|{{Imagelink|Rare Dermit}}
+|{{ZappingLookup|Rare Dermit|break_rate=5}}<br>(10 Total)
+|3 {{Keys}}
+|1,000 {{Diamonds}}<br>or<br>28{{Wildcards}}
+|data-sort-value="2024-03-26"|March 26th, 2024
+|-
+|{{Imagelink|Rare Gheegur}}
+|{{ZappingLookup|Rare Gheegur|break_rate=5}}<br>(13 Total)
+|7{{Keys}}
+|1,300 {{Diamonds}}<br>or<br>39{{Wildcards}}
+|data-sort-value="2023-10-18"|October 18th, 2023
+|-
+|{{Imagelink|Rare Whajje}}
+|{{ZappingLookup|Rare Whajje|break_rate=5}}<br>(18 Total)
+|10{{Keys}}
+|1,800 {{Diamonds}}<br>or<br>43{{Wildcards}}
+|data-sort-value="2023-05-03"|May 3rd, 2023
+|-
+|{{Imagelink|Rare Creepuscule}}
+|{{ZappingLookup|Rare Creepuscule|break_rate=5}}<br>(21 Total)
+|7 {{Keys}}
+|2,100 {{Diamonds}}<br>or<br>55{{Wildcards}}
+|data-sort-value="2023-08-09"|August 9th, 2023
+|-
+|{{Imagelink|Rare Blipsqueak}}
+|{{ZappingLookup|Rare Blipsqueak|break_rate=5}}<br>(12 Total)
+|5 {{Keys}}
+|1,200 {{Diamonds}}<br>or<br>31{{Wildcards}}
+|data-sort-value="2023-06-07"|June 7th, 2023
+|-
+|{{Imagelink|Rare Scargo}}
+|{{ZappingLookup|Rare Scargo|break_rate=5}}<br>(6 Total)
+|3 {{Keys}}
+|600 {{Diamonds}}<br>or<br>17{{Wildcards}}
+|data-sort-value="2023-12-13"|December 13th, 2023
+|-
+|{{Imagelink|Rare Astropod}}
+|{{ZappingLookup|Rare Astropod|break_rate=5}}<br>(17 Total)
+|10 {{Keys}}
+|1,700 {{Diamonds}}<br>or<br>47{{Wildcards}}
+|data-sort-value="2023-09-20"|September 20th, 2023
+|-
+|{{Imagelink|Rare Pixolotl}}
+|{{ZappingLookup|Rare Pixolotl|break_rate=5}}<br>(24 Total)
+|14 {{Keys}}
+|2,400 {{Diamonds}}<br>or<br>70{{Wildcards}}
+|data-sort-value="2024-06-18"|June 18th, 2024
+|-
+|{{Imagelink|Rare Bona-Petite}}
+|{{ZappingLookup|Rare Bona-Petite|break_rate=5}}<br>(29 Total)
+|10 {{Keys}}
+|2,900 {{Diamonds}}<br>or<br>71{{Wildcards}}
+|data-sort-value="2023-11-15"|November 15th, 2023
+|-
+|{{Imagelink|Rare Maulch}}
+|{{ZappingLookup|Rare Maulch|break_rate=5}}<br>(18 Total)
+|7 {{Keys}}
+|1,800 {{Diamonds}}<br>or<br>49{{Wildcards}}
+|data-sort-value="2024-05-01"|May 1st, 2024
+|-
+|{{Imagelink|Rare Fleechwurm}}
+|{{ZappingLookup|Rare Fleechwurm|break_rate=5}}<br>(10 Total)
+|5 {{Keys}}
+|1,000 {{Diamonds}}<br>or<br>28{{Wildcards}}
+|data-sort-value="2024-01-30"|January 30th, 2024
+|}
+
+==Epic Wublins==
+{{Quote|The [[Wubbox]] had been struggling to devise the technique required to climb the final rung of the Wublin evolutionary ladder. Efforts to include the expected assortment of Zapped [[Epic Monsters|Epic]] eggs would show promise and then falter at the last second. But what was the missing ingredient? The Wubbox finally reached an epiphany when it recalled the special formula of the [[Supernatural Monsters|Supernatural]] Element of [[Electricity Element|Electricity]]: the culmination of the five [[Natural Monsters|Natural]] [[Elements]]... and... [[Fire Element|Fire]]! Just like before, there is no expiry on the time to Zap eggs, and after emerging from a state of hibernation, this Rare was reborn into an Epic Wublin.|In-game description at the beginning of every Epic Wublin bio}}
+'''Epic Wublins''' were added on April 16th, 2025 with the [[Version History|4.8.0 update]]. Like Rare Wublins, Epics are obtained by evolving a Rare Wublin. The Wublin will have a new inventory, which must first be unlocked with 2 to 14 [[Keys]]. The cost of evolution in keys is the same as their Rare counterparts. Epic Wublins require approximately one-sixth the number of Natural Monster eggs compared to their common counterparts, and require [[Epic Monsters]] instead of commons or Rares. Additionally, Epic Wublins uniquely require Epic [[Fire Monsters]] as well. Once you zap the first egg, the Wublin will go into a state of hibernation, where it won't collect Currency or sing until completed. Luckily, like evolving Rare Wublins, there is no time limit for evolving a Rare Wublin to an Epic, so you can complete it at your own pace. Epic Wublins are available any time, but the required Epic Monsters will still need to be available to fill it. Alternatively, Eggs can be filled for 200 {{Diamonds}} each.
+
+Only 1 of each species of Epic Wublin may be owned at a time.
+
+===Awakening Strategy===
+# Epic Brump (min. {{Fire Haven}}Haven)
+# Epic Poewk (min. {{Fire Haven}}Haven)
+# Epic Zynth (min. {{Fire Oasis}}Oasis)
+# Epic Fleechwurm (min. {{Fire Oasis}}Oasis)
+# Epic Thwok (min. {{Fire Oasis}}Oasis)
+# Epic Dermit (min. {{Fire Oasis}}Oasis)
+# Epic Blipsqueak (min, {{Fire Oasis}}Oasis)
+# Epic Pixolotl (min. {{Light Island}}Light)
+# Epic Dwumrohl (min. {{Psychic Island}}Psychic)
+# Epic Maulch (min. {{Psychic Island}}Psychic)
+# Epic Bona-Petite (min. {{Psychic Island}}Psychic)
+# Epic Gheegur (min. {{Bone Island}}Bone)
+# Epic Astropod (min. {{Bone Island}}Bone)
+# Epic Zuuker (min. {{Faerie Island}}Faerie)
+# Epic Tympa (min. {{Faerie Island}}Faerie)
+
+===List of Epic Wublins===
+{|class="sortable article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+|-
+! colspan="5" |<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Wublin
+!class="unsortable" style="text-align:center"|Inventory<br>(Egg Total)
+!style="text-align:center"|Cost
+!style="text-align:center" data-sort-type="number"|Fill Price<br>(with no eggs)
+!style="text-align:center"|Release Date
+|-
+|{{Imagelink|Epic Brump}}
+|{{ZappingLookup|Epic Brump|break_rate=5}}<br>(3 Total)
+|2 {{Keys}}
+|600 {{Diamonds}}<br>or<br>14{{Wildcards}}
+|data-sort-value="2025-04-16"|April 16th, 2025
+|-
+|{{Imagelink|Epic Zynth}}
+|{{ZappingLookup|Epic Zynth|break_rate=5}}<br>(7 Total)
+|3 {{Keys}}
+|1,400 {{Diamonds}}<br>or<br>34{{Wildcards}}
+|data-sort-value="2025-04-16"|April 16th, 2025
+|-
+|{{Imagelink|Epic Poewk}}
+|{{ZappingLookup|Epic Poewk|break_rate=5}}<br>(10 Total)
+|5 {{Keys}}
+|2,000 {{Diamonds}}<br>or<br>54{{Wildcards}}
+|data-sort-value="2025-04-16"|April 16th, 2025
+|-
+|{{Imagelink|Epic Thwok}}
+|{{ZappingLookup|Epic Thwok|break_rate=5}}<br>(12 Total)
+|7 {{Keys}}
+|2,400 {{Diamonds}}<br>or<br>81{{Wildcards}}
+|data-sort-value="2025-04-16"|April 16th, 2025
+|-
+|{{Imagelink|Epic Dwumrohl}}
+|{{ZappingLookup|Epic Dwumrohl|break_rate=5}}<br>(20 Total)
+|14 {{Keys}}
+|4,000 {{Diamonds}}<br>or<br>122{{Wildcards}}
+|data-sort-value="2025-04-16"|April 16th, 2025
+|-
+|{{Imagelink|Epic Zuuker}}
+|{{ZappingLookup|Epic Zuuker|break_rate=5}}<br>(9 Total)
+|10 {{Keys}}
+|1,800 {{Diamonds}}<br>or<br>61{{Wildcards}}
+|data-sort-value="2025-06-04"|June 4th, 2025
+|-
+|{{Imagelink|Epic Tympa}}
+|{{ZappingLookup|Epic Tympa|break_rate=5}}<br>(14 Total)
+|14 {{Keys}}
+|2,800 {{Diamonds}}<br>or<br>90{{Wildcards}}
+|data-sort-value="2025-08-06"|August 6th, 2025
+|-
+|{{Imagelink|Epic Dermit}}
+|{{ZappingLookup|Epic Dermit|break_rate=5}}<br>(7 Total)
+|3 {{Keys}}
+|1,400 {{Diamonds}}<br>or<br>48{{Wildcards}}
+|data-sort-value="2026-01-14"|January 14th, 2026
+|-
+|{{Imagelink|Epic Gheegur}}
+|{{ZappingLookup|Epic Gheegur|break_rate=5}}<br>(8 Total)
+|7 {{Keys}}
+|1,400 {{Diamonds}}<br>or<br>60{{Wildcards}}
+|data-sort-value="2025-12-10"|December 10th, 2025
+|-
+|{{Imagelink|Epic Blipsqueak}}
+|{{ZappingLookup|Epic Blipsqueak|break_rate=5}}<br>(7 Total)
+|5 {{Keys}}
+|1,400 {{Diamonds}}<br>or<br>41{{Wildcards}}
+|data-sort-value="2025-10-29"|October 29th, 2025
+|-
+|{{Imagelink|Epic Astropod}}
+|{{ZappingLookup|Epic Astropod|break_rate=5}}<br>(8 Total)
+|10 {{Keys}}
+|1,600 {{Diamonds}}<br>or<br>58{{Wildcards}}
+|data-sort-value="2026-08-05"|August 5th, 2026
+|-
+|{{Imagelink|Epic Pixolotl}}
+|{{ZappingLookup|Epic Pixolotl|break_rate=5}}<br>(10 Total)
+|14 {{Keys}}
+|2,000 {{Diamonds}}<br>or<br>72{{Wildcards}}
+|data-sort-value="2026-10-07"|October 7th, 2026
+|-
+|{{Imagelink|Epic Bona-Petite}}
+|{{ZappingLookup|Epic Bona-Petite|break_rate=5}}<br>(12 Total)
+|10 {{Keys}}
+|2,400 {{Diamonds}}<br>or<br>78 {{Wildcards}}
+|data-sort-value="2026-06-10"|June 10th, 2026
+|-
+|{{Imagelink|Epic Maulch}}
+|{{ZappingLookup|Epic Maulch|break_rate=5}}<br>(10 Total)
+|7 {{Keys}}
+|2,000 {{Diamonds}}<br>or<br>67 {{Wildcards}}
+|data-sort-value="2026-11-18"|November 18th, 2026
+|-
+|{{Imagelink|Epic Fleechwurm}}
+|{{ZappingLookup|Epic Fleechwurm|break_rate=5}}<br>(8 Total)
+|5 {{Keys}}
+|1,600 {{Diamonds}}<br>or<br>48{{Wildcards}}
+|data-sort-value="2026-03-11"|March 11th, 2026
+|}
+
+==Income==
+:''For how to maximize the space on Wublin Island for the most Wublins, see [[Wublin Island Grid Planning]]''
+
+Monsters on Wublin Island earn a random amount of a random [[Currency]]. Possible currencies are: [[Coins]], [[Shards]],  [[Treats]], and [[Diamonds]]. After a Wublin's currency is collected, the server will randomly generate the time when the Wublin will next produce currency, evenly distributed between 6 - 12 hours for Wublins with neutral polarity, and a currency type. Once the Wublin has produced the currency, it will not generate any additional currency until it is collected. 
+
+Each Wublin has a small chance of producing [[Diamonds]], with the percentage chance depending on the size of the Wublin and how difficult it is to fill its inventory. The other currency types are then equally likely for the remaining outcomes.
+
+===Currency Rates===
+The quantity of [[Coins]], [[Shards]], or [[Treats]] generated depends on the length of the collection time, with each currency generated at a consistent hourly rate. [[Diamonds]] are always produced in the same quantity, which depends on the Wublin's size and rarity, regardless of collection time.
+
+The Polarity mechanic causes the Wublin to generate the same amount of currency faster or slower&mdash;25% faster for fully positive polarity, and 25% slower for fully negative&mdash;while rarity causes the Wublin to produce 25% ''more'' currency for Rare Wublins,  and TBD ''more'' currency for Epic Wublins.
+{|class="fandom-table"
+|+ style="text-align:center" |Effect of Polarity and Rarity on Currency rates and time windows
+!Polarity
+! colspan="3" |{{Coins}} Coins/hr
+! colspan="3" |{{Treats}} Treats/Hour
+! colspan="3" |{{Shards}} Shards/Hour
+! colspan="2" |Time window (HHh MMm)
+|-
+|
+|Common
+|Rare<br>(+25%)
+|Epic (+50%)
+|Common
+|Rare<br>(+25%)
+|Epic (+50%)
+|Common
+|Rare<br>(+25%)
+|Epic (+50%)
+|min
+|max
+|-
+|-1 (-25%)
+|5,200
+|6,500
+|7,800
+|960
+|1,200
+|1,440
+|19.2
+|24
+|28.8
+|7h 30m
+|15h
+|-
+|-½ (-12.5%)
+|5,777.<span style="text-decoration:overline">7</span>
+|7,222.<span style="text-decoration:overline">2</span>
+|8,666.<span style="text-decoration:overline">6</span>
+|1,066.<span style="text-decoration:overline">6</span>
+|1,333.<span style="text-decoration:overline">3</span>
+|1600
+|21.<span style="text-decoration:overline">3</span>
+|26.<span style="text-decoration:overline">6</span>
+|32
+|6h 45m
+|13h 30m
+|-
+|Neutral
+|6,500
+|8,125
+|9,750
+|1,200
+|1,500
+|1,800
+|24
+|30
+|36
+|6h
+|12h
+|-
+|+½ (+12.5%)
+|7,312.5
+|9,140.625
+|10,968.75
+|1,350
+|1,687.5
+|2,025
+|27
+|33.75
+|40.5
+|5h 20m
+|10h 40m
+|-
+|+1 (+25%)
+|8,125
+|10,156.25
+|TBD
+|1,500
+|1,875
+|2,250
+|30
+|37.5 
+|45
+|4h 48m 
+|9h 36m 
+|}
+
+An exception to the neutral [[Polarity]] rates can be found with [[Monculus]] (which has no Polarity effects applied to it). It appears to have slightly increased rates, inconsistent across the Currency types:
+{|class="fandom-table"
+|+ style="text-align:center" |Currency rates and time windows for Monculus
+!{{Coins}} Coins/hr
+!{{Treats}} Treats/Hour
+!{{Shards}} Shards/Hour
+! colspan="2" |Time window (h)
+|-
+|6,662.5<br>(x 1.025)
+|1,250<br>(x 1.041<span style="text-decoration:overline">6</span>)
+|25<br>(x 1.041<span style="text-decoration:overline">6</span>)
+|6
+|12
+|}
+
+The number of [[Diamonds]] produced depends only on the grid size of the Monster and the rarity.
+{|class="fandom-table"
+|+ style="text-align:center" |Effect of Grid Size on Diamond reward
+! rowspan="2" |Size
+! colspan="3" |{{Diamonds}} Diamond reward 
+|-
+!Common
+!Rare
+!Epic
+|-
+|2x2<br>{{Size|2x2}}
+|2
+|3
+|4
+|-
+|3x3<br>{{Size|3x3}}
+|3
+|4
+|4/5
+|-
+|4x4<br>{{Size|4x4}}
+|5
+|10
+|N/A
+|}
+
+====Currency Range for Common Wublins====
+''Note that the number of diamonds produced changes based on the Wublin's grid size.''
+{|class="article-table"
+!Production Type
+!min (6 hours +/- 25%, depending on polarity)
+!max (12 hours +/- 25%, depending on polarity)
+|-
+|Coins {{Coins}}
+|39,000 
+|78,000
+|-
+|Treats {{Treats}}
+|7,200
+|14,400
+|-
+|Shards {{Shards}}
+|144
+|288
+|-
+|Diamonds {{Diamonds}}
+|2 - 5
+|2 - 5
+|}
+
+====Currency Range for Rare Wublins====
+''Note that the number of diamonds produced changes based on the Wublin's grid size.''
+{|class="article-table"
+!Production Type
+!min (6 hours +/- 25%, depending on polarity)
+!max (12 hours +/- 25%, depending on polarity)
+|-
+|Coins {{Coins}}
+|48,750
+|97,500
+|-
+|Treats {{Treats}}
+|9,000
+|18,000 
+|-
+|Shards {{Shards}}
+|180
+|360
+|-
+|Diamonds {{Diamonds}}
+|3 - 10
+|3 - 10
+|}
+
+====Currency Range for Epic Wublins====
+''Note that the number of diamonds produced changes based on the Wublin's grid size.''
+{|class="article-table"
+!Production Type
+!min (6 hours +/- 25%, depending on polarity)
+!max (12 hours +/- 25%, depending on polarity)
+|-
+|Coins {{Coins}}
+|58,500
+|117,000
+|-
+|Treats {{Treats}}
+|10,800
+|21,600
+|-
+|Shards {{Shards}}
+|216
+|432
+|-
+|Diamonds {{Diamonds}}
+|4-5
+|4-5
+|}
+
+====Currency Type Distribution====
+Currency distribution was revealed in the 'Culture Shock' video<ref>https://youtu.be/Mr7Ma_W8b98</ref> to be linked to various factors&mdash;"the time you are given to fill its Zapped Egg inventory, the difficulty of the Eggs in the inventory, and its grid size on the Island&mdash;put simply: harder to get Wublins are now worth more". Since each Wublin's diamond generation rate needs to be determined separately, many more data points are needed to have accurate figures for each Wublin's percentages.
+
+Please ''do not edit this table'' based on guesses.
+
+Please do not take this table as absolute truth either. Data collection is still underway; these numbers could be off by as much as several percentage points, particularly for Wublins with a lower number of data points.
+{|class="sortable fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+style="text-align:center"|Currency Distribution by Wublin (Any Polarity)
+!Wublin
+!data-value-type="number"|{{Coins}} Coins<br>(# samples)
+!{{Treats}} Treats<br>(# samples)
+!{{Shards}} Shards<br>(# samples)
+!{{Diamonds}} Diamonds<br>(# samples)
+!datapoints
+|-
+|[[Brump]]
+|data-sort-value="32,460"|32.46%
+|data-sort-value="31,670"|31.67%
+|data-sort-value="32,330"|32.33%
+|data-sort-value="3,530"|3.53%
+|3,795
+|-
+|[[Zynth]]
+|data-sort-value="32,120"|32.12%
+|data-sort-value="32,420"|32.42%
+|data-sort-value="32,010"|32.01%
+|data-sort-value="3,450"|3.45%
+|44,499
+|-
+|[[Poewk]]
+|32.36%
+|30.99%
+|30.48%
+|6.16%
+|584
+|-
+|[[Thwok]]
+|33.05%<br>(1,818)
+|32.<span style="text-decoration:overline">18</span>%<br>(1,770)
+|30.49%<br>(1,677)
+|4.<span style="text-decoration:overline">27</span>%<br>(235)
+|5,500
+|-
+|[[Dwumrohl]]
+|32.40%<br>(648)
+|30.00%<br>(600)
+|28.55%<br>(571)
+|9.05%<br>(181)
+|2,000
+|-
+|[[Zuuker]]
+|32.75%
+|31.25%
+|30.58%
+|5.42% 
+|1,200
+|-
+|[[Screemu]]
+|30.43%
+|33.39%
+|32.71%
+|3.47%
+|1,183
+|-
+|[[Tympa]]
+|data-sort-value="31,429"|31.429%<br>(7,866)
+|data-sort-value="31,013"|31.013%<br>(7,762)
+|data-sort-value="30,354"|30.354%<br>(7,597)
+|data-sort-value="7,204"|7.204%<br>(1,803)
+|25,028
+|-
+|[[Dermit]]<!--AimeePlaysMSM's data on left, g30m37rycr4f7's data in the middle, total on the right, datapoints in parentheses-->
+|data-sort-value="31,200"|<!--28.95% (154); 31.53% (1,261)-->31.22%
+|<!--32.52% (173); 32.73% (1,309)-->32.70%
+|<!--32.52% (173); 30.78% (1,231)-->30.98%
+|<!--6.02% (32); 4.98% (199)-->5.10%
+|<!--532; 4,000-->4,532
+|-
+|[[Gheegur]]
+|32.28%
+|31.84%
+|27.89%
+|7.98%
+|1,140
+|-
+|[[Whajje]]
+|31.80%
+|35.11%
+|27.76%
+|5.33%
+|544
+|-
+|[[Creepuscule]]
+|31.47%
+|31.36%
+|29.50%
+|7.68% 
+|912
+|-
+|[[Blipsqueak]]
+|30.96%
+|31.65%
+|32.39%
+|5.00%
+|1,880
+|-
+|[[Scargo]]
+|data-sort-value="31,390"|31.39%
+|31.63%
+|31.55%
+|5.43%
+|1,271 
+|-
+|[[Astropod]]
+|data-sort-value="31,230"|31.23%
+|32.11%
+|32.18%
+|4.48%
+|1,361
+|-
+|[[Pixolotl]]
+|30.18%
+|32.14%
+|30.59%
+|data-sort-value="7,080"|7.08%
+|3,419
+|-
+|[[Bona-Petite]]
+|data-sort-value="31,420"|31.42%
+|31.28%
+|29.79%
+|7.50%
+|2,212
+|-
+|[[Maulch]]
+|30.14%
+|32.27%
+|30.91%
+|6.69%
+|1,032
+|-
+|[[Fleechwurm]]
+|30.31%
+|33.04%
+|30.22%
+|6.43%
+|1,135
+|-
+|[[Wubbox]]
+|27.06%
+|32.34%
+|29.36%
+|11.24%
+|436
+|-
+|[[Monculus]]
+|31.65%
+|31.94% 
+|31.56%
+|4.85%
+|13,646
+|-
+|[[Rare Brump]]
+|33.20%
+|31.15% 
+|32.95%
+|2.70%
+|1,557
+|-
+|[[Rare Zynth]]
+|31.60%
+|32.55%
+|31.99%
+|3.86%
+|1,788
+|-
+|[[Rare Poewk]]
+|29.40%<br>(575)
+|32.00%<br>(626)
+|33.13%<br>(648)
+|5.47%<br>(107)
+|1,956
+|-
+|[[Rare Thwok]]
+|30.27%
+|32.50%
+|32.30% 
+|4.93%
+|1,480
+|-
+|[[Rare Dwumrohl]]
+|31.56%
+|28.94%
+|30.39%
+|9.11%
+|1,109
+|-
+|[[Rare Zuuker]]
+|
+|
+|
+|
+|
+|-
+|[[Rare Screemu]]
+|50%<br>(2)
+|25%<br>(1)
+|TBD<br>(0)
+|25%<br>(1)
+|4
+|-
+|[[Rare Tympa]]
+|31.50%
+|31.23%
+|29.66%
+|7.61%
+|762
+|-
+|[[Rare Dermit]]
+|20%<br>(1)
+|40%<br>(2)
+|40%<br>(2)
+|TBD<br>(0)
+|5
+|-
+|[[Rare Gheegur]]
+|
+|
+|
+|
+|
+|-
+|[[Rare Whajje]]
+|29.76%
+|32.76%
+|32.83%
+|4.64%
+|1,465
+|-
+|[[Rare Creepuscule]]
+|
+|
+|
+|
+|
+|-
+|[[Rare Blipsqueak]]
+|33.95%<br>(220)
+|29.32%<br>(190)
+|34.10%<br>(221)
+|2.62%<br>(17)
+|648
+|-
+|[[Rare Scargo]]
+|60%
+|
+|20%
+|20%
+|5
+|-
+|[[Rare Astropod]]
+|
+|
+|
+|
+|
+|-
+|[[Rare Pixolotl]]
+|
+|100%<br>(1)
+|
+|
+|1
+|-
+|[[Rare Bona-Petite]]
+|
+|
+|
+|
+|
+|-
+|[[Rare Maulch]]
+|
+|
+|
+|
+|
+|-
+|[[Rare Fleechwurm]]
+|
+|
+|
+|
+|
+|-
+|[[Rare Wubbox]]
+|28.57%
+|33.57%
+|27.86%
+|10%
+|140
+|-
+|[[Rare Monculus]]
+|data-sort-value="32,900"|~32.9%<br>(77)
+|~30.8%<br>(72)
+|~31.6%<br>(74)
+|~4.7%<br>(11)
+|234 (and counting)
+|-
+|[[Epic Brump]]
+|
+|100%
+|
+|
+|1
+|-
+|[[Epic Zynth]]
+|100%
+|
+|
+|
+|1
+|-
+|[[Epic Poewk]]
+|
+|
+|
+|
+|
+|-
+|[[Epic Thwok]]
+|
+|
+|
+|
+|
+|-
+|[[Epic Dwumrohl]]
+|
+|
+|
+|
+|
+|-
+|[[Epic Zuuker]]
+|
+|
+|
+|
+|
+|-
+|[[Epic Tympa]]
+|
+|
+|
+|
+|
+|-
+|[[Epic Dermit]]
+|
+|
+|
+|
+|
+|-
+|[[Epic Gheegur]]
+|
+|
+|
+|
+|
+|-
+|[[Epic Blipsqueak]]
+|
+|
+|
+|
+|
+|-
+|[[Epic Bona-Petite]]
+|
+|
+|
+|
+|
+|-
+|[[Epic Maulch]]
+|
+|
+|
+|
+|
+|-
+|[[Epic Fleechwurm]]
+|
+|
+|
+|
+|
+|-
+|[[Epic Monculus]]
+|
+|
+|
+|
+|
+|}
+
+===Collection Strategies===
+Depending on how often you collect from the Wublins and the Polarity of the Wublins, you get a different average amount of collections per day.
+{|class="article-table"
+!rowspan="2" style="background-color:#031270;"|Full<br>Negative<br>Polarity
+!Collect every
+|12 hours
+|9 hours
+|8 hours
+|6 hours
+|4 hours
+|3 hours
+|2 hours
+|1 hour
+|1 sec
+|-
+!Collections<br>per Day
+|1.333
+|1.422
+|1.5
+|
+|
+|
+|
+|
+|2
+|-
+!rowspan="2" style="background-color:#010938;"|Half<br>Negative<br>Polarity
+!Collect every
+|12 hours
+|9 hours
+|8 hours
+|6 hours
+|4 hours
+|3 hours
+|2 hours
+|1 hour
+|1 sec
+|-
+!Collections<br>per Day
+|1.6
+|1.58
+|1.636
+|
+|
+|
+|
+|
+|2.333
+|-
+!rowspan="2" style="background-color:#000000"|Neutral Polarity
+!Collect every
+|12 hours
+|9 hours
+|8 hours
+|6 hours
+|4 hours
+|3 hours
+|2 hours
+|1 hour
+|1 sec 
+|-
+!Collections<br>per Day
+|2
+|1.778
+|1.8
+|2
+|2.25
+|2.28
+|2.4
+|2.53
+|2.667
+|-
+! rowspan="2" style="background-color:#390000" |Half<br>Positive<br>Polarity
+!Collect every
+|12 hours
+|9 hours
+|8 hours
+|6 hours
+|4 hours
+|3 hours
+|2 hours
+|1 hour
+|1 sec 
+|-
+!Collections<br>per Day
+|2
+|2.03
+|2
+|2.133
+|
+|
+|
+|
+|3
+|-
+! rowspan="2" style="background-color:#730100" |Full<br>Positive<br>Polarity
+!Collect every
+|12 hours
+|9 hours
+|8 hours 
+|6 hours
+|4 hours
+|3 hours
+|2 hours
+|1 hour 
+|1 sec
+|-
+!Collections<br>per Day
+|2
+|2.37
+|2.25
+|2.29
+|
+|
+|
+|
+|3.333
+|}
+
+==Known Bugs==
+
+*In the initial release of the Wublins, pressing the [[Biggify]] icon of awoken Wublin and pressing cancel caused the Wublin to display additional options that could not be accessed normally. This bug was corrected on March 29th, 2016.
+**One of these options was the ability to feed it, which cost 2,000,000 food and did not seem to have any effect on the Wublin -- its level, seen only via the glitch, stayed at 1 and the level progress bar remained empty.
+*Beginning August 29, 2017, you can now purchase and place decorations on Wublin Island. Some decorations cause a Wublin to get "happy" (that is, hearts float off of the Wublin) when placed within proximity of the Wublin. Whether this is a glitch or does in fact increase the Wublin's happiness level is unknown. It is also unknown what effect, if any, a Wublin's happiness level has on their currency production.<ref>Note that this glitch happened several years before [[Polarity]] was a feature.</ref> The decorations that cause this effect are [[Digger]], [[Toob]], [[Ambered Thing]], and [[Tub Fountain]].
+**Those decorations mentioned above are the decorations liked by the [[Wubbox]], who arrived at Wublin Island at around the same time.
+*Prior to August 29, 2017, it was also possible to display the Wublin's supposed [[likes]], which were the same for all of the Wublins: Digger, Toob, and Ambered Thing, as well as the "[[Mystery Likes|mystery like]]" icon.  One could seem to buy the decorations from the page of likes, and place them on the island.  However, no coins were spent when "buying" one, and after the decoration was placed, it couldn't be selected again.  When one left the island, all the decorations disappeared. Strangely, the Wublin's likes were the same as the Wubbox's likes; if the Mystery Like was Tub Fountain, that is. 
+**Tapping out of the Monster made the glitch disappear.
+
+[[File:The wublin bug..jpg|thumb|The Wublin Bug.]] 
+*On March 5th, 2021, following a maintenance check (specifically on March 5th 12am EST), filling Wublins with diamonds incorrectly costed 0 diamonds. This allowed people to fill many Wublins for free. This glitch only took 6 hours to get fixed. This bug may be regarded to be the most game-breaking bug in MSM history, due to the fact that it allowed players to fill up their entire [[Wublin Island]] very quickly, including Wublins that are difficult to obtain, like [[Dwumrohl]].  [[Big Blue Bubble Inc.|BBB]] never removed Wublins obtained in this manner or otherwise punished any players who abused the bug, and they never mentioned it after.
+**The bug was fixed on around March 5th, 2021, at 10am EST.
+*Currently, there is an issue where if you fill some or all of the Rare eggs of your potential-unlocked Wublins with diamonds, your diamonds will not be taken and the “Evolve” button will not do anything other than to display a regular Monster GUI, and the ability to unmute the Wublin.
+
+==Gallery==
+<gallery>
+My Singing Monsters - Wublin Island
+Wublin Facts Promo.gif
+Wublin Facts Promo 2.gif
+Wublin Facts Promo 3.gif
+Wake the Wublins.png|alt=Are you ready to #WakeUpTheWublins ?|Are you ready to #WakeUpTheWublins ?
+Zynth Teaser.png|Don't mean to bug you, but #WakeUpTheWublins!
+Thwok Teaser.png|It's all about that Bass.....#WakeUpTheWublins
+Completed Wublin Zapping Message.png|Zap to Wublin message
+Expired Collection Icon.png|The expired Wublin icon
+Creator of the Wublins.png|Creator of the Wublins reveal
+Unlock Button.png|Unlock Button for Variant Wublins
+Rare Wublins Wordmark.png|Rare Wublins Wordmark
+Epic Wublins Wordmark.png|Epic Wublins Wordmark
+Sticker 44 (Stick(l)er for Detail).png|Sticker 44 (Stick(l)er for Detail)
+Sticker 49 (Stick(l)er for Detail).png|Sticker 49 (Stick(l)er for Detail)
+Sticker 56 (Stick(l)er for Detail).png|Sticker 56 (Stick(l)er for Detail)
+Sticker 136 (Stick(l)er for Detail).png|Sticker 136 (Stick(l)er for Detail)
+Sticker 167 (Stick(l)er for Detail).png|Sticker 167 (Stick(l)er for Detail)
+</gallery>
+
+==Notes==
+[[file:Potential wubbox wublin.png|thumb|right|My Singing Monsters teasing the Wubbox.]] 
+*Five more Monsters were added to Wublin Island than initially planned. This is because the composer of Wublin Island, Dave Kerr, felt like the song wasn't finished. (Confirmed via a question during Blake at Stake's Creator Experience.)
+*If a fully zapped and awoken Wublin is sold and then bought back, it will not revert to an empty statue. However, if a Wublin is sold and bought back, but is only partially filled, its inventory will be completely empty upon being bought back.
+**If a partially filled Rare Wublin is sold and then bought back, it will start singing again with its Rare inventory emptied. Wublins with their potential unlocked that are able to be bought back still count towards limit of three of each Rare Wublin.
+*In previous versions of MSM, the [[Wublins]] inventory showed separate "slots" for each egg.
+*Prior to April 5, 2023, all Wublins generated diamonds at the same rate of 7%.
+*The first five Wublins released each represent a different instrument type: [[Brump]] is vocal, [[Zynth]] is a synthesizer, [[Poewk]] is a wind instrument, [[Thwok]] is a string instrument, and Dwumrohl is percussion.
+*Starting with Zuuker, a new Wublin was released on the last Friday of every month, ending when Wubbox was added to Wublin Island. The exceptions to this were [[Tympa]], Blipsqueak, and Scargo.
+*In the Wubbox discount on April 9th, 2016, it shows Wubbox having an interview on the Wublins. [https://www.facebook.com/MySingingMonsters/photos/a.282855425149137.49453.277649252336421/766173936817281/?type=3&theater On this image in Facebook], the caption states that when asked who made the Wublins, Wubbox merely shrugged. However, there appear to be (inactive) Wublins in the background of the picture, indicating some sort of connection.
+**Later, on May 21st, 2016, [https://twitter.com/SingingMonsters/status/734096677792055296 this] post revealed many faces of Wubbox, including the "sneaky" face, which is what Wubbox had when it shrugged.
+**On August 30, 2017, it was revealed that Wubbox is the creator of the Wublins in an update that added it to Wublin Island.
+*A GIF file was found on Facebook about some monster research of the first 5 Wublins. The GIF file can be found [https://giphy.com/gifs/video-games-fun-3o7WTPlyjTB2IkQ0IU here], and can be split into its component frames by using certain programs or websites.
+*The Wublin to currently require the most eggs in order to be woken up is [[Dwumrohl]], who takes 14 days (or 2 weeks) to collect 72 eggs.
+**The Wublin to currently require the least eggs in order to be woken up is [[Brump]], who takes 2 days to collect 8 eggs.
+**However, Zynth only consumes 6 eggs, but has a 3-day time limit.
+*Even though there is no Castle on Wublin Island, and no Bed Counter on the Island Select Screen, all Wublins appear to take up 1 bed according to the [[Fabled Book of Monsters]].
+*The Wublins do not have levels and do not require [[feeding]], unlike [[Wubbox]].
+*Beginning on August 29, 2017, you can now buy multiple Wublins of the same type.
+*Thwok is the only string-based Wublin.
+*All of the Wublins require only Natural Monsters, although the Epic forms also require Fire Monsters as well.
+*All of the Rare Wublins require Rare versions of the eggs used for their respective Common counterparts, and require about one-third the number of eggs.
+*Zapping a monster to a Wublin will give the same [[Experience|XP]] as if you had placed the monster on the island.
+*The most common Monster used by the Wublins is [[T-Rox]], used 45 times across all the Wublins. 
+**The least used Monster is [[Pango]], used only twice.
+*The Monster used for the least Wublins is [[Potbelly]], only being used for [[Dwumrohl]]. 
+**The Monster used for the most Wublins is [[Shellbeat]], which is needed for nine Wublins.
+*The Wublins don't remember anything from before they receive the Spark of Life and awaken as they are technically just statues and don't exist as beings yet, simply just being works of art. 
+**In the moment of awakening, the Wublins first feel a massive surge of electricity that immediately jump-starts their desire to make music. This can be thought as being similar to jump-starting a car.
+*The Wublins’ sleeping animations look exactly like their statues. The only 2 slight exceptions are Poewk and Scargo, as Poewk’s pipes are in the ground in its statue form, and Scargo’s arms are tucked into its shell in its statue form.
+*The Wublins and their Rare counterparts share the same polarities. For example, Brump positively affects Poewk, and [[Rare Brump]] positively affects [[Rare Poewk]].
+*An early name for the Wublins was "Ampires." It was changed to "Wublins" when the Monster-Handlers liked Brump saying, "Wake up the Wublins."<ref>https://www.youtube.com/live/a7bVZYKoxyc?feature=shared&t=3010</ref> 
+*Like the [[Seasonal Monsters|Epic Seasonal Monsters]] and [[Mythical Monsters|Epic Mythical Monsters]], the Epic Wublins have their own unique animations unlike their Common and Rare counterparts.
+*The fill price for the Epic Wublins used to be 170 {{Diamonds}} per egg, but it was changed to 200 {{Diamonds}} on May 7th, 2025.
+*There is a strategy for gathering boatloads of [[Currency]] involving "farming" Wublins by filling many of one kind. Typically done with a Wublin that is 2x2, although it is possible with 3x3 Wublins. On April 5th, Zynth farms (which were by far the easiest and most popular at the time) were severely nerfed. That same update allowed other Wublins like [[Pixolotl]] and Tympa to be farmed more effectively, now taking up less grid space than they did before.
+*The [[Goal]] rewards for placing the common Wublins give the same amount of [[Experience]] as their coin costs (ex. Brump's goal grants 2,000 {{XP}} as Brump only costs 2,000 {{coins}}).
+
+==References==
+<references />
+{{Navbox Monsters|Supernatural}}
+[[ru:Вублины]]
+[[Category:Supernatural Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:Classes]]

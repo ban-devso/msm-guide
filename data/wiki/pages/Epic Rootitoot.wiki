@@ -1,0 +1,166 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Plant
+|element2                 = Water
+|element3                 = Fire
+|class                    = Epic
+|subclass                 = Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2022-05-25
+|release version          = 3.5.0
+|available                = Level 9
+|island(s)                = {{IslandsList|Psychic Island|Amber Island|Mirror Psychic Island}}
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Bonkers|Floogull|Flowah|Candelavra|Tring|Spatial Sapling|Saggle Tree|Smunkit}}
+|buying price gem         = 750
+|unlock price key         = 7
+|unlock price relic       = 24
+|selling price coin       = 562,500
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 18,000
+|costumes                 = {{CostumesList|Doctor Zay-uss}}
+|monster names            = {{List|infobox=True|Abnaki|Eramosa|Jemseg|Kenebek|Pungo|Russit|Shepody|Tolaas|Ulla|Yookhon}}
+|first discovered         = AimeePlaysMSM
+|regular version          = {{Imagelink|Rootitoot}}
+|rare version             = {{Imagelink|Rare Rootitoot}}
+}}
+{{Quote|After learning that certain starchy tubers could electrochemically power a light bulb, the knowledge 'galvanized' a sharp-toothed and sprout-footed variety of [[Rootitoot]] into coming up with a way to utilize all the extra energy within. After the [[Fire Monsters|Fire Monster]] balanced all the positives and negatives, it constructed some bionic appendages worthy of the [[Epic Monsters|Epic]] designation. Now it can better serve all the other Monsters at its next soirée; let them eat Cake, as they say… Come again? You want another [[Treats|Big Salad]] or two?! Well, at least the Monster has the arm room now.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Psychic Island]] and [[Amber Island]]. It was added alongside [[Spurrit]] on May 25th, 2022, during [[version 3.5.0]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Rooba]] and [[Oaktopus]]. By default, its breeding time is 1 day and 11 hours long. As a Fire Triple-Elemental, {{PAGENAME}} has a fairly high Coin production, though [[Gloptic]] is recommended. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Rootitoot]] or a [[Rare Rootitoot]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 11 hours long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Rooba|Oaktopus}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Bonkers|9|{{LikesIslands|Psychic Island}}|Floogull|9|{{LikesIslands|Amber Island}}|Flowah|9|{{LikesIslands|Amber Island}}|Candelavra|9|{{LikesIslands|Amber Island}}|Tring|9|{{LikesIslands|Amber Island|mystery=true}}|Spatial Sapling|21|{{LikesIslands|Psychic Island}}|Saggle Tree|8|{{LikesIslands|Psychic Island}}|Smunkit|11|{{LikesIslands|Psychic Island|mystery=true}}}}
+
+''Note: {{PAGENAME}} only likes [[Flowah]] on Amber Island, and not on Psychic Island. Also, on Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|{{PAGENAME}}|Doctor Zay-uss|Echoes of Eco}}||35 {{Diamonds}}||65,625 {{Coins}}<br>1 {{Relics}}||April 15th, 2026<br>{{Version|5.3.2}}
+|}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Psychic Island====
+{{IncomeTable|Coins
+|21|26|31|36|42|10,674
+|33|41|49|57|66|16,773
+|51|63|76|89|102|25,922
+|67|83|100|117|134|34,309
+|83|103|124|145|166|42,696
+|99|123|148|173|198|51,083
+|115|143|172|201|230|59,470
+|133|166|199|232|266|68,619
+|149|186|223|260|298|77,006
+|165|206|247|288|330|85,393
+|181|226|271|316|362|93,780
+|197|246|295|344|394|102,167
+|215|268|322|376|430|111,316
+|231|288|346|404|462|119,703
+|247|308|370|432|494|128,202
+|259|323|388|453|518|134,612
+|269|336|403|470|538|139,943
+|277|346|415|484|554|143,945
+|283|353|424|495|566|146,881
+|286|357|429|500|572|148,497
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.46|3.08|3.69|4.31|4.92|3
+|2.64|3.30|3.96|4.62|5.28|3
+|2.73|3.42|4.10|4.79|5.46|3
+|2.82|3.53|4.23|4.94|5.64|3
+|2.93|3.66|4.40|5.12|5.85|3
+|3.03|3.80|4.55|5.31|6.06|4
+|3.14|3.92|4.71|5.49|6.27|4
+|3.24|4.05|4.86|5.67|6.48|4
+|3.36|4.20|5.04|5.88|6.72|4
+|3.47|4.34|5.21|6.06|6.93|4
+|3.59|4.49|5.39|6.28|7.18|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|5
+|3.98|4.97|5.97|6.97|7.96|5
+|4.13|5.16|6.2|7.23|8.26|5
+|4.26|5.32|6.39|7.45|8.52|5
+|4.41|5.51|6.61|7.72|8.82|5
+|4.58|5.72|6.87|8.02|9.16|5
+|4.73|5.91|7.09|8.28|9.46|5
+|4.89|6.11|7.34|8.56|9.78|5
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Dwumrohl|1|Epic Astropod|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicRootitootIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicRootitoot.gif|[[Mute]]d Epic Rootitoot
+EpicRootitootEvolution.gif|[[Evolution]] animation
+Epic Rootitoot Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Rootitoot Release Promo.jpg|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Pop Quiz - Epic Rootitoot (5.13.23).jpg|Epic Rootitoot presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*In {{PAGENAME}}'s description, 'Let them eat Cake' is a reference to a quote in the French Revolution spoken by a 'great princess' upon being told that the peasants had no bread.
+*{{PAGENAME}} is based on a potato, as referenced in its bio.
+**It is also a reference to a potato battery.
+*{{PAGENAME}} is currently the only Epic Monster to like the [[Saggle Tree]].
+
+{{Navbox Monsters|Fire|Triple|Epic}}
+[[ru:Корнедуд#Эпический]]
+[[Category:Triple Element Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Epic Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Psychic Island]]
+[[Category:Fire Element]]
+[[Category:Plant Element]]
+[[Category:Water Element]]
+[[Category:Amber Island]]
+[[Category:3 Beds]]
+[[Category:Fire Monsters]]
+[[Category:Monsters with Costumes]]

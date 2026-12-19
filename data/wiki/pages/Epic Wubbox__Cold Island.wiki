@@ -1,0 +1,132 @@
+{{Infobox Monster
+|title               = Epic Wubbox
+|subtitle            = Cold Island
+|image               = <gallery>
+Epic Wubbox (Cold Island).png|Active
+Epic Wubbox Inactive (Cold Island).png|Inactive
+</gallery>
+|egg                  = {{Egg|Epic Wubbox|Cold Island}}
+|msm portrait         = Epic Wubbox (Cold Island)
+|release date         = 2021-12-08
+|release version      = 3.3.3
+|available            = Level 20
+|island(s)            = {{IslandsList|Cold Island|Mirror Cold Island}}
+|beds required        = 10
+|element1             = Electricity
+|class                = Epic
+|subclass             = Supernatural
+|size                 = 4 x 4
+|breeding time        = N/A
+|enhanced time        = N/A
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Strombonin|Star Rocks (Cold Island)|Flappy Flag|Cold Globe}}
+|selling price coin   = '''Inactive:''' 2,500
+|placement xp         = 375
+|buying price gem     = 1
+|selling price coin 2 = '''Active:''' 3,490,000
+|monster names        = {{List|infobox=True|Aglooli|Cailley|Etyi|Fyorde|Hrimf|Iceonox|Iliamna|Kodiak|Kopak|Losks|Moroz|Wasset|Wubdigo|Yukiona}}
+|first discovered     = N/A
+|previous             = {{Imagelink|Epic Wubbox|Plant Island|island=Plant Island}}
+|next                 = {{Imagelink|Epic Wubbox|Air Island|island=Air Island}}
+}}
+{{Quote|Could it be? It is! It's the Epic Wubbox! This is what happens when select cubic specimens are allowed to 'ripen' in the underground vault where this species was first discovered. While still preserving its connection with the [[Electricity Element]] and acting like a neuron for its slumbering [[Colossals|Colossal]], the powered down form of this Monster has been affected by extended exposure to the ambient environment of its Island home. We're anxious to discover what it looks and sounds like, but a significant consequence of its elemental transformation is the selection of Monsters required to power it up...
+
+This Monster is the pickiest of them all! Neither Commons nor Rares will suffice - only [[Natural Monsters|Natural]] [[Epic Monsters|Epics]] can be boxed within it.|Inactive Bio}}
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show Active Bio" data-collapsetext="Hide Active Bio">
+<br>
+{{Quote|The Epic Wubbox is the antithesis of the [[Rare Wubbox|Rare]] variant, who traveled abroad and became more in step with the technologies and forms of communication of the human world. Instead, it communes more deeply with its host [[Colossals|Colossal's]] Elemental affiliation than any of its cousins, which is reflected both in its appearance and in its musical performance. The [[Epic Monsters|Epics]] who shrunk down and are now living inside it attest that the virtual world of [[the Playground]] has never been more enjoyable, with a slew of endlessly entertaining Monster games to choose from. Wouldn't it be neat if we could somehow experience the fun and friendly competition of a [[My Singing Monsters Playground|Wubbox's Playground]] ourselves? We wonder...|Active Bio}}
+</div>
+
+==Description==
+The '''Cold Island Epic Wubbox''' is a variant of Epic Wubbox obtained on [[Cold Island]]. It was added on December 8th, 2021, during [[version 3.3.3]]. It is purchased in the Market for 1 Diamond ({{Diamonds}}). When placed, it is placed as its Box form, which is activated by boxing all required [[Epic Monsters]].
+
+Epic Wubbox has a decent Coin production, comparable to a [[Ethereal Monsters|Rarethereal]] when collecting once per day, or to a Common Ethereal Monster when collecting twice per day. Its maximum income is the highest of any Monster, taking more than a day to reach at 100% happiness. Due to its large size and increased bed count, it is less efficient compared to its [[Wubbox|Common]] and especially its [[Rare Wubbox|Rare]] counterparts, it is not recommended for farming Coins.
+
+At level 15, the Cold Island Epic Wubbox can be placed on [[Gold Island]], where it becomes a [[Epic Wubbox/Gold Island|Gold Island Epic Wubbox]].
+
+==Song==
+Audio Sample: [[File:Epic_Wubbox_(Cold) Memory Sample.mp3]]
+
+Instrument: Timpani, chime, distorted baritone saxophone
+
+Similar to on Plant Island, Epic Wubbox makes percussive sounds, but on this Island, it makes a chime/jingle bell sound. It also plays a timpani drum, and its synth growls stay the same. It also makes a whooshing sound, that sounds similar to a car engine starting up; but failing to do so.
+
+{{VSTHeader}}
+;Synth Growl
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library<br>
+Path: Band > Horns<br>
+Preset: Baritone Sax
+
+;Clap
+VST: PLAY/Opus<br>
+Sound library: EastWest Stormdrum 2<br>
+Path: Woods and Shakers<br>
+Preset: Clacks
+
+;Ice Cracking
+Sample pack: Boom Library - Destruction<br>
+Path: Construction Kit<br>
+Sample used: ICE CRACK Freezing Rain Short
+
+;Bass Drum
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Drums<br>
+Preset: 32in Gretsch Bass Drum
+
+;Wind Chimes
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Metals<br>
+Preset: Spectrasound Mark Tree
+
+;Effects (Synth Growl)
+VST: kHs Ring Mod
+
+The samples used for the rest of Cold Island Epic Wubbox's sounds have not yet been found.
+
+==Activation==
+:''See [[Epic Wubbox#Activation]].''
+
+==Likes==
+{{MonsterLikes|Epic Wubbox|Strombonin|9||Star Rocks|12||Flappy Flag|9||Cold Globe|16|{{LikesIslands|mystery=true}}|starrocks=Cold Island}}
+
+==Statistics==
+:''See [[Epic Wubbox#Statistics]].''
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicWubboxIdle (Cold Island).gif|[[Idle Animations|Idle animation]]
+MutedEpicWubbox (Cold Island).gif|[[Mute]]d Epic Wubbox
+EpicWubboxPoweringUp (Cold Island).gif|[[Activating|Powering Up]]
+Epic Wubbox Discovery Screen (Cold Island).png|[[Discovery Screens|Discovery Screen]]
+Sticker 145 (Sticker Symphony).png|Sticker 145 (Sticker Symphony)
+Cold Island Epic Wubbox Release Promo.jpg|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Epic Wubbox (Cold Island) Portrait (Old).png|Old Memory Game Icon
+Epic Wubbox Wordmark (Cold Island).png|Wordmark
+</gallery>
+
+==Notes==
+*Cold Island Epic Wubbox shares its Memory Game sound with Plant Island Epic Wubbox.
+*When Cold Island Epic Wubbox debuted on Cold Island, there was a bug where Epic Wubbox's egg in the [[Nursery]] would be replaced with a red box with the Epic Monster egg shimmer overlaid on top of it. Similarly, when it was released on Water and Earth Island, its egg was also bugged. It was fixed shortly after. This also happened with [[Epic Thrumble]].
+*On release, Epic Wubbox's Cold Island [[Monster Portraits|Portrait]] had a violet jewel on its head. This isn't seen in-game, and it was quickly changed.
+*Epic Wubbox is the fifth Monster on [[Cold Island]] to have two tracks. The first is [[Mammott]], the second is the [[Dipsters]], the third is [[Tawkerr]], and the fourth is [[Maggpi]].
+
+{{Navbox Monsters|Supernatural|Epic|Wubbox}}
+[[Category:Electricity Element]]
+[[Category:Epic Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Cold Island]]
+[[Category:4x4 Sized Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Instrumental Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Коробас#Эпический]]

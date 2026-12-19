@@ -1,0 +1,158 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = <gallery>
+Epic PongPing.png|Idle
+Epic PongPing (Playing).png|Playing
+</gallery>
+|element1                 = Plant
+|element2                 = Earth
+|element3                 = Cold
+|element4                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2025-02-26<br>2025-03-05 (first breedability)
+|release version          = 4.7.1
+|available                = Level 9
+|island(s)                = {{IslandsList|Faerie Island|Amber Island|Mirror Faerie Island}}
+|beds required            = 4
+|size                     = 3 x 3
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|breeding                 = {{BreedingCombosInfobox}}
+|likes                    = {{LikesList|Stogg|Bisonorus|Floogull|Incisaur|Miniature Island Complex|Piney Tree|The Thunker}}
+|buying price gem         = 1,250
+|unlock price key         = 8
+|unlock price relic       = 24
+|selling price coin       = 937,500
+|selling price relic      = '''Amber:'''<br>25
+|placement xp             = 180,000
+|monster names            = {{List|infobox=True|Chaktiid|Chaeroll|Eadirul|Hadruru|Koroopi|Leius|Metruz|PomuPomu|Porpia|Yapong}}
+|first discovered         = Squid
+|regular version          = {{Imagelink|PongPing}}
+|rare version             = {{Imagelink|Rare PongPing}}
+}}
+{{Quote|Epic PongPing is a renowned sorcerer feared by many for its proficiency in the 'dark arts.' If only other Monsters understood that this particular school of spellcasting is only useful for turning the lights off when you leave a room! The Epic channels its magical power through its two paddles made of its excess brain matter. The spell resonates into existence upon striking the Monster's inflatable cheeks, snuffing out nearby candles and blacking out all light in an instant. Once the lights are off, Epic PongPing can finally feel at home and reminisce about the cool, dark caves where it learned its first spell from a mysterious mentor. In the privacy of the dark, it is free to practice its twin hobbies of physical fitness and song in peace.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quad-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] found on [[Faerie Island]] and [[Amber Island]]. It was added alongside [[Rare Denchuhs]] on February 26th, 2025, during [[version 4.7.1]], though it was first made available on Faerie Island on March 5th, 2025. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Pladdie]] and [[Floot Fly]]. By default, its breeding time is 1 day and 23 hours long. {{PAGENAME}} has the best Coin production on Faerie Island, with a rate comparable to [[Rare Tuskski]] (though Rare Tuskski takes up more Beds). Also note that Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[PongPing]] or a [[Rare PongPing]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 23 hours long. {{PAGENAME}} has a high Relic production compared to other Monsters on Amber Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Pladdie|Floot Fly|note=Can also result in a [[Ffidyll]] or a [[Rare Ffidyll]] if either are available.}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+===Availability===
+{{Availability|Fire Expansion}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Stogg|9||Bisonorus|9|{{LikesIslands|Amber Island}}|Floogull|9|{{LikesIslands|Amber Island}}|Incisaur|9|{{LikesIslands|Amber Island|mystery=true}}|Miniature Island Complex|15|{{LikesIslands|Faerie Island}}|Piney Tree|13|{{LikesIslands|Faerie Island}}|The Thunker|30|{{LikesIslands|Faerie Island|mystery=true}}}}
+
+''Note: On [[Amber Island]], all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Faerie Island====
+{{IncomeTable|Coins
+|23|28|34|40|46|35,931
+|36|45|54|63|72|56,463
+|56|70|84|98|112|87,261
+|74|92|111|129|148|115,492
+|92|115|138|161|184|143,724
+|110|137|165|192|220|171,955
+|128|160|192|224|256|200,187
+|148|185|222|259|296|230,985
+|166|207|249|290|332|259,216
+|184|230|276|322|368|287,448
+|202|252|303|353|404|315,679
+|220|275|330|385|440|343,911
+|240|300|360|420|480|374,709
+|258|322|387|451|516|402,940
+|276|345|414|483|552|431,549
+|290|362|435|507|580|453,127
+|302|377|453|528|604|471,071
+|310|387|465|542|620|484,543
+|316|395|474|553|632|494,428
+|320|400|480|560|640|499,867
+}}
+
+====Amber Island====
+{{IncomeTable|Relics
+|2.94|3.68|4.41|5.15|5.88|4
+|3.15|3.95|4.73|5.52|6.30|4
+|3.26|4.07|4.89|5.70|6.51|4
+|3.38|4.22|5.07|5.91|6.75|4
+|3.50|4.37|5.25|6.12|6.99|4
+|3.62|4.52|5.43|6.33|7.23|4
+|3.74|4.67|5.61|6.54|7.47|4
+|3.87|4.85|5.81|6.78|7.74|5
+|4.01|5.01|6.02|7.01|8.01|5
+|4.14|5.18|6.21|7.25|8.28|5
+|4.29|5.37|6.44|7.52|8.58|5
+|4.44|5.55|6.66|7.77|8.88|5
+|4.61|5.76|6.91|8.06|9.21|5
+|4.76|5.94|7.14|8.32|9.51|5
+|4.92|6.15|7.38|8.61|9.84|5
+|5.10|6.38|7.65|8.93|10.20|5
+|5.28|6.60|7.92|9.24|10.56|6
+|5.46|6.83|8.19|9.56|10.92|6
+|5.66|7.07|8.49|9.90|11.32|6
+|5.85|7.32|8.78|10.25|11.70|6
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Tympa|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicPongPingIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicPongPing.gif|[[Mute]]d Epic PongPing
+EpicPongPingEvolution.gif|[[Evolution]] animation
+Epic PongPing Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic PongPing Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Epic PongPing Concept Art.png|Concept art
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was the first Epic Quad-Element Fire Monster to not have the {{Air}}[[Air Element]] and the last one to not have the {{Water}}[[Water Element]].
+*{{PAGENAME}} is the second non-Seasonal Epic to share its breeding combination with a Common and a [[Rare Monsters|Rare]] [[Seasonal Monsters|Seasonal]], with the first being [[Epic Mammott]] on [[Shugabush Island]].
+*Epic PongPing has the highest coin cap out of any quad monster.
+
+{{Navbox Monsters|Fire|Quad|Epic}}
+[[Category:Fire Monsters]]
+[[Category:Quad Element Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Faerie Island]]
+[[Category:Plant Element]]
+[[Category:Earth Element]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Amber Island]]
+[[Category:4 Beds]]
+[[ru:ПонгПинг#Эпический]]

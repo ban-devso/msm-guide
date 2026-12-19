@@ -1,0 +1,268 @@
+{{MonsterTabs|Battle|DoF}}
+{{Infobox Monster
+|title               = Drumpler
+|image               = Drumpler.png
+|element1            = Earth
+|element2            = Cold
+|class               = Natural
+|egg                 = {{Egg|Drumpler}}
+|msm portrait        = Drumpler
+|release date        = 2012-09-04
+|release version     = 1.0.0
+|island(s)           = {{IslandsList|Plant Island|Air Island|Earth Island|bbli$zard Island|The Colossingum|Gold Island|Faerie Island|Tribal Island|Composer Island|Mirror Plant Island|Mirror Air Island|Mirror Earth Island|Mirror Faerie Island}}
+|available           = Level 7
+|beds required       = 2
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Noggin|bb$kinbash|Eerie Remains|Stritch Skin|Smunkin Patch}}
+|liked by            = {{LikesList|Noggin|Rare Drumpler}}
+|buying price gem    = 30
+|buying price gem 2  = '''bbli$zard:'''<br>300
+|buying price gem 3  = '''Colossingum:'''<br>35
+|buying price coin 4 = '''Composer:'''<br>4,000
+|selling price coin  = 4,250
+|selling price coin 2= '''Composer:'''<br>3,000
+|costumes            = {{CostumesList|Thingia Swag|Bionic Braces|Tomayto Tomahto|Foot of Furcorn Helm|1derland Frog|Lycan Likeness|Cherubic Cheer|Lifeguard Luxe|Forward March|Tune Up Mechanic}}
+|placement xp        = 2,125
+|monster names       = {{List|infobox=True|Armina|Blattle|Chip|Dorma|Elmoo|Hitty|Larz|Marchy|Ogrend|Orri|Sebastian|Sticks|Thwomp|Vestah|Vrenna}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Drumpler}}
+|epic version        = {{Imagelink|Epic Drumpler}}
+|dawn of fire version= {{Imagelink/DoF|Drumpler|Young}}
+|composer version    = {{Imagelink|Drumpler|Composer}}
+}}
+{{Quote|One would not expect the progeny of [[Earth Element|Earth]] and [[Cold Element|Cold]] to be an elastic creature, but the Drumpler is exactly that. Its tough abdominal hide can be stretched taut to produce sound, yet the Drumpler experiences no discomfort whatsoever.|Monster Bio}}
+
+==Description==
+'''Drumpler''' is a Double-Element Monster that is first unlocked on [[Plant Island]]. It is best obtained by breeding [[Mammott]] and [[Noggin]]. By default, its breeding time is 30 minutes long. As a Double-Elemental, Drumpler does not have a high Coin production. The [[Goals|Goal]] for placing your first Drumpler rewards the player with 2,500 Coins ({{Coins}}) and 50 Treats ({{Treats}}). Additionally, placing a Drumpler on [[Gold Island]] for the first time rewards the player with 1,000,000 Coins ({{Coins}}).
+
+==Song==
+Audio sample (Memory Game; Plant/Air/Gold Island): [[File:Drumpler Memory Sample.mp3]]
+
+Instrument: Snare drum
+
+Drumpler's contribution to an Island's song is a snare drum sound, having a different type of snare drum depending on the Island. It creates single stroke and tremolo rudiments.
+
+{{VSTHeader}}
+;Plant Island, Air Island, half of Earth Island and Gold Island
+CD-Rom/Sample Library: Best Service - Peter Siedlaczek's Advanced Orchestra<br>
+'''Complete Orchestral Collection Version:'''<br>
+Path: Complete Classical Collection > Advanced Orchestra > AO Percussion<br>
+Preset: Snare
+
+;Half of Earth Island
+VST: HALion 6<br>
+Sound library: HALion Sonic Factory<br>
+Preset: Standard Dry Kit
+
+;bbli$zard Island
+VST: PLAY/Opus<br>
+Sound library: EastWest Symphonic Orchestra<br>
+Path: Perc > Drums<br>
+Preset: 3 Snares
+
+;Faerie Island
+VST: Kontakt 6<br>
+Sound library: Kontakt Factory Library 1<br>
+Path: Orchestral > 5 - Orchestral Percussion<br>
+Preset: Snare Drums
+
+;Tribal Island
+VST: HALion<br>
+Sound library: HALion Symphonic Orchestra<br>
+Preset: Snare Combi Key
+
+==Breeding==
+'''Drumpler''' can be produced by breeding Monsters with the Elements of [[Cold Element|Cold]] and [[Earth Element|Earth]].
+{{BreedingCombo|Noggin|Mammott}}
+
+On [[bbli$zard Island]], Drumpler must either be purchased with Diamonds or teleported from a Natural Island once it reaches level 15.
+
+There is one breeding combination on bbli$zard Island if you already have a Drumpler:
+{{BreedingCombo|bbli$zard|Drumpler}}
+(May result in a [[bbdek$tr]].)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Toe Jammer|T-Rox}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare T-Rox}}
+{{UsedInBreeding/Entry|Potbelly|Clamble}}
+{{UsedInBreeding/Entry|Potbelly|Rare Clamble}}
+{{UsedInBreeding/Entry|Tweedle|PomPom}}
+{{UsedInBreeding/Entry|Tweedle|Rare PomPom}}
+{{UsedInBreeding/Entry|Kayna|Ziggurab}}
+{{UsedInBreeding/Entry|Kayna|Rare Ziggurab}}
+{{UsedInBreeding/Entry|Floot Fly|Cantorell}}
+{{UsedInBreeding/Entry|Floot Fly|Rare Cantorell}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Oaktopus|Entbrat}}
+{{UsedInBreeding/Entry|Oaktopus|Rare Entbrat}}
+{{UsedInBreeding/Entry|Quibble|Riff}}
+{{UsedInBreeding/Entry|Quibble|Rare Riff}}
+{{UsedInBreeding/Entry|Dandidoo|Quarrister}}
+{{UsedInBreeding/Entry|Dandidoo|Rare Quarrister}}
+{{UsedInBreeding/Entry|Wimmzies|Pladdie}}
+{{UsedInBreeding/Entry|Wimmzies|Rare Pladdie}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Riff|Epic Noggin}}
+{{UsedInBreeding/Entry|Quarrister|Epic Mammott}}
+{{UsedInBreeding/Entry|Pladdie|Epic Kayna}}
+{{UsedInBreeding/Entry|Bowgart|Epic Maw}}
+{{UsedInBreeding/Entry|Thumpies|Epic Furcorn}}
+{{UsedInBreeding/Entry|Congle|Epic Cybop}}
+{{UsedInBreeding/Entry|Pummel|Epic T-Rox}}
+{{UsedInBreeding/Entry|Scups|Epic Congle}}
+{{UsedInBreeding/Entry|Reedling|Epic PomPom}}
+{{UsedInBreeding/Entry|Bridg-it|Epic Ziggurab}}
+{{UsedInBreeding/Entry|Entbrat|Epic Punkleton}}
+<!-- Others -->
+{{UsedInBreeding/Entry|bbli$zard|bbdek$tr}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Drumpler|Noggin|1|{{LikesIslands|Plant Island|Air Island|Earth Island|Faerie Island}}|bb$kinbash|9|{{LikesIslands|bbli$zard Island}}|Eerie Remains|14||Stritch Skin|6||Smunkin Patch|11|{{LikesIslands|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Drumpler|Noggin||Rare Drumpler|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Drumpler|Thingia Swag}}||'''Full'''<br>37,500 {{Coins}}<br>50 {{Medals}}<br>'''Discounted'''<br>25,000 {{Coins}}||18,750 {{Coins}}||September 3rd, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Drumpler|Bionic Braces}}||'''Full'''<br>30 {{Diamonds}}<br>100 {{Medals}}<br>'''Discounted'''<br>20 {{Diamonds}}||37,500 {{Coins}}||September 4th, 2020<br>{{version|3.0.0}}
+|-
+|{{Imagelink|Drumpler|Foot of Furcorn Helm}}||'''Full'''<br>22 {{Diamonds}}<br>'''Discounted'''<br>15 {{Diamonds}}||28,125 {{Coins}}||October 25th, 2020<br>{{version|3.0.2}}
+|-
+|{{Imagelink|Drumpler|Tomayto Tomahto}}||'''Full'''<br>22 {{Diamonds}}<br>50 {{Medals}}<br>'''Discounted'''<br>15 {{Diamonds}}||18,750 {{Coins}}||July 10th, 2025<br>{{version|4.8.4}}
+|-
+|{{Imagelink|Drumpler|1derland Frog}}||Complete "Echoes of Eco" in [[Sticker Album|Sticker Symphony]]<br>or "Year 9" in [[Sticker Album|Stick(l)er for Detail]]<br>100 {{Diamonds}} afterwards||183,500 {{Coins}}||February 25th, 2026<br>{{Version|5.3.0}}
+|-
+|{{Imagelink|Drumpler|Lycan Likeness|Spooktacle}}||20 {{Diamonds}}||37,500 {{Coins}}||October 16th, 2024<br>{{version|4.5.0}}
+|-
+|{{Imagelink|Drumpler|Cherubic Cheer|Season of Love}}||20 {{Diamonds}}||37,500 {{Coins}}||January 26th, 2022<br>{{version|3.3.4}}
+|-
+|{{Imagelink|Drumpler|Lifeguard Luxe|SummerSong}}||20 {{Diamonds}}||37,500 {{Coins}}||July 12th, 2023<br>{{version|3.9.3}}
+|-
+|{{Imagelink|Drumpler|Forward March|Cloverspell}}||20 {{Diamonds}}||37,500 {{Coins}}||March 12th, 2025<br>{{version|4.7.2}}
+|-
+|{{Imagelink|Drumpler|Tune Up Mechanic}}||Redeem in the [[Mailbox]] when a big in-game error occurs||91,750 {{coins}}||September 17th, 2025<br>{{version|4.9.1}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|6|7|9|10|12|180
+|10|12|15|17|20|288
+|14|17|21|24|28|432
+|19|23|28|33|38|576
+|24|30|36|42|48|720
+|29|36|43|50|58|864
+|34|42|51|59|68|1,008
+|38|47|57|66|76|1,152
+|43|53|64|75|86|1,296
+|48|60|72|84|96|1,440
+|53|66|79|92|106|1,584
+|58|72|87|101|116|1,728
+|62|77|93|108|124|1,872
+|67|83|100|117|134|2,016
+|72|90|108|126|144|2,160
+|75|93|112|131|150|2,268
+|78|97|117|136|156|2,358
+|80|100|120|140|160|2,429
+|82|102|123|143|164|2,478
+|83|103|124|145|166|2,502
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Wublins|Tympa|24|Bona-Petite|10|Zynth|1}}
+{{ZappingEggs|Celestials|Plixie|12|Vhamp|12|Glaishur|7|Torrt|6|Galvana|5|Scaratar|4}}
+{{ZappingEggs|Adult Celestials|Adult Glaishur|3|Adult Vhamp|3|Adult Scaratar|3|Adult Torrt|3|Adult Plixie|3}}
+{{ZappingEggs|Vessels|end=True|Stogg|4|Repatillo|7|Sooza|6|Thrumble|6|Ziggurab|4|Floogull|3|Tuskski|3|Tring|4|Drummidary|3}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+DrumplerIdle.gif|[[Idle Animations|Idle animation]]
+MutedDrumpler.gif|[[Mute]]d Drumpler
+Drumpler Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+bbli$zard Island Wave 2 Promo.png|bbli$zard Island Wave 2 Promo featuring Drumpler and bbdek$tr.
+</gallery>
+
+===Stickers===
+<gallery>
+Sticker 12 (Sticker Symphony).png|Sticker 12 (Sticker Symphony)
+Sticker 26 (Sticker Symphony).png|Sticker 26 (Sticker Symphony)
+Sticker 121 (Summery Stickers).png|Sticker 121 (Summery Stickers)
+Sticker 77 (Stick(l)er for Detail).png|Sticker 77 (Stick(l)er for Detail)
+Sticker 44 (Winter Stickerland).png|Sticker 44 (Winter Stickerland)
+Sticker 64 (Winter Stickerland).png|Sticker 64 (Winter Stickerland)
+Sticker 97 (Winter Stickerland).png|Sticker 97 (Winter Stickerland)
+</gallery>
+
+===Concept Art===
+<gallery>
+Drumpler Concept Art.png|Concept Art
+Cybop and drumpler concepts.png|Cybop and Drumpler concepts
+</gallery>
+===Parodies===
+<gallery>
+Team Fortress 2 Video Game Parody.jpg|A ''[[wikipedia:Team Fortress 2|Team Fortress 2]]'' parody: Meet the Sound Engineer
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Drumpler.jpg|[[Meet the Monsters]]
+Drumpler Board Game Promo Card (Mechanic).png|Promo Card
+Drumpler Board Game Promo Card (Foot of Furcorn Helm).png|Promo Card 2
+Piñata Day.png|Piñata Day
+Pi Day.png|Pi Day
+Marching Band Day.png|Marching Band Day
+Drumpler Board Game Concept Art Promo Card 2.png|Promo Card with concept art
+Drumpler iOS sticker.gif|iOS sticker
+Monster Mythos S1E4 - Drumpler Catches.jpg|Drumpler with Food in [[Monster Mythos]]
+Drumpler (Night Cap).png|Drumpler wearing a Night cap
+Sheetmusic Drumpler Plant1.png|Sheet music
+PlayMonster Drumpler Figure.png|Unreleased PlayMonster figure
+Drumpler (bbli$zard Island Music Video).png|Drumpler, as it appeared in the [[bbli$zard Island]] music video
+</gallery>
+
+==Notes==
+*Drumpler's name could possibly be a shortened version of "drum-player." It could also be a play on the word "drummer."
+*Drumpler is the first Double-Element Monster encountered in the game.
+*The design of Drumpler's legacy Spooktacle Costume (now known as Lycan Likeness) was reworked into [[Epic Drumpler]].
+**The Costume itself would later be brought back over 10 years later during Spooktacle 2024, making it the longest gap of time between a Costume's legacy appearance and introduction as a purchasable Costume.
+*In the [[Earth Island]] remix, during PomPom's and Cybop's verses, Drumpler's second part was extended.
+*In [[Version History#Version 5.7.2|version 5.7.2]], Drumpler’s sound on [[Bbli$zard Island]] was made louder.
+
+{{Navbox Monsters|Natural|Double}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Air Island]]
+[[Category:Bbli$zard Island]]
+[[Category:Cold Element]]
+[[Category:Common Monsters]]
+[[Category:Composer Island]]
+[[Category:Double Element Monsters]]
+[[Category:Earth Element]]
+[[Category:Earth Island]]
+[[Category:Faerie Island]]
+[[Category:Gold Island]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[Category:Natural Monsters]]
+[[Category:Plant Island]]
+[[Category:Tribal Island]]
+[[ru:Ударнщик]]

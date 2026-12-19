@@ -1,0 +1,147 @@
+{{Infobox Monster
+|title               = {{PAGENAME}}
+|image               = {{PAGENAME}}.png
+|element1            = Crescendo Moon
+|class               = Rare
+|subclass            = Seasonal
+|egg                 = {{Egg|{{PAGENAME}}}}
+|msm portrait        = {{PAGENAME}}
+|release date        = 2023-07-19
+|release version     = 3.9.3
+|island(s)           = {{IslandsList|Magical Sanctum|Seasonal Shanty}}
+|available           = Level 9
+|beds required       = 1
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = {{BreedingTime}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Carillong|Leafy Sea Dragon|Babayag Tower|Hollow Log}}
+|buying price gem    = '''Sanctum:'''<br>500
+|buying price gem 2  = '''Seasonal:'''<br>625
+|selling price shard = '''Sanctum:'''<br>300
+|selling price coin 3= '''Seasonal:'''<br>375,000
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Banggo|Bwaah|Holzi|Kayu|Kiki|Lakadee|Lena|Mhaderra|Mogjae|Mutou}}
+|first discovered    = Kuma
+|regular version     = {{Imagelink|Carillong}}
+|epic version        = {{Imagelink|Epic Carillong}}
+}}
+{{Quote|While the Mon-drake Seasonals recognize and respect the 5 foundational [[Natural Monsters|Natural]] [[Elements]] of the [[Monster World]], they actually revere a different grouping of Elements they call the 5 Phases - Wood, Fire, Earth, Metal and Water. Of the Phases, Rare Carillongs are firm devotees of Wood; they prize creativity and an inquisitive mind above all else. They even carry special wooden Chimekeepers they carve themselves from the timber of the pocket dimension's forests. If ancient prophecies are to be believed, a period of prosperity for Rare Carillongs is slated to align with the rising of the next [[Crescendo Moon]].|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] [[Seasonal Monsters|Seasonal Monster]] that celebrates the [[Crescendo Moon]] season and is found on [[Magical Sanctum]] and [[Seasonal Shanty]]. It was added on July 19th, 2023, during [[version 3.9.3]]. As a Rare Seasonal Monster, it is only available at certain times across all Islands. On Magical Sanctum, it is best obtained by breeding [[Mushaboom]] and [[Roarick]]. By default, its breeding time is 1 day, 7 hours, and 45 minutes long. {{PAGENAME}} has the second highest Shard production of all Monsters on Magical Sanctum, only being out beaten by its [[Epic Carillong|Epic variant]].
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with the same combination as its Common counterpart. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}}, like all [[Seasonals]], is only available for breeding during short time periods announced in the game. It can be bred in the same way as a common [[Carillong]]. The combinations are:
+{{BreedingCombo|header=True|island=Magical Sanctum|Mushaboom|Roarick|Top}}
+{{BreedingCombo/Entry|island=Seasonal Shanty|Yool|Schmoochle|End|note=Can also result in an [[Epic Hoola]] if available}}
+
+Additionally, on [[Seasonal Shanty]], breeding [[Carillong]] with any other Monster can result in a {{PAGENAME}}. In particular:
+{{BreedingCombo|Carillong|Monculus}}
+*''Best choice, higher chance to produce Carillong''
+{{BreedingCombo|Carillong|Punkleton}}
+*''Lowest breeding time, lower chance to produce Carillong''
+
+Carillong + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in a {{PAGENAME}}. Carillong + [[Spurrit]] and Carillong + [[Gobbleygourd]] are also good combinations, but they have slightly longer waiting times compared to Carillong + Monculus.
+
+Once a {{PAGENAME}} is obtained, breeding it with a common Carillong can make it easier to breed another {{PAGENAME}}.
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Carillong|9||Leafy Sea Dragon|20||Babayag Tower|15||Hollow Log|12|{{LikesIslands|mystery=true}}}}
+
+''Note: On Magical Sanctum, [[Carillong]] is only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Statistics==
+{{IncomeHeader|CoinsAndShards}}
+====Magical Sanctum====
+{{IncomeTable|Shards
+|5|6|7|8|10|37
+|8|10|12|14|16|58
+|12|15|18|21|24|90
+|16|20|24|28|32|119
+|20|25|30|35|40|148
+|24|30|36|42|48|177
+|28|35|42|49|56|206
+|32|40|48|56|64|238
+|36|45|54|63|72|267
+|40|50|60|70|80|296
+|44|55|66|77|88|325
+|48|60|72|84|96|354
+|52|65|78|91|104|386
+|56|70|84|98|112|415
+|60|75|90|105|120|444
+|63|78|94|110|126|466
+|65|81|97|113|130|484
+|67|83|100|117|134|498
+|68|85|102|119|136|508
+|69|86|103|120|138|514
+}}
+====Seasonal Shanty====
+{{IncomeTable|Coins
+|8|10|12|14|16|2,527
+|13|16|19|22|26|3,971
+|20|25|30|35|40|6,137
+|26|32|39|45|52|8,122
+|32|40|48|56|64|10,107
+|38|47|57|66|76|12,092
+|44|55|66|77|88|14,077
+|51|63|76|89|102|16,243
+|57|71|85|99|114|18,228
+|63|78|94|110|126|20,213
+|69|86|103|120|138|22,198
+|75|93|112|131|150|24,183
+|82|102|123|143|164|26,349
+|88|110|132|154|176|28,334
+|94|117|141|164|188|30,346
+|99|123|148|173|198|31,863
+|103|128|154|180|206|33,125
+|106|132|159|185|212|34,072
+|108|135|162|189|216|34,767
+|109|136|163|190|218|35,149
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RareCarillongIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareCarillong.gif|[[Mute]]d Rare Carillong
+Rare Carillong Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Carillong Release Promo.png|Release Promo
+Crescendo Moon 2024 A Rare Phase Sale Promo.png|"A Rare Phase" promotional image
+Crescendo Moon Out of Season 2024 Sale Promo.png|2024 Out of Season promo
+SummerSong 2024 Currency Sale Promo 2.jpg|Currency promotion, featuring Rare Carillong
+Sticker 38 (Winter Stickerland).png|Sticker 38 (Winter Stickerland)
+</gallery>
+===Other===
+<gallery>
+Rare Carillong Teaser.gif|Teaser
+Pop Quiz - Rare Carillong (7.22.23).jpg|Rare Carillong presenting the Monsterple Choice pop quiz
+Carillong Coloring Page.jpg|A coloring page featuring Rare Carillong
+</gallery>
+
+==Notes==
+*Like all Rare Aux. Seasonals, {{PAGENAME}} was released 6 months after its Seasonal Event.
+*The Five Phases mentioned in {{PAGENAME}}'s bio is also known as [[wikipedia:Wuxing (Chinese philosophy)|Wuxing]], which is a traditional theory in some Chinese fields that state there are 5 classical elements that have fundamental significance in nature.
+
+{{Navbox Monsters|Seasonal|Aux|Rare}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Sanctum]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[ru:Карильонг#Редкий]]

@@ -1,0 +1,167 @@
+{{Infobox Monster
+|title              = Fiddlement
+|image              = Fiddlement.png
+|element1           = Cold
+|element2           = Fire
+|element3           = Light
+|class              = Magical
+|egg                = {{Egg|Fiddlement}}
+|msm portrait       = Fiddlement
+|release date       = 2020-11-11 
+|release version    = 3.0.1 
+|island(s)          = {{IslandsList|Light Island|Magical Nexus|Mirror Light Island}}
+|available          = Level 9 
+|beds required      = 3
+|size               = 2x2 
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Sooza|Jarhead|Travelers' Sign|Piney Tree}}
+|liked by           = {{LikesList|Sooza|Rare Fiddlement|Epic Yelmut}}
+|orb incubation time= {{TransposeTime}}
+|transpose price coin= 4,000,000
+|buying price gem   = 300
+|selling price coin = 168,750
+|selling price shard= '''Nexus:'''<br>4,000
+|placement xp       = 18,000
+|monster names      = {{List|infobox=True|Ampshade|Bulbelbee|Bumblebulb|Filaflint|Flarehu|Hooqin|Incandesca|Mothbulb|Spotflight|Zapp}}
+|first discovered   = ja.bautista
+|rare version       = {{Imagelink|Rare Fiddlement}}
+}}
+{{Quote|Fiddlements are powered by the very [[Elements|Element]] of [[Light Element|Light]] itself, releasing huge amounts of incandescent energy through the filaments of their cranial bulbs. The intense amplitude of light waves creates a unique whirring sound within the bulb, which Fiddlements use to express themselves. Serendipitously, the lampshade-like cone created by a Fiddlement's body channels its raw luminescence like a spotlight, which this bright little Monster gladly shines on solo performances, late-night walks to the fridge, and potholes in need of repair.|Monster Bio}} 
+
+==Description==
+'''Fiddlement''' is a Triple-Element [[Magical Monsters|Magical Monster]] that is found on [[Light Island]] and [[Magical Nexus]]. It was added on November 11th, 2020, during [[version 3.0.1]]. It is best obtained by breeding [[Pluckbill]] and [[Mammott]]. By default, its breeding time is 16 hours long. As a Triple-Elemental, Fiddlement has a somewhat decent Coin production. The [[Goals|Goal]] for placing your first Fiddlement rewards the player with 50,000 Coins ({{Coins}}) and 1 Diamonds ({{Diamonds}}).
+
+On [[Magical Nexus]], Fiddlement is obtained by Transposing by spending 4,000,000 {{Coins}} once fed to level 18. Its Transposing time is 1 day, 10 hours long. Unlike Light Island, Fiddlement does not produce currency on Magical Nexus.
+
+==Song==
+Audio Sample: [[File:Fiddlement Memory Sample.mp3]]
+
+Instrument: Erhu
+
+Fiddlement plays the sound of an erhu, also known as a Chinese fiddle.
+
+{{VSTHeader}}
+VST: PLAY<br/>
+Sound library: EastWest Silk<br/>
+Path: China > Er Hu (Bowed String) > Elements<br/>
+Preset: Erhu Exp 4
+
+==Breeding==
+'''Fiddlement''' can be bred with the elements [[Cold]] ({{Cold}}), [[Fire]] ({{Fire}}) and [[Light]] ({{Light}}). Breeding combinations are as follows:
+{{BreedingCombo|Pluckbill|Mammott|Top}}
+{{BreedingCombo/Entry|Boskus|Fluoress}}
+{{BreedingCombo/Entry|Bulbo|Kayna|End}}
+:''Of these, [[Pluckbill]]+[[Mammott]] is the best combination, as failing and breeding a Mammott lets you retry the combo almost instantly.''
+
+Fiddlement can also be bred in a breeding failure. Some combinations that result in a Fiddlement in a breeding failure include:
+{{BreedingCombo|Fiddlement|Rare Fiddlement}}
+(Best choice, 100% chance of a Fiddlement if [[Rare Fiddlement]] is unavailable)
+{{BreedingCombo|Fiddlement|Blow't}}
+(Good choice, very small chance of getting Blow't. Can also result in a [[Shhimmer]] if available)
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Potbelly|Blow't}}
+{{UsedInBreeding/Entry|Potbelly|Rare Blow't}}
+<!-- Rare Singles -->
+{{UsedInBreeding/Entry|Spytrap|Rare Mammott}}
+{{UsedInBreeding/Entry|Sooza|Rare Mammott}}
+{{UsedInBreeding/Entry|Sooza|Rare Kayna}}
+{{UsedInBreeding/Entry|TooToo|Rare Kayna}}
+{{UsedInBreeding/Entry|Spytrap|Rare Fluoress}}
+{{UsedInBreeding/Entry|TooToo|Rare Fluoress}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Gob|Epic Flowah}}
+{{UsedInBreeding/Entry|Furcorn|Epic Gob}}
+<!--Paironormals-->
+{{UsedInBreeding/Entry|Blow't|Shhimmer}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Fiddlement|Sooza|9||Jarhead|21||Travelers' Sign|7||Piney Tree|13|{{LikesIslands|mystery=true}}|}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Fiddlement|Sooza||Rare Fiddlement||Epic Yelmut}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|6351
+|16|20|24|28|32|9,980
+|25|31|37|43|50|15,424
+|33|41|49|57|66|20,414
+|41|51|61|71|82|25404
+|49|61|73|85|98|30,394
+|57|71|85|99|114|35,384
+|66|82|99|115|132|40,828
+|74|92|111|129|148|45,818
+|82|102|123|143|164|50,808
+|90|112|135|157|180|55,798
+|98|122|147|171|196|60,788
+|107|133|160|187|214|66,232
+|115|143|172|201|230|71,222
+|123|153|184|215|246|76,279
+|129|161|193|225|258|80,093
+|134|167|201|234|268|83,265
+|138|172|207|241|276|85,646
+|141|176|211|246|282|87,393
+|143|178|214|250|286|88,354
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|2}}
+{{ZappingEggs|Vessels|end=True|Bisonorus|2|Candelavra|1|Tuskski|1}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+FiddlementIdle.gif|[[Idle Animations|Idle animation]]
+MutedFiddlement.gif|[[Mute]]d Fiddlement
+Fiddlement Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Fiddlement Release Promo.png|Release Promo
+Sticker 77 (Winter Stickerland).png|Sticker 77 (Winter Stickerland)
+</gallery>
+===Parodies===
+<gallery>
+Saturday Night Live TV Show Parody (November 2020).jpg|A ''[[wikipedia:Saturday Night Live|Saturday Night Live]]'' parody: Saturday Light Live
+Charlotte's Web Book Parody.webp|A ''[[wikipedia:Charlotte's Web|Charlotte's Web]]'' parody: Bulbo's Web
+</gallery>
+===Other===
+<gallery>
+International Dance Day.png|International Dance Day
+</gallery>
+
+==Notes==
+*Fiddlement's name is a portmanteau of 'fiddle' and 'filament', the part of the light bulb responsible for the heat that lightbulbs give off.
+*It is the final Triple-Element Monster released on [[Light Island]].
+*As shown by its own teaser, it represents the color orange.
+*Fiddlement is the only Light Element Monster to have a teaser of its own.
+*When Fiddlement first released, it did not play its second track at the half of the last verse on Light Island, it later played its second track for the second time in [[Version History/3.0|Version 3.0.3]].
+*Fiddlement is the first Monster who can remove its shadow, changing it to an orange spotlight.
+*When Fiddlement first released, its icon in the [[Book of Monsters]] could not be interacted with.
+*Fiddlement's design is based on [[Glowbe]] concept art.<ref>https://www.youtube.com/live/0wHWKu1yqy4?t=1930</ref>
+
+==References==
+<references/>
+
+{{Navbox Monsters|Magical|Triple}}
+[[Category:Magical Monsters]]
+[[Category:Cold Element]]
+[[Category:Fire Element]]
+[[Category:Light Element]]
+[[Category:Common Monsters]]
+[[Category:Light Island]]
+[[Category:Triple Element Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Magical Nexus]]
+[[Category:3 Beds]]
+[[ru:Накаляч]]

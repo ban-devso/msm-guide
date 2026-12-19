@@ -1,0 +1,174 @@
+{{MonsterTabs|Battle}}
+{{Infobox Monster
+|title               = Arackulele
+|image               = Arackulele.png
+|element1            = Shadow
+|element2            = Mech
+|class               = Ethereal
+|egg                 = {{Egg|Arackulele}}
+|msm portrait        = Arackulele
+|release date        = 2013-09-04
+|release version     = 1.2.0
+|island(s)           = {{IslandsList|Ethereal Island|The Colossingum|Mech Islet|Shadow Islet}}
+|available           = Level 9
+|beds required       = 10
+|size                = 2 x 2
+|breeding            = {{BreedingCombosInfobox}}
+|breeding time       = '''Ethereal:'''<br>{{BreedingTime}}<br>'''Islets:'''<br>{{BreedingTime|Arackulele (Islets)}}
+|enhanced time       = {{EnhancedBreedingTime}}
+|likes               = {{LikesList|Ghazt|Vhenshun|Piplash|Nitebear|Auglur|Pentumbra|Fandhul|Harpsitree|Zuffle Tree|Guitree}}
+|liked by            = {{LikesList|Grumpyre|Yooreek|Nitebear|Piplash|Rare Arackulele}}
+|buying price gem    = '''Ethereal:'''<br>1,250
+|buying price gem 2  = '''Islets:'''<br>2,000
+|buying price gem 3  = '''Colossingum:'''<br>1,350
+|discount price gem  = '''50% Off<br>(Ethereal):'''<br>625
+|discount price gem 2= '''50% Off<br>(Colossingum):'''<br>675
+|dish-harmonization price shard = 4,000
+|selling price shard = '''Ethereal:'''<br>600
+|selling price shard 2 = '''Islets:'''<br>250
+|selling price coin 4= '''Colossingum:'''<br>937,500
+|costumes            = {{CostumesList|Baseborn Busker|Blimp My Ride|Lionized|1derland Freeze|Pollinator Poise|Fastest Webslinger}}
+|placement xp        = 110,000
+|monster names       = {{List|infobox=True|Acktagon|Gertsch|Goggarag|Hentz|Holmberg|Laika|Lobshe|Milt|Sharlotte|Speetar|Spinnjo|Spydrax|Taranto|Thorell|Tigh|Weava|Webster}}
+|first discovered    = The Handler-Helper Community
+|rare version        = {{Imagelink|Rare Arackulele}}
+|epic version        = {{Imagelink|Epic Arackulele}}
+|composer version    = {{Imagelink|Arackulele|Composer}}
+}}
+{{Quote|Multi-limbed and multi-talented, the [[Ethereal Monsters|Ethereal Monster]] known as the Arackulele experiences no greater joy than when it's plucking and strumming on its homemade chordophone. Its rousing and inspirational musical stylings are emblematic of its whole attitude towards life: even though we are all just specks in the vastness of the multiverse, when enough Monsters join together in harmony, anything is possible!|Monster Bio}}
+
+==Description==
+'''Arackulele''' (/əˈɹækjuːˈleɪli/ ''uh-rak-yoo-LAY-lee'') is a Double-Element [[Ethereal Monsters|Ethereal Monster]] on [[Ethereal Island]], [[Mech Islet]], and [[Shadow Islet]]. It was added alongside [[Whisp]] and [[Nebulob]] on September 4th, 2013, during [[version 1.2.0]]. It is best obtained by breeding [[Grumpyre]] and [[Reebro]]. By default, its breeding time is 1 day and 18 hours long. As a Double-Element Ethereal, Arackulele does not have a high Shard production. The [[Goals|Goal]] for placing your first Arackulele rewards the player with 100,000 Coins ({{Coins}}).
+
+On [[Mech Islet]] and [[Shadow Islet]], Arackulele can be obtained by [[Dish-Harmonizer|Dish-Harmonizing]] a Monster using the Dish-Harmonizer. Its incubation time is 20 hours long. As a Double-Element Ethereal Monster, Arackulele does not have a high Shard production compared to other Monsters on the Ethereal Islets.
+
+==Song==
+Audio sample: [[File:Arackulele Memory Sample.mp3]]
+
+Instrument: Acoustic Guitar
+
+Performers: [[Dave Kerr]] ([[Ethereal Island]]), [[Tom Meikle]] ([[Mech Islet]]), Unknown ([[Shadow Islet]])
+
+Despite the ukulele being its namesake, Arackulele actually plays the acoustic guitar, as mentioned in its [[Arackulele/Composer|Composer bio]].
+
+On Ethereal Island, it plays chords only (those being B Major, E Major, A Major, then back to B Major).
+
+On Mech Islet, it plays plucked notes (first and third tracks), then plays strummed chords (second track), in the style of a melancholic song.
+
+On Shadow Islet, it plays plucked notes (in the style of a traditional polka song).
+
+==Breeding==
+'''Arackulele''' can be bred using a combination of two Single-Element [[Ethereal Monsters]]. The combination is:
+{{BreedingCombo|Grumpyre|Reebro}}
+
+Arackulele can also be bred in breeding failures. Some combinations that result in a Arackulele in a breeding failure include:
+{{BreedingCombo|Arackulele|Rare Arackulele}}
+(Best choice, 100% chance of a Arackulele if [[Rare Arackulele]] is unavailable)
+
+Arackulele can also be bred with a Single-Element Ethereal Monster if you already own it.
+{{BreedingCombo|Arackulele|Ghazt|Top}}
+{{BreedingCombo/Entry|Arackulele|Grumpyre}}
+{{BreedingCombo/Entry|Arackulele|Reebro}}
+{{BreedingCombo/Entry|Arackulele|Jeeode}}
+{{BreedingCombo/Entry|Arackulele|Humbug|End}}
+
+===Used in Breeding===
+{{UsedInBreeding}}
+{{UsedInBreeding/Entry|Jellbilly|Epic Jeeode|island=Ethereal Island}}
+{{UsedInBreeding/Entry|Fung Pray|Epic Jellbilly}}
+{{UsedInBreeding/Entry|Sox|Epic Kazilleon}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Arackulele|Ghazt|9|{{LikesIslands|Ethereal Island}}|Vhenshun|19|{{LikesIslands|Mech Islet}}|Piplash|19|{{LikesIslands|Mech Islet|Shadow Islet}}|Nitebear|19|{{LikesIslands|Mech Islet|Shadow Islet}}|Auglur|19|{{LikesIslands|Mech Islet|mystery=true}}|Pentumbra|19|{{LikesIslands|Shadow Islet}}|Fandhul|19|{{LikesIslands|Shadow Islet|mystery=true}}|Harpsitree|14|{{LikesIslands|Ethereal Island}}|Zuffle Tree|20|{{LikesIslands|Ethereal Island}}|Guitree|16|{{LikesIslands|Ethereal Island|mystery=true}}}}
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Arackulele|Grumpyre|{{LikesIslands|Ethereal Island|Shadow Islet}}|Yooreek|{{LikesIslands|Mech Islet|Shadow Islet}}|Nitebear|{{LikesIslands|Mech Islet|Shadow Islet}}|Piplash|{{LikesIslands|Mech Islet|Shadow Islet}}|Rare Arackulele|}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Arackulele|Baseborn Busker}}||'''Full'''<br>75 {{Shards}}<br>200 {{medals}}<br>'''Discounted'''<br>50 {{Shards}}||75,000 {{coins}}<br>8 {{Shards}}||October 11th, 2023<br>{{version|4.1.0}}
+|-
+|{{Imagelink|Arackulele|Blimp My Ride}}||'''Full'''<br>45 {{diamonds}}<br>'''Discounted'''<br>30 {{diamonds}}||56,250 {{Coins}}<br>6 {{shards}}||October 12th, 2023<br>{{version|4.1.0}}
+|-
+|{{Imagelink|Arackulele|Lionized}}||'''Full'''<br>67 {{diamonds}}<br>225 {{medals}}<br>'''Discounted'''<br>45 {{diamonds}}||84,375 {{Coins}}<br>9 {{shards}}||December 20th, 2023<br>{{version|4.1.2}}
+|-
+|{{Imagelink|Arackulele|1derland Freeze}}||N/A||183,500 {{Coins}}<br>16 {{shards}}||TBD
+|-
+|{{Imagelink|Arackulele|Fastest Webslinger|Creator}}||12 {{Shards}}<br>50 {{medals}}||18,750 {{coins}}<br>2 {{shards}}||October 1st, 2025<br>{{version|5.0.0}}
+|-
+|{{Imagelink|Arackulele|Pollinator Poise|Eggs-Travaganza}}||40 {{Diamonds}}||75,000 {{coins}}<br>8 {{Shards}}||March 27th, 2024<br>{{version|4.2.0}}
+|}
+
+==Statistics==
+{{IncomeHeader|Shards}}
+{{IncomeTable|Shards
+|3|3|4|5|6|30
+|5|6|7|8|10|48
+|7|8|10|12|14|72
+|10|12|15|17|20|96
+|12|15|18|21|24|120
+|14|17|21|24|28|144
+|17|21|25|29|34|168
+|19|23|28|33|38|192
+|22|27|33|38|44|216
+|24|30|36|42|48|240
+|26|32|39|45|52|264
+|29|36|43|50|58|288
+|31|38|46|54|62|312
+|34|42|51|59|68|336
+|36|45|54|63|72|360
+|37|46|55|64|74|378
+|39|48|58|68|78|393
+|40|50|60|70|80|404
+|41|51|61|71|82|413
+|41|51|61|71|82|417
+}}
+
+===Feeding Monsters===
+{{Feeding|40|shards}}
+
+==Gallery==
+===In-Game===
+<gallery>
+ArackuleleIdle.gif|[[Idle Animations|Idle animation]]
+MutedArackulele.gif|[[Mute]]d Arackulele
+Arackulele Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 26 (Summery Stickers).png|Sticker 26 (Summery Stickers)
+Sticker 79 (Summery Stickers).png|Sticker 79 (Summery Stickers)
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Arackulele.jpg|[[Meet the Monsters]]
+Arackulele Strumming Its Instrument to Other Monsters.png
+Pop Quiz - Arackulele (4.23.22).jpg|Arackulele presenting the Monsterple Choice pop quiz
+Ethereal Group Photo.png|All pre-Workshop Ethereals together
+</gallery>
+
+==Notes==
+*Arackulele's name is a portmanteau of "[[wikipedia:Arachnid|'''Arac'''hnid]]" and "[[wikipedia:Ukulele|U'''kulele''']]".
+**Notably, Arackulele doesn't even play a ukulele.
+*In its Fan Kit image and promotional material, Arackulele's limbs are layered behind its abdomen, while in-game its limbs are layered in front of its abdomen.
+*Arackulele is one of three monsters who are named after an instrument they don't play, the other two being [[Theremind]] and Dawn of Fire [[Scaratar/DoF|Scaratar]].
+
+{{Navbox Monsters|Ethereal|Double}}
+[[Category:2x2 Sized Monsters]]
+[[Category:6 or More Beds]]
+[[Category:Collaborations]]
+[[Category:Double Element Monsters]]
+[[Category:Ethereal Island]]
+[[Category:Ethereal Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Mech Element]]
+[[Category:Shadow Islet]]
+[[Category:Common Monsters]]
+[[Category:Mech Islet]]
+[[Category:Monsters with Costumes]]
+[[Category:Shadow Element]]
+[[ru:Паукулеле]]

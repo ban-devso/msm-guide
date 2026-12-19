@@ -1,0 +1,100 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Dream
+|element2              = Mythical
+|class                 = Epic
+|subclass              = Mythical
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2025-12-10<br>2025-12-17 (first availability)
+|release version       = 5.2.0
+|island(s)             = {{IslandsList|Mythical Island}}
+|available             = Level 12
+|beds required         = 4
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|likes                 = {{LikesList|Bleatnik|Fire Bush|Fuzzle Tree|Innertuba}}
+|buying price gem      = 1,600
+|selling price coin    = 1,200,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|A'bua|Cho'cheu|Doryoto|Iguuri|Mastroffi|M’yaup|Nohtoid|O'prymz|Skabbre|Spirool}}
+|first discovered      = fesh just a week away
+|regular version       = {{Imagelink|Cranchee}}
+|rare version          = {{Imagelink|Rare Cranchee}}
+}}
+{{Quote|At this point, it's widely-known that the Dreamythical Cranchee is a product of dreamcraft, plucked from the imagination of the unlikely Strombone, the [[Strombonin|Cold Mythical]]'s steadfast companion. What isn't as well-known is that Strombones enjoy a rich lived experience from their time dwelling in the living ocean, outside of the aforementioned companionship. In fact, many swim to unfathomable depths to learn an ancient technique taught by [[Anglow|an enigmatic denizen of the deep]]. Rumors abound that both this technique (known as 'Deepdreaming') and its teacher hail from Beyond, so it's no surprise that it can produce some truly psychedelic results. The Epic Cranchee is a reification of Deepdreaming, with multiple eyespots, bubble accessories and fantastical formations combining to make a Monster you won't soon forget - maybe you'll even meet it in your own (deep) dreams!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Epic Monsters|Epic]] [[Mythical Monsters|Dreamythical Monster]] that is found on [[Mythical Island]]. It was added alongside [[Fandhul]], [[eRmA gUrDy]], [[bbli$zard]], [[Epic Gheegur]], and [[Epic Rooba]] on December 10th, 2025, during [[version 5.2.0]], though it was first made available on December 17th, 2025. As an Epic Dreamythical Monster, it is only available during select times. When available, it is best obtained by breeding [[Cataliszt]] and [[Anglow]]. By default, its breeding time is 2 days, 16 hours, and 13 minutes long. As an Epic Dreamythical Monster, {{PAGENAME}} has a high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Cataliszt|Anglow|note=May result in a [[Pinghound]]. Can also result in a [[Rare Pinghound]] or [[Epic Buzzinga]] if any of them are available}}
+
+===Availability===
+{{Availability|Epic Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Bleatnik|12||Fire Bush|5||Fuzzle Tree|13||Innertuba|20|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|15|18|22|26|30|15,108
+|24|30|36|42|48|23,600
+|36|45|54|63|72|36,472
+|48|60|72|84|96|48,272
+|60|75|90|105|120|60,072
+|72|90|108|126|144|71,872
+|84|105|126|147|168|83,672
+|96|120|144|168|192|96,544
+|108|135|162|189|216|108,344
+|120|150|180|210|240|120,144
+|132|165|198|231|264|131,944
+|144|180|216|252|288|143,744
+|156|195|234|273|312|156,616
+|168|210|252|294|336|168,416
+|180|225|270|315|360|180,374
+|189|236|283|330|378|189,392
+|197|246|295|344|394|196,892
+|202|252|303|353|404|202,523
+|206|257|309|360|412|206,655
+|209|261|313|365|418|208,928
+}}
+===Feeding Monsters===
+{{Feeding|30}}
+
+==Gallery==
+<gallery>
+EpicCrancheeIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicCranchee.gif|[[Mute]]d Epic Cranchee
+Epic Cranchee Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Cranchee Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*It, along with Epic Rooba were the last monsters to be released in 2025.
+*Epic Cranchee's bio mentioning "Deepdreaming", as well as its appearance being described as "psychedelic", with eye-like spots and bubbles, might be a reference to Google's computer vision program DeepDream, which enhanced patterns in images creating surreal visuals.
+
+{{Navbox Monsters|Mythical|Double|Epic}}
+[[Category:2x2 Sized Monsters]]
+[[Category:4 Beds]]
+[[Category:Double Element Monsters]]
+[[Category:Dream Element]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Mythical Element]]
+[[Category:Mythical Island]]
+[[Category:Mythical Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Кальприз#Эпический]]

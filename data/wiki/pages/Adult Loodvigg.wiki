@@ -1,0 +1,88 @@
+:''For the elder Celestial found in Dawn of Fire, see: [[Loodvigg/DoF]]''
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|msm portrait          = {{PAGENAME}}
+|release date          = 2023-08-02<br>2023-09-01 (first availability)
+|release version       = 3.9.4
+|available             = Level 15
+|island(s)             = {{IslandsList|Celestial Island}}
+|beds required         = N/A
+|element1              = Celestial
+|class                 = Celestial
+|size                  = 3 x 3
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox|time=30}}
+|unlock price key      = 10
+|limit                 = 5<br>(Shared with Young)
+|fill price gem        = 3,350
+|fill price wildcard   = 65
+|selling price coin    = 3,790,183
+|monster names         = See [[Loodvigg]]
+|first discovered      = beefboi1991
+|young version         = {{Imagelink|Loodvigg}}
+|dawn of fire version  = {{Imagelink/DoF|Loodvigg}}
+}}
+{{Quote|Perhaps it's motivated by some sense of latent rebelliousness, or maybe it was just time for a change, but the adult Loodvigg has embraced the exact opposite of [[Shadow Element|Shadow]] - [[Light Element|Light]]! It grafts gleaming gems onto the teeth of its keyboard, coiffs its hair, cuffs and ruff, and prioritizes flashy and flamboyant flourishes in its musical performance.|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is an [[Celestials#Adult Celestials|adult Celestial Monster]] representing the [[Shadow Element]] and the month of September. It was added alongside [[adult Scaratar]] on August 2nd, 2023, during [[version 3.9.4]], though it was not obtainable until September 1st, 2023. It is obtained by ascending an awakened [[Loodvigg|young Loodvigg]] during the month of September by zapping all of the required eggs and then using 10 [[Keys]] ({{Keys}}). Unlike young Celestials, adults can earn Keys as well.
+
+==Song==
+:''See [[Loodvigg#Song|Loodvigg]]''
+
+==Ascending==
+'''{{PAGENAME}}''' is obtained by zapping all of the required eggs into a [[Loodvigg]] and then using 10 [[Keys]] ({{Keys}}) for it to ascend. It is only available for the month of September (30 days). If the inventory is not completed in that time, Loodvigg will remain as a young Monster and all eggs inside are lost. Unlike [[Rare Monsters|Rare]] and [[Epic Monsters|Epic]] [[Wublins]], who are obtained in a similar method, Loodvigg remains awake and playing as its inventory is filled. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Dandidoo|3|Quibble|3|Pango|3|Oaktopus|3|Furcorn|3|Maw|3|Spunge|2|Thumpies|2|Congle|2|Bowgart|2|Deedge|1|Gloptic|1|Pladdie|1|Plinkajou|1|Blow't|1|Viveine|1|Clavavera|1|Whiz-bang|1|Rare Light Double Flex|1|Rare Psychic Double Flex|1|Rare Faerie Double Flex|1|Rare Bone Double Flex|1}}
+{{DiamondFilling|Adult Celestial|3,350|65}}
+
+==Income==
+{{PAGENAME}}, like all other adult Celestials, will produce Coins ({{Coins}}), Diamonds ({{Diamonds}}), Treats ({{Treats}}), Shards ({{Shards}}), and Keys ({{Keys}}), but at no specified rate, although always less than a day. Multiple adult Loodviggs may produce any of these Currencies independently from each other.
+
+==Strategy==
+Pre-breed as many of the Monsters before September. Start by the Magical Quad, they are best obtained by [[Gloptic]] + [[Oaktopus]] or [[Rooba]] + [[Toe Jammer]] (For [[Gloptic]]), [[Pladdie]] + [[Drumpler]] or [[Clavi Gnat]] + [[Noggin]] (For [[Pladdie]]), [[Plinkajou]] + [[Fwog]] or [[Banjaw]] + [[Noggin]] (For [[Plinkajou]]), and [[Blow't]] + [[Furcorn]] or [[TooToo]] + [[Mammott]] (For [[Blow't]]). It is recommended to breed [[Congle]] on [[Air Island]], [[Thumpies]] on [[Earth Island]], [[Bowgart]] on [[Plant Island]], and [[Spunge]] on [[Water Island]], as to leave [[Cold Island]] open for the [[Deedge]]. [[Quibble]], [[Pango]], and [[Maw]] can be bred from [[Fire Oasis]], [[Dandidoo]] can be bred from [[Fire Haven]], Furcorn can be bred from [[Light Island]], and Oaktopus can come from [[Psychic Island]]. It is recommended to use [[Shugabush Island]] for the Oaktopus as well, since [[Shugabush]] + Oaktopus can produce a [[Viveine]], which is a required egg for the Celestial. This covers all of the Monsters from Cold Island that adult Loodvigg needs. It is also worth noting that several promotions available in August for [[adult Scaratar]] can be used to prebreed Flex Eggs to use in September. The ''Faerie Tales'' promotion can be used to breed Rare HippityHops, Rare Squots, and Rare Wimmzies, any of which can be bred and later used to fill the Faerie Flex Egg (as well as any Light doubles on [[Magical Sanctum]] like Rare Knucklehead being used for any other Magical double Flex Egg). Additionally, during the ''Mind Blown'' promotion at the end of [[MindBoggle]], all Rares on Psychic Island can be bred, so Rare Bonkers, Rare Poppettes, or Rare Yugglers can be bred and later used to fill the Psychic Flex Egg.
+
+All of the Seasonals required are harder to obtain, but since adult Loodvigg is only available during [[Anniversary Month]], they can be obtained throughout the whole month.
+
+The [[Rare Monsters|Rares]] are a tough case, as there is no concrete telling as to when a Rare Monster could be available. And unlike Rare [[Wublins]], the Rares are presumably lost after the timer ends. The event "Island Spotlight" will likely occur every September, so for candidates for the Flex Eggs, consider all of [[Magical Monsters|Magical]] Double-Elements. The event "Grand Finale" also features every limited-time Monster, which would be a good opportunity to breed the [[Seasonal Monsters|Seasonals]] and the Flex Eggs, but it is very probable it only happens 35 days after the start of Anniversary Month, while Loodvigg only has a 30-day timer.
+
+It is very important to keep in mind that Double-Element Rare Magicals bred on Magical Sanctum can fill either of two Flex Eggs. The player is unable to select which Flex Egg one of these eggs will fill, so be cautious about what order you zap them in. They will first prioritize the Psychic Flex Egg, then Bone, then Light, and lastly Faerie. For example, [[Rare Xyster]], if zapped, will prioritize filling the [[Psychic Element|Psychic]] Flex Egg before the [[Bone Element|Bone]] Flex Egg. If you wish to use Rare Xyster's egg to fulfill the Bone Flex Egg, zap it last. Similarly, [[Rare Knucklehead]], if zapped, will prioritize filling the [[Light Element|Light]] Flex Egg before the [[Faerie Element|Faerie]] Flex Egg. If you wish to use Rare Knucklehead's egg to fulfill the Faerie Flex Egg, zap it last. Having Mirror Magical Islands lets you breed for Rare Magical Flex eggs on three Islands instead of two, making them especially useful, but not required.
+
+==Gallery==
+===In-Game===
+<gallery>
+AdultLoodviggIdle.gif|[[Idle Animations|Idle animation]]
+MutedAdultLoodvigg.gif|[[Mute]]d adult Loodvigg
+Adult Loodvigg Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 135 (Sticker Symphony).png|Sticker 135 (Sticker Symphony)
+Adult Loodvigg Release Promo.jpg|Release Promo
+Adult Loodvigg Newer Release Promo.png|Newer version of Adult Loodvigg's Release Promo with an updated font.
+</gallery>
+
+===Other===
+<gallery>
+Adult Loodvigg Constellation Teaser.png|Teaser for adult Loodvigg in the Celestial Ascension Trailer
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was shown in the [[Book of Monsters]] 1 month ahead of release, making it the Monster with the furthest time from being officially added in the game to being obtainable.
+**Monster Handler Matt claimed in the MSM Live of August 2023 that this was to make room for them to focus on the [[Anniversary Month]] content for 2023.
+*All of the Seasonal Monsters required by Adult Loodvigg represent [[Seasonal Events]] that take place during a month with another Seasonal Event.
+*{{PAGENAME}} is the only Monster in the game with an inventory that requires an egg from [[Shugabush Island]], that being [[Viveine]].
+*Despite its description mentioning Light, it only requires two [[Light Element]] Monsters to ascend. Meanwhile, the Adult Celestial that does primarily require the Light Element is [[Adult Furnoss]].
+*Even though it represents the Shadow Element, Adult Loodvigg lacks any shadow in its sprite. This could be a result of its connection with Light.
+*{{PAGENAME}} is the final Monster to be released in [[Version History/3.0|version 3]] of My Singing Monsters.
+*The middle key of adult Loodvigg's keyboard looks different in the [[Fan Kit]] than in-game.
+
+{{Navbox Monsters|Celestial|Adult}}
+[[Category:3x3 Sized Monsters]]
+[[Category:Celestial Island]]
+[[Category:Celestials]]
+[[Category:Endemic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Shadow Element]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[ru:Людвиг#Взрослый]]
+[[Category:Rare Monsters]]

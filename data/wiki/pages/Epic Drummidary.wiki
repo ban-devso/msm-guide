@@ -1,0 +1,150 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Air
+|element2                 = Plant
+|element3                 = Earth
+|element4                 = Cold
+|element5                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2026-02-11
+|release version          = 5.2.0
+|island(s)                = {{IslandsList|Light Island|Amber Island|Mirror Light Island}}
+|available                = Level 9
+|beds required            = 5
+|size                     = 3 x 3
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = {{BreedingTime}}
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= {{BreedingTime|{{PAGENAME}}|boosted}}
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|breeding                 = {{BreedingCombosInfobox}}
+|likes                    = {{LikesList|Sol|Edamimi|Sneyser|Repatillo|Flum Ox|Thumpies Totem|Harmonorb Holder|Fossil-osaurus}}
+|buying price gem         = 1,750
+|unlock price key         = 10
+|unlock price relic       = 24
+|selling price coin       = 1,312,500
+|selling price relic      = '''Amber:'''<br>30
+|placement xp             = 360,000
+|monster names            = {{List|infobox=True|Amakata|Fehldzpahr|Fergie|Gaawrha|Hommahk|Karoo|Khlawli|O'keydoh|Qurrmurr|Roobhaal|Tuturri}}
+|first discovered         = Chasikis
+|regular version          = {{Imagelink|Drummidary}}
+|rare version             = {{Imagelink|Rare Drummidary}}
+}}
+{{Quote|Don't be shocked by the tone of its voice, er... drums. It's just Epic Drummidary's new instrument of choice. [[Earth]] Elementals from all corners of the Monster World revere it, likening it to the legendary figure Muud'deep, second in prominence only to the Earth [[Celestial]] [[Torrt]] itself. With craggy outcroppings jutting out of bodies of ever-flowing quicksand, ancient exemplars of the Epic Earth Top Boss had at times been passed over as simple mountain ranges surrounded by dunes, the driving thump of their hump-drums and clack of their claws being mistaken for geological instability! Finally outgrowing its Common and Rare countparts' iconic wheel, Epic Drummidary has instead elected to move without rhythm, flowing inconspicuously with the sands. Don't let its efforts to not provoke fool you though, because without a doubt, Epic Drummidary can break it down, down, down!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Quint-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Light Island]] and [[Amber Island]]. It was added alongside [[Epic Sporerow]] on February 11th, 2026, during [[version 5.2.0]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Blow't]] and [[Pluckbill]]. By default, its breeding time is 2 days and 1 hour long. As an Epic Quint-Element Monster, {{PAGENAME}} has the best Coin production on [[Light Island]]. Also note that Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Drummidary]] or a [[Rare Drummidary]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 2 days and 1 hour long. Epic Drummidary has a high Relic production compared to other Monsters on Amber Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Blow't|Pluckbill}}
+Note that breeding a Magical Quad (other than [[Enchantling]]) and a Magical Monster has a chance of resulting in the Quad.
+
+===Availability===
+{{Availability|Fire Expansion}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Sol|10|{{LikesIslands|Light Island}}|Thumpies Totem|14|{{LikesIslands|Light Island}}|Harmonorb Holder|18|{{LikesIslands|Light Island}}|Fossil-osaurus|17|{{LikesIslands|Light Island|mystery=true}}|Edamimi|9|{{LikesIslands|Amber Island}}|Sneyser|9|{{LikesIslands|Amber Island}}|Repatillo|9|{{LikesIslands|Amber Island}}|Flum Ox|9|{{LikesIslands|Amber Island|mystery=true}}}}
+
+''Note: On [[Amber Island]], all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Light Island====
+{{IncomeTable|Coins
+|35|43|52|61|70|35,184
+|55|68|82|96|110|55,289
+|85|106|127|148|170|85,447
+|112|140|168|196|224|113,091
+|140|175|210|245|280|140,736
+|167|208|250|292|334|168,381
+|195|243|292|341|390|196,025
+|225|281|337|393|450|226,183
+|252|315|378|441|504|253,827
+|280|350|420|490|560|281,472
+|307|383|460|537|614|309,117
+|335|418|502|586|670|336,761
+|365|456|547|638|730|366,919
+|392|490|588|686|784|394,563
+|420|525|630|735|840|422,577
+|441|551|661|771|882|443,706
+|459|573|688|803|918|461,277
+|472|590|708|826|944|474,470
+|482|602|723|843|964|484,149
+|487|608|730|852|974|489,474
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|3.24|4.05|4.86|5.67|6.48|4
+|3.46|4.33|5.21|6.06|6.93|4
+|3.58|4.49|5.38|6.27|7.17|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|4
+|3.97|4.96|5.97|6.96|7.95|4
+|4.11|5.15|6.17|7.20|8.22|5
+|4.26|5.32|6.39|7.46|8.52|5
+|4.41|5.52|6.62|7.73|8.82|5
+|4.56|5.70|6.84|7.98|9.12|5
+|4.72|5.91|7.10|8.27|9.45|5
+|4.89|6.12|7.33|8.56|9.78|5
+|5.07|6.35|7.61|8.88|10.14|6
+|5.24|6.54|7.86|9.17|10.47|6
+|5.42|6.76|8.13|9.48|10.83|6
+|5.61|7.02|8.42|9.82|11.22|6
+|5.80|7.26|8.71|10.15|11.61|6
+|6.00|7.50|9.00|10.50|12.00|6
+|6.23|7.79|9.35|10.89|12.46|7
+|6.44|8.04|9.66|11.27|12.87|7
+}}
+
+===Feeding Monsters===
+{{Feeding|25}}
+
+==Gallery==
+<gallery>
+EpicDrummidaryIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicDrummidary.gif|[[Mute]]d Animation
+EpicDrummidaryEvolution.gif|[[Evolution]] animation
+Epic Drummidary Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Drummidary Release Promo.png|Release Promo
+February 2026 Lookahead - Epic Drummidary Hints.png|Epic Drummidary design clues from February 2026 Lookahead
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s design was first hinted in the February 2026 Lookahead video, described as being very rocky and sandy, having muted earthy tones, and only one eye.
+*Epic Drummidary's bio contains a few references to Fatboy Slim's song "Weapon of Choice" and the ''Dune'' franchise:
+**The first two lines reference the chorus of "Weapon of Choice", "Don't be shocked by the tone of my voice/Check out my new weapon, weapon of choice".
+**"Break it down, down, down!" in the last line of the bio is a direct lyric from "Weapon of Choice".
+**“Muud'deep" is a play on words on "Muad'Dib", a name adopted by ''Dune'' protagonist Paul Atreides.
+**The line about Epic Drummidary moving without rhythm is a reference to ''Dune'''s Sandworms. The quote “Walk without rhythm, and we won't attract the worm” was paraphrased as a lyric in "Weapon of Choice".
+
+{{Navbox Monsters|Fire|Quint|Epic}}
+[[Category:3x3 Sized Monsters]]
+[[Category:5 Beds]]
+[[Category:Air Element]]
+[[Category:Amber Island]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Epic Monsters]]
+[[Category:Fire Element]]
+[[Category:Fire Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Light Island]]
+[[Category:Plant Element]]
+[[Category:Quint Element Monsters]]
+[[ru:Друммидан#Эпический]]

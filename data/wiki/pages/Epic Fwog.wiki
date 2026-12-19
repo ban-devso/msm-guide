@@ -1,0 +1,133 @@
+{{Infobox_Monster
+|title              = Epic Fwog
+|image              = Epic Fwog.png
+|element1           = Earth
+|element2           = Water
+|class              = Epic
+|subclass           = Natural
+|egg                = {{Egg|Epic Fwog}}
+|msm portrait       = Epic Fwog
+|release date       = 2019-02-06
+|release version    = 2.2.6
+|island(s)          = {{IslandsList|Plant Island|Air Island|Water Island|Gold Island|Bone Island|Mirror Plant Island|Mirror Air Island|Mirror Water Island|Mirror Bone Island}}{{IslandsList|upcoming=true|bbli$zard Island}}
+|available          = Level 7
+|beds required      = 2
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|likes              = {{LikesList|Mi|Mount Knottshurr|PU System|Swurlee Tree}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|buying price gem   = 150
+|selling price coin = 112,500
+|placement xp       = 2,125
+|monster names      = {{List|infobox=True|Chumprint|Falanj|Grassp|Karpal|Kyootikull|Nukkul|Pawlm|Pinkee|Thumm|Tickles}}
+|first discovered   = DianeDelsig
+|regular version    = {{Imagelink|Fwog}}
+|rare version       = {{Imagelink|Rare Fwog}}
+|costumes           = {{CostumesList|See? No Bite}}
+}}
+{{Quote|Some Monsters love to be held, others just long to hold. Epic Fwog enjoys both! A diehard romantic just like its [[Fwog|Common]] and [[Rare Fwog|Rare]] cousins, the Epic Fwog hopes to impress potential mates with the strength of its snuggles. It can also deliver a mean high-four!|Monster Bio}}
+
+==Description==
+'''Epic Fwog''' is a Double-Element [[Epic Monsters|Epic Monster]]. It was added on February 6th, 2019, during [[version 2.2.6]]. As an Epic Monster, it is only available at select times. When available, it is best obtained through breeding, with the combination varying from Island to Island. By default, its breeding time is 7 hours long. Although an Epic Monster, Epic Fwog still does not have high Coin production. Also note, that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Epic Fwog''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed Epic Fwog is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an Epic Fwog.
+{{BreedingCombo|header=True|island=Plant Island|Pummel|Furcorn|Top}}
+{{BreedingCombo/Entry|island=Air Island|Scups|Pango}}
+{{BreedingCombo/Entry|island=Water Island|Reedling|Oaktopus}}
+{{BreedingCombo/Entry|island=Bone Island|Thrumble|Denchuhs|End}}
+
+===Availability===
+{{Availability|Epic Natural}}
+
+==Likes==
+{{MonsterLikes|Epic Fwog|Mi|10||Mount Knottshurr|16||PU System|26||Swurlee Tree|17|{{LikesIslands|mystery=true}}}}
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Epic Fwog|See? No Bite|Spooktacle}}||30 {{Diamonds}}||56,250 {{Coins}}||October 16th, 2024<br>{{version|4.5.0}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|  8| 10| 12| 14| 16|   900
+| 12| 15| 18| 21| 24| 1,440
+| 18| 22| 27| 31| 36| 2,160
+| 24| 30| 36| 42| 48| 2,880
+| 30| 37| 45| 52| 60| 3,600
+| 36| 45| 54| 63| 72| 4,320
+| 42| 52| 63| 73| 84| 5,040
+| 48| 60| 72| 84| 96| 5,760
+| 54| 67| 81| 94|108| 6,480
+| 60| 75| 90|105|120| 7,200
+| 66| 82| 99|115|132| 7,920
+| 72| 90|108|126|144| 8,640
+| 78| 97|117|136|156| 9,360
+| 84|105|126|147|168|10,080
+| 90|112|135|157|180|10,800
+| 95|118|142|166|190|11,340
+| 98|122|147|171|196|11,792
+|101|126|151|176|202|12,144
+|102|127|153|178|204|12,388
+|104|130|156|182|208|12,512
+}}
+
+===Feeding Monsters===
+{{Feeding|5}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=true|Epic Dermit|2|Epic Brump|1|Epic Zuuker|1|Epic Pixolotl|1|Epic Bona-Petite|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicFwogIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicFwog.gif|[[Mute]]d Epic Fwog
+Epic Fwog Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Fwog Release Promo.png|Release Promo
+</gallery>
+
+===Other===
+<gallery>
+Epic Fwog Teaser.gif|Teaser
+Frog Jumping Day.png|Frog Jumping Day
+Lego Day.png|Lego Day
+</gallery>
+
+==Notes==
+*Before the release of the [[Dipsters]] on Bone Island, Epic Fwog liked [[Hawlo]] as a placeholder like.
+*Epic Fwog has the shortest breeding time of any Epic Double-Element Monster, at 7 hours.
+
+{{Navbox Monsters|Natural|Double|Epic}}
+[[Category:Epic Monsters]]
+[[Category:Double Element Monsters]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Water Island]]
+[[Category:Bone Island]]
+[[Category:Plant Island]]
+[[Category:Air Island]]
+[[Category:Gold Island]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:2 Beds]]
+[[Category:Monsters with Costumes]]
+[[ru:Лягашка#Эпическая]]

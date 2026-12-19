@@ -1,0 +1,122 @@
+{{Infobox Monster
+|title                 = {{PAGENAME}}
+|image                 = {{PAGENAME}}.png
+|element1              = Mythical
+|class                 = Epic
+|subclass              = Mythical
+|egg                   = {{Egg|{{PAGENAME}}}}
+|msm portrait          = {{PAGENAME}}
+|release date          = 2024-09-04
+|release version       = 4.4.0
+|island(s)             = {{IslandsList|Air Island|Mythical Island|Mirror Air Island}}
+|available             = Level 9
+|beds required         = 3
+|size                  = 1 x 1
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Mi|Cranchee|Spatial Sapling|Beeyoot Tree|Bass String Bridge}}
+|buying price gem      = '''Air:'''<br>1,000
+|buying price gem 2    = '''Mythical:'''<br>1,225
+|selling price coin    = 750,000
+|placement xp          = 110,000
+|monster names         = {{List|infobox=True|Eekuryoota|Fellyth|Fil|Foeseus|Furamingo|Korbuzkeh|Phloruh|Plaetuleya|Quixenante|Rozuhte|Yawffy}}
+|first discovered      = bognisMSM
+|regular version       = {{Imagelink|Yawstrich}}
+|rare version          = {{Imagelink|Rare Yawstrich}}
+}}
+{{Quote|Finally, a breed of [[Yawstrich]] whose seraphic appearance matches its equally angelic voice! Epic Yawstrich is the envy of all its furthered friends, revered for its subtle beauty and elegance. Its pillowy pink plumage evokes the whisper soft quality of its song. And that rosy hue! A product of its rigorourous {{Sic}} Yaw-Yaw Fruit diet, its romantic coloring is nearly as delicate as its tender yodels. So graceful, so exquisite, so... so heavenly! What's that? You disagree? Well, I suppose there's no accounting for taste.|Monster Bio}}
+
+==Description==
+{{PAGENAME}} is an [[Epic Monsters|Epic]] [[Mythical Monster]] found on [[Air Island]] and [[Mythical Island]]. It was added alongside [[BeMeebEth]], [[Epic G'joob]], and [[Rare Wubbox]] on [[Wublin Island]] on September 4th 2024, during [[version 4.4.0]]. As an Epic Mythical Monster, it is only available at certain times across all Islands. It is best obtained by breeding [[Riff]] and [[Fwog]]. By default, its breeding time is 1 day, 14 hours, and 23 minutes long. {{PAGENAME}} has a high Coin production compared to [[Air Island#Strategy|other Monsters]] on Air Island.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Mythical Island]] once fed to level 15, or bred with [[Cataliszt]] and [[Strombonin]]. {{PAGENAME}} has a high Coin production compared to [[Mythical Island#Strategy|other Monsters]] on Mythical Island.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+The combination to breed {{PAGENAME}} is different for each Island.
+
+Note that these breeding possibilities are not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|header=True|island=Air Island|Riff|Fwog|Top|note=May result in an [[Epic Hoola]] if available}}
+{{BreedingCombo/Entry|island=Mythical Island|Cataliszt|Strombonin|End|note=May result in a [[Cranchee]]. Can also result in a [[Rare Cranchee]], or [[Epic Pinghound]] if any are available}}
+Note that due to it sharing a breeding combination with [[Epic Hoola]] on [[Air Island]], there is also a chance of the breeding combination resulting in a [[Riff]].
+
+===Availability===
+{{Availability|Epic Mythical}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Mi|10|{{LikesIslands|Air Island}}|Cranchee|12|{{LikesIslands|Mythical Island}}|Spatial Sapling|21||Beeyoot Tree|8||Bass String Bridge|19|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|11|13|16|19|22|4,284
+|17|21|25|29|34|6,732
+|27|33|40|47|54|10,404
+|35|43|52|61|70|13,770
+|44|55|66|77|88|17,136
+|53|66|79|92|106|20,502
+|61|76|91|106|122|23,868
+|71|88|106|124|142|27,540
+|79|98|118|138|158|30,906
+|88|110|132|154|176|34,272
+|97|121|145|169|194|37,638
+|105|131|157|183|210|41,004
+|115|143|172|201|230|44,676
+|123|153|184|215|246|48,042
+|132|165|198|231|264|51,453
+|139|173|208|243|278|54,026
+|144|180|216|252|288|56,165
+|148|185|222|259|296|57,771
+|151|188|226|264|302|58,950
+|153|191|229|267|306|59,598
+}}
+
+===Feeding Monsters===
+{{Feeding|20}}
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicYawstrichIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicYawstrich.gif|[[Mute]]d Epic Yawstrich
+Epic Yawstrich Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic G'joob and Epic Yawstrich Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Epic Yawstrich Concept Art.png|Concept art 1
+Epic Yawstrich Concept Art 2.png|Concept art 2
+Epic Yawstrich Concept Art 3.png|Concept art 3
+Epic Yawstrich Concept Art 4.png|Concept art 4
+</gallery>
+===Other===
+<gallery>
+Epic Mythicals Reveal.jpeg|Epic Mythicals reveal
+</gallery>
+
+==Notes==
+*{{PAGENAME}} and [[Epic G'joob]] were the first [[Epic Monsters|Epic]] [[Mythical Monsters|Mythicals]] to be released.
+*{{PAGENAME}}'s design seems to resemble a [[wikipedia:Flamingo|flamingo]] or [[wikipedia:Roseate spoonbill|roseate spoonbill]].
+*{{PAGENAME}} and [[Epic Hoola]] share a breeding combination on [[Air Island]]. They are the second pair of Epics to do this, with the first being [[Epic Viveine]] and [[Epic Quibble]] on [[Shugabush Island]].
+*{{PAGENAME}} references the ''[[wikipedia:One Piece|One Piece]]'' character [[:w:c:onepiece:Donquixote Doflamingo|Donquixote Doflamingo]].
+**Some of its default names reference the character.
+** The "Yaw-Yaw Fruit" mentioned in its bio contains the same grammatical syntax of Romanized [[:w:c:onepiece:Devil_Fruit|Devil Fruit]] names (e.g. Doflamingo's String-String Fruit).
+** The use of "seraphic" in its bio might reference the [[:w:c:onepiece:Seraphim|Seraphim]], a group of cyborgs having a cloned Doflamingo as a member.
+*{{PAGENAME}}'s curved claw seems to replicate the [[Mythical Element]] symbol, or be based off those seen on many species of raptor dinosaur.
+
+{{Navbox Monsters|Mythical|Single|Epic}}
+[[ru:Стравок#Эпический]]
+[[Category:Epic Monsters]]
+[[Category:Air Island]]
+[[Category:Mythical Island]]
+[[Category:Mythical Element]]
+[[Category:Mythical Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:1x1 Sized Monsters]]
+[[Category:3 Beds]]
+[[Category:Vocalist Monsters]]

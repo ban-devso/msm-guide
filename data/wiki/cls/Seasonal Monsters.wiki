@@ -1,0 +1,649 @@
+{{LinkToCategory}}
+{{MonsterTabs|DoF}}
+{{For|Class|Island|Seasonal Shanty}}
+{{Infobox Monster
+|title                 = Seasonal Monsters
+|image                 = <gallery>
+Seasonal Monsters.png|Common Seasonals
+Rare Seasonal Monsters.png|Rare Seasonals
+Epic Seasonal Monsters.png|Epic Seasonals
+Seasonal Monsters Icon.png|Icon
+</gallery>
+|element1              = Spooktacle
+|element2              = Festival of Yay
+|element3              = Season of Love
+|element4              = Eggs-Travaganza
+|element5              = SummerSong
+|element6              = Feast-Ember
+|element7              = Beat Hereafter
+|element8              = Echoes of Eco
+|element9              = Anniversary Month
+|element10             = Crescendo Moon
+|element11             = SkyPainting
+|element12             = Life-Formula
+|element13             = Cloverspell
+|element14             = MindBoggle
+|element15             = Perplexplore
+|beds required         = 1 to 3
+|available             = Level 9
+|island(s)             = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|Shugabush Island|The Colossingum|Gold Island|Ethereal Island|Fire Haven|Fire Oasis|Light Island|Psychic Island|Faerie Island|Bone Island|Magical Sanctum|Seasonal Shanty|Amber Island|Wublin Island|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Mirror Light Island|Mirror Psychic Island|Mirror Faerie Island|Mirror Bone Island}}
+|act(s)                = [[Pomily Family Band]]<br>[[Rapture in Ruins]]
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+}}
+'''Seasonal Monsters''' are a special [[class]] of limited-time [[Monsters]] in ''[[My Singing Monsters]]'' that are exclusive to [[Seasonal Events]].
+
+==About==
+Seasonal Monsters are limited-time Monsters that only become available for purchase and breeding during short windows of time on most [[Islands]] except for [[Seasonal Shanty]], where they are available for breeding and buying all-year-round. Seasonals become available during their specific Seasonal Event; for example, [[Yool]] becomes available during the Christmas season, known in-game as the [[Festival of Yay]], in December. On the Natural, Fire and Magical Islands, it is possible to obtain their respective Seasonals via the [[Scratch Ticket]]. It is also possible to acquire these Monsters during "[[Out of Season Events|Out of Season]]" promotions, which happen six months before/after the Seasonal event takes place, during [[Anniversary Month]] where all Seasonals become available, or during other special sales. Seasonals that are obtained will stay on the Islands unless they are teleported or sold.
+
+Seasonal Monsters and their Rare counterparts can only be bred with other Seasonal Monsters on Seasonal Shanty; they cannot breed on any other Islands. Seasonal Monsters can be teleported to Seasonal Shanty at any time, regardless of their availability. Each Seasonal has a specific breeding combination, but these combinations will only work if the Seasonal Monster is currently available, and they are not guaranteed to succeed. Like other Monsters, Seasonals also have their own [[Rare]] and [[Epic]] variations, which are obtained in the same ways: Rares use the same breeding combination as the Common variants, and Epics use their own unique breeding combinations. Unlike other Epic Monsters, however, Epic Seasonals also have their own animations, different from the Common and Rare variants.
+
+Most of the Seasonal Elements and events are based on special occasions and holidays in the real world, with the exceptions of Anniversary Month and Life-Formula, which instead are based on specific milestones within ''My Singing Monsters'' itself. Each Seasonal Event still contains its own traditions and themes unique to the Monster World. For example, MindBoggle is about reading books instead of actually going to school.
+
+There are 15 Seasonal Events, or Seasons, each one manifested by their own Element and Monster:
+*[[Spooktacle]] - with [[Punkleton]], influenced by [[Wikipedia:Halloween|Halloween]].
+*[[Festival of Yay]] - with [[Yool]], influenced by [[Wikipedia:Christmas|Christmas]].
+*[[Season of Love]] - with [[Schmoochle]], influenced by [[Wikipedia:Valentine's Day|Valentine's Day]].
+*[[Eggs-Travaganza]] - with [[Blabbit]], influenced by [[Wikipedia:Easter|Easter]].
+*[[SummerSong]] - with [[Hoola]], influenced by [[Wikipedia:Summer|Summer]].
+*[[Feast-Ember]] - with [[Gobbleygourd]], influenced by [[Wikipedia:Thanksgiving|Thanksgiving]].
+*[[Beat Hereafter]] - with [[Clavavera]], influenced by [[Wikipedia:Day of the Dead|Day of the Dead]].
+*[[Echoes of Eco]] - with [[Viveine]], influenced by [[wikipedia:Earth Day|Earth Day]].
+*[[Anniversary Month]] - with [[Jam Boree]], influenced by {{HoverText|hovertext=September 4th|text=''My Singing Monsters'''s anniversary}}.
+*[[Crescendo Moon]] - with [[Carillong]], influenced by [[Wikipedia:Lunar New Year|Lunar New Year]].
+*[[SkyPainting]] - with [[Whiz-bang]], influenced by [[Wikipedia:Pride Month|Pride Month]].
+*[[Life-Formula]] - with [[Monculus]], influenced by the {{HoverText|hovertext=June 14th|text=anniversary}} of the [[Ghazt|introduction]] to the [[Ethereal Monsters]].
+*[[Cloverspell]] - with [[Ffidyll]], influenced by [[Wikipedia:St Patrick's Day|Saint Patrick's Day]].
+*[[MindBoggle]] - with [[Boo'qwurm]], influenced by [[Wikipedia:Back to school (marketing)|Back to School]].
+*[[Perplexplore]] - with [[Spurrit]], influenced by [[Wikipedia:International Museum Day|International Museum Day]].
+
+==Obtaining==
+===Breeding===
+Seasonal Monsters (aside from [[Jam Boree]]) may be bred on the island their respective Seasonal Event takes place (and, in the case of [[Hoola]] and [[Gobbleygourd]], on one other island where their parent monsters coexist) during that Seasonal Event, during an Out-of-Season promotion which occurs at the opposite end of the year from its Seasonal Event, or during their respective Island Spotlights in [[Anniversary Month]]. Additionally, all Seasonal Monsters may be bred year-round on Seasonal Shanty.
+
+===Non-Breeding Islands===
+Ways of obtaining Seasonal Monsters on other Islands vary, but they mostly require certain levels to [[Teleporting|teleport]] or place.
+
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Island
+!style="text-align:center"|Requirement
+|-
+|{{Colossingum}}[[The Colossingum]]
+|The Core Seasonals can be teleported here at level 5.
+|-
+|{{Gold Island}}[[Gold Island]]
+|The Core Seasonals and [[Jam Boree]] can be placed here at level 15.
+|-
+|{{Seasonal Shanty}}[[Seasonal Shanty]]
+|Teleport the Core Seasonals from their respective home Islands at level 15.
+|-
+|{{Amber Island}}[[Amber Island]]
+|[[Viveine|Viveine's]] vessel can be revitalized by filling its inventory. It can also be evolved into its [[Rare Viveine|Rare]] or [[Epic Viveine|Epic]] forms using the [[Crucible]].
+|-
+|{{Wublin Island}}[[Wublin Island]]
+|[[Monculus]] can be awoken by filling its inventory. It can also be evolved into its [[Rare Monculus|Rare]] or [[Epic Monculus|Epic]] forms.
+|}
+
+==List of Seasonal Monsters==
+Each of the Seasonal Monsters are obtained by breeding two specific Monsters together, any time of the year on Seasonal Shanty, but only during the designated period of time on their "home Islands." The chances of breeding these Monsters are very low.
+===Core Seasonals===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Punkleton}}
+|9
+|1
+|{{SizeLookup|Punkleton}}
+|{{Plant Island}} 225 {{Diamonds}}<br>{{Colossingum}} 250 {{Diamonds}}<br>{{Seasonal Shanty}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Punkleton}}
+|{{TimeLookup|Punkleton}}
+|{{IslandsList|Plant Island|The Colossingum|Gold Island|Seasonal Shanty|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Yool}}
+|9
+|1
+|{{SizeLookup|Yool}}
+|{{Cold Island}} 225 {{Diamonds}}<br>{{Colossingum}} 250 {{Diamonds}}<br>{{Seasonal Shanty}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Yool}}
+|{{TimeLookup|Yool}}
+|{{IslandsList|Cold Island|The Colossingum|Gold Island|Seasonal Shanty|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Schmoochle}}
+|9
+|2
+|{{SizeLookup|Schmoochle}}
+|{{Air Island}} 225 {{Diamonds}}<br>{{Colossingum}} 250 {{Diamonds}}<br>{{Seasonal Shanty}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Schmoochle}}
+|{{TimeLookup|Schmoochle}}
+|{{IslandsList|Air Island|The Colossingum|Gold Island|Seasonal Shanty|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Blabbit}}
+|9
+|1
+|{{SizeLookup|Blabbit}}
+|{{Water Island}} 225 {{Diamonds}}<br>{{Colossingum}} 250 {{Diamonds}}<br>{{Seasonal Shanty}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Blabbit}}
+|{{TimeLookup|Blabbit}}
+|{{IslandsList|Water Island|The Colossingum|Gold Island|Seasonal Shanty|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Hoola}}
+|9
+|1
+|{{SizeLookup|Hoola}}
+|{{Air Island}}{{Earth Island}} 225 {{Diamonds}}<br>{{Colossingum}} 250 {{Diamonds}}<br>{{Seasonal Shanty}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Hoola}}
+|{{TimeLookup|Hoola}}
+|{{IslandsList|Air Island|Earth Island|The Colossingum|Gold Island|Seasonal Shanty|Mirror Islands}}
+|[[Pomily Family Band]]
+|}
+
+===Aux. Seasonals and Seasonal===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo/Inventory
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Gobbleygourd}}
+|9
+|1
+|{{SizeLookup|Gobbleygourd}}
+|{{Fire Haven}}{{Fire Oasis}} 225 {{Diamonds}}<br>{{Seasonal Shanty}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Gobbleygourd}}
+|{{TimeLookup|Gobbleygourd}}
+|{{IslandsList|Fire Haven|Fire Oasis|Seasonal Shanty}}
+| -
+|-
+|{{ImagelinkElements|Clavavera}}
+|9
+|1
+|{{SizeLookup|Clavavera}}
+|{{Bone Island}} 225 {{Diamonds}}<br>{{Seasonal Shanty}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Clavavera}}
+|{{TimeLookup|Clavavera}}
+|{{IslandsList|Bone Island|Seasonal Shanty|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Viveine}}
+|9
+|1
+|{{SizeLookup|Viveine}}
+|{{Shugabush Island}} 225 {{Diamonds}}<br>{{Seasonal Shanty}} 500 {{Diamonds}}<br>{{Amber Island}} 25 {{Relics}}
+|{{Shugabush Island}}{{Seasonal Shanty}} 168,750 {{Coins}}<br>{{Amber Island}} 12 {{Relics}}
+|{{ComboLookup|Viveine}}<br><hr>{{ZappingLookup|Viveine|break_rate=5}}
+|{{TimeLookup|Viveine}}
+|{{IslandsList|Shugabush Island|Seasonal Shanty|Amber Island}}
+| -
+|-
+|{{ImagelinkElements|Jam Boree}}
+|9
+|3
+|{{SizeLookup|Jam Boree}}
+|500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Jam Boree}}
+|{{TimeLookup|Jam Boree}}
+|{{IslandsList|Gold Island|Seasonal Shanty}}
+| -
+|-
+|{{ImagelinkElements|Carillong}}
+|9
+|1
+|{{SizeLookup|Carillong}}
+|{{Magical Sanctum}} 225 {{Diamonds}}<br>{{Seasonal Shanty}} 500 {{Diamonds}}
+|{{Magical Sanctum}} 150 {{Shards}}<br>{{Seasonal Shanty}} 168,750 {{Coins}}
+|{{ComboLookup|Carillong}}
+|{{TimeLookup|Carillong}}
+|{{IslandsList|Magical Sanctum|Seasonal Shanty}}
+| -
+|-
+|{{ImagelinkElements|Whiz-bang}}
+|9
+|1
+|{{SizeLookup|Whiz-bang}}
+|{{Light Island}} 225 {{Diamonds}}<br>{{Seasonal Shanty}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Whiz-bang}}
+|{{TimeLookup|Whiz-bang}}
+|{{IslandsList|Light Island|Seasonal Shanty|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Monculus}}
+|9
+|1
+|{{SizeLookup|Monculus}}
+|{{Ethereal Island}} 225 {{Diamonds}}<br>{{Seasonal Shanty}} 500 {{Diamonds}}<br>{{Wublin Island}} 225,000 {{Coins}}
+|{{Ethereal Island}} 150 {{Shards}}<br>{{Seasonal Shanty}} 168,750 {{Coins}}<br>{{Wublin Island}}<br>168,750 {{Coins}} (inactive)<br>805,001 {{Coins}} (active)
+|{{ComboLookup|Monculus}}<br><hr>{{ZappingLookup|Monculus|break_rate=5}}<br>'''Time limit: 10 days'''
+|{{TimeLookup|Monculus}}
+|{{IslandsList|Ethereal Island|Seasonal Shanty|Wublin Island}}
+|[[Rapture in Ruins]]
+|-
+|{{ImagelinkElements|Ffidyll}}
+|9
+|1
+|{{SizeLookup|Ffidyll}}
+|{{Faerie Island}} 225 {{Diamonds}}<br>{{Seasonal Shanty}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Ffidyll}}
+|{{TimeLookup|Ffidyll}}
+|{{IslandsList|Faerie Island|Seasonal Shanty|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Boo'qwurm}}
+|9
+|2
+|{{SizeLookup|Boo'qwurm}}
+|{{Psychic Island}} 225 {{Diamonds}}<br>{{Seasonal Shanty}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Boo'qwurm}}
+|{{TimeLookup|Boo'qwurm}}
+|{{IslandsList|Psychic Island|Seasonal Shanty|Mirror Islands}}
+| -
+|-
+|{{ImagelinkElements|Spurrit}}
+|9
+|1
+|{{SizeLookup|Spurrit}}
+|{{Fire Oasis}} 225 {{Diamonds}}<br>{{Seasonal Shanty}} 500 {{Diamonds}}
+|168,750 {{Coins}}
+|{{ComboLookup|Spurrit}}
+|{{TimeLookup|Spurrit}}
+|{{IslandsList|Fire Oasis|Seasonal Shanty}}
+| -
+|}
+
+==List of Rare Seasonal Monsters==
+===Rare Core Seasonals===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Punkleton}}
+|9
+|1
+|{{Plant Island}} 500 {{Diamonds}}<br>{{Seasonal Shanty}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Rare Punkleton}}
+|{{TimeLookup|Rare Punkleton}}
+|{{IslandsList|Plant Island|Gold Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Yool}}
+|9
+|1
+|{{Cold Island}} 500 {{Diamonds}}<br>{{Seasonal Shanty}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Rare Yool}}
+|{{TimeLookup|Rare Yool}}
+|{{IslandsList|Cold Island|Gold Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Schmoochle}}
+|9
+|2
+|{{Air Island}} 500 {{Diamonds}}<br>{{Seasonal Shanty}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Rare Schmoochle}}
+|{{TimeLookup|Rare Schmoochle}}
+|{{IslandsList|Air Island|Gold Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Blabbit}}
+|9
+|1
+|{{Water Island}} 500 {{Diamonds}}<br>{{Seasonal Shanty}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Rare Blabbit}}
+|{{TimeLookup|Rare Blabbit}}
+|{{IslandsList|Water Island|Gold Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Hoola}}
+|9
+|1
+|{{Air Island}}{{Earth Island}} 500 {{Diamonds}}<br>{{Seasonal Shanty}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Rare Hoola}}
+|{{TimeLookup|Rare Hoola}}
+|{{IslandsList|Air Island|Earth Island|Gold Island|Seasonal Shanty|Mirror Islands}}
+|}
+
+===Rare Aux. Seasonals and Seasonal===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo/Inventory
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Gobbleygourd}}
+|9
+|1
+|{{Fire Haven}}{{Fire Oasis}} 500 {{Diamonds}}<br>{{Seasonal Shanty}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Rare Gobbleygourd}}
+|{{TimeLookup|Rare Gobbleygourd}}
+|{{IslandsList|Fire Haven|Fire Oasis|Seasonal Shanty}}
+|-
+|{{ImagelinkElements|Rare Clavavera}}
+|9
+|1
+|{{Bone Island}} 500 {{Diamonds}}<br>{{Seasonal Shanty}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Rare Clavavera}}
+|{{TimeLookup|Rare Clavavera}}
+|{{IslandsList|Bone Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Viveine}}
+|9
+|1
+|{{Shugabush Island}} 500 {{Diamonds}}<br>{{Seasonal Shanty}} 625 {{Diamonds}}<br><br>{{Amber Island}}<br>1 {{Keys}}, 2-12 {{Relics}}<br>(evolution price)
+|{{Shugabush Island}}{{Seasonal Shanty}} 375,000 {{Coins}}<br>{{Amber Island}} 12 {{Relics}}
+|{{ComboLookup|Rare Viveine}}
+|'''Breeding:'''<br>|{{TimeLookup|Rare Viveine}}<br><br>'''Evolution:'''<br>{{Rare}} 1d 7h 45m<br>{{Common|Fail}} 13h 2m 40s
+|{{IslandsList|Shugabush Island|Seasonal Shanty|Amber Island}}
+|-
+|{{ImagelinkElements|Rare Jam Boree}}
+|9
+|3
+|625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Rare Jam Boree}}
+|{{TimeLookup|Rare Jam Boree}}
+|{{IslandsList|Gold Island|Seasonal Shanty}}
+|-
+|{{ImagelinkElements|Rare Carillong}}
+|9
+|1
+|{{Magical Sanctum}} 500 {{Diamonds}}<br>{{Seasonal Shanty}} 625 {{Diamonds}}
+|{{Magical Sanctum}} 300 {{Shards}}<br>{{Seasonal Shanty}} 375,000 {{Coins}}
+|{{ComboLookup|Rare Carillong}}
+|{{TimeLookup|Rare Carillong}}
+|{{IslandsList|Magical Sanctum|Seasonal Shanty}}
+|-
+|{{ImagelinkElements|Rare Whiz-bang}}
+|9
+|1
+|{{Light Island}} 500 {{Diamonds}}<br>{{Seasonal Shanty}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Rare Whiz-bang}}
+|{{TimeLookup|Rare Whiz-bang}}
+|{{IslandsList|Light Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Monculus}}
+|9
+|1
+|{{Ethereal Island}} 500 {{Diamonds}}<br>{{Seasonal Shanty}} 625 {{Diamonds}}<br><br>{{Wublin Island}} 12 {{Keys}}<br>(evolution price)
+|{{Ethereal Island}} 300 {{Shards}}<br>{{Seasonal Shanty}} 375,000 {{Coins}}<br>{{Wublin Island}} 1,631,688 (?) {{Coins}}
+|{{ComboLookup|Rare Monculus}}<br><hr>{{ZappingLookup|Rare Monculus|break_rate=5}}
+|{{TimeLookup|Rare Monculus}}
+|{{IslandsList|Ethereal Island|Seasonal Shanty|Wublin Island}}
+|-
+|{{ImagelinkElements|Rare Ffidyll}}
+|9
+|1
+|{{Faerie Island}} 500 {{Diamonds}}<br>{{Seasonal Shanty}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Rare Ffidyll}}
+|{{TimeLookup|Rare Ffidyll}}
+|{{IslandsList|Faerie Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Boo'qwurm}}
+|9
+|2
+|{{Psychic Island}} 500 {{Diamonds}}<br>{{Seasonal Shanty}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Rare Boo'qwurm}}
+|{{TimeLookup|Rare Boo'qwurm}}
+|{{IslandsList|Psychic Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Rare Spurrit}}
+|9
+|1
+|{{Fire Oasis}} 500 {{Diamonds}}<br>{{Seasonal Shanty}} 625 {{Diamonds}}
+|375,000 {{Coins}}
+|{{ComboLookup|Rare Spurrit}}
+|{{TimeLookup|Rare Spurrit}}
+|{{IslandsList|Fire Oasis|Seasonal Shanty}}
+|}
+
+==List of Epic Seasonal Monsters==
+===Epic Core Seasonals===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Punkleton}}
+|9
+|1
+|{{Plant Island}} 1,000 {{Diamonds}}<br>{{Seasonal Shanty}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Punkleton}}
+|{{TimeLookup|Epic Punkleton}}
+|{{IslandsList|Plant Island|Gold Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Yool}}
+|9
+|1
+|{{Cold Island}} 1,000 {{Diamonds}}<br>{{Seasonal Shanty}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Yool}}
+|{{TimeLookup|Epic Yool}}
+|{{IslandsList|Cold Island|Gold Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Schmoochle}}
+|9
+|2
+|{{Air Island}} 1,000 {{Diamonds}}<br>{{Seasonal Shanty}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Schmoochle}}
+|{{TimeLookup|Epic Schmoochle}}
+|{{IslandsList|Air Island|Gold Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Blabbit}}
+|9
+|1
+|{{Water Island}} 1,000 {{Diamonds}}<br>{{Seasonal Shanty}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Blabbit}}
+|{{TimeLookup|Epic Blabbit}}
+|{{IslandsList|Water Island|Gold Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Hoola}}
+|9
+|1
+|{{Air Island}}{{Earth Island}} 1,000 {{Diamonds}}<br>{{Seasonal Shanty}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Hoola}}
+|{{TimeLookup|Epic Hoola}}
+|{{IslandsList|Air Island|Earth Island|Gold Island|Seasonal Shanty|Mirror Islands}}
+|}
+
+===Epic Aux. Seasonals and Seasonal===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo/Inventory
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Gobbleygourd}}
+|9
+|1
+|{{Fire Haven}}{{Fire Oasis}} 1,000 {{Diamonds}}<br>{{Seasonal Shanty}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Gobbleygourd}}
+|{{TimeLookup|Epic Gobbleygourd}}
+|{{IslandsList|Fire Haven|Fire Oasis|Seasonal Shanty}}
+|-
+|{{ImagelinkElements|Epic Clavavera}}
+|9
+|1
+|{{Bone Island}} 1,000 {{Diamonds}}<br>{{Seasonal Shanty}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Clavavera}}
+|{{TimeLookup|Epic Clavavera}}
+|{{IslandsList|Bone Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Viveine}}
+|9
+|1
+|{{Shugabush Island}} 1,000 {{Diamonds}}<br>{{Seasonal Shanty}} 1,225 {{Diamonds}}<br><br>{{Amber Island}}<br>5 {{Keys}}, 24 {{Relics}}<br>(evolution price)
+|{{Shugabush Island}}{{Seasonal Shanty}} 750,000 {{Coins}}<br>{{Amber Island}} 18 {{Relics}}
+|{{ComboLookup|Epic Viveine}}
+|'''Breeding:'''<br>|{{TimeLookup|Epic Viveine}}<br><br>'''Evolution:'''<br>{{Epic}} 1d 8h 10m<br>{{Common|Fail}} 13h 2m 40s<br>{{Rare|Fail}} 15h 52m 30s
+|{{IslandsList|Shugabush Island|Seasonal Shanty|Amber Island}}
+|-
+|{{ImagelinkElements|Epic Jam Boree}}
+|9
+|3
+|1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Jam Boree}}
+|{{TimeLookup|Epic Jam Boree}}
+|{{IslandsList|Gold Island|Seasonal Shanty}}
+|-
+|{{ImagelinkElements|Epic Carillong}}
+|9
+|1
+|{{Magical Sanctum}} 1,000 {{Diamonds}}<br>{{Seasonal Shanty}} 1,225 {{Diamonds}}
+|{{Magical Sanctum}} 600 {{Shards}}<br>{{Seasonal Shanty}} 750,000 {{Coins}}
+|{{ComboLookup|Epic Carillong}}
+|{{TimeLookup|Epic Carillong}}
+|{{IslandsList|Magical Sanctum|Seasonal Shanty|}}
+|-
+|{{ImagelinkElements|Epic Whiz-bang}}
+|9
+|1
+|{{Light Island}} 1,000 {{Diamonds}}<br>{{Seasonal Shanty}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Whiz-bang}}
+|{{TimeLookup|Epic Whiz-bang}}
+|{{IslandsList|Light Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Monculus}}
+|9
+|1
+|{{Ethereal Island}} 1,000 {{Diamonds}}<br>{{Seasonal Shanty}} 1,225 {{Diamonds}}<br><br>{{Wublin Island}} 12 {{Keys}}<br>(evolution price)
+|{{Ethereal Island}} 600 {{Shards}}<br>{{Seasonal Shanty}} 750,000 {{Coins}}<br>{{Wublin Island}} TBA {{Coins}}
+|{{ComboLookup|Epic Monculus}}<br><hr>{{ZappingLookup|Epic Monculus|break_rate=5}}
+|{{TimeLookup|Epic Monculus}}
+|{{IslandsList|Ethereal Island|Seasonal Shanty|Wublin Island}}
+|-
+|{{ImagelinkElements|Epic Ffidyll}}
+|9
+|1
+|{{Faerie Island}} 1,000 {{Diamonds}}<br>{{Seasonal Shanty}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Ffidyll}}
+|{{TimeLookup|Epic Ffidyll}}
+|{{IslandsList|Faerie Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Boo'qwurm}}
+|9
+|1
+|{{Psychic Island}} 1,000 {{Diamonds}}<br>{{Seasonal Shanty}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Boo'qwurm}}
+|{{TimeLookup|Epic Boo'qwurm}}
+|{{IslandsList|Psychic Island|Seasonal Shanty|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Spurrit}}
+|9
+|1
+|{{Fire Oasis}} 1,000 {{Diamonds}}<br>{{Seasonal Shanty}} 1,225 {{Diamonds}}
+|750,000 {{Coins}}
+|{{ComboLookup|Epic Spurrit}}
+|{{TimeLookup|Epic Spurrit}}
+|{{IslandsList|Fire Oasis|Seasonal Shanty}}
+|}
+
+==Feeding Monsters==
+{{Feeding|10}}
+
+==Gallery==
+<gallery>
+Yool Out of Season 2016 Sale Promo.png|The News pop-up on June 25th, 2016, showing Yool with its element beside it.
+Black Friday 2021 Seasonals' Greetings Sale Promo.jpg|The Release Date of the term "Core Seasonal."
+Anniversary Month 2016 Time of the Season.png|Anniversary Month promo for the Core Seasonals.
+Core Seasonals Celebrating on Gold Island.png|The Core Seasonals on Gold Island.
+</gallery>
+
+==Notes==
+*All Core Seasonal Monsters have vocal parts. Yool is the only one out of all of them to also have an instrument.
+*The Seasonal Monsters were referred to as both "Limited Time Monsters" and "Special Edition Monsters" in the past.
+*Anniversary Month was the only Seasonal Event without a Seasonal Monster until the releases of Seasonal Shanty and Jam Boree.
+*In 2014, costs of Seasonal Monsters except for those of Hoola and Yool went up 75 Diamonds ({{Diamonds}}), from 150 Diamonds ({{Diamonds}}) to 225 Diamonds ({{Diamonds}}).
+*During the Seasonal Event in September 2014, costs of all Seasonal Monsters were 150 Diamonds ({{Diamonds}}).
+*The Seasonal Monsters did not have an Element until a news pop-up on June 25, 2016, for the re-release of Yool on the same date. Each one then became a Single-Element Monster. These Elements were not added in-game until later in Version 3.0.4.
+*The final teaser for Composer's 1.3 update, "Seasonals' Greetings!," featured two unknown percussion sounds that didn't belong to any Monsters on Seasonal Shanty. One was later revealed as [[Boo'qwurm]], although the other sound is still unknown.
+*The first usage of the term "Core Seasonal" was in a Black Friday sale in 2021. During MSM Live episode of June 2022, the non-Core Seasonals were then officially named the "Aux. Seasonals," or Auxiliary Seasonals.
+*The Seasonal Monsters have more Elements than any other Monster class, with a total of fifteen different Elements.
+*Before November 9th, 2022, it was possible to breed the Core Seasonals on Seasonal Shanty by using any combination of 2 Aux. Seasonals.
+**This appears to be possible yet again as of July 18th, 2026. It is unknown when this was readded.[[File:Cores shown as a result from Gobbleygourd and Jam Boree.png|thumb|250px]]
+*Between all of the Islands with either a Breeding Structure or the [[Zapping|egg-zapping]] mechanic, [[bbli$zard Island]], [[Mythical Island]], [[Celestial Island]], and [[Paironormal Carnival]] are the only Islands where no Seasonals appear.
+**If every Island without Seasonals is included, then Seasonal Monsters are only absent from [[Magical Nexus]], [[Ethereal Workshop]], [[Mythical Island]], [[Celestial Island]], [[Paironormal Carnival]], [[bbli$zard Island]], [[Plasma Islet]], [[Mech Islet]], [[Shadow Islet]], [[Crystal Islet]], [[Tribal Island]], and [[Composer Island]].
+*In the 4.0 update, [[Jam Boree]] has changed its class from Aux. Seasonal to just Seasonal, making it the only Seasonal Monster to neither be a Core or an Aux. Seasonal.
+**This change was made to allow Jam Boree to go on [[Gold Island]], without opening the gates to the rest of the Aux. Seasonals or the Core Seasonals on [[Seasonal Shanty]].
+*[[Rare Wubbox]], [[Epic Wubbox]], [[Mythical Monsters#List of Epic Mythical Monsters|Epic Mythicals]], [[Wublins#Epic Wublins|Epic Wublins]] and the Epic Seasonals are the only Monster variants to have different animations than their Common counterparts.
+*In ''[[Seasonal Monsters/DoF|Dawn of Fire]]'', the Seasonals have different breeding combinations, in which the Element associated with their home Island is replaced with the Fire Element.
+*The Seasonal Class was the first class to finish all Epic monsters in the class.
+
+{{Navbox Classes|Common}}
+[[ru:Сезонные Монстры]]
+[[Category:Classes]]
+[[Category:Seasonal Monsters| ]]
+[[Category:Seasonal Events]]

@@ -1,0 +1,142 @@
+{{Infobox Monster
+|title                 = Rare T-Rox
+|image                 = <gallery>
+rare T-Rox.png|Idle
+rare T-Rox (Playing).png|Playing
+</gallery>
+|element1              = Earth
+|element2              = Water
+|element3              = Cold
+|class                 = Rare
+|subclass              = Natural
+|egg                   = {{Egg|Rare T-Rox}}
+|msm portrait          = Rare T-Rox
+|release date          = 2015-06-19
+|release version       = 1.3.4
+|island(s)             = {{IslandsList|Plant Island|Air Island|Gold Island|Mirror Plant Island|Mirror Air Island}}
+|available             = Level 7
+|beds required         = 3
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|T-Rox|Saggle Tree|Fossil-osaurus|Yum Yum Tree}}
+|liked by              = {{LikesList|Potbelly|Congle|Epic Quibble}}
+|buying price gem      = 65
+|buying price starpower= 2,500
+|discount price starpower= '''50% Off:'''<br>1,250
+|selling price coin    = 48,750
+|placement xp          = 8,000
+|monster names         = {{List|infobox=True|Bobasaur|Cade|Chooey|Cryton|Digatron|Dina|Enginn|Floughe|Grahnt|Gruff|Hinge|Jrazik|Malkum|Spike|Thonka|Wrekz}}
+|first discovered      = Jaynefir
+|regular version       = {{Imagelink|T-Rox}}
+|epic version          = {{Imagelink|Epic T-Rox}}
+|composer version      = {{Imagelink|Rare T-Rox|Composer}}
+}}
+{{Quote|Hold on to your toes... the Rare T-Rox has survived. Previously believed to have disappeared ages ago, it resurfaced when a primordial goop was spilled onto a clutch of eggs. The purpose of its stubby forelimbs has been hotly debated, but clapping along can be safely ruled out. Nonetheless, this [[Rare Monsters|Rare]] is possessed of an indomitable spirit and always innovates shrewd beats with its reinforced jaws and paws. Clever Monster.|Monster Bio}}
+
+==Description==
+'''Rare T-Rox''' is a Triple-Element [[Rare Monsters|Rare Monster]]. It was added on June 19th, 2015, during [[version 1.3.4]]. As a Rare Monster, it is only available at select times. It is best obtained by breeding or by purchasing from the [[StarShop]]. Its breeding combination is the same as its Common variant. By default, its breeding time is 10 hours and 30 minutes long. Although a Rare Monster, Rare T-Rox still does not have high Coin production.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''Rare T-Rox''' can be bred the same way as a Common [[T-Rox]]. The possible combinations are:
+{{BreedingCombo|Maw|Noggin|Top}}
+{{BreedingCombo/Entry|Drumpler|Toe Jammer}}
+{{BreedingCombo/Entry|Fwog|Mammott|End}}
+Any kind of breeding attempt which includes a Common T-Rox may fail, and give a Rare T-Rox as a result instead of the Common T-Rox. This includes all of the breeding combinations that can't ever work in the usual way.
+In particular:
+{{BreedingCombo|T-Rox|Entbrat|Top}}
+{{BreedingCombo/Entry|T-Rox|Riff|End}}
+''(Could result in a [[Ghazt]]/[[Reebro]])''
+{{BreedingCombo|Noggin|T-Rox}}
+''(Best choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]] or [[Celestials|Celestial]])''
+
+The [[Rare Monsters|Rare]] versions of any Monster can be used for breeding instead of the Common version. In addition, it is possible to breed a Rare T-Rox and a Common {{CommonVersion}} together. The outcome will always be a {{CommonVersion}} and if a Rare T-Rox is available at that time, it may result from this combination.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Natural}}
+
+==Likes==
+{{MonsterLikes|Rare T-Rox|T-Rox|7||Saggle Tree|8||Fossil-osaurus|17||Yum Yum Tree|18|{{LikesIslands|mystery=true}}}}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|2,700
+|16|20|24|28|32|4,320
+|23|28|34|40|46|6,480
+|32|40|48|56|64|8,640
+|40|50|60|70|80|10,800
+|47|58|70|82|94|12,960
+|56|70|84|98|112|15,120
+|63|78|94|110|126|17,280
+|72|90|108|126|144|19,440
+|80|100|120|140|160|21,600
+|87|108|130|152|174|23,760
+|96|120|144|168|192|25,920
+|103|128|154|180|206|28,080
+|112|140|168|196|224|30,240
+|120|150|180|210|240|32,400
+|126|157|189|220|252|34,020
+|131|163|196|229|262|35,380
+|134|167|201|234|268|36,442
+|137|171|205|239|274|37,171
+|139|173|208|243|278|37,542
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Rare Wublins|Rare Tympa|4|Rare Zuuker|3|Rare Creepuscule|3|Rare Blipsqueak|3|Rare Pixolotl|3|Rare Bona-Petite|3|Rare Zynth|1|Rare Monculus|1}}
+{{ZappingEggs|Adult Celestials|end=True|Adult Hornacle|1|Adult Glaishur|1|Adult Torrt|1}}
+Rare Wublins have no time limit, and their egg inventories cannot be reset. Awakened Celestials only accept eggs during their corresponding Celestial month. When being zapped into Celestials as a [[Flex Egg]], Rare T-Rox is not required for the Celestial to ascend.
+
+==Gallery==
+===In-Game===
+<gallery>
+RareT-RoxIdle.gif|[[Idle Animations|Idle animation]]
+MutedRareT-Rox.gif|[[Mute]]d Rare T-Rox
+Rare T-Rox Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare T-Rox Release Promo.png|Release Promo
+</gallery>
+===Concept Art===
+<gallery>
+Bowgart and T-Rox Concept Art.gif|GIF showing how some aspects of beta T-Rox's design were reused for Rare T-Rox
+</gallery>
+===Other===
+<gallery>
+Meet the Monsters Rare T-Rox.jpg|[[Meet the Monsters]]
+Rares 2nd Chance Rerun Poll Promo (July 2015).jpg|Rare Rerun Promo that teases Rare T-Rox
+Rare T-Rox Teaser.png|Teaser
+Rare T-Rox Portrait (Alternate).png|Alternate portrait
+</gallery>
+
+==Notes==
+*There is a real-life reference to the two "stubby forelimbs" of the Rare T-Rox that were probably inspired by the ''Tyrannosaurus'' once again, because the said dinosaurs did have small "arms" that served unknown purposes.
+*The quotes "Clever Monster" and "the Rare T-Rox has survived" in its description are references to [http://www.imdb.com/title/tt0107290/quotes the first ''Jurassic Park'' movie] and [http://www.imdb.com/title/tt0119567/ its sequel, ''The Lost World''], respectively. This is in light of the fact that the Rare T-Rox was released on the same weekend [http://www.imdb.com/title/tt0369610/ ''Jurassic World''] opened in North America.
+*Rare T-Rox's leg crystals derived from early concepts of Common T-Rox.
+*Rare T-Rox is the most needed Rare Monster to evolve Rare Wublins (20 eggs in total (21 if counting [[Rare Monculus]])).
+
+{{Navbox Monsters|Natural|Triple|Rare}}
+[[Category:Rare Monsters]]
+[[Category:Cold Element]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Plant Island]]
+[[Category:Gold Island]]
+[[Category:Air Island]]
+[[Category:Triple Element Monsters]]
+[[Category:Natural Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:3 Beds]]
+[[Category:StarShop]]
+[[ru:Ти-Рокс#Редкий]]

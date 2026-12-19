@@ -1,0 +1,1118 @@
+{{LinkToCategory}}
+{{For|Class|Island|Ethereal Island}}
+{{Infobox Monster
+|title        = Ethereal Monsters
+|image        = <gallery>
+Ethereal Monsters.png|Common Ethereals
+Rare Ethereal Monsters.png|Rare Ethereals (Rarethereals)
+Epic Ethereal Monsters.png|Epic Ethereals
+Ethereal Symbol.png|Class Symbol
+</gallery>
+|element1     = Plasma
+|element2     = Shadow
+|element3     = Mech
+|element4     = Crystal
+|element5     = Poison
+|class        = Ethereal
+|beds required= 5, 10, 15, 20, or 25
+|available    = Level 9
+|island(s)    = {{IslandsList|Plant Island|Cold Island|Air Island|Water Island|Earth Island|The Colossingum|Ethereal Island|Ethereal Workshop|Composer Island}} ([[Ghazt]] only)<br>{{IslandsList|Mirror Plant Island|Mirror Cold Island|Mirror Air Island|Mirror Water Island|Mirror Earth Island|Plasma Islet|Mech Islet|Shadow Islet|Crystal Islet}}{{IslandsList|upcoming=true|Poison Islet}}
+|act(s)       = [[Waveform]]
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+}}
+
+'''Ethereal Monsters''', or '''Ethereals''' for short, are a [[Classes|class]] of [[Monsters]] in ''[[My Singing Monsters]]''. It is manifested in multiple Monsters across multiple Islands.
+
+Unlike the [[Natural Monsters]], they are very difficult to obtain and they have their own Islands where they can produce {{Shards}}[[Shards]], which is a valuable currency that is used like {{Coins}}[[Coins]]. When Single-Element Ethereals are placed on a [[Natural Island]], they produce {{Coins}}Coins.
+
+The Ethereal Class can be split into two groups. Single and Double Element Ethereals are '''Stable Ethereals''' that can be bred and are mainly found on the Natural Islands and [[Ethereal Island]]. Triples, Quads and [[BeMeebEth]] are '''Unstable Ethereals''' that can be synthesized, and are mainly found on [[Ethereal Workshop]]. Ethereals from both groups are also housed in the [[Ethereal Islets]], where they are obtained through the [[Dish-Harmonizer]].
+
+There are five Ethereal Elements:
+{|class="article-table" style="text-align:center"
+|{{Plasma|link=true}}
+|{{Shadow|link=true}}
+|{{Mech|link=true}}
+|{{Crystal|link=true}}
+|{{Poison|link=true}}
+|}
+
+==Obtaining==
+===Breeding===
+On the [[Natural Islands]], Single-Element Ethereal Monsters can be bred - each Island having its own Ethereal - but they cannot breed nor produce Shards while there, and will instead produce Coins. They can then be [[Teleporting|teleported]] to [[Ethereal Island]] after being [[Feeding|fed]] to Level 15.
+
+Each Single-Element Ethereal is bred by using a [[:Category:Quad Element Monsters|Quad-Element Monster]] and a [[:Category:Triple Element Monsters|Triple-Element Monster]]. There is roughly a 1% chance (5% chance in Ethereal [[Breeding Bonanza|Breeding Bonanzas]]) of success. More than 90% of the time, the breeding result will be a Triple-Element Monster of the same type as the parent.
+
+Double-Element Ethereals are only breedable on Ethereal Island. Unlike breeding Double-Element Naturals from two Single-Element Naturals, breeding Double Element Ethereals is not guaranteed to work. Additionally, combining more than two Ethereal elements through breeding is impossible due to the Ethereal Elements being highly unstable in nature.
+
+Single and Double-Element Ethereals can be teleported to [[The Colossingum]] at level 5 from any Island.
+
+===Non-Breeding Islands===
+Ways of obtaining Ethereal Monsters on other Islands vary greatly. More on Synthesizing and Dish-Harmonization can be found below. This section only covers the more miscellaneous ways.
+
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Island
+!style="text-align:center"|Requirement
+|-
+|{{Colossingum}}[[The Colossingum]]
+|Teleport at Level 5.
+|-
+|{{Ethereal Island}}[[Ethereal Island]]
+|Teleport Single Element Ethereals at Level 15.
+|-
+|{{Ethereal Workshop}}[[Ethereal Workshop]]
+|Synthesize Ethereals from attuned [[Meebs]]. [[Meebkin]] can be found in the Synthesizer for free.
+|-
+|{{Composer Island}}[[Composer Island]]
+|Purchase the [[My Singing Monsters Composer]] app to obtain [[Ghazt]] and gain the ability to purchase more.
+|-
+|{{Plasma Islet}}[[Plasma Islet]]
+|[[Whaill]] can be found in an Egg Cup for free and teleported at Level 14.
+|-
+|{{Mech Islet}}[[Mech Islet]]
+|[[Vhenshun]] can be found in an Egg Cup for free and teleported at Level 14.
+|-
+|{{Shadow Islet}}[[Shadow Islet]]
+|[[Pentumbra]] can be found in an Egg Cup for free and teleported at Level 14.
+|-
+|{{Crystal Islet}}[[Crystal Islet]]
+|[[Rhysmuth]] can be found in an Egg Cup for free and teleported at Level 14.
+|-
+<!--|{{Poison Islet}}[[Poison Islet]]
+|[[Oogiddy]]]] can be found in an Egg Cup for free and teleported at Level 14.-->
+|}
+
+===Attunement and Synthesis===
+On [[Ethereal Workshop]], Triple, Quad, and Quint-Element Ethereals can be created using two special structures known as the [[Attunement Structure]] and the [[Synthesizer]], as well as the aid of versatile [[Critters]] known as [[Meebs]]. Upgrading the [[Castle]] on Ethereal Workshop will increase the population of Meebs available for use in Attunement and Synthesis.
+
+The Attunement Structure is used to attune Meebs to the five Ethereal Elements by communicating with the [[Mirror Timeline]], requiring Shards to do so. Every day, the Attunement Structure will resonate with one of the Mirror Islands, requiring only 500 Shards and taking 5 hours per attuned Meeb. The two Mirror Islands next to it will each require 1,000 Shards and take 10 hours per attuned Meeb, and the two other Mirror Islands will require 5,000 Shards take 20 hours per attuned Meeb. The Attunement Structure's resonance changes every day, and the Attunement Structure can be upgraded to the Rarefied Attunement Structure to start [[Attunement Structure|Tuning Up]] Rares.
+
+Once enough Meebs have been attuned, an Ethereal can be synthesized. The synthesis process differs based on the number of Elements:
+*To Synthesize a Triple-Element Ethereal Monster, 1 of each attuned Meeb of that Triple's elements is needed.
+*To synthesize a Quad-Element Ethereal Monster, a Triple-Element Ethereal, 2 of each attuned Meeb of that Triple's Elements, and an additional 3 attuned Meebs that the Quad has that the Triple doesn't, is needed.
+*To synthesize [[BeMeebEth]], the only Quint-Element Ethereal, a Quad-Element Ethereal, 3 of each attuned Meeb of that Quad's Elements, and an additional 4 attuned Meebs that BeMeebEth has that the Quad doesn't, is needed.
+If Synthesis is successful, the new Monster will appear as an Egg in the Synthesizer and once it is claimed, all of the Meebs used will return in their unattuned state. Additionally, if synthesis of BeMeebEth is successful, the Synthesizer will be on a cooldown period for 2 days to recover from the strain, during which another BeMeebEth cannot be synthesized, but Triple-Element or Quad-Element Ethereals can still be obtained in the meantime. If Synthesis of a Quad or Quint-Element Ethereal is unsuccessful, each of the Meebs used will be randomly and separately reattuned to a new Element or to their unattuned state. However, if Synthesis is successful, the Triple or Quad-Element Ethereal used in the process will disappear from the Island instead.
+
+The Synthesizer cannot handle Ethereal Element combinations too unstable for its current level. Upgrading the Synthesizer will make it more stable, allowing for more unstable combinations of Elements to be synthesized. Additionally, the Synthesizer unlocks the ability to synthesize Quad-Element Ethereals upon being upgraded to the Refined Synthesizer, its first upgrade. The Synthesizer also unlocks the ability to synthesize Quint-Element Ethereals upon being upgraded to the Ultra-Mega-Super-Hyper-Refined Synthesizer, its final upgrade. It is impossible to synthesize Single-Element and Double-Element Ethereals, as they are stable enough to be bred on Ethereal Island.
+
+===Dish-Harmonization===
+On the [[Ethereal Islets]], all Ethereals except BeMeebEth can be obtained through a unique structure called the [[Dish-Harmonizer]]. Each Islet is dedicated to one Ethereal Element, and only contains all Ethereals which have the Islet's main element, except for Quads other than the Boss of the main element. To start obtaining Monsters on an Islet, a Quad-Element Ethereal must be teleported to their respective Islet at level 14, or can be collected upon unlocking the Islet through a purchase with Shards. The Quad must then be Dish-Harmonized, causing it to be converted back into attuned Meebs which will recombine into two new Ethereals.
+
+When a Monster is Dish-Harmonized, the Monster gets reverted into attuned [[Meebs]] and recombined into two new Monsters. There is an infinite supply of attuned Meebs of the Islet's Elemental affiliation in each Dish-Harmonizer (e.g. Plasma Meebs on [[Plasma Islet]]). Monsters can only be obtained with the Meebs acquired through Dish-Harmonizing. Meebs will be randomly paired into creating Monsters, with a chance to attune any element count.
+
+The Element ''not'' present in the Islet's respective Quad has a small chance to be obtained randomly when Dish-Harmonization is complete by combining one Meeb of each element which isn't in infinite supply. For example, on Plasma islet a Shadow, a Mech and a Crystal Meeb can combine into a Poison Meeb. When it happens, a small flash will signify that the fifth Element Meeb has been successfully collected.
+
+The number of Elements of the Dish-Harmonized Monster affects the chances of each of the output Monsters being a Single, Double, Triple or Quad. This process also depends on the monster's [[Feeding|level]]. {{Infobar Expand}}
+
+==List of Ethereal Monsters==
+===Single Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+!style="text-align:center"|Act(s)
+|-
+|{{ImagelinkElements|Ghazt}}
+|9
+|5
+|{{SizeLookup|Ghazt}}
+|{{Plant Island}}{{Plasma Islet}} 1,000 {{Diamonds}}<br>{{Colossingum}} 1,050 {{Diamonds}}<br>{{Ethereal Island}} 1,500 {{Diamonds}}<br>{{Composer Island}} 2,000 {{Coins}}<br>{{Dish-Harmonizing}} 4,000 {{Shards}}
+|{{Plant Island}}{{Colossingum}} 750,000 {{Coins}}<br>{{Ethereal Island}}{{Plasma Islet}} 100 {{Shards}}<br>{{Composer Island}} 1,500 {{Coins}}
+|{{ComboLookup|Ghazt}}
+|{{TimeLookup|Ghazt}}
+|{{IslandsList|Plant Island|The Colossingum|Ethereal Island|Composer Island|Mirror Islands|Plasma Islet}}
+|[[Waveform]]
+|-
+|{{ImagelinkElements|Grumpyre}}
+|9
+|5
+|{{SizeLookup|Grumpyre}}
+|{{Cold Island}}{{Shadow Islet}} 1,000 {{Diamonds}}<br>{{Colossingum}} 1,050 {{Diamonds}}<br>{{Ethereal Island}} 1,500 {{Diamonds}}<br>{{Dish-Harmonizing|Shadow}} 4,000 {{Shards}}
+|{{Cold Island}}{{Colossingum}} 750,000 {{Coins}}<br>{{Ethereal Island}}{{Shadow Islet}} 100 {{Shards}}
+|{{ComboLookup|Grumpyre}}
+|{{TimeLookup|Grumpyre}}
+|{{IslandsList|Cold Island|The Colossingum|Ethereal Island|Mirror Islands|Shadow Islet}}
+| -
+|-
+|{{ImagelinkElements|Reebro}}
+|9
+|5
+|{{SizeLookup|Reebro}}
+|{{Air Island}}{{Mech Islet}} 1,000 {{Diamonds}}<br>{{Colossingum}} 1,050 {{Diamonds}}<br>{{Ethereal Island}} 1,500 {{Diamonds}}<br>{{Dish-Harmonizing|Mech}} 4,000 {{Shards}}
+|{{Air Island}}{{Colossingum}} 750,000 {{Coins}}<br>{{Ethereal Island}}{{Mech Islet}} 100 {{Shards}}
+|{{ComboLookup|Reebro}}
+|{{TimeLookup|Reebro}}
+|{{IslandsList|Air Island|The Colossingum|Ethereal Island|Mirror Islands|Mech Islet}}
+| -
+|-
+|{{ImagelinkElements|Jeeode}}
+|9
+|5
+|{{SizeLookup|Jeeode}}
+|{{Water Island}}{{Crystal Islet}} 1,000 {{Diamonds}}<br>{{Colossingum}} 1,050 {{Diamonds}}<br>{{Ethereal Island}} 1,500 {{Diamonds}}<br>{{Dish-Harmonizing|Crystal}} 4,000 {{Shards}}
+|{{Water Island}}{{Colossingum}} 750,000 {{Coins}}<br>{{Ethereal Island}}{{Crystal Islet}} 100 {{Shards}}
+|{{ComboLookup|Jeeode}}
+|{{TimeLookup|Jeeode}}
+|{{IslandsList|Water Island|The Colossingum|Ethereal Island|Mirror Islands|Crystal Islet}}
+| -
+|-
+|{{ImagelinkElements|Humbug}}
+|9
+|5
+|{{SizeLookup|Humbug}}
+|{{Earth Island}} 1,000 {{Diamonds}}<br>{{Colossingum}} 1,050 {{Diamonds}}<br>{{Ethereal Island}} 1,500 {{Diamonds}}
+|{{Earth Island}}{{Colossingum}} 750,000 {{Coins}}<br>{{Ethereal Island}} 100 {{Shards}}
+|{{ComboLookup|Humbug}}
+|{{TimeLookup|Humbug}}
+|{{IslandsList|Earth Island|The Colossingum|Ethereal Island|Mirror Islands}}
+| -
+|}
+
+===Double Element===
+Double-Element Ethereals were added in [[Version 1.2.0]] with the release of [[Ethereal Island]], at the beginning of [[Anniversary Month#Anniversary Month 2013|Anniversary Month 2013]].
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Whisp}}
+|9
+|10
+|{{SizeLookup|Whisp}}
+|{{Ethereal Island}} 1,250 {{Diamonds}}<br>{{Colossingum}} 1,350 {{Diamonds}}<br>{{Plasma Islet}}{{Shadow Islet}} 2,000 {{Diamonds}}<br>{{Dish-Harmonizing}} 4,000 {{Shards}}
+|{{Ethereal Island}} 600 {{Shards}}<br>{{Colossingum}} 937,500 {{Coins}}<br>{{Plasma Islet}}{{Shadow Islet}} 250 {{Shards}}
+|{{ComboLookup|Whisp}}
+|{{TimeLookup|Whisp}}
+|{{IslandsList|Ethereal Island|The Colossingum|Plasma Islet|Shadow Islet}}
+|-
+|{{ImagelinkElements|Nebulob}}
+|9
+|10
+|{{SizeLookup|Nebulob}}
+|{{Ethereal Island}} 1,250 {{Diamonds}}<br>{{Colossingum}} 1,350 {{Diamonds}}<br>{{Plasma Islet}}{{Mech Islet}} 2,000 {{Diamonds}}<br>{{Dish-Harmonizing}} 4,000 {{Shards}}
+|{{Ethereal Island}} 600 {{Shards}}<br>{{Colossingum}} 937,500 {{Coins}}<br>{{Plasma Islet}}{{Mech Islet}} 250 {{Shards}}
+|{{ComboLookup|Nebulob}}
+|{{TimeLookup|Nebulob}}
+|{{IslandsList|Ethereal Island|The Colossingum|Plasma Islet|Mech Islet}}
+|-
+|{{ImagelinkElements|Sox}}
+|9
+|10
+|{{SizeLookup|Sox}}
+|{{Ethereal Island}} 1,250 {{Diamonds}}<br>{{Colossingum}} 1,350 {{Diamonds}}<br>{{Plasma Islet}}{{Crystal Islet}} 2,000 {{Diamonds}}<br>{{Dish-Harmonizing}} 4,000 {{Shards}}
+|{{Ethereal Island}} 600 {{Shards}}<br>{{Colossingum}} 937,500 {{Coins}}<br>{{Plasma Islet}}{{Crystal Islet}} 250 {{Shards}}
+|{{ComboLookup|Sox}}
+|{{TimeLookup|Sox}}
+|{{IslandsList|Ethereal Island|The Colossingum|Plasma Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Jellbilly}}
+|9
+|10
+|{{SizeLookup|Jellbilly}}
+|{{Ethereal Island}} 1,250 {{Diamonds}}<br>{{Colossingum}} 1,350 {{Diamonds}}<br>{{Plasma Islet}} 2,000 {{Diamonds}}<br>{{Dish-Harmonizing}} 4,000 {{Shards}}
+|{{Ethereal Island}} 600 {{Shards}}<br>{{Colossingum}} 937,500 {{Coins}}<br>{{Plasma Islet}} 250 {{Shards}}
+|{{ComboLookup|Jellbilly}}
+|{{TimeLookup|Jellbilly}}
+|{{IslandsList|Ethereal Island|The Colossingum|Plasma Islet}}
+|-
+|{{ImagelinkElements|Arackulele}}
+|9
+|10
+|{{SizeLookup|Arackulele}}
+|{{Ethereal Island}} 1,250 {{Diamonds}}<br>{{Colossingum}} 1,350 {{Diamonds}}<br>{{Mech Islet}}{{Shadow Islet}} 2,000 {{Diamonds}}<br>{{Dish-Harmonizing|Mech}} 4,000 {{Shards}}
+|{{Ethereal Island}} 600 {{Shards}}<br>{{Colossingum}} 937,500 {{Coins}}<br>{{Mech Islet}}{{Shadow Islet}} 250 {{Shards}}
+|{{ComboLookup|Arackulele}}
+|{{TimeLookup|Arackulele}}
+|{{IslandsList|Ethereal Island|The Colossingum|Mech Islet|Shadow Islet}}
+|-
+|{{ImagelinkElements|Boodoo}}
+|9
+|10
+|{{SizeLookup|Boodoo}}
+|{{Ethereal Island}} 1,250 {{Diamonds}}<br>{{Colossingum}} 1,350 {{Diamonds}}<br>{{Shadow Islet}}{{Crystal Islet}} 2,000 {{Diamonds}}<br>{{Dish-Harmonizing|Shadow}} 4,000 {{Shards}}
+|{{Ethereal Island}} 600 {{Shards}}<br>{{Colossingum}} 937,500 {{Coins}}<br>{{Shadow Islet}}{{Crystal Islet}} 250 {{Shards}}
+|{{ComboLookup|Boodoo}}
+|{{TimeLookup|Boodoo}}
+|{{IslandsList|Ethereal Island|The Colossingum|Shadow Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Kazilleon}}
+|9
+|10
+|{{SizeLookup|Kazilleon}}
+|{{Ethereal Island}} 1,250 {{Diamonds}}<br>{{Colossingum}} 1,350 {{Diamonds}}<br>{{Shadow Islet}} 2,000 {{Diamonds}}<br>{{Dish-Harmonizing|Shadow}} 4,000 {{Shards}}
+|{{Ethereal Island}} 600 {{Shards}}<br>{{Colossingum}} 937,500 {{Coins}}<br>{{Shadow Islet}} 250 {{Shards}}
+|{{ComboLookup|Kazilleon}}
+|{{TimeLookup|Kazilleon}}
+|{{IslandsList|Ethereal Island|The Colossingum|Shadow Islet}}
+|-
+|{{ImagelinkElements|Bellowfish}}
+|9
+|10
+|{{SizeLookup|Bellowfish}}
+|{{Ethereal Island}} 1,250 {{Diamonds}}<br>{{Colossingum}} 1,350 {{Diamonds}}<br>{{Mech Islet}}{{Crystal Islet}} 2,000 {{Diamonds}}<br>{{Dish-Harmonizing|Mech}} 4,000 {{Shards}}
+|{{Ethereal Island}} 600 {{Shards}}<br>{{Colossingum}} 937,500 {{Coins}}<br>{{Mech Islet}}{{Crystal Islet}} 250 {{Shards}}
+|{{ComboLookup|Bellowfish}}
+|{{TimeLookup|Bellowfish}}
+|{{IslandsList|Ethereal Island|The Colossingum|Mech Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Dragong}}
+|9
+|10
+|{{SizeLookup|Dragong}}
+|{{Ethereal Island}} 1,250 {{Diamonds}}<br>{{Colossingum}} 1,350 {{Diamonds}}<br>{{Mech Islet}} 2,000 {{Diamonds}}<br>{{Dish-Harmonizing|Mech}} 4,000 {{Shards}}
+|{{Ethereal Island}} 600 {{Shards}}<br>{{Colossingum}} 937,500 {{Coins}}<br>{{Mech Islet}} 250 {{Shards}}
+|{{ComboLookup|Dragong}}
+|{{TimeLookup|Dragong}}
+|{{IslandsList|Ethereal Island|The Colossingum|Mech Islet}}
+|-
+|{{ImagelinkElements|Fung Pray}}
+|9
+|10
+|{{SizeLookup|Fung Pray}}
+|{{Ethereal Island}} 1,250 {{Diamonds}}<br>{{Colossingum}} 1,350 {{Diamonds}}<br>{{Crystal Islet}} 2,000 {{Diamonds}}<br>{{Dish-Harmonizing|Crystal}} 4,000 {{Shards}}
+|{{Ethereal Island}} 600 {{Shards}}<br>{{Colossingum}} 937,500 {{Coins}}<br>{{Crystal Islet}} 250 {{Shards}}
+|{{ComboLookup|Fung Pray}}
+|{{TimeLookup|Fung Pray}}
+|{{IslandsList|Ethereal Island|The Colossingum|Crystal Islet}}
+|}
+
+===Triple Element===
+Triple-Element Ethereals were added in [[Version 4.1.0]], and are exclusive to [[Ethereal Workshop]] and select [[Ethereal Islets]]. They released in waves, with Wave 1 adding [[Yooreek]], [[Meebkin]], [[Blarret]], [[Gaddzooks]], and [[Auglur]], Wave 2 adding [[Flasque]] and [[Nitebear]], Wave 3 adding [[Piplash]], Wave 4 adding [[X'rt]], and Wave 5 adding [[Teeter-Tauter]].
+
+'''Note:''' The Incubation Time is the same as its successful synthesis time.
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Synthesis Combination(s)
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Yooreek}}
+|19
+|15
+|{{SizeLookup|Yooreek}}
+|{{Ethereal Workshop}} 1,500 {{Diamonds}}<br>{{Plasma Islet}}{{Mech Islet}}{{Shadow Islet}} 3,000 {{Diamonds}}<br>{{Synthesizing}} 2,500 {{Shards}}<br>{{Dish-Harmonizing}} 6,000 {{Shards}}
+|{{Ethereal Workshop}} 200 {{Shards}}<br>{{Plasma Islet}}{{Mech Islet}}{{Shadow Islet}} 500 {{Shards}}
+|{{ComboLookup|Yooreek}}
+|{{Synthesizing}} 1d 6h<br>{{Synthesizing|Fail}} 10h
+|{{IslandsList|Ethereal Workshop|Plasma Islet|Mech Islet|Shadow Islet}}
+|-
+|{{ImagelinkElements|Meebkin}}
+|19
+|15
+|{{SizeLookup|Meebkin}}
+|{{Ethereal Workshop}} 1,600 {{Diamonds}}<br>{{Plasma Islet}}{{Shadow Islet}}{{Crystal Islet}} 3,000 {{Diamonds}}<br>{{Synthesizing}} 2,500 {{Shards}}<br>{{Dish-Harmonizing}} 6,000 {{Shards}}
+|{{Ethereal Workshop}} 225 {{Shards}}<br>{{Plasma Islet}}{{Shadow Islet}}{{Crystal Islet}} 500 {{Shards}}
+|{{ComboLookup|Meebkin}}
+|{{Synthesizing}} 1d 6h<br>{{Synthesizing|Fail}} 10h
+|{{IslandsList|Ethereal Workshop|Plasma Islet|Shadow Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Blarret}}
+|19
+|15
+|{{SizeLookup|Blarret}}
+|{{Ethereal Workshop}} 1,700 {{Diamonds}}<br>{{Plasma Islet}}{{Shadow Islet}} 3,000 {{Diamonds}}<br>{{Synthesizing}} 2,500 {{Shards}}<br>{{Dish-Harmonizing}} 6,000 {{Shards}}
+|{{Ethereal Workshop}} 250 {{Shards}}<br>{{Plasma Islet}}{{Shadow Islet}} 500 {{Shards}}
+|{{ComboLookup|Blarret}}
+|{{Synthesizing}} 1d 6h<br>{{Synthesizing|Fail}} 10h
+|{{IslandsList|Ethereal Workshop|Plasma Islet|Shadow Islet}}
+|-
+|{{ImagelinkElements|Gaddzooks}}
+|19
+|15
+|{{SizeLookup|Gaddzooks}}
+|{{Ethereal Workshop}} 1,800 {{Diamonds}}<br>{{Plasma Islet}}{{Mech Islet}}{{Crystal Islet}} 3,000 {{Diamonds}}<br>{{Synthesizing}} 2,500 {{Shards}}<br>{{Dish-Harmonizing}} 6,000 {{Shards}}
+|{{Ethereal Workshop}} 275 {{Shards}}<br>{{Plasma Islet}}{{Mech Islet}}{{Crystal Islet}} 500 {{Shards}}
+|{{ComboLookup|Gaddzooks}}
+|{{Synthesizing}} 1d 6h<br>{{Synthesizing|Fail}} 10h
+|{{IslandsList|Ethereal Workshop|Plasma Islet|Mech Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Auglur}}
+|19
+|15
+|{{SizeLookup|Auglur}}
+|{{Ethereal Workshop}} 1,900 {{Diamonds}}<br>{{Plasma Islet}}{{Mech Islet}} 3,000 {{Diamonds}}<br>{{Synthesizing}} 2,500 {{Shards}}<br>{{Dish-Harmonizing}} 6,000 {{Shards}}
+|{{Ethereal Workshop}} 300 {{Shards}}<br>{{Plasma Islet}}{{Mech Islet}} 500 {{Shards}}
+|{{ComboLookup|Auglur}}
+|{{Synthesizing}} 1d 6h<br>{{Synthesizing|Fail}} 10h
+|{{IslandsList|Ethereal Workshop|Plasma Islet|Mech Islet}}
+|-
+|{{ImagelinkElements|Flasque}}
+|19
+|15
+|{{SizeLookup|Flasque}}
+|{{Ethereal Workshop}} 2,000 {{Diamonds}}<br>{{Plasma Islet}}{{Crystal Islet}} 3,000 {{Diamonds}}<br>{{Synthesizing}} 2,500 {{Shards}}<br>{{Dish-Harmonizing}} 6,000 {{Shards}}
+|{{Ethereal Workshop}} 325 {{Shards}}<br>{{Plasma Islet}}{{Crystal Islet}} 500 {{Shards}}
+|{{ComboLookup|Flasque}}
+|{{Synthesizing}} 1d 6h<br>{{Synthesizing|Fail}} 10h
+|{{IslandsList|Ethereal Workshop|Plasma Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Nitebear}}
+|19
+|15
+|{{SizeLookup|Nitebear}}
+|{{Ethereal Workshop}} 2,100 {{Diamonds}}<br>{{Mech Islet}}{{Shadow Islet}}{{Crystal Islet}} 3,000 {{Diamonds}}<br>{{Synthesizing}} 2,500 {{Shards}}<br>{{Dish-Harmonizing|Mech}} 6,000 {{Shards}}
+|{{Ethereal Workshop}} 350 {{Shards}}<br>{{Mech Islet}}{{Shadow Islet}}{{Crystal Islet}} 500 {{Shards}}
+|{{ComboLookup|Nitebear}}
+|{{Synthesizing}} 1d 6h<br>{{Synthesizing|Fail}} 10h
+|{{IslandsList|Ethereal Workshop|Mech Islet|Shadow Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Piplash}}
+|19
+|15
+|{{SizeLookup|Piplash}}
+|{{Ethereal Workshop}} 2,200 {{Diamonds}}<br>{{Mech Islet}}{{Shadow Islet}} 3,000 {{Diamonds}}<br>{{Synthesizing}} 2,500 {{Shards}}<br>{{Dish-Harmonizing|Mech}} 6,000 {{Shards}}
+|{{Ethereal Workshop}} 370 {{Shards}}<br>{{Mech Islet}}{{Shadow Islet}} 500 {{Shards}}
+|{{ComboLookup|Piplash}}
+|{{Synthesizing}} 1d 6h<br>{{Synthesizing|Fail}} 10h
+|{{IslandsList|Ethereal Workshop|Mech Islet|Shadow Islet}}
+|-
+|{{ImagelinkElements|X'rt}}
+|19
+|15
+|{{SizeLookup|X'rt}}
+|{{Ethereal Workshop}}2,300 {{Diamonds}}<br>{{Shadow Islet}}{{Crystal Islet}} 3,000 {{Diamonds}}<br>{{Synthesizing}} 2,500 {{Shards}}<br>{{Dish-Harmonizing|Shadow}} 6,000 {{Shards}}
+|{{Ethereal Workshop}}380 {{Shards}}<br>{{Shadow Islet}}{{Crystal Islet}} 500 {{Shards}}
+|{{ComboLookup|X'rt}}
+|{{Synthesizing}} 1d 6h<br>{{Synthesizing|Fail}} 10h
+|{{IslandsList|Ethereal Workshop|Shadow Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Teeter-Tauter}}
+|19
+|15
+|{{SizeLookup|Teeter-Tauter}}
+|{{Ethereal Workshop}} 2,400 {{Diamonds}}<br>{{Mech Islet}}{{Crystal Islet}} 3,000 {{Diamonds}}<br>{{Synthesizing}} 2,500 {{Shards}}<br>{{Dish-Harmonizing|Mech}} 6,000 {{Shards}}
+|{{Ethereal Workshop}} 425 {{Shards}}<br>{{Mech Islet}}{{Crystal Islet}} 500 {{Shards}}
+|{{ComboLookup|Teeter-Tauter}}
+|{{Synthesizing}} 1d 6h<br>{{Synthesizing|Fail}} 10h
+|{{IslandsList|Ethereal Workshop|Mech Islet|Crystal Islet}}
+|}
+
+===Quad Element===
+Quad-Element Ethereals were added in [[Version 4.1.2]], and are not present on [[Ethereal Island]]. They released in waves, with Wave 2 adding [[Whaill]], Wave 3 adding [[Vhenshun]], Wave 4 adding [[Pentumbra]], Wave 5 adding [[Rhysmuth]], and Wave 6 adding [[Oogiddy]].
+
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="10"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Synthesis Combination(s)
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Whaill}}
+|19
+|20
+|{{SizeLookup|Whaill}}
+|{{Ethereal Workshop}} 3,000 {{Diamonds}}<br>{{Plasma Islet}} 4,000 {{Diamonds}}<br>{{Synthesizing}} 5,000 {{Shards}}<br>{{Dish-Harmonizing}} 8,000 {{Shards}}
+|{{Ethereal Workshop}} 750 {{Shards}}<br>{{Plasma Islet}} 500 {{Shards}}
+|{{ComboLookup|Whaill}}
+|'''Synthesis:'''<br>{{Synthesizing}} 1d 18h<br>{{Synthesizing|Fail}} 17h<br><br>'''Incubation:'''<br>{{TimeLookup|Whaill}}
+|{{IslandsList|Ethereal Workshop|Plasma Islet}}
+|-
+|{{ImagelinkElements|Vhenshun}}
+|19
+|20
+|{{SizeLookup|Vhenshun}}
+|{{Ethereal Workshop}} 3,100 {{Diamonds}}<br>{{Mech Islet}} 4,000 {{Diamonds}}<br>{{Synthesizing}} 5,000 {{Shards}}<br>{{Dish-Harmonizing|Mech}} 8,000 {{Shards}}
+|{{Ethereal Workshop}} 775 {{Shards}}<br>{{Mech Islet}} 500 {{Shards}}
+|{{ComboLookup|Vhenshun}}
+|'''Synthesis:'''<br>{{Synthesizing}} 1d 18h<br>{{Synthesizing|Fail}} 17h<br><br>'''Incubation:'''<br>{{TimeLookup|Vhenshun}}
+|{{IslandsList|Ethereal Workshop|Mech Islet}}
+|-
+|{{ImagelinkElements|Pentumbra}}
+|19
+|20
+|{{SizeLookup|Pentumbra}}
+|{{Ethereal Workshop}} 3,200 {{Diamonds}}<br>{{Shadow Islet}} 4,000 {{Diamonds}}<br>{{Synthesizing}} 5,000 {{Shards}}<br>{{Dish-Harmonizing|Shadow}} 8,000 {{Shards}}
+|{{Ethereal Workshop}} 800 {{Shards}}<br>{{Shadow Islet}} 500 {{Shards}}
+|{{ComboLookup|Pentumbra}}
+|'''Synthesis:'''<br>{{Synthesizing}} 1d 18h<br>{{Synthesizing|Fail}} 17h<br><br>'''Incubation:'''<br>{{TimeLookup|Pentumbra}}
+|{{IslandsList|Ethereal Workshop|Shadow Islet}}
+|-
+|{{ImagelinkElements|Rhysmuth}}
+|19
+|20
+|{{SizeLookup|Rhysmuth}}
+|{{Ethereal Workshop}} 3,300 {{Diamonds}}<br>{{Crystal Islet}} 4,000 {{Diamonds}}<br>{{Synthesizing}} 5,000 {{Shards}}<br>{{Dish-Harmonizing|Crystal}} 8,000 {{Shards}}
+|{{Ethereal Workshop}} 825 {{Shards}}<br>{{Crystal Islet}} 500 {{Shards}}
+|{{ComboLookup|Rhysmuth}}
+|'''Synthesis:'''<br>{{Synthesizing}} 1d 18h<br>{{Synthesizing|Fail}} 17h<br><br>'''Incubation:'''<br>{{TimeLookup|Rhysmuth}}
+|{{IslandsList|Ethereal Workshop|Crystal Islet}}
+|-
+|{{ImagelinkElements|Oogiddy}}
+|19
+|20
+|{{SizeLookup|Oogiddy}}
+|3,400 {{Diamonds}}<br>{{Synthesizing}} 5,000 {{Shards}}
+|850 {{Shards}}
+|{{ComboLookup|Oogiddy}}
+|{{Synthesizing}} 1d 18h<br>{{Synthesizing|Fail}} 17h
+|{{IslandsList|Ethereal Workshop}}
+|}
+
+===Quint Element===
+[[BeMeebEth]] was revealed during the Play Your Part 2024 video and was made available on September 4th, 2024 in [[Version 4.4.0]].
+
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="9"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Size
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Synthesis Combination(s)
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|BeMeebEth}}
+|19
+|25
+|{{SizeLookup|BeMeebEth}}
+|5,555 {{Diamonds}}<br>{{Synthesizing}} 11,111 {{Shards}}
+|1,111 {{Shards}}
+|{{ComboLookup|BeMeebEth}}
+|{{Synthesizing}} 2d 7h<br>{{Synthesizing|Fail}} 22h
+|{{IslandsList|Ethereal Workshop}}
+|}
+
+==Rarethereals==
+Rarethereals are Rare variations of variations of Ethereal Monsters. They are the second rarest type of breedable Monster, and are only available for a limited time for breeding or be purchased on the market, and have high earning rates, making them extremely valuable to players.
+
+Single-Element Rarethereals can be bred on the [[Natural Islands]] with the same combinations as their Common variants. Once a Rarethereal is owned, it can be teleported to [[Ethereal Island]] just like a Common Ethereal. This can be done regardless of breeding availability, unless if getting a duplicate is preferred, in which case this will depend on breeding availability. Alternatively, if a Common Ethereal Monster has already been teleported to Ethereal Island, it can be bred with any other Monster, preferable another Single-Elemental, for a chance of getting its Rare variant.
+
+Double-Element Rarethereals, on the other hand, are exclusive to Ethereal Island. The same breeding combination as their Common variants can be used, or breed their Common variant with other Monsters for a chance of getting a Double Element Rarethereal.
+
+Rarethereals on [[Ethereal Workshop]] are obtained through evolution by using the Rarefied [[Attunement Structure]] to tune up the Common Monsters' Elements. The Elements become available to be tuned up when their Mirror Islands become out of sync and take 20 hours to attune, but in some special sales, all Ethereal Elements can become available to tune up even if they are in-sync.
+
+Rarethereals on the [[Ethereal Islets]] can also be obtained through Dish-Harmonization. Just like the [[Natural Islands]] and [[Ethereal Island]], they are only available during limited time promotions.
+
+===Rare Single Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Ghazt}}
+|9
+|5
+|{{Plant Island}} 1,500 {{Diamonds}}<br>{{Ethereal Island}}{{Plasma Islet}} 1,900 {{Diamonds}}
+|{{Plant Island}} 1,125,000 {{Coins}}<br>{{Ethereal Island}}{{Plasma Islet}} 200 {{Shards}}
+|{{SimpleBreedingCombo|island=Ethereal Island|Ghazt|Any Single Ethereal}}
+|{{TimeLookup|Rare Ghazt}}
+|{{IslandsList|Plant Island|Ethereal Island|Mirror Islands|Plasma Islet}}
+|-
+|{{ImagelinkElements|Rare Grumpyre}}
+|9
+|5
+|{{Cold Island}} 1,500 {{Diamonds}}<br>{{Ethereal Island}}{{Shadow Islet}} 1,900 {{Diamonds}}
+|{{Cold Island}} 1,125,000 {{Coins}}<br>{{Ethereal Island}}{{Shadow Islet}} 200 {{Shards}}
+|{{SimpleBreedingCombo|island=Ethereal Island|Grumpyre|Any Single Ethereal}} 
+|{{TimeLookup|Rare Grumpyre}}
+|{{IslandsList|Cold Island|Ethereal Island|Mirror Islands|Shadow Islet}}
+|-
+|{{ImagelinkElements|Rare Reebro}}
+|9
+|5
+|{{Air Island}} 1,500 {{Diamonds}}<br>{{Ethereal Island}}{{Mech Islet}} 1,900 {{Diamonds}}
+|{{Air Island}} 1,125,000 {{Coins}}<br>{{Ethereal Island}}{{Mech Islet}} 200 {{Shards}}
+|{{SimpleBreedingCombo|island=Ethereal Island|Reebro|Any Single Ethereal}}
+|{{TimeLookup|Rare Reebro}}
+|{{IslandsList|Air Island|Ethereal Island|Mirror Islands|Mech Islet}}
+|-
+|{{ImagelinkElements|Rare Jeeode}}
+|9
+|5
+|{{Water Island}} 1,500 {{Diamonds}}<br>{{Ethereal Island}}{{Crystal Islet}} 1,900 {{Diamonds}}
+|{{Water Island}} 1,125,000 {{Coins}}<br>{{Ethereal Island}}{{Crystal Islet}} 200 {{Shards}}
+|{{SimpleBreedingCombo|island=Ethereal Island|Jeeode|Any Single Ethereal}}
+|{{TimeLookup|Rare Jeeode}}
+|{{IslandsList|Water Island|Ethereal Island|Mirror Islands|Crystal Islet}}
+|-
+|{{ImagelinkElements|Rare Humbug}}
+|9
+|5
+|{{Earth Island}} 1,500 {{Diamonds}}<br>{{Ethereal Island}} 1,900 {{Diamonds}}
+|{{Earth Island}} 1,125,000 {{Coins}}<br>{{Ethereal Island}} 200 {{Shards}}
+|{{SimpleBreedingCombo|island=Ethereal Island|Humbug|Any Single Ethereal}}
+|{{TimeLookup|Rare Humbug}}
+|{{IslandsList|Earth Island|Ethereal Island|Mirror Islands}}
+|}
+
+===Rare Double Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Whisp}}
+|9
+|10
+|{{Ethereal Island}} 2,000 {{Diamonds}}<br>{{Plasma Islet}}{{Shadow Islet}} 2,500 {{Diamonds}}
+|{{Ethereal Island}} 1,200 {{Shards}}<br>{{Plasma Islet}}{{Shadow Islet}} 350 {{Shards}}
+|{{TimeLookup|Rare Whisp}}
+|{{IslandsList|Ethereal Island|Plasma Islet|Shadow Islet}}
+|-
+|{{ImagelinkElements|Rare Nebulob}}
+|9
+|10
+|{{Ethereal Island}} 2,000 {{Diamonds}}<br>{{Plasma Islet}}{{Mech Islet}} 2,500 {{Diamonds}}
+|{{Ethereal Island}} 1,200 {{Shards}}<br>{{Plasma Islet}}{{Mech Islet}} 350 {{Shards}}
+|{{TimeLookup|Rare Nebulob}}
+|{{IslandsList|Ethereal Island|Plasma Islet|Mech Islet}}
+|-
+|{{ImagelinkElements|Rare Sox}}
+|9
+|10
+|{{Ethereal Island}} 2,000 {{Diamonds}}<br>{{Plasma Islet}}{{Crystal Islet}} 2,500 {{Diamonds}}
+|{{Ethereal Island}} 1,200 {{Shards}}<br>{{Plasma Islet}}{{Crystal Islet}} 350 {{Shards}}
+|{{TimeLookup|Rare Sox}}
+|{{IslandsList|Ethereal Island|Plasma Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Rare Jellbilly}}
+|9
+|10
+|{{Ethereal Island}} 2,000 {{Diamonds}}<br>{{Plasma Islet}} 2,500 {{Diamonds}}
+|{{Ethereal Island}} 1,200 {{Shards}}<br>{{Plasma Islet}} 350 {{Shards}}
+|{{TimeLookup|Rare Jellbilly}}
+|{{IslandsList|Ethereal Island|Plasma Islet}}
+|-
+|{{ImagelinkElements|Rare Arackulele}}
+|9
+|10
+|{{Ethereal Island}} 2,000 {{Diamonds}}<br>{{Mech Islet}}{{Shadow Islet}} 2,500 {{Diamonds}}
+|{{Ethereal Island}} 1,200 {{Shards}}<br>{{Mech Islet}}{{Shadow Islet}} 350 {{Shards}}
+|{{TimeLookup|Rare Arackulele}}
+|{{IslandsList|Ethereal Island|Mech Islet|Shadow Islet}}
+|-
+|{{ImagelinkElements|Rare Boodoo}}
+|9
+|10
+|{{Ethereal Island}} 2,000 {{Diamonds}}<br>{{Shadow Islet}}{{Crystal Islet}} 2,500 {{Diamonds}}
+|{{Ethereal Island}} 1,200 {{Shards}}<br>{{Shadow Islet}}{{Crystal Islet}} 350 {{Shards}}
+|{{TimeLookup|Rare Boodoo}}
+|{{IslandsList|Ethereal Island|Shadow Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Rare Kazilleon}}
+|9
+|10
+|{{Ethereal Island}} 2,000 {{Diamonds}}<br>{{Shadow Islet}} 2,500 {{Diamonds}}
+|{{Ethereal Island}} 1,200 {{Shards}}<br>{{Shadow Islet}} 350 {{Shards}}
+|{{TimeLookup|Rare Kazilleon}}
+|{{IslandsList|Ethereal Island|Shadow Islet}}
+|-
+|{{ImagelinkElements|Rare Bellowfish}}
+|9
+|10
+|{{Ethereal Island}} 2,000 {{Diamonds}}<br>{{Mech Islet}}{{Crystal Islet}} 2,500 {{Diamonds}}
+|{{Ethereal Island}} 1,200 {{Shards}}<br>{{Mech Islet}}{{Crystal Islet}} 350 {{Shards}}
+|{{TimeLookup|Rare Bellowfish}}
+|{{IslandsList|Ethereal Island|Mech Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Rare Dragong}}
+|9
+|10
+|{{Ethereal Island}} 2,000 {{Diamonds}}<br>{{Mech Islet}} 2,500 {{Diamonds}}
+|{{Ethereal Island}} 1,200 {{Shards}}<br>{{Mech Islet}} 350 {{Shards}}
+|{{TimeLookup|Rare Dragong}}
+|{{IslandsList|Ethereal Island|Mech Islet}}
+|-
+|{{ImagelinkElements|Rare Fung Pray}}
+|9
+|10
+|{{Ethereal Island}} 2,000 {{Diamonds}}<br>{{Crystal Islet}} 2,500 {{Diamonds}}
+|{{Ethereal Island}} 1,200 {{Shards}}<br>{{Crystal Islet}} 350 {{Shards}}
+|{{TimeLookup|Rare Fung Pray}}
+|{{IslandsList|Ethereal Island|Crystal Islet}}
+|}
+
+===Rare Triple Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Tune Up Combination
+!style="text-align:center"|Time (Islets)
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Yooreek}}
+|19
+|15
+|{{Ethereal Workshop}} 3,000 {{Diamonds}}<br>{{Plasma Islet}}{{Mech Islet}}{{Shadow Islet}} 3,500 {{Diamonds}}
+|{{Ethereal Workshop}} 300 {{Shards}}<br>{{Plasma Islet}}{{Mech Islet}}{{Shadow Islet}} 550 {{Shards}}
+|{{SimpleTuneUpCombo|Rare|Plasma|Shadow|Mech}}
+|{{TimeLookup|Rare Yooreek}}
+|{{IslandsList|Ethereal Workshop|Plasma Islet|Mech Islet|Shadow Islet}}
+|-
+|{{ImagelinkElements|Rare Meebkin}}
+|19
+|15
+|{{Ethereal Workshop}} 3,100 {{Diamonds}}<br>{{Plasma Islet}}{{Shadow Islet}}{{Crystal Islet}} 3,500 {{Diamonds}}
+|{{Ethereal Workshop}} 325 {{Shards}}<br>{{Plasma Islet}}{{Shadow Islet}}{{Crystal Islet}} 550 {{Shards}}
+|{{SimpleTuneUpCombo|Rare|Plasma|Shadow|Crystal}}
+|{{TimeLookup|Rare Meebkin}}
+|{{IslandsList|Ethereal Workshop|Plasma Islet|Shadow Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Rare Blarret}}
+|19
+|15
+|{{Ethereal Workshop}} 3,200 {{Diamonds}}<br>{{Plasma Islet}}{{Shadow Islet}} 3,500 {{Diamonds}}
+|{{Ethereal Workshop}} 350 {{Shards}}<br>{{Plasma Islet}}{{Shadow Islet}} 550 {{Shards}}
+|{{SimpleTuneUpCombo|Rare|Plasma|Shadow|Poison}}
+|{{TimeLookup|Rare Blarret}}
+|{{IslandsList|Ethereal Workshop|Plasma Islet|Shadow Islet}}
+|-
+|{{ImagelinkElements|Rare Gaddzooks}}
+|19
+|15
+|{{Ethereal Workshop}} 3,300 {{Diamonds}}<br>{{Plasma Islet}}{{Mech Islet}}{{Crystal Islet}} 3,500 {{Diamonds}}
+|{{Ethereal Workshop}} 375 {{Shards}}<br>{{Plasma Islet}}{{Mech Islet}}{{Crystal Islet}} 550 {{Shards}}
+|{{SimpleTuneUpCombo|Rare|Plasma|Mech|Crystal}}
+|{{TimeLookup|Rare Gaddzooks}}
+|{{IslandsList|Ethereal Workshop|Plasma Islet|Mech Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Rare Auglur}}
+|19
+|15
+|{{Ethereal Workshop}} 3,400 {{Diamonds}}<br>{{Plasma Islet}}{{Mech Islet}} 3,500 {{Diamonds}}
+|{{Ethereal Workshop}} 400 {{Shards}}<br>{{Plasma Islet}}{{Mech Islet}} 550 {{Shards}}
+|{{SimpleTuneUpCombo|Rare|Plasma|Mech|Poison}}
+|{{TimeLookup|Rare Auglur}}
+|{{IslandsList|Ethereal Workshop|Plasma Islet|Mech Islet}}
+|-
+|{{ImagelinkElements|Rare Flasque}}
+|19
+|15
+|{{Ethereal Workshop}} 3,500 {{Diamonds}}<br>{{Plasma Islet}}{{Crystal Islet}} 3,500 {{Diamonds}}
+|{{Ethereal Workshop}} 425 {{Shards}}<br>{{Plasma Islet}}{{Crystal Islet}} 550 {{Shards}}
+|{{SimpleTuneUpCombo|Rare|Plasma|Crystal|Poison}}
+|{{TimeLookup|Rare Flasque}}
+|{{IslandsList|Ethereal Workshop|Plasma Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Rare Nitebear}}
+|19
+|15
+|{{Ethereal Workshop}} 3,600 {{Diamonds}}<br>{{Mech Islet}}{{Shadow Islet}}{{Crystal Islet}} 3,500 {{Diamonds}}
+|{{Ethereal Workshop}} 450 {{Shards}}<br>{{Mech Islet}}{{Shadow Islet}}{{Crystal Islet}} 550 {{Shards}}
+|{{SimpleTuneUpCombo|Rare|Shadow|Mech|Crystal}}
+|{{TimeLookup|Rare Nitebear}}
+|{{IslandsList|Ethereal Workshop|Mech Islet|Shadow Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Rare Piplash}}
+|19
+|15
+|{{Ethereal Workshop}} 3,700 {{Diamonds}}<br>{{Mech Islet}}{{Shadow Islet}} 3,500 {{Diamonds}}
+|{{Ethereal Workshop}} 475 {{Shards}}<br>{{Mech Islet}}{{Shadow Islet}} 550 {{Shards}}
+|{{SimpleTuneUpCombo|Rare|Shadow|Mech|Poison}}
+|{{TimeLookup|Rare Piplash}}
+|{{IslandsList|Ethereal Workshop|Mech Islet|Shadow Islet}}
+|-
+|{{ImagelinkElements|Rare X'rt}}
+|19
+|15
+|{{Ethereal Workshop}} 3,800 {{Diamonds}}<br>{{Shadow Islet}}{{Crystal Islet}} 3,500 {{Diamonds}}
+|{{Ethereal Workshop}} 500 {{Shards}}<br>{{Shadow Islet}}{{Crystal Islet}} 550 {{Shards}}
+|{{SimpleTuneUpCombo|Rare|Shadow|Crystal|Poison}}
+|{{TimeLookup|Rare X'rt}}
+|{{IslandsList|Ethereal Workshop|Shadow Islet|Crystal Islet}}
+|-
+|{{ImagelinkElements|Rare Teeter-Tauter}}
+|19
+|15
+|{{Ethereal Workshop}} 3,900 {{Diamonds}}<br>{{Mech Islet}}{{Crystal Islet}} 3,500 {{Diamonds}}
+|{{Ethereal Workshop}} 525 {{Shards}}<br>{{Mech Islet}}{{Crystal Islet}} 550 {{Shards}}
+|{{SimpleTuneUpCombo|Rare|Mech|Crystal|Poison}}
+|{{TimeLookup|Rare X'rt}}
+|{{IslandsList|Ethereal Workshop|Mech Islet|Crystal Islet}}
+|}
+
+===Rare Quad Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Tune Up Combination
+!style="text-align:center"|Time (Islets)
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Rare Whaill}}
+|19
+|20
+|4,500 {{Diamonds}}
+|800 {{Shards}}
+|{{SimpleTuneUpCombo|Rare|Plasma|Shadow|Mech|Crystal}}
+|{{TimeLookup|Rare Whaill}}
+|{{IslandsList|Ethereal Workshop|Plasma Islet}}
+|-
+|{{ImagelinkElements|Rare Vhenshun}}
+|19
+|20
+|{{Ethereal Workshop}} 4,600 {{Diamonds}}<br>{{Mech Islet}} 4,500 {{Diamonds}}
+|{{Ethereal Workshop}} 825 {{Shards}}<br>{{Mech Islet}} 800 {{Shards}}
+|{{SimpleTuneUpCombo|Rare|Plasma|Shadow|Mech|Poison}}
+|{{TimeLookup|Rare Whaill}}
+|{{IslandsList|Ethereal Workshop|Mech Islet}}
+|-
+|{{ImagelinkElements|Rare Pentumbra}}
+|19
+|20
+|{{Ethereal Workshop}} 4,700 {{Diamonds}}<br>{{Shadow Islet}} 4,500 {{Diamonds}}
+|{{Ethereal Workshop}} 850 {{Shards}}<br>{{Shadow Islet}} 800 {{Shards}}
+|{{SimpleTuneUpCombo|Rare|Plasma|Shadow|Crystal|Poison}}
+|{{TimeLookup|Rare Pentumbra}}
+|{{IslandsList|Ethereal Workshop|Shadow Islet}}
+|}
+
+===Recurring Breeding Events=== 
+:''Related article: [[Availability]]''
+
+In addition to being available at some point of [[Anniversary Month]], and various other [[Seasonal Events]], there are a few regular annually occurring breeding events with 2-3 Rarethereals being available for a weekend.
+{|class="fandom-table"
+!Event
+!When
+!Monsters
+|-
+|Chorale Reef
+|mid/late February
+|[[Rare Jeeode]], [[Rare Bellowfish]], [[Rare Jellbilly]]
+|-
+|Fur Sure
+|mid/late-May
+|[[Rare Grumpyre]], [[Rare Sox]], [[Rare Boodoo]]
+|-
+|Auto-Tuned
+|mid/late-June
+|[[Rare Reebro]], [[Rare Nebulob]]
+|-
+|Rare-anormal Activity
+|mid/late-July
+|[[Rare Ghazt]], [[Rare Whisp]]
+|-
+|Bug Report
+|mid/late-August
+|[[Rare Humbug]], [[Rare Arackulele]], [[Rare Fung Pray]]
+|-
+|Seeing Red
+|mid/late-February
+|[[Rare Nebulob]], [[Rare Bellowfish]]
+|-
+|Plasmaniacs
+| rowspan="2" |[[Spooktacle]]<br>Mid November
+|[[Rare Ghazt]], [[Rare Whisp]], [[Rare Nebulob]], [[Rare Sox]], [[Rare Jellbilly]]
+|-
+|Plasmisfits
+|[[Rare Yooreek]], [[Rare Meebkin]], [[Rare Blarret]], [[Rare Gaddzooks]], [[Rare Auglur]], [[Rare Whaill]]
+|-
+|Darkest Hour
+| rowspan="2" |[[Festival of Yay]]
+|[[Rare Grumpyre]], [[Rare Whisp]], [[Rare Arackulele]], [[Rare Boodoo]], [[Rare Kazilleon]]
+|-
+|You Want It Darker
+|[[Rare Yooreek]], [[Rare Meebkin]], [[Rare Blarret]], [[Rare Nitebear]], [[Rare Piplash]]
+|-
+|Get Into Gear
+|[[Season of Love]]
+|[[Rare Reebro]], [[Rare Nebulob]], [[Rare Arackulele]], [[Rare Bellowfish]], [[Rare Dragong]]
+|-
+|Crystal Clear
+|[[Eggs-Travaganza]]
+|[[Rare Jeeode]], [[Rare Sox]], [[Rare Boodoo]], [[Rare Bellowfish]], [[Rare Fung Pray]]
+|-
+|What's Your Poison?
+|[[SummerSong]]
+|[[Rare Humbug]], [[Rare Jellbilly]], [[Rare Kazilleon]], [[Rare Dragong]], [[Rare Fung Pray]]
+|-
+|Harmonic Scales
+|[[Crescendo Moon]]
+|[[Rare Dragong]], [[Rare Kazilleon]]
+|-
+|Easy Being Green
+|[[Cloverspell]]
+|[[Rare Ghazt]], [[Rare Whisp]], [[Rare Sox]], [[Rare Jellbilly]], [[Rare Boodoo]], [[Rare Kazilleon]], [[Rare Fung Pray]], [[Rare Nitebear]], [[Rare Whaill]]
+|-
+|Winging It
+|[[Perplexplore]]
+|[[Rare Grumpyre]], [[Rare Humbug]], [[Rare Kazilleon]]
+|-
+|Loud and Proud
+| rowspan="2" |[[SkyPainting]]
+|[[Rare Nebulob]], [[Rare Flasque]], [[Rare Whaill]]
+|-
+|Return the Complement
+|[[Rare Sox]], [[Rare Arackulele]]
+|-
+|Spaced Out
+|[[MindBoggle]]
+|[[Rare Nebulob]], [[Rare Dragong]]
+|-
+|Spine-Tinglers
+|[[Beat Hereafter]]
+|[[Rare Ghazt]], [[Rare Jellbilly]], [[Rare Boodoo]]
+|-
+|Scared Silly
+|[[Spooktacle]]
+|[[Rare Ghazt]], [[Rare Grumpyre]], [[Rare Whisp]], [[Rare Boodoo]]
+|}
+
+<gallery>
+Chorale Reef Sale Promo.png|Chorale Reef
+Fur Sure Sale Promo.png|Fur Sure
+Auto-Tuned Sale Promo.png|Auto-Tuned
+Rare-anormal Activity Sale Promo.png|Rare-anormal Activity
+Bug Report Sale Promo.png|Bug Report
+Harmonic Scales Sale Promo.png|Harmonic Scales
+</gallery>
+
+==Epic Ethereals==
+Epic Ethereals are [[Epic Monsters|Epic]] variations of Ethereal Monsters. They are the rarest type of breedable Monster, and are only [[Availability|available for a limited time]] for breeding or purchased on the market , and have high earning rates, making them extremely valuable to players.
+
+Like their Common and Rare variants, Single-Element Epic Ethereals can be bred on the [[Natural Islands]]. Once one is owned, it can be teleported to [[Ethereal Island]] just like a Common Ethereal. This can be done regardless of breeding availability, unless if getting a duplicate is preferred, in which case this will depend on breeding availability. Like Rarethereals, they can also be bred on Ethereal Island instead of being teleported, though unlike Rarethereals they require unique breeding combinations.
+
+Double-Element Epic Ethereals are exclusive to Ethereal Island, meaning they can only be bred there.
+
+===Epic Single Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Ghazt}}
+|9
+|5
+|{{Plant Island}} 2,250 {{Diamonds}}<br>{{Ethereal Island}} 2,550 {{Diamonds}}
+|{{Plant Island}} 1,687,500 {{Coins}}<br>{{Ethereal Island}} 400 {{Shards}}
+|{{ComboLookup|Epic Ghazt}}
+|{{TimeLookup|Epic Ghazt}}
+|{{IslandsList|Plant Island|Ethereal Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Grumpyre}}
+|9
+|5
+|{{Cold Island}} 2,250 {{Diamonds}}<br>{{Ethereal Island}} 2,550 {{Diamonds}}
+|{{Cold Island}} 1,687,500 {{Coins}}<br>{{Ethereal Island}} 400 {{Shards}}
+|{{ComboLookup|Epic Grumpyre}}
+|{{TimeLookup|Epic Grumpyre}}
+|{{IslandsList|Cold Island|Ethereal Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Reebro}}
+|9
+|5
+|{{Air Island}} 2,250 {{Diamonds}}<br>{{Ethereal Island}} 2,550 {{Diamonds}}
+|{{Air Island}} 1,687,500 {{Coins}}<br>{{Ethereal Island}} 400 {{Shards}}
+|{{ComboLookup|Epic Reebro}}
+|{{TimeLookup|Epic Reebro}}
+|{{IslandsList|Air Island|Ethereal Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Jeeode}}
+|9
+|5
+|{{Water Island}} 2,250 {{Diamonds}}<br>{{Ethereal Island}} 2,550 {{Diamonds}}
+|{{Water Island}} 1,687,500 {{Coins}}<br>{{Ethereal Island}} 400 {{Shards}}
+|{{ComboLookup|Epic Jeeode}}
+|{{TimeLookup|Epic Jeeode}}
+|{{IslandsList|Water Island|Ethereal Island|Mirror Islands}}
+|-
+|{{ImagelinkElements|Epic Humbug}}
+|9
+|5
+|{{Earth Island}} 2,250 {{Diamonds}}<br>{{Ethereal Island}} 2,550 {{Diamonds}}
+|{{Earth Island}} 1,687,500 {{Coins}}<br>{{Ethereal Island}} 400 {{Shards}}
+|{{ComboLookup|Epic Humbug}}
+|{{TimeLookup|Epic Humbug}}
+|{{IslandsList|Earth Island|Ethereal Island|Mirror Islands}}
+|}
+
+===Epic Double Element===
+{|class="article-table mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap"
+!colspan="8"|<!-- Empty for collapse widget !-->
+|-
+!style="text-align:center"|Monster
+!style="text-align:center"|Level
+!style="text-align:center"|Beds
+!style="text-align:center"|Cost
+!style="text-align:center"|Sells for
+!style="text-align:center"|Best Breeding Combo
+!style="text-align:center"|Time
+!style="text-align:center"|Island(s)
+|-
+|{{ImagelinkElements|Epic Whisp}}
+|9
+|10
+|3,500 {{Diamonds}}
+|2,400 {{Shards}}
+|{{ComboLookup|Epic Whisp}}
+|{{TimeLookup|Epic Whisp}}
+|{{IslandsList|Ethereal Island}}
+|-
+|{{ImagelinkElements|Epic Nebulob}}
+|9
+|10
+|3,500 {{Diamonds}}
+|2,400 {{Shards}}
+|{{ComboLookup|Epic Nebulob}}
+|{{TimeLookup|Epic Nebulob}}
+|{{IslandsList|Ethereal Island}}
+|-
+|{{ImagelinkElements|Epic Sox}}
+|9
+|10
+|3,500 {{Diamonds}}
+|2,400 {{Shards}}
+|{{ComboLookup|Epic Sox}}
+|{{TimeLookup|Epic Sox}}
+|{{IslandsList|Ethereal Island}}
+|-
+|{{ImagelinkElements|Epic Jellbilly}}
+|9
+|10
+|3,500 {{Diamonds}}
+|2,400 {{Shards}}
+|{{ComboLookup|Epic Jellbilly}}
+|{{TimeLookup|Epic Jellbilly}}
+|{{IslandsList|Ethereal Island}}
+|-
+|{{ImagelinkElements|Epic Arackulele}}
+|9
+|10
+|3,500 {{Diamonds}}
+|2,400 {{Shards}}
+|{{ComboLookup|Epic Arackulele}}
+|{{TimeLookup|Epic Arackulele}}
+|{{IslandsList|Ethereal Island}}
+|-
+|{{ImagelinkElements|Epic Boodoo}}
+|9
+|10
+|3,500 {{Diamonds}}
+|2,400 {{Shards}}
+|{{ComboLookup|Epic Boodoo}}
+|{{TimeLookup|Epic Boodoo}}
+|{{IslandsList|Ethereal Island}}
+|-
+|{{ImagelinkElements|Epic Kazilleon}}
+|9
+|10
+|3,500 {{Diamonds}}
+|2,400 {{Shards}}
+|{{ComboLookup|Epic Kazilleon}}
+|{{TimeLookup|Epic Kazilleon}}
+|{{IslandsList|Ethereal Island}}
+|-
+|{{ImagelinkElements|Epic Bellowfish}}
+|9
+|10
+|3,500 {{Diamonds}}
+|2,400 {{Shards}}
+|{{ComboLookup|Epic Bellowfish}}
+|{{TimeLookup|Epic Bellowfish}}
+|{{IslandsList|Ethereal Island}}
+|-
+|{{ImagelinkElements|Epic Dragong}}
+|9
+|10
+|3,500 {{Diamonds}}
+|2,400 {{Shards}}
+|{{ComboLookup|Epic Dragong}}
+|{{TimeLookup|Epic Dragong}}
+|{{IslandsList|Ethereal Island}}
+|-
+|{{ImagelinkElements|Epic Fung Pray}}
+|9
+|10
+|3,500 {{Diamonds}}
+|2,400 {{Shards}}
+|{{ComboLookup|Epic Fung Pray}}
+|{{TimeLookup|Epic Fung Pray}}
+|{{IslandsList|Ethereal Island}}
+|}
+
+===Recurring Breeding Events===
+While Epic Ethereals have less common Breeding Events, as the only appearance of one was Epic Ghazt in the "Burds of a Further" sale, and it is assumed that the availability was only due to the reveal which had happened recently. There was also one on April 30th, 2021, in the "Catch up Crew" sale, in an “In Full Bloom” promotion in July, and in an “Ether Way” promotion during Anniversary Month. All Epic Ethereals are available for set periods of time during [[Anniversary Month]] (Island Spotlights, Grand Finale), [[Life-Formula]] (Ether Way), and [[Festival of Yay]] (The More The Merrier). Single-Element Epic Ethereals are available in their Natural Island's Seasonal Event. Some Epics become available in Spooktacle for the "Scared Silly" promotion.
+<gallery>
+Catch-Up Crew 2021 Sale Promo.png|Catch Up Crew
+Epic Reebro Release Promo.jpg|Epic Reebro Release Promo
+Epic Whisp Release Promo.png|Epic Whisp Release Promo
+</gallery>
+
+==Notes==
+[[File:Monster math.jpg|thumb|Diagram of shard-to-bed ratio.]]
+*It is more efficient to have many Single-Element Ethereal Monsters if planning to have a higher Shard-to-bed ratio.
+*Unique amongst classifications of Monsters, Rare Ethereals have been canonically referred to as Rarethereals.
+*After all Rarethereals were released, the Monster-Handlers posted a crossword puzzle to celebrate. See [https://mysingingmonsters.fandom.com/wiki/Puzzles#Rarethereal_Research Rarethereal Research Crossword] for the puzzle and its solution (hidden by default).
+*The Ethereal class is the only class in the game where Triple-Element Monsters can take less time to be created (whether via breeding or synthesis) than Double-Element Monsters, specifically, Double-Element Ethereals take 42 hours to breed/incubate, whereas Triple-Element Ethereals take 30 hours instead when synthesis has become successful.
+**The Ethereal Islets do not follow this.
+*The monsters from [[Ethereal Workshop]] are (for now) the only Ethereals that are ''not'' on [[The Colossingum]]. It is unlikely that they will be added in a later update, as monsters outside of Ethereal Workshop do not know about it (Ethereal Workshop), according to the [[Monstrochondrial Path]]'s bio.
+*Ethereal Monsters were the third Monster class from [[My Singing Monsters: Composer]] to not be on [[Composer Island]], with the first one being [[Rare Monsters|Rares]], the second one being [[Dipsters]], and the fourth one being [[Seasonal Monsters|Seasonals]]. Soonly, [[Ghazt]] was possible to be obtained on [[Composer Island]] after.
+*The Ethereal Quads share their representative elements with the [[Celestials]]. For example, [[Whaill]] and [[Plixie]] represent the [[Plasma Element]], [[Pentumbra]] and [[Loodvigg]] represent the [[Shadow Element]], [[Vhenshun]] and [[Vhamp]] represent the [[Mech Element]], [[Rhysmuth]] and [[Syncopite]] represent the [[Crystal Element]], and [[Oogiddy]] and [[Scaratar]] represent the [[Poison Element]].
+*Similar to the Natural Quad Monsters, the Ethereal Quads are 3x3 tiles in size.
+*No Ethereal Monster is 1x1 tile in size, similar to the [[Fire Monsters|Fire Monster]] that does not have 1x1 tile in size.
+*The Ethereal class currently has taken the longest of any monster class in the entire franchise to be fully completed, with the time between [[Ghazt]] and [[BeMeebEth]] being 4,100 days.
+**If only counting the completion times of classes within the [[My Singing Monsters (game)|main game]] and not ''[[My Singing Monsters: Dawn of Fire|Dawn of Fire]]'', the Ethereal class comes in second place, with the Natural Class taking 4,271 days to be fully completed from the game's release to the release of [[Mimic]].
+*The number of hours it takes for Ethereals to incubate on the [[Ethereal Islets]] are multiples of 10, specifically multiplied by the number of elements.
+**Single-Element Ethereals retain their times from Ethereal Island, being 10 hours.
+**Double-Element Ethereals' incubation times are drastically decreased from 1 day and 18 hours (42 hours) to 20 hours, likely to not make them as time-consuming as a Quad-Element Ethereal.
+**Triple-Element Ethereals retain their synthesis times from Ethereal Workshop, being 1 day and 6 hours (30 hours).
+**Quad-Element Ethereals' incubation times are ever-so-slightly shorter than their synthesis times from Ethereal Workshop, going from from 1 day and 18 hours (42 hours) to 1 day and 16 hours (40 hours).
+**The [[Primordial Monsters]] would essentially continue this pattern, since they take 2 days and 2 hours (50 hours) to incubate, 10 hours longer than a Quad-Element Ethereal.
+*At some unknown update, the double Ethereal sell prices were raised from 225 to 600.
+
+{{Navbox Classes|Common}}
+[[ru:Эфирные Монстры]]
+[[Category:Ethereal Monsters]]
+[[Category:Classes]]

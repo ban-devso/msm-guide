@@ -1,0 +1,97 @@
+{{Infobox Monster
+|title                 = Rare Dermit
+|image                 = Rare Dermit.png
+|element1              = Electricity
+|class                 = Rare
+|subclass              = Supernatural Monsters{{!}}Supernatural
+|msm portrait          = Rare Dermit
+|release date          = 2024-03-26
+|release version       = 4.2.0
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 3 x 3
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|negative polarity from= Rare Scargo
+|positive polarity from= Rare Zynth
+|negative polarity to  = Rare Gheegur
+|positive polarity to  = Rare Thwok
+|wublin inventory      = {{EggInventoryInfobox}}
+|unlock price key      = 3
+|fill price gem        = 1,000
+|fill price wildcard   = 28
+|selling price coin    = 1,466,254
+|limit                 = 3
+|monster names         = See [[Dermit]]
+|first discovered      = ABadPlay3r
+|regular version       = {{Imagelink|Dermit}}
+|epic version          = {{Imagelink|Epic Dermit}}
+}}
+{{Quote|For the creation of Rare Dermit, the [[Wubbox]] decided to spice things up and incorporate an existing organic material into its genetic makeup - the parasitic pathogen RitRawt. The extent to which the fungus has completely overwhelmed the physiology of this [[Wublins|Wublin]] was perhaps unforeseen... but thankfully the mushroom-laden Monster seems unfazed, and is as willing as ever to boogie down: or is that the influence of the RitRawt?!|Monster Bio}}
+
+==Description==
+Rare Dermit is a [[Rare Monsters|Rare]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Adult Blasoom]] on March 26th, 2024, during [[version 4.2.0]]. As a Rare Wublin, it is obtained by evolving an awakened Common [[Dermit]] by spending 3 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Rare Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+Rare Dermit is obtained by evolving its Common variant using 3 Keys ({{Keys}}). Then, you will be able to fill up the Wublin again, using eggs of the Rare variants of the Common Monster. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Rare Quarrister|1|Rare Entbrat|1|Rare Thumpies|2|Rare Scups|2|Rare Fwog|4}}
+{{DiamondFilling|Rare Wublin|1,000|28}}
+
+==Income==
+{{IncomeHeader/Wublin|rare|3x3}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Rare Dermit is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher the number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Rare Dermit's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|TBA%
+|TBA%
+|TBA%
+|TBA%
+|TBA
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Rare Scargo|Rare Zynth|Rare Gheegur|Rare Thwok}}
+
+==Gallery==
+<gallery>
+RareDermitIdle.gif|[[Idle Animations|Idle animation]]
+RareDermitEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedRareDermit.gif|[[Mute]]d Rare Dermit
+Rare Dermit Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Dermit Release Promo.png|Release Promo
+State of Shock 2024 Sale Promo (Rare Dermit).png|”State of Shock” promotion
+</gallery>
+
+==Notes==
+*Each Rare Wublin's design ties into a current event in the Monster World. Rare Dermit's design and bio references the mushrooms from [[Faerie Island]], as it released right after [[Cloverspell]] 2024.<ref>https://www.youtube.com/watch?v=iDSFibYbyIA&t=3257s</ref> Its mushroom appearance and references to RitRawt are possibly related to the release of [[My Singing Monsters Thumpies]] earlier in the month as well.
+*Rare Dermit is the first Rare Wublin to be released with both of its polarities and both Rare Wublins whose polarities are affected.
+*[[Magical Nexus]] was released on the same day Rare Dermit was released.
+
+==References==
+<references/>
+
+{{Navbox Monsters|Supernatural|Rare}}
+[[Category:Supernatural Monsters]]
+[[Category:Rare Monsters]]
+[[Category:Electricity Element]]
+[[Category:Wublin Island]]
+[[Category:3x3 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Unbreedable]]
+[[Category:Single Element Monsters]]
+[[Category:Endemic Monsters]]
+[[ru:Дермит#Редкий]]

@@ -1,0 +1,93 @@
+{{Infobox Monster
+|title                 = Epic Maulch
+|image                 = Epic Maulch.png
+|element1              = Electricity
+|class                 = Epic
+|subclass              = Supernatural
+|msm portrait          = Epic Maulch
+|release date          = 2026-11-18
+|release version       = 5.7.6
+|island(s)             = {{IslandsList|Wublin Island}}
+|available             = Level 13
+|beds required         = N/A
+|size                  = 3 x 3
+|boosted time          = <!-- intentionally blank. -->
+|enhanced+boosted time = <!-- intentionally blank. -->
+|wublin inventory      = {{EggInventoryInfobox}}
+|negative polarity from= Epic Poewk
+|positive polarity from= Epic Thwok
+|negative polarity to  = Unreleased
+|positive polarity to  = Epic Zuuker
+|unlock price key      = 7
+|fill price gem        = 2,000
+|fill price wildcard   = 67
+|selling price coin    = 6,870,357
+|limit                 = 1
+|monster names         = See [[Maulch]]
+|first discovered      = JeeBay
+|regular version       = {{Imagelink|Maulch}}
+|rare version          = {{Imagelink|Rare Maulch}}
+}}
+{{Quote|After a great feast, what becomes of all the leftover food? Does it go to waste? Not on the [[Wubbox]]'s watch! In a "ground-breaking" feat, naturally-decomposing material has been merged with [[Maulch]]'s already soiled state to produce a three-headed Epic whose commitment to environmentalism should be lauded, if not its outward presentation.|Monster Bio}}
+
+==Description==
+'''Epic Maulch''' is an [[Epic Monsters|Epic]] [[Wublins|Wublin]] exclusive to [[Wublin Island]]. It was added alongside [[Thrashendo]], [[Epic Gob]], [[Aquatic Fa]], [[Knight Fa]], and [[Sol-stice]] on November 18th, 2026, during [[version 5.7.6]]. As an Epic Wublin, it is obtained by evolving a [[Rare Maulch]] by spending 7 Keys ({{Keys}}) to unlock its evolutionary potential, which then can be evolved by zapping all the required eggs of Epic Monsters into it.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Powering Up==
+Epic Maulch is obtained by evolving its [[Rare Maulch|Rare variant]] using 7 Keys ({{Keys}}). Then, you will be able to fill up the Rare Wublin again, using eggs of the Epic variant of the Common Monster, plus some Epic Fire Monster eggs. There is no time limit to fill up the inventory. Eggs can be [[Zapping|zapped]] from [[Mirror Islands]] instead of, or in conjunction with Natural and Magical Islands.
+{{ZappingTable|Epic Noggin|1|Epic Furcorn|1|Epic Spunge|1|Epic Pummel|1|Epic Clamble|1|Epic Quarrister|1|Epic Entbrat|1|Epic Flowah|1|Epic Barrb|1|Epic Edamimi|1}}
+{{DiamondFilling|Epic Wublin|2,000|67}}
+
+==Income==
+{{IncomeHeader/Wublin|epic|3x3}}
+
+===Currency Distribution===
+{{Main|Wublins#Currency Type Distribution}}
+The currency for Epic Maulch is randomly selected from the 4 currencies it can produce. The chances to get each currency are detailed below. Datapoints are the number of recorded collections; the higher number of datapoints, the more accurate the data is.
+{| class="fandom-table col-2-right col-3-right col-4-right col-5-right col-6-right"
+|+ style="text-align:center" |Epic Maulch's Currency Distribution
+!{{Coins}} Coins
+!{{Treats}} Treats 
+!{{Shards}} Shards
+!{{Diamonds}} Diamonds 
+!Datapoints
+|-
+|TBD%
+|TBD%
+|TBD%
+|TBD%
+|TBD
+|}
+''Please do not edit this table. The data is taken from the [[Wublins#Currency Type Distribution|Wublins]] page, which is derived from a joint spreadsheet. You can share your data on its [[Talk:Wublins|talk page]]. Note that only large sample sizes of data are valuable.''
+
+==Polarity==
+{{PolarityTable|Epic Poewk|Epic Thwok|Unreleased|Epic Zuuker}}
+
+==Gallery==
+<gallery>
+EpicMaulchIdle.gif|[[Idle Animations|Idle animation]]
+EpicMaulchEvolution.gif|[[Activating#Evolution|Evolution]] animation
+MutedEpicMaulch.gif|[[Mute]]d Epic Maulch
+Epic Maulch Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Maulch Release Promo.png|Release Promo
+Secret Sauce 2026 Sale Promo (Epic Maulch).png|"Secret Sauce" Promo
+</gallery>
+
+==Notes==
+*Epic Maulch was first teased in the November 2026 Lookahead through a recipe listing these ingredients: carrots, beets, onions, green peppers, radishes, tomatoes, bananas, apples, lemons, cantaloupes, asparagus, peas, dead fish, and a bag of dirt.
+*Epic Maulch's design and bio tie into [[Feast-Ember]], as it released in Feast-Ember 2026.
+
+{{Navbox Monsters|Supernatural|Epic|Wublin}}
+[[Category:3x3 Sized Monsters]]
+[[Category:Electricity Element]]
+[[Category:Endemic Monsters]]
+[[Category:Epic Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Unbreedable]]
+[[Category:Wublin Island]]
+[[ru:Мульча#Эпическая]]

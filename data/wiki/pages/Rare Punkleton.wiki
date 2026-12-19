@@ -1,0 +1,157 @@
+{{Infobox Monster
+|title              = {{PAGENAME}}
+|image              = {{PAGENAME}}.png
+|element1           = Spooktacle
+|class              = Rare
+|subclass           = Seasonal
+|egg                = {{Egg|{{PAGENAME}}}}
+|msm portrait       = {{PAGENAME}}
+|release date       = 2016-10-15
+|release version    = 2.0.0
+|available          = Level 9
+|island(s)          = {{IslandsList|Plant Island|Gold Island|Seasonal Shanty|Mirror Plant Island}}
+|beds required      = 1
+|size               = 2 x 2
+|breeding           = {{BreedingCombosInfobox}}
+|breeding time      = {{BreedingTime}}
+|enhanced time      = {{EnhancedBreedingTime}}
+|likes              = {{LikesList|Punkleton|Stritch Skin|Castanevine|Reflecting Pool}}
+|liked by           = {{LikesList|Epic T-Rox}}
+|buying price gem   = '''Plant:'''<br>500
+|buying price gem 2 ='''Seasonal:'''<br>625
+|selling price coin = 375,000
+|placement xp       = 110,000
+|monster names      = {{List|infobox=True|Betturnet|Buhh|Cruknik|Freddy|Gord|Jason|Kaboka|Kerrbitta|Kyuri|Mike|Phigleef|Skremm|Zook}}
+|first discovered   = kingsmith24
+|regular version    = {{Imagelink|Punkleton}}
+|epic version       = {{Imagelink|Epic Punkleton}}
+}}
+{{Quote|Nobody likes watching someone let themselves go, but this is a regrettable inevitability for the Rare Punkleton. Lacking the hardiness of the [[Punkleton|Common's]] [[Smunkin Patch|Smunkin]]-like head, it is doomed to decompose faster and turn into a sloppy mess. Donning a paper bag to limit the embarrassment, it's lucky that this ghoulish [[Rare Monsters|Rare]] [[Seasonal Monsters|Seasonal]] is only really active during a time of dress-up - it fits right in, and no one's the wiser!|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a [[Rare Monsters|Rare]] Seasonal Monster that celebrates the [[Spooktacle]] season and is found on [[Plant Island]], [[Seasonal Shanty]], and [[Gold Island]]. It was added on October 15th, 2016, during [[version 2.0.0]]. As a Rare Seasonal Monster, it is only available at certain times across all Islands. It is best obtained by breeding [[Bowgart]] and [[T-Rox]]. By default, its breeding time is 1 day, 7 hours, and 45 minutes long. Although {{PAGENAME}} does not have good Coin production when collecting once per day, when collecting multiple times it can rival [[Plant Island#Strategy|other Monsters]] such as Ethereals or Quad-Elements.
+
+{{PAGENAME}} can either be [[Teleporting|teleported]] to [[Seasonal Shanty]] once fed to level 15, or bred with the same combination as its common counterpart. {{PAGENAME}} has a decent Coin production compared to [[Seasonal Shanty#Strategy|other Monsters]] on Seasonal Shanty.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+{{PAGENAME}} like all [[Seasonals]] is only available for breeding during short time periods announced in the game.
+
+There is only one combination on [[Plant Island]]:
+{{BreedingCombo|Bowgart|T-Rox|note=Can also result in a [[Rare Mammott]] or [[Rare Toe Jammer]] if available}}
+
+On [[Seasonal Shanty]], breeding a [[Punkleton]] with any other Monster can result in a {{PAGENAME}} instead of a Common [[Punkleton]]. However, breeding a Punkleton with an Aux. Seasonal is preferable, as it has a higher chance of getting another Punkleton than that of getting an Aux. Seasonal:
+{{BreedingCombo|Punkleton|Gobbleygourd|Top}}
+{{BreedingCombo/Entry|Punkleton|Clavavera}}
+{{BreedingCombo/Entry|Punkleton|Viveine}}
+{{BreedingCombo/Entry|Punkleton|Jam Boree}}
+{{BreedingCombo/Entry|Punkleton|Carillong}}
+{{BreedingCombo/Entry|Punkleton|Whiz-bang}}
+{{BreedingCombo/Entry|Punkleton|Monculus}}
+{{BreedingCombo/Entry|Punkleton|Ffidyll}}
+{{BreedingCombo/Entry|Punkleton|Boo'qwurm}}
+{{BreedingCombo/Entry|Punkleton|Spurrit|End}}
+
+Out of these, Punkleton + [[Monculus]] is the best combination, as it has the lowest waiting time in case of not resulting in a {{PAGENAME}}. Punkleton + [[Spurrit]] and Punkleton + [[Gobbleygourd]] are also good combinations, but they have slightly longer waiting times compared to Punkleton + Monculus. Once a {{PAGENAME}} is obtained, breeding it with a Common Punkleton can make it easier to breed another {{PAGENAME}}.
+
+===Used in Breeding===
+{{SeeCommonVersion|Used in Breeding}}
+
+===Availability===
+{{Availability|Rare Seasonal}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Punkleton|9||Stritch Skin|6||Castanevine|18||Reflecting Pool|6|{{LikesIslands|mystery=true}}}}
+
+''Note: On Plant Island, [[Punkleton]] is only obtainable for a limited time, and it may not be possible to get {{PAGENAME}} to 100% happiness.''
+
+==Costumes==
+{{Main|Costumes}}
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Rare Punkleton|Demogourdon|Spooktacle}}||Purchase the Silver Pack or All Packs<br>50 {{Diamonds}} afterwards||91,750 {{Coins}}||October 28th, 2026<br>{{Version|5.7.4}}
+|}
+
+==Statistics==
+{{IncomeHeader}}
+{{IncomeTable|Coins
+|10|12|15|17|20|2,340
+|16|20|24|28|32|3,744
+|24|30|36|42|48|5,616
+|32|40|48|56|64|8,738
+|40|50|60|70|80|9,360
+|48|60|72|84|96|11,232
+|56|70|84|98|112|13,104
+|64|80|96|112|128|14,976
+|72|90|108|126|144|16,848
+|80|100|120|140|160|18,720
+|88|110|132|154|176|20,592
+|96|120|144|168|192|22,464
+|104|130|156|182|208|24,336
+|112|140|168|196|224|26,208
+|120|150|180|210|240|28,080
+|126|157|189|220|252|29,484
+|131|163|196|229|262|30,663
+|134|167|201|234|268|31,583
+|137|171|205|239|274|32,214
+|139|173|208|243|278|32,537
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+==Gallery==
+===In-Game===
+<gallery>
+RarePunkletonIdle.gif|[[Idle Animations|Idle animation]]
+MutedRarePunkleton.gif|[[Mute]]d Rare Punkleton
+Rare Punkleton Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Rare Punkleton Release Promo.png|Release Promo
+Spooktacle 2016 Login Screen (Fully Loaded).png|[[Login Screen]] Teaser (Under Logo)
+Rare Punkleton Last Chance Sale Promo (November 2017).png|Last 2017 appearance message
+Spooktacle Out of Season 2024 Sale Promo.png|Out of Season Promotion
+Sticker 76 (Stick(l)er for Detail).png|Sticker 76 (Stick(l)er for Detail)
+Spooktacle_2026_Gruesome_Twosome_Sale_Promo.jpg|Seasonal Sale 2026
+</gallery>
+
+===Parodies===
+<gallery>
+Goosebumps Book Parody (October 2023).webp|A ''[[wikipedia:Goosebumps|Goosebumps]]'' parody: Monsters
+</gallery>
+===Other===
+<gallery>
+Rare Punkleton's Face.png|Rare Punkleton's face
+Rare Punkleton Happy.png|Rare Punkleton celebrating
+Pop Quiz - Rare Punkleton (10.22.22).jpg|Rare Punkleton presenting the Monsterple Choice pop quiz
+</gallery>
+
+==Notes==
+*{{PAGENAME}} was first teased on the start-up screen for the 2016 Spooktacle season.
+*It appears as though {{PAGENAME}} wears a paper bag so as not to reveal its embarrassingly lightbulb-bright face, as well as the decaying material inside its head.
+**The luminous brightness is caused by the decomposition of the Smunkin / Punkleton head, which emits a bioluminescent glow.<ref>https://www.youtube.com/live/dz2DOHo8Cf0</ref>
+*Although their Common counterparts have different breeding times, the {{PAGENAME}} shares the same breeding time as the [[Rare Hoola]].
+*{{PAGENAME}}'s paper bag resembles that of  BuTter's, a background character in [[Thumpies (game)|Thumpies]]. This is most likely inspiration.
+*{{PAGENAME}} was the first Rare Monster to be available on Seasonal Shanty.
+
+==References==
+<references />
+
+{{Navbox Monsters|Seasonal|Core|Rare}}
+
+[[Category:1 Bed]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Gold Island]]
+[[Category:Plant Island]]
+[[Category:Rare Monsters]]
+[[Category:Seasonal Monsters]]
+[[Category:Seasonal Shanty]]
+[[Category:Single Element Monsters]]
+[[Category:Vocalist Monsters]]
+[[ru:Скелетыква#Редкая]]
+[[Category:Monsters with Costumes]]

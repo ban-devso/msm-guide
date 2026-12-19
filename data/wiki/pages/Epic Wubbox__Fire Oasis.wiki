@@ -1,0 +1,116 @@
+{{Infobox Monster
+|title               = Epic Wubbox
+|subtitle            = Fire Oasis
+|image               = <gallery>
+Epic Wubbox (Fire Oasis).png|Active
+Epic Wubbox Inactive (Fire Oasis).png|Inactive
+</gallery>
+|egg                  = {{Egg|Epic Wubbox|Fire Oasis}}
+|msm portrait         = Epic Wubbox (Fire Oasis)
+|release date         = 2024-11-27
+|release version      = 4.5.2
+|available            = Level 20
+|island(s)            = {{IslandsList|Fire Oasis}}
+|beds required        = 10
+|element1             = Electricity
+|class                = Epic
+|subclass             = Supernatural
+|size                 = 4 x 4
+|breeding time        = N/A
+|enhanced time        = N/A
+|boosted time         = <!-- intentionally blank. -->
+|enhanced+boosted time= <!-- intentionally blank. -->
+|likes                = {{LikesList|Cherubble|Star Rocks (Fire Oasis)|Ambered Thing|Fire Bush}}
+|selling price coin   = '''Inactive:''' 2,500
+|placement xp         = 375
+|buying price gem     = 1
+|selling price coin 2 = '''Active:''' 3,490,000
+|monster names        = {{List|infobox=True|Ahneelur|Boroszil|Dichroyc|Inkalmo|Lipofskee|Mahvar|Mozaychht|Orhrene|Rhundellle|Tempheer|Vermekulite}}
+|first discovered     = N/A
+|previous             = {{Imagelink|Epic Wubbox|Fire Haven|island=Fire Haven}}
+}}
+{{Quote|It's one thing to discover the Epic Wubbox stowed away on [[Fire Haven]], deep in the remains of the eons-old living core - but it's quite another to find the Supernatural Monster in the vaults of the newly Mon-made [[Fire Oasis]]! Could the Wubbox's [[Galvana|original creator]] foresee a time when [[Fire Monsters]] would need a new home on the surface? Did these fortuitously hidden Wubbox 'ripen' at an accelerated rate after the creation of Fire Oasis to transform into their Epic selves? Only one thing is for certain when it comes to the Epic Wubbox of the Fire Islands: the distinct selection of Monsters required to power it up to its most impressive state.
+
+This Monster is the pickiest of them all! Neither Commons nor Rares will suffice - only Natural and Fire Epics can be boxed within it.|Inactive Bio}}
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show Active Bio" data-collapsetext="Hide Active Bio">
+<br>
+{{Quote|As with all Epic Wubbox, those recovered from the Fire Islands resonate deeply with their host Colossal's Elemental affiliation: the fiery duality of Dulcettéa's divided soul. Each represents a different side of Fire's unbridled creativity: the Haven's bejeweled Epic Wubbox embodies the Element's dangerous elegance in its ability to transform raw materials into exquisite forms through enormous talent and strength of will. On Fire Oasis, the ornate Epic Supernatural reflects the Fire Element's lively exuberance, the joyful dance of a flickering flame, and the cycle of creative rebirth from broken frit. While wholly different in ambience, these two Epic Wubbox are closer than any other, like long-lost sisters who share a bond that no distance can overcome.|Active Bio}}
+</div>
+
+==Description==
+The '''Fire Oasis Epic Wubbox''' is a variant of Epic Wubbox obtained on [[Fire Oasis]]. It was added on November 27th, 2024, during [[version 4.5.2]]. It is purchased in the Market for 1 Diamond ({{Diamonds}}). When placed, it is placed as its Box form, which is activated by boxing all required [[Epic Monsters]].
+
+Epic Wubbox has a decent Coin production, comparable to a [[Ethereal Monsters|Rarethereal]] when collecting once per day, or to a Common Ethereal Monster when collecting twice per day. Due to its large size, and its increased bed count making it less efficient compared to its [[Wubbox|Common]] and especially its [[Rare Wubbox|Rare]] counterparts, it is not recommended for farming Coins.
+
+==Song==
+Audio Sample: [[File:Epic Wubbox (Oasis) Memory Sample.mp3]]
+
+Instrument: Glass shattering sound effect, distorted baritone saxophone, mechanical clacking, bass drum
+
+Epic Wubbox makes glass shattering sounds, percussive sounds, and synth growls. It plays alongside [[Tweedle]] and [[Glowl]].
+
+{{VSTHeader}}
+;Synth Growl
+VST: Kontakt<br>
+Sound library: Kontakt Factory Library<br>
+Path: Band > Horns<br>
+Preset: Baritone Sax
+
+;Bass Drum
+VST: PLAY/Opus<br>
+Sound library: EastWest Hollywood Orchestral Percussion<br>
+Path: Drums<br>
+Preset: 32in Gretsch Bass Drum
+
+;Crash SFX
+Sample pack: Boom Library - Destruction<br>
+Path: Designed<br>
+Sample used: GLASS SMASH Medium Dense
+
+;Effects (Synth Growl)
+VST: kHs Ring Mod
+
+The samples used for the rest of Epic Wubbox on Fire Oasis have not yet been found.
+
+==Activation==
+:''See [[Epic Wubbox#Activation]].''
+
+==Likes==
+{{MonsterLikes|Epic Wubbox|Cherubble|9||Star Rocks|12||Ambered Thing|22||Fire Bush|5|{{LikesIslands|mystery=true}}|starrocks=Fire Haven}}
+
+==Statistics==
+:''See [[Epic Wubbox#Statistics]].''
+
+==Gallery==
+===In-Game===
+<gallery>
+EpicWubboxIdle (Fire Oasis).gif|[[Idle Animations|Idle animation]]
+MutedEpicWubbox (Fire Oasis).gif|[[Mute]]d Epic Wubbox
+EpicWubboxPoweringUp (Fire Oasis).gif|[[Activating|Powering Up]]
+Epic Wubbox Discovery Screen (Fire Oasis).png|[[Discovery Screens|Discovery Screen]]
+Sticker 143 (Sticker Symphony).png|Sticker 143 (Sticker Symphony)
+Sticker 163 (Stick(l)er for Detail).png|Sticker 163 (Stick(l)er for Detail)
+Fire Haven and Fire Oasis Epic Wubbox Release Promo.png|Release Promo
+</gallery>
+===Other===
+<gallery>
+Epic Wubbox Wordmark (Fire Islands).png|Wordmark
+</gallery>
+
+==Notes==
+*[[Fire Haven]]'s Epic Wubbox and [[Fire Oasis]]'s Epic Wubbox share the same core and limb-beams. This may be due to the fact that they're both on Fire-Elemental Islands and that the [[Colossals]] of their Islands are the halves of the Colossal seen in [[Amber Island]]. On top of that, the description for them describes them as long-lost siblings.
+*The [[Fire Haven]] and [[Fire Oasis]] Epic Wubboxes have several contrasts with each other:
+**They have reverse sets of teeth, with its Haven form only having a top set of teeth, and its Oasis form only having a bottom set of teeth. This likely reflects the Fire Islands being two halves of one Colossal spirit.
+**Design-wise, its Haven form has a burning and charred color palette that contrasts the more colorful color palette of its Oasis form. At the same time, its Haven form's inactive form looks traditional and ancient, contrasting its Oasis form's more modern look.
+
+{{Navbox Monsters|Supernatural|Epic|Wubbox}}
+[[Category:Electricity Element]]
+[[Category:Epic Monsters]]
+[[Category:Supernatural Monsters]]
+[[Category:Fire Oasis]]
+[[Category:4x4 Sized Monsters]]
+[[Category:Single Element Monsters]]
+[[Category:Unbreedable]]
+[[Category:Instrumental Monsters]]
+[[Category:6 or More Beds]]
+[[ru:Коробас#Эпический]]

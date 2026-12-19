@@ -1,0 +1,285 @@
+{{MonsterTabs|DoF}}
+{{Infobox Monster
+|title                 = Stogg
+|image                 = <gallery>
+Stogg.png|Normal
+Stogg (Vessel).png|Vessel
+</gallery>
+|element1              = Earth
+|element2              = Fire
+|class                 = Fire Monsters{{!}}Fire
+|egg                   = {{Egg|Stogg}}
+|msm portrait          = Stogg
+|release date          = 2018-11-21
+|release version       = 2.2.4
+|island(s)             = {{IslandsList|Fire Haven|Faerie Island|Bone Island|Amber Island|Mirror Faerie Island|Mirror Bone Island}}
+|available             = Level 9
+|beds required         = 2
+|size                  = 2 x 2
+|breeding              = {{BreedingCombosInfobox}}
+|breeding time         = {{BreedingTime}}
+|enhanced time         = {{EnhancedBreedingTime}}
+|likes                 = {{LikesList|Tring|Mammott|Withur|Yelmut|Drummidary|Gnarls|Stritch Skin|Digger|Eerie Remains}}
+|liked by              = {{LikesList|Tring|Mammott|Withur|Woolabee|Yelmut|Bowhead|Rare Stogg|Rare Tuskski|Epic Phangler|Epic Whaddle|Epic Sooza|Epic PongPing}}
+|wublin inventory      = {{EggInventoryInfobox}}
+|buying price relics   = 50
+|buying price relics 2 = '''Amber:'''<br>10
+|fill price gem        = 1,160
+|fill price wildcard   = 39
+|selling price coin    = 112,500
+|selling price relic   = '''Amber:'''<br>5
+|costumes              = {{CostumesList|Drop the Myc|Monkey Business}}
+|placement xp          = 5,000
+|monster names         = {{List|infobox=True|Ajax|Avani|Enki|Erdmann|Erlantz|Moogl|Stegosynth|Tlaloc|Zinap}}
+|first discovered      = Rafael De Llano Castellan
+|rare version          = {{Imagelink|Rare Stogg}}
+|epic version          = {{Imagelink|Epic Stogg}}
+|dawn of fire version  = {{Imagelink/DoF|Stogg|Young}}
+}}
+{{Quote|As avid rock collectors, Stoggs relish digging into the earth with their powerful forelegs to find shiny new minerals. Unfortunately this absentminded Monster also enjoys burying their treasure, often forgetting the location soon after.|Monster Bio}}
+
+==Description==
+'''Stogg''' is a Double-Element [[Fire Monsters|Fire Monster]] that is first unlocked on [[Fire Haven]]. It was added on November 21st, 2018, during the {{Version|2.2.4}} Fire Haven update. It is best obtained by breeding [[Noggin]] and [[Kayna]]. By default, its breeding time is 10 hours long. As a Double-Elemental, Stogg does not have a high Coin production. The [[Goals|Goal]] for placing your first Stogg rewards the player with 25,000 Coins ({{Coins}}) and 2 Relics ({{Relics}}).
+
+On [[Amber Island]], Stogg is only available at select times. When available, it is obtained by purchasing in the Market for 10 Relics ({{Relics}}) as a vessel, which then can be revitalized by zapping eggs into it. As a Double-Elemental, Stogg does not have a high Relic production.
+
+==Song==
+Audio Sample:
+[[File:Stogg Memory Sample.mp3]]
+
+Instrument: Electric synthesizer
+
+Stogg makes an electric synthesizer sound.
+
+===Note Sheet===
+{|class="mw-collapsible mw-collapsed article-table"
+!colspan="2"|
+|-
+!Island
+!Notes
+|-
+|{{IslandLink|Fire Haven}}
+|
+*'''Track 1:''' G G G G G G G G G G G G G G G G B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ D D D D D D D D D D D D D D D D
+*'''Track 2:''' G G G G G G G G G G G G G G G G B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ F F F F F F F F F F F F F F F F
+*'''Track 3:''' B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ G G G G G G G G G G G G G G G G F F F F F F F F F F F F F F F F
+|-
+|{{IslandLink|Faerie Island}}
+|
+*'''Track 1:''' F F F F F F F F F F F F F F F F G G G G G G G G G G G G G G G G C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C
+*'''Track 2:''' F F F F F F F F F F F F F F F F F G G G G G G G G G G G G G G G G G C C C C C C C C C C C C C C C C C B♭ B♭ B♭ B♭ B♭ B♭ B♭ B♭ G G G G G G G G
+*'''Track 3:''' F F F F F F F F F F F F F F F F G G G G G G G G G G G G G G G G C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C
+|-
+|{{IslandLink|Bone Island}}
+|
+*'''Track 1:''' G G G G G G G G E♭ E♭ E♭ E♭ E♭ E♭ E♭ E♭ C C C C C C C C C D D D D D D D
+*'''Track 2:''' G G G D D D D D D♭, C C G♭ G♭ G♭
+|-
+|{{IslandLink|Amber Island}}
+|
+*'''Track 1:''' G G D D D D G G D D G D G G D D G G D D D D G G D D G D G G D D
+|}
+Commas indicate when a Monster stops singing in the middle of their track.
+
+{{VSTHeader}}
+VST: HALion<br>
+Sound library: HALion Sonic Factory Content<br>
+Preset: Evolving Sequence
+
+The preset used for Stogg on Amber Island has yet to be determined.
+
+==Breeding==
+'''Stogg''' is bred with the Elements [[Earth]] and [[Fire]].
+{{BreedingCombo|Noggin|Kayna}}
+Note that unlike [[My Singing Monsters: Dawn of Fire|Dawn of Fire]], breeding Double-Element Fire Monsters is not a guaranteed success.
+
+If you already have a Stogg, these breeding combinations are more efficient.
+{{BreedingCombo|Stogg|Pladdie|Top}}
+{{BreedingCombo/Entry|Stogg|Plinkajou}}
+{{BreedingCombo/Entry|Stogg|Rare Stogg|End}}
+(Best choices, 100% chance of a Stogg if [[Rare Stogg]], [[Epic Mammott]], or [[Epic Toe Jammer]] are unavailable)
+
+Note: Avoid using Stogg and [[Tring]] on [[Fire Haven]], due to being the breeding combo for [[Epic Kayna]], which has a higher chance of a Tring.
+{{BreedingCombo|Stogg|Noggin}}
+(Good choice, if [[Noggin]] eggs can be safely disposed of to [[Nursery]], [[Wublin]], [[Celestials|Celestial]], or [[Vessel]])
+
+===Used in Breeding===
+{{UsedInBreeding}}
+<!-- Triples -->
+{{UsedInBreeding/Entry|Potbelly|Repatillo}}
+{{UsedInBreeding/Entry|Potbelly|Rare Repatillo}}
+{{UsedInBreeding/Entry|Tweedle|Floogull}}
+{{UsedInBreeding/Entry|Tweedle|Rare Floogull}}
+{{UsedInBreeding/Entry|Mammott|Ziggurab}}
+{{UsedInBreeding/Entry|Mammott|Rare Ziggurab}}
+{{UsedInBreeding/Entry|Floot Fly|Bridg-it}}
+{{UsedInBreeding/Entry|Floot Fly|Rare Bridg-it}}
+{{UsedInBreeding/Entry|Toe Jammer|Thrumble}}
+{{UsedInBreeding/Entry|Toe Jammer|Rare Thrumble}}
+{{UsedInBreeding/Entry|Clackula|Uuduk}}
+{{UsedInBreeding/Entry|Clackula|Rare Uuduk}}
+<!-- Quads -->
+{{UsedInBreeding/Entry|Dandidoo|Tring}}
+{{UsedInBreeding/Entry|Dandidoo|Rare Tring}}
+{{UsedInBreeding/Entry|Squot|Pladdie}}
+{{UsedInBreeding/Entry|Squot|Rare Pladdie}}
+{{UsedInBreeding/Entry|Denchuhs|Plinkajou}}
+{{UsedInBreeding/Entry|Denchuhs|Rare Plinkajou}}
+<!-- Epics -->
+{{UsedInBreeding/Entry|Tring|Epic Kayna}}
+{{UsedInBreeding/Entry|Pladdie|Epic Mammott}}
+{{UsedInBreeding/Entry|Plinkajou|Epic Toe Jammer}}
+{{UsedInBreeding/Entry|Reedling|Epic Cybop}}
+{{UsedInBreeding/Entry|Barrb|Epic Tring}}
+{{UsedInBreeding/End}}
+
+==Likes==
+{{MonsterLikes|Stogg|Tring|9|{{LikesIslands|Fire Haven|Amber Island}}|Mammott|2|{{LikesIslands|Faerie Island}}|Withur|9|{{LikesIslands|Bone Island}}|Yelmut|9|{{LikesIslands|Amber Island}}|Drummidary|9|{{LikesIslands|Amber Island}}|Gnarls|9|{{LikesIslands|Amber Island|mystery=true}}|Stritch Skin|6|{{LikesIslands|Fire Haven|Faerie Island|Bone Island}}|Digger|15|{{LikesIslands|Fire Haven|Faerie Island|Bone Island}}|Eerie Remains|14|{{LikesIslands|Fire Haven|Faerie Island|Bone Island|mystery=true}}}}
+
+''Note: Stogg only likes [[Gnarls]] on Amber Island, and not on Bone Island. Also, on Amber Island, all of Stogg's likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards Stogg's happiness.''
+
+==Monsters Who Like It==
+{{MonsterLikedBy|Stogg|Tring|{{LikesIslands|Fire Haven|Amber Island}}|Mammott|{{LikesIslands|Faerie Island}}|Withur|{{LikesIslands|Bone Island}}|Woolabee|{{LikesIslands|Amber Island}}|Yelmut|{{LikesIslands|Amber Island}}|Bowhead|{{LikesIslands|Amber Island}}|Rare Stogg||Rare Tuskski|{{LikesIslands|Amber Island}}|Epic Phangler|{{LikesIslands|Bone Island|Amber Island}}|Epic Whaddle|{{LikesIslands|Amber Island}}|Epic Sooza|{{LikesIslands|Amber Island}}|Epic PongPing|{{LikesIslands|Faerie Island|Amber Island}}}}
+
+==Costumes==
+{|class="article-table" style="text-align:center"
+!style="text-align:center"|Costume
+!style="text-align:center"|Requirement
+!style="text-align:center"|Sell Price
+!style="text-align:center"|Release
+|-
+|{{Imagelink|Stogg|Drop the Myc|Creator}}||25,000 {{Coins}}||18,750 {{Coins}}<br>1 {{Relics}}||September 1st, 2022<br>{{Version|3.7.0}}
+|-
+|{{Imagelink|Stogg|Monkey Business|Echoes of Eco}}||20 {{Diamonds}}||37,500 {{Coins}}<br>1 {{Relics}}||April 16th, 2025<br>{{Version|4.8.0}}
+|}
+
+==Revitalizing==
+{{VesselZappingHeader}}
+{{ZappingTable|Quarrister|1|Reedling|2|Pummel|2|T-Rox|2|Repatillo|1|Withur|1|Cybop|4|Shrubb|4|Drumpler|4|Flowah|3|Phangler|3|Kayna|2}}
+{{DiamondFilling|Amber|1,160|39}}
+
+===Availability===
+{{Availability|Vessel}}
+
+==Statistics==
+{{IncomeHeader|Fire}}
+====Fire/Magical Islands====
+{{IncomeTable|Coins
+|7|8|10|12|14|400
+|11|13|16|19|22|629
+|17|21|25|29|34|972
+|22|27|33|38|44|1,286
+|27|33|40|47|54|1,600
+|32|40|48|56|64|1,914
+|37|46|55|64|74|2,228
+|43|53|64|75|86|2,571
+|48|60|72|84|96|2,885
+|53|66|79|92|106|3,199
+|58|72|87|101|116|3,513
+|63|78|94|110|126|3,827
+|69|86|103|120|138|4,170
+|74|92|111|129|148|4,484
+|79|98|118|138|158|4,802
+|83|103|124|145|166|5,042
+|86|107|129|150|172|5,242
+|88|110|132|154|176|5,392
+|90|112|135|157|180|5,502
+|91|113|136|159|182|5,563
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|1.32|1.65|1.98|2.31|2.64|2
+|1.41|1.76|2.12|2.47|2.82|2
+|1.46|1.83|2.19|2.56|2.92|2
+|1.51|1.89|2.27|2.64|3.02|2
+|1.57|1.96|2.36|2.75|3.14|2
+|1.62|2.03|2.43|2.84|3.24|2
+|1.68|2.10|2.52|2.94|3.36|2
+|1.74|2.18|2.61|3.05|3.48|2
+|1.80|2.25|2.70|3.15|3.60|2
+|1.86|2.33|2.79|3.26|3.72|2
+|1.93|2.41|2.90|3.38|3.86|2
+|1.99|2.49|2.99|3.48|3.98|2
+|2.06|2.58|3.09|3.61|4.12|2
+|2.14|2.68|3.21|3.75|4.28|3
+|2.21|2.76|3.32|3.87|4.42|3
+|2.29|2.86|3.44|4.01|4.58|3
+|2.37|2.96|3.56|4.15|4.74|3
+|2.45|3.06|3.68|4.29|4.90|3
+|2.54|3.18|3.81|4.45|5.08|3
+|2.63|3.29|3.95|4.60|5.26|3
+}}
+
+===Feeding Monsters===
+{{Feeding|10}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Celestials|Furnoss|5|Galvana|3}}
+{{ZappingEggs|Adult Celestials|Adult Furnoss|2}}
+{{ZappingEggs|Vessels|end=True|Boskus|3|Phangler|1|Repatillo|5|Floogull|3|Thrumble|3|Woolabee|3|Edamimi|5|Incisaur|4|Sneyser|3|Candelavra|3|Drummidary|3}}
+Awakened Celestials only accept eggs during their corresponding Celestial month.
+
+==Gallery==
+===In-Game===
+<gallery>
+StoggIdle.gif|[[Idle Animations|Idle animation]]
+MutedStogg.gif|[[Mute]]d Stogg
+Stogg Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Sticker 95 (Sticker Symphony).png|Sticker 95 (Sticker Symphony)
+Sticker 71 (Summery Stickers).png|Sticker 71 (Summery Stickers)
+</gallery>
+===Concept Art===
+<gallery>
+Stogg Concept Art.png|Concept art
+</gallery>
+===Parodies===
+<gallery>
+Lady and the Tramp Film Parody (February 2023).jpg|A ''[[wikipedia:Lady and the Tramp|Lady and the Tramp]]'' parody: Reedling and the Stogg
+Clifford the Big Red Dog Book Parody (September 2023).webp|A ''[[wikipedia:Clifford the Big Red Dog|Clifford the Big Red Dog]]'' parody: Clifford the Big Red Stogg
+Who Let the Dogs Out Music Parody.jpg|A ''[[wikipedia:Who Let the Dogs Out|Who Let the Dogs Out]]'' parody: Who Let the Stoggs Out
+If a Dog Wore Pants Meme Parody.jpg|A parody of the "[https://knowyourmeme.com/memes/if-a-dog-wore-pants If a Dog Wore Pants]" meme.
+</gallery>
+===Other===
+<gallery>
+Epic Stogg Teaser.gif|A group of Stogg discovering their Epic cousin
+Stogg Dance.gif|Stogg dancing in a sticker from the My Singing Monsters Official Discord Server
+Desktop - Stogg's Plant Adventure.jpg|Stogg adventuring on Plant Island in the Bone Island trailer
+Desktop - Stogg's Cold Adventure.jpg|Stogg adventuring on Cold Island in the Bone Island trailer
+Monster Mythos S2E2 - Glowl Flying with Stogg.jpg|Stogg being carried by a [[Glowl]] in Monster Mythos
+I Forgot Day.png|I Forgot Day
+Stogg Sprite Sheet.png|Stogg and [[Rare Stogg]]'s sprite sheet. This is one of the few sprite sheets officially shared by Big Blue Bubble<ref>https://youtu.be/8EUWrPMGzTU?si=M0VbHDkWhkzCEEcN</ref>
+</gallery>
+
+==Notes==
+*Stogg's name is a portmanteau of [[wikipedia:Stegosaurus|stegosaurus]], dog, and .ogg, an audio file.
+*On Fire Haven, Stogg plays the second part of Plant Island faintly at a different pitch.
+*When [[Fire Haven]] was first released, Stogg was not centered into its grid, instead of standing in front of it. This also applied to [[Thrumble]] when it first released.
+**As of version 2.3.6, Stogg and its [[Rare Stogg|Rare variant]] are now centered into their grids.
+*According to the [https://youtu.be/2VGo0p5-HSE?si=uVtB2zdowg0h9vfj Bone Island trailer], Stogg likes to chase after bones, similar to dogs in the real world.
+*It is the only instrumental Fire Double-Elemental, as [[Flowah]], [[Glowl]], [[Phangler]], and [[Boskus]] are all vocal Fire Double-Elementals.
+*When Wave 4 was released on [[Amber Island]], there was a bug that made Stogg ''look'' like it plays its track with [[Flowah]] and [[Barrb]], but there was no sound, as it was not intended to play its part there. This also similarly happened with [[Deedge]] and [[Congle]] upon the release of [[Maggpi]] on [[Cold Island]].
+*[https://www.youtube.com/c/BlakeatStake Blake at Stake], the creator of the Drop the Myc Costume, deems the "canonical" name of Drop the Myc Stoggs to be "Gerald." This has not been approved by the [[Monster-Handlers]].
+*Stogg was the last Double-Element Fire Monster to receive a Seasonal [[Costumes|Costume]].
+*Following the release of Fire Oasis, the Monster Handlers planned 4 more islands (now the [[Magical Islands]]) for Monsters of the [[Fire Element|Fire Element.]] Had these Fire Islands come to fruition, Stogg would have been the Fire Double with the second-most appearances (4), with Glowl narrowly beating it at 5.
+**This is unique due to the fact it and Glowl would have been the only Fire Doubles to increase their number of appearances, the other 3 staying the same at 3.
+
+==References==
+<references />
+
+{{Navbox Monsters|Fire|Double}}
+[[Category:2 Beds]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Amber Island]]
+[[Category:Bone Island]]
+[[Category:Collaborations]]
+[[Category:Double Element Monsters]]
+[[Category:Earth Element]]
+[[Category:Common Monsters]]
+[[Category:Faerie Island]]
+[[Category:Fire Element]]
+[[Category:Fire Haven]]
+[[Category:Fire Monsters]]
+[[Category:Instrumental Monsters]]
+[[Category:Monsters with Costumes]]
+[[ru:Стегобака]]

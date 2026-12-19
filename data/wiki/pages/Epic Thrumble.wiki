@@ -1,0 +1,145 @@
+{{Infobox Monster
+|title                    = {{PAGENAME}}
+|image                    = {{PAGENAME}}.png
+|element1                 = Earth
+|element2                 = Water
+|element3                 = Fire
+|class                    = Epic
+|subclass                 = Fire Monsters{{!}}Fire
+|egg                      = {{Egg|{{PAGENAME}}}}
+|msm portrait             = {{PAGENAME}}
+|release date             = 2023-10-18
+|release version          = 4.1.0
+|island(s)                = {{IslandsList|Bone Island|Amber Island|Mirror Bone Island}}
+|available                = Level 9
+|beds required            = 3
+|size                     = 2 x 2
+|breeding                 = {{BreedingCombosInfobox}}
+|breeding time            = {{BreedingTime}}
+|enhanced time            = {{EnhancedBreedingTime}}
+|evolution time           = 1d 11h
+|evolution fail time 1    = {{EvolutionFailTime}}
+|evolution fail time 2    = {{RareEvolutionFailTime}}
+|boosted evolution success= 1d 7h 30m
+|boosted evolution fail 1 = {{EvolutionFailTime|boosted}}
+|boosted evolution fail 2 = {{RareEvolutionFailTime|boosted}}
+|likes                    = {{LikesList|Denchuhs|Flowah|Wynq|Yelmut|Bowhead|Elmenco Stump|Flappy Flag|Spatial Sapling}}
+|buying price gem         = 750
+|unlock price key         = 7
+|unlock price relic       = 24
+|selling price coin       = 562,500
+|selling price relic      = '''Amber:'''<br>20
+|placement xp             = 18,000
+|monster names            = {{List|infobox=True|Guessner|Hafgoofa|Konrad|Lykoss|Montfort|Olaus|Sonnyten|Steenstrup|Toouthis|Wimberly}}
+|first discovered         = Streekmer
+|regular version          = {{Imagelink|Thrumble}}
+|rare version             = {{Imagelink|Rare Thrumble}}
+}}
+{{Quote|Stories of sea creatures swirling in the ocean's unfathomable depths are as old as the [[Monster World]] itself. The Epic Thrumble, however, is a subspecies with a younger lineage, having only evolved since the formation of the [[Monster World#The Monstriana Trench|Monstriana Trench]]. Possessing the [[Fire Element]] is a welcome advantage in a habitat that can be inhospitably toasty, especially where the Trench abuts the region of the former living core. Research still under review posits that this [[Epic Monsters|Epic]] is actually spliced with [[Glubber]] genetics, but it seems to borrow characteristics from other denizens of the deep as well, like [[Critters#Not In-Game|Anemonons or Jlelljiggles]].|Monster Bio}}
+
+==Description==
+'''{{PAGENAME}}''' is a Triple-Element [[Epic Monsters|Epic]] [[Fire Monsters|Fire Monster]] that is found on [[Bone Island]] and [[Amber Island]]. It was added alongside [[Rare Gheegur]] on October 18th, 2023, during [[version 4.1.0]]. As an Epic Monster, it is only available at select times. When available, it is best obtained by breeding [[Uuduk]] and [[Denchuhs]]. By default, its breeding time 1 day and 7 hours long. As a Fire Triple-Elemental, {{PAGENAME}} has a fairly high Coin production, though [[Plinkajou]] is recommended. Also note that unlike their Common and [[Rare Monsters|Rare]] variants, Epic Monsters cannot breed.
+
+On Amber Island, {{PAGENAME}} can only be obtained by successfully evolving a [[Thrumble]] or a [[Rare Thrumble]] that is at least level 4 via the enhanced [[Crucible]]. Its successful evolution time is 1 day and 11 hours long.
+
+==Song==
+{{SeeCommonVersion|Song}}
+
+==Breeding==
+'''{{PAGENAME}}''' is only available for breeding (or buying) during limited time events.
+
+Note that this breeding possibility is not guaranteed to produce an {{PAGENAME}}.
+{{BreedingCombo|Uuduk|Denchuhs}}
+
+===Availability===
+{{Availability|Epic Fire}}
+
+==Likes==
+{{MonsterLikes|{{PAGENAME}}|Denchuhs|9|{{LikesIslands|Bone Island}}|Flowah|9|{{LikesIslands|Amber Island}}|Wynq|9|{{LikesIslands|Amber Island}}|Yelmut|9|{{LikesIslands|Amber Island}}|Bowhead|9|{{LikesIslands|Amber Island|mystery=true}}|Elmenco Stump|13|{{LikesIslands|Bone Island}}|Flappy Flag|9|{{LikesIslands|Bone Island}}|Spatial Sapling|21|{{LikesIslands|Bone Island|mystery=true}}}}
+
+''Note: On Amber Island, all of {{PAGENAME}}'s likes are only obtainable for a limited time. Amber [[Vessels]] must be revitalized before they count towards {{PAGENAME}}'s happiness.''
+
+==Statistics==
+{{IncomeHeader|Fire}}
+''Note: Relic rates below level 4 are not possible in-game.''
+====Bone Island====
+{{IncomeTable|Coins
+|18|22|27|31|36|9,308 
+|28|35|42|49|56|14,627
+|43|53|64|75|86|22,605
+|57|71|85|99|114|29,918
+|71|88|106|124|142|37,231
+|85|106|127|148|170|44,544
+|99|123|148|173|198|51,857
+|114|142|171|199|228|59,835
+|128|160|192|224|256|67,148
+|142|177|213|248|284|74,461
+|156|195|234|273|312|81,774
+|170|212|255|297|340|89,087
+|185|231|277|323|370|97,065
+|199|248|298|348|398|104,378
+|213|266|319|372|426|111,789
+|224|280|336|392|448|117,378
+|233|291|349|407|466|122,026
+|240|300|360|420|480|125,516
+|245|306|367|428|490|128,077
+|248|310|372|434|496|129,486
+}}
+====Amber Island====
+{{IncomeTable|Relics
+|2.46|3.08|3.69|4.31|4.92|3
+|2.64|3.30|3.96|4.62|5.28|3
+|2.73|3.42|4.10|4.79|5.46|3
+|2.82|3.53|4.23|4.94|5.64|3
+|2.93|3.66|4.40|5.12|5.85|3
+|3.03|3.80|4.55|5.31|6.06|4
+|3.14|3.92|4.71|5.49|6.27|4
+|3.24|4.05|4.86|5.67|6.48|4
+|3.36|4.20|5.04|5.88|6.72|4
+|3.47|4.34|5.21|6.06|6.93|4
+|3.59|4.49|5.39|6.28|7.18|4
+|3.72|4.65|5.58|6.51|7.44|4
+|3.84|4.80|5.76|6.72|7.68|5
+|3.98|4.97|5.97|6.97|7.96|5
+|4.13|5.16|6.2|7.23|8.26|5
+|4.26|5.32|6.39|7.45|8.52|5
+|4.41|5.51|6.61|7.72|8.82|5
+|4.58|5.72|6.87|8.02|9.16|5
+|4.73|5.91|7.09|8.28|9.46|5
+|4.89|6.11|7.34|8.56|9.78|5
+}}
+
+===Feeding Monsters===
+{{Feeding|15}}
+
+===Egg Consumption===
+{{ZappingEggs}}
+{{ZappingEggs|Epic Wublins|end=True|Epic Gheegur|1}}
+Epic Wublins have no time limit, and their egg inventories cannot be reset.
+
+==Gallery==
+<gallery>
+EpicThrumbleIdle.gif|[[Idle Animations|Idle animation]]
+MutedEpicThrumble.gif|[[Mute]]d Epic Thrumble
+EpicThrumbleEvolution.gif|[[Evolution]] animation
+Epic Thrumble Discovery Screen.png|[[Discovery Screens|Discovery Screen]]
+Epic Thrumble Release Promo.png|Release Promo
+</gallery>
+
+==Notes==
+*{{PAGENAME}}'s design is based on the creatures found in the [https://www.youtube.com/watch?v=hm5iC-p8o5E "A Trench in the Works" Trailer].
+*{{PAGENAME}}'s evolution time on Amber Island is 1 day and 11 hours long, despite its actual breeding time being 1 day and 7 hours long. This is most likely a bug and may change in a later update.
+
+{{Navbox Monsters|Fire|Triple|Epic}}
+[[Category:Fire Monsters]]
+[[Category:Triple Element Monsters]]
+[[Category:Earth Element]]
+[[Category:Water Element]]
+[[Category:Fire Element]]
+[[Category:Bone Island]]
+[[Category:Epic Monsters]]
+[[Category:2x2 Sized Monsters]]
+[[Category:Vocalist Monsters]]
+[[Category:Amber Island]]
+[[Category:3 Beds]]
+[[ru:Напевец#Эпический]]
