@@ -27,7 +27,8 @@ header{position:sticky;top:0;z-index:20;background:#171a2ce6;backdrop-filter:blu
   -webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
   padding:12px max(14px,env(safe-area-inset-right)) 10px max(14px,env(safe-area-inset-left))}
 header .wrap{display:flex;flex-direction:column;gap:10px}
-.top{display:flex;gap:14px;align-items:center}
+.top{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.top .search{flex:1 1 340px}
 .logo{font-weight:800;font-size:26px;white-space:nowrap;letter-spacing:-.3px}
 .logo small{display:block;font-weight:600;font-size:14px;color:var(--muted)}
 .search{flex:1;display:flex;align-items:center;background:var(--card);border:1px solid var(--line);
@@ -46,16 +47,31 @@ nav.tabs::-webkit-scrollbar{display:none}
 
 /* фильтры */
 .filters{padding:14px 14px 0;display:flex;flex-direction:column;gap:10px}
-.frow{display:flex;gap:12px;align-items:flex-start}
-.lab{flex:none;width:150px;padding-top:11px;font-size:17px;font-weight:700;color:var(--muted)}
-.row{display:flex;flex-wrap:wrap;gap:8px}
-.chip.ftoggle{display:none}
-.ftoggle .n{background:var(--gradv);color:#fff;border-radius:999px;padding:0 9px;font-size:15px}
-.chip{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 16px;
-  white-space:nowrap;font-weight:650;min-height:48px;display:flex;align-items:center;gap:8px;flex:none}
-.chip.on{border-color:transparent;background:var(--gradv);color:#fff;box-shadow:0 4px 14px #8a5cff44}
-#f-how .chip.on{background:var(--grad);box-shadow:0 4px 14px #14d3b044}
-.chip img{width:28px;height:28px;object-fit:contain}
+.fbar{display:flex;flex-wrap:wrap;gap:10px}
+.dd{display:flex;align-items:center;gap:10px;min-height:58px;padding:6px 14px;border:1px solid var(--line);
+  background:var(--card);border-radius:14px;text-align:left}
+.dd .k{display:block;font-size:13px;font-weight:600;color:var(--muted);line-height:1.1}
+.dd .v{display:flex;align-items:center;gap:6px;font-weight:750;line-height:1.2;white-space:nowrap}
+.dd .v img{width:26px;height:22px;object-fit:contain}
+.dd .ar{margin-left:auto;color:var(--muted);font-size:14px;transition:transform .15s}
+.dd.open{border-color:var(--teal)}.dd.open .ar{transform:rotate(180deg)}
+.dd.set{border-color:transparent;background:var(--gradv);color:#fff}.dd.set .k,.dd.set .ar{color:#ffffffcc}
+.tg{min-height:58px;padding:6px 16px;border:1px solid var(--line);background:var(--card);border-radius:14px;font-weight:700}
+.tg.on{border-color:transparent;background:var(--grad);color:#fff}
+.reset{min-height:58px;padding:6px 16px;border:1px dashed var(--line);background:none;border-radius:14px;
+  color:var(--muted);font-weight:700}
+.dpanel{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:12px;
+  box-shadow:0 18px 40px #0008}
+.dpanel h3{margin:10px 4px 8px;font-size:16px;color:var(--muted);font-weight:700}
+.dpanel h3:first-child{margin-top:2px}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
+.opt{display:flex;align-items:center;gap:10px;min-height:52px;padding:6px 14px;border:1px solid var(--line);
+  background:var(--card);border-radius:12px;font-weight:650;text-align:left}
+.opt:hover{border-color:var(--teal)}
+.opt.on{border-color:transparent;background:var(--gradv);color:#fff}
+.opt .e{width:28px;text-align:center;flex:none}
+.opt img{width:36px;height:28px;object-fit:contain;flex:none}
+.opt small{margin-left:auto;color:var(--muted);font-weight:600}.opt.on small{color:#ffffffcc}
 .count{color:var(--muted);font-size:16px;padding:4px 16px 0}
 
 /* сетка */
@@ -162,16 +178,17 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:24px}
 @media (max-width:640px){
   :root{--fs:18px}
   .top{flex-direction:column;align-items:stretch;gap:8px}
+  .top .search{flex:0 0 auto}
   .logo{font-size:22px}
   nav.tabs{align-self:stretch}
   .tab{flex:1 1 auto;padding:8px 8px;font-size:15px}
   .filters{padding:10px 10px 0}
-  .chip.ftoggle{display:flex;justify-content:center;width:100%}
-  .fbody{display:none;flex-direction:column;gap:10px}
-  .fbody.open{display:flex}
-  .frow{flex-direction:column;gap:4px}
-  .lab{width:auto;padding:0 2px}
-  .chip{min-height:44px;padding:6px 12px;font-size:16px}
+  .fbar{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .fbar .dd:first-child{grid-column:1/-1}
+  .dd,.tg,.reset{min-height:54px;font-size:16px}
+  .dd .v{white-space:normal}
+  .tg,.reset{padding:6px 10px}
+  .opts{grid-template-columns:1fr}
   .grid{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px;padding:10px}
   .m{min-height:168px;padding:10px 4px 8px}
   .m .pic{width:78px;height:78px}
@@ -196,22 +213,18 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:24px}
     <div class="logo">🎵 Мои монстры<small>гайд по My Singing Monsters</small></div>
     <label class="search">🔍<input id="q" type="search" placeholder="Найти монстра…" autocomplete="off">
       <button class="x" id="qx" aria-label="Очистить">✕</button></label>
+    <nav class="tabs">
+      <button class="tab on" data-view="grid">👾 Монстры</button>
+      <button class="tab" data-view="islands">🏝 Острова</button>
+      <button class="tab" data-view="help">❓ Что это значит?</button>
+    </nav>
   </div>
-  <nav class="tabs">
-    <button class="tab on" data-view="grid">👾 Монстры</button>
-    <button class="tab" data-view="islands">🏝 Острова</button>
-    <button class="tab" data-view="help">❓ Что это значит?</button>
-  </nav>
 </div></header>
 
 <main id="view-grid" class="wrap">
   <div class="filters">
-    <button class="chip ftoggle" id="f-toggle" data-ftoggle></button>
-    <div class="fbody" id="f-body">
-      <div class="frow"><span class="lab">Как получить</span><div class="row" id="f-how"></div></div>
-      <div class="frow"><span class="lab">Класс</span><div class="row" id="f-class"></div></div>
-      <div class="frow"><span class="lab">Ещё</span><div class="row" id="f-extra"></div></div>
-    </div>
+    <div class="fbar" id="fbar"></div>
+    <div class="dpanel" id="dpanel" hidden></div>
   </div>
   <div class="count" id="count"></div>
   <div class="grid" id="grid"></div>
@@ -237,7 +250,7 @@ const CUR = {coins:"монет", gems:"алмазов", relics:"реликвий
 const HOW = {
   breed: ["🧬", "Скрестить", "var(--green)"],
   zap: ["🥚", "Разбудить яйцами", "var(--yellow)"],
-  free: ["🪙", "Купить за монеты, ключи, реликвии", "var(--blue)"],
+  free: ["🪙", "Купить за монеты", "var(--blue)"],
   gems: ["💎", "Только за алмазы", "var(--purple)"],
   lim: ["⏳", "Только в особые дни", "var(--pink)"],
 };
@@ -290,23 +303,34 @@ const mine = new Set(JSON.parse(localStorage.getItem("msm-mine") || "[]"));
 const saveMine = () => localStorage.setItem("msm-mine", JSON.stringify([...mine]));
 const normq = s => s.toLowerCase().replace(/ё/g, "е").replace(/[^a-zа-я0-9$]/g, "");
 
-function chip(label, on, data) {
-  return `<button class="chip${on ? " on" : ""}" ${data}>${label}</button>`;
+let dd = "";
+const clsDot = c => `<span class="e" style="color:${DB.classes[c][1]}">●</span>`;
+function ddBtn(key, label, value, set) {
+  return `<button class="dd${dd === key ? " open" : ""}${set ? " set" : ""}" data-dd="${key}">
+    <span><span class="k">${label}</span><span class="v">${value}</span></span><span class="ar">▼</span></button>`;
 }
-let fOpen = false;
+function opt(attr, val, on, inner) {
+  return `<button class="opt${on ? " on" : ""}" ${attr}="${esc(val)}">${inner}</button>`;
+}
 function renderFilters() {
-  const active = [S.how, S.cls, S.island, S.mine, S.variants].filter(Boolean).length;
-  $("#f-toggle").innerHTML = (fOpen ? "▲ Скрыть фильтры" : "⚙️ Фильтры") +
-    (active ? ` <span class="n">${active}</span>` : "");
-  $("#f-body").classList.toggle("open", fOpen);
-  $("#f-how").innerHTML = chip("Все способы", !S.how, 'data-how=""') +
-    Object.entries(HOW).map(([k, v]) => chip(v[0] + " " + v[1], S.how === k, `data-how="${k}"`)).join("");
-  $("#f-class").innerHTML = chip("Все классы", !S.cls, 'data-cls=""') +
-    DB.corder.map(c => chip(`<span style="color:${S.cls===c?"#fff":DB.classes[c][1]}">●</span> ${DB.classes[c][0]}`, S.cls === c, `data-cls="${c}"`)).join("");
-  const isl = S.island ? `${islandIcon(S.island)} ${esc(islandRu(S.island))} ✕` : "🏝 Выбрать остров";
-  $("#f-extra").innerHTML = `<button class="chip${S.island ? " on" : ""}" data-island-pick>${isl}</button>` +
-    chip("⭐ Мои монстры (" + mine.size + ")", S.mine, "data-mine") +
-    chip("✨ Показать редких и эпических отдельно", S.variants, "data-variants");
+  const how = S.how ? HOW[S.how][0] + " " + HOW[S.how][1] : "Любой способ";
+  const cls = S.cls ? DB.classes[S.cls][0] : "Все классы";
+  const isl = S.island ? islandIcon(S.island) + esc(islandRu(S.island)) : "Все острова";
+  const any = S.how || S.cls || S.island || S.mine || S.variants;
+  $("#fbar").innerHTML = ddBtn("how", "Как получить", how, S.how) + ddBtn("cls", "Класс", cls, S.cls) +
+    ddBtn("isl", "Остров", isl, S.island) +
+    `<button class="tg${S.mine ? " on" : ""}" data-mine>⭐ Мои (${mine.size})</button>` +
+    `<button class="tg${S.variants ? " on" : ""}" data-variants>✨ Редкие и эпические</button>` +
+    (any ? `<button class="reset" data-reset>✕ Сбросить</button>` : "");
+  const p = $("#dpanel");
+  p.hidden = !dd;
+  if (dd === "how") p.innerHTML = `<div class="opts">${opt("data-how", "", !S.how, '<span class="e">🔎</span>Любой способ') +
+    Object.entries(HOW).map(([k, v]) => opt("data-how", k, S.how === k, `<span class="e">${v[0]}</span>${v[1]}`)).join("")}</div>`;
+  if (dd === "cls") p.innerHTML = `<div class="opts">${opt("data-cls", "", !S.cls, '<span class="e">🔎</span>Все классы') +
+    DB.corder.map(c => opt("data-cls", c, S.cls === c, clsDot(c) + DB.classes[c][0])).join("")}</div>`;
+  if (dd === "isl") p.innerHTML = `<div class="opts">${opt("data-isl", "", !S.island, '<span class="e">🔎</span>Все острова')}</div>` +
+    DB.igroups.map(([g, gname]) => `<h3>${esc(gname)}</h3><div class="opts">${Object.entries(DB.islands)
+      .filter(([, v]) => v[1] === g).map(([id, v]) => opt("data-isl", id, S.island === id, islandIcon(id) + esc(v[0]))).join("")}</div>`).join("");
 }
 function matches(r) {
   const fam = groups[r.b] || [r];
@@ -493,7 +517,7 @@ function renderIslands() {
 
 /* --- справка --- */
 function renderHelp() {
-  const legend = Object.values(HOW).map(([e, t]) => `<div><span class="e">${e}</span><span>${t}</span></div>`).join("");
+  const legend = Object.entries(HOW).map(([k, [e, t]]) => `<div><span class="e">${e}</span><span>${t}${k === "free" ? " (или за ключи, реликвии, осколки — без алмазов)" : ""}</span></div>`).join("");
   const cls = DB.corder.map(c => `<div class="cls"><span class="pill" style="background:${DB.classes[c][1]}">${DB.classes[c][0]}</span><span>${esc(DB.classes[c][2])}</span></div>`).join("");
   const cur = (k, t) => `<div><span class="e">${img(DB.cur[k], 0, "", k).replace("<img", '<img style="width:32px;height:32px"')}</span><span>${t}</span></div>`;
   $("#view-help").innerHTML = `
@@ -528,19 +552,23 @@ function show(view) {
   if (view === "grid") renderGrid();
   window.scrollTo(0, 0);
 }
-let pickIsland = false;
 document.addEventListener("click", e => {
   const t = e.target.closest("button,[data-goisland]");
-  if (!t) { if (e.target.id === "ov") closeMonster(); return; }
+  if (!t) {
+    if (e.target.id === "ov") closeMonster();
+    else if (dd && !e.target.closest("#dpanel")) { dd = ""; renderFilters(); }
+    return;
+  }
   const d = t.dataset;
   if (d.view) return show(d.view);
   if (d.open !== undefined) return openMonster(d.open);
   if (d.close !== undefined) return closeMonster();
   if (d.goisland) { S.island = d.goisland; S.cls = ""; S.how = ""; S.q = ""; $("#q").value = ""; closeMonster(); return show("grid"); }
-  if (d.how !== undefined) { S.how = d.how; return renderGrid(); }
-  if (d.cls !== undefined) { S.cls = d.cls; return renderGrid(); }
-  if (d.islandPick !== undefined) { if (S.island) { S.island = ""; return renderGrid(); } return show("islands"); }
-  if (d.ftoggle !== undefined) { fOpen = !fOpen; return renderFilters(); }
+  if (d.dd) { dd = dd === d.dd ? "" : d.dd; return renderFilters(); }
+  if (d.how !== undefined) { S.how = d.how; dd = ""; return renderGrid(); }
+  if (d.cls !== undefined) { S.cls = d.cls; dd = ""; return renderGrid(); }
+  if (d.isl !== undefined) { S.island = d.isl; dd = ""; return renderGrid(); }
+  if (d.reset !== undefined) { Object.assign(S, {how: "", cls: "", island: "", mine: false, variants: false}); dd = ""; return renderGrid(); }
   if (d.mine !== undefined) { S.mine = !S.mine; return renderGrid(); }
   if (d.variants !== undefined) { S.variants = !S.variants; return renderGrid(); }
   if (d.star) {
@@ -554,7 +582,10 @@ window.addEventListener("popstate", () => {
   if (location.hash.startsWith("#m=")) openMonster(decodeURIComponent(location.hash.slice(3)));
   else closeMonster(true);
 });
-document.addEventListener("keydown", e => { if (e.key === "Escape") closeMonster(); });
+document.addEventListener("keydown", e => {
+  if (e.key !== "Escape") return;
+  if (dd) { dd = ""; renderFilters(); } else closeMonster();
+});
 renderGrid();
 if (location.hash.startsWith("#m=")) openMonster(decodeURIComponent(location.hash.slice(3)));
 </script>
