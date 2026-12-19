@@ -46,8 +46,11 @@ nav.tabs::-webkit-scrollbar{display:none}
 
 /* фильтры */
 .filters{padding:14px 14px 0;display:flex;flex-direction:column;gap:10px}
-.row{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
-.row::-webkit-scrollbar{display:none}
+.frow{display:flex;gap:12px;align-items:flex-start}
+.lab{flex:none;width:150px;padding-top:11px;font-size:17px;font-weight:700;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.chip.ftoggle{display:none}
+.ftoggle .n{background:var(--gradv);color:#fff;border-radius:999px;padding:0 9px;font-size:15px}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 16px;
   white-space:nowrap;font-weight:650;min-height:48px;display:flex;align-items:center;gap:8px;flex:none}
 .chip.on{border-color:transparent;background:var(--gradv);color:#fff;box-shadow:0 4px 14px #8a5cff44}
@@ -162,6 +165,13 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:24px}
   .logo{font-size:22px}
   nav.tabs{align-self:stretch}
   .tab{flex:1 1 auto;padding:8px 8px;font-size:15px}
+  .filters{padding:10px 10px 0}
+  .chip.ftoggle{display:flex;justify-content:center;width:100%}
+  .fbody{display:none;flex-direction:column;gap:10px}
+  .fbody.open{display:flex}
+  .frow{flex-direction:column;gap:4px}
+  .lab{width:auto;padding:0 2px}
+  .chip{min-height:44px;padding:6px 12px;font-size:16px}
   .grid{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px;padding:10px}
   .m{min-height:168px;padding:10px 4px 8px}
   .m .pic{width:78px;height:78px}
@@ -196,9 +206,12 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:24px}
 
 <main id="view-grid" class="wrap">
   <div class="filters">
-    <div class="row" id="f-how"></div>
-    <div class="row" id="f-class"></div>
-    <div class="row" id="f-extra"></div>
+    <button class="chip ftoggle" id="f-toggle" data-ftoggle></button>
+    <div class="fbody" id="f-body">
+      <div class="frow"><span class="lab">Как получить</span><div class="row" id="f-how"></div></div>
+      <div class="frow"><span class="lab">Класс</span><div class="row" id="f-class"></div></div>
+      <div class="frow"><span class="lab">Ещё</span><div class="row" id="f-extra"></div></div>
+    </div>
   </div>
   <div class="count" id="count"></div>
   <div class="grid" id="grid"></div>
@@ -280,7 +293,12 @@ const normq = s => s.toLowerCase().replace(/ё/g, "е").replace(/[^a-zа-я0-9$]
 function chip(label, on, data) {
   return `<button class="chip${on ? " on" : ""}" ${data}>${label}</button>`;
 }
+let fOpen = false;
 function renderFilters() {
+  const active = [S.how, S.cls, S.island, S.mine, S.variants].filter(Boolean).length;
+  $("#f-toggle").innerHTML = (fOpen ? "▲ Скрыть фильтры" : "⚙️ Фильтры") +
+    (active ? ` <span class="n">${active}</span>` : "");
+  $("#f-body").classList.toggle("open", fOpen);
   $("#f-how").innerHTML = chip("Все способы", !S.how, 'data-how=""') +
     Object.entries(HOW).map(([k, v]) => chip(v[0] + " " + v[1], S.how === k, `data-how="${k}"`)).join("");
   $("#f-class").innerHTML = chip("Все классы", !S.cls, 'data-cls=""') +
@@ -522,6 +540,7 @@ document.addEventListener("click", e => {
   if (d.how !== undefined) { S.how = d.how; return renderGrid(); }
   if (d.cls !== undefined) { S.cls = d.cls; return renderGrid(); }
   if (d.islandPick !== undefined) { if (S.island) { S.island = ""; return renderGrid(); } return show("islands"); }
+  if (d.ftoggle !== undefined) { fOpen = !fOpen; return renderFilters(); }
   if (d.mine !== undefined) { S.mine = !S.mine; return renderGrid(); }
   if (d.variants !== undefined) { S.variants = !S.variants; return renderGrid(); }
   if (d.star) {
