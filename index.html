@@ -98,8 +98,11 @@ nav.tabs::-webkit-scrollbar{display:none}
 .ov.on{display:flex}
 .sheet{background:var(--bg2);border:1px solid var(--line);width:min(960px,100%);max-height:100%;overflow:auto;
   border-radius:24px;padding:0 0 40px;overscroll-behavior:contain;box-shadow:0 30px 80px #000a}
-.close{position:sticky;top:12px;float:right;margin:12px 12px 0 0;width:54px;height:54px;border-radius:50%;
-  border:1px solid var(--line);background:var(--card2);font-size:24px;z-index:2}
+.close{position:sticky;top:12px;float:right;margin:12px 12px 0 0;min-width:54px;height:54px;border-radius:999px;
+  border:1px solid var(--line);background:var(--card2);font-size:24px;z-index:3;display:flex;align-items:center;
+  justify-content:center;gap:8px;box-shadow:0 4px 14px #0007}
+.close .t{display:none}
+html.lock,html.lock body{overflow:hidden}
 .hero{display:flex;gap:20px;align-items:center;padding:20px 20px 8px;flex-wrap:wrap}
 .hero .big{width:200px;height:200px;object-fit:contain;background:radial-gradient(circle,#3a4280,var(--card) 70%);
   border:1px solid var(--line);border-radius:24px;padding:10px}
@@ -194,7 +197,12 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:24px}
   .m .pic{width:78px;height:78px}
   .m .n{font-size:16px}.m .r{font-size:13px}
   .ov{padding:0;align-items:flex-end}
-  .sheet{border-radius:22px 22px 0 0;max-height:94vh;padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+  .ov{height:100vh;height:100dvh}
+  .sheet{border-radius:22px 22px 0 0;max-height:calc(100vh - 70px);
+    max-height:calc(100dvh - 16px - env(safe-area-inset-top));padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+  .close{top:10px;margin:10px 10px 0 0;height:50px;padding:0 18px;border:0;background:var(--gradv);color:#fff;
+    font-size:20px;font-weight:800}
+  .close .t{display:inline;font-size:18px}
   .hero{gap:14px;padding:16px 16px 6px}
   .hero .big{width:130px;height:130px}
   .hero h1{font-size:28px}.hero .ru{font-size:19px}
@@ -480,7 +488,7 @@ function openMonster(id) {
   const likes = r.lk.length ? `<section class="box"><h2>💛 Любит</h2><p>Если поставить рядом — он будет счастливее:</p><div class="eggs">${
     r.lk.map(([n, isMon, p, ru]) => isMon ? monBtn(n) : `<span class="mon">${img(p, 120, "", "")}<span>${esc(ru || n)}</span><small>украшение</small></span>`).join("")}</div></section>` : "";
   const isMine = mine.has(r.id);
-  $("#sheet").innerHTML = `<button class="close" data-close aria-label="Закрыть">✕</button>
+  $("#sheet").innerHTML = `<button class="close" data-close aria-label="Закрыть">✕<span class="t">Закрыть</span></button>
     <div class="hero">${img(r.img, 260, "big", r.id)}
       <div><h1>${esc(title(r))}</h1><div class="ru">${esc((pref ? pref + " " : "") + ru)}</div>
       <span class="pill" style="background:${cls[1]}">${esc(cls[0])}</span>${r.v !== "common" ? `<span class="pill" style="background:${{rare:"#d4a017",epic:"#8e44c9",adult:"#5c6bc0"}[r.v]}">${esc(pref.split(" ")[0])}</span>` : ""}
@@ -494,12 +502,14 @@ function openMonster(id) {
     ${likes}`;
   const wasOpen = $("#ov").classList.contains("on");
   $("#ov").classList.add("on");
+  document.documentElement.classList.add("lock");
   $("#sheet").scrollTop = 0;
   const h = "#m=" + encodeURIComponent(r.id);
   if (location.hash !== h) wasOpen ? history.replaceState({m: r.id}, "", h) : history.pushState({m: r.id}, "", h);
 }
 function closeMonster(fromPop) {
   $("#ov").classList.remove("on");
+  document.documentElement.classList.remove("lock");
   if (!fromPop && location.hash.startsWith("#m=")) history.back();
 }
 
